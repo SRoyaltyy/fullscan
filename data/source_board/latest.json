@@ -1,28 +1,28 @@
 {
  "date": "2026-11-28",
- "generated_at": "2026-11-28T08:56:35.663020+00:00",
+ "generated_at": "2026-11-28T20:59:18.865105+00:00",
  "catalog": {
-  "generated_at": "2026-11-21T20:07:43.335432+00:00",
+  "generated_at": "2026-11-28T20:56:46.102906+00:00",
   "channels": 365,
-  "enabled": 115,
-  "verified_ok": 109,
+  "enabled": 119,
+  "verified_ok": 113,
   "by_adapter": {
    "federal_register": 1,
    "hkma_press": 1,
    "govuk_search": 9,
-   "rss": 91,
+   "rss": 95,
    "html_index": 11,
    "google_news_rss": 2
   },
   "by_jurisdiction": {
-   "US": 62,
+   "US": 67,
    "UK": 11,
    "CA": 11,
    "EU": 7,
    "DE": 4,
-   "INT": 4,
    "AU": 3,
    "JP": 3,
+   "INT": 3,
    "IN": 2,
    "CH": 2,
    "HK": 1,
@@ -34,44 +34,41 @@
   }
  },
  "collect": {
-  "generated_at": "2026-11-28T08:55:55.608112+00:00",
-  "enabled_sources": 115,
-  "sources_ok": 115,
-  "sources_failed": 0,
+  "generated_at": "2026-11-28T20:58:59.525875+00:00",
+  "enabled_sources": 119,
+  "sources_ok": 117,
+  "sources_failed": 2,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 1805,
-   "old": 1116,
+   "observed": 1781,
+   "old": 1176,
    "future": 0,
-   "undated": 289,
-   "new": 11,
-   "duplicates": 678
+   "undated": 341,
+   "new": 8,
+   "duplicates": 597
   },
-  "current_dated_documents": 479
+  "current_dated_documents": 308
  },
  "new_today": {
-  "count": 11,
+  "count": 8,
   "by_source": {
-   "us-govinfo-bills": 7,
-   "us-fdic-index": 1,
-   "us-fda-2cdcdcca63": 1,
-   "eu-ecb-991c113079": 1,
-   "nz-rbnz-gnews": 1
+   "us-govinfo-crpt": 5,
+   "us-fcc-eeb7d739be": 2,
+   "eu-commission-07d4f58ccf": 1
   },
   "by_class": {
-   "routine": 8,
-   "high": 1,
+   "routine": 6,
    "watch": 2
   }
  },
  "parsed_today": {
-  "count": 8,
+  "count": 13,
   "by_class": {
-   "routine": 7,
+   "routine": 12,
    "watch": 1
   }
  },
- "n_failures": 0,
+ "n_failures": 2,
  "dates": [
   "2026-11-28"
  ],

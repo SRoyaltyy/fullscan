@@ -1,134 +1,74 @@
 [
   {
-    "n": 13009,
-    "title": "H.R. 11126 (IH) - Families Fly Together Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11126ih",
-    "published_at": "2026-11-28T04:15:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
+    "n": 13020,
+    "title": "H. Rept. 119-880",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt880",
+    "published_at": "2026-11-28T12:08:00+00:00",
+    "official_issuer": "Congressional Reports",
+    "document_type": "committee_report",
+    "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-govinfo-bills"
+      "us-govinfo-crpt"
     ]
   },
   {
-    "n": 13010,
-    "title": "H.R. 11124 (IH) - Providing Relief, Opportunity, and Temporary Extensions for Countries in Turmoil Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11124ih",
-    "published_at": "2026-11-28T04:15:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
+    "n": 13021,
+    "title": "H. Rept. 119-883",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt883",
+    "published_at": "2026-11-28T12:24:00+00:00",
+    "official_issuer": "Congressional Reports",
+    "document_type": "committee_report",
+    "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-govinfo-bills"
+      "us-govinfo-crpt"
     ]
   },
   {
-    "n": 13011,
-    "title": "H.R. 11165 (IH) - To amend the Egg Products Inspection Act to protect the sale by small farms and use of ungraded shell eggs that are clean, sound, and clearly labeled, and for other purposes.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11165ih",
-    "published_at": "2026-11-28T04:15:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
+    "n": 13022,
+    "title": "S. Rept. 119-167",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119srpt167",
+    "published_at": "2026-11-28T12:24:00+00:00",
+    "official_issuer": "Congressional Reports",
+    "document_type": "committee_report",
+    "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-govinfo-bills"
+      "us-govinfo-crpt"
     ]
   },
   {
-    "n": 13012,
-    "title": "H.R. 11127 (IH) - Cyber Resilience for Critical Infrastructure Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11127ih",
-    "published_at": "2026-11-28T04:15:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
+    "n": 13023,
+    "title": "H. Rept. 119-879",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt879",
+    "published_at": "2026-11-28T12:43:00+00:00",
+    "official_issuer": "Congressional Reports",
+    "document_type": "committee_report",
+    "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-govinfo-bills"
+      "us-govinfo-crpt"
     ]
   },
   {
-    "n": 13013,
-    "title": "H.R. 11122 (IH) - To direct the Secretary of Energy to develop and maintain a website containing information regarding data centers and LEED certifications, and for other purposes.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11122ih",
-    "published_at": "2026-11-28T04:15:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
+    "n": 13024,
+    "title": "H. Rept. 119-884",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt884",
+    "published_at": "2026-11-28T12:52:00+00:00",
+    "official_issuer": "Congressional Reports",
+    "document_type": "committee_report",
+    "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-govinfo-bills"
+      "us-govinfo-crpt"
     ]
   },
   {
-    "n": 13014,
-    "title": "H.R. 11125 (IH) - Transboundary Groundwater Research and Mapping Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11125ih",
-    "published_at": "2026-11-28T04:15:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 13015,
-    "title": "H.R. 11123 (IH) - Enhancing Oversight to End Discrimination in Policing Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11123ih",
-    "published_at": "2026-11-28T04:15:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 13016,
-    "title": "First-Citizens Bank & Trust Company, Raleigh, North Carolina Assumes Subst…",
-    "url": "https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes",
-    "published_at": "2026-11-27T00:00:00+00:00",
-    "official_issuer": "Federal Deposit Insurance Corporation",
+    "n": 13027,
+    "title": "Commission prepares for temporary flexibility for plug-in hybrid electric vehicles",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2604",
+    "published_at": "2026-11-27T23:00:00+00:00",
+    "official_issuer": "European Commission press and decisions",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-fdic-index"
-    ]
-  },
-  {
-    "n": 13017,
-    "title": "Abdallah Candies Issues a Voluntary Recall of Plain Chocolate Fudge Due to undeclared allergen",
-    "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abdallah-candies-issues-voluntary-recall-plain-chocolate-fudge-due-undeclared-allergen",
-    "published_at": "2026-11-27T18:45:00+00:00",
-    "official_issuer": "Food and Drug Administration — Food Safety Recalls",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-fda-2cdcdcca63"
-    ]
-  },
-  {
-    "n": 13018,
-    "title": "Boris Vujčić: Interview with Kurier",
-    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-    "published_at": "2026-11-28T08:00:00+00:00",
-    "official_issuer": "European Central Bank",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "eu-ecb-991c113079"
-    ]
-  },
-  {
-    "n": 13019,
-    "title": "Upcoming speaking engagements for December 2026 and January 2027 - Reserve Bank of New Zealand",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSnRBWFJkQ1QyV1RVWDV2MHNNX05hNWd2ektFdWR1cXp3Mm5NM1QtNE1JdklMejZGVkt0X0xaM2h4b1Z2bzY0ZGtHcGM1SXhtS3dSdE1LTHVBOXA3dEMzWEJUQnRpalFRM1NZSDF1UFg3T184Y0tfSXU1SDYyYUFGbVVpcU5NS0lDTmdnNHBzR1o5TGFOSXU3V3Y0UmQ4aXhESDdqaWJ2eEpmMGtRV1VFZFBPN1VGQnM",
-    "published_at": "2026-11-26T04:13:21+00:00",
-    "official_issuer": "Reserve Bank of New Zealand (official-site news mirror)",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "nz-rbnz-gnews"
+      "eu-commission-07d4f58ccf"
     ]
   }
 ]

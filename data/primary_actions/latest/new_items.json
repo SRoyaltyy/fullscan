@@ -1,266 +1,194 @@
 [
   {
-    "title": "H.R. 11126 (IH) - Families Fly Together Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11126ih",
-    "native_id": "BILLS-119hr11126ih",
-    "published_at": "2026-11-28T04:15:00+00:00",
-    "published_raw": "Sat, 28 Nov 2026 04:15:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "title": "H. Rept. 119-880",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt880",
+    "native_id": "CRPT-119hrpt880",
+    "published_at": "2026-11-28T12:08:00+00:00",
+    "published_raw": "Sat, 28 Nov 2026 12:08:00 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
     "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
+      "issuer": "Congressional Reports",
       "jurisdiction": "US",
       "family": "legislative_and_presidential_documents"
     },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 13009,
-    "first_seen": "2026-11-28T08:55:55.608112+00:00",
-    "last_seen": "2026-11-28T08:55:55.608112+00:00",
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 13020,
+    "first_seen": "2026-11-28T20:58:59.525875+00:00",
+    "last_seen": "2026-11-28T20:58:59.525875+00:00",
     "source_ids": [
-      "us-govinfo-bills"
+      "us-govinfo-crpt"
     ]
   },
   {
-    "title": "H.R. 11124 (IH) - Providing Relief, Opportunity, and Temporary Extensions for Countries in Turmoil Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11124ih",
-    "native_id": "BILLS-119hr11124ih",
-    "published_at": "2026-11-28T04:15:00+00:00",
-    "published_raw": "Sat, 28 Nov 2026 04:15:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "title": "H. Rept. 119-883",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt883",
+    "native_id": "CRPT-119hrpt883",
+    "published_at": "2026-11-28T12:24:00+00:00",
+    "published_raw": "Sat, 28 Nov 2026 12:24:00 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
     "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
+      "issuer": "Congressional Reports",
       "jurisdiction": "US",
       "family": "legislative_and_presidential_documents"
     },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 13010,
-    "first_seen": "2026-11-28T08:55:55.608112+00:00",
-    "last_seen": "2026-11-28T08:55:55.608112+00:00",
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 13021,
+    "first_seen": "2026-11-28T20:58:59.525875+00:00",
+    "last_seen": "2026-11-28T20:58:59.525875+00:00",
     "source_ids": [
-      "us-govinfo-bills"
+      "us-govinfo-crpt"
     ]
   },
   {
-    "title": "H.R. 11165 (IH) - To amend the Egg Products Inspection Act to protect the sale by small farms and use of ungraded shell eggs that are clean, sound, and clearly labeled, and for other purposes.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11165ih",
-    "native_id": "BILLS-119hr11165ih",
-    "published_at": "2026-11-28T04:15:00+00:00",
-    "published_raw": "Sat, 28 Nov 2026 04:15:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "title": "S. Rept. 119-167",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119srpt167",
+    "native_id": "CRPT-119srpt167",
+    "published_at": "2026-11-28T12:24:00+00:00",
+    "published_raw": "Sat, 28 Nov 2026 12:24:00 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
     "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
+      "issuer": "Congressional Reports",
       "jurisdiction": "US",
       "family": "legislative_and_presidential_documents"
     },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 13011,
-    "first_seen": "2026-11-28T08:55:55.608112+00:00",
-    "last_seen": "2026-11-28T08:55:55.608112+00:00",
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 13022,
+    "first_seen": "2026-11-28T20:58:59.525875+00:00",
+    "last_seen": "2026-11-28T20:58:59.525875+00:00",
     "source_ids": [
-      "us-govinfo-bills"
+      "us-govinfo-crpt"
     ]
   },
   {
-    "title": "H.R. 11127 (IH) - Cyber Resilience for Critical Infrastructure Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11127ih",
-    "native_id": "BILLS-119hr11127ih",
-    "published_at": "2026-11-28T04:15:00+00:00",
-    "published_raw": "Sat, 28 Nov 2026 04:15:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "title": "H. Rept. 119-879",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt879",
+    "native_id": "CRPT-119hrpt879",
+    "published_at": "2026-11-28T12:43:00+00:00",
+    "published_raw": "Sat, 28 Nov 2026 12:43:00 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
     "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
+      "issuer": "Congressional Reports",
       "jurisdiction": "US",
       "family": "legislative_and_presidential_documents"
     },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 13012,
-    "first_seen": "2026-11-28T08:55:55.608112+00:00",
-    "last_seen": "2026-11-28T08:55:55.608112+00:00",
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 13023,
+    "first_seen": "2026-11-28T20:58:59.525875+00:00",
+    "last_seen": "2026-11-28T20:58:59.525875+00:00",
     "source_ids": [
-      "us-govinfo-bills"
+      "us-govinfo-crpt"
     ]
   },
   {
-    "title": "H.R. 11122 (IH) - To direct the Secretary of Energy to develop and maintain a website containing information regarding data centers and LEED certifications, and for other purposes.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11122ih",
-    "native_id": "BILLS-119hr11122ih",
-    "published_at": "2026-11-28T04:15:00+00:00",
-    "published_raw": "Sat, 28 Nov 2026 04:15:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "title": "H. Rept. 119-884",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt884",
+    "native_id": "CRPT-119hrpt884",
+    "published_at": "2026-11-28T12:52:00+00:00",
+    "published_raw": "Sat, 28 Nov 2026 12:52:00 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
     "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
+      "issuer": "Congressional Reports",
       "jurisdiction": "US",
       "family": "legislative_and_presidential_documents"
     },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 13013,
-    "first_seen": "2026-11-28T08:55:55.608112+00:00",
-    "last_seen": "2026-11-28T08:55:55.608112+00:00",
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 13024,
+    "first_seen": "2026-11-28T20:58:59.525875+00:00",
+    "last_seen": "2026-11-28T20:58:59.525875+00:00",
     "source_ids": [
-      "us-govinfo-bills"
+      "us-govinfo-crpt"
     ]
   },
   {
-    "title": "H.R. 11125 (IH) - Transboundary Groundwater Research and Mapping Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11125ih",
-    "native_id": "BILLS-119hr11125ih",
-    "published_at": "2026-11-28T04:15:00+00:00",
-    "published_raw": "Sat, 28 Nov 2026 04:15:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 13014,
-    "first_seen": "2026-11-28T08:55:55.608112+00:00",
-    "last_seen": "2026-11-28T08:55:55.608112+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11123 (IH) - Enhancing Oversight to End Discrimination in Policing Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11123ih",
-    "native_id": "BILLS-119hr11123ih",
-    "published_at": "2026-11-28T04:15:00+00:00",
-    "published_raw": "Sat, 28 Nov 2026 04:15:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 13015,
-    "first_seen": "2026-11-28T08:55:55.608112+00:00",
-    "last_seen": "2026-11-28T08:55:55.608112+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "First-Citizens Bank & Trust Company, Raleigh, North Carolina Assumes Subst…",
-    "url": "https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes",
-    "native_id": "https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes",
-    "published_at": "2026-11-27T00:00:00+00:00",
-    "published_raw": "2026-11-27",
-    "summary": "",
+    "title": "Morgan County Industries, Inc., Licensee of Stations WRLV-FM, WLKS-FM, WCBJ(FM), and WMOR-FM",
+    "url": "https://www.fcc.gov/edoc/427528",
+    "native_id": "427528",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "The Media Bureau and the Office of Managing Director require Morgan County Industries, Inc., to pay delinquent regulatory fees or show cause why payment should be waived or deferred.",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Deposit Insurance Corporation",
+      "issuer": "Federal Communications Commission — Orders",
       "jurisdiction": "US",
-      "family": "financial_enforcement"
+      "family": "telecom_rules_and_licences"
     },
-    "primary_source_id": "us-fdic-index",
-    "n": 13016,
-    "first_seen": "2026-11-28T08:55:55.608112+00:00",
-    "last_seen": "2026-11-28T08:55:55.608112+00:00",
+    "primary_source_id": "us-fcc-eeb7d739be",
+    "n": 13025,
+    "first_seen": "2026-11-28T20:58:59.525875+00:00",
+    "last_seen": "2026-11-28T20:58:59.525875+00:00",
     "source_ids": [
-      "us-fdic-index"
+      "us-fcc-eeb7d739be"
     ]
   },
   {
-    "title": "Abdallah Candies Issues a Voluntary Recall of Plain Chocolate Fudge Due to undeclared allergen",
-    "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abdallah-candies-issues-voluntary-recall-plain-chocolate-fudge-due-undeclared-allergen",
-    "native_id": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abdallah-candies-issues-voluntary-recall-plain-chocolate-fudge-due-undeclared-allergen",
-    "published_at": "2026-11-27T18:45:00+00:00",
-    "published_raw": "Fri, 27 Nov 2026 13:45:00 EST",
-    "summary": "Abdallah Candies is voluntarily recalling a specific lot of Chocolate Fudge due to undeclared Walnut allergen. People who have an allergy or severe sensitivity to walnuts run the risk of serious or life-threatening allergic reaction if they consume this product.",
+    "title": "Space Exploration Holdings, LLC Application for Launch and Operating Authority for the SpaceX Orbital Data Center System",
+    "url": "https://www.fcc.gov/edoc/427564",
+    "native_id": "427564",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "Space Exploration Holdings, LLC Application for Launch and Operating Authority for the SpaceX Orbital Data Center System",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — Food Safety Recalls",
+      "issuer": "Federal Communications Commission — Orders",
       "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
+      "family": "telecom_rules_and_licences"
     },
-    "primary_source_id": "us-fda-2cdcdcca63",
-    "n": 13017,
-    "first_seen": "2026-11-28T08:55:55.608112+00:00",
-    "last_seen": "2026-11-28T08:55:55.608112+00:00",
+    "primary_source_id": "us-fcc-eeb7d739be",
+    "n": 13026,
+    "first_seen": "2026-11-28T20:58:59.525875+00:00",
+    "last_seen": "2026-11-28T20:58:59.525875+00:00",
     "source_ids": [
-      "us-fda-2cdcdcca63"
+      "us-fcc-eeb7d739be"
     ]
   },
   {
-    "title": "Boris Vujčić: Interview with Kurier",
-    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-    "native_id": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-    "published_at": "2026-11-28T08:00:00+00:00",
-    "published_raw": "Sat, 28 Nov 2026 09:00:00 +0100",
-    "summary": "",
+    "title": "Commission prepares for temporary flexibility for plug-in hybrid electric vehicles",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2604",
+    "native_id": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2604",
+    "published_at": "2026-11-27T23:00:00+00:00",
+    "published_raw": "Fri, 27 Nov 2026 23:00:00 GMT",
+    "summary": "European Commission Press release Brussels, 28 Nov 2026 Today, the European Commission is consulting the Technical Committee on Motor Vehicles (TCMV), composed of representatives of the Member States, on amendments to the type-approval rules (Euro 6 and Euro 7) to postpone until 1 January 2030 the foreseen update of the ‘Utility Factors' for certain plug-in hybrid electric vehicles (PHEVs) to the levels that were applicable in 2025.",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "European Central Bank",
+      "issuer": "European Commission press and decisions",
       "jurisdiction": "EU",
-      "family": "monetary_operations"
+      "family": "executive_and_regulatory"
     },
-    "primary_source_id": "eu-ecb-991c113079",
-    "n": 13018,
-    "first_seen": "2026-11-28T08:55:55.608112+00:00",
-    "last_seen": "2026-11-28T08:55:55.608112+00:00",
+    "primary_source_id": "eu-commission-07d4f58ccf",
+    "n": 13027,
+    "first_seen": "2026-11-28T20:58:59.525875+00:00",
+    "last_seen": "2026-11-28T20:58:59.525875+00:00",
     "source_ids": [
-      "eu-ecb-991c113079"
-    ]
-  },
-  {
-    "title": "Upcoming speaking engagements for December 2026 and January 2027 - Reserve Bank of New Zealand",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSnRBWFJkQ1QyV1RVWDV2MHNNX05hNWd2ektFdWR1cXp3Mm5NM1QtNE1JdklMejZGVkt0X0xaM2h4b1Z2bzY0ZGtHcGM1SXhtS3dSdE1LTHVBOXA3dEMzWEJUQnRpalFRM1NZSDF1UFg3T184Y0tfSXU1SDYyYUFGbVVpcU5NS0lDTmdnNHBzR1o5TGFOSXU3V3Y0UmQ4aXhESDdqaWJ2eEpmMGtRV1VFZFBPN1VGQnM",
-    "native_id": "CBMitwFBVV95cUxPSnRBWFJkQ1QyV1RVWDV2MHNNX05hNWd2ektFdWR1cXp3Mm5NM1QtNE1JdklMejZGVkt0X0xaM2h4b1Z2bzY0ZGtHcGM1SXhtS3dSdE1LTHVBOXA3dEMzWEJUQnRpalFRM1NZSDF1UFg3T184Y0tfSXU1SDYyYUFGbVVpcU5NS0lDTmdnNHBzR1o5TGFOSXU3V3Y0UmQ4aXhESDdqaWJ2eEpmMGtRV1VFZFBPN1VGQnM",
-    "published_at": "2026-11-26T04:13:21+00:00",
-    "published_raw": "Thu, 26 Nov 2026 04:13:21 GMT",
-    "summary": "Upcoming speaking engagements for December 2026 and January 2027 Reserve Bank of New Zealand",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of New Zealand (official-site news mirror)",
-      "jurisdiction": "NZ",
-      "family": "monetary_operations"
-    },
-    "primary_source_id": "nz-rbnz-gnews",
-    "n": 13019,
-    "first_seen": "2026-11-28T08:55:55.608112+00:00",
-    "last_seen": "2026-11-28T08:55:55.608112+00:00",
-    "source_ids": [
-      "nz-rbnz-gnews"
+      "eu-commission-07d4f58ccf"
     ]
   }
 ]

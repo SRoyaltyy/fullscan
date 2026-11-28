@@ -35,20 +35,21 @@
     "ES": 1
   },
   "uk_status": {
-    "closed": 602,
+    "closed": 603,
     "live": 355,
     "exempt": 302,
-    "joining": 13,
+    "joining": 12,
     "transitioning": 1
   },
   "candidate_channels": 365,
-  "enabled_channels": 115,
+  "enabled_channels": 119,
   "channel_statuses": {
-    "ok": 288,
-    "valid_empty": 10,
-    "invalid_feed_or_network_error": 48,
-    "blocked": 16,
-    "selector_empty": 3
+    "ok": 302,
+    "valid_empty": 11,
+    "invalid_feed_or_network_error": 43,
+    "blocked": 5,
+    "selector_empty": 3,
+    "fetch_failed": 1
   },
   "directory_gaps": [
     {
@@ -71,5 +72,5 @@
     "us_states": 59,
     "curated_channel_owner": 123
   },
-  "excluded_reference_channels": 192
+  "excluded_reference_channels": 198
 }

@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "title": "Morgan County Industries, Inc., Licensee of Stations WRLV-FM, WLKS-FM, WCBJ(FM), and WMOR-FM",
+    "url": "https://www.fcc.gov/edoc/427528",
+    "native_id": "427528",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "The Media Bureau and the Office of Managing Director require Morgan County Industries, Inc., to pay delinquent regulatory fees or show cause why payment should be waived or deferred.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Orders",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-eeb7d739be",
+    "n": 13025,
+    "first_seen": "2026-11-28T20:58:59.525875+00:00",
+    "last_seen": "2026-11-28T20:58:59.525875+00:00",
+    "source_ids": [
+      "us-fcc-eeb7d739be"
+    ]
+  },
+  {
+    "title": "Space Exploration Holdings, LLC Application for Launch and Operating Authority for the SpaceX Orbital Data Center System",
+    "url": "https://www.fcc.gov/edoc/427564",
+    "native_id": "427564",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "Space Exploration Holdings, LLC Application for Launch and Operating Authority for the SpaceX Orbital Data Center System",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Orders",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-eeb7d739be",
+    "n": 13026,
+    "first_seen": "2026-11-28T20:58:59.525875+00:00",
+    "last_seen": "2026-11-28T20:58:59.525875+00:00",
+    "source_ids": [
+      "us-fcc-eeb7d739be"
+    ]
+  }
+]
