@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "generated_at": "2026-11-29T08:50:00.884449+00:00",
+ "generated_at": "2026-11-29T21:19:41.809111+00:00",
  "catalog": {
   "generated_at": "2026-11-28T20:56:46.102906+00:00",
   "channels": 365,
@@ -34,115 +34,24 @@
   }
  },
  "collect": {
-  "generated_at": "2026-11-29T08:49:38.587707+00:00",
+  "generated_at": "2026-11-29T21:19:21.040482+00:00",
   "enabled_sources": 119,
-  "sources_ok": 105,
-  "sources_failed": 14,
+  "sources_ok": 118,
+  "sources_failed": 1,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 1416,
-   "old": 1013,
-   "future": 0,
-   "undated": 181,
-   "new": 0,
-   "duplicates": 403
+   "observed": 1592,
+   "old": 1099,
+   "future": 8,
+   "undated": 271,
+   "new": 9,
+   "duplicates": 476
   },
-  "current_dated_documents": 262
+  "current_dated_documents": 233
  },
  "failures": [
   {
-   "source_id": "us-ftc-58b0383166",
-   "status": "blocked",
-   "http_status": 403,
-   "warnings": [],
-   "exception": ""
-  },
-  {
-   "source_id": "us-ftc-ebb4359fb7",
-   "status": "blocked",
-   "http_status": 403,
-   "warnings": [],
-   "exception": ""
-  },
-  {
-   "source_id": "us-ftc-62f72b4a5d",
-   "status": "blocked",
-   "http_status": 403,
-   "warnings": [],
-   "exception": ""
-  },
-  {
-   "source_id": "us-ftc-df73e297e1",
-   "status": "blocked",
-   "http_status": 403,
-   "warnings": [],
-   "exception": ""
-  },
-  {
-   "source_id": "us-ftc-69601f2e49",
-   "status": "blocked",
-   "http_status": 403,
-   "warnings": [],
-   "exception": ""
-  },
-  {
-   "source_id": "us-ftc-0bebed9338",
-   "status": "blocked",
-   "http_status": 403,
-   "warnings": [],
-   "exception": ""
-  },
-  {
    "source_id": "us-fsis-2f49ece915",
-   "status": "blocked",
-   "http_status": 403,
-   "warnings": [],
-   "exception": ""
-  },
-  {
-   "source_id": "us-hhs-6f995a5754",
-   "status": "blocked",
-   "http_status": 403,
-   "warnings": [],
-   "exception": ""
-  },
-  {
-   "source_id": "us-osha-d8e445af0b",
-   "status": "blocked",
-   "http_status": 403,
-   "warnings": [],
-   "exception": ""
-  },
-  {
-   "source_id": "us-osha-21c4745f76",
-   "status": "blocked",
-   "http_status": 403,
-   "warnings": [],
-   "exception": ""
-  },
-  {
-   "source_id": "us-dot-6464bc66ac",
-   "status": "blocked",
-   "http_status": 403,
-   "warnings": [],
-   "exception": ""
-  },
-  {
-   "source_id": "in-rbi-cc71120b98",
-   "status": "fetch_failed",
-   "http_status": 418,
-   "warnings": [],
-   "exception": ""
-  },
-  {
-   "source_id": "in-rbi-738b09bded",
-   "status": "fetch_failed",
-   "http_status": 418,
-   "warnings": [],
-   "exception": ""
-  },
-  {
-   "source_id": "jp-meti-index",
    "status": "blocked",
    "http_status": 403,
    "warnings": [],
@@ -510,7 +419,7 @@
    "checked_at": "2026-11-28T20:56:46.102906+00:00",
    "parsed": {
     "today": 0,
-    "window": 12,
+    "window": 7,
     "by_class": {},
     "items": [
      {
@@ -571,51 +480,6 @@
       "title": "Company Names Tribunal decision: Zurich Capital First Ltd",
       "url": "https://www.gov.uk/government/publications/company-names-tribunal-decision-zurich-capital-first-ltd",
       "published_at": "2026-11-27T07:04:43+00:00",
-      "document_type": "decision",
-      "stage": "decision_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "CAC Outcome: RMT & Hitachi Rail Limited",
-      "url": "https://www.gov.uk/government/publications/cac-outcome-rmt-hitachi-rail-limited",
-      "published_at": "2026-11-26T16:26:51+00:00",
-      "document_type": "decision",
-      "stage": "decision_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "CAC Outcome: GMB & Bertschi UK Limited",
-      "url": "https://www.gov.uk/government/publications/cac-outcome-gmb-bertschi-uk-limited",
-      "published_at": "2026-11-26T16:08:03+00:00",
-      "document_type": "decision",
-      "stage": "decision_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Redacted decision in the case of William Dunlop",
-      "url": "https://www.gov.uk/government/publications/redacted-decision-in-the-case-of-william-dunlop",
-      "published_at": "2026-11-26T12:04:47+00:00",
-      "document_type": "decision",
-      "stage": "decision_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Teacher misconduct panel outcome: Mr Scott Towers",
-      "url": "https://www.gov.uk/government/publications/teacher-misconduct-panel-outcome-mr-scott-towers",
-      "published_at": "2026-11-26T11:15:20+00:00",
-      "document_type": "decision",
-      "stage": "decision_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Pipeline Screening Directions – 2026",
-      "url": "https://www.gov.uk/government/publications/pipeline-screening-directions-2026",
-      "published_at": "2026-11-26T10:38:32+00:00",
       "document_type": "decision",
       "stage": "decision_published",
       "new": false,
@@ -688,22 +552,13 @@
    "checked_at": "2026-11-28T20:56:46.102906+00:00",
    "parsed": {
     "today": 0,
-    "window": 8,
+    "window": 4,
     "by_class": {},
     "items": [
      {
       "title": "Consultation on Market Authorisation of One Traditional Food",
       "url": "https://www.gov.uk/government/consultations/consultation-on-market-authorisation-of-one-traditional-food",
       "published_at": "2026-11-27T09:30:02+00:00",
-      "document_type": "consultation_outcome",
-      "stage": "consultation_response_published",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "Legal framework for using facial recognition in law enforcement",
-      "url": "https://www.gov.uk/government/consultations/legal-framework-for-using-facial-recognition-in-law-enforcement",
-      "published_at": "2026-11-26T16:42:15+00:00",
       "document_type": "consultation_outcome",
       "stage": "consultation_response_published",
       "new": false,
@@ -735,33 +590,6 @@
       "stage": "consultation_response_published",
       "new": false,
       "cls": "routine"
-     },
-     {
-      "title": "Transfer Pricing: International Controlled Transactions Schedule",
-      "url": "https://www.gov.uk/government/consultations/transfer-pricing-international-controlled-transactions-schedule",
-      "published_at": "2026-11-26T16:32:39+00:00",
-      "document_type": "consultation_outcome",
-      "stage": "consultation_response_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "ORR: modifying non-GBR licences in the context of rail reform",
-      "url": "https://www.gov.uk/government/consultations/orr-modifying-non-gbr-licences-in-the-context-of-rail-reform",
-      "published_at": "2026-11-26T15:59:48+00:00",
-      "document_type": "consultation_outcome",
-      "stage": "consultation_response_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Future regulatory regime for benchmarks and benchmark administrators",
-      "url": "https://www.gov.uk/government/consultations/future-regulatory-regime-for-benchmarks-and-benchmark-administrators",
-      "published_at": "2026-11-26T11:00:00+00:00",
-      "document_type": "consultation_outcome",
-      "stage": "consultation_response_published",
-      "new": false,
-      "cls": "routine"
      }
     ]
    }
@@ -785,19 +613,9 @@
    "checked_at": "2026-11-28T20:56:46.102906+00:00",
    "parsed": {
     "today": 0,
-    "window": 1,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "‘Cutting Costs’ (European Partnership) Bill: Frequently Asked Questions",
-      "url": "https://www.gov.uk/government/news/cutting-costs-european-partnership-bill-frequently-asked-questions",
-      "published_at": "2026-11-26T15:26:09+00:00",
-      "document_type": "government_response",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -819,19 +637,9 @@
    "checked_at": "2026-11-28T20:56:46.102906+00:00",
    "parsed": {
     "today": 0,
-    "window": 1,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "MHRA Safety Roundup: November 2026",
-      "url": "https://www.gov.uk/drug-device-alerts/mhra-safety-roundup-november-2026",
-      "published_at": "2026-11-26T13:59:39+00:00",
-      "document_type": "medical_safety_alert",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -876,7 +684,7 @@
    "checked_at": "2026-11-28T20:56:46.102906+00:00",
    "parsed": {
     "today": 0,
-    "window": 12,
+    "window": 11,
     "by_class": {},
     "items": [
      {
@@ -901,15 +709,6 @@
       "title": "Product Recall: Hobbycraft Create & Celebrate Warm White LED Curtain Lights (2611-0148)",
       "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-hobbycraft-create-and-celebrate-warm-white-led-curtain-lights-2611-0148",
       "published_at": "2026-11-27T10:36:57+00:00",
-      "document_type": "product_safety_alert_report_recall",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "Product Recall: Blue Starfish Shaped Baby Sleeping Bag sold via Joom (2610-0186)",
-      "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-blue-starfish-shaped-baby-sleeping-bag-sold-via-joom-2610-0186",
-      "published_at": "2026-11-26T13:24:21+00:00",
       "document_type": "product_safety_alert_report_recall",
       "stage": "requires_semantic_review",
       "new": false,
@@ -1721,9 +1520,91 @@
    "checked_at": "2026-11-28T20:56:46.102906+00:00",
    "parsed": {
     "today": 0,
-    "window": 0,
+    "window": 9,
     "by_class": {},
-    "items": []
+    "items": [
+     {
+      "title": "U.S. Attorney Toepfer Announces $3.7M in Grants to Hire 24 Law Enforcement Officers and Deputies in Northern Ohio",
+      "url": "https://www.justice.gov/usao-ndoh/pr/us-attorney-toepfer-announces-37m-grants-hire-24-law-enforcement-officers-and-deputies",
+      "published_at": "2026-11-27T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Department of Justice Announces Nearly $150 Million to Hire Over 1,000 Law Enforcement Officers and Deputies",
+      "url": "https://www.justice.gov/usao-sdga/pr/department-justice-announces-nearly-150-million-hire-over-1000-law-enforcement",
+      "published_at": "2026-11-27T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "U.S. Attorney for the District of Kansas announces contribution to Protecting Americans from Fraud in Largest-Ever Crackdown on Scammers",
+      "url": "https://www.justice.gov/usao-ks/pr/us-attorney-district-kansas-announces-contribution-protecting-americans-fraud-largest",
+      "published_at": "2026-11-27T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Department Of Justice Announces Nearly $150 Million To Hire Over 1,000 Law Enforcement Officers and Deputies",
+      "url": "https://www.justice.gov/usao-edtn/pr/department-justice-announces-nearly-150-million-hire-over-1000-law-enforcement",
+      "published_at": "2026-11-27T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Biloxi Man Convicted of Tax Evasion",
+      "url": "https://www.justice.gov/usao-sdms/pr/biloxi-man-convicted-tax-evasion",
+      "published_at": "2026-11-27T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Two Augusta area men have been arraigned for identity theft, possessing stolen mail, and firearms-related charges",
+      "url": "https://www.justice.gov/usao-sdga/pr/two-augusta-area-men-have-been-arraigned-identity-theft-possessing-stolen-mail-and",
+      "published_at": "2026-11-27T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "docket"
+     },
+     {
+      "title": "Florida Man Charged with Kidnapping Louisiana Minor to Engage in Illegal Sexual Activity",
+      "url": "https://www.justice.gov/usao-wdla/pr/florida-man-charged-kidnapping-louisiana-minor-engage-illegal-sexual-activity-0",
+      "published_at": "2026-11-27T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "docket"
+     },
+     {
+      "title": "Knox County Man Sentenced To More Than 12 Years For Distribution Of Child Pornography",
+      "url": "https://www.justice.gov/usao-edtn/pr/knox-county-man-sentenced-more-12-years-distribution-child-pornography",
+      "published_at": "2026-11-27T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "docket"
+     },
+     {
+      "title": "Roane County Man Sentenced To 10 Years For Sex Trafficking Of A Child",
+      "url": "https://www.justice.gov/usao-edtn/pr/roane-county-man-sentenced-10-years-sex-trafficking-child",
+      "published_at": "2026-11-27T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "docket"
+     }
+    ]
    }
   },
   {
@@ -5750,7 +5631,7 @@
    "checked_at": "2026-11-28T20:56:46.102906+00:00",
    "parsed": {
     "today": 0,
-    "window": 9,
+    "window": 5,
     "by_class": {},
     "items": [
      {
@@ -5797,42 +5678,6 @@
       "stage": "requires_semantic_review",
       "new": false,
       "cls": "routine"
-     },
-     {
-      "title": "Speech by Commissioner Marta Kos at the Albanian National Council for European Integration",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2602",
-      "published_at": "2026-11-26T14:26:12+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Daily News 26/ 11/ 2026",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2595",
-      "published_at": "2026-11-26T10:51:28+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Temu commits to complying with EU consumer protection rules following action by national authorities",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2594",
-      "published_at": "2026-11-26T10:30:49+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Speech by Commissioner Hoekstra in the European Parliament's Plenary debate on the Outcome of the Antalya UN climate summit (COP 31)",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2593",
-      "published_at": "2026-11-26T10:23:20+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
      }
     ]
    }
@@ -5857,7 +5702,7 @@
    "checked_at": "2026-11-28T20:56:46.102906+00:00",
    "parsed": {
     "today": 0,
-    "window": 8,
+    "window": 7,
     "by_class": {},
     "items": [
      {
@@ -5915,15 +5760,6 @@
       "cls": "routine"
      },
      {
-      "title": "Statement of the Euro Summit, 26 November 2026",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/26/statement-of-the-euro-summit-26-november-2026/",
-      "published_at": "2026-11-26T16:05:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
       "title": "Weekly schedule of President António Costa",
       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/weekly-schedule-of-president-antonio-costa/",
       "published_at": "2026-11-27T15:00:00+00:00",
@@ -5955,37 +5791,9 @@
    "checked_at": "2026-11-28T20:56:46.102906+00:00",
    "parsed": {
     "today": 0,
-    "window": 3,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "174/2026 : 26 November 2026 - Solemn undertaking ceremony at the Court of Justice of the European Union",
-      "url": "https://curia.europa.eu/site/jcms/p1_1000089777",
-      "published_at": "2026-11-26T10:53:32+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "173/2026 : 26 November 2026 - Opinions of the Advocate General at the Court Laila Medina in Cases",
-      "url": "https://curia.europa.eu/site/jcms/p1_1000089716",
-      "published_at": "2026-11-26T09:01:28+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "172/2026 : 26 November 2026 - Judgment of the Court of Justice in Joined Cases",
-      "url": "https://curia.europa.eu/site/jcms/p1_1000089709",
-      "published_at": "2026-11-26T08:51:10+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -6536,7 +6344,7 @@
    "checked_at": "2026-11-28T20:56:46.102906+00:00",
    "parsed": {
     "today": 0,
-    "window": 4,
+    "window": 3,
     "by_class": {},
     "items": [
      {
@@ -6561,15 +6369,6 @@
       "title": "ECB Consumer Expectations Survey results – October 2026",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
       "published_at": "2026-11-27T09:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Meeting of 28-29 October 2026",
-      "url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
-      "published_at": "2026-11-26T12:30:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -6650,37 +6449,9 @@
    "checked_at": "2026-11-28T20:56:46.102906+00:00",
    "parsed": {
     "today": 0,
-    "window": 3,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "Meeting of 28-29 October 2026",
-      "url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
-      "published_at": "2026-11-26T12:30:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Climate change indicators: November 2026",
-      "url": "https://www.ecb.europa.eu//press/stats/cci/html/ecb.cci261126~bd9267f05a.en.html",
-      "published_at": "2026-11-26T09:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Monetary developments in the euro area: October 2026",
-      "url": "https://www.ecb.europa.eu//press/stats/md/html/ecb.md2610~4bad1d63b5.en.html",
-      "published_at": "2026-11-26T09:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -7862,37 +7633,9 @@
    "checked_at": "2026-11-28T20:56:46.102906+00:00",
    "parsed": {
     "today": 0,
-    "window": 3,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "Payments systems Memorandum of Understanding",
-      "url": "https://www.bankofengland.co.uk/news/2024/march/payment-systems-memorandum-of-understanding",
-      "published_at": "2026-11-26T15:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Statistical Notice 2026/09 - Update to the classification of accounts guide",
-      "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09",
-      "published_at": "2026-11-26T12:33:57+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Financial Policy Committee Record – November 2026",
-      "url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-      "published_at": "2026-11-26T10:30:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -8144,19 +7887,9 @@
    "checked_at": "2026-11-28T20:56:46.102906+00:00",
    "parsed": {
     "today": 0,
-    "window": 1,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "Bank of Canada announces 2026-27 scholarship recipients",
-      "url": "https://www.bankofcanada.ca/2026/11/bank-of-canada-announces-2026-27-scholarship-recipients/",
-      "published_at": "2026-11-26T10:00:15+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -8179,19 +7912,9 @@
    "checked_at": "2026-11-28T20:56:46.102906+00:00",
    "parsed": {
     "today": 0,
-    "window": 1,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "Bank of Canada announces 2026-27 scholarship recipients",
-      "url": "https://www.bankofcanada.ca/2026/11/bank-of-canada-announces-2026-27-scholarship-recipients/",
-      "published_at": "2026-11-26T10:00:15+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -8752,19 +8475,9 @@
    "checked_at": "2026-11-28T20:56:46.102906+00:00",
    "parsed": {
     "today": 0,
-    "window": 1,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "How monetary policy affects Canada’s housing market",
-      "url": "https://www.bankofcanada.ca/2026/11/sparks-at-bank-article-2026-26/",
-      "published_at": "2026-11-26T10:30:11+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -9457,7 +9170,7 @@
    "checked_at": "2026-11-28T20:56:46.102906+00:00",
    "parsed": {
     "today": 0,
-    "window": 19,
+    "window": 11,
     "by_class": {},
     "items": [
      {
@@ -9558,78 +9271,6 @@
       "stage": "requires_semantic_review",
       "new": false,
       "cls": "watch"
-     },
-     {
-      "title": "RBI to conduct 3-day Variable Rate Repo (VRR) auction under LAF on November 27, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64051",
-      "published_at": "2026-11-26T19:25:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Reserve Money and Money Supply for the fortnight ended on November 15, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64050",
-      "published_at": "2026-11-26T18:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Result: First Conversion/Switch Auction of State Government Securities",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64049",
-      "published_at": "2026-11-26T16:25:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Underwriting Auction for sale of Government Securities for ₹33,000 crore on November 27, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64048",
-      "published_at": "2026-11-26T12:15:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Result of the Second Overnight Variable Rate Repo (VRR) auction held on November 26, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64047",
-      "published_at": "2026-11-26T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "RBI to conduct Second Overnight Variable Rate Repo (VRR) auction under LAF on November 26, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64046",
-      "published_at": "2026-11-26T10:35:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on November 26, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64045",
-      "published_at": "2026-11-26T10:25:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Money Market Operations as on November 25, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64044",
-      "published_at": "2026-11-26T09:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
      }
     ]
    }
@@ -9654,27 +9295,9 @@
    "checked_at": "2026-11-28T20:56:46.102906+00:00",
    "parsed": {
     "today": 0,
-    "window": 12,
+    "window": 10,
     "by_class": {},
     "items": [
-     {
-      "title": "Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1267/ 1989 ISIL (Da'esh) & Al-Qaida Sanctions List: Amendment of 01 Entry",
-      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13758&Mode=0",
-      "published_at": "2026-11-26T11:15:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1267/ 1989 ISIL (Da'esh) & Al-Qaida Sanctions List: Amendment of 81 entries",
-      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13757&Mode=0",
-      "published_at": "2026-11-26T11:10:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
      {
       "title": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026",
       "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13763&Mode=0",
@@ -10810,10 +10433,88 @@
   "items": []
  },
  "new_today": {
-  "count": 0,
-  "by_source": {},
-  "by_class": {},
-  "headlines": []
+  "count": 9,
+  "by_source": {
+   "us-doj-b3d27e1dc3": 9
+  },
+  "by_class": {
+   "high": 5,
+   "docket": 4
+  },
+  "headlines": [
+   {
+    "title": "Biloxi Man Convicted of Tax Evasion",
+    "url": "https://www.justice.gov/usao-sdms/pr/biloxi-man-convicted-tax-evasion",
+    "published_at": "2026-11-27T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "high"
+   },
+   {
+    "title": "Department Of Justice Announces Nearly $150 Million To Hire Over 1,000 Law Enforcement Officers and Deputies",
+    "url": "https://www.justice.gov/usao-edtn/pr/department-justice-announces-nearly-150-million-hire-over-1000-law-enforcement",
+    "published_at": "2026-11-27T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "high"
+   },
+   {
+    "title": "U.S. Attorney for the District of Kansas announces contribution to Protecting Americans from Fraud in Largest-Ever Crackdown on Scammers",
+    "url": "https://www.justice.gov/usao-ks/pr/us-attorney-district-kansas-announces-contribution-protecting-americans-fraud-largest",
+    "published_at": "2026-11-27T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "high"
+   },
+   {
+    "title": "Department of Justice Announces Nearly $150 Million to Hire Over 1,000 Law Enforcement Officers and Deputies",
+    "url": "https://www.justice.gov/usao-sdga/pr/department-justice-announces-nearly-150-million-hire-over-1000-law-enforcement",
+    "published_at": "2026-11-27T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "high"
+   },
+   {
+    "title": "U.S. Attorney Toepfer Announces $3.7M in Grants to Hire 24 Law Enforcement Officers and Deputies in Northern Ohio",
+    "url": "https://www.justice.gov/usao-ndoh/pr/us-attorney-toepfer-announces-37m-grants-hire-24-law-enforcement-officers-and-deputies",
+    "published_at": "2026-11-27T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "high"
+   },
+   {
+    "title": "Roane County Man Sentenced To 10 Years For Sex Trafficking Of A Child",
+    "url": "https://www.justice.gov/usao-edtn/pr/roane-county-man-sentenced-10-years-sex-trafficking-child",
+    "published_at": "2026-11-27T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "docket"
+   },
+   {
+    "title": "Knox County Man Sentenced To More Than 12 Years For Distribution Of Child Pornography",
+    "url": "https://www.justice.gov/usao-edtn/pr/knox-county-man-sentenced-more-12-years-distribution-child-pornography",
+    "published_at": "2026-11-27T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "docket"
+   },
+   {
+    "title": "Florida Man Charged with Kidnapping Louisiana Minor to Engage in Illegal Sexual Activity",
+    "url": "https://www.justice.gov/usao-wdla/pr/florida-man-charged-kidnapping-louisiana-minor-engage-illegal-sexual-activity-0",
+    "published_at": "2026-11-27T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "docket"
+   },
+   {
+    "title": "Two Augusta area men have been arraigned for identity theft, possessing stolen mail, and firearms-related charges",
+    "url": "https://www.justice.gov/usao-sdga/pr/two-augusta-area-men-have-been-arraigned-identity-theft-possessing-stolen-mail-and",
+    "published_at": "2026-11-27T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "docket"
+   }
+  ]
  },
  "href": {
   "pages": "https://sroyaltyy.github.io/fullscan/dashboard/source-board/",

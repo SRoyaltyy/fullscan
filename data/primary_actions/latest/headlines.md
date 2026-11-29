@@ -1,7 +1,7 @@
 # Primary-origin action documents
 
-Updated 2026-11-29T08:49:38.587707+00:00. 262 dated documents in the configured 3-day window; 0 newly retained; 403 repeat observations.
-Source health: 105/119 checked successfully. Collection uses zero LLM calls.
+Updated 2026-11-29T21:19:21.040482+00:00. 233 dated documents in the configured 3-day window; 9 newly retained; 476 repeat observations.
+Source health: 118/119 checked successfully. Collection uses zero LLM calls.
 
 Document stage comes from publisher metadata. Proposed rules, bills and announcements are not automatically labelled enacted policy or concrete public actions.
 
@@ -11,10 +11,6 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [Assurance of sustainability reporting](https://www.gov.uk/government/consultations/assurance-of-sustainability-reporting) — Department for Business and Trade; 2026-11-27T09:37:57+00:00
 - [Consultation on Market Authorisation of One Traditional Food](https://www.gov.uk/government/consultations/consultation-on-market-authorisation-of-one-traditional-food) — Food Standards Agency; 2026-11-27T09:30:02+00:00
 - [Proposed Merchant Shipping (Safety of Navigation) Regulations 2027](https://www.gov.uk/government/consultations/proposed-merchant-shipping-safety-of-navigation-regulations-2027) — Maritime and Coastguard Agency; 2026-11-27T09:27:14+00:00
-- [Legal framework for using facial recognition in law enforcement](https://www.gov.uk/government/consultations/legal-framework-for-using-facial-recognition-in-law-enforcement) — Home Office; 2026-11-26T16:42:15+00:00
-- [Transfer Pricing: International Controlled Transactions Schedule](https://www.gov.uk/government/consultations/transfer-pricing-international-controlled-transactions-schedule) — HM Revenue & Customs; 2026-11-26T16:32:39+00:00
-- [ORR: modifying non-GBR licences in the context of rail reform](https://www.gov.uk/government/consultations/orr-modifying-non-gbr-licences-in-the-context-of-rail-reform) — Office of Rail and Road; 2026-11-26T15:59:48+00:00
-- [Future regulatory regime for benchmarks and benchmark administrators](https://www.gov.uk/government/consultations/future-regulatory-regime-for-benchmarks-and-benchmark-administrators) — HM Treasury; 2026-11-26T11:00:00+00:00
 
 ## decision_published
 
@@ -25,11 +21,6 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [CIL Appeal 1896718 — 07 October 26 — retained-parts deduction](https://www.gov.uk/government/publications/cil-appeal-1896718-07-october-26-retained-parts-deduction) — HM Revenue & Customs; 2026-11-27T09:30:02+00:00
 - [Company Names Tribunal decision: Phoenix Management Services Ltd](https://www.gov.uk/government/publications/company-names-tribunal-decision-phoenix-management-services-ltd) — Company Names Tribunal; 2026-11-27T07:05:55+00:00
 - [Company Names Tribunal decision: Zurich Capital First Ltd](https://www.gov.uk/government/publications/company-names-tribunal-decision-zurich-capital-first-ltd) — Company Names Tribunal; 2026-11-27T07:04:43+00:00
-- [CAC Outcome: RMT & Hitachi Rail Limited](https://www.gov.uk/government/publications/cac-outcome-rmt-hitachi-rail-limited) — Central Arbitration Committee; 2026-11-26T16:26:51+00:00
-- [CAC Outcome: GMB & Bertschi UK Limited](https://www.gov.uk/government/publications/cac-outcome-gmb-bertschi-uk-limited) — Central Arbitration Committee; 2026-11-26T16:08:03+00:00
-- [Redacted decision in the case of William Dunlop](https://www.gov.uk/government/publications/redacted-decision-in-the-case-of-william-dunlop) — Parole Board; 2026-11-26T12:04:47+00:00
-- [Teacher misconduct panel outcome: Mr Scott Towers](https://www.gov.uk/government/publications/teacher-misconduct-panel-outcome-mr-scott-towers) — Teaching Regulation Agency; 2026-11-26T11:15:20+00:00
-- [Pipeline Screening Directions – 2026](https://www.gov.uk/government/publications/pipeline-screening-directions-2026) — Offshore Petroleum Regulator for Environment and Decommissioning; 2026-11-26T10:38:32+00:00
 
 ## final_rule_published
 
@@ -236,6 +227,15 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [Product Safety Report: Feytory Angle Grinder (2611-0044)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-feytory-angle-grinder-2611-0044) — Office for Product Safety and Standards; 2026-11-27T12:36:53+00:00
 - [Product Safety Report: WHSCwp Light String Garland (2611-0048)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-whscwp-light-string-garland-2611-0048) — Office for Product Safety and Standards; 2026-11-27T12:35:32+00:00
 - [Product Safety Report: Evercross Children’s Electric Motorcycle (2610-0120)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-evercross-childrens-electric-motorcycle-2610-0120) — Office for Product Safety and Standards; 2026-11-27T12:33:42+00:00
+- [Two Augusta area men have been arraigned for identity theft, possessing stolen mail, and firearms-related charges](https://www.justice.gov/usao-sdga/pr/two-augusta-area-men-have-been-arraigned-identity-theft-possessing-stolen-mail-and) — Department of Justice; 2026-11-27T12:00:00+00:00
+- [U.S. Attorney Toepfer Announces $3.7M in Grants to Hire 24 Law Enforcement Officers and Deputies in Northern Ohio](https://www.justice.gov/usao-ndoh/pr/us-attorney-toepfer-announces-37m-grants-hire-24-law-enforcement-officers-and-deputies) — Department of Justice; 2026-11-27T12:00:00+00:00
+- [Florida Man Charged with Kidnapping Louisiana Minor to Engage in Illegal Sexual Activity](https://www.justice.gov/usao-wdla/pr/florida-man-charged-kidnapping-louisiana-minor-engage-illegal-sexual-activity-0) — Department of Justice; 2026-11-27T12:00:00+00:00
+- [Knox County Man Sentenced To More Than 12 Years For Distribution Of Child Pornography](https://www.justice.gov/usao-edtn/pr/knox-county-man-sentenced-more-12-years-distribution-child-pornography) — Department of Justice; 2026-11-27T12:00:00+00:00
+- [Roane County Man Sentenced To 10 Years For Sex Trafficking Of A Child](https://www.justice.gov/usao-edtn/pr/roane-county-man-sentenced-10-years-sex-trafficking-child) — Department of Justice; 2026-11-27T12:00:00+00:00
+- [Department of Justice Announces Nearly $150 Million to Hire Over 1,000 Law Enforcement Officers and Deputies](https://www.justice.gov/usao-sdga/pr/department-justice-announces-nearly-150-million-hire-over-1000-law-enforcement) — Department of Justice; 2026-11-27T12:00:00+00:00
+- [U.S. Attorney for the District of Kansas announces contribution to Protecting Americans from Fraud in Largest-Ever Crackdown on Scammers](https://www.justice.gov/usao-ks/pr/us-attorney-district-kansas-announces-contribution-protecting-americans-fraud-largest) — Department of Justice; 2026-11-27T12:00:00+00:00
+- [Department Of Justice Announces Nearly $150 Million To Hire Over 1,000 Law Enforcement Officers and Deputies](https://www.justice.gov/usao-edtn/pr/department-justice-announces-nearly-150-million-hire-over-1000-law-enforcement) — Department of Justice; 2026-11-27T12:00:00+00:00
+- [Biloxi Man Convicted of Tax Evasion](https://www.justice.gov/usao-sdms/pr/biloxi-man-convicted-tax-evasion) — Department of Justice; 2026-11-27T12:00:00+00:00
 - [Estonia: tax treaties](https://www.gov.uk/government/publications/estonia-tax-treaties) — HM Revenue & Customs; 2026-11-27T11:51:28+00:00
 - [Product Safety Report: Cordless Chainsaw and AC/DC Adaptor (2610-0250)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-cordless-chainsaw-and-ac-slash-dc-adaptor-2610-0250) — Office for Product Safety and Standards; 2026-11-27T10:49:36+00:00
 - [Product Safety Report: Electric Pruning Shears and AC/DC Adaptor sold via Amazon (2610-0253)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-electric-pruning-shears-and-ac-slash-dc-adaptor-2610-0253) — Office for Product Safety and Standards; 2026-11-27T10:43:58+00:00
@@ -261,35 +261,6 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [Commission unconditionally approves Deutsche Börse's acquisition of Allfunds](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2592) — European Commission press and decisions; 2026-11-26T23:00:00+00:00
 - [Statement by President von der Leyen with President Costa following the Special European Council meeting of November 2026](https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2603) — European Commission press and decisions; 2026-11-26T23:00:00+00:00
 - [European Council puts forward Pablo Hernández de Cos as next President of the European Central Bank](https://www.consilium.europa.eu/en/press/press-releases/2026/11/26/european-council-puts-forward-pablo-hernandez-de-cos-as-next-president-of-the-european-central-bank/) — Council of the European Union; 2026-11-26T22:50:00+00:00
-- [RBI to conduct 3-day Variable Rate Repo (VRR) auction under LAF on November 27, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64051) — Reserve Bank of India; 2026-11-26T19:25:00+00:00
-- [Reserve Money and Money Supply for the fortnight ended on November 15, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64050) — Reserve Bank of India; 2026-11-26T18:00:00+00:00
-- [Result: First Conversion/Switch Auction of State Government Securities](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64049) — Reserve Bank of India; 2026-11-26T16:25:00+00:00
-- [Statement of the Euro Summit, 26 November 2026](https://www.consilium.europa.eu/en/press/press-releases/2026/11/26/statement-of-the-euro-summit-26-november-2026/) — Council of the European Union; 2026-11-26T16:05:00+00:00
-- [‘Cutting Costs’ (European Partnership) Bill: Frequently Asked Questions](https://www.gov.uk/government/news/cutting-costs-european-partnership-bill-frequently-asked-questions) — Cabinet Office; 2026-11-26T15:26:09+00:00
-- [Payments systems Memorandum of Understanding](https://www.bankofengland.co.uk/news/2024/march/payment-systems-memorandum-of-understanding) — Bank of England; 2026-11-26T15:00:00+00:00
-- [Speech by Commissioner Marta Kos at the Albanian National Council for European Integration](https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2602) — European Commission press and decisions; 2026-11-26T14:26:12+00:00
-- [MHRA Safety Roundup: November 2026](https://www.gov.uk/drug-device-alerts/mhra-safety-roundup-november-2026) — Medicines and Healthcare products Regulatory Agency; 2026-11-26T13:59:39+00:00
-- [Product Recall: Blue Starfish Shaped Baby Sleeping Bag sold via Joom (2610-0186)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-blue-starfish-shaped-baby-sleeping-bag-sold-via-joom-2610-0186) — Office for Product Safety and Standards; 2026-11-26T13:24:21+00:00
-- [Statistical Notice 2026/09 - Update to the classification of accounts guide](https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09) — Bank of England; 2026-11-26T12:33:57+00:00
-- [Meeting of 28-29 October 2026](https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html) — European Central Bank; 2026-11-26T12:30:00+00:00
-- [Underwriting Auction for sale of Government Securities for ₹33,000 crore on November 27, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64048) — Reserve Bank of India; 2026-11-26T12:15:00+00:00
-- [Result of the Second Overnight Variable Rate Repo (VRR) auction held on November 26, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64047) — Reserve Bank of India; 2026-11-26T12:00:00+00:00
-- [Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1267/ 1989 ISIL (Da'esh) & Al-Qaida Sanctions List: Amendment of 01 Entry](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13758&Mode=0) — Reserve Bank of India; 2026-11-26T11:15:00+00:00
-- [Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1267/ 1989 ISIL (Da'esh) & Al-Qaida Sanctions List: Amendment of 81 entries](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13757&Mode=0) — Reserve Bank of India; 2026-11-26T11:10:00+00:00
-- [174/2026 : 26 November 2026 - Solemn undertaking ceremony at the Court of Justice of the European Union](https://curia.europa.eu/site/jcms/p1_1000089777) — Court of Justice of the European Union; 2026-11-26T10:53:32+00:00
-- [Daily News 26/ 11/ 2026](https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2595) — European Commission press and decisions; 2026-11-26T10:51:28+00:00
-- [RBI to conduct Second Overnight Variable Rate Repo (VRR) auction under LAF on November 26, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64046) — Reserve Bank of India; 2026-11-26T10:35:00+00:00
-- [Temu commits to complying with EU consumer protection rules following action by national authorities](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2594) — European Commission press and decisions; 2026-11-26T10:30:49+00:00
-- [How monetary policy affects Canada’s housing market](https://www.bankofcanada.ca/2026/11/sparks-at-bank-article-2026-26/) — Bank of Canada — Research; 2026-11-26T10:30:11+00:00
-- [Financial Policy Committee Record – November 2026](https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026) — Bank of England; 2026-11-26T10:30:00+00:00
-- [Result of the Overnight Variable Rate Repo (VRR) auction held on November 26, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64045) — Reserve Bank of India; 2026-11-26T10:25:00+00:00
-- [Speech by Commissioner Hoekstra in the European Parliament's Plenary debate on the Outcome of the Antalya UN climate summit (COP 31)](https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2593) — European Commission press and decisions; 2026-11-26T10:23:20+00:00
-- [Bank of Canada announces 2026-27 scholarship recipients](https://www.bankofcanada.ca/2026/11/bank-of-canada-announces-2026-27-scholarship-recipients/) — Bank of Canada — Press; 2026-11-26T10:00:15+00:00
-- [173/2026 : 26 November 2026 - Opinions of the Advocate General at the Court Laila Medina in Cases](https://curia.europa.eu/site/jcms/p1_1000089716) — Court of Justice of the European Union; 2026-11-26T09:01:28+00:00
-- [Money Market Operations as on November 25, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64044) — Reserve Bank of India; 2026-11-26T09:00:00+00:00
-- [Climate change indicators: November 2026](https://www.ecb.europa.eu//press/stats/cci/html/ecb.cci261126~bd9267f05a.en.html) — European Central Bank — Statistical press releases; 2026-11-26T09:00:00+00:00
-- [Monetary developments in the euro area: October 2026](https://www.ecb.europa.eu//press/stats/md/html/ecb.md2610~4bad1d63b5.en.html) — European Central Bank — Statistical press releases; 2026-11-26T09:00:00+00:00
-- [172/2026 : 26 November 2026 - Judgment of the Court of Justice in Joined Cases](https://curia.europa.eu/site/jcms/p1_1000089709) — Court of Justice of the European Union; 2026-11-26T08:51:10+00:00
 
 ## Source failures and coverage warnings
 
@@ -297,12 +268,11 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - us-supreme-court-index: unchanged; stale_feed_outside_requested_window
 - us-sec-8940dd7737: ok; stale_feed_outside_requested_window
 - us-sec-2476f14c28: ok; stale_feed_outside_requested_window
-- us-ftc-58b0383166: blocked; 
-- us-ftc-ebb4359fb7: blocked; 
-- us-ftc-62f72b4a5d: blocked; 
-- us-ftc-df73e297e1: blocked; 
-- us-ftc-69601f2e49: blocked; 
-- us-ftc-0bebed9338: blocked; 
+- us-ftc-58b0383166: ok; stale_feed_outside_requested_window
+- us-ftc-ebb4359fb7: ok; stale_feed_outside_requested_window
+- us-ftc-62f72b4a5d: ok; stale_feed_outside_requested_window
+- us-ftc-df73e297e1: ok; stale_feed_outside_requested_window
+- us-ftc-69601f2e49: ok; stale_feed_outside_requested_window
 - us-doj-e05071794d: unchanged; stale_feed_outside_requested_window
 - us-ofac-index: ok; stale_feed_outside_requested_window
 - us-treasury-a69e5b5ef0: ok; stale_feed_outside_requested_window
@@ -321,32 +291,35 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - us-fda-1a1096082f: ok; stale_feed_outside_requested_window
 - us-fda-2d9c4fc2f9: ok; stale_feed_outside_requested_window
 - us-fda-3eaddf14de: ok; stale_feed_outside_requested_window
-- us-fda-00e9311ef2: ok; stale_feed_outside_requested_window
+- us-fda-00e9311ef2: unchanged; stale_feed_outside_requested_window
 - us-fsis-2f49ece915: blocked; 
-- us-hhs-6f995a5754: blocked; 
+- us-hhs-6f995a5754: ok; stale_feed_outside_requested_window
 - us-fcc-1ad902e468: unchanged; stale_feed_outside_requested_window
 - us-dol-99f477805a: ok; stale_feed_outside_requested_window
-- us-osha-d8e445af0b: blocked; 
-- us-osha-21c4745f76: blocked; 
+- us-osha-d8e445af0b: ok; stale_feed_outside_requested_window
+- us-osha-21c4745f76: ok; stale_feed_outside_requested_window
 - us-nlrb-3db5e72bf9: ok; stale_feed_outside_requested_window
 - us-nlrb-7c63020d7d: ok; stale_feed_outside_requested_window
-- us-dot-6464bc66ac: blocked; 
+- us-dot-6464bc66ac: ok; stale_feed_outside_requested_window
 - us-fmc-fe8f0538ae: unchanged; stale_feed_outside_requested_window
 - us-fhfa-index: ok; stale_feed_outside_requested_window
 - us-ca-oal-c1209cfd66: unchanged; stale_feed_outside_requested_window
+- eu-court-1433471e58: ok; stale_feed_outside_requested_window
+- eu-ecb-fb5fd59aed: ok; stale_feed_outside_requested_window
 - eu-eba-60bdc59843: ok; stale_feed_outside_requested_window
+- uk-boe-4feb372611: ok; stale_feed_outside_requested_window
 - ca-boc-4aa19b2183: ok; stale_feed_outside_requested_window
 - ca-boc-1f26bb2971: ok; stale_feed_outside_requested_window
+- ca-boc-30d6d14378: ok; stale_feed_outside_requested_window
+- ca-boc-4192a605ae: ok; stale_feed_outside_requested_window
 - ca-boc-5cc0603f1f: ok; stale_feed_outside_requested_window
 - ca-boc-1c9979e6ac: ok; stale_feed_outside_requested_window
 - ca-boc-e24c58f2d0: ok; stale_feed_outside_requested_window
 - ca-boc-cffefa81f7: ok; stale_feed_outside_requested_window
 - ca-boc-49364b93d8: ok; stale_feed_outside_requested_window
+- ca-boc-a5cb9e38c1: ok; stale_feed_outside_requested_window
 - au-rba-9e35f5f8d1: unchanged; stale_feed_outside_requested_window
 - nz-rbnz-gnews: ok; stale_feed_outside_requested_window
-- in-rbi-cc71120b98: fetch_failed; 
-- in-rbi-738b09bded: fetch_failed; 
-- jp-meti-index: blocked; 
 - ch-snb-4a868c4407: ok; stale_feed_outside_requested_window
 - ch-snb-b0f42db828: ok; stale_feed_outside_requested_window
 - se-riksbank-8ea6f8481e: ok; stale_feed_outside_requested_window
