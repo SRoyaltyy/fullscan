@@ -1,7 +1,7 @@
 # Primary-origin action documents
 
-Updated 2026-11-28T20:58:59.525875+00:00. 308 dated documents in the configured 3-day window; 8 newly retained; 597 repeat observations.
-Source health: 117/119 checked successfully. Collection uses zero LLM calls.
+Updated 2026-11-29T08:49:38.587707+00:00. 262 dated documents in the configured 3-day window; 0 newly retained; 403 repeat observations.
+Source health: 105/119 checked successfully. Collection uses zero LLM calls.
 
 Document stage comes from publisher metadata. Proposed rules, bills and announcements are not automatically labelled enacted policy or concrete public actions.
 
@@ -53,27 +53,6 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [H.R. 11165 (IH) - To amend the Egg Products Inspection Act to protect the sale by small farms and use of ungraded shell eggs that are clean, sound, and clearly labeled, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-119hr11165ih) — Congressional Bills; 2026-11-28T04:15:00+00:00
 - [H.R. 11124 (IH) - Providing Relief, Opportunity, and Temporary Extensions for Countries in Turmoil Act](https://www.govinfo.gov/app/details/BILLS-119hr11124ih) — Congressional Bills; 2026-11-28T04:15:00+00:00
 - [H.R. 11126 (IH) - Families Fly Together Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11126ih) — Congressional Bills; 2026-11-28T04:15:00+00:00
-- [H.R. 11057 (IH) - Student Food Security Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11057ih) — Congressional Bills; 2026-11-26T04:38:00+00:00
-- [H.R. 11109 (IH) - Capturing Outcomes and Understanding Nontraditional Trajectories Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11109ih) — Congressional Bills; 2026-11-26T04:38:00+00:00
-- [H.R. 11102 (IH) - Increasing Transparency and Accountability in Federal Spending Act](https://www.govinfo.gov/app/details/BILLS-119hr11102ih) — Congressional Bills; 2026-11-26T04:38:00+00:00
-- [H.R. 11108 (IH) - Gun Theft Prevention Act](https://www.govinfo.gov/app/details/BILLS-119hr11108ih) — Congressional Bills; 2026-11-26T04:38:00+00:00
-- [H.R. 11115 (IH) - Fuel Freedom Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11115ih) — Congressional Bills; 2026-11-26T04:37:03+00:00
-- [H.R. 11085 (IH) - Eritrea Partnership for Investment, Lasting Liberty, Agriculture, and Resources Act](https://www.govinfo.gov/app/details/BILLS-119hr11085ih) — Congressional Bills; 2026-11-26T04:37:03+00:00
-- [H.R. 11084 (IH) - Ethiopia Stability, Partnership, Agriculture, Resources, and Key Investments Act](https://www.govinfo.gov/app/details/BILLS-119hr11084ih) — Congressional Bills; 2026-11-26T04:37:03+00:00
-- [H.R. 11105 (IH) - No Online Delivery Allowed for SNAP Households Act](https://www.govinfo.gov/app/details/BILLS-119hr11105ih) — Congressional Bills; 2026-11-26T04:37:03+00:00
-- [H.R. 11111 (IH) - Military Units for Separation, Transition, Employment, and Readiness Act](https://www.govinfo.gov/app/details/BILLS-119hr11111ih) — Congressional Bills; 2026-11-26T04:37:03+00:00
-- [H.R. 11107 (IH) - Investing in American Innovation Act](https://www.govinfo.gov/app/details/BILLS-119hr11107ih) — Congressional Bills; 2026-11-26T04:37:03+00:00
-- [H.R. 11104 (IH) - Prohibiting Detention of Youth Status Offenders Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11104ih) — Congressional Bills; 2026-11-26T04:37:03+00:00
-- [H.R. 11112 (IH) - Provide Rigorous Oversight To Optimize Connectivity and Offset Latency Act](https://www.govinfo.gov/app/details/BILLS-119hr11112ih) — Congressional Bills; 2026-11-26T04:37:03+00:00
-- [H.R. 11132 (IH) - Just Punishment for Murder Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11132ih) — Congressional Bills; 2026-11-26T04:37:03+00:00
-- [H.R. 11117 (IH) - Mental Health Justice Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11117ih) — Congressional Bills; 2026-11-26T04:37:03+00:00
-- [H.R. 11118 (IH) - Right-of-Way Infrastructure Development Act](https://www.govinfo.gov/app/details/BILLS-119hr11118ih) — Congressional Bills; 2026-11-26T04:37:03+00:00
-- [H.R. 11148 (IH) - Ensuring Work Opportunities in Correctional Facilities Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11148ih) — Congressional Bills; 2026-11-26T04:37:03+00:00
-- [H.R. 11110 (IH) - Servicemember Experience Recognition and Validation for Industry Credentials and Employment Act](https://www.govinfo.gov/app/details/BILLS-119hr11110ih) — Congressional Bills; 2026-11-26T04:37:03+00:00
-- [H.R. 11116 (IH) - Improving Mental Health Access from the Emergency Department Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11116ih) — Congressional Bills; 2026-11-26T04:37:02+00:00
-- [H.R. 11120 (IH) - Protect Our Neighbors Act](https://www.govinfo.gov/app/details/BILLS-119hr11120ih) — Congressional Bills; 2026-11-26T04:37:02+00:00
-- [H.R. 11147 (IH) - Combating Workplace Discrimination in Correctional Facilities Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11147ih) — Congressional Bills; 2026-11-26T04:36:00+00:00
-- [H.R. 11119 (IH) - Freight Rail Cybersecurity Enhancement Act](https://www.govinfo.gov/app/details/BILLS-119hr11119ih) — Congressional Bills; 2026-11-26T04:36:00+00:00
 
 ## notice_published
 
@@ -190,11 +169,6 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 ## presidential_document_published
 
 - [Expeditious Enforcement of Capital Sentences and the Pursuit of Justice for Victims of Heinous Crimes](https://www.federalregister.gov/documents/2026/11/27/2026-24236/expeditious-enforcement-of-capital-sentences-and-the-pursuit-of-justice-for-victims-of-heinous) — Executive Office of the President; 2026-11-27T00:00:00+00:00
-- [DCPD-202600711 - Remarks at a Rose Garden Lunch for Law Enforcement Officials](https://www.govinfo.gov/app/details/DCPD-202600711) — Compilation of Presidential Documents; 2026-11-25T22:16:03+00:00
-- [DCPD-2026NOMINATIONS - Nominations Submitted to the Senate](https://www.govinfo.gov/app/details/DCPD-2026NOMINATIONS) — Compilation of Presidential Documents; 2026-11-25T22:16:03+00:00
-- [DCPD-2026DIGEST - Digest of Other White House Announcements](https://www.govinfo.gov/app/details/DCPD-2026DIGEST) — Compilation of Presidential Documents; 2026-11-25T22:16:03+00:00
-- [DCPD-2026CHECKLIST - Checklist of White House Press Releases](https://www.govinfo.gov/app/details/DCPD-2026CHECKLIST) — Compilation of Presidential Documents; 2026-11-25T22:16:03+00:00
-- [DCPD-2026ACTSAPPROVED - Acts Approved by the President](https://www.govinfo.gov/app/details/DCPD-2026ACTSAPPROVED) — Compilation of Presidential Documents; 2026-11-25T22:16:03+00:00
 
 ## proposal_published
 
@@ -316,37 +290,20 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [Climate change indicators: November 2026](https://www.ecb.europa.eu//press/stats/cci/html/ecb.cci261126~bd9267f05a.en.html) — European Central Bank — Statistical press releases; 2026-11-26T09:00:00+00:00
 - [Monetary developments in the euro area: October 2026](https://www.ecb.europa.eu//press/stats/md/html/ecb.md2610~4bad1d63b5.en.html) — European Central Bank — Statistical press releases; 2026-11-26T09:00:00+00:00
 - [172/2026 : 26 November 2026 - Judgment of the Court of Justice in Joined Cases](https://curia.europa.eu/site/jcms/p1_1000089709) — Court of Justice of the European Union; 2026-11-26T08:51:10+00:00
-- [Remarks by President António Costa at the doorstep ahead of the Special European Council meeting of 26-27 November 2026](https://www.consilium.europa.eu/en/press/press-releases/2026/11/26/remarks-by-president-antonio-costa-at-the-doorstep-ahead-of-the-special-european-council-meeting-of-26-27-november-2026/) — Council of the European Union; 2026-11-26T08:32:00+00:00
-- [The EBA follow-up review confirms high level of supervisory convergence in applying default rules across the EU/EEA](https://www.eba.europa.eu/publications-and-media/press-releases/eba-follow-review-confirms-high-level-supervisory-convergence-applying-default-rules-across-eueea) — European Banking Authority; 2026-11-26T08:09:01+00:00
-- [Upcoming speaking engagements for December 2026 and January 2027 - Reserve Bank of New Zealand](https://news.google.com/rss/articles/CBMitwFBVV95cUxPSnRBWFJkQ1QyV1RVWDV2MHNNX05hNWd2ektFdWR1cXp3Mm5NM1QtNE1JdklMejZGVkt0X0xaM2h4b1Z2bzY0ZGtHcGM1SXhtS3dSdE1LTHVBOXA3dEMzWEJUQnRpalFRM1NZSDF1UFg3T184Y0tfSXU1SDYyYUFGbVVpcU5NS0lDTmdnNHBzR1o5TGFOSXU3V3Y0UmQ4aXhESDdqaWJ2eEpmMGtRV1VFZFBPN1VGQnM) — Reserve Bank of New Zealand (official-site news mirror); 2026-11-26T04:13:21+00:00
-- [Speech by Board Member TAMURA in Yamanashi (Economic Activity, Prices, and Monetary Policy in Japan)](http://www.boj.or.jp/en/about/press/koen_2026/ko261126a.htm) — Bank of Japan; 2026-11-26T01:00:00+00:00
-- [What does monetary policy need to know now?](https://www.bis.org/speeches/20261126-what-does-monetary-policy-need-know-now) — Bank for International Settlements — View feed; 2026-11-26T00:00:00+00:00
-- [Considerations at the intersection of payments and tokenized markets](https://www.bis.org/speeches/20261126-considerations-intersection-payments-and-tokenized-markets) — Bank for International Settlements — View feed; 2026-11-26T00:00:00+00:00
-- [The Bank of Japan's Semiannual Report on Currency and Monetary Control](https://www.bis.org/speeches/20261126-bank-japans-semiannual-report-currency-and-monetary-control) — Bank for International Settlements — View feed; 2026-11-26T00:00:00+00:00
-- [Europe and China - a changing relationship in a changing world](https://www.bis.org/speeches/20261126-europe-and-china-changing-relationship-changing-world) — Bank for International Settlements — View feed; 2026-11-26T00:00:00+00:00
-- [Monetary policy amid frequent and complex shocks](https://www.bis.org/speeches/20261126-monetary-policy-amid-frequent-and-complex-shocks) — Bank for International Settlements — View feed; 2026-11-26T00:00:00+00:00
-- [Opening remarks - Productivity and Jobs Task Force Conference](https://www.bis.org/speeches/20261126-opening-remarks-productivity-and-jobs-task-force-conference) — Bank for International Settlements — View feed; 2026-11-26T00:00:00+00:00
-- [Advancing the future of finance - from foundation to scale](https://www.bis.org/speeches/20261126-advancing-future-finance-foundation-scale) — Bank for International Settlements — View feed; 2026-11-26T00:00:00+00:00
-- [The United Kingdom’s regional growth - unlocking the economy’s full potential](https://www.bis.org/speeches/20261126-united-kingdoms-regional-growth-unlocking-economys-full-potential) — Bank for International Settlements — View feed; 2026-11-26T00:00:00+00:00
-- [Investing in America’s underserved communities](https://www.bis.org/speeches/20261126-investing-americas-underserved-communities) — Bank for International Settlements — View feed; 2026-11-26T00:00:00+00:00
-- [Acting in time](https://www.bis.org/speeches/20261126-acting-time) — Bank for International Settlements — View feed; 2026-11-26T00:00:00+00:00
-- [Setting the scenario - monetary policy communications in uncertain times](https://www.bis.org/speeches/20261126-setting-scenario-monetary-policy-communications-uncertain-times) — Bank for International Settlements — View feed; 2026-11-26T00:00:00+00:00
-- [Results of 1-year RMB HKSAR Institutional Government Bonds tender through re-opening](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261126-3/) — Hong Kong Monetary Authority; 2026-11-26T00:00:00+00:00
-- [Results of 7-year RMB HKSAR Institutional Government Bonds tender through re-opening](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261126-4/) — Hong Kong Monetary Authority; 2026-11-26T00:00:00+00:00
-- [Tender of 5-year HKD HKSAR Institutional Government Bonds through re-opening to be held on Wednesday, 2 December 2026](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261126-5/) — Hong Kong Monetary Authority; 2026-11-26T00:00:00+00:00
-- [2026-11-26 - SNB Economic Studies - Wholesale CBDC on public permissionless blockchains: Challenges, trade-offs, and design choices](https://www.snb.ch/en/publications/research/economic-studies/2026/economic_studies_2026_15) — Swiss National Bank; 2026-11-25T23:00:00+00:00
-- [Brussels declaration, 25 November 2026](https://www.consilium.europa.eu/en/press/press-releases/2026/11/25/brussels-declaration-25-november-2026/) — Council of the European Union; 2026-11-25T21:28:00+00:00
 
 ## Source failures and coverage warnings
 
+- us-white-house-0691096d16: ok; stale_feed_outside_requested_window
 - us-supreme-court-index: unchanged; stale_feed_outside_requested_window
+- us-sec-8940dd7737: ok; stale_feed_outside_requested_window
 - us-sec-2476f14c28: ok; stale_feed_outside_requested_window
-- us-ftc-58b0383166: ok; stale_feed_outside_requested_window
-- us-ftc-ebb4359fb7: ok; stale_feed_outside_requested_window
-- us-ftc-62f72b4a5d: ok; stale_feed_outside_requested_window
-- us-ftc-df73e297e1: ok; stale_feed_outside_requested_window
-- us-ftc-69601f2e49: ok; stale_feed_outside_requested_window
-- us-doj-e05071794d: ok; stale_feed_outside_requested_window
+- us-ftc-58b0383166: blocked; 
+- us-ftc-ebb4359fb7: blocked; 
+- us-ftc-62f72b4a5d: blocked; 
+- us-ftc-df73e297e1: blocked; 
+- us-ftc-69601f2e49: blocked; 
+- us-ftc-0bebed9338: blocked; 
+- us-doj-e05071794d: unchanged; stale_feed_outside_requested_window
 - us-ofac-index: ok; stale_feed_outside_requested_window
 - us-treasury-a69e5b5ef0: ok; stale_feed_outside_requested_window
 - us-ustr-index: ok; stale_feed_outside_requested_window
@@ -363,28 +320,35 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - us-cftc-fda5c3631d: ok; stale_feed_outside_requested_window
 - us-fda-1a1096082f: ok; stale_feed_outside_requested_window
 - us-fda-2d9c4fc2f9: ok; stale_feed_outside_requested_window
-- us-fda-3eaddf14de: unchanged; stale_feed_outside_requested_window
+- us-fda-3eaddf14de: ok; stale_feed_outside_requested_window
 - us-fda-00e9311ef2: ok; stale_feed_outside_requested_window
-- us-hhs-6f995a5754: ok; stale_feed_outside_requested_window
+- us-fsis-2f49ece915: blocked; 
+- us-hhs-6f995a5754: blocked; 
 - us-fcc-1ad902e468: unchanged; stale_feed_outside_requested_window
 - us-dol-99f477805a: ok; stale_feed_outside_requested_window
 - us-osha-d8e445af0b: blocked; 
-- us-osha-21c4745f76: ok; stale_feed_outside_requested_window
+- us-osha-21c4745f76: blocked; 
 - us-nlrb-3db5e72bf9: ok; stale_feed_outside_requested_window
 - us-nlrb-7c63020d7d: ok; stale_feed_outside_requested_window
 - us-dot-6464bc66ac: blocked; 
 - us-fmc-fe8f0538ae: unchanged; stale_feed_outside_requested_window
 - us-fhfa-index: ok; stale_feed_outside_requested_window
 - us-ca-oal-c1209cfd66: unchanged; stale_feed_outside_requested_window
+- eu-eba-60bdc59843: ok; stale_feed_outside_requested_window
 - ca-boc-4aa19b2183: ok; stale_feed_outside_requested_window
 - ca-boc-1f26bb2971: ok; stale_feed_outside_requested_window
 - ca-boc-5cc0603f1f: ok; stale_feed_outside_requested_window
 - ca-boc-1c9979e6ac: ok; stale_feed_outside_requested_window
 - ca-boc-e24c58f2d0: ok; stale_feed_outside_requested_window
-- ca-boc-cffefa81f7: unchanged; stale_feed_outside_requested_window
+- ca-boc-cffefa81f7: ok; stale_feed_outside_requested_window
 - ca-boc-49364b93d8: ok; stale_feed_outside_requested_window
 - au-rba-9e35f5f8d1: unchanged; stale_feed_outside_requested_window
+- nz-rbnz-gnews: ok; stale_feed_outside_requested_window
+- in-rbi-cc71120b98: fetch_failed; 
+- in-rbi-738b09bded: fetch_failed; 
+- jp-meti-index: blocked; 
 - ch-snb-4a868c4407: ok; stale_feed_outside_requested_window
+- ch-snb-b0f42db828: ok; stale_feed_outside_requested_window
 - se-riksbank-8ea6f8481e: ok; stale_feed_outside_requested_window
 - no-norges-5079edc79e: ok; stale_feed_outside_requested_window
 - de-bundesbank-e5b1c4a067: ok; stale_feed_outside_requested_window
@@ -392,3 +356,4 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - de-bundesbank-fe89ad3ac9: ok; stale_feed_outside_requested_window
 - io-bis-8d1fbea6ca: ok; stale_feed_outside_requested_window
 - io-bis-b3dfd5b7aa: ok; stale_feed_outside_requested_window
+- io-bis-140216a5b6: ok; stale_feed_outside_requested_window

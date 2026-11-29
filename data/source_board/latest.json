@@ -1,6 +1,6 @@
 {
- "date": "2026-11-28",
- "generated_at": "2026-11-28T20:59:18.865105+00:00",
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T08:50:00.884449+00:00",
  "catalog": {
   "generated_at": "2026-11-28T20:56:46.102906+00:00",
   "channels": 365,
@@ -34,44 +34,34 @@
   }
  },
  "collect": {
-  "generated_at": "2026-11-28T20:58:59.525875+00:00",
+  "generated_at": "2026-11-29T08:49:38.587707+00:00",
   "enabled_sources": 119,
-  "sources_ok": 117,
-  "sources_failed": 2,
+  "sources_ok": 105,
+  "sources_failed": 14,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 1781,
-   "old": 1176,
+   "observed": 1416,
+   "old": 1013,
    "future": 0,
-   "undated": 341,
-   "new": 8,
-   "duplicates": 597
+   "undated": 181,
+   "new": 0,
+   "duplicates": 403
   },
-  "current_dated_documents": 308
+  "current_dated_documents": 262
  },
  "new_today": {
-  "count": 8,
-  "by_source": {
-   "us-govinfo-crpt": 5,
-   "us-fcc-eeb7d739be": 2,
-   "eu-commission-07d4f58ccf": 1
-  },
-  "by_class": {
-   "routine": 6,
-   "watch": 2
-  }
+  "count": 0,
+  "by_source": {},
+  "by_class": {}
  },
  "parsed_today": {
-  "count": 13,
-  "by_class": {
-   "routine": 12,
-   "watch": 1
-  }
+  "count": 0,
+  "by_class": {}
  },
- "n_failures": 2,
+ "n_failures": 14,
  "dates": [
-  "2026-11-28"
+  "2026-11-29"
  ],
- "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2026-11-28.json",
+ "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2026-11-29.json",
  "pages": "https://sroyaltyy.github.io/fullscan/dashboard/source-board/"
 }
