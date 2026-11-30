@@ -1,12 +1,12 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T05:02:04.250977-05:00",
+  "generated_at": "2026-11-30T05:02:17.549860-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
     "ok": 4,
-    "partial": 3,
-    "fail": 1,
+    "partial": 4,
+    "fail": 0,
     "n": 8
   },
   "buy_1d": [],
@@ -15,31 +15,6 @@
   "general": {},
   "sectors": {},
   "lands": [
-    {
-      "key": "finviz_digest",
-      "title": "Finviz digest",
-      "date": "2026-11-30",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-11-30T05:00:20.942200-05:00",
-      "files": [
-        {
-          "path": "01_daily/news/2026-11-30_finviz_digest.json",
-          "ok": true,
-          "reason": "",
-          "size": 94203,
-          "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample"
-        },
-        {
-          "path": "01_daily/news/2026-11-30_finviz_digest.md",
-          "ok": true,
-          "reason": "",
-          "size": 10278,
-          "preview": "# Finviz Daily Digest \u2014 2026-11-30\n_Generated 2026-11-30T04:48:41.824774-05:00 \u00b7 export=data/exports/finviz_2026-11-27.csv \u00b7 ticker digests=775 \u00b7 high-signal=189_"
-        }
-      ],
-      "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample \u00b7 # Finviz Daily Digest \u2014 2026-11-30\n_Generated 2026-11-30T04:48:41.824774-05:00 \u00b7 export=data/exports/finviz_2026-11-27.csv \u00b7 ticker digests=775 \u00b7 high-signal=189_"
-    },
     {
       "key": "map_heat",
       "title": "Map heat tables",
@@ -200,6 +175,31 @@
         }
       ],
       "preview": "raw=3885 usable=352 single=153 \u00b7 COMMENTARY: OPEC+ fails to agree on how to handle an oil market that doesn't exi | OPEC+ to Keep Output Quotas Flat in First Quarter, Delegates Say - Bloomberg | Bank of Japan flags monthly core inflation could exceed 3% in 2027 | Iran\u2019s \u2018two-day proposal\u2019 to open Strait of Hormuz on table, Araghchi says | Flames rise from burning ship near Strait of Hormuz \u00b7 # News Parse v2 \u2014 2026-11-30T05:01:58.477104-05:00\nWindow\u224848h | news_mode=on | raw=3885 | usable=352 | single_name=153 | noise_dropped=3298\nusable polarity={'+': 14, '-': 68, 'mixed': 0, 'neutral': 270}"
+    },
+    {
+      "key": "news_actions",
+      "title": "News actions",
+      "date": "2026-11-30",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-11-30T05:02:16.887459-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-11-30_actions.json",
+          "ok": true,
+          "reason": "",
+          "size": 57293,
+          "preview": "keys: generated_at, hours, raw_headlines, news_source, news_mode, unique_events, universe_rows, interactions, reasoned_events, edge_actions, ticker_actions, judge_tickers"
+        },
+        {
+          "path": "01_daily/news/2026-11-30_actions.md",
+          "ok": true,
+          "reason": "",
+          "size": 12088,
+          "preview": "# News \u2192 Actions v4 (full framework) \u2014 2026-11-30T05:02:16.879270-05:00\nraw=3885 unique_events=5 tickers=62"
+        }
+      ],
+      "preview": "keys: generated_at, hours, raw_headlines, news_source, news_mode, unique_events, universe_rows, interactions, reasoned_events, edge_actions, ticker_actions, judge_tickers \u00b7 # News \u2192 Actions v4 (full framework) \u2014 2026-11-30T05:02:16.879270-05:00\nraw=3885 unique_events=5 tickers=62"
     }
   ],
   "day_board": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"
