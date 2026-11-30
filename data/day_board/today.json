@@ -1,388 +1,41 @@
 {
-  "date": "2026-11-27",
-  "generated_at": "2026-11-28T04:00:13.249663-05:00",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T04:48:42.447453-05:00",
   "overall": "PARTIAL",
-  "ranker_ready": true,
+  "ranker_ready": false,
   "counts": {
-    "ok": 6,
-    "partial": 1,
-    "fail": 1,
+    "ok": 1,
+    "partial": 3,
+    "fail": 4,
     "n": 8
   },
-  "buy_1d": [
-    {
-      "ticker": "A",
-      "score": 0.3313637764166592
-    },
-    {
-      "ticker": "ANF",
-      "score": 0.7474199467322085
-    },
-    {
-      "ticker": "RKT",
-      "score": 0.6503031103805957
-    },
-    {
-      "ticker": "EWTX",
-      "score": 0.7483947837444795
-    },
-    {
-      "ticker": "ADMA",
-      "score": 0.7270200482086537
-    },
-    {
-      "ticker": "RZLT",
-      "score": 0.6602850689223247
-    },
-    {
-      "ticker": "ALEC",
-      "score": 0.6756057542001885
-    },
-    {
-      "ticker": "XNCR",
-      "score": 0.6883158878165101
-    }
-  ],
-  "sell_1d": [
-    {
-      "ticker": "CSIQ",
-      "score": -0.4529720203300471
-    },
-    {
-      "ticker": "MSTR",
-      "score": -0.46057187998887317
-    },
-    {
-      "ticker": "RYDE",
-      "score": -0.480862896134288
-    },
-    {
-      "ticker": "WRD",
-      "score": -0.37967387983875994
-    },
-    {
-      "ticker": "HYMC",
-      "score": -0.35901011331171323
-    },
-    {
-      "ticker": "BTDR",
-      "score": -0.3456312733261007
-    },
-    {
-      "ticker": "GORO",
-      "score": -0.3156841316310531
-    },
-    {
-      "ticker": "MUX",
-      "score": -0.3775281426226699
-    }
-  ],
-  "flatten": {
-    "said": "0 priced buys \u00b7 cash $29,790.52 \u00b7 morning S missing",
-    "bullets": [
-      "0 priced buys",
-      "cash $29,790.52",
-      "morning S missing"
-    ]
-  },
+  "buy_1d": [],
+  "sell_1d": [],
+  "flatten": {},
   "general": {},
-  "sectors": {
-    "said": "0 up / 0 down / 0 flat",
-    "bullets": [
-      "XLB missing",
-      "XLC missing",
-      "XLY missing",
-      "XLP missing",
-      "XLE missing",
-      "XLF missing",
-      "XLV missing",
-      "XLI missing",
-      "XLRE missing",
-      "XLK missing",
-      "XLU missing"
-    ]
-  },
+  "sectors": {},
   "lands": [
-    {
-      "key": "map_heat",
-      "title": "Map heat morning overlay",
-      "date": "2026-11-27",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-11-27T05:09:05.058519-05:00",
-      "files": [
-        {
-          "path": "01_daily/map_heat/2026-11-27_map_heat.json",
-          "ok": true,
-          "reason": "",
-          "size": 272457,
-          "preview": "keys: date, generated_at, phase, export, n_tickers, sectors, industries, hot, cold, overrides, themes, theme_tape"
-        },
-        {
-          "path": "01_daily/map_heat/2026-11-27_map_heat.md",
-          "ok": true,
-          "reason": "",
-          "size": 18711,
-          "preview": "# MAP HEAT \u2014 2026-11-27\nExport `finviz_2026-11-27.csv` \u00b7 11786 names \u00b7 generated 2026-11-27T05:09:05.004559-05:00"
-        }
-      ],
-      "preview": "keys: date, generated_at, phase, export, n_tickers, sectors, industries, hot, cold, overrides, themes, theme_tape \u00b7 # MAP HEAT \u2014 2026-11-27\nExport `finviz_2026-11-27.csv` \u00b7 11786 names \u00b7 generated 2026-11-27T05:09:05.004559-05:00"
-    },
-    {
-      "key": "weather",
-      "title": "Weather / regime",
-      "date": "2026-11-27",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-11-27T09:13:37.893977-05:00",
-      "files": [
-        {
-          "path": "01_daily/weather/2026-11-27_weather.json",
-          "ok": true,
-          "reason": "",
-          "size": 9502,
-          "preview": "weather sectors 11 \u00b7 Basic Materials={'score': -2.44, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': -3.0, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -1.74, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': -1.8, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': -1.41, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': -0.77, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 1.25, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': -2.27, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}"
-        },
-        {
-          "path": "01_daily/weather/2026-11-27_weather.md",
-          "ok": true,
-          "reason": "",
-          "size": 5098,
-          "preview": "# Weather report \u2014 2026-11-27\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
-        }
-      ],
-      "preview": "weather sectors 11 \u00b7 Basic Materials={'score': -2.44, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': -3.0, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -1.74, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': -1.8, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': -1.41, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': -0.77, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 1.25, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': -2.27, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'} \u00b7 # Weather report \u2014 2026-11-27\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
-    },
-    {
-      "key": "join",
-      "title": "Join / match rank",
-      "date": "2026-11-27",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-11-27T09:13:46.937638-05:00",
-      "files": [
-        {
-          "path": "data/join/2026-11-27_ranked.csv",
-          "ok": true,
-          "reason": "",
-          "size": 2256731,
-          "preview": "5883 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 ONC, RGA, LLY, KNSA, REGN"
-        }
-      ],
-      "preview": "5883 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 ONC, RGA, LLY, KNSA, REGN"
-    },
-    {
-      "key": "peer_rs",
-      "title": "Peer RS",
-      "date": "2026-11-27",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-11-27T09:13:53.541451-05:00",
-      "files": [
-        {
-          "path": "data/peers/2026-11-27_peer_rs.csv",
-          "ok": true,
-          "reason": "",
-          "size": 807446,
-          "preview": "5007 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
-        }
-      ],
-      "preview": "5007 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
-    },
-    {
-      "key": "live_boards",
-      "title": "Live 1d BUY/SELL strip",
-      "date": "2026-11-27",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-11-27T17:54:48.443217-05:00",
-      "files": [
-        {
-          "path": "data/day_board/today.json",
-          "ok": true,
-          "reason": "",
-          "size": 23194,
-          "preview": "2026-11-27 BUY A, ANF, RKT, EWTX, ADMA, RZLT, ALEC, XNCR \u00b7 SELL CSIQ, MSTR, RYDE, WRD, HYMC, BTDR, GORO, MUX"
-        },
-        {
-          "path": "data/day_board/latest.json",
-          "ok": true,
-          "reason": "",
-          "size": 1116,
-          "preview": "keys: date, generated_at, overall, ranker_ready, counts, dates, href, pages"
-        },
-        {
-          "path": "data/day_board/2026-11-27.after-freeze-3.json",
-          "ok": true,
-          "reason": "",
-          "size": 89290,
-          "preview": "keys: date, generated_at, overall, ranker_ready, blockers, counts, processes, news_mode, news_mode_reason, selections, lands, href"
-        },
-        {
-          "path": "data/day_board/2026-11-27_tickets.json",
-          "ok": true,
-          "reason": "",
-          "size": 52227,
-          "preview": "2026-11-27 BUY A, ANF, RKT, EWTX, ADMA, RZLT, ALEC, XNCR \u00b7 SELL CSIQ, MSTR, RYDE, WRD, HYMC, BTDR, GORO, MUX"
-        },
-        {
-          "path": "data/day_board/strategy_tickets.json",
-          "ok": true,
-          "reason": "",
-          "size": 781248,
-          "preview": "keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open"
-        },
-        {
-          "path": "data/day_board/2026-11-27_strategy_tickets.json",
-          "ok": true,
-          "reason": "",
-          "size": 781248,
-          "preview": "keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open"
-        },
-        {
-          "path": "data/factor_mine/morning_look/2026-11-27.json",
-          "ok": true,
-          "reason": "",
-          "size": 158498,
-          "preview": "keys: asof_commit, asof_committed_at, cutoff_et, date, n, read_from, rows"
-        },
-        {
-          "path": "data/day_board/today_strategies.after-freeze-20.json",
-          "ok": true,
-          "reason": "",
-          "size": 1191148,
-          "preview": "2026-11-27 BUY A, ANF, RKT, EWTX, ADMA, RZLT, ALEC, XNCR \u00b7 SELL CSIQ, MSTR, RYDE, WRD, HYMC, BTDR, GORO, MUX"
-        },
-        {
-          "path": "data/factor_mine/strategy_tickets.json",
-          "ok": true,
-          "reason": "",
-          "size": 781248,
-          "preview": "keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open"
-        },
-        {
-          "path": "dashboard/factor-mine/today.json",
-          "ok": true,
-          "reason": "",
-          "size": 52227,
-          "preview": "2026-11-27 BUY A, ANF, RKT, EWTX, ADMA, RZLT, ALEC, XNCR \u00b7 SELL CSIQ, MSTR, RYDE, WRD, HYMC, BTDR, GORO, MUX"
-        },
-        {
-          "path": "dashboard/factor-mine/strategy_tickets.json",
-          "ok": true,
-          "reason": "",
-          "size": 781248,
-          "preview": "keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open"
-        },
-        {
-          "path": "dashboard/factor-mine/today_strategies.json",
-          "ok": true,
-          "reason": "",
-          "size": 781248,
-          "preview": "keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open"
-        },
-        {
-          "path": "dashboard/today_strategies.json",
-          "ok": true,
-          "reason": "",
-          "size": 1100402,
-          "preview": "2026-11-27 BUY A, ANF, RKT, EWTX, ADMA, RZLT, ALEC, XNCR \u00b7 SELL CSIQ, MSTR, RYDE, WRD, HYMC, BTDR, GORO, MUX"
-        },
-        {
-          "path": "data/day_board/hold_live_px.json",
-          "ok": true,
-          "reason": "",
-          "size": 1591,
-          "preview": "keys: date, generated_at, featured, quote, banner, clock_rule, sleeves, n_lots, looker"
-        },
-        {
-          "path": "dashboard/factor-mine/hold_live_px.json",
-          "ok": true,
-          "reason": "",
-          "size": 1591,
-          "preview": "keys: date, generated_at, featured, quote, banner, clock_rule, sleeves, n_lots, looker"
-        }
-      ],
-      "preview": "2026-11-27 BUY A, ANF, RKT, EWTX, ADMA, RZLT, ALEC, XNCR \u00b7 SELL CSIQ, MSTR, RYDE, WRD, HYMC, BTDR, GORO, MUX \u00b7 keys: date, generated_at, overall, ranker_ready, counts, dates, href, pages \u00b7 keys: date, generated_at, overall, ranker_ready, blockers, counts, processes, news_mode, news_mode_reason, selections, lands, href \u00b7 2026-11-27 BUY A, ANF, RKT, EWTX, ADMA, RZLT, ALEC, XNCR \u00b7 SELL CSIQ, MSTR, RYDE, WRD, HYMC, BTDR, GORO, MUX \u00b7 keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open \u00b7 keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open \u00b7 keys: asof_commit, asof_committed_at, cutoff_et, date, n, read_from, rows \u00b7 2026-11-27 BUY A, ANF, RKT, EWTX, ADMA, RZLT, ALEC, XNCR \u00b7 SELL CSIQ, MSTR, RYDE, WRD, HYMC, BTDR, GORO, MUX \u00b7 keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open \u00b7 2026-11-27 BUY A, ANF, RKT, EWTX, ADMA, RZLT, ALEC, XNCR \u00b7 SELL CSIQ, MSTR, RYDE, WRD, HYMC, BTDR, GORO, MUX \u00b7 keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, "
-    },
-    {
-      "key": "paper",
-      "title": "Paper dashboard",
-      "date": "2026-11-27",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-11-27T17:55:22.387261-05:00",
-      "files": [
-        {
-          "path": "03_scoreboard/PAPER_TRADING.md",
-          "ok": true,
-          "reason": "",
-          "size": 1826,
-          "preview": "# Paper trading \u2014 Futubull-fee simulation\nAs of **2026-11-27** \u00b7 $10,000 starting capital per sleeve \u00b7 fees per `00_grounding/futubull_fees.json`\nLatest book **2026-11-27** ranker: **weighted** (green pile liquid=0, need 8).\nSleeves: `{horizon}_top` = top-N overall buys, `{horizon}_size` = top 3 per size bucket. Fill at signal-day close. Sell only after min-hold (1d=1, 3d=3, 1w=5, 2w=10, 1m=21 **trading sessions** \u2014 weekends and NYSE holidays do not count) AND the name has left the book.\n| Sleeve | Equity | Return | Cash | Open pos | Trades | Fees paid | Realized P/L | Unrealized P/L | Closed win | Open win |\n|--------|--------|--------|------|----------|--------|-----------|--------------|----------------|------------|----------|\n| 1d_top | $8,450.32 | -15.50% | $298.49 | 8 | 704 | $1,514.11 | $-1,575.71 | $+26.03 | 35.1% | 50.0% |\n| 1d_size | $8,929.83 | -10.70% | $200.41 | 7 | 631 | $"
-        },
-        {
-          "path": "dashboard/index.html",
-          "ok": true,
-          "reason": "",
-          "size": 18081989,
-          "preview": "<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">\n<meta name=\"data-asof\" content=\"2026-11-27\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Paper Trading \u2014 Stock Book Simulation</title>\n<style>\n:root{\n--bg:#0f1420; --card:#171e2e; --line:#262f45; --line2:#232c42;\n--fg:#dfe6f2; --mut:#8b96ab; --dim:#66708a; --pos:#4ade80; --neg:#f87171;\n--chip:#2a3450; --day:#121826; --gold:#fbbf24;\n}\n*{box-sizing:border-box}\nhtml,body{overflow-x:hidden}\nbody{margin:0;background:var(--bg);color:var(--fg);font:14px/1.5 -apple-system,Segoe UI,Roboto,sans-serif}\n.wrap{max-width:1180px;margin:0 auto;padding:16px 16px 48px;width:100%}\nh1{font-size:20px;margin:0 0 4px}\n.sub{color:var(--mut);font-size:12px;margin:0 0 12px}\n.merge-hero{display:block;margin:0 0 14px;padding:14px 16px;border-radius:12px;\nbackground:linear-gradient(180deg,#1a2744,#171e2e);border:1px solid #3b"
-        }
-      ],
-      "preview": "# Paper trading \u2014 Futubull-fee simulation\nAs of **2026-11-27** \u00b7 $10,000 starting capital per sleeve \u00b7 fees per `00_grounding/futubull_fees.json`\nLatest book **2026-11-27** ranker: **weighted** (green pile liquid=0, need 8).\nSleeves: `{horizon}_top` = top-N overall buys, `{horizon}_size` = top 3 per size bucket. Fill at signal-day close. Sell only after min-hold (1d=1, 3d=3, 1w=5, 2w=10, 1m=21 **trading sessions** \u2014 weekends and NYSE holidays do not count) AND the name has left the book.\n| Sleeve | Equity | Return | Cash | Open pos | Trades | Fees paid | Realized P/L | Unrealized P/L | Closed win | Open win |\n|--------|--------|--------|------|----------|--------|-----------|--------------|----------------|------------|----------|\n| 1d_top | $8,450.32 | -15.50% | $298.49 | 8 | 704 | $1,514.11 | $-1,575.71 | $+26.03 | 35.1% | 50.0% |\n| 1d_size | $8,929.83 | -10.70% | $200.41 | 7 | 631 | $ \u00b7 <!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">\n<meta name=\"data-asof\" content=\"2026-11-27\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Paper Trading \u2014 Stock Book Simulation</title>\n<style>\n:root{\n--bg:#0f1420; --card:#171e2e; --line:#262f45; --line2:#"
-    },
-    {
-      "key": "finviz_market_digest_close",
-      "title": "Finviz homepage market digest (close)",
-      "date": "2026-11-27",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-11-27T22:22:46.635766-05:00",
-      "files": [
-        {
-          "path": "01_daily/news/2026-11-27_finviz_market_digest_close.json",
-          "ok": true,
-          "reason": "",
-          "size": 6687,
-          "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for"
-        },
-        {
-          "path": "01_daily/news/2026-11-27_finviz_market_digest_close.md",
-          "ok": true,
-          "reason": "",
-          "size": 3125,
-          "preview": "# Finviz homepage market digest (close) \u2014 2026-11-27\n**Generated:** 2026-11-27T22:22:46.603630-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US stocks closed higher in shortened Black Friday session as AI and semiconductor rebound drove indexes to strongest weekly gains since 2025\n**Prior close:** SPX +1.60%  Nasdaq +2.31%  Dow +1.18%\n**SPX:** +1.60%  **Nasdaq:** +2.31%  **Dow:** +1.18%\n**Oil:** \u2014\n**CPI/Fed:** \u2014\n**Leaders:** MU, SNDK, MRVL, COHR, AMD, INTC, AMZN, TSLA, VRTX, LAES, NVDA, DRCT\n**Next session:** housing yes \u00b7 retail no \u00b7 Fed no\n**Earnings slate:** \u2014\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-11-30\n**Clock use:** `next_open`"
-        }
-      ],
-      "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for \u00b7 # Finviz homepage market digest (close) \u2014 2026-11-27\n**Generated:** 2026-11-27T22:22:46.603630-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US stocks closed higher in shortened Black Friday session as AI and semiconductor rebound drove indexes to strongest weekly gains since 2025\n**Prior close:** SPX +1.60%  Nasdaq +2.31%  Dow +1.18%\n**SPX:** +1.60%  **Nasdaq:** +2.31%  **Dow:** +1.18%\n**Oil:** \u2014\n**CPI/Fed:** \u2014\n**Leaders:** MU, SNDK, MRVL, COHR, AMD, INTC, AMZN, TSLA, VRTX, LAES, NVDA, DRCT\n**Next session:** housing yes \u00b7 retail no \u00b7 Fed no\n**Earnings slate:** \u2014\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-11-30\n**Clock use:** `next_open`"
-    },
     {
       "key": "finviz_digest",
       "title": "Finviz digest",
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "ok": true,
       "pushed": true,
-      "at": "2026-11-28T04:00:12.086131-05:00",
+      "at": "2026-11-30T04:48:42.024685-05:00",
       "files": [
         {
-          "path": "01_daily/news/2026-11-27_finviz_digest.after-freeze-1.json",
+          "path": "01_daily/news/2026-11-30_finviz_digest.json",
           "ok": true,
           "reason": "",
-          "size": 85271,
+          "size": 94203,
           "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample"
         },
         {
-          "path": "01_daily/news/2026-11-27_finviz_digest.after-freeze-1.md",
+          "path": "01_daily/news/2026-11-30_finviz_digest.md",
           "ok": true,
           "reason": "",
-          "size": 9095,
-          "preview": "# Finviz Daily Digest \u2014 2026-11-27\n_Generated 2026-11-28T04:00:11.676235-05:00 \u00b7 export=data/exports/finviz_2026-11-27.csv \u00b7 ticker digests=333 \u00b7 high-signal=48_"
-        },
-        {
-          "path": "data/exports/finviz_2026-11-27.after-freeze-1.csv",
-          "ok": true,
-          "reason": "",
-          "size": 10916356,
-          "preview": "11789 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAA\", \"AAAA\", \"AAAB\""
+          "size": 10278,
+          "preview": "# Finviz Daily Digest \u2014 2026-11-30\n_Generated 2026-11-30T04:48:41.824774-05:00 \u00b7 export=data/exports/finviz_2026-11-27.csv \u00b7 ticker digests=775 \u00b7 high-signal=189_"
         },
         {
           "path": "data/finviz/latest.csv",
@@ -392,14 +45,14 @@
           "preview": "11789 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAA\", \"AAAA\", \"AAAB\""
         },
         {
-          "path": "01_daily/news/2026-11-27_finviz_digest_preopen.json",
+          "path": "01_daily/news/2026-11-30_finviz_digest_preopen.json",
           "ok": true,
           "reason": "",
-          "size": 94205,
+          "size": 94203,
           "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample"
         }
       ],
-      "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample \u00b7 # Finviz Daily Digest \u2014 2026-11-27\n_Generated 2026-11-28T04:00:11.676235-05:00 \u00b7 export=data/exports/finviz_2026-11-27.csv \u00b7 ticker digests=333 \u00b7 high-signal=48_ \u00b7 11789 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAA\", \"AAAA\", \"AAAB\" \u00b7 11789 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAA\", \"AAAA\", \"AAAB\" \u00b7 keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample"
+      "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample \u00b7 # Finviz Daily Digest \u2014 2026-11-30\n_Generated 2026-11-30T04:48:41.824774-05:00 \u00b7 export=data/exports/finviz_2026-11-27.csv \u00b7 ticker digests=775 \u00b7 high-signal=189_ \u00b7 11789 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAA\", \"AAAA\", \"AAAB\" \u00b7 keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample"
     }
   ],
   "day_board": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"
