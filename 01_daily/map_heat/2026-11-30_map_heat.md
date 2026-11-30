@@ -1,6 +1,6 @@
 # MAP HEAT — 2026-11-30
 
-Export `finviz_2026-11-27.csv` · 11786 names · generated 2026-11-30T04:51:07.924416-05:00
+Export `finviz_2026-11-30.csv` · 11786 names · generated 2026-11-30T05:12:29.624846-05:00
 
 ## TAPE (live futures)
 | Contract | Last | Change |
@@ -150,7 +150,7 @@ Mega-cap earnings:
 - BMO **HRL**  EPS est 0.3722  (Hormel Foods Corp)
 - AMC **GWRE**  EPS est 0.7424  (Guidewire Software Inc)
 - AMC **LULU**  EPS est 1.0096  (Lululemon Athletica Inc)
-- AMC **NTSK**  EPS est -0.033  (Netskope Inc)
+- AMC **FIVE**  EPS est 1.1975  (Five Below Inc)
 
 Options event-vol flags (NOT direction):
 - **AVGO** exp 2026-11-30 ATM IV 0.002 implied move +0.0% put/call OI —
@@ -280,31 +280,31 @@ COLD (1w):
 - **Sector Rotation / Combinations** 0.0% 1d -2.9% 1w · FV, GRNY, SECT
 
 ## TICKER-TAGGED NEWS (Finviz v=3)
-- 16 min **ANT,NVDA** Nvidia, the OpenAI crystal ball, and a curiously strong US consumer: What to watch this week (Yahoo Finance)
-- 25 min **IHG** IHG signs deal to debut voco brand in Maldives (Hotel Management Network)
-- 26 min **VALN** Valneva jumps 6% after $53 mln U.S. military vaccine supply deal (Investing.com)
-- 29 min **SPGI** Hungary steps back from junk as S&P follows Moody's to a stable outlook, with Fitch next (IntelliNews)
-- 29 min **SHEL** Transaction in Own Shares (GlobeNewswire)
-- 32 min **JEF** Jefferies initiates Alfa Laval at Buy, sees 22% upside on AI cooling, shipbuilding (Investing.com)
-- 45 min **MRVL,OKTA,NVDA,CRM** Stock market today: Dow, S&P 500, Nasdaq futures rise as stocks look to build on last week's gains (Yahoo Finance)
-- 48 min **ASST** Strive Executive Says Bitcoins Fixed Supply Makes It Irreplaceable: Predicts 2030s Bewilderment Over Todays Prices (Stocktwits)
-- 50 min **ALGT** Allegiant Launches Cyber Monday and Travel Tuesday Sale with Savings on Flights, Rental Cars and More (PR Newswire)
-- 50 min **YRD** Kaplan Fox Encourages Yiren Digital Ltd. (YRD) Investors Seeking Recovery to Contact the Firm Before December 28, 2026 (Newsfile)
-- 51 min **SKHY** S&P 500 to extend rally as chip stocks climb following South Korea bounce (MarketWatch)
-- 54 min **SKHY,NNE,RBRK,MRVL,SNOW** Stock Market Today: Dow, S&P 500 and Nasdaq set to rise; chip names jump as South Korea moves to support its market: live updates (MarketWatch)
+- 9 min **MSTR** Bitcoin back below $60k as traders assess turmoil in Trump-linked token (MarketWatch)
+- 11 min **MRVL,OKTA,NVDA,CRM** Stock market today: Dow, S&P 500, Nasdaq futures rise as stocks look to build on last week's gains (Yahoo Finance)
+- 12 min **HCM** Grant of Awards under Long Term Incentive Plan (GlobeNewswire)
+- 12 min **JG** Aurora Mobile's MoonFox Data Publishes the China AI Usage Index (GlobeNewswire)
+- 12 min **HCM** HUTCHMED Announces ORPATHYS plus TAGRISSO Granted Priority Review in the US for Patients with MET-driven EGFR-mutated Lung Cancer After Progression on TAGRISSO (GlobeNewswire)
+- 20 min **BBVA,SAN** Spains benchmark stock index rises as right-wing parties win election majority (Euronews)
+- 20 min **MT** Ukraine's steel towns risk becoming "zombie cities" as ArcelorMittal puts 14,500 workers on furlough (IntelliNews)
+- 23 min **RBRK,MRVL,SNOW,NNE,CRM** Slow start to a busy week of economic data (MarketWatch)
+- 26 min **NVDA** Bitcoin Chops Around $60,000 as Fear Lingers After Drop to $55,100 (Unchained)
+- 32 min **DBVT** DBV Technologies shares plunge as FDA sets standard review for allergy patch (Investing.com)
+- 33 min **TSLA,NVDA,SPCX** Futures rise amid renewed AI optimism; Huang saga in focus - whats moving markets (Investing.com)
+- 38 min **ANT,NVDA** Nvidia, the OpenAI crystal ball, and a curiously strong US consumer: What to watch this week (Yahoo Finance)
+- 47 min **IHG** IHG signs deal to debut voco brand in Maldives (Hotel Management Network)
+- 47 min **VALN** Valneva jumps 6% after $53 mln U.S. military vaccine supply deal (Investing.com)
+- 50 min **SPGI** Hungary steps back from junk as S&P follows Moody's to a stable outlook, with Fitch next (IntelliNews)
+- 51 min **SHEL** Transaction in Own Shares (GlobeNewswire)
+- 53 min **JEF** Jefferies initiates Alfa Laval at Buy, sees 22% upside on AI cooling, shipbuilding (Investing.com)
+- 1 hour **ASST** Strive Executive Says Bitcoins Fixed Supply Makes It Irreplaceable: Predicts 2030s Bewilderment Over Todays Prices (Stocktwits)
+- 1 hour **ALGT** Allegiant Launches Cyber Monday and Travel Tuesday Sale with Savings on Flights, Rental Cars and More (PR Newswire)
+- 1 hour **YRD** Kaplan Fox Encourages Yiren Digital Ltd. (YRD) Investors Seeking Recovery to Contact the Firm Before December 28, 2026 (Newsfile)
+- 1 hour **SKHY** S&P 500 to extend rally as chip stocks climb following South Korea bounce (MarketWatch)
+- 1 hour **SKHY,RBRK,MRVL,SNOW,NNE** Stock Market Today: Dow, S&P 500 and Nasdaq set to rise; chip names jump as South Korea moves to support its market: live updates (MarketWatch)
 - 1 hour **ANF,KSS,QQQ,URBN,XLP** Consumer ETFs Wrapped Up A Green Week As ANF, KSS, DKS Lead Gains: URBN, BJ, MTN Lag (Stocktwits)
 - 1 hour **NVDA** European shares extend rally to hit one-week highs ahead of key inflation data (Investing.com)
 - 1 hour **CME** Dollar hovers near 20-month high on AI rally, hawkish Fed bets (Reuters)
-- 1 hour **SNDK,SKHY,MU,NVDA** MU, SNDK, SKHY Jump Overnight: Analyst Says AI Could Gobble Up A Third Of DRAM Wafer Capacity Next Year (Stocktwits)
-- 1 hour **FTV** Fluke CalStudio Debut in EMEA Empowers Laboratories to Stay Compliance-Ready and Avoid Calibration Oversights (GlobeNewswire)
-- 1 hour **J** Jacobs selected for advanced wastewater treatment upgrade in Denmark (Business Wire)
-- 1 hour **NVDA** Asian markets extend gains as tech firms build on recovery (AFP)
-- 1 hour **ANT,NVDA** Take Five: A December to remember (Reuters)
-- 1 hour **ASML** European shares gain on tech boost, Spain election optimism (Reuters)
-- 1 hour **DUOL** Kaplan Fox Encourages Duolingo, Inc. (DUOL) Investors to Contact the Firm About Their Legal Rights Before December 7, 2026 (Newsfile)
-- 1 hour **HSBC** HSBCs RedCoin Stablecoin Surpasses 100K Users, Bank Eyes Further Digital Asset Expansion (CoinGape)
-- 1 hour **ASTS,FLY,RKLB,SPCX** SpaceXs Falcon 9 Shift Could Strand Satellites, Deutsche Bank Warns  RKLB And FLY Could Cash In On A 3-Year Gap (Stocktwits)
-- 1 hour **CCB** Kaplan Fox Announces That Coastal Financial Corporation (CCB) Investors Have Until December 1, 2026 to Seek Lead Plaintiff Status (Newsfile)
 
 ## NOTES
 - Captains = top 2 by market cap. RUT needs ≥ $5m 20-day dollar volume.
