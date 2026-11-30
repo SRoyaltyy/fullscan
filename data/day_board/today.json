@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T05:01:59.302505-05:00",
+  "generated_at": "2026-11-30T05:02:04.250977-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
@@ -182,7 +182,7 @@
       "date": "2026-11-30",
       "ok": true,
       "pushed": true,
-      "at": "2026-11-30T05:01:58.633909-05:00",
+      "at": "2026-11-30T05:02:03.611575-05:00",
       "files": [
         {
           "path": "01_daily/news/2026-11-30_parsed.json",
