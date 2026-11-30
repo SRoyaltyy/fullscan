@@ -1,0 +1,81 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T04:48:54.030667-05:00",
+  "timezone": "America/New_York",
+  "source": "live",
+  "source_url": "https://elite.finviz.com/",
+  "archive_snapshot_ts": null,
+  "archive_snapshot_at": null,
+  "archive_url": null,
+  "clock_legal": true,
+  "clock_same_morning": true,
+  "clock_use": "same_morning",
+  "clock_legal_for": "2026-11-30",
+  "clock_rule": "Live: Generated must be before 09:30 ET on this date or leave missing. Wayback: capture before 09:30 ET that day is legal for that morning's Pre-Open. Afternoon Wayback is legal for the NEXT session open only (prior-day close recap), marked by clock_legal_for. Gaps stay gaps. Capture only — not tape_anchor / predict / #210.",
+  "kind": "finviz_homepage_market_digest",
+  "represents": "Finviz homepage market-day prose. Same-morning Pre-Open when Generated is before 09:30 ET; afternoon Wayback is a prior-day close recap legal for the next session only. Not quote-page ticker blurbs.",
+  "error": null,
+  "headline": "US futures point to higher open as AI-led tech rebound builds ahead of Chicago PMI and Dallas Fed data",
+  "raw_text": "- US equity futures trade higher with S&P 500 futures (@ES) +0.42%, Nasdaq 100 futures (@NQ) +0.88%, Dow Jones futures (@YM) +0.18%, and Russell 2000 futures (@ER2) +0.36% as AI and tech strength support the open.\n- Chip and AI-related names including AMD (AMD) and Broadcom (AVGO) are leading the thematic rebound in pre-market indications on renewed optimism around the AI trade, while Nvidia (NVDA) trades lower.\n- Nvidia sentiment is further in focus ahead of congressional hearings this week for CEO Jensen Huang, which are seen as a focal point for the AI narrative.\n- Asian shares advanced overnight, with Japan’s Nikkei (@NKD) gaining and South Korea’s Kospi rising sharply on strength in South Korean tech names linked to renewed optimism around Nvidia.\n- European indices are pointing to a firmer open amid improved risk appetite following last week’s selling and volatility.\n- Earnings before the bell are light but include CHA (CHA), while Rubrik (RBRK) and Nano Nuclear Energy (NNE) are among names scheduled to report mostly after the close.\n- On the macro calendar, Chicago PMI is due at 9:45 AM ET and the Dallas Fed Manufacturing Index at 10:30 AM ET, with no other high-impact US data scheduled today.\n- The session is expected to be relatively quiet and catalyst-light, with swing traders watching whether the AI tech rotation can hold into the cash open.\n- Reuters highlights ongoing concerns in Beijing over prior stock weakness even as broader global equity sentiment improves.\n- A Bloomberg wrap at 4:34 AM ET notes alignment between the AI comeback and positive US equity futures, while indicating limited new single-stock catalysts reported after 4 AM ET.",
+  "raw_summary_md": "- US equity futures **trade higher** with **S&P 500 futures** ([@ES](https://finviz.com/futures_charts?t=ES)) +0.42%, **Nasdaq 100 futures** ([@NQ](https://finviz.com/futures_charts?t=NQ)) +0.88%, **Dow Jones futures** ([@YM](https://finviz.com/futures_charts?t=YM)) +0.18%, and **Russell 2000 futures** ([@ER2](https://finviz.com/futures_charts?t=ER2)) +0.36% as AI and tech strength support the open.\n- Chip and AI-related names including **AMD** ([AMD](https://finviz.com/quote?t=AMD)) and **Broadcom** ([AVGO](https://finviz.com/quote?t=AVGO)) are leading the **thematic rebound** in pre-market indications on renewed optimism around the AI trade, while **Nvidia** ([NVDA](https://finviz.com/quote?t=NVDA)) **trades lower**.\n- Nvidia sentiment is further in focus ahead of **congressional hearings** this week for CEO Jensen Huang, which are seen as a focal point for the AI narrative.\n- Asian shares advanced overnight, with Japan’s **Nikkei** ([@NKD](https://finviz.com/futures_charts?t=NKD)) gaining and South Korea’s Kospi **rising sharply** on strength in South Korean tech names linked to renewed optimism around Nvidia.\n- European indices are pointing to a **firmer open** amid improved risk appetite following last week’s selling and volatility.\n- Earnings before the bell are light but include **CHA** ([CHA](https://finviz.com/quote?t=CHA)), while **Rubrik** ([RBRK](https://finviz.com/quote?t=RBRK)) and **Nano Nuclear Energy** ([NNE](https://finviz.com/quote?t=NNE)) are among names scheduled to report **mostly after the close**.\n- On the macro calendar, Chicago PMI is due at 9:45 AM ET and the Dallas Fed Manufacturing Index at 10:30 AM ET, with no other **high-impact US data** scheduled today.\n- The session is expected to be relatively quiet and catalyst-light, with swing traders watching whether the **AI tech rotation** can hold into the cash open.\n- Reuters highlights ongoing concerns in Beijing over **prior stock weakness** even as broader global equity sentiment improves.\n- A Bloomberg wrap at 4:34 AM ET notes alignment between the **AI comeback** and positive US equity futures, while indicating **limited new single-stock catalysts** reported after 4 AM ET.",
+  "index_moves": [],
+  "oil": null,
+  "cpi": null,
+  "fed_odds": null,
+  "named_tickers": [
+    "AMD",
+    "AVGO",
+    "NVDA",
+    "CHA",
+    "RBRK",
+    "NNE"
+  ],
+  "named_leaders": [
+    "AMD",
+    "AVGO",
+    "NVDA",
+    "CHA",
+    "RBRK",
+    "NNE"
+  ],
+  "calendar": [
+    "On the macro calendar, Chicago PMI is due at 9:45 AM ET and the Dallas Fed Manufacturing Index at 10:30 AM ET, with no other high-impact US data scheduled today."
+  ],
+  "prior_close": {
+    "spx": null,
+    "nasdaq": null,
+    "dow": null
+  },
+  "cpi_fed": {
+    "cpi": null,
+    "fed_odds": null
+  },
+  "next_session_calendar": {
+    "housing": false,
+    "retail": false,
+    "fed": true,
+    "bullets": [
+      "On the macro calendar, Chicago PMI is due at 9:45 AM ET and the Dallas Fed Manufacturing Index at 10:30 AM ET, with no other high-impact US data scheduled today."
+    ],
+    "text": "On the macro calendar, Chicago PMI is due at 9:45 AM ET and the Dallas Fed Manufacturing Index at 10:30 AM ET, with no other high-impact US data scheduled today."
+  },
+  "earnings_slate": {
+    "tickers": [
+      "CHA",
+      "RBRK",
+      "NNE"
+    ],
+    "text": "Earnings before the bell are light but include CHA (CHA), while Rubrik (RBRK) and Nano Nuclear Energy (NNE) are among names scheduled to report mostly after the close."
+  },
+  "geo_grain": {
+    "geo": false,
+    "grain": false,
+    "flags": [],
+    "text": ""
+  },
+  "finviz_id": 355103,
+  "finviz_ticker": "$MARKET",
+  "finviz_published_at": "2026-11-30T04:37:13.78",
+  "finviz_source": "market_summary",
+  "finviz_sentiment": "good"
+}
