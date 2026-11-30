@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T05:03:40.446863-05:00",
+  "generated_at": "2026-11-30T05:09:52.245402-05:00",
   "items": [
     {
       "ok": false,
@@ -36,25 +36,25 @@
       "missing_markers": []
     },
     {
-      "ok": true,
+      "ok": false,
       "kind": "news_parse",
       "path": "01_daily/news/2026-11-30_parsed.json",
-      "reason": "",
-      "size": 2845309,
+      "reason": "missing",
+      "size": 0,
       "carried": false,
       "timeout": false,
-      "empty": false,
+      "empty": true,
       "missing_markers": []
     },
     {
-      "ok": true,
+      "ok": false,
       "kind": "news_actions",
       "path": "01_daily/news/2026-11-30_actions.json",
-      "reason": "",
-      "size": 57293,
+      "reason": "missing",
+      "size": 0,
       "carried": false,
       "timeout": false,
-      "empty": false,
+      "empty": true,
       "missing_markers": []
     },
     {
@@ -62,21 +62,21 @@
       "kind": "finviz_digest",
       "path": "01_daily/news/2026-11-30_finviz_digest.json",
       "reason": "",
-      "size": 94203,
+      "size": 85209,
       "carried": false,
       "timeout": false,
       "empty": false,
       "missing_markers": []
     },
     {
-      "ok": true,
+      "ok": false,
       "kind": "finviz_market_digest",
       "path": "01_daily/news/2026-11-30_finviz_market_digest.json",
-      "reason": "",
-      "size": 6653,
+      "reason": "missing",
+      "size": 0,
       "carried": false,
       "timeout": false,
-      "empty": false,
+      "empty": true,
       "missing_markers": []
     },
     {
@@ -91,11 +91,11 @@
       "missing_markers": []
     },
     {
-      "ok": true,
+      "ok": false,
       "kind": "map_heat",
       "path": "01_daily/map_heat/2026-11-30_map_heat.json",
-      "reason": "",
-      "size": 272946,
+      "reason": "stale_map_heat_md",
+      "size": 0,
       "carried": false,
       "timeout": false,
       "empty": false,
