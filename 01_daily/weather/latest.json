@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30T09:11:12.790124-05:00",
+ "generated_at": "2026-11-30T18:19:49.185328-05:00",
  "stance_vocabulary": [
   "favorable",
   "neutral",
@@ -14,23 +14,23 @@
   "fed_score": null,
   "dollar_oil_score": null,
   "futures_score": null,
-  "yields": "falling",
+  "yields": "rising",
   "yields_source": "fred_dgs10",
-  "dgs10_delta_1d": -0.06,
-  "dgs10_current": 4.85,
+  "dgs10_delta_1d": 0.09,
+  "dgs10_current": 4.94,
   "dollar": "strong",
   "dollar_source": "dxy",
-  "dxy_pct_1d": 0.36,
-  "vix_ratio": 1.002,
-  "vix_spot": 23.87,
-  "vix_delta_1d": 0.06,
+  "dxy_pct_1d": 0.4,
+  "vix_ratio": 0.97,
+  "vix_spot": 21.96,
+  "vix_delta_1d": -1.85,
   "vix_ratio_source": "vix/vix3m",
-  "vix": "calm",
-  "oil_pct_1d": 1.54,
-  "oil": "rising",
+  "vix": "falling",
+  "oil_pct_1d": -0.84,
+  "oil": "flat",
   "fear_greed": null,
   "fear_greed_label": null,
-  "regime_corr": 0.726,
+  "regime_corr": 0.374,
   "sectors": {
    "Basic Materials": {
     "score": 4.4,
@@ -244,12 +244,12 @@
    "high": {
     "stance": "neutral",
     "confidence": "low",
-    "why": "risk-unknown, VIX calm"
+    "why": "risk-unknown, VIX falling"
    },
    "low": {
     "stance": "neutral",
     "confidence": "low",
-    "why": "risk-unknown, VIX calm"
+    "why": "risk-unknown, VIX falling"
    },
    "mid": {
     "stance": "neutral",
@@ -315,14 +315,14 @@
   },
   "lev": {
    "high": {
-    "stance": "neutral",
-    "confidence": "low",
-    "why": "—"
+    "stance": "hostile",
+    "confidence": "medium",
+    "why": "yields rising — leverage amplifies the downside [factors + general]"
    },
    "low": {
-    "stance": "neutral",
+    "stance": "favorable",
     "confidence": "low",
-    "why": "—"
+    "why": "balance-sheet strength preferred in stress"
    },
    "mid": {
     "stance": "neutral",
@@ -337,14 +337,14 @@
   },
   "style": {
    "growth": {
-    "stance": "favorable",
+    "stance": "hostile",
     "confidence": "medium",
-    "why": "yields falling — duration/growth re-rates [factor: Bond yields]"
+    "why": "yields rising — long-duration growth de-rates [factor: Bond yields]"
    },
    "value": {
-    "stance": "neutral",
-    "confidence": "low",
-    "why": "value lags duration rallies"
+    "stance": "favorable",
+    "confidence": "medium",
+    "why": "rising yields/reflation favors value & cyclicals [factor: Bond yields]"
    },
    "blend": {
     "stance": "neutral",
