@@ -1,6 +1,6 @@
 {
- "date": "2026-11-29",
- "generated_at": "2026-11-29T21:19:41.809111+00:00",
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T09:54:18.105450+00:00",
  "catalog": {
   "generated_at": "2026-11-28T20:56:46.102906+00:00",
   "channels": 365,
@@ -34,39 +34,55 @@
   }
  },
  "collect": {
-  "generated_at": "2026-11-29T21:19:21.040482+00:00",
+  "generated_at": "2026-11-30T09:53:56.718352+00:00",
   "enabled_sources": 119,
   "sources_ok": 118,
   "sources_failed": 1,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 1592,
-   "old": 1099,
-   "future": 8,
-   "undated": 271,
-   "new": 9,
-   "duplicates": 476
+   "observed": 1772,
+   "old": 1281,
+   "future": 0,
+   "undated": 281,
+   "new": 164,
+   "duplicates": 327
   },
-  "current_dated_documents": 233
+  "current_dated_documents": 238
  },
  "new_today": {
-  "count": 9,
+  "count": 164,
   "by_source": {
-   "us-doj-b3d27e1dc3": 9
+   "us-federal-register": 143,
+   "in-rbi-cc71120b98": 8,
+   "jp-boj-d488538690": 3,
+   "ch-snb-b0f42db828": 3,
+   "de-bundesbank-027ac4024f": 2,
+   "uk-govuk-consultation_outcome": 1,
+   "us-occ-6f63126133": 1,
+   "uk-boe-4feb372611": 1,
+   "se-riksbank-8ea6f8481e": 1,
+   "no-norges-5079edc79e": 1
   },
   "by_class": {
-   "high": 5,
-   "docket": 4
+   "routine": 132,
+   "high": 16,
+   "watch": 15,
+   "noise": 1
   }
  },
  "parsed_today": {
-  "count": 0,
-  "by_class": {}
+  "count": 50,
+  "by_class": {
+   "high": 16,
+   "routine": 18,
+   "watch": 15,
+   "noise": 1
+  }
  },
  "n_failures": 1,
  "dates": [
-  "2026-11-29"
+  "2026-11-30"
  ],
- "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2026-11-29.json",
+ "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2026-11-30.json",
  "pages": "https://sroyaltyy.github.io/fullscan/dashboard/source-board/"
 }
