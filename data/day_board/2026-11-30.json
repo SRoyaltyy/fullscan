@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T05:01:37.130825-05:00",
+  "generated_at": "2026-11-30T05:01:59.302505-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
@@ -181,7 +181,7 @@
       "yaml": "preopen_all.yml",
       "status": "PARTIAL",
       "inputs_ready": true,
-      "n_req_ok": 1,
+      "n_req_ok": 2,
       "n_req": 9,
       "n_opt_ok": 1,
       "n_opt": 14,
@@ -239,10 +239,10 @@
           "name": "News parse JSON",
           "path": "01_daily/news/2026-11-30_parsed.json",
           "role": "required",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
+          "status": "OK",
+          "reason": "",
+          "size": 2845309,
+          "said": "2845309B on disk",
           "bullets": []
         },
         {
@@ -329,13 +329,13 @@
           "role": "required",
           "status": "OK",
           "reason": "all_ok=False",
-          "size": 7575,
-          "said": "all_ok=False \u00b7 sectors 0/11 \u00b7 18 fail",
+          "size": 7574,
+          "said": "all_ok=False \u00b7 sectors 0/11 \u00b7 17 fail",
           "bullets": [
             "general_predict:missing",
             "events:missing",
             "news_judge:missing",
-            "news_parse:missing"
+            "news_actions:missing"
           ]
         },
         {
@@ -1140,6 +1140,31 @@
         }
       ],
       "preview": "2611 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 CL, CBRL, SLDE, POWW, AES \u00b7 2611 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 CBRL, POWW, REYN, PBH, SLDE"
+    },
+    {
+      "key": "news_parse",
+      "title": "News parse",
+      "date": "2026-11-30",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-11-30T05:01:58.633909-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-11-30_parsed.json",
+          "ok": true,
+          "reason": "",
+          "size": 2845309,
+          "preview": "raw=3885 usable=352 single=153 \u00b7 COMMENTARY: OPEC+ fails to agree on how to handle an oil market that doesn't exi | OPEC+ to Keep Output Quotas Flat in First Quarter, Delegates Say - Bloomberg | Bank of Japan flags monthly core inflation could exceed 3% in 2027 | Iran\u2019s \u2018two-day proposal\u2019 to open Strait of Hormuz on table, Araghchi says | Flames rise from burning ship near Strait of Hormuz"
+        },
+        {
+          "path": "01_daily/news/2026-11-30_parsed.md",
+          "ok": true,
+          "reason": "",
+          "size": 10238,
+          "preview": "# News Parse v2 \u2014 2026-11-30T05:01:58.477104-05:00\nWindow\u224848h | news_mode=on | raw=3885 | usable=352 | single_name=153 | noise_dropped=3298\nusable polarity={'+': 14, '-': 68, 'mixed': 0, 'neutral': 270}"
+        }
+      ],
+      "preview": "raw=3885 usable=352 single=153 \u00b7 COMMENTARY: OPEC+ fails to agree on how to handle an oil market that doesn't exi | OPEC+ to Keep Output Quotas Flat in First Quarter, Delegates Say - Bloomberg | Bank of Japan flags monthly core inflation could exceed 3% in 2027 | Iran\u2019s \u2018two-day proposal\u2019 to open Strait of Hormuz on table, Araghchi says | Flames rise from burning ship near Strait of Hormuz \u00b7 # News Parse v2 \u2014 2026-11-30T05:01:58.477104-05:00\nWindow\u224848h | news_mode=on | raw=3885 | usable=352 | single_name=153 | noise_dropped=3298\nusable polarity={'+': 14, '-': 68, 'mixed': 0, 'neutral': 270}"
     }
   ],
   "href": {
