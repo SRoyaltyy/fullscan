@@ -1,11 +1,11 @@
-# Weather report — 2026-11-27
+# Weather report — 2026-11-30
 
 Is today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade.
 
 ## Snapshot
 
 - **Risk state:** UNKNOWN
-- **Yields:** falling (fred_dgs10) | **Dollar:** strong (dxy) | **Oil:** flat | **VIX:** falling (ratio 1.00 via vix/vix3m) spot 23.81
+- **Yields:** unknown (llm_factor_fallback) | **Dollar:** strong (dxy) | **Oil:** rising | **VIX:** calm (ratio 0.99 via vix/vix3m) spot 23.52
 - **Fear & Greed:** n/a | **Yield/SPX 5d corr:** +0.73
 - **High-impact events:** 0 bullish vs 0 bearish
 - ⚠️ **Data gaps:** general predict run, general predict factor scoreboard, event scanner output
@@ -14,17 +14,17 @@ Is today good for each *kind* of stock? Labels come from `data/universe/`; this 
 
 | Label | Weather | Conf | Why |
 |---|---|---|---|
-| sector:Basic Materials | 🌧️ hostile | medium | finviz sector median week -2.44% [tape] |
-| sector:Communication Services | 🌧️ hostile | medium | finviz sector median week -3.00% [tape] |
-| sector:Consumer Cyclical | 🌧️ hostile | medium | finviz sector median week -1.74% [tape] |
-| sector:Consumer Defensive | 🌧️ hostile | medium | finviz sector median week -1.80% [tape] |
-| sector:Energy | ⛅ neutral | medium | finviz sector median week -1.41% [tape] |
-| sector:Financial | ⛅ neutral | medium | finviz sector median week -0.77% [tape] |
-| sector:Healthcare | ⛅ neutral | medium | finviz sector median week +1.25% [tape] |
+| sector:Basic Materials | 🌤️ favorable | medium | finviz sector median week +4.40% [tape] |
+| sector:Communication Services | ⛅ neutral | medium | finviz sector median week +1.39% [tape] |
+| sector:Consumer Cyclical | 🌤️ favorable | medium | finviz sector median week +2.99% [tape] |
+| sector:Consumer Defensive | ⛅ neutral | medium | finviz sector median week +1.10% [tape] |
+| sector:Energy | ⛅ neutral | medium | finviz sector median week +1.36% [tape] |
+| sector:Financial | ⛅ neutral | medium | finviz sector median week +0.98% [tape] |
+| sector:Healthcare | 🌤️ favorable | medium | finviz sector median week +4.88% [tape] |
 | sector:Industrials | 🌧️ hostile | medium | news_judge SECTOR Industrials [bearish] |
-| sector:Real Estate | ⛅ neutral | medium | finviz sector median week +0.83% [tape] |
-| sector:Technology | 🌧️ hostile | medium | finviz sector median week -4.49% [tape] |
-| sector:Utilities | ⛅ neutral | medium | finviz sector median week +0.09% [tape] |
+| sector:Real Estate | 🌤️ favorable | medium | finviz sector median week +3.11% [tape] |
+| sector:Technology | ⛅ neutral | medium | finviz sector median week +1.48% [tape] |
+| sector:Utilities | 🌤️ favorable | medium | finviz sector median week +1.89% [tape] |
 
 ## Size
 
@@ -40,8 +40,8 @@ Is today good for each *kind* of stock? Labels come from `data/universe/`; this 
 
 | Label | Weather | Conf | Why |
 |---|---|---|---|
-| beta:high | ⛅ neutral | low | risk-unknown, VIX falling |
-| beta:low | ⛅ neutral | low | risk-unknown, VIX falling |
+| beta:high | ⛅ neutral | low | risk-unknown, VIX calm |
+| beta:low | ⛅ neutral | low | risk-unknown, VIX calm |
 | beta:mid | ⛅ neutral | low | beta-neutral zone |
 
 ## Short interest (multiplier, not direction)
@@ -57,26 +57,26 @@ Is today good for each *kind* of stock? Labels come from `data/universe/`; this 
 
 | Label | Weather | Conf | Why |
 |---|---|---|---|
-| profit:no | ⛅ neutral | low | risk-unknown, F&G None |
-| profit:yes | ⛅ neutral | low | — |
-| profit:thin | ⛅ neutral | low | — |
+| profit:no | ❔ unknown | low | no yields/risk signals |
+| profit:thin | ❔ unknown | low | no yields/risk signals |
+| profit:yes | ❔ unknown | low | no yields/risk signals |
 
 ## Style (growth/value)
 
 | Label | Weather | Conf | Why |
 |---|---|---|---|
-| style:growth | 🌤️ favorable | medium | yields falling — duration/growth re-rates [factor: Bond yields] |
-| style:value | ⛅ neutral | low | value lags duration rallies |
-| style:blend | ⛅ neutral | low | — |
+| style:growth | ❔ unknown | low | no yields/risk signals |
+| style:blend | ❔ unknown | low | no yields/risk signals |
+| style:value | ❔ unknown | low | no yields/risk signals |
 
 ## Leverage
 
 | Label | Weather | Conf | Why |
 |---|---|---|---|
-| lev:high | ⛅ neutral | low | — |
-| lev:low | ⛅ neutral | low | — |
-| lev:mid | ⛅ neutral | low | — |
-| lev:neg_equity | 🌧️ hostile | low | negative equity is distressed in any regime |
+| lev:low | ❔ unknown | low | no signals |
+| lev:mid | ❔ unknown | low | no signals |
+| lev:high | ❔ unknown | low | no signals |
+| lev:neg_equity | ❔ unknown | low | no signals |
 
 ## Momentum state
 
