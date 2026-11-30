@@ -1,599 +1,557 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "horizons": {
     "1d": {
-      "buy": [
-        {
-          "ticker": "A",
-          "score": 0.3313637764166592
-        },
-        {
-          "ticker": "ANF",
-          "score": 0.7474199467322085
-        },
-        {
-          "ticker": "RKT",
-          "score": 0.6503031103805957
-        },
-        {
-          "ticker": "EWTX",
-          "score": 0.7483947837444795
-        },
-        {
-          "ticker": "ADMA",
-          "score": 0.7270200482086537
-        },
-        {
-          "ticker": "RZLT",
-          "score": 0.6602850689223247
-        },
-        {
-          "ticker": "ALEC",
-          "score": 0.6756057542001885
-        },
-        {
-          "ticker": "XNCR",
-          "score": 0.6883158878165101
-        }
-      ],
+      "buy": [],
       "sell": [
         {
+          "ticker": "EXFY",
+          "score": -0.33791269432324006
+        },
+        {
+          "ticker": "RBBN",
+          "score": -0.10639639430005574
+        },
+        {
           "ticker": "CSIQ",
-          "score": -0.4529720203300471
+          "score": -0.4178212890582019
         },
         {
-          "ticker": "MSTR",
-          "score": -0.46057187998887317
+          "ticker": "AMBA",
+          "score": -0.40377334720048014
         },
         {
-          "ticker": "RYDE",
-          "score": -0.480862896134288
+          "ticker": "HUBG",
+          "score": -0.10153713857580249
         },
         {
-          "ticker": "WRD",
-          "score": -0.37967387983875994
+          "ticker": "BLND",
+          "score": -0.3427717649328015
         },
         {
-          "ticker": "HYMC",
-          "score": -0.35901011331171323
+          "ticker": "SUPX",
+          "score": -0.39022356972774863
         },
         {
-          "ticker": "BTDR",
-          "score": -0.3456312733261007
-        },
-        {
-          "ticker": "GORO",
-          "score": -0.3156841316310531
-        },
-        {
-          "ticker": "MUX",
-          "score": -0.3775281426226699
+          "ticker": "FUBO",
+          "score": -0.16977308335202274
         }
       ]
     },
     "3d": {
       "buy": [
         {
-          "ticker": "ARDT",
-          "score": 0.90768830472933
-        },
-        {
-          "ticker": "EMBC",
-          "score": 0.8959729336870614
-        },
-        {
-          "ticker": "LFST",
-          "score": 0.8587587047009526
-        },
-        {
-          "ticker": "CSGP",
-          "score": 0.8447905904585139
-        },
-        {
-          "ticker": "EWTX",
-          "score": 0.8357937566143565
-        },
-        {
-          "ticker": "SPNT",
-          "score": 0.7661349622935272
-        },
-        {
           "ticker": "ANF",
-          "score": 0.7486922655322348
-        },
-        {
-          "ticker": "CMBT",
-          "score": 0.744745745805319
-        },
-        {
-          "ticker": "RKT",
-          "score": 0.7360486220806293
-        },
-        {
-          "ticker": "SLDE",
-          "score": 0.7256649228910634
-        },
-        {
-          "ticker": "CWK",
-          "score": 0.7088799974229585
-        },
-        {
-          "ticker": "OCFC",
-          "score": 0.7083293252807201
-        },
-        {
-          "ticker": "NAT",
-          "score": 0.7030869711358942
-        },
-        {
-          "ticker": "DHT",
-          "score": 0.6982548118579592
+          "score": 0.9776166980810985
         },
         {
           "ticker": "HLF",
-          "score": 0.6522538091500465
+          "score": 0.8378574996556571
+        },
+        {
+          "ticker": "IRWD",
+          "score": 0.8268534234698216
+        },
+        {
+          "ticker": "KNTK",
+          "score": 0.810557304859423
+        },
+        {
+          "ticker": "VOR",
+          "score": 0.7901913599222965
+        },
+        {
+          "ticker": "VIV",
+          "score": 0.7174762522159556
+        },
+        {
+          "ticker": "TIMB",
+          "score": 0.7019733750282872
+        },
+        {
+          "ticker": "SLDE",
+          "score": 0.699249635768093
+        },
+        {
+          "ticker": "CGON",
+          "score": 0.674161477650471
+        },
+        {
+          "ticker": "PRMB",
+          "score": 0.5473726484082745
+        },
+        {
+          "ticker": "ELPC",
+          "score": 0.546111104662369
+        },
+        {
+          "ticker": "HTHT",
+          "score": 0.5197116459682279
+        },
+        {
+          "ticker": "SU",
+          "score": 0.5029115084110966
+        },
+        {
+          "ticker": "CHA",
+          "score": 0.5006465518380683
+        },
+        {
+          "ticker": "BMY",
+          "score": 0.42837998841694186
         }
       ],
       "sell": [
         {
-          "ticker": "AMZN",
-          "score": -0.7062287464654536
-        },
-        {
           "ticker": "VOD",
-          "score": -0.6364816538290867
+          "score": -0.5725657733838599
         },
         {
-          "ticker": "RCAT",
-          "score": -0.5984768224156416
-        },
-        {
-          "ticker": "RKLB",
-          "score": -0.5862774675510212
-        },
-        {
-          "ticker": "ENPH",
-          "score": -0.5858326086875119
-        },
-        {
-          "ticker": "ANT",
-          "score": -0.5734306192731675
-        },
-        {
-          "ticker": "AMBA",
-          "score": -0.5659186356086316
-        },
-        {
-          "ticker": "PLAY",
-          "score": -0.5602063706511627
-        },
-        {
-          "ticker": "AMD",
-          "score": -0.5590974785693607
-        },
-        {
-          "ticker": "RYDE",
-          "score": -0.5580263023949819
+          "ticker": "NEOV",
+          "score": -0.5599004428531213
         },
         {
           "ticker": "HTZ",
-          "score": -0.5568067215350765
+          "score": -0.5406437938696893
         },
         {
-          "ticker": "ECX",
-          "score": -0.5536774087336725
+          "ticker": "EH",
+          "score": -0.5085007842939961
         },
         {
-          "ticker": "GOOGL",
-          "score": -0.5536754432255098
+          "ticker": "DAL",
+          "score": -0.49741548791722495
         },
         {
-          "ticker": "GOOG",
-          "score": -0.5480112310860292
+          "ticker": "CSIQ",
+          "score": -0.49697131159062885
         },
         {
-          "ticker": "ANET",
-          "score": -0.5476928747524044
+          "ticker": "AMBA",
+          "score": -0.4780860262683139
+        },
+        {
+          "ticker": "CNDT",
+          "score": -0.47381628218218896
+        },
+        {
+          "ticker": "KLXE",
+          "score": -0.4605829037030762
+        },
+        {
+          "ticker": "SLNH",
+          "score": -0.4503335935587538
+        },
+        {
+          "ticker": "SUPX",
+          "score": -0.44975553055267026
+        },
+        {
+          "ticker": "SKYX",
+          "score": -0.4437558619088283
+        },
+        {
+          "ticker": "WOLF",
+          "score": -0.4417998471366104
+        },
+        {
+          "ticker": "LTBR",
+          "score": -0.4400599464041385
+        },
+        {
+          "ticker": "FWDI",
+          "score": -0.4380726145369831
         }
       ]
     },
     "1w": {
       "buy": [
         {
-          "ticker": "ARDT",
-          "score": 0.9766764386976732
+          "ticker": "ANF",
+          "score": 1.0424182999147413
         },
         {
-          "ticker": "EMBC",
-          "score": 0.9563357167991522
+          "ticker": "IRWD",
+          "score": 0.892724476810188
         },
         {
-          "ticker": "LFST",
-          "score": 0.926662473065688
+          "ticker": "HLF",
+          "score": 0.8924465921602296
         },
         {
-          "ticker": "EWTX",
-          "score": 0.8968892232170702
+          "ticker": "KNTK",
+          "score": 0.8547963504333478
         },
         {
-          "ticker": "CSGP",
-          "score": 0.8856605773849465
+          "ticker": "VOR",
+          "score": 0.84094121785114
         },
         {
-          "ticker": "SPNT",
-          "score": 0.8313585595641131
-        },
-        {
-          "ticker": "CMBT",
-          "score": 0.8035869301899348
-        },
-        {
-          "ticker": "RKT",
-          "score": 0.7991040439651126
+          "ticker": "VIV",
+          "score": 0.7771442407779964
         },
         {
           "ticker": "SLDE",
-          "score": 0.7909582981677787
+          "score": 0.7604602972378938
         },
         {
-          "ticker": "OCFC",
-          "score": 0.7652796909593542
+          "ticker": "TIMB",
+          "score": 0.7371775400072875
         },
         {
-          "ticker": "CWK",
-          "score": 0.7602479375642268
+          "ticker": "CGON",
+          "score": 0.724658857777424
         },
         {
-          "ticker": "NAT",
-          "score": 0.7581558338283536
+          "ticker": "ELPC",
+          "score": 0.5880513943336712
         },
         {
-          "ticker": "ANF",
-          "score": 0.7559110662679045
+          "ticker": "HTHT",
+          "score": 0.585783752562381
         },
         {
-          "ticker": "DHT",
-          "score": 0.7558630073547352
+          "ticker": "PRMB",
+          "score": 0.5794100996625959
         },
         {
-          "ticker": "SMA",
-          "score": 0.6918127389869604
+          "ticker": "SU",
+          "score": 0.551213607134667
+        },
+        {
+          "ticker": "CHA",
+          "score": 0.5289605607613239
+        },
+        {
+          "ticker": "BMY",
+          "score": 0.4848888213818601
         }
       ],
       "sell": [
         {
-          "ticker": "AMZN",
-          "score": -0.726632097719835
-        },
-        {
           "ticker": "VOD",
-          "score": -0.7010760643329798
+          "score": -0.6295310264257349
         },
         {
-          "ticker": "RCAT",
-          "score": -0.6686823706538526
-        },
-        {
-          "ticker": "RKLB",
-          "score": -0.6519051747957278
-        },
-        {
-          "ticker": "AMBA",
-          "score": -0.6363215486273119
+          "ticker": "NEOV",
+          "score": -0.6278696631306765
         },
         {
           "ticker": "HTZ",
-          "score": -0.6265567266840364
+          "score": -0.6099651410306437
         },
         {
-          "ticker": "PLAY",
-          "score": -0.626468697790881
-        },
-        {
-          "ticker": "ECX",
-          "score": -0.615994508611706
-        },
-        {
-          "ticker": "RYDE",
-          "score": -0.614758611142338
+          "ticker": "EH",
+          "score": -0.5689442302833184
         },
         {
           "ticker": "CSIQ",
-          "score": -0.612889862559926
+          "score": -0.5557186681987076
         },
         {
-          "ticker": "GOOGL",
-          "score": -0.6076580146913286
+          "ticker": "AMBA",
+          "score": -0.5356211977237775
         },
         {
           "ticker": "CNDT",
-          "score": -0.6031105690054553
+          "score": -0.52829853056613
         },
         {
-          "ticker": "GOOG",
-          "score": -0.6018435816370726
+          "ticker": "KLXE",
+          "score": -0.5129437403509564
         },
         {
-          "ticker": "MSTR",
-          "score": -0.6009229301647929
+          "ticker": "SKYX",
+          "score": -0.5057412556880474
+        },
+        {
+          "ticker": "SLNH",
+          "score": -0.5001986371397661
+        },
+        {
+          "ticker": "LTBR",
+          "score": -0.4993544933552575
+        },
+        {
+          "ticker": "SUPX",
+          "score": -0.49792647278361446
         },
         {
           "ticker": "WOLF",
-          "score": -0.5998632778868391
+          "score": -0.49691512843865243
+        },
+        {
+          "ticker": "PLAY",
+          "score": -0.49109592301187543
+        },
+        {
+          "ticker": "FWDI",
+          "score": -0.48814056168712827
         }
       ]
     },
     "2w": {
       "buy": [
         {
-          "ticker": "ARDT",
-          "score": 1.0236689973109125
+          "ticker": "ANF",
+          "score": 1.0901795283047522
         },
         {
-          "ticker": "EMBC",
-          "score": 0.9962028922404063
+          "ticker": "IRWD",
+          "score": 0.9392921911269311
         },
         {
-          "ticker": "LFST",
-          "score": 0.9728688033042305
+          "ticker": "HLF",
+          "score": 0.9262206503660331
         },
         {
-          "ticker": "EWTX",
-          "score": 0.9423156731760984
+          "ticker": "VOR",
+          "score": 0.8819866115326866
         },
         {
-          "ticker": "CSGP",
-          "score": 0.9165552280285162
+          "ticker": "KNTK",
+          "score": 0.8784900920364189
         },
         {
-          "ticker": "SPNT",
-          "score": 0.8751966490003442
-        },
-        {
-          "ticker": "CMBT",
-          "score": 0.8466620966127831
-        },
-        {
-          "ticker": "RKT",
-          "score": 0.8426982101120408
+          "ticker": "VIV",
+          "score": 0.8156303347559443
         },
         {
           "ticker": "SLDE",
-          "score": 0.8336281771564897
+          "score": 0.7988156363991084
         },
         {
-          "ticker": "OCFC",
-          "score": 0.8024610526898479
+          "ticker": "CGON",
+          "score": 0.7654635471054594
         },
         {
-          "ticker": "NAT",
-          "score": 0.7991113395290501
+          "ticker": "TIMB",
+          "score": 0.7552491298422253
         },
         {
-          "ticker": "DHT",
-          "score": 0.797650788321163
+          "ticker": "HTHT",
+          "score": 0.6297429984822677
         },
         {
-          "ticker": "CWK",
-          "score": 0.7972803162681474
+          "ticker": "ELPC",
+          "score": 0.6133021948399064
         },
         {
-          "ticker": "ANF",
-          "score": 0.7546574408987625
+          "ticker": "PRMB",
+          "score": 0.5902841126860112
         },
         {
-          "ticker": "SMA",
-          "score": 0.7317426148558863
+          "ticker": "SU",
+          "score": 0.5784143393420434
+        },
+        {
+          "ticker": "CHA",
+          "score": 0.5416741765711421
+        },
+        {
+          "ticker": "BMY",
+          "score": 0.5239595144767192
         }
       ],
       "sell": [
         {
-          "ticker": "AMZN",
-          "score": -0.7468201775637338
+          "ticker": "NEOV",
+          "score": -0.675100491413316
         },
         {
           "ticker": "VOD",
-          "score": -0.745421988866633
-        },
-        {
-          "ticker": "RCAT",
-          "score": -0.7177203813080218
-        },
-        {
-          "ticker": "RKLB",
-          "score": -0.6992576353163317
-        },
-        {
-          "ticker": "AMBA",
-          "score": -0.6855656313316771
+          "score": -0.6666737332651328
         },
         {
           "ticker": "HTZ",
-          "score": -0.6756591647058869
+          "score": -0.6586200096826649
         },
         {
-          "ticker": "PLAY",
-          "score": -0.674483776143041
+          "ticker": "EH",
+          "score": -0.6121061894191097
         },
         {
           "ticker": "CSIQ",
-          "score": -0.6611118758279682
+          "score": -0.5957893674391004
         },
         {
-          "ticker": "ECX",
-          "score": -0.6562600238076735
-        },
-        {
-          "ticker": "RYDE",
-          "score": -0.653992305229202
-        },
-        {
-          "ticker": "LCID",
-          "score": -0.6473185446466596
+          "ticker": "AMBA",
+          "score": -0.5725000377620011
         },
         {
           "ticker": "CNDT",
-          "score": -0.6456971691592435
+          "score": -0.562814275799613
+        },
+        {
+          "ticker": "KLXE",
+          "score": -0.5491228414388577
+        },
+        {
+          "ticker": "SKYX",
+          "score": -0.5473648237495428
+        },
+        {
+          "ticker": "LTBR",
+          "score": -0.5413270519618975
         },
         {
           "ticker": "WOLF",
-          "score": -0.6452184673292427
+          "score": -0.5344432258879916
         },
         {
-          "ticker": "MSTR",
-          "score": -0.6442570258955549
+          "ticker": "PLAY",
+          "score": -0.5321985798706386
         },
         {
-          "ticker": "GOOGL",
-          "score": -0.6427556984994931
+          "ticker": "SLNH",
+          "score": -0.5289791709771553
+        },
+        {
+          "ticker": "SUPX",
+          "score": -0.5268202187642498
+        },
+        {
+          "ticker": "GPRO",
+          "score": -0.5233097677325614
         }
       ]
     },
     "1m": {
       "buy": [
         {
-          "ticker": "ARDT",
-          "score": 1.0996873310961468
+          "ticker": "ANF",
+          "score": 1.1616694225572306
         },
         {
-          "ticker": "EMBC",
-          "score": 1.0626570084012206
+          "ticker": "IRWD",
+          "score": 1.0119258043279948
         },
         {
-          "ticker": "LFST",
-          "score": 1.0477033832535971
+          "ticker": "HLF",
+          "score": 0.9862524490741575
         },
         {
-          "ticker": "EWTX",
-          "score": 1.0097397001573616
+          "ticker": "VOR",
+          "score": 0.9380812250180448
         },
         {
-          "ticker": "CSGP",
-          "score": 0.9616382846048894
+          "ticker": "KNTK",
+          "score": 0.9270236164720969
         },
         {
-          "ticker": "SPNT",
-          "score": 0.9470843112619671
-        },
-        {
-          "ticker": "RKT",
-          "score": 0.912198080891301
-        },
-        {
-          "ticker": "CMBT",
-          "score": 0.9116018399775363
+          "ticker": "VIV",
+          "score": 0.8813237314836116
         },
         {
           "ticker": "SLDE",
-          "score": 0.9055725644889783
+          "score": 0.8662136578835185
         },
         {
-          "ticker": "OCFC",
-          "score": 0.865195188318463
+          "ticker": "CGON",
+          "score": 0.8212989117971496
         },
         {
-          "ticker": "DHT",
-          "score": 0.8612306174713873
+          "ticker": "TIMB",
+          "score": 0.7938470627975291
         },
         {
-          "ticker": "NAT",
-          "score": 0.8599077936407942
+          "ticker": "HTHT",
+          "score": 0.702554657161357
         },
         {
-          "ticker": "CWK",
-          "score": 0.8539454396823254
+          "ticker": "ELPC",
+          "score": 0.6594520654312901
         },
         {
-          "ticker": "SMA",
-          "score": 0.7933602872473593
+          "ticker": "SU",
+          "score": 0.6315044337715529
         },
         {
-          "ticker": "EXE",
-          "score": 0.7822987193402632
+          "ticker": "PRMB",
+          "score": 0.6252930338522511
+        },
+        {
+          "ticker": "BMY",
+          "score": 0.5862762063392685
+        },
+        {
+          "ticker": "CHA",
+          "score": 0.5727043533250045
         }
       ],
       "sell": [
         {
-          "ticker": "VOD",
-          "score": -0.8165940333807483
-        },
-        {
-          "ticker": "RCAT",
-          "score": -0.7951013143348481
-        },
-        {
-          "ticker": "RKLB",
-          "score": -0.7716389610620374
-        },
-        {
-          "ticker": "AMZN",
-          "score": -0.7694270314594538
-        },
-        {
-          "ticker": "AMBA",
-          "score": -0.7631642461016681
+          "ticker": "NEOV",
+          "score": -0.7500144761341568
         },
         {
           "ticker": "HTZ",
-          "score": -0.7525475351128317
+          "score": -0.7350355955440153
         },
         {
-          "ticker": "PLAY",
-          "score": -0.7475650503023625
+          "ticker": "VOD",
+          "score": -0.729378825107887
+        },
+        {
+          "ticker": "EH",
+          "score": -0.6787483242519391
         },
         {
           "ticker": "CSIQ",
-          "score": -0.7344117432082922
+          "score": -0.6604999786330141
         },
         {
-          "ticker": "ECX",
-          "score": -0.7248425155118927
-        },
-        {
-          "ticker": "LCID",
-          "score": -0.7227165960942696
-        },
-        {
-          "ticker": "RYDE",
-          "score": -0.7164964796034005
-        },
-        {
-          "ticker": "WOLF",
-          "score": -0.7150185910401881
+          "ticker": "AMBA",
+          "score": -0.6358052867799404
         },
         {
           "ticker": "CNDT",
-          "score": -0.7141408426870935
+          "score": -0.6227518932960431
         },
         {
-          "ticker": "RUM",
-          "score": -0.7124011912752672
+          "ticker": "SKYX",
+          "score": -0.6156607559228009
         },
         {
-          "ticker": "TE",
-          "score": -0.711276019120205
+          "ticker": "KLXE",
+          "score": -0.6068062458974554
+        },
+        {
+          "ticker": "LTBR",
+          "score": -0.6067105623934661
+        },
+        {
+          "ticker": "WOLF",
+          "score": -0.5951494613185906
+        },
+        {
+          "ticker": "PLAY",
+          "score": -0.590923896950096
+        },
+        {
+          "ticker": "GPRO",
+          "score": -0.5878979838779318
+        },
+        {
+          "ticker": "RCAT",
+          "score": -0.586639697222097
+        },
+        {
+          "ticker": "SLNH",
+          "score": -0.5837494015034937
         }
       ]
     }
   },
-  "buy_1d": [
-    "A",
-    "ANF",
-    "RKT",
-    "EWTX",
-    "ADMA",
-    "RZLT",
-    "ALEC",
-    "XNCR"
-  ],
+  "buy_1d": [],
   "sell_1d": [
+    "EXFY",
+    "RBBN",
     "CSIQ",
-    "MSTR",
-    "RYDE",
-    "WRD",
-    "HYMC",
-    "BTDR",
-    "GORO",
-    "MUX"
+    "AMBA",
+    "HUBG",
+    "BLND",
+    "SUPX",
+    "FUBO"
   ]
 }
