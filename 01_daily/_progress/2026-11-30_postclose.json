@@ -5,8 +5,8 @@
   "run_id": "46519240525",
   "model": "deepseek",
   "started_at": "2026-11-30T16:57:40-05:00",
-  "updated_at": "2026-11-30T16:58:47-05:00",
-  "heartbeat_at": "2026-11-30T16:58:47-05:00",
+  "updated_at": "2026-11-30T16:59:09-05:00",
+  "heartbeat_at": "2026-11-30T16:59:09-05:00",
   "stages": [
     {
       "name": "outcome",
@@ -68,8 +68,8 @@
       "state": "running",
       "started_at": "2026-11-30T16:58:47-05:00",
       "ended_at": "",
-      "heartbeat_at": "2026-11-30T16:58:47-05:00",
-      "done": 0,
+      "heartbeat_at": "2026-11-30T16:59:09-05:00",
+      "done": 1,
       "total": 4,
       "model": "deepseek",
       "error": ""
