@@ -17061,3 +17061,4 @@
 {"date":"2026-11-26","kind":"day","name":"","record":"paper_skipped","sha256":"178ddd38f159ee9ec44928b6ea141998d913edcc7c3821574d95bcbf330e245c"}
 {"date":"2026-11-27","kind":"day","name":"union_hot_n4_h1_preopen","record":"factor_mine","sha256":"8a950f99b64224554cebdee0a74271c6ea4371940ce2532a7eb1e0e36291aeca"}
 {"date":"2026-11-27","kind":"day","name":"union_hot_n4_holdup_preopen","record":"factor_mine","sha256":"03943608a586f0a7a268e97533a4f30443340737692b1cc257f41df1c95b4b7e"}
+{"date":"2026-11-27","kind":"day","name":"","record":"flatten_robust","sealed_at":"2026-11-30T14:21:41Z","sha256":"2a083f6708d8ef00d8590f0e6b8f1b00a09cc6454efb300dca79c7a113a2a6a7"}
