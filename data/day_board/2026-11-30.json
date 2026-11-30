@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T18:35:28.383078-05:00",
+  "generated_at": "2026-11-30T18:36:04.903569-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
@@ -851,7 +851,7 @@
           "role": "optional",
           "status": "OK",
           "reason": "live-book poller + today.json (2026-11-30)",
-          "size": 18181351,
+          "size": 18181367,
           "said": "live-book poller + today.json (2026-11-30)",
           "bullets": []
         }
@@ -890,7 +890,7 @@
           "role": "required",
           "status": "OK",
           "reason": "live-book poller + today.json (2026-11-30)",
-          "size": 18181351,
+          "size": 18181367,
           "said": "live-book poller + today.json (2026-11-30)",
           "bullets": []
         },
@@ -2206,6 +2206,59 @@
         }
       ],
       "preview": "5008 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
+    },
+    {
+      "key": "stock_book",
+      "title": "Stock book + green",
+      "date": "2026-11-30",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-11-30T18:36:04.002261-05:00",
+      "files": [
+        {
+          "path": "data/stock_book/2026-11-30_stock_book.after-freeze-2.json",
+          "ok": true,
+          "reason": "",
+          "size": 1259772,
+          "preview": "1d BUY \u2014 \u00b7 SELL EXFY, RBBN, CSIQ, AMBA, HUBG, BLND, SUPX, FUBO"
+        },
+        {
+          "path": "data/stock_book/2026-11-30_green.json",
+          "ok": true,
+          "reason": "",
+          "size": 585,
+          "preview": "green 0 \u00b7 "
+        },
+        {
+          "path": "data/stock_book/2026-11-30_input_health.after-freeze-2.json",
+          "ok": true,
+          "reason": "",
+          "size": 2615,
+          "preview": "keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst"
+        },
+        {
+          "path": "data/stock_book/2026-11-30_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 11648,
+          "preview": "2026-11-30 BUY \u2014 \u00b7 SELL EXFY, RBBN, CSIQ, AMBA, HUBG, BLND, SUPX, FUBO"
+        },
+        {
+          "path": "data/stock_book/latest_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 11648,
+          "preview": "2026-11-30 BUY \u2014 \u00b7 SELL EXFY, RBBN, CSIQ, AMBA, HUBG, BLND, SUPX, FUBO"
+        },
+        {
+          "path": "01_daily/2026-11-30_stock_book.after-freeze-2.md",
+          "ok": true,
+          "reason": "",
+          "size": 53735,
+          "preview": "# Stock book \u2014 2026-11-30\n_Generated 2026-11-30T18:35:38.028131-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+        }
+      ],
+      "preview": "1d BUY \u2014 \u00b7 SELL EXFY, RBBN, CSIQ, AMBA, HUBG, BLND, SUPX, FUBO \u00b7 green 0 \u00b7  \u00b7 keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst \u00b7 2026-11-30 BUY \u2014 \u00b7 SELL EXFY, RBBN, CSIQ, AMBA, HUBG, BLND, SUPX, FUBO \u00b7 2026-11-30 BUY \u2014 \u00b7 SELL EXFY, RBBN, CSIQ, AMBA, HUBG, BLND, SUPX, FUBO \u00b7 # Stock book \u2014 2026-11-30\n_Generated 2026-11-30T18:35:38.028131-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
     }
   ],
   "href": {
@@ -2251,6 +2304,14 @@
       "path": "data/day_board/2026-11-30.json",
       "at": "2026-11-30T18:35:28-05:00",
       "commit_msg": "auto: land peer_rs [2026-11-30]",
+      "workflow": "Stock Book ALL (one-shot)",
+      "run_id": "46536020678",
+      "manifest": "research/input_freeze/2026-11-30/manifest.json"
+    },
+    {
+      "path": "data/day_board/2026-11-30.json",
+      "at": "2026-11-30T18:36:05-05:00",
+      "commit_msg": "auto: land stock_book [2026-11-30]",
       "workflow": "Stock Book ALL (one-shot)",
       "run_id": "46536020678",
       "manifest": "research/input_freeze/2026-11-30/manifest.json"
