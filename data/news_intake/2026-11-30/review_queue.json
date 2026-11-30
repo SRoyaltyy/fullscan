@@ -98,6 +98,502 @@
     ]
   },
   {
+    "document_id": "7f69d6320fa5736e33c397f2",
+    "state": "review",
+    "candidate_classes": [
+      "cat_weather"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "46e46a1882787a18f5ddfd5a",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "f2b737ade61504c11d1456c1",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "8f0e5fa4bfda027514f921ed",
+    "state": "review",
+    "candidate_classes": [
+      "key_person"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "0e6896b1f72c62c9df53e98a",
+    "state": "review",
+    "candidate_classes": [
+      "cat_weather"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "fe6b240ac2a3a4aa6e70eb07",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "8c27a40d66ebf1b91e76c542",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "d33c9400ae97f38afdf0e16f",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "83d748003e17cdf7ff9b755a",
+    "state": "review",
+    "candidate_classes": [
+      "cat_weather"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "59e1c51301f5dec4c509ee25",
+    "state": "review",
+    "candidate_classes": [
+      "blast_cyber"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "cd73da44327dbc4f0fe2fd74",
+    "state": "review",
+    "candidate_classes": [
+      "key_person"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "8bbe7bc020b2062e5822b8ba",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "7df4cefb59f01118b6022066",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "09ac0764a76fc5e133b2fbf3",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "ffe0f6e020ef1c5caf43a4b6",
+    "state": "review",
+    "candidate_classes": [
+      "cat_weather"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "fe2f8acdc01a96fe23340e08",
+    "state": "review",
+    "candidate_classes": [
+      "capital_return"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "52302a873d8261a93bb499b6",
+    "state": "candidate",
+    "candidate_classes": [
+      "access_control"
+    ],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "f31065721ffdf96202cec963",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "7f28aa5c935cb0a49e7e30a2",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "48beaf31eca9ace124b47fde",
+    "state": "review",
+    "candidate_classes": [
+      "cat_weather"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "954c8809d4378384a5ff22a6",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "b466460ce0a66b919eb2b644",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "8cb4618598f6102c7e9c6b1c",
+    "state": "review",
+    "candidate_classes": [
+      "regime_state"
+    ],
+    "review_reasons": []
+  },
+  {
+    "document_id": "1595bee942db17b8af49b0c1",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "db84cb37c197bc43efb26578",
+    "state": "review",
+    "candidate_classes": [
+      "factor_impulse"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "cdd2e5032ac5dc118fd9d091",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "752b4704142cc59025b608a6",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "49fdb9fa3e83991e42272c39",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "d3c78c7a00c44fc87640dffc",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "22c9fd9db99f9a7345cde0da",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "cf7b584c94158e2c4975376d",
+    "state": "review",
+    "candidate_classes": [
+      "factor_impulse"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "867cc68c7fdfca92eec41ea2",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "ae4cbcce87b93d333eea49c3",
+    "state": "review",
+    "candidate_classes": [
+      "cat_weather"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "6f35e1dbbf38e8042908b466",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "daae9583612088b092a0e960",
+    "state": "review",
+    "candidate_classes": [
+      "corporate_action_mna"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "0d362cd594c9f9e9f762e67d",
+    "state": "review",
+    "candidate_classes": [
+      "cat_weather"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "4cf16f9b8f2ee9c80d37343f",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "9483580fef0a20a67143e898",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "fec8fb99318a58d5b2d65313",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "e74eb0d8a28ca722d84cdbda",
+    "state": "review",
+    "candidate_classes": [
+      "cat_weather"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "7e205166496e5bc0dbe332fd",
+    "state": "review",
+    "candidate_classes": [
+      "cat_weather"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "8aca339bfae2b1f5dd4feb37",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "affd302f6fd31055474b909e",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "da16438a610eca423c60b543",
+    "state": "review",
+    "candidate_classes": [
+      "cat_weather"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "0d95ca602b2a4d6b2f7976e2",
+    "state": "review",
+    "candidate_classes": [
+      "cat_weather"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "477207c8d143fe1a35f81651",
+    "state": "review",
+    "candidate_classes": [
+      "cat_weather"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "651f0d4c8c1d70bb3b1959e9",
+    "state": "review",
+    "candidate_classes": [
+      "cat_weather"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "d20867df46af9424fbd76dfa",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "6f34b157aa28b50c1e420b0e",
+    "state": "review",
+    "candidate_classes": [
+      "cat_weather"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "9571acd7c2266b1655a7626a",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "d3230c34e0e125951f7c3140",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "17c935892d625f6193f359e2",
+    "state": "review",
+    "candidate_classes": [
+      "regime_state"
+    ],
+    "review_reasons": []
+  },
+  {
+    "document_id": "1c13787e16aa021df4722817",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "e4465cdae99372ad6ca02f17",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "3c5a08c92f6d322b8462a6b8",
+    "state": "review",
+    "candidate_classes": [
+      "cat_weather"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "ca4a84bf2dc207ce9984cdb1",
+    "state": "review",
+    "candidate_classes": [
+      "blast_cyber"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
     "document_id": "e2f0da13bdad88ffd47a0dc5",
     "state": "review",
     "candidate_classes": [
@@ -105,6 +601,38 @@
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "6a33f34fe3f26f69c9c8848c",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "1fbc6fa4917180c9aeb96b3a",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "e672fc1d262c0fc44f0628b3",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "bd280eb9aa9e380c44220352",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
     ]
   },
   {
@@ -126,6 +654,14 @@
     ]
   },
   {
+    "document_id": "af8f441e4e1f927dcc21e3c3",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "e8b4a618596c6248650966dc",
     "state": "review",
     "candidate_classes": [],
@@ -134,11 +670,51 @@
     ]
   },
   {
+    "document_id": "9e8f11bb05451a5507ab2697",
+    "state": "review",
+    "candidate_classes": [
+      "cat_weather"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "cb8baa60dbf151762eb74b07",
+    "state": "review",
+    "candidate_classes": [
+      "cat_weather"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "a4e573133963ab760b658267",
+    "state": "review",
+    "candidate_classes": [
+      "cat_weather"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
     "document_id": "4354ec2a4c79d624047cdad6",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
       "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "c175a3c47e6babfb68e96425",
+    "state": "review",
+    "candidate_classes": [
+      "cat_weather"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
   {
@@ -152,6 +728,14 @@
     ]
   },
   {
+    "document_id": "308fb49a5d759f5c39df845c",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "58aec73c7af9215e5165a778",
     "state": "review",
     "candidate_classes": [
@@ -162,13 +746,11 @@
     ]
   },
   {
-    "document_id": "74986cbbdd2a299d4ce10baf",
+    "document_id": "9bb28cef7bd682abe5ae6ffa",
     "state": "review",
-    "candidate_classes": [
-      "factor_impulse"
-    ],
+    "candidate_classes": [],
     "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
+      "no lexical match; open-set review"
     ]
   },
   {
@@ -177,6 +759,16 @@
     "candidate_classes": [],
     "review_reasons": [
       "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "0b14042fedf97d32781bdc17",
+    "state": "review",
+    "candidate_classes": [
+      "cat_weather"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
   {
@@ -196,6 +788,16 @@
     ]
   },
   {
+    "document_id": "affb469ad4aed10635fcac7e",
+    "state": "review",
+    "candidate_classes": [
+      "factor_impulse"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
     "document_id": "554f205e1ffd14f9c224220a",
     "state": "review",
     "candidate_classes": [
@@ -206,9 +808,29 @@
     ]
   },
   {
-    "document_id": "3c53913e6d1cdfeb47f4fcc3",
+    "document_id": "037393e4db8e7600448f5473",
     "state": "review",
     "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "cd6982ade0fc70edf01fe338",
+    "state": "review",
+    "candidate_classes": [
+      "factor_impulse"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "899bd2414e08be1259acb48d",
+    "state": "candidate",
+    "candidate_classes": [
+      "print_vs_priced"
+    ],
     "review_reasons": [
       "no lexical match; open-set review"
     ]
@@ -258,16 +880,6 @@
     ]
   },
   {
-    "document_id": "651f0d4c8c1d70bb3b1959e9",
-    "state": "review",
-    "candidate_classes": [
-      "cat_weather"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
     "document_id": "a3b7af95921ff71f5a1e2eb2",
     "state": "review",
     "candidate_classes": [
@@ -312,7 +924,7 @@
     ]
   },
   {
-    "document_id": "a9cc31fb163ec2406f08134e",
+    "document_id": "ce3c3e03fc40e02185907fcd",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -330,10 +942,36 @@
     ]
   },
   {
+    "document_id": "bf087fc31d9361cebcfbe530",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "9d254e8437b2fe20a97b5226",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "dd3786d9d921fbaa902e34d6",
     "state": "review",
     "candidate_classes": [
       "cat_weather"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "ecd5e4ed372893a3026d8067",
+    "state": "review",
+    "candidate_classes": [
+      "factor_impulse"
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
@@ -384,14 +1022,6 @@
     ]
   },
   {
-    "document_id": "d484f3ad9b6852bcfadf6b5f",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "85f82faa3b497a942ea9cf71",
     "state": "review",
     "candidate_classes": [],
@@ -407,6 +1037,14 @@
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "c508ac68f0528a8cd024b74e",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
     ]
   },
   {
@@ -428,7 +1066,7 @@
     ]
   },
   {
-    "document_id": "630c0c2d7eb9babbef5e60f0",
+    "document_id": "964cad5296b17ace2a37beae",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -445,14 +1083,6 @@
   },
   {
     "document_id": "c75ef0be7591a31d458528b1",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "ce3c3e03fc40e02185907fcd",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -493,6 +1123,14 @@
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "2c6ffd784d5f2031fc52c33f",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
     ]
   },
   {
@@ -576,6 +1214,14 @@
     ]
   },
   {
+    "document_id": "fb710f7425cfe4b5d643faa2",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "a67d37cc5feb61527bd6a178",
     "state": "review",
     "candidate_classes": [
@@ -614,11 +1260,13 @@
     ]
   },
   {
-    "document_id": "9e4824b72c57c64e54c56f6d",
+    "document_id": "364c9259411cb05069355682",
     "state": "review",
-    "candidate_classes": [],
+    "candidate_classes": [
+      "corporate_action_mna"
+    ],
     "review_reasons": [
-      "no lexical match; open-set review"
+      "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
   {
@@ -640,11 +1288,13 @@
     ]
   },
   {
-    "document_id": "4c95db68f9503255c72e4493",
+    "document_id": "b77d16ce80c2211ddf1acc1d",
     "state": "review",
-    "candidate_classes": [],
+    "candidate_classes": [
+      "cat_weather"
+    ],
     "review_reasons": [
-      "no lexical match; open-set review"
+      "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
   {
@@ -714,16 +1364,6 @@
     ]
   },
   {
-    "document_id": "a4e573133963ab760b658267",
-    "state": "review",
-    "candidate_classes": [
-      "cat_weather"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
     "document_id": "61f2591d91fcebcdba6d8fa2",
     "state": "review",
     "candidate_classes": [
@@ -764,16 +1404,6 @@
     ]
   },
   {
-    "document_id": "6f34b157aa28b50c1e420b0e",
-    "state": "review",
-    "candidate_classes": [
-      "cat_weather"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
     "document_id": "3033cc480fc6d84f245cffae",
     "state": "review",
     "candidate_classes": [],
@@ -797,6 +1427,14 @@
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "aa50bf005d2468dd9d517a52",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
     ]
   },
   {
@@ -824,16 +1462,6 @@
       "regime_state"
     ],
     "review_reasons": []
-  },
-  {
-    "document_id": "b85008e12a90385d3be23af0",
-    "state": "review",
-    "candidate_classes": [
-      "cat_weather"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
   },
   {
     "document_id": "854b4203a03b939e20b42f92",
@@ -876,6 +1504,14 @@
     ]
   },
   {
+    "document_id": "a579d56924d1b9a1a36cf9f8",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "bbe5e33b4427790fadb21b4b",
     "state": "review",
     "candidate_classes": [],
@@ -893,6 +1529,16 @@
   },
   {
     "document_id": "76d14b3fed1d1a6ae84ff622",
+    "state": "review",
+    "candidate_classes": [
+      "cat_weather"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "0f0487ed22a1c0c74647ec50",
     "state": "review",
     "candidate_classes": [
       "cat_weather"
@@ -962,6 +1608,14 @@
     ]
   },
   {
+    "document_id": "0b202d15043f0b494b583327",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "ce2bf1aaa056f8fce5061ac8",
     "state": "review",
     "candidate_classes": [],
@@ -978,7 +1632,7 @@
     ]
   },
   {
-    "document_id": "e8217f12c3d338d245f3584d",
+    "document_id": "01bbea74e927f2811c1c5a77",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -1021,24 +1675,6 @@
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
-    "document_id": "f6457da64a7282831f564c50",
-    "state": "review",
-    "candidate_classes": [
-      "key_person"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
-    "document_id": "666ad14b72dbd23b308b1f08",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
     ]
   },
   {
@@ -1116,14 +1752,6 @@
     ]
   },
   {
-    "document_id": "a64c04655fc9caba71ddc3d4",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "3dbf995fa20a334ce5b9dc7f",
     "state": "review",
     "candidate_classes": [
@@ -1162,7 +1790,7 @@
     ]
   },
   {
-    "document_id": "a0c6ad711707182b8e753861",
+    "document_id": "f4645447863748ba845000a0",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -1196,6 +1824,14 @@
     ]
   },
   {
+    "document_id": "050b55ce0b4ca60f7d679691",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "afdf6c02ded733d8f734d785",
     "state": "review",
     "candidate_classes": [
@@ -1221,14 +1857,6 @@
   },
   {
     "document_id": "40b1561371a7b9922eb29af6",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "1639260aaf69ac091b172c3e",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -1282,6 +1910,24 @@
     ]
   },
   {
+    "document_id": "31e0f073127067bd40a724f6",
+    "state": "review",
+    "candidate_classes": [
+      "corporate_action_mna"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "9fa0b67b6f71c809d2ba2303",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "0e6ce75df3a78ef4a14b5f92",
     "state": "review",
     "candidate_classes": [
@@ -1292,7 +1938,7 @@
     ]
   },
   {
-    "document_id": "a9f09ad786d8bc4fe852b118",
+    "document_id": "54719d12d5207e0eadcc3ca9",
     "state": "review",
     "candidate_classes": [
       "listing_flow",
@@ -1337,25 +1983,17 @@
     ]
   },
   {
-    "document_id": "1f7be34103c10b7f2928b83f",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "d05a542a109e142aec3509dc",
+    "document_id": "b8d0d36378c91391baa1c1ae",
     "state": "review",
     "candidate_classes": [
-      "factor_impulse"
+      "input_cost"
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
   {
-    "document_id": "954c8809d4378384a5ff22a6",
+    "document_id": "1f7be34103c10b7f2928b83f",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -1397,6 +2035,16 @@
     ]
   },
   {
+    "document_id": "116c140c3337aeee8510a81a",
+    "state": "review",
+    "candidate_classes": [
+      "regime_break"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
     "document_id": "54ca8e531a63f0e21529dc3f",
     "state": "review",
     "candidate_classes": [
@@ -1415,9 +2063,11 @@
     ]
   },
   {
-    "document_id": "4d86a71f89680a841a614bcb",
-    "state": "review",
-    "candidate_classes": [],
+    "document_id": "8a61121fc4ce1d4061fa722a",
+    "state": "candidate",
+    "candidate_classes": [
+      "print_vs_priced"
+    ],
     "review_reasons": [
       "no lexical match; open-set review"
     ]
@@ -1433,7 +2083,7 @@
     ]
   },
   {
-    "document_id": "ce31d136b80ea9a266efe75a",
+    "document_id": "9a8f710c832739cd1019ffee",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -1525,14 +2175,6 @@
     ]
   },
   {
-    "document_id": "d8c1990bed930a85a1b2daff",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "8734073146315e0ab058dc0f",
     "state": "review",
     "candidate_classes": [],
@@ -1607,6 +2249,14 @@
     ]
   },
   {
+    "document_id": "05347a2544527359742091e8",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "a048f94ebeadd8ebc5ec9521",
     "state": "review",
     "candidate_classes": [],
@@ -1624,6 +2274,14 @@
   },
   {
     "document_id": "eea0fc35c39ab3bd2b342b93",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "65c399c761248ea99a1c5d30",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -1677,14 +2335,6 @@
     ]
   },
   {
-    "document_id": "3dd132c9cb97e584440a7b7e",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "5d5567649e59ead36599ba27",
     "state": "review",
     "candidate_classes": [],
@@ -1721,13 +2371,21 @@
     ]
   },
   {
-    "document_id": "ad4848e5c36bcdc6ba2e0fcf",
+    "document_id": "c63c05e6605acca17246d12a",
     "state": "review",
     "candidate_classes": [
-      "print_vs_priced"
+      "listing_flow"
     ],
     "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
+      "Event stage requires review: prospective_or_proposed"
+    ]
+  },
+  {
+    "document_id": "14476b093a41a74ff0eefb65",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
     ]
   },
   {
@@ -1738,14 +2396,6 @@
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
-    "document_id": "3697220be3aed2c3fc7bc03d",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
     ]
   },
   {
@@ -1789,7 +2439,7 @@
     ]
   },
   {
-    "document_id": "923ce4a3501f9b5f1cf4eb3b",
+    "document_id": "c3b91f7fcc73107e596e2e20",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -1833,14 +2483,6 @@
     ]
   },
   {
-    "document_id": "64f69f9bb6b910335158b5d6",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "bc350a31a2076e4f035a5946",
     "state": "review",
     "candidate_classes": [],
@@ -1864,16 +2506,6 @@
     "state": "review",
     "candidate_classes": [
       "corporate_action_mna"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
-    "document_id": "7bda493dc407a227cd52cb94",
-    "state": "review",
-    "candidate_classes": [
-      "capital_return"
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
@@ -1978,6 +2610,16 @@
     ]
   },
   {
+    "document_id": "2832a5fdee4b4aa8a560114b",
+    "state": "candidate",
+    "candidate_classes": [
+      "corporate_action_mna"
+    ],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "fe6937634c98d47fe95ecaa5",
     "state": "review",
     "candidate_classes": [],
@@ -2038,6 +2680,14 @@
     ]
   },
   {
+    "document_id": "256c5798ba31cb79b90e1418",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "265f8b42e95200a5ff6f55cf",
     "state": "review",
     "candidate_classes": [],
@@ -2059,6 +2709,16 @@
     "candidate_classes": [],
     "review_reasons": [
       "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "71484765420f1f125c31e995",
+    "state": "review",
+    "candidate_classes": [
+      "inventory_print"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
   {
@@ -2096,15 +2756,7 @@
     ]
   },
   {
-    "document_id": "56d12c3e3102aec51c2b49ab",
-    "state": "review",
-    "candidate_classes": [
-      "regime_state"
-    ],
-    "review_reasons": []
-  },
-  {
-    "document_id": "51ffe53cb0e84e56941f432f",
+    "document_id": "a9d27522325c927423518112",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -2112,7 +2764,17 @@
     ]
   },
   {
-    "document_id": "a9d27522325c927423518112",
+    "document_id": "b30217a38584868697bda60e",
+    "state": "review",
+    "candidate_classes": [
+      "print_vs_priced"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "a0349751be6ddc4ca6bbd3e5",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -2129,6 +2791,14 @@
   },
   {
     "document_id": "d842cd760bcde5d4b96373e0",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "abc2067f4731ca9a247a8c93",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -2294,17 +2964,17 @@
     ]
   },
   {
-    "document_id": "5ea538f92a24706ed92b40cf",
-    "state": "review",
+    "document_id": "5eb9bde51e980ac9f2346bfc",
+    "state": "candidate",
     "candidate_classes": [
-      "key_person"
+      "market_structure"
     ],
     "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
+      "no lexical match; open-set review"
     ]
   },
   {
-    "document_id": "f06e069cb2f98bf9529b9c63",
+    "document_id": "5ea538f92a24706ed92b40cf",
     "state": "review",
     "candidate_classes": [
       "key_person"
@@ -2416,24 +3086,6 @@
     ]
   },
   {
-    "document_id": "2175ac833349755bdf49447d",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "da35ab794dead3188dddab1b",
-    "state": "review",
-    "candidate_classes": [
-      "corporate_action_spinoff"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
     "document_id": "965b2fee1dc1273e52494446",
     "state": "review",
     "candidate_classes": [],
@@ -2468,29 +3120,21 @@
     ]
   },
   {
-    "document_id": "f6441931d529429869c93742",
-    "state": "candidate",
-    "candidate_classes": [
-      "activist_campaign"
-    ],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "edf5a488a58485ffb1a5ac53",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "5b8533e3a4c40bce5cf49614",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
       "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "52564789769fe3acc4985bfe",
+    "state": "review",
+    "candidate_classes": [
+      "tax_fiscal"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
   {
@@ -2504,17 +3148,7 @@
     ]
   },
   {
-    "document_id": "2bf235b6866f288acd3b2e3f",
-    "state": "review",
-    "candidate_classes": [
-      "tax_fiscal"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
-    "document_id": "3dec66043426150be17b82da",
+    "document_id": "857bee6bb2356c6f86a05cb0",
     "state": "review",
     "candidate_classes": [
       "print_vs_priced"
@@ -2543,14 +3177,6 @@
   },
   {
     "document_id": "9e3c65751c6bd5a503cf7f49",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "bde56347fcb6ea50ded8fe31",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -2602,16 +3228,6 @@
     ]
   },
   {
-    "document_id": "707230c16160aa0674b64293",
-    "state": "review",
-    "candidate_classes": [
-      "cat_weather"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
     "document_id": "598089b084acec38b85a16b8",
     "state": "review",
     "candidate_classes": [
@@ -2619,14 +3235,6 @@
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
-    "document_id": "6f35e1dbbf38e8042908b466",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
     ]
   },
   {
@@ -2665,6 +3273,14 @@
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "0a6cf48914d4b8851e2f1c89",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
     ]
   },
   {
@@ -2710,7 +3326,7 @@
     ]
   },
   {
-    "document_id": "dfdd51822565e51db306fe4e",
+    "document_id": "eecf59e3437e82e46df84cf7",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -2718,7 +3334,7 @@
     ]
   },
   {
-    "document_id": "eecf59e3437e82e46df84cf7",
+    "document_id": "50ad71903e4e60b73c05b79f",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -2746,7 +3362,7 @@
     ]
   },
   {
-    "document_id": "10dda70aea444c040cb88d00",
+    "document_id": "a5fbe401d789ff76b4176e9d",
     "state": "review",
     "candidate_classes": [
       "listing_flow"
@@ -2756,15 +3372,17 @@
     ]
   },
   {
-    "document_id": "bd6541c0a18470a96287a634",
+    "document_id": "c9a918613ba52e56e1e628e3",
     "state": "review",
-    "candidate_classes": [],
+    "candidate_classes": [
+      "tax_fiscal"
+    ],
     "review_reasons": [
-      "no lexical match; open-set review"
+      "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
   {
-    "document_id": "d6751941979b9023db1dd994",
+    "document_id": "bd6541c0a18470a96287a634",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -2812,16 +3430,6 @@
     ]
   },
   {
-    "document_id": "528cff981bdb3ba85d780a66",
-    "state": "review",
-    "candidate_classes": [
-      "key_person"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
     "document_id": "c06e4f4ab729ed3ed0a72cc2",
     "state": "review",
     "candidate_classes": [
@@ -2856,6 +3464,16 @@
     ]
   },
   {
+    "document_id": "a66b37b924e221a2691a13ff",
+    "state": "review",
+    "candidate_classes": [
+      "corporate_action_mna"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
     "document_id": "a1b911d63e99a1b0aae9d86c",
     "state": "review",
     "candidate_classes": [],
@@ -2882,6 +3500,14 @@
     ]
   },
   {
+    "document_id": "9b8042964f882a481f5ad74d",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "63377449f363bd2b2955d809",
     "state": "review",
     "candidate_classes": [
@@ -2892,6 +3518,14 @@
     ]
   },
   {
+    "document_id": "28521bbf004ed3d1f42967f4",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "0d83ef15ae520fdb83d4ed5b",
     "state": "candidate",
     "candidate_classes": [
@@ -2899,16 +3533,6 @@
     ],
     "review_reasons": [
       "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "418d0857967477953def894d",
-    "state": "review",
-    "candidate_classes": [
-      "tax_fiscal"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
   {
@@ -2966,24 +3590,6 @@
     ]
   },
   {
-    "document_id": "fa4f2ec266db017da4513432",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "0afc8a2096708dc5920b7142",
-    "state": "review",
-    "candidate_classes": [
-      "cat_weather"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
     "document_id": "ff8eabc02cbbfbed7f1965a5",
     "state": "review",
     "candidate_classes": [
@@ -3005,14 +3611,6 @@
     "candidate_classes": [
       "access_control"
     ],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "0ce0e76b1e7f60300fae6989",
-    "state": "review",
-    "candidate_classes": [],
     "review_reasons": [
       "no lexical match; open-set review"
     ]
@@ -3045,14 +3643,6 @@
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
-    "document_id": "c79e8edeb0fbad9c12fdf9fb",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
     ]
   },
   {
@@ -3136,11 +3726,9 @@
   {
     "document_id": "7c54c5e4a3c22fc2169b4225",
     "state": "review",
-    "candidate_classes": [
-      "cat_weather"
-    ],
+    "candidate_classes": [],
     "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
+      "no lexical match; open-set review"
     ]
   },
   {
@@ -3152,6 +3740,16 @@
     ]
   },
   {
+    "document_id": "cd3c04e208dbb83daf2698b7",
+    "state": "review",
+    "candidate_classes": [
+      "corporate_action_spinoff"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
     "document_id": "9757fc93637075fd5ebfee5c",
     "state": "review",
     "candidate_classes": [],
@@ -3160,7 +3758,23 @@
     ]
   },
   {
+    "document_id": "f4ab31dcda55fdee41ccada4",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "a3b6680966da4ae3b5e7bc2b",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "fe2e8ce3d3f9015540c4f6bc",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -3202,7 +3816,7 @@
     "review_reasons": []
   },
   {
-    "document_id": "30ee281c9557819b5345538d",
+    "document_id": "1cd10435023439e3baa46f87",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -3228,9 +3842,11 @@
   {
     "document_id": "387a7d3ccf1d059fc105dd64",
     "state": "review",
-    "candidate_classes": [],
+    "candidate_classes": [
+      "cat_weather"
+    ],
     "review_reasons": [
-      "no lexical match; open-set review"
+      "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
   {
@@ -3270,16 +3886,6 @@
     ]
   },
   {
-    "document_id": "9ff1b30b0b45792e28cd193e",
-    "state": "review",
-    "candidate_classes": [
-      "listing_flow"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
     "document_id": "85f4b26941fff583aac8fd7c",
     "state": "candidate",
     "candidate_classes": [
@@ -3308,6 +3914,16 @@
     ]
   },
   {
+    "document_id": "452d0b16f6932e70c9022053",
+    "state": "review",
+    "candidate_classes": [
+      "listing_flow"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
     "document_id": "a0e80d9f834365b49e453e55",
     "state": "review",
     "candidate_classes": [],
@@ -3316,15 +3932,7 @@
     ]
   },
   {
-    "document_id": "6baaa3321527e990524bd888",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "8853c0f3c2e08d3792087aeb",
+    "document_id": "c79d1f789bc89c8a14bf44c4",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -3386,23 +3994,7 @@
     ]
   },
   {
-    "document_id": "9e68ce06da7a6fdea7fa3ab9",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "8d362b17d53b11b6bc127066",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "7e18b4308bb2b904890769c5",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -3466,15 +4058,7 @@
     ]
   },
   {
-    "document_id": "7a8056ca5d11450fab2a3e11",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "98714030d5c11f074aca9996",
+    "document_id": "5c7862fd9be8b4060e3b113d",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -3526,22 +4110,6 @@
     ]
   },
   {
-    "document_id": "3e4d497695de7ef6276525f3",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "ac3df44d14dbf11bf856526a",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "2debd6fe0e5c37a37384ae2a",
     "state": "review",
     "candidate_classes": [
@@ -3560,13 +4128,11 @@
     ]
   },
   {
-    "document_id": "946e7ace05e2c1fdf484a51b",
+    "document_id": "42647f8f6e3674e573c31040",
     "state": "review",
-    "candidate_classes": [
-      "cat_weather"
-    ],
+    "candidate_classes": [],
     "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
+      "no lexical match; open-set review"
     ]
   },
   {
@@ -3656,16 +4222,6 @@
     ]
   },
   {
-    "document_id": "b74b3c1c1b196087186655c0",
-    "state": "review",
-    "candidate_classes": [
-      "capital_return"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
     "document_id": "ef4944d11247c6e23cfcb52d",
     "state": "review",
     "candidate_classes": [],
@@ -3700,6 +4256,15 @@
     ]
   },
   {
+    "document_id": "400c4fe09a2fdbf5c7a7f4d6",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "packaging; retain embedded event for review",
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "c52dad747cfb9acc7ebb78b4",
     "state": "review",
     "candidate_classes": [
@@ -3718,7 +4283,7 @@
     ]
   },
   {
-    "document_id": "3b966f47189ff3ce6e3a351c",
+    "document_id": "73a730476dc9d9da88e63877",
     "state": "review",
     "candidate_classes": [
       "tax_fiscal"
@@ -3816,6 +4381,14 @@
     "review_reasons": []
   },
   {
+    "document_id": "06ec6535a823271ec5c072c6",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "19e271bd762424e776e1b3ad",
     "state": "review",
     "candidate_classes": [
@@ -3837,16 +4410,6 @@
     "candidate_classes": [],
     "review_reasons": [
       "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "aafb695e8ec436bffc6ac223",
-    "state": "review",
-    "candidate_classes": [
-      "corporate_action_spinoff"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
   {
@@ -3936,14 +4499,6 @@
     ]
   },
   {
-    "document_id": "918e8fbb20e5a201357a7e4a",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "1b85a3c4ccee4dd3a15e079b",
     "state": "review",
     "candidate_classes": [],
@@ -3992,6 +4547,14 @@
     ]
   },
   {
+    "document_id": "cdbf1496ed199e8d9468799b",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "86a31a6dba0701900a4d0033",
     "state": "review",
     "candidate_classes": [],
@@ -4007,14 +4570,6 @@
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
-    "document_id": "b28dee904633a29a707edb6f",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
     ]
   },
   {
@@ -4116,7 +4671,7 @@
     ]
   },
   {
-    "document_id": "1c3d3a128c95d2a86972515b",
+    "document_id": "e1190405a724cd92932a4652",
     "state": "review",
     "candidate_classes": [
       "corporate_action_mna"
@@ -4280,19 +4835,19 @@
     ]
   },
   {
-    "document_id": "f1fe6650126903b5e381a3cd",
-    "state": "review",
-    "candidate_classes": [
-      "cat_weather"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
     "document_id": "0b8f5b17cb7a42b2a658393f",
     "state": "review",
     "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "80a4b99bee32098973ec3257",
+    "state": "candidate",
+    "candidate_classes": [
+      "access_control"
+    ],
     "review_reasons": [
       "no lexical match; open-set review"
     ]
@@ -4309,14 +4864,6 @@
   },
   {
     "document_id": "7eded4e79bb6119b673fb7e0",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "09ee29f42ece4edbd7cc1198",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -4354,6 +4901,16 @@
     ]
   },
   {
+    "document_id": "21fe8329276bd865bc87205a",
+    "state": "review",
+    "candidate_classes": [
+      "corporate_action_spinoff"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
     "document_id": "74b6c4377ce399a4e05f5ccf",
     "state": "review",
     "candidate_classes": [],
@@ -4369,14 +4926,6 @@
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
-    "document_id": "ef3f18b1452bcc3affd3bfc6",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
     ]
   },
   {
@@ -4468,14 +5017,6 @@
     ]
   },
   {
-    "document_id": "9c91c31576ed47e8d0f7c9f2",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "a7b1fec1aa359c2840b33ef8",
     "state": "review",
     "candidate_classes": [
@@ -4514,16 +5055,6 @@
     ]
   },
   {
-    "document_id": "ef94f8ede601a4efad7d5864",
-    "state": "review",
-    "candidate_classes": [
-      "corporate_action_mna"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
     "document_id": "5bfb2637496c48308bb0f61c",
     "state": "review",
     "candidate_classes": [
@@ -4535,14 +5066,6 @@
   },
   {
     "document_id": "b35f7632378578b7f1f8cd2f",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "069960a67cca19e38fa0a53a",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -4598,16 +5121,6 @@
     ]
   },
   {
-    "document_id": "b7b52172730c651757296ca0",
-    "state": "review",
-    "candidate_classes": [
-      "listing_flow"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
     "document_id": "b863957b45ca309d7089e3c4",
     "state": "review",
     "candidate_classes": [],
@@ -4644,6 +5157,14 @@
     ]
   },
   {
+    "document_id": "d2ec64bfb682d24a15eae82f",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "064777ec02d497071f1b810b",
     "state": "review",
     "candidate_classes": [
@@ -4663,6 +5184,14 @@
   },
   {
     "document_id": "8f5f11ebbe27fdedcdf9afa2",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "253a211be08c7e809c1c66a5",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -4722,11 +5251,27 @@
     ]
   },
   {
+    "document_id": "06be2c77dd90f76b3bd17714",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "d8456e9e4ec17729072f8122",
     "state": "candidate",
     "candidate_classes": [
       "product_harm"
     ],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "47a1b8188de7b2d7b2468fb0",
+    "state": "review",
+    "candidate_classes": [],
     "review_reasons": [
       "no lexical match; open-set review"
     ]
@@ -4762,39 +5307,29 @@
     ]
   },
   {
-    "document_id": "3358ca5e1423fef293d8b3bc",
-    "state": "review",
-    "candidate_classes": [
-      "key_person"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
-    "document_id": "141066c72fc9fe25dc7bc74b",
-    "state": "review",
-    "candidate_classes": [
-      "key_person"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
-    "document_id": "0e36536ce13ab7a032dd20c1",
-    "state": "review",
-    "candidate_classes": [
-      "key_person"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
     "document_id": "6d0f085e5669b82d5eeed3f9",
     "state": "review",
     "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "ced1d9471e8b69e67e62d482",
+    "state": "candidate",
+    "candidate_classes": [
+      "guidance"
+    ],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "6d6e50b8c7801f4d52ee589f",
+    "state": "candidate",
+    "candidate_classes": [
+      "print_vs_priced"
+    ],
     "review_reasons": [
       "no lexical match; open-set review"
     ]
@@ -4836,14 +5371,6 @@
     ]
   },
   {
-    "document_id": "5c74d295d5a61c81e6b748cc",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "5c8e71a2fdd61ddf207f6325",
     "state": "review",
     "candidate_classes": [],
@@ -4853,14 +5380,6 @@
   },
   {
     "document_id": "e6456e0d42f628b814f97313",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "50f5a99ee8dd9662c3e2b817",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -4891,7 +5410,8 @@
     "document_id": "ad39d529e79527b644bbd4e1",
     "state": "review",
     "candidate_classes": [
-      "print_vs_priced"
+      "print_vs_priced",
+      "factor_impulse"
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
@@ -4901,16 +5421,6 @@
     "document_id": "2ed39b41dec337beec66c1ac",
     "state": "review",
     "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "80a4b99bee32098973ec3257",
-    "state": "candidate",
-    "candidate_classes": [
-      "access_control"
-    ],
     "review_reasons": [
       "no lexical match; open-set review"
     ]
@@ -5000,7 +5510,7 @@
     ]
   },
   {
-    "document_id": "0b323bba32b0fd09e4d2d86a",
+    "document_id": "35d2f4f4980e07ac176da9c8",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -5074,17 +5584,7 @@
     ]
   },
   {
-    "document_id": "71485b607740dfda5944615b",
-    "state": "candidate",
-    "candidate_classes": [
-      "corporate_action_mna"
-    ],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "c1440326e493201474743366",
+    "document_id": "0296e10733b82fddb129cad7",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -5093,14 +5593,6 @@
   },
   {
     "document_id": "8f9d9bcd04cb2d9db33eac8e",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "dcf859308360e8927d3048bb",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -5130,6 +5622,14 @@
       "statement_public"
     ],
     "review_reasons": []
+  },
+  {
+    "document_id": "d0968dbda8a4ace48be0a85d",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
   },
   {
     "document_id": "c25cf919a95af1c411c0775d",
@@ -5166,7 +5666,7 @@
     ]
   },
   {
-    "document_id": "9ab01e06ea0601d1a6b5dbd8",
+    "document_id": "ce8d48a8f12f40da4442e79b",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -5174,7 +5674,7 @@
     ]
   },
   {
-    "document_id": "48b526b27ec61a5d39a25445",
+    "document_id": "9ab01e06ea0601d1a6b5dbd8",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -5193,6 +5693,14 @@
   },
   {
     "document_id": "09169fd81ab4adacbb41448b",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "9ec9744084c1c831d41d2a3e",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -5274,16 +5782,6 @@
     ]
   },
   {
-    "document_id": "4c117b11078d86818ae3e5aa",
-    "state": "review",
-    "candidate_classes": [
-      "corporate_action_spinoff"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
     "document_id": "7090142413a43bc5f4fadf9a",
     "state": "review",
     "candidate_classes": [],
@@ -5309,14 +5807,6 @@
   },
   {
     "document_id": "84fc6442423d53c2e3a0f155",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "086d37938ae99466271c1b97",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -5403,14 +5893,6 @@
     ]
   },
   {
-    "document_id": "bbc773cf0017b6235f5d71c1",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "dfb8b34ba0214a340b2e934f",
     "state": "review",
     "candidate_classes": [
@@ -5491,6 +5973,14 @@
     ]
   },
   {
+    "document_id": "0b37cc2587285071aad275b5",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "5a54a525ab940018cba11677",
     "state": "review",
     "candidate_classes": [
@@ -5508,14 +5998,6 @@
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
-    "document_id": "04a8f15c91759e3699ec0855",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
     ]
   },
   {
@@ -5567,11 +6049,21 @@
     ]
   },
   {
-    "document_id": "51717655790e35c538269381",
+    "document_id": "68b72c097e28d13c25480a17",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
       "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "5ec6ae3164e0266b33bd2f4a",
+    "state": "review",
+    "candidate_classes": [
+      "flow_index"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
   {
@@ -5639,6 +6131,16 @@
     ]
   },
   {
+    "document_id": "f078b34633a75bc742c0e559",
+    "state": "review",
+    "candidate_classes": [
+      "corporate_action_mna"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
     "document_id": "c6385ceb8eec8b46ada3aaa9",
     "state": "review",
     "candidate_classes": [],
@@ -5682,17 +6184,6 @@
     ]
   },
   {
-    "document_id": "4cb3b8e3b3bf9b0ed7bea4dc",
-    "state": "review",
-    "candidate_classes": [
-      "corporate_action_spinoff",
-      "listing_flow"
-    ],
-    "review_reasons": [
-      "Event stage requires review: prospective_or_proposed"
-    ]
-  },
-  {
     "document_id": "64e733e92bc86151f96221b3",
     "state": "review",
     "candidate_classes": [],
@@ -5701,7 +6192,25 @@
     ]
   },
   {
+    "document_id": "f7e50139e446449b0adb2125",
+    "state": "review",
+    "candidate_classes": [
+      "blast_legal"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
     "document_id": "4d0a2c30ab85c217278d01bc",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "6ed504ebb477e24c4c4f2691",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -5756,24 +6265,6 @@
     ]
   },
   {
-    "document_id": "58c0911cc9e209d76bbf1548",
-    "state": "review",
-    "candidate_classes": [
-      "cat_weather"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
-    "document_id": "cf52bcf6200a592eadcd0765",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "568fb07323c9d8332fb02504",
     "state": "review",
     "candidate_classes": [],
@@ -5798,6 +6289,14 @@
     ]
   },
   {
+    "document_id": "cbd64b5b1fcfcb7fb3e32304",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "6aee9d60456b7905d1d3d945",
     "state": "review",
     "candidate_classes": [],
@@ -5810,16 +6309,6 @@
     "state": "candidate",
     "candidate_classes": [
       "corporate_action_mna"
-    ],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "b5e16cfbab908dffdb8dbe1f",
-    "state": "candidate",
-    "candidate_classes": [
-      "guidance"
     ],
     "review_reasons": [
       "no lexical match; open-set review"
@@ -5876,14 +6365,6 @@
     ]
   },
   {
-    "document_id": "d14fea5863cb9f8e98d3ae17",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "c3dabc225fe9689663000faf",
     "state": "review",
     "candidate_classes": [],
@@ -5932,6 +6413,16 @@
     ]
   },
   {
+    "document_id": "cdb12ff965e185c93adc17ed",
+    "state": "review",
+    "candidate_classes": [
+      "corporate_action_spinoff"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
     "document_id": "1e5df70694fc4d1184b78108",
     "state": "review",
     "candidate_classes": [],
@@ -5951,6 +6442,14 @@
   },
   {
     "document_id": "2431d64d6b664c5cc921ffe7",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "a2d947ce206954eb868b55fb",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -6128,6 +6627,14 @@
     ]
   },
   {
+    "document_id": "b88e7d61fa41344e0ad30c75",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "a34fc6dc5b7a797fbf1a4e1e",
     "state": "review",
     "candidate_classes": [],
@@ -6162,7 +6669,17 @@
     ]
   },
   {
-    "document_id": "fb7b138a6f209f3c925badb5",
+    "document_id": "1f01552c9884fd268df3666f",
+    "state": "review",
+    "candidate_classes": [
+      "key_person"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "b82c1cb90f94ea9992ab1fd8",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -6183,14 +6700,6 @@
     "candidate_classes": [
       "corporate_action_mna"
     ],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "fc01cf4e39f34cbc95c9efd9",
-    "state": "review",
-    "candidate_classes": [],
     "review_reasons": [
       "no lexical match; open-set review"
     ]
@@ -6362,6 +6871,22 @@
     ]
   },
   {
+    "document_id": "81bc99c879660584498aadbb",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "6569746caed66fd2325f1eb5",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "0ebb06543375e77eeef36f58",
     "state": "review",
     "candidate_classes": [],
@@ -6373,6 +6898,16 @@
     "document_id": "04ffb36500a8362017627d08",
     "state": "review",
     "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "b5ccd94ef763a7be6d7d14e9",
+    "state": "candidate",
+    "candidate_classes": [
+      "corporate_action_mna"
+    ],
     "review_reasons": [
       "no lexical match; open-set review"
     ]
@@ -6439,16 +6974,6 @@
     "candidate_classes": [],
     "review_reasons": [
       "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "f4999c99fb60b7353e6abfd0",
-    "state": "review",
-    "candidate_classes": [
-      "corporate_action_spinoff"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
   {
@@ -6549,6 +7074,14 @@
   },
   {
     "document_id": "f1dc5a8267ccb19a9bb743b8",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "ce31d136b80ea9a266efe75a",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -6758,24 +7291,6 @@
     ]
   },
   {
-    "document_id": "b8af8d928fd47b0334ada75e",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "e360457b61f78caa8b4d305e",
-    "state": "review",
-    "candidate_classes": [
-      "corporate_action_spinoff"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
     "document_id": "c91a192de935f0c025a392d1",
     "state": "review",
     "candidate_classes": [],
@@ -6902,6 +7417,14 @@
     "review_reasons": []
   },
   {
+    "document_id": "fce3405dc4ea8bd21bed2771",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "418e516a89f0ed8ee3238c12",
     "state": "review",
     "candidate_classes": [
@@ -6938,7 +7461,7 @@
     ]
   },
   {
-    "document_id": "2995a3ba203e0b981a02ca6b",
+    "document_id": "8f12532f796eff5006c900ca",
     "state": "review",
     "candidate_classes": [
       "tax_fiscal"
@@ -7040,24 +7563,6 @@
     ]
   },
   {
-    "document_id": "03b5b9e0f53fe7e412cf937c",
-    "state": "review",
-    "candidate_classes": [
-      "credit_funding"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
-    "document_id": "1ef0987ccdc98a68c17ce160",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "bc0f4665730e07cc3f69e024",
     "state": "review",
     "candidate_classes": [],
@@ -7066,29 +7571,11 @@
     ]
   },
   {
-    "document_id": "3b5948177a941984c44c944b",
+    "document_id": "84dd11c83afbed33196b0317",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
       "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "11d473331ccf6063f6905d38",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "b91005e5908699fe2b0ec9fb",
-    "state": "review",
-    "candidate_classes": [
-      "blast_cyber"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
   {
@@ -7144,14 +7631,6 @@
     ]
   },
   {
-    "document_id": "cdd27ef995b8d301caeabfd8",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "ff68a7369d67c070b10aa64b",
     "state": "review",
     "candidate_classes": [],
@@ -7184,32 +7663,6 @@
     ]
   },
   {
-    "document_id": "27f59a036f9d4765b96594d1",
-    "state": "review",
-    "candidate_classes": [
-      "blast_legal"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
-    "document_id": "747176459dac1345c861d234",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "ec688205210a1adf07a32132",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "38cb1f1e912917720833b7ff",
     "state": "review",
     "candidate_classes": [],
@@ -7218,7 +7671,7 @@
     ]
   },
   {
-    "document_id": "b9c8fd572330cbd97fdb6deb",
+    "document_id": "f3f4f51a5de1413c4ea6de7f",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -7239,6 +7692,14 @@
     "candidate_classes": [
       "statement_public"
     ],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "56e3224ae5b1f6c10cd47f54",
+    "state": "review",
+    "candidate_classes": [],
     "review_reasons": [
       "no lexical match; open-set review"
     ]
@@ -7292,6 +7753,14 @@
     ]
   },
   {
+    "document_id": "9f47a93f768073e60fea5f94",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "21ab9555e5d1db796146a454",
     "state": "review",
     "candidate_classes": [],
@@ -7336,20 +7805,20 @@
     ]
   },
   {
-    "document_id": "5bdd49ed5c247f0f759157b7",
+    "document_id": "198dee7364dd4fafd504a6ea",
     "state": "review",
     "candidate_classes": [
-      "corporate_action_mna"
+      "preannounce"
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
   {
-    "document_id": "198dee7364dd4fafd504a6ea",
+    "document_id": "0ef205b9e52398b5fe3bb28d",
     "state": "review",
     "candidate_classes": [
-      "preannounce"
+      "blast_legal"
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
@@ -7513,16 +7982,6 @@
     ]
   },
   {
-    "document_id": "4c1c9909be8ae831c8e3a740",
-    "state": "review",
-    "candidate_classes": [
-      "factor_impulse"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
     "document_id": "a9b7c3ac392b96c42fdb14e4",
     "state": "review",
     "candidate_classes": [],
@@ -7542,6 +8001,14 @@
   },
   {
     "document_id": "f322785983a51b2aa0e665a3",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "98adf578621216b5318af015",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -7786,14 +8253,6 @@
   },
   {
     "document_id": "51ae4f24c93f3e704eeb9f2d",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "df30171e07381dfd3ca3a2dc",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -8208,8 +8667,10 @@
   },
   {
     "document_id": "2b1b48c09ce534234f3bd1a8",
-    "state": "review",
-    "candidate_classes": [],
+    "state": "candidate",
+    "candidate_classes": [
+      "factor_impulse"
+    ],
     "review_reasons": [
       "no lexical match; open-set review"
     ]
@@ -8385,14 +8846,6 @@
     ]
   },
   {
-    "document_id": "61a9f80404554e03911ae488",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "032786d4a5b22dc5337fdcbe",
     "state": "review",
     "candidate_classes": [],
@@ -8425,14 +8878,6 @@
     "candidate_classes": [
       "corporate_action_mna"
     ],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "5e1d638020fcfc61ee91228d",
-    "state": "review",
-    "candidate_classes": [],
     "review_reasons": [
       "no lexical match; open-set review"
     ]
@@ -8550,16 +8995,6 @@
     ]
   },
   {
-    "document_id": "ef734b99b548383e20fcb6f7",
-    "state": "candidate",
-    "candidate_classes": [
-      "print_vs_priced"
-    ],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "5b177bc70d6badcdd07009d1",
     "state": "review",
     "candidate_classes": [],
@@ -8647,6 +9082,14 @@
   },
   {
     "document_id": "56ccee6867844014530d3dfc",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "df7df1d3081297711b521e04",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -8899,7 +9342,7 @@
     ]
   },
   {
-    "document_id": "976b617cfb350e39fa6c6a6e",
+    "document_id": "51027ee83ca483d39618748d",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -9015,6 +9458,16 @@
     ]
   },
   {
+    "document_id": "e1027a51eba02ceb5c05e956",
+    "state": "candidate",
+    "candidate_classes": [
+      "product_harm"
+    ],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "cdfb96790f2d5cc061fd966d",
     "state": "review",
     "candidate_classes": [],
@@ -9032,14 +9485,6 @@
   },
   {
     "document_id": "a12845643d6b39e4229cc82e",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "f5a0d2835f6ed7ad47ad51b3",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -9082,14 +9527,6 @@
   },
   {
     "document_id": "c383761052ada9e30d407731",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "2e0ea2ea470ef41db2348a1c",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -9164,6 +9601,14 @@
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "87827474538f6299ec9eabbe",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
     ]
   },
   {
@@ -9266,14 +9711,6 @@
   },
   {
     "document_id": "ca3c4f2cd37d2196d78c18ea",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "c6e8e445639dabb5ca07b71b",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -9615,6 +10052,14 @@
     ]
   },
   {
+    "document_id": "90e7882cf8940605c2d8488a",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "f8ae77d7acc7d054edf07a32",
     "state": "review",
     "candidate_classes": [],
@@ -9723,14 +10168,6 @@
     ]
   },
   {
-    "document_id": "b16b8cefbdb85aa81cdbc955",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "466b98bdbf86c7f4185b8c0f",
     "state": "review",
     "candidate_classes": [],
@@ -9823,7 +10260,23 @@
     ]
   },
   {
+    "document_id": "976b617cfb350e39fa6c6a6e",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "a48eaf10f4f4384cc36c437b",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "aaa2912fa04ea8d7c3e0b1cb",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -9904,16 +10357,6 @@
     "candidate_classes": [],
     "review_reasons": [
       "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "13938e08026b610312edffef",
-    "state": "review",
-    "candidate_classes": [
-      "corporate_action_spinoff"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
   {
@@ -10025,6 +10468,14 @@
     ]
   },
   {
+    "document_id": "85107b99f414d9b013785930",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "11de40ee42792e7419ae8b9c",
     "state": "review",
     "candidate_classes": [],
@@ -10085,6 +10536,16 @@
     ]
   },
   {
+    "document_id": "5f0a47fc0d43cbad2b405180",
+    "state": "review",
+    "candidate_classes": [
+      "capital_return"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
     "document_id": "3eada5ce74f0d3ee0605fe18",
     "state": "review",
     "candidate_classes": [],
@@ -10106,6 +10567,24 @@
     "candidate_classes": [],
     "review_reasons": [
       "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "491b6c26213a2e164aa5f1cf",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "8061830acc7b11638359fc18",
+    "state": "review",
+    "candidate_classes": [
+      "tax_fiscal"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
   {
@@ -10295,6 +10774,16 @@
     ]
   },
   {
+    "document_id": "007be1c2bfe82903cff19370",
+    "state": "review",
+    "candidate_classes": [
+      "blast_legal"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
     "document_id": "0af1fd07efb1dd0e3ab502c9",
     "state": "review",
     "candidate_classes": [],
@@ -10468,14 +10957,6 @@
   },
   {
     "document_id": "be8f436ed8077400924249ad",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "e84492c8ad5d508e5de2b8b5",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -10717,16 +11198,6 @@
     ]
   },
   {
-    "document_id": "4bffd111815f754ec000a412",
-    "state": "candidate",
-    "candidate_classes": [
-      "statement_public"
-    ],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "ae6fea3bbf6b28b6e784d100",
     "state": "review",
     "candidate_classes": [],
@@ -10952,6 +11423,22 @@
     ]
   },
   {
+    "document_id": "8dc845d3a3cdda5792e9a3a5",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "fa1a4c1b82c8152a983e2da7",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "2127ba158aff678f341eefe2",
     "state": "review",
     "candidate_classes": [],
@@ -11053,6 +11540,14 @@
   },
   {
     "document_id": "778b9188eefde57ee423b71d",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "12352f344253da5d64503fd2",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -11668,14 +12163,6 @@
     ]
   },
   {
-    "document_id": "97356bba80763328acaa0b81",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "50fab56f7c653fbb3bd82e6e",
     "state": "review",
     "candidate_classes": [],
@@ -11842,14 +12329,6 @@
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
-    "document_id": "bb49bf53b81929d5627b5eb0",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
     ]
   },
   {
@@ -12045,6 +12524,14 @@
     ]
   },
   {
+    "document_id": "c08835238bd6d95cdb4a94c4",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "ae44bf514f74efce4d82ca33",
     "state": "review",
     "candidate_classes": [],
@@ -12092,6 +12579,16 @@
     "candidate_classes": [],
     "review_reasons": [
       "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "1a0112acb8ff78bbe9d1059b",
+    "state": "review",
+    "candidate_classes": [
+      "blast_legal"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
   {
@@ -12393,16 +12890,6 @@
     ]
   },
   {
-    "document_id": "ac1088ca3db7832db3dfd617",
-    "state": "review",
-    "candidate_classes": [
-      "corporate_action_mna"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
     "document_id": "d6c8b2f425768a0ed2b69e38",
     "state": "review",
     "candidate_classes": [],
@@ -12472,14 +12959,6 @@
   },
   {
     "document_id": "44aa44b145eb0d960baa67f2",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "c4de72b38dd4b6706f7dedff",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -12655,14 +13134,6 @@
     ]
   },
   {
-    "document_id": "330fa8c5a01f4acf42177f38",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "0ed843de587d510c39bbf18a",
     "state": "review",
     "candidate_classes": [],
@@ -12730,14 +13201,6 @@
   },
   {
     "document_id": "c79c6b190d752bce6b60a584",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "d20867df46af9424fbd76dfa",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -13219,6 +13682,14 @@
     "review_reasons": []
   },
   {
+    "document_id": "e1ed4868122ef0f3683f8fac",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "835a9f706778d4b50b77dab9",
     "state": "review",
     "candidate_classes": [
@@ -13321,14 +13792,6 @@
     ]
   },
   {
-    "document_id": "542d87d55883befbf22c3019",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "8cfa00e8b61232225e625efd",
     "state": "candidate",
     "candidate_classes": [
@@ -13344,6 +13807,16 @@
     "candidate_classes": [],
     "review_reasons": [
       "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "7a2786f7d9fb0bf919821fda",
+    "state": "review",
+    "candidate_classes": [
+      "regime_break"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
   {
@@ -13388,16 +13861,6 @@
   },
   {
     "document_id": "7d05628628b15b9b644ab97e",
-    "state": "review",
-    "candidate_classes": [
-      "factor_impulse"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
-    "document_id": "4a3cb47fe9f17fee3a170633",
     "state": "review",
     "candidate_classes": [
       "factor_impulse"
@@ -13717,6 +14180,14 @@
     ]
   },
   {
+    "document_id": "d796b46e3ec4f9ea02c5d4e3",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "0285b6796c93253c35f5d89a",
     "state": "review",
     "candidate_classes": [
@@ -13724,14 +14195,6 @@
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
-    "document_id": "ce8d48a8f12f40da4442e79b",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
     ]
   },
   {
@@ -14155,6 +14618,22 @@
     ]
   },
   {
+    "document_id": "97356bba80763328acaa0b81",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "d764d031d92576ead9d66d92",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "bc20e3f053f663a396369efe",
     "state": "review",
     "candidate_classes": [],
@@ -14275,6 +14754,14 @@
     ]
   },
   {
+    "document_id": "74490c9e1cda4a72d7b74e09",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "acb9373d10418760a3138ca8",
     "state": "review",
     "candidate_classes": [],
@@ -14312,16 +14799,6 @@
     "candidate_classes": [],
     "review_reasons": [
       "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "3c2b817cc9a748865151ea2e",
-    "state": "review",
-    "candidate_classes": [
-      "blast_legal"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
   {
@@ -14597,14 +15074,6 @@
     ]
   },
   {
-    "document_id": "e86a92714e0385763c820575",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "2e63f81eb1f38985df40661c",
     "state": "review",
     "candidate_classes": [],
@@ -14638,6 +15107,14 @@
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "82dc5de6aa80dd80d62f485d",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
     ]
   },
   {
@@ -14804,6 +15281,14 @@
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "7c87e767ae9748f3e12ca56b",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
     ]
   },
   {
@@ -15083,14 +15568,6 @@
     ]
   },
   {
-    "document_id": "4f421c6b0bc52f02d108fd56",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "613bd75129580dee3ab39df4",
     "state": "review",
     "candidate_classes": [],
@@ -15182,6 +15659,14 @@
   },
   {
     "document_id": "9b5979d0f960d3a58db3ae2c",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "ae0f6d90abbe92ab627d4071",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -15334,14 +15819,6 @@
   },
   {
     "document_id": "6b2ae5c32f427e83555ad717",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "501d747b21c1809feffbc47e",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -15567,14 +16044,6 @@
     ]
   },
   {
-    "document_id": "32df4d0d0ffda3ea5ee8bc09",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "32df37f58796142fbf96491f",
     "state": "review",
     "candidate_classes": [],
@@ -15689,6 +16158,16 @@
     ]
   },
   {
+    "document_id": "e6c935bc2e70fc46e0c7d45b",
+    "state": "review",
+    "candidate_classes": [
+      "blast_legal"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
     "document_id": "07119c3a2437ea5d145f7abe",
     "state": "review",
     "candidate_classes": [],
@@ -15706,6 +16185,14 @@
   },
   {
     "document_id": "cc7b607073e05a575a9699d7",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "56ae2d22beee5faef072e5f9",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -15769,16 +16256,6 @@
     ]
   },
   {
-    "document_id": "f057d3cb4729234c0204d3c0",
-    "state": "candidate",
-    "candidate_classes": [
-      "corporate_action_mna"
-    ],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "20907106d1d2c849d1d859a2",
     "state": "review",
     "candidate_classes": [],
@@ -15823,16 +16300,6 @@
     "state": "review",
     "candidate_classes": [
       "key_person"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
-    "document_id": "d78dcfe2f6abe3536aee0458",
-    "state": "review",
-    "candidate_classes": [
-      "corporate_action_mna"
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
@@ -16488,14 +16955,6 @@
   },
   {
     "document_id": "be448b61c1444444662afe52",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "cd9a8a771998915b93ee01a3",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -17223,6 +17682,14 @@
     ]
   },
   {
+    "document_id": "628beb5b8c02c6be6b317bd9",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "2895b829dde1c81593cf17af",
     "state": "review",
     "candidate_classes": [],
@@ -17323,14 +17790,6 @@
     ]
   },
   {
-    "document_id": "ba7eaf676c4bef3bec1c50a1",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "723a4c2918b5867fc13bd5c2",
     "state": "review",
     "candidate_classes": [],
@@ -17413,14 +17872,6 @@
     ]
   },
   {
-    "document_id": "e73a93167b8b4de5dce8dc45",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "acb02402fd6050aac03a7c70",
     "state": "review",
     "candidate_classes": [],
@@ -17464,16 +17915,6 @@
     "candidate_classes": [],
     "review_reasons": [
       "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "fc939e9590a80ee73861ebd3",
-    "state": "review",
-    "candidate_classes": [
-      "corporate_action_mna"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
   {
@@ -17831,6 +18272,14 @@
     ]
   },
   {
+    "document_id": "31677f3eedc2573e58fa77c2",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "066976376ea417a805897d4a",
     "state": "review",
     "candidate_classes": [],
@@ -18031,16 +18480,6 @@
     ]
   },
   {
-    "document_id": "a8e31afc1c9658d96cc3c241",
-    "state": "review",
-    "candidate_classes": [
-      "corporate_action_mna"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
     "document_id": "35ce075ae8fec3d79fbe9fe8",
     "state": "review",
     "candidate_classes": [],
@@ -18081,13 +18520,11 @@
     ]
   },
   {
-    "document_id": "c86c60e794153b88d3531415",
+    "document_id": "596ffa958e14089f9ba8a0a8",
     "state": "review",
-    "candidate_classes": [
-      "corporate_action_mna"
-    ],
+    "candidate_classes": [],
     "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
+      "no lexical match; open-set review"
     ]
   },
   {
@@ -18257,16 +18694,6 @@
     ]
   },
   {
-    "document_id": "14a1649c0210e8df78d63856",
-    "state": "review",
-    "candidate_classes": [
-      "corporate_action_mna"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
     "document_id": "2a4219ebeff7e6ad533df63e",
     "state": "review",
     "candidate_classes": [],
@@ -18302,14 +18729,6 @@
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
-    "document_id": "38efb601fa1000d05b0b6926",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
     ]
   },
   {
@@ -18456,6 +18875,14 @@
   },
   {
     "document_id": "29d625424f1c7dd2a7ee3283",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "a2edb063256bc845cc285fc5",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -18611,6 +19038,14 @@
     ]
   },
   {
+    "document_id": "26174138fbfdf4fa90ed833d",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "a00afa09cb2c81094819cc28",
     "state": "review",
     "candidate_classes": [
@@ -18636,6 +19071,14 @@
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "7a82fad5c8d1361087ad3269",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
     ]
   },
   {
@@ -18822,6 +19265,16 @@
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "013b698168c11f0b3e7c2b57",
+    "state": "candidate",
+    "candidate_classes": [
+      "statement_public"
+    ],
+    "review_reasons": [
+      "no lexical match; open-set review"
     ]
   },
   {
@@ -19083,14 +19536,6 @@
     ]
   },
   {
-    "document_id": "f09bd863d5f4728046b42b51",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "3f187ce1e3838547f90ce95c",
     "state": "review",
     "candidate_classes": [],
@@ -19272,14 +19717,6 @@
   },
   {
     "document_id": "381545e1bf5320f33f5efe2d",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "e8a5bde9f5dbe5923df886b6",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -19549,30 +19986,6 @@
     ]
   },
   {
-    "document_id": "9619c2924decf721ea2c3a1e",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "d5abaf2c00351d11004eb172",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "3f5414f276835087eb17cd3c",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "e28d2c4d556aeca42aabddbb",
     "state": "review",
     "candidate_classes": [
@@ -19825,7 +20238,17 @@
     ]
   },
   {
-    "document_id": "84b28470b12a55507f932bed",
+    "document_id": "8a6723a0efed57cd27b42e72",
+    "state": "review",
+    "candidate_classes": [
+      "corporate_action_mna"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "472a6b3910f5d4a68d088c17",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -19833,7 +20256,7 @@
     ]
   },
   {
-    "document_id": "472a6b3910f5d4a68d088c17",
+    "document_id": "08ed1826bf2347d0a083b167",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -19848,14 +20271,6 @@
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
-    "document_id": "af429de40a57fe6f3cdfc31a",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
     ]
   },
   {
@@ -19981,6 +20396,14 @@
     ]
   },
   {
+    "document_id": "5204179c9525ddd3a72d817a",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "18f7afd073074d2433f988d7",
     "state": "review",
     "candidate_classes": [],
@@ -20029,14 +20452,6 @@
     ]
   },
   {
-    "document_id": "3f77a2997feb9c6ee018f06d",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "e1baf5e0a027499042ee42a7",
     "state": "review",
     "candidate_classes": [
@@ -20082,6 +20497,14 @@
   },
   {
     "document_id": "ec0edf6be5a76ef63fab8d38",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "fd1ce5fbe30310c43fc61b3a",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -20491,14 +20914,6 @@
     ]
   },
   {
-    "document_id": "ce3fc0e001073e615c7478dc",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "1563a322af0c14eb5221aeaa",
     "state": "review",
     "candidate_classes": [
@@ -20620,14 +21035,6 @@
   },
   {
     "document_id": "c2a425bdf740665837290529",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "478836b4a34a58f371639dae",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -20829,14 +21236,6 @@
     ]
   },
   {
-    "document_id": "ce0a68e7c080b20685354e2a",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "bcb48499ad108e4e4f64c63c",
     "state": "review",
     "candidate_classes": [],
@@ -20865,16 +21264,6 @@
     "state": "review",
     "candidate_classes": [
       "key_person"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
-    "document_id": "ea574443e5fe11898527dd3b",
-    "state": "review",
-    "candidate_classes": [
-      "corporate_action_spinoff"
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
@@ -21149,6 +21538,14 @@
     ]
   },
   {
+    "document_id": "c0dd4fb83c4c89735c85c61a",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "979d3a712d4140f283843271",
     "state": "review",
     "candidate_classes": [
@@ -21168,14 +21565,6 @@
   },
   {
     "document_id": "bfa04ae2eded2eab7267af54",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "d83547dd72c5dcc242f2e631",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -21252,16 +21641,6 @@
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
-    "document_id": "af5668dc7c1a98e8f28e0731",
-    "state": "candidate",
-    "candidate_classes": [
-      "print_vs_priced"
-    ],
-    "review_reasons": [
-      "no lexical match; open-set review"
     ]
   },
   {
@@ -21627,16 +22006,6 @@
     ]
   },
   {
-    "document_id": "98dc436fe7c85c6e702f3543",
-    "state": "review",
-    "candidate_classes": [
-      "key_person"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
     "document_id": "4d217806900acf241b492974",
     "state": "review",
     "candidate_classes": [
@@ -21686,6 +22055,14 @@
   },
   {
     "document_id": "dced6e4ab8262d20240374a2",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "30aa36643733911d6a8c93fe",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -21851,6 +22228,14 @@
     ]
   },
   {
+    "document_id": "f2ffef94704aebb0c7aabbf4",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "e0d14eecfc697c6d1b31bbfe",
     "state": "review",
     "candidate_classes": [
@@ -21862,6 +22247,14 @@
   },
   {
     "document_id": "0187bc142dccde18ca758721",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "31cecfaf9a9f9d321da04097",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -22235,6 +22628,14 @@
     ]
   },
   {
+    "document_id": "d02c94e35b73f9778dbcabcc",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "7bed876d8763265eaeb1d8d7",
     "state": "review",
     "candidate_classes": [
@@ -22387,14 +22788,6 @@
     ]
   },
   {
-    "document_id": "3cf305758fd9d36fcd77172c",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "15c784164e298a9daf49acf3",
     "state": "review",
     "candidate_classes": [
@@ -22426,6 +22819,16 @@
     "candidate_classes": [],
     "review_reasons": [
       "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "f999a0d230e8f5052d56267a",
+    "state": "review",
+    "candidate_classes": [
+      "key_person"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
   {
@@ -22468,14 +22871,6 @@
   },
   {
     "document_id": "39b6891c2866956b4c1238b6",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "229a79137bc518cabb1b6c6d",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -22779,14 +23174,6 @@
     ]
   },
   {
-    "document_id": "f57f6a6fde9b8e9d0d5652d8",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "e5addcc001dab2c161245692",
     "state": "review",
     "candidate_classes": [
@@ -22859,14 +23246,6 @@
     ]
   },
   {
-    "document_id": "9d058084d814bb336ea874c8",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "32bed8dbc6eb44b413728785",
     "state": "review",
     "candidate_classes": [],
@@ -22922,14 +23301,6 @@
   },
   {
     "document_id": "a2deea0013190df4d1d5daec",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "6a6de14752c2084498b80ed6",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -23251,17 +23622,15 @@
     ]
   },
   {
-    "document_id": "a5e18cff6bcccc1141be0fde",
-    "state": "candidate",
-    "candidate_classes": [
-      "labor_stop"
-    ],
+    "document_id": "1b4c30e0bb82d976bb633165",
+    "state": "review",
+    "candidate_classes": [],
     "review_reasons": [
       "no lexical match; open-set review"
     ]
   },
   {
-    "document_id": "1b4c30e0bb82d976bb633165",
+    "document_id": "42e9d1f43358f9ea62549045",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -23362,14 +23731,6 @@
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
-    "document_id": "fd8a0c248e0a1150b38707ef",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
     ]
   },
   {
@@ -23575,6 +23936,16 @@
     ]
   },
   {
+    "document_id": "5e9d3ac446ade372776211af",
+    "state": "review",
+    "candidate_classes": [
+      "labor_stop"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
     "document_id": "6bbab7ded3c922d1ab032e15",
     "state": "candidate",
     "candidate_classes": [
@@ -23699,21 +24070,21 @@
     ]
   },
   {
+    "document_id": "23a108581144c467d08b15e2",
+    "state": "review",
+    "candidate_classes": [
+      "tax_fiscal"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
     "document_id": "245547e992844f3084143573",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
       "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "e9b6cb6e7874829c8c4e2459",
-    "state": "review",
-    "candidate_classes": [
-      "corporate_action_spinoff"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
   {
@@ -24019,14 +24390,6 @@
     ]
   },
   {
-    "document_id": "2de639576ea4e2842d001aab",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "f9a247ec22a4da25b2d5905c",
     "state": "review",
     "candidate_classes": [],
@@ -24049,16 +24412,6 @@
     "state": "review",
     "candidate_classes": [
       "blast_cyber"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
-    "document_id": "ef144b6b167cf57fe89fba5c",
-    "state": "review",
-    "candidate_classes": [
-      "corporate_action_spinoff"
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
@@ -24425,14 +24778,6 @@
     ]
   },
   {
-    "document_id": "0fd44887b23cccd2a4950bcf",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "6b417a7285871a8063da1e10",
     "state": "review",
     "candidate_classes": [],
@@ -24490,24 +24835,6 @@
     "candidate_classes": [],
     "review_reasons": [
       "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "07c913ef35ba89eb090a4452",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "076b617fc7cd0276fa4f41ba",
-    "state": "review",
-    "candidate_classes": [
-      "corporate_action_spinoff"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
   {
@@ -24619,14 +24946,6 @@
     ]
   },
   {
-    "document_id": "45f4c45d16bfd516e1a162b7",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "999f20fa72a2c02760714368",
     "state": "review",
     "candidate_classes": [],
@@ -24646,6 +24965,16 @@
     "document_id": "6d9cc989cfb6a8987bf87d03",
     "state": "review",
     "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "fed6d668fc2da07455dd32bd",
+    "state": "candidate",
+    "candidate_classes": [
+      "labor_stop"
+    ],
     "review_reasons": [
       "no lexical match; open-set review"
     ]
@@ -24743,6 +25072,16 @@
     ]
   },
   {
+    "document_id": "46af364a5793bc83197b79ef",
+    "state": "candidate",
+    "candidate_classes": [
+      "market_structure"
+    ],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "633b9bc6b26b2568c2e7d07e",
     "state": "candidate",
     "candidate_classes": [
@@ -24796,6 +25135,14 @@
   },
   {
     "document_id": "86d0be487daf3490b21c2401",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "c0f13e806f52382496237439",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -24860,16 +25207,6 @@
     "candidate_classes": [],
     "review_reasons": [
       "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "a4569ec6b01f9444d0ecd170",
-    "state": "review",
-    "candidate_classes": [
-      "print_vs_priced"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
   {
@@ -25005,16 +25342,6 @@
     ]
   },
   {
-    "document_id": "7cdf0a00b90b6056650e4839",
-    "state": "review",
-    "candidate_classes": [
-      "corporate_action_spinoff"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
     "document_id": "a7a320e922b8c04dadc01971",
     "state": "review",
     "candidate_classes": [
@@ -25078,14 +25405,6 @@
   },
   {
     "document_id": "73dfef609c8ab3214ddf6a53",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "06cb4404302fe0b48a34ed9b",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -25173,6 +25492,14 @@
       "regime_state"
     ],
     "review_reasons": []
+  },
+  {
+    "document_id": "99383f48fa413180d79505a1",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
   },
   {
     "document_id": "a711a1f1290780d5263438ef",
@@ -25311,23 +25638,7 @@
     ]
   },
   {
-    "document_id": "ac19c83b1b8d15c8d0882de3",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "600e0600bd23440317c78268",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "4d5e6deb007bfd976894604f",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -25356,16 +25667,6 @@
     "candidate_classes": [],
     "review_reasons": [
       "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "5a6a84ab59565746c5558ae1",
-    "state": "review",
-    "candidate_classes": [
-      "print_vs_priced"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
   {
@@ -25597,14 +25898,6 @@
     ]
   },
   {
-    "document_id": "354fdc8823394d021a778edb",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "f9c00c54c10ffdff8c829805",
     "state": "review",
     "candidate_classes": [],
@@ -25720,16 +26013,6 @@
     ],
     "review_reasons": [
       "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "46b1022c15348fbecf2aaf23",
-    "state": "review",
-    "candidate_classes": [
-      "print_vs_priced"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
   {
@@ -26125,14 +26408,6 @@
     ]
   },
   {
-    "document_id": "ff5e9e6f5cc6d5004d7b3caf",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "8e83058be1c4d27efb89a959",
     "state": "review",
     "candidate_classes": [],
@@ -26149,35 +26424,7 @@
     ]
   },
   {
-    "document_id": "9d26e49fba6db32f1d28001e",
-    "state": "review",
-    "candidate_classes": [
-      "print_vs_priced"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
-    "document_id": "ba15c2d8d9c2de3e6718fa89",
-    "state": "review",
-    "candidate_classes": [
-      "print_vs_priced"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
     "document_id": "2d277cbc98aba47c1cd648c1",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "fea2061e5350aa2ffb6a3947",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -26301,6 +26548,14 @@
       "regime_state"
     ],
     "review_reasons": []
+  },
+  {
+    "document_id": "fa92228852ee424cdf3a0eba",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
   },
   {
     "document_id": "4c64644e175f13a89f581627",
@@ -26429,27 +26684,15 @@
     ]
   },
   {
-    "document_id": "efdf7e91c8851b68480b180f",
+    "document_id": "e427c9704304a6f8836ac61f",
     "state": "review",
-    "candidate_classes": [
-      "print_vs_priced"
-    ],
+    "candidate_classes": [],
     "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
+      "no lexical match; open-set review"
     ]
   },
   {
     "document_id": "4b7c3ff20978e76a86570b83",
-    "state": "review",
-    "candidate_classes": [
-      "print_vs_priced"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
-    "document_id": "8691730319752ab01dd9cc9f",
     "state": "review",
     "candidate_classes": [
       "print_vs_priced"
@@ -26468,14 +26711,6 @@
   },
   {
     "document_id": "b1eb44a4b6c137286419551e",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "cd578d5056e0c78a28ad69ec",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -26570,16 +26805,6 @@
     "candidate_classes": [],
     "review_reasons": [
       "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "e1289481d731065a46c815d6",
-    "state": "review",
-    "candidate_classes": [
-      "print_vs_priced"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
   {
@@ -26731,6 +26956,16 @@
     ]
   },
   {
+    "document_id": "d43334fc4b48a334ca2f5970",
+    "state": "review",
+    "candidate_classes": [
+      "distress_restruct"
+    ],
+    "review_reasons": [
+      "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
     "document_id": "db387a9f0cca28277af82014",
     "state": "review",
     "candidate_classes": [
@@ -26738,6 +26973,14 @@
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "6eec1d42f42e40300804e73a",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
     ]
   },
   {
@@ -27154,6 +27397,14 @@
     ]
   },
   {
+    "document_id": "637f55b6f8c8ab7a16036c29",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "4f5b5b145689504d3f8da743",
     "state": "review",
     "candidate_classes": [],
@@ -27321,6 +27572,14 @@
     ]
   },
   {
+    "document_id": "7e45c6ffe8f3aa06cbcea59b",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "ee2f4bed1a6e034162889075",
     "state": "review",
     "candidate_classes": [
@@ -27409,16 +27668,6 @@
     ]
   },
   {
-    "document_id": "872c7c31102eef8165af49bf",
-    "state": "review",
-    "candidate_classes": [
-      "corporate_action_spinoff"
-    ],
-    "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
     "document_id": "62d4eb97938829d7b1d91ec5",
     "state": "review",
     "candidate_classes": [
@@ -27436,14 +27685,6 @@
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
-    "document_id": "f2522aad43d33f6b545c1bd2",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
     ]
   },
   {
@@ -27482,46 +27723,6 @@
   },
   {
     "document_id": "4a2dfb231d6172641adb3ec2",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "fc9b6c7ebd3a74b286f3eb7a",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "c89a2d0cbb317871c0b6dfb2",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "a1f5aac2e638030c31dfac59",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "664b7ed9f0e00d1b8fbe9c34",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "5e5b486052f7503c4314ae1f",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -27650,14 +27851,6 @@
     ]
   },
   {
-    "document_id": "2d8648c2ba557a436cf89269",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "392c9b6a8fcd8b0f2be22177",
     "state": "candidate",
     "candidate_classes": [
@@ -27780,7 +27973,7 @@
     ]
   },
   {
-    "document_id": "1fba5f92576af3450500cbed",
+    "document_id": "211c22ff4dcdf35348166136",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -27788,13 +27981,11 @@
     ]
   },
   {
-    "document_id": "412856f5c497f8e71caf0685",
+    "document_id": "1fba5f92576af3450500cbed",
     "state": "review",
-    "candidate_classes": [
-      "corporate_action_spinoff"
-    ],
+    "candidate_classes": [],
     "review_reasons": [
-      "Lexical hints lack a supported event classification; contextual review required"
+      "no lexical match; open-set review"
     ]
   },
   {
@@ -27865,14 +28056,6 @@
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
-    "document_id": "51b287eb0ce13f564559969d",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
     ]
   },
   {
@@ -27977,14 +28160,6 @@
   },
   {
     "document_id": "e1d189d4aebbbb97369a735d",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "c428c863aedd40e6f951352a",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -28098,6 +28273,14 @@
     ]
   },
   {
+    "document_id": "96aa078a6bfe83884f9a2aba",
+    "state": "review",
+    "candidate_classes": [],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
     "document_id": "67c562e107832dbd3015e16f",
     "state": "review",
     "candidate_classes": [],
@@ -28190,17 +28373,11 @@
     ]
   },
   {
-    "document_id": "531ecf639f3f0d0d429c453b",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "1eb411f376c61306838db202",
-    "state": "review",
-    "candidate_classes": [],
+    "document_id": "2706a4dd5093b8ad7e38bfe3",
+    "state": "candidate",
+    "candidate_classes": [
+      "integrity"
+    ],
     "review_reasons": [
       "no lexical match; open-set review"
     ]
@@ -28241,6 +28418,16 @@
   },
   {
     "document_id": "1afbe92ea82f52d8d043a69f",
+    "state": "candidate",
+    "candidate_classes": [
+      "corporate_action_mna"
+    ],
+    "review_reasons": [
+      "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "981fab3adac28ef86da7b86a",
     "state": "candidate",
     "candidate_classes": [
       "corporate_action_mna"
@@ -28440,14 +28627,6 @@
   },
   {
     "document_id": "b25bdec2718437f9ea36bd67",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "18976cb80bcd5d2eb57af037",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
@@ -28713,14 +28892,6 @@
     ]
   },
   {
-    "document_id": "1636268927e5054a936b2c59",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "53f2ef7f1d6c34ed2e3961eb",
     "state": "review",
     "candidate_classes": [
@@ -28784,14 +28955,6 @@
     ],
     "review_reasons": [
       "Lexical hints lack a supported event classification; contextual review required"
-    ]
-  },
-  {
-    "document_id": "ec6ca45e468e851c67668e3b",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
     ]
   },
   {
@@ -29263,14 +29426,6 @@
     ]
   },
   {
-    "document_id": "8ee7166821171e6d84ce831e",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
     "document_id": "4c7c2cda67f813cfd7ecfbd1",
     "state": "review",
     "candidate_classes": [],
@@ -29303,11 +29458,32 @@
     ]
   },
   {
+    "document_id": "f1d095b6782b6db00a0c4cdf",
+    "state": "review",
+    "candidate_classes": [
+      "factor_impulse"
+    ],
+    "review_reasons": [
+      "outside_window"
+    ]
+  },
+  {
     "document_id": "1f7f904a834bbfb0a4138fbb",
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
+      "outside_window",
       "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "1e9bb9fab71d4eac26cf78e5",
+    "state": "review",
+    "candidate_classes": [
+      "key_person"
+    ],
+    "review_reasons": [
+      "outside_window"
     ]
   },
   {
@@ -29315,14 +29491,7 @@
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "b79b912e942775e4d871e4f4",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
+      "outside_window",
       "no lexical match; open-set review"
     ]
   },
@@ -29331,6 +29500,7 @@
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
+      "outside_window",
       "no lexical match; open-set review"
     ]
   },
@@ -29339,6 +29509,7 @@
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
+      "outside_window",
       "no lexical match; open-set review"
     ]
   },
@@ -29347,7 +29518,18 @@
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
+      "outside_window",
       "no lexical match; open-set review"
+    ]
+  },
+  {
+    "document_id": "cb45405622d9cc3bc17a8e08",
+    "state": "review",
+    "candidate_classes": [
+      "access_control"
+    ],
+    "review_reasons": [
+      "outside_window"
     ]
   },
   {
@@ -29355,6 +29537,7 @@
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
+      "outside_window",
       "no lexical match; open-set review"
     ]
   },
@@ -29363,6 +29546,7 @@
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
+      "outside_window",
       "no lexical match; open-set review"
     ]
   },
@@ -29371,6 +29555,7 @@
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
+      "outside_window",
       "no lexical match; open-set review"
     ]
   },
@@ -29381,6 +29566,7 @@
       "credit_funding"
     ],
     "review_reasons": [
+      "outside_window",
       "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
@@ -29389,6 +29575,7 @@
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
+      "outside_window",
       "no lexical match; open-set review"
     ]
   },
@@ -29397,6 +29584,7 @@
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
+      "outside_window",
       "no lexical match; open-set review"
     ]
   },
@@ -29407,7 +29595,18 @@
       "factor_impulse"
     ],
     "review_reasons": [
+      "outside_window",
       "Lexical hints lack a supported event classification; contextual review required"
+    ]
+  },
+  {
+    "document_id": "11ddfd9fc1825061c2f66657",
+    "state": "review",
+    "candidate_classes": [
+      "factor_impulse"
+    ],
+    "review_reasons": [
+      "outside_window"
     ]
   },
   {
@@ -29417,15 +29616,18 @@
       "listing_flow"
     ],
     "review_reasons": [
+      "outside_window",
       "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
   {
-    "document_id": "1a41030a6579ed040d0a91ac",
+    "document_id": "bc79477ff1415a71d8a1bf04",
     "state": "review",
-    "candidate_classes": [],
+    "candidate_classes": [
+      "guidance"
+    ],
     "review_reasons": [
-      "no lexical match; open-set review"
+      "outside_window"
     ]
   },
   {
@@ -29435,6 +29637,7 @@
       "listing_flow"
     ],
     "review_reasons": [
+      "outside_window",
       "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
@@ -29443,14 +29646,7 @@
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
-      "no lexical match; open-set review"
-    ]
-  },
-  {
-    "document_id": "f20ce9799f7215e826463f83",
-    "state": "review",
-    "candidate_classes": [],
-    "review_reasons": [
+      "outside_window",
       "no lexical match; open-set review"
     ]
   },
@@ -29461,6 +29657,7 @@
       "regime_break"
     ],
     "review_reasons": [
+      "outside_window",
       "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
@@ -29471,6 +29668,7 @@
       "corporate_action_spinoff"
     ],
     "review_reasons": [
+      "outside_window",
       "Lexical hints lack a supported event classification; contextual review required"
     ]
   },
@@ -29479,6 +29677,7 @@
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
+      "outside_window",
       "no lexical match; open-set review"
     ]
   },
@@ -29487,6 +29686,7 @@
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
+      "outside_window",
       "no lexical match; open-set review"
     ]
   },
@@ -29495,6 +29695,7 @@
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
+      "outside_window",
       "no lexical match; open-set review"
     ]
   },
@@ -29503,6 +29704,7 @@
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
+      "outside_window",
       "no lexical match; open-set review"
     ]
   },
@@ -29511,6 +29713,7 @@
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
+      "outside_window",
       "no lexical match; open-set review"
     ]
   },
@@ -29519,6 +29722,7 @@
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
+      "outside_window",
       "no lexical match; open-set review"
     ]
   },
@@ -29527,6 +29731,7 @@
     "state": "review",
     "candidate_classes": [],
     "review_reasons": [
+      "outside_window",
       "no lexical match; open-set review"
     ]
   },
