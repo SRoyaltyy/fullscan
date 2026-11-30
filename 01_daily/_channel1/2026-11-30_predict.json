@@ -1,6 +1,6 @@
 {
   "stage": "predict",
-  "fetched_at": "2026-11-30T04:49:21.695851-05:00",
+  "fetched_at": "2026-11-30T05:03:07.393963-05:00",
   "fred": {
     "DGS30": {
       "available": true,
@@ -70,32 +70,32 @@
   "vix": {
     "vix": {
       "date": "2026-11-30",
-      "current": 23.58,
-      "delta_1d": -0.23,
-      "delta_1w": -3.04
+      "current": 23.39,
+      "delta_1d": -0.42,
+      "delta_1w": -3.23
     },
     "vix3m": {
       "date": "2026-11-27",
       "current": 23.82,
       "source": "^VIX3M"
     },
-    "ratio": 0.99,
+    "ratio": 0.982,
     "ratio_source": "vix/vix3m",
-    "vix_ma20": 23.94,
-    "ratio_ma20": 0.985
+    "vix_ma20": 23.93,
+    "ratio_ma20": 0.977
   },
   "commodities_fx": {
     "CL=F": {
       "available": true,
       "date": "2026-11-30",
-      "last": 84.35,
-      "pct_1d": 1.53
+      "last": 84.15,
+      "pct_1d": 1.29
     },
     "BZ=F": {
       "available": true,
       "date": "2026-11-30",
-      "last": 92.16,
-      "pct_1d": -3.44
+      "last": 91.98,
+      "pct_1d": -3.63
     },
     "GC=F": {
       "available": true,
@@ -107,22 +107,22 @@
       "available": true,
       "date": "2026-11-30",
       "source": "DX-Y.NYB",
-      "pct_1d": 0.19,
-      "pct_1m": 2.12
+      "pct_1d": 0.23,
+      "pct_1m": 2.17
     }
   },
   "futures": {
     "ES=F": {
       "available": true,
       "date": "2026-11-30",
-      "last": 7343.75,
-      "pct_1d": 0.49
+      "last": 7342.0,
+      "pct_1d": 0.46
     },
     "NQ=F": {
       "available": true,
       "date": "2026-11-30",
-      "last": 27013.25,
-      "pct_1d": 0.93
+      "last": 27001.0,
+      "pct_1d": 0.88
     }
   },
   "finviz_futures_tape": {
@@ -526,29 +526,29 @@
         "FTSE": {
           "available": true,
           "date": "2026-11-30",
-          "last": 10717.62,
-          "pct_1d": 0.18
+          "last": 10710.66,
+          "pct_1d": 0.11
         },
         "DAX": {
           "available": true,
           "date": "2026-11-30",
-          "last": 25461.71,
-          "pct_1d": 0.08
+          "last": 25451.19,
+          "pct_1d": 0.04
         },
         "CAC": {
           "available": true,
           "date": "2026-11-30",
-          "last": 8172.23,
-          "pct_1d": 0.2
+          "last": 8165.06,
+          "pct_1d": 0.11
         },
         "EuroStoxx50": {
           "available": true,
           "date": "2026-11-30",
-          "last": 6110.11,
-          "pct_1d": 0.34
+          "last": 6108.31,
+          "pct_1d": 0.31
         }
       },
-      "composite_avg": 0.2
+      "composite_avg": 0.14
     }
   },
   "etf_premarket": {
@@ -566,33 +566,36 @@
     "XLE": {
       "available": true,
       "prev_close": 61.91,
-      "last": 62.17,
-      "as_of": "2026-11-30T04:36:27-05:00",
-      "pct_vs_prev_close": 0.42
+      "last": 62.11,
+      "as_of": "2026-11-30T04:35:00-05:00",
+      "pct_vs_prev_close": 0.32
     },
     "XLF": {
       "available": true,
       "prev_close": 57.33,
       "last": 57.13,
-      "as_of": "2026-11-30T04:30:00-05:00",
+      "as_of": "2026-11-30T04:45:52-05:00",
       "pct_vs_prev_close": -0.35
     },
     "XLI": {
-      "available": false,
-      "prev_close": 165.86
+      "available": true,
+      "prev_close": 165.86,
+      "last": 166.0,
+      "as_of": "2026-11-30T04:25:00-05:00",
+      "pct_vs_prev_close": 0.08
     },
     "XLK": {
       "available": true,
       "prev_close": 159.9,
-      "last": 161.39,
-      "as_of": "2026-11-30T04:30:00-05:00",
-      "pct_vs_prev_close": 0.93
+      "last": 161.42,
+      "as_of": "2026-11-30T05:00:15-05:00",
+      "pct_vs_prev_close": 0.95
     },
     "XLP": {
       "available": true,
       "prev_close": 92.95,
       "last": 92.58,
-      "as_of": "2026-11-30T04:47:49-05:00",
+      "as_of": "2026-11-30T05:02:03-05:00",
       "pct_vs_prev_close": -0.4
     },
     "XLRE": {
@@ -617,7 +620,7 @@
       "available": true,
       "prev_close": 120.34,
       "last": 120.76,
-      "as_of": "2026-11-30T04:30:35-05:00",
+      "as_of": "2026-11-30T04:45:24-05:00",
       "pct_vs_prev_close": 0.35
     }
   },
