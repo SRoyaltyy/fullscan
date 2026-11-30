@@ -2,7 +2,7 @@
   "rss_yahoo_finance": {
     "source": "rss_yahoo_finance",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:02.363992+00:00",
+    "checked_at": "2026-11-30T00:06:47.430940+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -16,7 +16,7 @@
   "rss_cnbc_finance": {
     "source": "rss_cnbc_finance",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:02.354065+00:00",
+    "checked_at": "2026-11-30T00:06:47.418265+00:00",
     "status": "ok",
     "fetched": 30,
     "in_window": 0,
@@ -24,25 +24,25 @@
     "saturated": false,
     "requests": 1,
     "classes": [],
-    "duration_seconds": 0.09
+    "duration_seconds": 0.07
   },
   "rss_bbc_business": {
     "source": "rss_bbc_business",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:02.362147+00:00",
+    "checked_at": "2026-11-30T00:06:47.428835+00:00",
     "status": "ok",
-    "fetched": 55,
-    "in_window": 10,
+    "fetched": 57,
+    "in_window": 12,
     "undated": 0,
     "saturated": false,
     "requests": 1,
     "classes": [],
-    "duration_seconds": 0.12
+    "duration_seconds": 0.06
   },
   "rss_bbc_world": {
     "source": "rss_bbc_world",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:02.361824+00:00",
+    "checked_at": "2026-11-30T00:06:47.423546+00:00",
     "status": "ok",
     "fetched": 27,
     "in_window": 26,
@@ -50,12 +50,12 @@
     "saturated": false,
     "requests": 1,
     "classes": [],
-    "duration_seconds": 0.07
+    "duration_seconds": 0.05
   },
   "rss_aljazeera_economy": {
     "source": "rss_aljazeera_economy",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:02.363332+00:00",
+    "checked_at": "2026-11-30T00:06:47.429897+00:00",
     "status": "ok",
     "fetched": 25,
     "in_window": 25,
@@ -63,12 +63,12 @@
     "saturated": false,
     "requests": 1,
     "classes": [],
-    "duration_seconds": 0.11
+    "duration_seconds": 0.05
   },
   "rss_marketwatch_pulse": {
     "source": "rss_marketwatch_pulse",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:02.354471+00:00",
+    "checked_at": "2026-11-30T00:06:47.418633+00:00",
     "status": "ok",
     "fetched": 30,
     "in_window": 0,
@@ -76,12 +76,12 @@
     "saturated": false,
     "requests": 1,
     "classes": [],
-    "duration_seconds": 0.08
+    "duration_seconds": 0.05
   },
   "rss_marketwatch_top": {
     "source": "rss_marketwatch_top",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:02.354850+00:00",
+    "checked_at": "2026-11-30T00:06:47.419076+00:00",
     "status": "ok",
     "fetched": 10,
     "in_window": 10,
@@ -89,12 +89,12 @@
     "saturated": false,
     "requests": 1,
     "classes": [],
-    "duration_seconds": 0.08
+    "duration_seconds": 0.05
   },
   "rss_dw_world": {
     "source": "rss_dw_world",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:02.363608+00:00",
+    "checked_at": "2026-11-30T00:06:47.430207+00:00",
     "status": "ok",
     "fetched": 12,
     "in_window": 8,
@@ -102,12 +102,12 @@
     "saturated": false,
     "requests": 1,
     "classes": [],
-    "duration_seconds": 0.08
+    "duration_seconds": 0.05
   },
   "rss_dw_business": {
     "source": "rss_dw_business",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:02.363817+00:00",
+    "checked_at": "2026-11-30T00:06:47.430549+00:00",
     "status": "ok",
     "fetched": 20,
     "in_window": 1,
@@ -120,7 +120,7 @@
   "rss_google_business": {
     "source": "rss_google_business",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:02.434941+00:00",
+    "checked_at": "2026-11-30T00:06:47.467270+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -129,12 +129,12 @@
     "requests": 1,
     "classes": [],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 12.46
+    "duration_seconds": 14.25
   },
   "rss_google_world": {
     "source": "rss_google_world",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:02.447376+00:00",
+    "checked_at": "2026-11-30T00:06:47.483895+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -143,12 +143,12 @@
     "requests": 1,
     "classes": [],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 17.4
+    "duration_seconds": 17.31
   },
   "official_fed_releases": {
     "source": "official_fed_releases",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:02.469093+00:00",
+    "checked_at": "2026-11-30T00:06:47.498051+00:00",
     "status": "ok",
     "fetched": 20,
     "in_window": 0,
@@ -156,12 +156,12 @@
     "saturated": false,
     "requests": 1,
     "classes": [],
-    "duration_seconds": 0.03
+    "duration_seconds": 0.04
   },
   "official_fed_speeches": {
     "source": "official_fed_speeches",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:02.482473+00:00",
+    "checked_at": "2026-11-30T00:06:47.498981+00:00",
     "status": "ok",
     "fetched": 15,
     "in_window": 0,
@@ -174,7 +174,7 @@
   "rss_cnbc_economy": {
     "source": "rss_cnbc_economy",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:02.353380+00:00",
+    "checked_at": "2026-11-30T00:06:47.417540+00:00",
     "status": "ok",
     "fetched": 30,
     "in_window": 1,
@@ -182,12 +182,12 @@
     "saturated": false,
     "requests": 1,
     "classes": [],
-    "duration_seconds": 0.1
+    "duration_seconds": 0.04
   },
   "official_bls": {
     "source": "official_bls",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:02.502930+00:00",
+    "checked_at": "2026-11-30T00:06:47.534544+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -197,12 +197,12 @@
     "classes": [],
     "error": "HTTPError: HTTP Error 403: Forbidden",
     "fallback_error": "HTTP Error 503: Service Unavailable",
-    "duration_seconds": 16.53
+    "duration_seconds": 16.15
   },
   "rss_google_commodities": {
     "source": "rss_google_commodities",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:02.438509+00:00",
+    "checked_at": "2026-11-30T00:06:47.477130+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -211,12 +211,12 @@
     "requests": 1,
     "classes": [],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 16.01
+    "duration_seconds": 18.08
   },
   "rss_google_us": {
     "source": "rss_google_us",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:02.448592+00:00",
+    "checked_at": "2026-11-30T00:06:47.488807+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -225,12 +225,12 @@
     "requests": 1,
     "classes": [],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 18.36
+    "duration_seconds": 14.38
   },
   "rss_ap_business": {
     "source": "rss_ap_business",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:02.361298+00:00",
+    "checked_at": "2026-11-30T00:06:47.423146+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -240,12 +240,12 @@
     "classes": [],
     "error": "HTTPError: HTTP Error 403: Forbidden",
     "fallback_error": "HTTP Error 503: Service Unavailable",
-    "duration_seconds": 19.41
+    "duration_seconds": 17.22
   },
   "rss_google_markets": {
     "source": "rss_google_markets",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:02.435667+00:00",
+    "checked_at": "2026-11-30T00:06:47.469007+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -254,12 +254,12 @@
     "requests": 1,
     "classes": [],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 16.47
+    "duration_seconds": 16.11
   },
   "rss_ft_world": {
     "source": "rss_ft_world",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:02.430305+00:00",
+    "checked_at": "2026-11-30T00:06:47.459318+00:00",
     "status": "ok",
     "fetched": 9,
     "in_window": 9,
@@ -267,12 +267,12 @@
     "saturated": false,
     "requests": 1,
     "classes": [],
-    "duration_seconds": 0.23
+    "duration_seconds": 0.21
   },
   "official_doj": {
     "source": "official_doj",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:02.875135+00:00",
+    "checked_at": "2026-11-30T00:06:47.873369+00:00",
     "status": "ok",
     "fetched": 25,
     "in_window": 0,
@@ -280,12 +280,12 @@
     "saturated": false,
     "requests": 1,
     "classes": [],
-    "duration_seconds": 0.07
+    "duration_seconds": 0.11
   },
   "rss_ap_topnews": {
     "source": "rss_ap_topnews",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:02.355877+00:00",
+    "checked_at": "2026-11-30T00:06:47.419718+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -295,12 +295,12 @@
     "classes": [],
     "error": "HTTPError: HTTP Error 403: Forbidden",
     "fallback_error": "HTTP Error 503: Service Unavailable",
-    "duration_seconds": 16.01
+    "duration_seconds": 16.44
   },
   "official_bea": {
     "source": "official_bea",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:02.525591+00:00",
+    "checked_at": "2026-11-30T00:06:47.535541+00:00",
     "status": "ok",
     "fetched": 50,
     "in_window": 0,
@@ -308,12 +308,12 @@
     "saturated": false,
     "requests": 1,
     "classes": [],
-    "duration_seconds": 0.08
+    "duration_seconds": 0.06
   },
   "rss_google_macro": {
     "source": "rss_google_macro",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:02.436639+00:00",
+    "checked_at": "2026-11-30T00:06:47.473148+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -322,12 +322,12 @@
     "requests": 1,
     "classes": [],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 12.46
+    "duration_seconds": 14.67
   },
   "rss_google_geopolitics": {
     "source": "rss_google_geopolitics",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:02.440420+00:00",
+    "checked_at": "2026-11-30T00:06:47.481829+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -336,12 +336,12 @@
     "requests": 1,
     "classes": [],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 16.14
+    "duration_seconds": 18.06
   },
   "company_nvidia_blog": {
     "source": "company_nvidia_blog",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:02.949062+00:00",
+    "checked_at": "2026-11-30T00:06:47.983843+00:00",
     "status": "ok",
     "fetched": 18,
     "in_window": 0,
@@ -349,12 +349,12 @@
     "saturated": false,
     "requests": 1,
     "classes": [],
-    "duration_seconds": 0.13
+    "duration_seconds": 0.06
   },
   "company_microsoft_blog": {
     "source": "company_microsoft_blog",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:03.083941+00:00",
+    "checked_at": "2026-11-30T00:06:48.041696+00:00",
     "status": "ok",
     "fetched": 10,
     "in_window": 0,
@@ -367,7 +367,7 @@
   "company_google_blog": {
     "source": "company_google_blog",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:03.214322+00:00",
+    "checked_at": "2026-11-30T00:06:48.167341+00:00",
     "status": "ok",
     "fetched": 20,
     "in_window": 0,
@@ -375,12 +375,12 @@
     "saturated": false,
     "requests": 1,
     "classes": [],
-    "duration_seconds": 0.07
+    "duration_seconds": 0.06
   },
   "company_openai_blog": {
     "source": "company_openai_blog",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:03.280548+00:00",
+    "checked_at": "2026-11-30T00:06:48.229705+00:00",
     "status": "ok",
     "fetched": 1430,
     "in_window": 0,
@@ -388,12 +388,12 @@
     "saturated": false,
     "requests": 1,
     "classes": [],
-    "duration_seconds": 0.1
+    "duration_seconds": 0.08
   },
   "company_aws_blog": {
     "source": "company_aws_blog",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:03.383994+00:00",
+    "checked_at": "2026-11-30T00:06:48.309459+00:00",
     "status": "ok",
     "fetched": 20,
     "in_window": 0,
@@ -401,12 +401,12 @@
     "saturated": false,
     "requests": 1,
     "classes": [],
-    "duration_seconds": 0.05
+    "duration_seconds": 0.06
   },
   "official_ftc": {
     "source": "official_ftc",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:02.698847+00:00",
+    "checked_at": "2026-11-30T00:06:47.798599+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -415,13 +415,13 @@
     "requests": 2,
     "classes": [],
     "error": "HTTPError: HTTP Error 403: Forbidden",
-    "fallback_error": "HTTP Error 503: Service Unavailable",
-    "duration_seconds": 17.68
+    "fallback_error": "HTTP Error 429: Too Many Requests",
+    "duration_seconds": 11.37
   },
   "official_ecb": {
     "source": "official_ecb",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:02.601736+00:00",
+    "checked_at": "2026-11-30T00:06:47.599859+00:00",
     "status": "ok",
     "fetched": 15,
     "in_window": 1,
@@ -434,7 +434,7 @@
   "official_boe": {
     "source": "official_boe",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:00:02.655468+00:00",
+    "checked_at": "2026-11-30T00:06:47.671861+00:00",
     "status": "ok",
     "fetched": 50,
     "in_window": 0,
@@ -442,12 +442,12 @@
     "saturated": false,
     "requests": 1,
     "classes": [],
-    "duration_seconds": 0.04
+    "duration_seconds": 0.13
   },
   "lane_capacity": {
     "source": "lane_capacity",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:03.434875+00:00",
+    "checked_at": "2026-11-30T00:06:48.367307+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -458,12 +458,12 @@
       "capacity"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 18.13
+    "duration_seconds": 12.77
   },
   "lane_input_cost": {
     "source": "lane_input_cost",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:14.899270+00:00",
+    "checked_at": "2026-11-30T00:07:01.138646+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -474,12 +474,12 @@
       "input_cost"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 13.36
+    "duration_seconds": 14.74
   },
   "lane_demand": {
     "source": "lane_demand",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:14.893176+00:00",
+    "checked_at": "2026-11-30T00:06:59.166464+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -489,13 +489,13 @@
     "classes": [
       "demand"
     ],
-    "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 16.99
+    "error": "HTTPError: HTTP Error 429: Too Many Requests",
+    "duration_seconds": 7.55
   },
   "lane_inventory_print": {
     "source": "lane_inventory_print",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:18.368079+00:00",
+    "checked_at": "2026-11-30T00:07:01.713743+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -506,12 +506,12 @@
       "inventory_print"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 15.18
+    "duration_seconds": 14.43
   },
   "lane_ip_ruling": {
     "source": "lane_ip_ruling",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:19.847361+00:00",
+    "checked_at": "2026-11-30T00:07:03.862639+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -522,12 +522,12 @@
       "ip_ruling"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 16.39
+    "duration_seconds": 15.22
   },
   "lane_channel_stock": {
     "source": "lane_channel_stock",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:18.449640+00:00",
+    "checked_at": "2026-11-30T00:07:01.867294+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -538,12 +538,12 @@
       "channel_stock"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 17.14
+    "duration_seconds": 17.32
   },
   "lane_reserve_revision": {
     "source": "lane_reserve_revision",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:18.576271+00:00",
+    "checked_at": "2026-11-30T00:07:02.145106+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -554,12 +554,12 @@
       "reserve_revision"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 12.54
+    "duration_seconds": 16.49
   },
   "lane_trial_readout": {
     "source": "lane_trial_readout",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:19.034701+00:00",
+    "checked_at": "2026-11-30T00:07:03.686570+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -570,12 +570,12 @@
       "trial_readout"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 13.39
+    "duration_seconds": 14.77
   },
   "lane_sanction_lift": {
     "source": "lane_sanction_lift",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:20.803672+00:00",
+    "checked_at": "2026-11-30T00:07:04.798014+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -586,12 +586,12 @@
       "sanction_lift"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 19.51
+    "duration_seconds": 15.81
   },
   "lane_gate": {
     "source": "lane_gate",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:18.906514+00:00",
+    "checked_at": "2026-11-30T00:07:03.574787+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -602,12 +602,12 @@
       "gate"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 19.2
+    "duration_seconds": 13.71
   },
   "lane_breakup_remedy": {
     "source": "lane_breakup_remedy",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:32.428666+00:00",
+    "checked_at": "2026-11-30T00:07:16.142345+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -618,12 +618,12 @@
       "breakup_remedy"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 17.01
+    "duration_seconds": 14.14
   },
   "lane_fx_translation": {
     "source": "lane_fx_translation",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:33.547299+00:00",
+    "checked_at": "2026-11-30T00:07:17.284660+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -634,12 +634,12 @@
       "fx_translation"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 11.35
+    "duration_seconds": 16.2
   },
   "lane_policy_personnel": {
     "source": "lane_policy_personnel",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:35.162376+00:00",
+    "checked_at": "2026-11-30T00:07:18.460208+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -650,12 +650,12 @@
       "policy_personnel"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 17.21
+    "duration_seconds": 16.3
   },
   "lane_access_control": {
     "source": "lane_access_control",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:20.383130+00:00",
+    "checked_at": "2026-11-30T00:07:04.644154+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -666,12 +666,12 @@
       "access_control"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 14.78
+    "duration_seconds": 19.77
   },
   "lane_market_structure": {
     "source": "lane_market_structure",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:21.768988+00:00",
+    "checked_at": "2026-11-30T00:07:05.557469+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -682,12 +682,12 @@
       "market_structure"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 14.69
+    "duration_seconds": 19.31
   },
   "lane_standard_mandate": {
     "source": "lane_standard_mandate",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:21.561586+00:00",
+    "checked_at": "2026-11-30T00:07:05.539824+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -697,13 +697,13 @@
     "classes": [
       "standard_mandate"
     ],
-    "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 17.31
+    "error": "HTTPError: HTTP Error 429: Too Many Requests",
+    "duration_seconds": 9.22
   },
   "lane_guidance": {
     "source": "lane_guidance",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:36.242381+00:00",
+    "checked_at": "2026-11-30T00:07:19.077724+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -714,12 +714,12 @@
       "guidance"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 15.37
+    "duration_seconds": 18.16
   },
   "lane_tax_fiscal": {
     "source": "lane_tax_fiscal",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:28.262405+00:00",
+    "checked_at": "2026-11-30T00:07:06.718167+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -730,12 +730,12 @@
       "tax_fiscal"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 12.26
+    "duration_seconds": 16.15
   },
   "lane_peer_spill": {
     "source": "lane_peer_spill",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:38.105612+00:00",
+    "checked_at": "2026-11-30T00:07:20.603256+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -746,12 +746,12 @@
       "peer_spill"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 14.39
+    "duration_seconds": 15.54
   },
   "lane_preannounce": {
     "source": "lane_preannounce",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:36.454954+00:00",
+    "checked_at": "2026-11-30T00:07:19.187294+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -762,12 +762,12 @@
       "preannounce"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 19.11
+    "duration_seconds": 13.8
   },
   "lane_price_cap": {
     "source": "lane_price_cap",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:31.119546+00:00",
+    "checked_at": "2026-11-30T00:07:14.761769+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -778,12 +778,12 @@
       "price_cap"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 14.21
+    "duration_seconds": 18.02
   },
   "lane_print_vs_priced": {
     "source": "lane_print_vs_priced",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:35.592508+00:00",
+    "checked_at": "2026-11-30T00:07:18.633574+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -794,12 +794,12 @@
       "print_vs_priced"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 18.23
+    "duration_seconds": 15.92
   },
   "lane_subsidy": {
     "source": "lane_subsidy",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:31.883104+00:00",
+    "checked_at": "2026-11-30T00:07:15.876225+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -810,12 +810,12 @@
       "subsidy"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 19.36
+    "duration_seconds": 16.16
   },
   "lane_factor_impulse": {
     "source": "lane_factor_impulse",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:38.874928+00:00",
+    "checked_at": "2026-11-30T00:07:22.870788+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -826,12 +826,12 @@
       "factor_impulse"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 14.46
+    "duration_seconds": 13.34
   },
   "lane_corporate_action_mna": {
     "source": "lane_corporate_action_mna",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:40.315587+00:00",
+    "checked_at": "2026-11-30T00:07:24.411623+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -842,12 +842,12 @@
       "corporate_action_mna"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 16.94
+    "duration_seconds": 18.54
   },
   "lane_integrity": {
     "source": "lane_integrity",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:51.616671+00:00",
+    "checked_at": "2026-11-30T00:07:33.487690+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -858,12 +858,12 @@
       "integrity"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 17.3
+    "duration_seconds": 19.51
   },
   "lane_capital_return": {
     "source": "lane_capital_return",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:45.329426+00:00",
+    "checked_at": "2026-11-30T00:07:32.038371+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -874,12 +874,12 @@
       "capital_return"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 15.1
+    "duration_seconds": 13.43
   },
   "lane_dilution": {
     "source": "lane_dilution",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:44.900252+00:00",
+    "checked_at": "2026-11-30T00:07:30.284771+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -890,12 +890,12 @@
       "dilution"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 20.68
+    "duration_seconds": 15.75
   },
   "lane_corporate_action_spinoff": {
     "source": "lane_corporate_action_spinoff",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:40.527225+00:00",
+    "checked_at": "2026-11-30T00:07:24.872288+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -906,12 +906,12 @@
       "corporate_action_spinoff"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 14.66
+    "duration_seconds": 14.65
   },
   "lane_activist_campaign": {
     "source": "lane_activist_campaign",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:53.330982+00:00",
+    "checked_at": "2026-11-30T00:07:36.144616+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -921,13 +921,13 @@
     "classes": [
       "activist_campaign"
     ],
-    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-    "duration_seconds": 10.01
+    "error": "HTTPError: HTTP Error 503: Service Unavailable",
+    "duration_seconds": 13.58
   },
   "lane_credit_funding": {
     "source": "lane_credit_funding",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:49.441596+00:00",
+    "checked_at": "2026-11-30T00:07:32.779412+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -938,12 +938,12 @@
       "credit_funding"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 12.92
+    "duration_seconds": 15.91
   },
   "lane_insider_flow": {
     "source": "lane_insider_flow",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:52.491523+00:00",
+    "checked_at": "2026-11-30T00:07:34.757134+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -954,12 +954,12 @@
       "insider_flow"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 17.54
+    "duration_seconds": 19.6
   },
   "lane_strategic_review": {
     "source": "lane_strategic_review",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:53.826554+00:00",
+    "checked_at": "2026-11-30T00:07:36.208142+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -970,12 +970,12 @@
       "strategic_review"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 14.57
+    "duration_seconds": 17.99
   },
   "lane_key_person": {
     "source": "lane_key_person",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:52.370679+00:00",
+    "checked_at": "2026-11-30T00:07:34.552113+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -985,13 +985,13 @@
     "classes": [
       "key_person"
     ],
-    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-    "duration_seconds": 8.85
+    "error": "HTTPError: HTTP Error 503: Service Unavailable",
+    "duration_seconds": 15.9
   },
   "lane_distress_restruct": {
     "source": "lane_distress_restruct",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:51.239640+00:00",
+    "checked_at": "2026-11-30T00:07:32.990337+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1002,12 +1002,12 @@
       "distress_restruct"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 17.34
+    "duration_seconds": 16.62
   },
   "lane_deal_review": {
     "source": "lane_deal_review",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:55.564955+00:00",
+    "checked_at": "2026-11-30T00:07:39.522331+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1018,12 +1018,12 @@
       "deal_review"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 15.95
+    "duration_seconds": 16.22
   },
   "lane_sovereign_credit": {
     "source": "lane_sovereign_credit",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:57.258629+00:00",
+    "checked_at": "2026-11-30T00:07:42.953649+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1034,12 +1034,12 @@
       "sovereign_credit"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 14.92
+    "duration_seconds": 18.93
   },
   "lane_regulatory_probe": {
     "source": "lane_regulatory_probe",
     "kind": "search",
-    "checked_at": "2026-11-30T00:00:55.184398+00:00",
+    "checked_at": "2026-11-30T00:07:37.239692+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1050,12 +1050,12 @@
       "regulatory_probe"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 16.03
+    "duration_seconds": 16.25
   },
   "lane_product_harm": {
     "source": "lane_product_harm",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:03.341233+00:00",
+    "checked_at": "2026-11-30T00:07:49.614633+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1066,12 +1066,12 @@
       "product_harm"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 15.62
+    "duration_seconds": 12.86
   },
   "lane_lockup_expiry": {
     "source": "lane_lockup_expiry",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:10.031934+00:00",
+    "checked_at": "2026-11-30T00:07:54.201827+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1082,12 +1082,12 @@
       "lockup_expiry"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 13.51
+    "duration_seconds": 16.88
   },
   "lane_labor_organize": {
     "source": "lane_labor_organize",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:08.396803+00:00",
+    "checked_at": "2026-11-30T00:07:50.454507+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1097,13 +1097,13 @@
     "classes": [
       "labor_organize"
     ],
-    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-    "duration_seconds": 9.49
+    "error": "HTTPError: HTTP Error 503: Service Unavailable",
+    "duration_seconds": 17.51
   },
   "lane_blast_legal": {
     "source": "lane_blast_legal",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:00.433814+00:00",
+    "checked_at": "2026-11-30T00:07:45.471077+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1114,12 +1114,12 @@
       "blast_legal"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 14.44
+    "duration_seconds": 16.5
   },
   "lane_blast_ops": {
     "source": "lane_blast_ops",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:01.218015+00:00",
+    "checked_at": "2026-11-30T00:07:46.031368+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1130,12 +1130,12 @@
       "blast_ops"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 16.57
+    "duration_seconds": 14.61
   },
   "lane_blast_cyber": {
     "source": "lane_blast_cyber",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:02.365330+00:00",
+    "checked_at": "2026-11-30T00:07:48.692401+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1146,12 +1146,12 @@
       "blast_cyber"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 14.82
+    "duration_seconds": 12.26
   },
   "lane_flow_index": {
     "source": "lane_flow_index",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:11.218856+00:00",
+    "checked_at": "2026-11-30T00:07:54.355201+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1162,12 +1162,12 @@
       "flow_index"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 16.32
+    "duration_seconds": 17.09
   },
   "lane_labor_stop": {
     "source": "lane_labor_stop",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:05.580673+00:00",
+    "checked_at": "2026-11-30T00:07:49.724187+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1177,13 +1177,13 @@
     "classes": [
       "labor_stop"
     ],
-    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-    "duration_seconds": 9.95
+    "error": "HTTPError: HTTP Error 503: Service Unavailable",
+    "duration_seconds": 13.25
   },
   "lane_flow_mechanical": {
     "source": "lane_flow_mechanical",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:11.517743+00:00",
+    "checked_at": "2026-11-30T00:07:55.740830+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1194,12 +1194,12 @@
       "flow_mechanical"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 11.65
+    "duration_seconds": 18.81
   },
   "lane_cat_weather": {
     "source": "lane_cat_weather",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:08.584204+00:00",
+    "checked_at": "2026-11-30T00:07:52.993414+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1210,12 +1210,12 @@
       "cat_weather"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 9.37
+    "duration_seconds": 14.18
   },
   "lane_flow_forced_liq": {
     "source": "lane_flow_forced_liq",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:12.182946+00:00",
+    "checked_at": "2026-11-30T00:08:00.639663+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1226,12 +1226,12 @@
       "flow_forced_liq"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 16.05
+    "duration_seconds": 13.82
   },
   "lane_listing_flow": {
     "source": "lane_listing_flow",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:08.914364+00:00",
+    "checked_at": "2026-11-30T00:07:53.494392+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1242,12 +1242,12 @@
       "listing_flow"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 18.44
+    "duration_seconds": 18.22
   },
   "lane_regime_break": {
     "source": "lane_regime_break",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:15.534315+00:00",
+    "checked_at": "2026-11-30T00:08:01.881696+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1258,12 +1258,12 @@
       "regime_break"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 12.73
+    "duration_seconds": 15.59
   },
   "lane_rumor": {
     "source": "lane_rumor",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:17.788610+00:00",
+    "checked_at": "2026-11-30T00:08:02.474312+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1273,13 +1273,13 @@
     "classes": [
       "rumor"
     ],
-    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-    "duration_seconds": 10.75
+    "error": "HTTPError: HTTP Error 503: Service Unavailable",
+    "duration_seconds": 18.16
   },
   "lane_regime_state": {
     "source": "lane_regime_state",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:14.872570+00:00",
+    "checked_at": "2026-11-30T00:08:00.948400+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1290,12 +1290,12 @@
       "regime_state"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 8.35
+    "duration_seconds": 15.68
   },
   "lane_statement_public": {
     "source": "lane_statement_public",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:17.186454+00:00",
+    "checked_at": "2026-11-30T00:08:01.966378+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1306,12 +1306,12 @@
       "statement_public"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 7.36
+    "duration_seconds": 16.83
   },
   "topic_business": {
     "source": "topic_business",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:17.890530+00:00",
+    "checked_at": "2026-11-30T00:08:02.969864+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1319,13 +1319,13 @@
     "saturated": false,
     "requests": 1,
     "classes": [],
-    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-    "duration_seconds": 8.13
+    "error": "HTTPError: HTTP Error 503: Service Unavailable",
+    "duration_seconds": 14.29
   },
   "topic_fed": {
     "source": "topic_fed",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:23.221947+00:00",
+    "checked_at": "2026-11-30T00:08:11.440571+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1333,13 +1333,13 @@
     "saturated": false,
     "requests": 1,
     "classes": [],
-    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-    "duration_seconds": 6.46
+    "error": "HTTPError: HTTP Error 503: Service Unavailable",
+    "duration_seconds": 16.03
   },
   "topic_technology": {
     "source": "topic_technology",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:17.957670+00:00",
+    "checked_at": "2026-11-30T00:08:07.174889+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1348,12 +1348,12 @@
     "requests": 1,
     "classes": [],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 14.21
+    "duration_seconds": 14.31
   },
   "topic_fda": {
     "source": "topic_fda",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:23.165700+00:00",
+    "checked_at": "2026-11-30T00:08:11.083759+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1361,13 +1361,13 @@
     "saturated": false,
     "requests": 1,
     "classes": [],
-    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-    "duration_seconds": 11.05
+    "error": "HTTPError: HTTP Error 503: Service Unavailable",
+    "duration_seconds": 18.21
   },
   "topic_products": {
     "source": "topic_products",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:18.962418+00:00",
+    "checked_at": "2026-11-30T00:08:07.967182+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1376,12 +1376,12 @@
     "requests": 1,
     "classes": [],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 15.11
+    "duration_seconds": 19.07
   },
   "topic_legislation": {
     "source": "topic_legislation",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:24.548362+00:00",
+    "checked_at": "2026-11-30T00:08:14.456724+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1390,12 +1390,12 @@
     "requests": 1,
     "classes": [],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 14.81
+    "duration_seconds": 15.29
   },
   "topic_government": {
     "source": "topic_government",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:23.544024+00:00",
+    "checked_at": "2026-11-30T00:08:11.713490+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1404,12 +1404,12 @@
     "requests": 1,
     "classes": [],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 17.53
+    "duration_seconds": 11.92
   },
   "sec_8-K": {
     "source": "sec_8-K",
     "kind": "sec",
-    "checked_at": "2026-11-30T00:01:34.220502+00:00",
+    "checked_at": "2026-11-30T00:08:27.621201+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1419,12 +1419,12 @@
     "classes": [],
     "error": "HTTPError: HTTP Error 403: Forbidden",
     "fallback_error": "HTTP Error 503: Service Unavailable",
-    "duration_seconds": 17.23
+    "duration_seconds": 15.73
   },
   "topic_judgments": {
     "source": "topic_judgments",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:26.018447+00:00",
+    "checked_at": "2026-11-30T00:08:14.549834+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1433,12 +1433,12 @@
     "requests": 1,
     "classes": [],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 13.78
+    "duration_seconds": 14.58
   },
   "official_fda_releases": {
     "source": "official_fda_releases",
     "kind": "page",
-    "checked_at": "2026-11-30T00:01:32.163121+00:00",
+    "checked_at": "2026-11-30T00:08:23.628578+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1447,12 +1447,12 @@
     "requests": 1,
     "classes": [],
     "error": "HTTPError: HTTP Error 404: Not Found",
-    "duration_seconds": 0.09
+    "duration_seconds": 0.05
   },
   "official_scotus": {
     "source": "official_scotus",
     "kind": "page",
-    "checked_at": "2026-11-30T00:01:34.070331+00:00",
+    "checked_at": "2026-11-30T00:08:27.465773+00:00",
     "status": "ok",
     "fetched": 50,
     "in_window": 50,
@@ -1460,12 +1460,12 @@
     "saturated": false,
     "requests": 1,
     "classes": [],
-    "duration_seconds": 0.36
+    "duration_seconds": 0.16
   },
   "official_commerce": {
     "source": "official_commerce",
     "kind": "page",
-    "checked_at": "2026-11-30T00:01:34.054846+00:00",
+    "checked_at": "2026-11-30T00:08:27.033453+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1475,26 +1475,12 @@
     "classes": [],
     "error": "HTTPError: HTTP Error 403: Forbidden",
     "fallback_error": "HTTP Error 503: Service Unavailable",
-    "duration_seconds": 18.46
+    "duration_seconds": 15.95
   },
   "topic_corporate_announcements": {
     "source": "topic_corporate_announcements",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:27.351595+00:00",
-    "status": "failed",
-    "fetched": 0,
-    "in_window": 0,
-    "undated": 0,
-    "saturated": false,
-    "requests": 1,
-    "classes": [],
-    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-    "duration_seconds": 6.7
-  },
-  "publisher_associated_press": {
-    "source": "publisher_associated_press",
-    "kind": "search",
-    "checked_at": "2026-11-30T00:01:28.537668+00:00",
+    "checked_at": "2026-11-30T00:08:16.624235+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1503,12 +1489,26 @@
     "requests": 1,
     "classes": [],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 15.54
+    "duration_seconds": 15.19
+  },
+  "publisher_associated_press": {
+    "source": "publisher_associated_press",
+    "kind": "search",
+    "checked_at": "2026-11-30T00:08:20.634719+00:00",
+    "status": "failed",
+    "fetched": 0,
+    "in_window": 0,
+    "undated": 0,
+    "saturated": false,
+    "requests": 1,
+    "classes": [],
+    "error": "HTTPError: HTTP Error 503: Service Unavailable",
+    "duration_seconds": 14.79
   },
   "sec_6-K": {
     "source": "sec_6-K",
     "kind": "sec",
-    "checked_at": "2026-11-30T00:01:34.430308+00:00",
+    "checked_at": "2026-11-30T00:08:29.130549+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1517,13 +1517,13 @@
     "requests": 2,
     "classes": [],
     "error": "HTTPError: HTTP Error 403: Forbidden",
-    "fallback_error": "HTTP Error 429: Too Many Requests",
-    "duration_seconds": 7.75
+    "fallback_error": "HTTP Error 503: Service Unavailable",
+    "duration_seconds": 17.45
   },
   "topic_central_banks": {
     "source": "topic_central_banks",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:27.535649+00:00",
+    "checked_at": "2026-11-30T00:08:17.258356+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1532,12 +1532,12 @@
     "requests": 1,
     "classes": [],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 11.32
+    "duration_seconds": 15.33
   },
   "publisher_reuters": {
     "source": "publisher_reuters",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:28.262776+00:00",
+    "checked_at": "2026-11-30T00:08:18.801373+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1546,12 +1546,12 @@
     "requests": 1,
     "classes": [],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 15.55
+    "duration_seconds": 11.88
   },
   "topic_geopolitics": {
     "source": "topic_geopolitics",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:28.230309+00:00",
+    "checked_at": "2026-11-30T00:08:17.474458+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1560,12 +1560,12 @@
     "requests": 1,
     "classes": [],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 9.26
+    "duration_seconds": 17.34
   },
   "official_federal_register": {
     "source": "official_federal_register",
     "kind": "feed",
-    "checked_at": "2026-11-30T00:01:41.078759+00:00",
+    "checked_at": "2026-11-30T00:08:34.813572+00:00",
     "status": "ok",
     "fetched": 100,
     "in_window": 1,
@@ -1573,12 +1573,12 @@
     "saturated": false,
     "requests": 1,
     "classes": [],
-    "duration_seconds": 0.05
+    "duration_seconds": 0.08
   },
   "publisher_bloomberg": {
     "source": "publisher_bloomberg",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:29.677154+00:00",
+    "checked_at": "2026-11-30T00:08:21.488364+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1587,12 +1587,12 @@
     "requests": 1,
     "classes": [],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 7.41
+    "duration_seconds": 15.31
   },
   "sec_4": {
     "source": "sec_4",
     "kind": "sec",
-    "checked_at": "2026-11-30T00:01:37.089025+00:00",
+    "checked_at": "2026-11-30T00:08:29.297133+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1602,12 +1602,12 @@
     "classes": [],
     "error": "HTTPError: HTTP Error 403: Forbidden",
     "fallback_error": "HTTP Error 503: Service Unavailable",
-    "duration_seconds": 15.68
+    "duration_seconds": 14.22
   },
   "official_fed_search": {
     "source": "official_fed_search",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:43.816529+00:00",
+    "checked_at": "2026-11-30T00:08:36.794454+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1618,13 +1618,13 @@
       "statement_public",
       "factor_impulse"
     ],
-    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-    "duration_seconds": 1.69
+    "error": "HTTPError: HTTP Error 503: Service Unavailable",
+    "duration_seconds": 16.03
   },
   "official_ftc_search": {
     "source": "official_ftc_search",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:44.077243+00:00",
+    "checked_at": "2026-11-30T00:08:42.986738+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1636,12 +1636,12 @@
       "regulatory_probe"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 10.22
+    "duration_seconds": 14.37
   },
   "official_fda_search": {
     "source": "official_fda_search",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:42.184253+00:00",
+    "checked_at": "2026-11-30T00:08:35.424544+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1653,12 +1653,12 @@
       "product_harm"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 14.49
+    "duration_seconds": 15.31
   },
   "issuer_ir_search": {
     "source": "issuer_ir_search",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:41.130166+00:00",
+    "checked_at": "2026-11-30T00:08:34.890801+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1667,12 +1667,12 @@
     "requests": 1,
     "classes": [],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 17.26
+    "duration_seconds": 12.89
   },
   "sec_SC_13D": {
     "source": "sec_SC_13D",
     "kind": "sec",
-    "checked_at": "2026-11-30T00:01:37.492432+00:00",
+    "checked_at": "2026-11-30T00:08:29.741776+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1681,13 +1681,13 @@
     "requests": 2,
     "classes": [],
     "error": "HTTPError: HTTP Error 403: Forbidden",
-    "fallback_error": "HTTP Error 429: Too Many Requests",
-    "duration_seconds": 6.76
+    "fallback_error": "HTTP Error 503: Service Unavailable",
+    "duration_seconds": 17.73
   },
   "official_doj_search": {
     "source": "official_doj_search",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:44.250687+00:00",
+    "checked_at": "2026-11-30T00:08:43.350669+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1698,13 +1698,13 @@
       "blast_legal",
       "regulatory_probe"
     ],
-    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-    "duration_seconds": 1.82
+    "error": "HTTPError: HTTP Error 503: Service Unavailable",
+    "duration_seconds": 16.65
   },
   "official_congress_search": {
     "source": "official_congress_search",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:45.509971+00:00",
+    "checked_at": "2026-11-30T00:08:43.516810+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1714,13 +1714,13 @@
     "classes": [
       "tax_fiscal"
     ],
-    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-    "duration_seconds": 10.27
+    "error": "HTTPError: HTTP Error 503: Service Unavailable",
+    "duration_seconds": 15.01
   },
   "index_search": {
     "source": "index_search",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:51.453591+00:00",
+    "checked_at": "2026-11-30T00:08:46.584954+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1730,13 +1730,13 @@
     "classes": [
       "flow_index"
     ],
-    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-    "duration_seconds": 11.05
+    "error": "HTTPError: HTTP Error 503: Service Unavailable",
+    "duration_seconds": 18.41
   },
   "sec_SCHEDULE_13D": {
     "source": "sec_SCHEDULE_13D",
     "kind": "sec",
-    "checked_at": "2026-11-30T00:01:38.851380+00:00",
+    "checked_at": "2026-11-30T00:08:30.683598+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1746,12 +1746,12 @@
     "classes": [],
     "error": "HTTPError: HTTP Error 403: Forbidden",
     "fallback_error": "HTTP Error 503: Service Unavailable",
-    "duration_seconds": 18.66
+    "duration_seconds": 14.93
   },
   "exchange_search": {
     "source": "exchange_search",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:46.109466+00:00",
+    "checked_at": "2026-11-30T00:08:45.963492+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1762,12 +1762,12 @@
       "listing_flow"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 17.08
+    "duration_seconds": 12.41
   },
   "official_court_search": {
     "source": "official_court_search",
     "kind": "search",
-    "checked_at": "2026-11-30T00:01:46.075546+00:00",
+    "checked_at": "2026-11-30T00:08:45.616951+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1779,12 +1779,12 @@
       "ip_ruling"
     ],
     "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "duration_seconds": 15.61
+    "duration_seconds": 16.37
   },
   "sec_S-1": {
     "source": "sec_S-1",
     "kind": "sec",
-    "checked_at": "2026-11-30T00:01:39.361668+00:00",
+    "checked_at": "2026-11-30T00:08:31.773725+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1794,12 +1794,12 @@
     "classes": [],
     "error": "HTTPError: HTTP Error 403: Forbidden",
     "fallback_error": "HTTP Error 503: Service Unavailable",
-    "duration_seconds": 6.75
+    "duration_seconds": 17.61
   },
   "sec_S-3": {
     "source": "sec_S-3",
     "kind": "sec",
-    "checked_at": "2026-11-30T00:01:39.801930+00:00",
+    "checked_at": "2026-11-30T00:08:31.815826+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1809,12 +1809,12 @@
     "classes": [],
     "error": "HTTPError: HTTP Error 403: Forbidden",
     "fallback_error": "HTTP Error 503: Service Unavailable",
-    "duration_seconds": 14.57
+    "duration_seconds": 15.68
   },
   "sec_SC_TO-T": {
     "source": "sec_SC_TO-T",
     "kind": "sec",
-    "checked_at": "2026-11-30T00:01:40.318355+00:00",
+    "checked_at": "2026-11-30T00:08:32.593347+00:00",
     "status": "failed",
     "fetched": 0,
     "in_window": 0,
@@ -1824,12 +1824,12 @@
     "classes": [],
     "error": "HTTPError: HTTP Error 403: Forbidden",
     "fallback_error": "HTTP Error 503: Service Unavailable",
-    "duration_seconds": 20.5
+    "duration_seconds": 13.37
   },
   "official_treasury": {
     "source": "official_treasury",
     "kind": "page",
-    "checked_at": "2026-11-30T00:01:32.254379+00:00",
+    "checked_at": "2026-11-30T00:08:23.675303+00:00",
     "status": "ok",
     "fetched": 10,
     "in_window": 10,
@@ -1837,6 +1837,6 @@
     "saturated": false,
     "requests": 1,
     "classes": [],
-    "duration_seconds": 8.06
+    "duration_seconds": 8.1
   }
 }

@@ -1,5 +1,97 @@
 [
   {
+    "title": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
+    "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
+    "publisher": "",
+    "body": "Israeli cabinet clears first contingent of the US-backed International Stabilization Force into Palestinian territory.",
+    "published_at": "2026-11-30T00:02:34+00:00",
+    "published_raw": "Mon, 30 Nov 2026 00:02:34 +0000",
+    "source": "rss_aljazeera_economy",
+    "primary": false,
+    "query_classes": [],
+    "query": "",
+    "id": "355b14029a02a83994c0fa34",
+    "first_seen": "2026-11-30T00:06:47.359528+00:00",
+    "observations": [
+      {
+        "source": "rss_aljazeera_economy",
+        "query": "",
+        "classes": []
+      }
+    ],
+    "extraction_status": "feed_text",
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
+  },
+  {
+    "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+    "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+    "publisher": "",
+    "body": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
+    "published_at": "2026-11-30T00:02:13+00:00",
+    "published_raw": "Mon, 30 Nov 2026 00:02:13 GMT",
+    "source": "rss_bbc_business",
+    "primary": false,
+    "query_classes": [],
+    "query": "",
+    "id": "4eb533d5e5267c01b79c4096",
+    "first_seen": "2026-11-30T00:06:47.359528+00:00",
+    "observations": [
+      {
+        "source": "rss_bbc_business",
+        "query": "",
+        "classes": []
+      }
+    ],
+    "extraction_status": "feed_text",
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
+  },
+  {
+    "title": "What's a tax code? And why you should check yours",
+    "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+    "publisher": "",
+    "body": "Millions of people will receive their tax code digitally rather than through the post from February.",
+    "published_at": "2026-11-30T00:01:31+00:00",
+    "published_raw": "Mon, 30 Nov 2026 00:01:31 GMT",
+    "source": "rss_bbc_business",
+    "primary": false,
+    "query_classes": [],
+    "query": "",
+    "id": "171888ebee3fcfe7de78dadb",
+    "first_seen": "2026-11-30T00:06:47.359528+00:00",
+    "observations": [
+      {
+        "source": "rss_bbc_business",
+        "query": "",
+        "classes": []
+      }
+    ],
+    "extraction_status": "feed_text",
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
+  },
+  {
+    "title": "Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
+    "publisher": "",
+    "body": "Araghchi says there is 'no new development' in indirect talks with the US as Saudi-led coalition, Houthis trade attacks.",
+    "published_at": "2026-11-30T00:00:00+00:00",
+    "published_raw": "Mon, 30 Nov 2026 00:00:00 +0000",
+    "source": "rss_aljazeera_economy",
+    "primary": false,
+    "query_classes": [],
+    "query": "",
+    "id": "74dfa1d7bf134bf3ff9d74af",
+    "first_seen": "2026-11-30T00:06:47.359528+00:00",
+    "observations": [
+      {
+        "source": "rss_aljazeera_economy",
+        "query": "",
+        "classes": []
+      }
+    ],
+    "extraction_status": "feed_text",
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
+  },
+  {
     "title": "Pedro Sanchez concedes defeat in Spanish election",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss",
     "publisher": "",
@@ -20,7 +112,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Spain’s far right wins chance to join government as PM Sánchez defeated",
@@ -43,7 +135,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Spain’s conservative People’s Party celebrates election victory",
@@ -66,7 +158,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Formula 1 fans say it’s ‘worthwhile spending the money’",
@@ -89,7 +181,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Trump hails Spanish PM Sanchez’s election defeat as ‘great news’",
@@ -112,7 +204,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Bukele threatens Haitian gang members if they do not surrender",
@@ -135,7 +227,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
@@ -158,7 +250,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
@@ -181,7 +273,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Egypt football fans pay tribute to victims of road tragedy",
@@ -204,7 +296,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Harry Styles fan injured after falling from balcony at concert",
@@ -227,7 +319,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "British official’s consultancy worked with fake C4 supplier",
@@ -250,7 +342,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Japanese companies hit by surge in cyber attacks",
@@ -273,7 +365,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Can new champion Kimi Antonelli overtake F1 legend Lewis Hamilton?",
@@ -296,7 +388,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
@@ -319,7 +411,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
@@ -342,7 +434,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Is AIPAC losing power in the US?",
@@ -365,7 +457,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
@@ -388,7 +480,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Rebranded M23 group unleashes new wave of violence in DR Congo",
@@ -411,7 +503,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Where things stand after Eisenkot-Netanyahu coalition talks",
@@ -434,7 +526,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "War of words: Israel’s ‘Jewish terrorism’ debate",
@@ -457,7 +549,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Over 1,000 migrants rescued off Greek coast",
@@ -480,7 +572,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Right, far-right parties set to win Spain’s elections",
@@ -503,7 +595,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
@@ -526,7 +618,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Saudi-led coalition urges Houthis to return to negotiations",
@@ -549,7 +641,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Informer TV owner Vucicevic arrested: Has the reckoning with Serbia's pro-Vucic media machine begun?",
@@ -572,7 +664,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Arsenal survive VAR controversy to rescue stormy 2-2 draw with Man City",
@@ -595,7 +687,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Spain election updates: People’s Party wins as Pedro Sanchez concedes",
@@ -618,7 +710,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "F1 champ Antonelli wins dramatic Qatar GP as debris dashes Russell’s hopes",
@@ -641,7 +733,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Cisco Systems, Inc. v. Doe",
@@ -889,8 +981,8 @@
     ],
     "extraction_status": "unsupported_format",
     "last_seen": "2026-11-29T17:51:08.325405+00:00",
-    "extraction_attempted_at": "2026-11-29T17:51:23.730371+00:00",
-    "extraction_attempts": 1,
+    "extraction_attempted_at": "2026-11-30T00:09:05.301008+00:00",
+    "extraction_attempts": 2,
     "extraction_error": ""
   },
   {
@@ -914,8 +1006,8 @@
     ],
     "extraction_status": "unsupported_format",
     "last_seen": "2026-11-29T17:51:08.325405+00:00",
-    "extraction_attempted_at": "2026-11-29T17:51:23.730378+00:00",
-    "extraction_attempts": 1,
+    "extraction_attempted_at": "2026-11-30T00:09:05.325876+00:00",
+    "extraction_attempts": 2,
     "extraction_error": ""
   },
   {
@@ -939,8 +1031,8 @@
     ],
     "extraction_status": "unsupported_format",
     "last_seen": "2026-11-29T17:51:08.325405+00:00",
-    "extraction_attempted_at": "2026-11-29T17:51:23.730384+00:00",
-    "extraction_attempts": 1,
+    "extraction_attempted_at": "2026-11-30T00:09:05.325909+00:00",
+    "extraction_attempts": 2,
     "extraction_error": ""
   },
   {
@@ -964,8 +1056,8 @@
     ],
     "extraction_status": "unsupported_format",
     "last_seen": "2026-11-29T17:51:08.325405+00:00",
-    "extraction_attempted_at": "2026-11-29T17:51:23.730391+00:00",
-    "extraction_attempts": 1,
+    "extraction_attempted_at": "2026-11-30T00:09:05.325918+00:00",
+    "extraction_attempts": 2,
     "extraction_error": ""
   },
   {
@@ -989,8 +1081,8 @@
     ],
     "extraction_status": "unsupported_format",
     "last_seen": "2026-11-29T17:51:08.325405+00:00",
-    "extraction_attempted_at": "2026-11-29T17:51:23.730397+00:00",
-    "extraction_attempts": 1,
+    "extraction_attempted_at": "2026-11-30T00:09:05.363887+00:00",
+    "extraction_attempts": 2,
     "extraction_error": ""
   },
   {
@@ -1014,8 +1106,8 @@
     ],
     "extraction_status": "unsupported_format",
     "last_seen": "2026-11-29T17:51:08.325405+00:00",
-    "extraction_attempted_at": "2026-11-29T17:51:23.807051+00:00",
-    "extraction_attempts": 1,
+    "extraction_attempted_at": "2026-11-30T00:09:05.363919+00:00",
+    "extraction_attempts": 2,
     "extraction_error": ""
   },
   {
@@ -1039,8 +1131,8 @@
     ],
     "extraction_status": "unsupported_format",
     "last_seen": "2026-11-29T17:51:08.325405+00:00",
-    "extraction_attempted_at": "2026-11-29T17:51:23.807075+00:00",
-    "extraction_attempts": 1,
+    "extraction_attempted_at": "2026-11-30T00:09:05.363927+00:00",
+    "extraction_attempts": 2,
     "extraction_error": ""
   },
   {
@@ -1064,8 +1156,8 @@
     ],
     "extraction_status": "unsupported_format",
     "last_seen": "2026-11-29T17:51:08.325405+00:00",
-    "extraction_attempted_at": "2026-11-29T17:51:23.807081+00:00",
-    "extraction_attempts": 1,
+    "extraction_attempted_at": "2026-11-30T00:09:05.363933+00:00",
+    "extraction_attempts": 2,
     "extraction_error": ""
   },
   {
@@ -1089,8 +1181,8 @@
     ],
     "extraction_status": "unsupported_format",
     "last_seen": "2026-11-29T17:51:08.325405+00:00",
-    "extraction_attempted_at": "2026-11-29T17:51:23.807086+00:00",
-    "extraction_attempts": 1,
+    "extraction_attempted_at": "2026-11-30T00:09:05.378518+00:00",
+    "extraction_attempts": 2,
     "extraction_error": ""
   },
   {
@@ -1114,8 +1206,8 @@
     ],
     "extraction_status": "unsupported_format",
     "last_seen": "2026-11-29T17:51:08.325405+00:00",
-    "extraction_attempted_at": "2026-11-29T17:51:23.969281+00:00",
-    "extraction_attempts": 1,
+    "extraction_attempted_at": "2026-11-30T00:09:05.378541+00:00",
+    "extraction_attempts": 2,
     "extraction_error": ""
   },
   {
@@ -1139,8 +1231,8 @@
     ],
     "extraction_status": "unsupported_format",
     "last_seen": "2026-11-29T17:51:08.325405+00:00",
-    "extraction_attempted_at": "2026-11-29T17:51:23.969314+00:00",
-    "extraction_attempts": 1,
+    "extraction_attempted_at": "2026-11-30T00:09:05.480175+00:00",
+    "extraction_attempts": 2,
     "extraction_error": ""
   },
   {
@@ -1164,8 +1256,8 @@
     ],
     "extraction_status": "unsupported_format",
     "last_seen": "2026-11-29T17:51:08.325405+00:00",
-    "extraction_attempted_at": "2026-11-29T17:51:23.969321+00:00",
-    "extraction_attempts": 1,
+    "extraction_attempted_at": "2026-11-30T00:09:05.480207+00:00",
+    "extraction_attempts": 2,
     "extraction_error": ""
   },
   {
@@ -1189,8 +1281,8 @@
     ],
     "extraction_status": "unsupported_format",
     "last_seen": "2026-11-29T17:51:08.325405+00:00",
-    "extraction_attempted_at": "2026-11-29T17:51:23.969327+00:00",
-    "extraction_attempts": 1,
+    "extraction_attempted_at": "2026-11-30T00:09:05.480215+00:00",
+    "extraction_attempts": 2,
     "extraction_error": ""
   },
   {
@@ -1214,7 +1306,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Dentons advises Partners Group on tax aspects of proposed StraitNZ acquisition - Legal Desire",
@@ -1983,7 +2075,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Rescuers save over 1,000 refugees and migrants off Greece’s Crete",
@@ -2006,7 +2098,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "A New York worker fell from a ladder while installing a camera system on a light pole; the property owner - The Times of India",
@@ -6582,7 +6674,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "ABS-CBN News. . Amid an ongoing strike, Coca-Cola Europacific Aboitiz Philippines (CCEAP) management violently dispersed a workers’ picket line at its plant in San Fernando, Pampanga, on Sunday evening, November 29. (🎥: Danilo Pineda) | via Norland - Facebook",
@@ -6991,7 +7083,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "SP Group letter calls for Tata Sons buyback to allow stake sale - TradingView",
@@ -7523,7 +7615,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Saudi-led coalition launches military operations against Houthis, says Aden remains ‘red line’ - MorungExpress",
@@ -9076,7 +9168,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "The best Cyber Monday deals you can already shop - The Verge",
@@ -10013,7 +10105,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "US-led consortium agrees to acquire assets from Russian oil company Lukoil - Fairbanks Daily News-Miner",
@@ -10321,7 +10413,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Over Rs52 bln in subsidies provided under PM’s Fuel Relief Scheme: Shaza Fatima - | Associated Press Of Pakistan",
@@ -10684,7 +10776,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Costco Stock Could Deliver Another Strong Year for Shareholders - Yahoo Finance",
@@ -10961,7 +11053,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "FDA approves new hormone therapy for breast cancer - Good Morning America",
@@ -11011,7 +11103,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "PDP To Decide 2027 Political Direction After Supreme Court Judgment – Bode George - LEADERSHIP Newspapers",
@@ -11269,7 +11361,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Dar Almarkabah CEO resigns, Sultan Al-Shehri takes helm - Argaam",
@@ -12203,7 +12295,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Micron Stock Has The Bull Case Changed After Long Term AI Contracts - Simply Wall St",
@@ -13025,7 +13117,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Utah Democrats’ race to replace Mike Lee is on - Politico",
@@ -13435,7 +13527,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Nearly 100 powerful aftershocks follow magnitude-5 earthquake near Los Angeles - NBC News",
@@ -14119,7 +14211,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Flames rise from burning ship near Strait of Hormuz - Al Jazeera",
@@ -16926,7 +17018,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Micro Crude Oil JAN7 Price Trend Today | Quotes & News - Moomoo",
@@ -17501,7 +17593,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "CFA Society Egypt launches the 2027 CFA Institute AI Investment Challenge - Zawya",
@@ -18918,7 +19010,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "SBI raises December RBI rate hike forecast to 50 bps from 25 bps earlier - Business Standard",
@@ -22400,7 +22492,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Top 5 Things to Watch: Tariffs Loom as Weather Stabilizes - DTN Progressive Farmer",
@@ -27098,7 +27190,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Pear Ransomware Group: Victims, Leak Site, TTPs & IOCs - SOCRadar",
@@ -27467,7 +27559,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "What To Expect In Markets This Week: MRVL, OKTA, MDB, CRM, AI Earnings, Jobs Report And More - TradingView",
@@ -29577,7 +29669,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Ukraine is ready to declare a ceasefire along the current front line and move on to negotiations — Zelenskyy - UkrMedia News",
@@ -30565,7 +30657,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "UK pensions department confirms cyber attack - Hürriyet Daily News",
@@ -31258,7 +31350,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Gorakhpur Gets AI Handheld X-Ray for Faster TB Screening - eHealth Magazine",
@@ -33111,7 +33203,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Ace Combat 8: Wings of Theve – Season 2 Launches December 1 - Bleeding Cool News",
@@ -34386,7 +34478,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
@@ -34432,7 +34524,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Legal regulator ‘looking at’ conduct of solicitors linked to Walliams and Brand",
@@ -34455,7 +34547,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Shinsegae Duty Free launches prepaid transit card for foreign tourists - The Korea Herald",
@@ -38704,7 +38796,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Upcoming and recent IPOs – IPOs calendar - Yahoo Finance Australia",
@@ -38804,7 +38896,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "3.25M more units push Irenic's blank-check IPO to $252.5M - Stock Titan",
@@ -39369,7 +39461,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "The Blue Goo Causing Flight School Planes to Lose Power in Midair - WSJ",
@@ -40871,7 +40963,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "UK pensions department confirms cyber attack - The Manila Times",
@@ -41616,7 +41708,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "The most alluring Cyber Monday deals from Target, Scheels, and other stores - Bring Me The News",
@@ -41971,7 +42063,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Iran’s IRGC Says Warning Fire Drove US F-16 Away From Strait of Hormuz - The Defense Post",
@@ -43524,7 +43616,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "College Board says cyberattack exposed some users’ basic data - Mezha.net",
@@ -47161,7 +47253,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Pensions and benefits system still shut down three days after suspected cyberattack - The Observer",
@@ -49165,7 +49257,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Plane scraps landing during earthquake at LAX - CNN",
@@ -52206,7 +52298,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "US shuts United Fidelity Bank; First Citizens acquires its assets - IDNFinancials",
@@ -54366,7 +54458,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "At least 10 reported killed across Ukraine as Russia downs near-record number of drones - AP News",
@@ -55166,7 +55258,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Ukraine Says It Hit Novoshakhtinsk Refinery in Southern Russia - Bloomberg",
@@ -58083,7 +58175,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Doncic shoved by fan, security intervenes following wristband toss after Spurs-Lakers game - AP News",
@@ -60300,7 +60392,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Azerbaijan's opposition leader Ali Karimli: A year behind bars",
@@ -60323,7 +60415,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Voters delivered a rebuke. But Trump is sticking to his agenda - AP News",
@@ -61374,7 +61466,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "AI data centers in space: Millions of satellites and so many unknowns",
@@ -61397,7 +61489,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Hong Kong food watchdog probes false leave claims by staff for union work - China Labour Bulletin",
@@ -61501,7 +61593,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Stocks are chasing a rare buy signal as markets brace for a potential Fed hike: Chart of the Day - Yahoo Finance",
@@ -62524,7 +62616,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Indonesia outlines three-part response to US AI chip export controls - Crypto Briefing",
@@ -62910,7 +63002,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Harry Aldridge wins Oxford Union Election for Trinity Term 2027 - The Oxford Student",
@@ -64353,7 +64445,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "EDGAR Filing Documents for 0001104659-26-132508 - SEC.gov",
@@ -67706,7 +67798,7 @@
       }
     ],
     "extraction_status": "page_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00",
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
     "publisher_publication_candidates": [
       "2026-11-28"
     ],
@@ -68392,7 +68484,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Uganda starts mRNA Ebola vaccine trial in first for Africa - Al Jazeera",
@@ -69016,7 +69108,7 @@
       }
     ],
     "extraction_status": "thin_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00",
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
     "publisher_publication_candidates": [],
     "publisher_published_at": null,
     "publisher_publication_status": "ambiguous_or_absent",
@@ -70285,7 +70377,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Indian workers fill Germany's labor gaps but face hurdles and risks",
@@ -70308,7 +70400,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Auddia 8-K Discloses Thramann Financials: Target Losses, Going Concern Doubt, and Bridge Funding Ahead of Pending Merger - Minichart",
@@ -70766,7 +70858,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Should you fix your energy tariff before January? Expert shares advice - Stroud News and Journal",
@@ -76205,7 +76297,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Dillard University appoints interim leader after president steps down - WGNO",
@@ -76398,7 +76490,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Latvian Defence Minister resigns in response to Prime Minister's demand / Article - LSM",
@@ -77062,7 +77154,7 @@
       }
     ],
     "extraction_status": "feed_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "How to file for bankruptcy in Spain: a founder's budget and 14-day plan - Global Advisory Experts",
@@ -96809,9 +96901,9 @@
       }
     ],
     "extraction_status": "unsupported_format",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00",
-    "extraction_attempted_at": "2026-11-29T17:51:24.340105+00:00",
-    "extraction_attempts": 1,
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
+    "extraction_attempted_at": "2026-11-30T00:09:05.480222+00:00",
+    "extraction_attempts": 2,
     "extraction_error": ""
   },
   {
@@ -96834,7 +96926,7 @@
       }
     ],
     "extraction_status": "page_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00",
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
     "publisher_publication_candidates": [],
     "publisher_published_at": null,
     "publisher_publication_status": "ambiguous_or_absent",
@@ -96864,7 +96956,7 @@
       }
     ],
     "extraction_status": "page_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00",
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
     "publisher_publication_candidates": [],
     "publisher_published_at": null,
     "publisher_publication_status": "ambiguous_or_absent",
@@ -96894,7 +96986,7 @@
       }
     ],
     "extraction_status": "page_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00",
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
     "publisher_publication_candidates": [],
     "publisher_published_at": null,
     "publisher_publication_status": "ambiguous_or_absent",
@@ -96924,7 +97016,7 @@
       }
     ],
     "extraction_status": "page_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00",
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
     "publisher_publication_candidates": [],
     "publisher_published_at": null,
     "publisher_publication_status": "ambiguous_or_absent",
@@ -96954,7 +97046,7 @@
       }
     ],
     "extraction_status": "page_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00",
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
     "publisher_publication_candidates": [],
     "publisher_published_at": null,
     "publisher_publication_status": "ambiguous_or_absent",
@@ -96984,7 +97076,7 @@
       }
     ],
     "extraction_status": "page_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00",
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
     "publisher_publication_candidates": [],
     "publisher_published_at": null,
     "publisher_publication_status": "ambiguous_or_absent",
@@ -97014,7 +97106,7 @@
       }
     ],
     "extraction_status": "page_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00",
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
     "publisher_publication_candidates": [],
     "publisher_published_at": null,
     "publisher_publication_status": "ambiguous_or_absent",
@@ -97044,7 +97136,7 @@
       }
     ],
     "extraction_status": "page_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00",
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
     "publisher_publication_candidates": [],
     "publisher_published_at": null,
     "publisher_publication_status": "ambiguous_or_absent",
@@ -97074,7 +97166,7 @@
       }
     ],
     "extraction_status": "page_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00",
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
     "publisher_publication_candidates": [],
     "publisher_published_at": null,
     "publisher_publication_status": "ambiguous_or_absent",
@@ -97104,7 +97196,7 @@
       }
     ],
     "extraction_status": "page_text",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00",
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
     "publisher_publication_candidates": [],
     "publisher_published_at": null,
     "publisher_publication_status": "ambiguous_or_absent",
@@ -97134,9 +97226,9 @@
       }
     ],
     "extraction_status": "unsupported_format",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00",
-    "extraction_attempted_at": "2026-11-29T17:51:42.173637+00:00",
-    "extraction_attempts": 1,
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
+    "extraction_attempted_at": "2026-11-30T00:09:05.480228+00:00",
+    "extraction_attempts": 2,
     "extraction_error": ""
   },
   {
@@ -97159,9 +97251,9 @@
       }
     ],
     "extraction_status": "unsupported_format",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00",
-    "extraction_attempted_at": "2026-11-29T17:47:22.348192+00:00",
-    "extraction_attempts": 1,
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
+    "extraction_attempted_at": "2026-11-30T00:09:05.480235+00:00",
+    "extraction_attempts": 2,
     "extraction_error": ""
   },
   {
@@ -97184,9 +97276,9 @@
       }
     ],
     "extraction_status": "unsupported_format",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00",
-    "extraction_attempted_at": "2026-11-29T17:51:42.173644+00:00",
-    "extraction_attempts": 1,
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
+    "extraction_attempted_at": "2026-11-30T00:09:05.480242+00:00",
+    "extraction_attempts": 2,
     "extraction_error": ""
   },
   {
@@ -97209,9 +97301,9 @@
       }
     ],
     "extraction_status": "unsupported_format",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00",
-    "extraction_attempted_at": "2026-11-29T17:51:42.173650+00:00",
-    "extraction_attempts": 1,
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
+    "extraction_attempted_at": "2026-11-30T00:09:05.480251+00:00",
+    "extraction_attempts": 2,
     "extraction_error": ""
   },
   {
@@ -97234,9 +97326,9 @@
       }
     ],
     "extraction_status": "unsupported_format",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00",
-    "extraction_attempted_at": "2026-11-29T17:47:22.188100+00:00",
-    "extraction_attempts": 1,
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
+    "extraction_attempted_at": "2026-11-30T00:09:05.480259+00:00",
+    "extraction_attempts": 2,
     "extraction_error": ""
   },
   {
@@ -97259,9 +97351,9 @@
       }
     ],
     "extraction_status": "unsupported_format",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00",
-    "extraction_attempted_at": "2026-11-29T17:47:22.348158+00:00",
-    "extraction_attempts": 1,
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
+    "extraction_attempted_at": "2026-11-30T00:09:05.513816+00:00",
+    "extraction_attempts": 2,
     "extraction_error": ""
   },
   {
@@ -97284,9 +97376,9 @@
       }
     ],
     "extraction_status": "unsupported_format",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00",
-    "extraction_attempted_at": "2026-11-29T17:47:22.348182+00:00",
-    "extraction_attempts": 1,
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
+    "extraction_attempted_at": "2026-11-30T00:09:05.513843+00:00",
+    "extraction_attempts": 2,
     "extraction_error": ""
   },
   {
@@ -97309,9 +97401,9 @@
       }
     ],
     "extraction_status": "unsupported_format",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00",
-    "extraction_attempted_at": "2026-11-29T17:47:22.348187+00:00",
-    "extraction_attempts": 1,
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
+    "extraction_attempted_at": "2026-11-30T00:09:05.513852+00:00",
+    "extraction_attempts": 2,
     "extraction_error": ""
   },
   {
@@ -97334,9 +97426,9 @@
       }
     ],
     "extraction_status": "unsupported_format",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00",
-    "extraction_attempted_at": "2026-11-29T17:47:32.325566+00:00",
-    "extraction_attempts": 1,
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
+    "extraction_attempted_at": "2026-11-30T00:09:05.513858+00:00",
+    "extraction_attempts": 2,
     "extraction_error": ""
   },
   {
@@ -97359,9 +97451,9 @@
       }
     ],
     "extraction_status": "unsupported_format",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00",
-    "extraction_attempted_at": "2026-11-29T17:51:42.173656+00:00",
-    "extraction_attempts": 1,
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
+    "extraction_attempted_at": "2026-11-30T00:09:05.541594+00:00",
+    "extraction_attempts": 2,
     "extraction_error": ""
   },
   {
@@ -97384,9 +97476,9 @@
       }
     ],
     "extraction_status": "unsupported_format",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00",
-    "extraction_attempted_at": "2026-11-29T17:51:42.173662+00:00",
-    "extraction_attempts": 1,
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
+    "extraction_attempted_at": "2026-11-30T00:09:05.541626+00:00",
+    "extraction_attempts": 2,
     "extraction_error": ""
   },
   {
@@ -97409,9 +97501,9 @@
       }
     ],
     "extraction_status": "unsupported_format",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00",
-    "extraction_attempted_at": "2026-11-29T17:51:42.173668+00:00",
-    "extraction_attempts": 1,
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
+    "extraction_attempted_at": "2026-11-30T00:09:05.573389+00:00",
+    "extraction_attempts": 2,
     "extraction_error": ""
   },
   {
@@ -97434,9 +97526,9 @@
       }
     ],
     "extraction_status": "unsupported_format",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00",
-    "extraction_attempted_at": "2026-11-29T17:51:42.173674+00:00",
-    "extraction_attempts": 1,
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
+    "extraction_attempted_at": "2026-11-30T00:09:05.573415+00:00",
+    "extraction_attempts": 2,
     "extraction_error": ""
   },
   {
@@ -97459,9 +97551,9 @@
       }
     ],
     "extraction_status": "unsupported_format",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00",
-    "extraction_attempted_at": "2026-11-29T17:51:42.173679+00:00",
-    "extraction_attempts": 1,
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
+    "extraction_attempted_at": "2026-11-30T00:09:05.575684+00:00",
+    "extraction_attempts": 2,
     "extraction_error": ""
   },
   {
@@ -97484,9 +97576,9 @@
       }
     ],
     "extraction_status": "unsupported_format",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00",
-    "extraction_attempted_at": "2026-11-29T17:51:42.173685+00:00",
-    "extraction_attempts": 1,
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
+    "extraction_attempted_at": "2026-11-30T00:09:05.661031+00:00",
+    "extraction_attempts": 2,
     "extraction_error": ""
   },
   {
@@ -97508,8 +97600,11 @@
         "classes": []
       }
     ],
-    "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "extraction_status": "unsupported_format",
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
+    "extraction_attempted_at": "2026-11-30T00:09:05.661101+00:00",
+    "extraction_attempts": 1,
+    "extraction_error": ""
   },
   {
     "title": "Postal Service v. Konan",
@@ -97530,8 +97625,11 @@
         "classes": []
       }
     ],
-    "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "extraction_status": "unsupported_format",
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
+    "extraction_attempted_at": "2026-11-30T00:09:05.661112+00:00",
+    "extraction_attempts": 1,
+    "extraction_error": ""
   },
   {
     "title": "Abouammo v. United States",
@@ -97552,8 +97650,11 @@
         "classes": []
       }
     ],
-    "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "extraction_status": "unsupported_format",
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
+    "extraction_attempted_at": "2026-11-30T00:09:05.661119+00:00",
+    "extraction_attempts": 1,
+    "extraction_error": ""
   },
   {
     "title": "T. M. v. University of Md. Medical System Corporation",
@@ -97574,8 +97675,11 @@
         "classes": []
       }
     ],
-    "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "extraction_status": "unsupported_format",
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
+    "extraction_attempted_at": "2026-11-30T00:09:05.661125+00:00",
+    "extraction_attempts": 1,
+    "extraction_error": ""
   },
   {
     "title": "Bowe v. United States",
@@ -97596,8 +97700,11 @@
         "classes": []
       }
     ],
-    "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "extraction_status": "unsupported_format",
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
+    "extraction_attempted_at": "2026-11-30T00:09:05.675003+00:00",
+    "extraction_attempts": 1,
+    "extraction_error": ""
   },
   {
     "title": "FS Credit Opportunities Corp. v. Saba Capital Master Fund, Ltd.",
@@ -97618,8 +97725,11 @@
         "classes": []
       }
     ],
-    "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "extraction_status": "unsupported_format",
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
+    "extraction_attempted_at": "2026-11-30T00:09:05.675029+00:00",
+    "extraction_attempts": 1,
+    "extraction_error": ""
   },
   {
     "title": "District of Columbia v. R.W.",
@@ -97640,8 +97750,11 @@
         "classes": []
       }
     ],
-    "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "extraction_status": "unsupported_format",
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
+    "extraction_attempted_at": "2026-11-30T00:09:05.675052+00:00",
+    "extraction_attempts": 1,
+    "extraction_error": ""
   },
   {
     "title": "Keathley v. Buddy Ayers Construction, Inc.",
@@ -97662,8 +97775,11 @@
         "classes": []
       }
     ],
-    "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "extraction_status": "unsupported_format",
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
+    "extraction_attempted_at": "2026-11-30T00:09:05.705108+00:00",
+    "extraction_attempts": 1,
+    "extraction_error": ""
   },
   {
     "title": "Flowers Foods, Inc. v. Brock",
@@ -97684,8 +97800,11 @@
         "classes": []
       }
     ],
-    "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "extraction_status": "unsupported_format",
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
+    "extraction_attempted_at": "2026-11-30T00:09:05.707943+00:00",
+    "extraction_attempts": 1,
+    "extraction_error": ""
   },
   {
     "title": "Galette v. New Jersey Transit Corp.",
@@ -97706,8 +97825,11 @@
         "classes": []
       }
     ],
-    "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "extraction_status": "unsupported_format",
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
+    "extraction_attempted_at": "2026-11-30T00:09:05.719059+00:00",
+    "extraction_attempts": 1,
+    "extraction_error": ""
   },
   {
     "title": "Cisco Systems, Inc. v. Doe",
@@ -97728,8 +97850,11 @@
         "classes": []
       }
     ],
-    "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "extraction_status": "unsupported_format",
+    "last_seen": "2026-11-30T00:06:47.359528+00:00",
+    "extraction_attempted_at": "2026-11-30T00:09:05.736513+00:00",
+    "extraction_attempts": 1,
+    "extraction_error": ""
   },
   {
     "title": "Montgomery v. Caribe Transport II, LLC",
@@ -97751,7 +97876,7 @@
       }
     ],
     "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Barrett v. United States",
@@ -97773,7 +97898,7 @@
       }
     ],
     "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "First Choice Women’s Resource Centers, Inc. v. Davenport",
@@ -97795,7 +97920,7 @@
       }
     ],
     "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Pitts v. Mississippi",
@@ -97817,7 +97942,7 @@
       }
     ],
     "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Hencely v. Fluor Corp.",
@@ -97839,7 +97964,7 @@
       }
     ],
     "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Rico v. United States",
@@ -97861,7 +97986,7 @@
       }
     ],
     "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "People Not Politicians v. Onder",
@@ -97883,7 +98008,7 @@
       }
     ],
     "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Bost v. Illinois Bd. of Elections",
@@ -97905,7 +98030,7 @@
       }
     ],
     "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Learning Resources, Inc. v. Trump",
@@ -97927,7 +98052,7 @@
       }
     ],
     "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Hikma Pharmaceuticals USA Inc. v. Amarin Pharma, Inc.",
@@ -97949,7 +98074,7 @@
       }
     ],
     "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Cox Communications, Inc. v. Sony Music Entertainment",
@@ -97971,7 +98096,7 @@
       }
     ],
     "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Pung v. Isabella County",
@@ -97993,7 +98118,7 @@
       }
     ],
     "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Chevron USA Inc. v. Plaquemines Parish",
@@ -98015,7 +98140,7 @@
       }
     ],
     "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Watson v. Republican National Committee",
@@ -98037,7 +98162,7 @@
       }
     ],
     "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Olivier v. City of Brandon",
@@ -98059,7 +98184,7 @@
       }
     ],
     "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Ellingburg v. United States",
@@ -98081,7 +98206,7 @@
       }
     ],
     "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Fernandez v. United States",
@@ -98103,7 +98228,7 @@
       }
     ],
     "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Chatrie v. United States",
@@ -98125,7 +98250,7 @@
       }
     ],
     "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Havana Docks Corp. v. Royal Caribbean Cruises, Ltd.",
@@ -98147,7 +98272,7 @@
       }
     ],
     "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "M & K Employee Solutions, Inc. v. Trustees of IAM Nat. Pension",
@@ -98169,7 +98294,7 @@
       }
     ],
     "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Exxon Mobil Corp. v. Corporación Cimex, S. A. (Cuba)",
@@ -98191,7 +98316,7 @@
       }
     ],
     "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Hain Celestial Group, Inc. v. Palmquist",
@@ -98213,7 +98338,7 @@
       }
     ],
     "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   },
   {
     "title": "Hunter v. United States",
@@ -98235,6 +98360,6 @@
       }
     ],
     "extraction_status": "headline_only",
-    "last_seen": "2026-11-30T00:00:02.294839+00:00"
+    "last_seen": "2026-11-30T00:06:47.359528+00:00"
   }
 ]
