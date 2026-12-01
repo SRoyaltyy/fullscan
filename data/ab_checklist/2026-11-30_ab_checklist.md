@@ -18,367 +18,259 @@
 
 | Rank | Ticker | score | good | bad | pair | Industry |
 |-----:|--------|------:|-----:|----:|------|----------|
-| 1 | CL | +16 | 17 | 1 | 2026-11-16→2026-11-17 | Household & Personal Products |
-| 2 | CBRL | +16 | 17 | 1 | 2026-11-16→2026-11-17 | Restaurants |
-| 3 | SLDE | +16 | 17 | 1 | 2026-11-16→2026-11-17 | Insurance - Property & Casualty |
-| 4 | POWW | +15 | 17 | 2 | 2026-11-16→2026-11-17 | Aerospace & Defense |
-| 5 | AES | +15 | 15 | 0 | 2026-11-16→2026-11-17 | Utilities - Diversified |
-| 6 | PRVA | +14 | 16 | 2 | 2026-11-16→2026-11-17 | Health Information Services |
-| 7 | Q | +14 | 16 | 2 | 2026-11-16→2026-11-17 | Semiconductor Equipment & Materials |
-| 8 | REYN | +14 | 15 | 1 | 2026-11-16→2026-11-17 | Packaging & Containers |
-| 9 | ELV | +14 | 16 | 2 | 2026-11-16→2026-11-17 | Healthcare Plans |
-| 10 | SWBI | +14 | 14 | 0 | 2026-11-16→2026-11-17 | Aerospace & Defense |
-| 11 | PBH | +14 | 15 | 1 | 2026-11-16→2026-11-17 | Drug Manufacturers - Specialty & Gen |
-| 12 | SEZL | +14 | 15 | 1 | 2026-11-16→2026-11-17 | Credit Services |
-| 13 | TRP | +14 | 14 | 0 | 2026-11-16→2026-11-17 | Oil & Gas Midstream |
-| 14 | SKT | +13 | 14 | 1 | 2026-11-16→2026-11-17 | REIT - Retail |
-| 15 | REZI | +13 | 14 | 1 | 2026-11-16→2026-11-17 | Industrial Distribution |
+| 1 | SG | +19 | 20 | 1 | 2026-11-27→2026-11-30 | Restaurants |
+| 2 | PBA | +17 | 17 | 0 | 2026-11-27→2026-11-30 | Oil & Gas Midstream |
+| 3 | ENB | +16 | 17 | 1 | 2026-11-27→2026-11-30 | Oil & Gas Midstream |
+| 4 | BLLN | +16 | 17 | 1 | 2026-11-27→2026-11-30 | Diagnostics & Research |
+| 5 | SUNB | +16 | 18 | 2 | 2026-11-27→2026-11-30 | Rental & Leasing Services |
+| 6 | RNW | +16 | 16 | 0 | 2026-11-27→2026-11-30 | Utilities - Renewable |
+| 7 | SWBI | +15 | 15 | 0 | 2026-11-27→2026-11-30 | Aerospace & Defense |
+| 8 | BMY | +15 | 17 | 2 | 2026-11-27→2026-11-30 | Drug Manufacturers - General |
+| 9 | BAM | +15 | 15 | 0 | 2026-11-27→2026-11-30 | Asset Management |
+| 10 | CURI | +15 | 16 | 1 | 2026-11-27→2026-11-30 | Broadcasting |
+| 11 | HONA | +15 | 17 | 2 | 2026-11-27→2026-11-30 | Aerospace & Defense |
+| 12 | CBRL | +15 | 17 | 2 | 2026-11-27→2026-11-30 | Restaurants |
+| 13 | MAX | +15 | 16 | 1 | 2026-11-27→2026-11-30 | Internet Content & Information |
+| 14 | GLOB | +15 | 17 | 2 | 2026-11-27→2026-11-30 | Information Technology Services |
+| 15 | WTRG | +14 | 16 | 2 | 2026-11-27→2026-11-30 | Utilities - Regulated Water |
 
 ## Full checklist — top 15
 
-### CL  ·  score **+16**  ·  Household & Personal Products
-price=99.61000061035156  pair=`2026-11-16→2026-11-17`
+### SG  ·  score **+19**  ·  Restaurants
+price=12.539999961853027  pair=`2026-11-27→2026-11-30`
 
 | Feature | Value (with dates) | Status |
 |---------|--------------------|:------:|
-| `A01_rsi_value` | RSI=62.49 on 2026-11-17; prev RSI=67.92 on 2026-11-16 | **NEUTRAL** |
-| `A02_rsi_cross_30` | above | RSI 67.92@2026-11-16 → 62.49@2026-11-17 vs 30 | rule: cross_up=GOOD | **NEUTRAL** |
-| `A03_rsi_cross_50` | above | RSI 67.92@2026-11-16 → 62.49@2026-11-17 vs 50 | rule: cross_up=GOOD cross_down=BAD | **NEUTRAL** |
-| `A04_rsi_cross_70` | below | RSI 67.92@2026-11-16 → 62.49@2026-11-17 vs 70 | rule: cross_down=BAD | **NEUTRAL** |
-| `A05_body_red_green_2day` | STRICT 2-day pair only: 2026-11-16 + 2026-11-17; ratio=GREEN_body_sum/RED_body_sum=2.538 (G=0.9900 R=0.3900); 2026-11-16:GREEN:O=100.0000,C=100.9900,body=+0.9900,vol=8810200.0; 2026-11-17:RED:O=100.0000,C=99.6100,body=-0.3900,vol=5050900.0 | **GOOD** |
-| `A06_volume_red_green_2day` | STRICT 2-day pair only: 2026-11-16 + 2026-11-17; ratio=GREEN_vol/RED_vol=1.744 (Gvol=8810200 Rvol=5050900); 2026-11-16:GREEN:O=100.0000,C=100.9900,body=+0.9900,vol=8810200.0; 2026-11-17:RED:O=100.0000,C=99.6100,body=-0.3900,vol=5050900.0 | **GOOD** |
-| `A07_rvol` | RVOL=0.973 on 2026-11-17: today_vol=5050900 / avg20=5191430 (avg window 2026-10-20→2026-11-16, excludes asof) | **NEUTRAL** |
-| `A08_bollinger_position` | pos=0.572 on 2026-11-17 (price=99.6100, mid=96.4750, upper=101.9569, lower=90.9931; 20d BB) | **NEUTRAL** |
-| `A09_above_sma50` | above=True on 2026-11-17: price=99.6100 vs SMA50=91.4298 dist=+8.95% | **GOOD** |
-| `A10_sma20_50_80_stack` | bull_aligned_20>50>80 on 2026-11-17: SMA20=96.4750 SMA50=91.4298 SMA80=91.4127 | **GOOD** |
-| `A11_three_section_lows` | window=2026-08-20→2026-11-17 (63 bars); S1[2026-08-20→2026-09-18] low=2026-09-11@86.3800; S2[2026-09-21→2026-10-19] low=2026-10-02@83.9900; S3[2026-10-20→2026-11-17] low=2026-10-28@90.4700 | lows=[86.37999725341797, 83.98999786376953, 90.47000122070312] span=7.72% rising_lows=False flatish(≤12%)=True | **GOOD** |
-| `A12_green_body_vs_wick_2day` | pair 2026-11-16+2026-11-17: GREEN body_frac=0.5469608834935087 wick_frac=0.4530391165064913 | **GOOD** |
-| `A13_red_body_vs_wick_2day` | pair 2026-11-16+2026-11-17: RED body_frac=0.24840730283842688 wick_frac=0.7515926971615731 | **GOOD** |
-| `A15_tape_recovery_setup` | body_rg_2d=2.5384600336476386 need>1.4; red_wick_gt_green=True 5d trail=2026-11-11:GREEN:body=+1.1500:wick=0.1200; 2026-11-12:RED:body=-1.0000:wick=0.4300; 2026-11-13:GREEN:body=+1.1700:wick=0.5300; 2026-11-16:GREEN:body=+0.9900:wick=0.8200; 2026-11-17:RED:body=-0.3900:wick=1.1800 | **GOOD** |
-| `B01_eps_surprise` | EPS surprise=4.71 (current export asof; earnings_date=10/30/2026 8:30:00 AM) | **GOOD** |
-| `B02_revenue_surprise` | Revenue surprise=0.61 (current export; earnings_date=10/30/2026 8:30:00 AM) | **GOOD** |
-| `B03_sales` | 21284.0 | **NEUTRAL** |
-| `B04_income` | 2053.0 | **GOOD** |
-| `B05_profit_margin` | 9.65 | **GOOD** |
+| `A01_rsi_value` | RSI=59.11 on 2026-11-30; prev RSI=48.20 on 2026-11-27 | **NEUTRAL** |
+| `A02_rsi_cross_30` | above | RSI 48.20@2026-11-27 → 59.11@2026-11-30 vs 30 | rule: cross_up=GOOD | **NEUTRAL** |
+| `A03_rsi_cross_50` | cross_up | RSI 48.20@2026-11-27 → 59.11@2026-11-30 vs 50 | rule: cross_up=GOOD cross_down=BAD | **GOOD** |
+| `A04_rsi_cross_70` | below | RSI 48.20@2026-11-27 → 59.11@2026-11-30 vs 70 | rule: cross_down=BAD | **NEUTRAL** |
+| `A05_body_red_green_2day` | STRICT 2-day pair only: 2026-11-27 + 2026-11-30; ratio=GREEN_body_sum/RED_body_sum=25.250 (G=1.0100 R=0.0400); 2026-11-27:RED:O=11.4300,C=11.3900,body=-0.0400,vol=2957400.0; 2026-11-30:GREEN:O=11.5300,C=12.5400,body=+1.0100,vol=7524000.0 | **GOOD** |
+| `A06_volume_red_green_2day` | STRICT 2-day pair only: 2026-11-27 + 2026-11-30; ratio=GREEN_vol/RED_vol=2.544 (Gvol=7524000 Rvol=2957400); 2026-11-27:RED:O=11.4300,C=11.3900,body=-0.0400,vol=2957400.0; 2026-11-30:GREEN:O=11.5300,C=12.5400,body=+1.0100,vol=7524000.0 | **GOOD** |
+| `A07_rvol` | RVOL=1.545 on 2026-11-30: today_vol=7524000 / avg20=4868416 (avg window 2026-10-30→2026-11-27, excludes asof) | **GOOD** |
+| `A08_bollinger_position` | pos=0.296 on 2026-11-30 (price=12.5400, mid=12.1880, upper=13.3789, lower=10.9971; 20d BB) | **NEUTRAL** |
+| `A09_above_sma50` | above=True on 2026-11-30: price=12.5400 vs SMA50=10.5792 dist=+18.53% | **GOOD** |
+| `A10_sma20_50_80_stack` | bull_aligned_20>50>80 on 2026-11-30: SMA20=12.1880 SMA50=10.5792 SMA80=9.0693 | **GOOD** |
+| `A11_three_section_lows` | window=2026-09-01→2026-11-30 (63 bars); S1[2026-09-01→2026-09-30] low=2026-09-02@6.3800; S2[2026-10-01→2026-10-29] low=2026-10-01@8.4800; S3[2026-10-30→2026-11-30] low=2026-11-05@10.8500 | lows=[6.380000114440918, 8.479999542236328, 10.850000381469727] span=70.06% rising_lows=True flatish(≤12%)=False | **GOOD** |
+| `A12_green_body_vs_wick_2day` | pair 2026-11-27+2026-11-30: GREEN body_frac=0.7769237089442966 wick_frac=0.22307629105570342 | **GOOD** |
+| `A13_red_body_vs_wick_2day` | pair 2026-11-27+2026-11-30: RED body_frac=0.08247420653257538 wick_frac=0.9175257934674246 | **GOOD** |
+| `A15_tape_recovery_setup` | body_rg_2d=25.25002980235081 need>1.4; red_wick_gt_green=True 5d trail=2026-11-23:RED:body=-0.4200:wick=0.3600; 2026-11-24:RED:body=-0.0100:wick=0.6110; 2026-11-25:RED:body=-0.3500:wick=0.3300; 2026-11-27:RED:body=-0.0400:wick=0.4450; 2026-11-30:GREEN:body=+1.0100:wick=0.2900 | **GOOD** |
+| `B01_eps_surprise` | EPS surprise=8.78 (current export asof; earnings_date=11/5/2026 4:30:00 PM) | **GOOD** |
+| `B02_revenue_surprise` | Revenue surprise=3.5 (current export; earnings_date=11/5/2026 4:30:00 PM) | **GOOD** |
+| `B03_sales` | 685.39 | **NEUTRAL** |
+| `B04_income` | 19.07 | **GOOD** |
+| `B05_profit_margin` | 2.78 | **GOOD** |
 | `B06_profitable` | True | **GOOD** |
-| `B07_target_price` | 102.63 | **NEUTRAL** |
-| `B08_target_price_delta` | delta=0.0 (now=102.63 vs prior_export=102.63 on finviz_2026-11-27) | **NEUTRAL** |
-| `B09_analyst_recom` | 1.96 | **GOOD** |
-| `B10_insider_transactions` | -21.26 | **BAD** |
-| `B11_insider_tx_delta` | delta=0.0 (now=-21.26 vs prior=-21.26 on finviz_2026-11-27) | **NEUTRAL** |
-| `B12_institutional_transactions` | 1.14 | **GOOD** |
-| `B13_short_float` | 2.57 | **NEUTRAL** |
-| `B14_earnings_date` | 10/30/2026 8:30:00 AM | **NEUTRAL** |
-| `B17_eps_surprise_pair` | last2 EPS surprises: current=4.71 (this export) | prior_export=4.71 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
-| `B18_rev_surprise_pair` | last2 Revenue surprises: current=0.61 (this export) | prior_export=0.61 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
+| `B07_target_price` | 12.18 | **NEUTRAL** |
+| `B08_target_price_delta` | delta=0.0 (now=12.18 vs prior_export=12.18 on finviz_2026-11-27) | **NEUTRAL** |
+| `B09_analyst_recom` | 2.29 | **GOOD** |
+| `B10_insider_transactions` | -0.26 | **BAD** |
+| `B11_insider_tx_delta` | delta=0.0 (now=-0.26 vs prior=-0.26 on finviz_2026-11-27) | **NEUTRAL** |
+| `B12_institutional_transactions` | 0.64 | **GOOD** |
+| `B13_short_float` | 20.29 | **GOOD** |
+| `B14_earnings_date` | 11/5/2026 4:30:00 PM | **NEUTRAL** |
+| `B17_eps_surprise_pair` | last2 EPS surprises: current=8.78 (this export) | prior_export=8.78 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
+| `B18_rev_surprise_pair` | last2 Revenue surprises: current=3.5 (this export) | prior_export=3.5 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
 
-### CBRL  ·  score **+16**  ·  Restaurants
-price=69.56999969482422  pair=`2026-11-16→2026-11-17`
+### PBA  ·  score **+17**  ·  Oil & Gas Midstream
+price=49.939998626708984  pair=`2026-11-27→2026-11-30`
 
 | Feature | Value (with dates) | Status |
 |---------|--------------------|:------:|
-| `A01_rsi_value` | RSI=59.63 on 2026-11-17; prev RSI=56.57 on 2026-11-16 | **NEUTRAL** |
-| `A02_rsi_cross_30` | above | RSI 56.57@2026-11-16 → 59.63@2026-11-17 vs 30 | rule: cross_up=GOOD | **NEUTRAL** |
-| `A03_rsi_cross_50` | above | RSI 56.57@2026-11-16 → 59.63@2026-11-17 vs 50 | rule: cross_up=GOOD cross_down=BAD | **NEUTRAL** |
-| `A04_rsi_cross_70` | below | RSI 56.57@2026-11-16 → 59.63@2026-11-17 vs 70 | rule: cross_down=BAD | **NEUTRAL** |
-| `A05_body_red_green_2day` | STRICT 2-day pair only: 2026-11-16 + 2026-11-17; ratio=GREEN_body_sum/RED_body_sum=5.643 (G=1.5800 R=0.2800); 2026-11-16:RED:O=68.2600,C=67.9800,body=-0.2800,vol=454700.0; 2026-11-17:GREEN:O=67.9900,C=69.5700,body=+1.5800,vol=712700.0 | **GOOD** |
-| `A06_volume_red_green_2day` | STRICT 2-day pair only: 2026-11-16 + 2026-11-17; ratio=GREEN_vol/RED_vol=1.567 (Gvol=712700 Rvol=454700); 2026-11-16:RED:O=68.2600,C=67.9800,body=-0.2800,vol=454700.0; 2026-11-17:GREEN:O=67.9900,C=69.5700,body=+1.5800,vol=712700.0 | **GOOD** |
-| `A07_rvol` | RVOL=1.054 on 2026-11-17: today_vol=712700 / avg20=675960 (avg window 2026-10-20→2026-11-16, excludes asof) | **NEUTRAL** |
-| `A08_bollinger_position` | pos=0.377 on 2026-11-17 (price=69.5700, mid=67.9875, upper=72.1807, lower=63.7943; 20d BB) | **NEUTRAL** |
-| `A09_above_sma50` | above=True on 2026-11-17: price=69.5700 vs SMA50=59.6402 dist=+16.65% | **GOOD** |
-| `A10_sma20_50_80_stack` | bull_aligned_20>50>80 on 2026-11-17: SMA20=67.9875 SMA50=59.6402 SMA80=58.4516 | **GOOD** |
-| `A11_three_section_lows` | window=2026-08-20→2026-11-17 (63 bars); S1[2026-08-20→2026-09-18] low=2026-09-17@42.8700; S2[2026-09-21→2026-10-19] low=2026-09-21@44.1700; S3[2026-10-20→2026-11-17] low=2026-11-11@63.4800 | lows=[42.869998931884766, 44.16999816894531, 63.47999954223633] span=48.08% rising_lows=True flatish(≤12%)=False | **GOOD** |
-| `A12_green_body_vs_wick_2day` | pair 2026-11-16+2026-11-17: GREEN body_frac=0.5984856804323324 wick_frac=0.40151431956766753 | **GOOD** |
-| `A13_red_body_vs_wick_2day` | pair 2026-11-16+2026-11-17: RED body_frac=0.10937462747061488 wick_frac=0.8906253725293851 | **GOOD** |
-| `A15_tape_recovery_setup` | body_rg_2d=5.642888283378746 need>1.4; red_wick_gt_green=True 5d trail=2026-11-11:GREEN:body=+1.7900:wick=1.2400; 2026-11-12:RED:body=-1.1600:wick=2.3400; 2026-11-13:GREEN:body=+1.2400:wick=0.8600; 2026-11-16:RED:body=-0.2800:wick=2.2800; 2026-11-17:GREEN:body=+1.5800:wick=1.0600 | **GOOD** |
-| `B01_eps_surprise` | EPS surprise=469.95 (current export asof; earnings_date=12/2/2026 8:30:00 AM) | **GOOD** |
-| `B02_revenue_surprise` | Revenue surprise=1.77 (current export; earnings_date=12/2/2026 8:30:00 AM) | **GOOD** |
-| `B03_sales` | 3318.71 | **NEUTRAL** |
-| `B04_income` | 31.68 | **GOOD** |
-| `B05_profit_margin` | 0.95 | **GOOD** |
+| `A01_rsi_value` | RSI=55.61 on 2026-11-30; prev RSI=53.56 on 2026-11-27 | **NEUTRAL** |
+| `A02_rsi_cross_30` | above | RSI 53.56@2026-11-27 → 55.61@2026-11-30 vs 30 | rule: cross_up=GOOD | **NEUTRAL** |
+| `A03_rsi_cross_50` | above | RSI 53.56@2026-11-27 → 55.61@2026-11-30 vs 50 | rule: cross_up=GOOD cross_down=BAD | **NEUTRAL** |
+| `A04_rsi_cross_70` | below | RSI 53.56@2026-11-27 → 55.61@2026-11-30 vs 70 | rule: cross_down=BAD | **NEUTRAL** |
+| `A05_body_red_green_2day` | STRICT 2-day pair only: 2026-11-27 + 2026-11-30; ratio=GREEN_body_sum/RED_body_sum=2.133 (G=0.3200 R=0.1500); 2026-11-27:RED:O=49.7200,C=49.5700,body=-0.1500,vol=315300.0; 2026-11-30:GREEN:O=49.6200,C=49.9400,body=+0.3200,vol=1040800.0 | **GOOD** |
+| `A06_volume_red_green_2day` | STRICT 2-day pair only: 2026-11-27 + 2026-11-30; ratio=GREEN_vol/RED_vol=3.301 (Gvol=1040800 Rvol=315300); 2026-11-27:RED:O=49.7200,C=49.5700,body=-0.1500,vol=315300.0; 2026-11-30:GREEN:O=49.6200,C=49.9400,body=+0.3200,vol=1040800.0 | **GOOD** |
+| `A07_rvol` | RVOL=1.111 on 2026-11-30: today_vol=1040800 / avg20=936462 (avg window 2026-10-30→2026-11-27, excludes asof) | **NEUTRAL** |
+| `A08_bollinger_position` | pos=0.448 on 2026-11-30 (price=49.9400, mid=49.1600, upper=50.9005, lower=47.4195; 20d BB) | **NEUTRAL** |
+| `A09_above_sma50` | above=True on 2026-11-30: price=49.9400 vs SMA50=48.2608 dist=+3.48% | **GOOD** |
+| `A10_sma20_50_80_stack` | mixed_20=49.16_50=48.26_80=48.33 on 2026-11-30: SMA20=49.1600 SMA50=48.2608 SMA80=48.3344 | **NEUTRAL** |
+| `A11_three_section_lows` | window=2026-08-27→2026-11-30 (63 bars); S1[2026-08-27→2026-09-25] low=2026-09-25@44.3400; S2[2026-09-28→2026-10-29] low=2026-10-01@44.1300; S3[2026-10-30→2026-11-30] low=2026-11-24@47.0100 | lows=[44.34000015258789, 44.130001068115234, 47.0099983215332] span=6.53% rising_lows=False flatish(≤12%)=True | **GOOD** |
+| `A12_green_body_vs_wick_2day` | pair 2026-11-27+2026-11-30: GREEN body_frac=0.5925910227609884 wick_frac=0.4074089772390116 | **GOOD** |
+| `A13_red_body_vs_wick_2day` | pair 2026-11-27+2026-11-30: RED body_frac=0.33333615903022085 wick_frac=0.6666638409697792 | **GOOD** |
+| `A15_tape_recovery_setup` | body_rg_2d=2.1333095976806877 need>1.4; red_wick_gt_green=True 5d trail=2026-11-23:RED:body=-0.6200:wick=0.7900; 2026-11-24:GREEN:body=+0.8800:wick=0.6900; 2026-11-25:GREEN:body=+0.9000:wick=0.3600; 2026-11-27:RED:body=-0.1500:wick=0.3000; 2026-11-30:GREEN:body=+0.3200:wick=0.2200 | **GOOD** |
+| `B01_eps_surprise` | EPS surprise=21.66 (current export asof; earnings_date=11/5/2026 4:30:00 PM) | **GOOD** |
+| `B02_revenue_surprise` | Revenue surprise=10.39 (current export; earnings_date=11/5/2026 4:30:00 PM) | **GOOD** |
+| `B03_sales` | 5931.4 | **NEUTRAL** |
+| `B04_income` | 1397.06 | **GOOD** |
+| `B05_profit_margin` | 23.55 | **GOOD** |
 | `B06_profitable` | True | **GOOD** |
-| `B07_target_price` | 54.14 | **NEUTRAL** |
-| `B08_target_price_delta` | delta=0.0 (now=54.14 vs prior_export=54.14 on finviz_2026-11-27) | **NEUTRAL** |
-| `B09_analyst_recom` | 3.2 | **NEUTRAL** |
-| `B10_insider_transactions` | -0.71 | **BAD** |
-| `B11_insider_tx_delta` | delta=0.0 (now=-0.71 vs prior=-0.71 on finviz_2026-11-27) | **NEUTRAL** |
-| `B12_institutional_transactions` | 3.84 | **GOOD** |
-| `B13_short_float` | 24.79 | **GOOD** |
-| `B14_earnings_date` | 12/2/2026 8:30:00 AM | **NEUTRAL** |
-| `B17_eps_surprise_pair` | last2 EPS surprises: current=469.95 (this export) | prior_export=469.95 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
-| `B18_rev_surprise_pair` | last2 Revenue surprises: current=1.77 (this export) | prior_export=1.77 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
-
-### SLDE  ·  score **+16**  ·  Insurance - Property & Casualty
-price=26.579999923706055  pair=`2026-11-16→2026-11-17`
-
-| Feature | Value (with dates) | Status |
-|---------|--------------------|:------:|
-| `A01_rsi_value` | RSI=52.53 on 2026-11-17; prev RSI=47.20 on 2026-11-16 | **NEUTRAL** |
-| `A02_rsi_cross_30` | above | RSI 47.20@2026-11-16 → 52.53@2026-11-17 vs 30 | rule: cross_up=GOOD | **NEUTRAL** |
-| `A03_rsi_cross_50` | cross_up | RSI 47.20@2026-11-16 → 52.53@2026-11-17 vs 50 | rule: cross_up=GOOD cross_down=BAD | **GOOD** |
-| `A04_rsi_cross_70` | below | RSI 47.20@2026-11-16 → 52.53@2026-11-17 vs 70 | rule: cross_down=BAD | **NEUTRAL** |
-| `A05_body_red_green_2day` | STRICT 2-day pair only: 2026-11-16 + 2026-11-17; ratio=GREEN_body_sum/RED_body_sum=4.500 (G=0.5400 R=0.1200); 2026-11-16:RED:O=26.1600,C=26.0400,body=-0.1200,vol=857600.0; 2026-11-17:GREEN:O=26.0400,C=26.5800,body=+0.5400,vol=1380500.0 | **GOOD** |
-| `A06_volume_red_green_2day` | STRICT 2-day pair only: 2026-11-16 + 2026-11-17; ratio=GREEN_vol/RED_vol=1.610 (Gvol=1380500 Rvol=857600); 2026-11-16:RED:O=26.1600,C=26.0400,body=-0.1200,vol=857600.0; 2026-11-17:GREEN:O=26.0400,C=26.5800,body=+0.5400,vol=1380500.0 | **GOOD** |
-| `A07_rvol` | RVOL=1.088 on 2026-11-17: today_vol=1380500 / avg20=1269283 (avg window 2026-10-20→2026-11-16, excludes asof) | **NEUTRAL** |
-| `A08_bollinger_position` | pos=-0.243 on 2026-11-17 (price=26.5800, mid=27.0520, upper=28.9929, lower=25.1111; 20d BB) | **NEUTRAL** |
-| `A09_above_sma50` | above=True on 2026-11-17: price=26.5800 vs SMA50=25.6769 dist=+3.52% | **GOOD** |
-| `A10_sma20_50_80_stack` | bull_aligned_20>50>80 on 2026-11-17: SMA20=27.0520 SMA50=25.6769 SMA80=24.3876 | **GOOD** |
-| `A11_three_section_lows` | window=2026-08-20→2026-11-17 (63 bars); S1[2026-08-20→2026-09-18] low=2026-08-20@22.1900; S2[2026-09-21→2026-10-19] low=2026-10-01@22.2550; S3[2026-10-20→2026-11-17] low=2026-11-06@24.0760 | lows=[22.190000534057617, 22.2549991607666, 24.076000213623047] span=8.50% rising_lows=True flatish(≤12%)=True | **GOOD** |
-| `A12_green_body_vs_wick_2day` | pair 2026-11-16+2026-11-17: GREEN body_frac=0.5624995032941532 wick_frac=0.43750049670584684 | **GOOD** |
-| `A13_red_body_vs_wick_2day` | pair 2026-11-16+2026-11-17: RED body_frac=0.21052455461712466 wick_frac=0.7894754453828754 | **GOOD** |
-| `A15_tape_recovery_setup` | body_rg_2d=4.500031789426837 need>1.4; red_wick_gt_green=False 5d trail=2026-11-11:RED:body=-0.1100:wick=0.2400; 2026-11-12:RED:body=-0.2400:wick=0.4300; 2026-11-13:RED:body=-0.2900:wick=0.5650; 2026-11-16:RED:body=-0.1200:wick=0.4500; 2026-11-17:GREEN:body=+0.5400:wick=0.4200 | **NEUTRAL** |
-| `B01_eps_surprise` | EPS surprise=32.65 (current export asof; earnings_date=10/27/2026 4:30:00 PM) | **GOOD** |
-| `B02_revenue_surprise` | Revenue surprise=16.86 (current export; earnings_date=10/27/2026 4:30:00 PM) | **GOOD** |
-| `B03_sales` | 1484.16 | **NEUTRAL** |
-| `B04_income` | 582.99 | **GOOD** |
-| `B05_profit_margin` | 39.28 | **GOOD** |
-| `B06_profitable` | True | **GOOD** |
-| `B07_target_price` | 31.33 | **NEUTRAL** |
-| `B08_target_price_delta` | delta=0.0 (now=31.33 vs prior_export=31.33 on finviz_2026-11-27) | **NEUTRAL** |
-| `B09_analyst_recom` | 1.5 | **GOOD** |
-| `B10_insider_transactions` | -14.96 | **BAD** |
-| `B11_insider_tx_delta` | delta=0.0 (now=-14.96 vs prior=-14.96 on finviz_2026-11-27) | **NEUTRAL** |
-| `B12_institutional_transactions` | 12.21 | **GOOD** |
-| `B13_short_float` | 10.29 | **NEUTRAL** |
-| `B14_earnings_date` | 10/27/2026 4:30:00 PM | **NEUTRAL** |
-| `B17_eps_surprise_pair` | last2 EPS surprises: current=32.65 (this export) | prior_export=32.65 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
-| `B18_rev_surprise_pair` | last2 Revenue surprises: current=16.86 (this export) | prior_export=16.86 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
-
-### POWW  ·  score **+15**  ·  Aerospace & Defense
-price=2.5  pair=`2026-11-16→2026-11-17`
-
-| Feature | Value (with dates) | Status |
-|---------|--------------------|:------:|
-| `A01_rsi_value` | RSI=63.18 on 2026-11-17; prev RSI=54.57 on 2026-11-16 | **NEUTRAL** |
-| `A02_rsi_cross_30` | above | RSI 54.57@2026-11-16 → 63.18@2026-11-17 vs 30 | rule: cross_up=GOOD | **NEUTRAL** |
-| `A03_rsi_cross_50` | above | RSI 54.57@2026-11-16 → 63.18@2026-11-17 vs 50 | rule: cross_up=GOOD cross_down=BAD | **NEUTRAL** |
-| `A04_rsi_cross_70` | below | RSI 54.57@2026-11-16 → 63.18@2026-11-17 vs 70 | rule: cross_down=BAD | **NEUTRAL** |
-| `A05_body_red_green_2day` | STRICT 2-day pair only: 2026-11-16 + 2026-11-17; ratio=GREEN_body_sum/RED_body_sum=6.000 (G=0.1200 R=0.0200); 2026-11-16:RED:O=2.3900,C=2.3700,body=-0.0200,vol=1050500.0; 2026-11-17:GREEN:O=2.3800,C=2.5000,body=+0.1200,vol=1631700.0 | **GOOD** |
-| `A06_volume_red_green_2day` | STRICT 2-day pair only: 2026-11-16 + 2026-11-17; ratio=GREEN_vol/RED_vol=1.553 (Gvol=1631700 Rvol=1050500); 2026-11-16:RED:O=2.3900,C=2.3700,body=-0.0200,vol=1050500.0; 2026-11-17:GREEN:O=2.3800,C=2.5000,body=+0.1200,vol=1631700.0 | **GOOD** |
-| `A07_rvol` | RVOL=2.954 on 2026-11-17: today_vol=1631700 / avg20=552397 (avg window 2026-10-20→2026-11-16, excludes asof) | **GOOD** |
-| `A08_bollinger_position` | pos=0.998 on 2026-11-17 (price=2.5000, mid=2.3680, upper=2.5003, lower=2.2357; 20d BB) | **BAD** |
-| `A09_above_sma50` | above=True on 2026-11-17: price=2.5000 vs SMA50=2.2788 dist=+9.71% | **GOOD** |
-| `A10_sma20_50_80_stack` | bull_aligned_20>50>80 on 2026-11-17: SMA20=2.3680 SMA50=2.2788 SMA80=2.2520 | **GOOD** |
-| `A11_three_section_lows` | window=2026-08-17→2026-11-17 (63 bars); S1[2026-08-17→2026-09-15] low=2026-09-08@2.1000; S2[2026-09-16→2026-10-19] low=2026-09-18@2.1000; S3[2026-10-20→2026-11-17] low=2026-11-10@2.1900 | lows=[2.0999999046325684, 2.0999999046325684, 2.190000057220459] span=4.29% rising_lows=True flatish(≤12%)=True | **GOOD** |
-| `A12_green_body_vs_wick_2day` | pair 2026-11-16+2026-11-17: GREEN body_frac=0.4137927632552526 wick_frac=0.5862072367447474 | **BAD** |
-| `A13_red_body_vs_wick_2day` | pair 2026-11-16+2026-11-17: RED body_frac=0.09091007610970288 wick_frac=0.9090899238902971 | **GOOD** |
-| `A15_tape_recovery_setup` | body_rg_2d=5.9999284752107 need>1.4; red_wick_gt_green=True 5d trail=2026-11-11:GREEN:body=+0.0300:wick=0.0200; 2026-11-12:RED:body=-0.0400:wick=0.0350; 2026-11-13:DOJI:body=+0.0000:wick=0.0650; 2026-11-16:RED:body=-0.0200:wick=0.2000; 2026-11-17:GREEN:body=+0.1200:wick=0.1700 | **GOOD** |
-| `B01_eps_surprise` | EPS surprise=100.0 (current export asof; earnings_date=11/16/2026 8:30:00 AM) | **GOOD** |
-| `B02_revenue_surprise` | Revenue surprise=6.52 (current export; earnings_date=11/16/2026 8:30:00 AM) | **GOOD** |
-| `B03_sales` | 55.5 | **NEUTRAL** |
-| `B04_income` | 4.33 | **GOOD** |
-| `B05_profit_margin` | 7.79 | **GOOD** |
-| `B06_profitable` | True | **GOOD** |
-| `B07_target_price` | 3.62 | **NEUTRAL** |
-| `B08_target_price_delta` | delta=0.0 (now=3.62 vs prior_export=3.62 on finviz_2026-11-27) | **NEUTRAL** |
-| `B09_analyst_recom` | 1.0 | **GOOD** |
+| `B07_target_price` | 52.36 | **NEUTRAL** |
+| `B08_target_price_delta` | delta=0.01999999999999602 (now=52.36 vs prior_export=52.34 on finviz_2026-11-27) | **GOOD** |
+| `B09_analyst_recom` | 2.0 | **GOOD** |
 | `B10_insider_transactions` | 0.0 | **NEUTRAL** |
 | `B11_insider_tx_delta` | delta=0.0 (now=0.0 vs prior=0.0 on finviz_2026-11-27) | **NEUTRAL** |
-| `B12_institutional_transactions` | 0.96 | **GOOD** |
-| `B13_short_float` | 2.62 | **NEUTRAL** |
-| `B14_earnings_date` | 11/16/2026 8:30:00 AM | **NEUTRAL** |
-| `B17_eps_surprise_pair` | last2 EPS surprises: current=100.0 (this export) | prior_export=100.0 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
-| `B18_rev_surprise_pair` | last2 Revenue surprises: current=6.52 (this export) | prior_export=6.52 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
+| `B12_institutional_transactions` | 2.14 | **GOOD** |
+| `B13_short_float` | 1.33 | **NEUTRAL** |
+| `B14_earnings_date` | 11/5/2026 4:30:00 PM | **NEUTRAL** |
+| `B17_eps_surprise_pair` | last2 EPS surprises: current=21.66 (this export) | prior_export=21.66 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
+| `B18_rev_surprise_pair` | last2 Revenue surprises: current=10.39 (this export) | prior_export=10.39 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
 
-### AES  ·  score **+15**  ·  Utilities - Diversified
-price=14.970000267028809  pair=`2026-11-16→2026-11-17`
+### ENB  ·  score **+16**  ·  Oil & Gas Midstream
+price=47.5099983215332  pair=`2026-11-27→2026-11-30`
 
 | Feature | Value (with dates) | Status |
 |---------|--------------------|:------:|
-| `A01_rsi_value` | RSI=56.60 on 2026-11-17; prev RSI=52.79 on 2026-11-16 | **NEUTRAL** |
-| `A02_rsi_cross_30` | above | RSI 52.79@2026-11-16 → 56.60@2026-11-17 vs 30 | rule: cross_up=GOOD | **NEUTRAL** |
-| `A03_rsi_cross_50` | above | RSI 52.79@2026-11-16 → 56.60@2026-11-17 vs 50 | rule: cross_up=GOOD cross_down=BAD | **NEUTRAL** |
-| `A04_rsi_cross_70` | below | RSI 52.79@2026-11-16 → 56.60@2026-11-17 vs 70 | rule: cross_down=BAD | **NEUTRAL** |
-| `A05_body_red_green_2day` | STRICT 2-day pair only: 2026-11-16 + 2026-11-17; ratio=GREEN_body_sum/RED_body_sum=99.000 (G=0.0700 R=0.0000); 2026-11-16:GREEN:O=14.9100,C=14.9400,body=+0.0300,vol=8840500.0; 2026-11-17:GREEN:O=14.9300,C=14.9700,body=+0.0400,vol=17827300.0 | **GOOD** |
-| `A06_volume_red_green_2day` | STRICT 2-day pair only: 2026-11-16 + 2026-11-17; ratio=GREEN_vol/RED_vol=99.000 (Gvol=26667800 Rvol=0); 2026-11-16:GREEN:O=14.9100,C=14.9400,body=+0.0300,vol=8840500.0; 2026-11-17:GREEN:O=14.9300,C=14.9700,body=+0.0400,vol=17827300.0 | **GOOD** |
-| `A07_rvol` | RVOL=2.126 on 2026-11-17: today_vol=17827300 / avg20=8384669 (avg window 2026-10-20→2026-11-16, excludes asof) | **GOOD** |
-| `A08_bollinger_position` | pos=0.255 on 2026-11-17 (price=14.9700, mid=14.9405, upper=15.0561, lower=14.8249; 20d BB) | **NEUTRAL** |
-| `A09_above_sma50` | above=True on 2026-11-17: price=14.9700 vs SMA50=14.9072 dist=+0.42% | **GOOD** |
-| `A10_sma20_50_80_stack` | bull_aligned_20>50>80 on 2026-11-17: SMA20=14.9405 SMA50=14.9072 SMA80=14.8409 | **GOOD** |
-| `A11_three_section_lows` | window=2026-08-20→2026-11-17 (63 bars); S1[2026-08-20→2026-09-18] low=2026-08-20@14.7000; S2[2026-09-21→2026-10-19] low=2026-09-23@14.8000; S3[2026-10-20→2026-11-17] low=2026-10-30@14.8300 | lows=[14.699999809265137, 14.800000190734863, 14.829999923706055] span=0.88% rising_lows=True flatish(≤12%)=True | **GOOD** |
-| `A12_green_body_vs_wick_2day` | pair 2026-11-16+2026-11-17: GREEN body_frac=0.75 wick_frac=0.25 | **GOOD** |
-| `A13_red_body_vs_wick_2day` | pair 2026-11-16+2026-11-17: RED body_frac=nan wick_frac=nan | **NEUTRAL** |
-| `A15_tape_recovery_setup` | body_rg_2d=99.0 need>1.4; red_wick_gt_green=False 5d trail=2026-11-11:RED:body=-0.0200:wick=0.0000; 2026-11-12:RED:body=-0.0200:wick=0.0200; 2026-11-13:RED:body=-0.0400:wick=0.0000; 2026-11-16:GREEN:body=+0.0300:wick=0.0000; 2026-11-17:GREEN:body=+0.0400:wick=0.0400 | **NEUTRAL** |
-| `B01_eps_surprise` | EPS surprise=63.19 (current export asof; earnings_date=11/4/2026 8:30:00 AM) | **GOOD** |
-| `B02_revenue_surprise` | Revenue surprise=12.25 (current export; earnings_date=11/4/2026 8:30:00 AM) | **GOOD** |
-| `B03_sales` | 13542.0 | **NEUTRAL** |
-| `B04_income` | 1793.0 | **GOOD** |
-| `B05_profit_margin` | 13.24 | **GOOD** |
+| `A01_rsi_value` | RSI=52.04 on 2026-11-30; prev RSI=47.83 on 2026-11-27 | **NEUTRAL** |
+| `A02_rsi_cross_30` | above | RSI 47.83@2026-11-27 → 52.04@2026-11-30 vs 30 | rule: cross_up=GOOD | **NEUTRAL** |
+| `A03_rsi_cross_50` | cross_up | RSI 47.83@2026-11-27 → 52.04@2026-11-30 vs 50 | rule: cross_up=GOOD cross_down=BAD | **GOOD** |
+| `A04_rsi_cross_70` | below | RSI 47.83@2026-11-27 → 52.04@2026-11-30 vs 70 | rule: cross_down=BAD | **NEUTRAL** |
+| `A05_body_red_green_2day` | STRICT 2-day pair only: 2026-11-27 + 2026-11-30; ratio=GREEN_body_sum/RED_body_sum=2.059 (G=0.3500 R=0.1700); 2026-11-27:RED:O=47.2000,C=47.0300,body=-0.1700,vol=4040900.0; 2026-11-30:GREEN:O=47.1600,C=47.5100,body=+0.3500,vol=7064900.0 | **GOOD** |
+| `A06_volume_red_green_2day` | STRICT 2-day pair only: 2026-11-27 + 2026-11-30; ratio=GREEN_vol/RED_vol=1.748 (Gvol=7064900 Rvol=4040900); 2026-11-27:RED:O=47.2000,C=47.0300,body=-0.1700,vol=4040900.0; 2026-11-30:GREEN:O=47.1600,C=47.5100,body=+0.3500,vol=7064900.0 | **GOOD** |
+| `A07_rvol` | RVOL=1.329 on 2026-11-30: today_vol=7064900 / avg20=5314966 (avg window 2026-10-30→2026-11-27, excludes asof) | **NEUTRAL** |
+| `A08_bollinger_position` | pos=0.084 on 2026-11-30 (price=47.5100, mid=47.3350, upper=49.4152, lower=45.2548; 20d BB) | **NEUTRAL** |
+| `A09_above_sma50` | above=True on 2026-11-30: price=47.5100 vs SMA50=47.3698 dist=+0.30% | **GOOD** |
+| `A10_sma20_50_80_stack` | bear_aligned_20<50<80 on 2026-11-30: SMA20=47.3350 SMA50=47.3698 SMA80=48.3508 | **BAD** |
+| `A11_three_section_lows` | window=2026-09-01→2026-11-30 (63 bars); S1[2026-09-01→2026-09-30] low=2026-09-29@46.3800; S2[2026-10-01→2026-10-29] low=2026-10-05@45.4900; S3[2026-10-30→2026-11-30] low=2026-11-24@45.1500 | lows=[46.380001068115234, 45.4900016784668, 45.150001525878906] span=2.72% rising_lows=False flatish(≤12%)=True | **GOOD** |
+| `A12_green_body_vs_wick_2day` | pair 2026-11-27+2026-11-30: GREEN body_frac=0.593217599327579 wick_frac=0.40678240067242105 | **GOOD** |
+| `A13_red_body_vs_wick_2day` | pair 2026-11-27+2026-11-30: RED body_frac=0.44737238367715704 wick_frac=0.552627616322843 | **GOOD** |
+| `A15_tape_recovery_setup` | body_rg_2d=2.0587905306855157 need>1.4; red_wick_gt_green=False 5d trail=2026-11-23:RED:body=-0.5800:wick=0.3300; 2026-11-24:GREEN:body=+0.7200:wick=0.3900; 2026-11-25:GREEN:body=+0.7000:wick=0.4300; 2026-11-27:RED:body=-0.1700:wick=0.2100; 2026-11-30:GREEN:body=+0.3500:wick=0.2400 | **NEUTRAL** |
+| `B01_eps_surprise` | EPS surprise=1.34 (current export asof; earnings_date=11/6/2026 8:30:00 AM) | **GOOD** |
+| `B02_revenue_surprise` | Revenue surprise=52.88 (current export; earnings_date=11/6/2026 8:30:00 AM) | **GOOD** |
+| `B03_sales` | 64674.21 | **NEUTRAL** |
+| `B04_income` | 4546.55 | **GOOD** |
+| `B05_profit_margin` | 7.03 | **GOOD** |
 | `B06_profitable` | True | **GOOD** |
-| `B07_target_price` | 15.0 | **NEUTRAL** |
-| `B08_target_price_delta` | delta=0.0 (now=15.0 vs prior_export=15.0 on finviz_2026-11-27) | **NEUTRAL** |
-| `B09_analyst_recom` | 3.0 | **NEUTRAL** |
+| `B07_target_price` | 54.82 | **NEUTRAL** |
+| `B08_target_price_delta` | delta=0.020000000000003126 (now=54.82 vs prior_export=54.8 on finviz_2026-11-27) | **GOOD** |
+| `B09_analyst_recom` | 2.12 | **GOOD** |
 | `B10_insider_transactions` | 0.0 | **NEUTRAL** |
 | `B11_insider_tx_delta` | delta=0.0 (now=0.0 vs prior=0.0 on finviz_2026-11-27) | **NEUTRAL** |
-| `B12_institutional_transactions` | 2.76 | **GOOD** |
-| `B13_short_float` | 3.54 | **NEUTRAL** |
-| `B14_earnings_date` | 11/4/2026 8:30:00 AM | **NEUTRAL** |
-| `B17_eps_surprise_pair` | last2 EPS surprises: current=63.19 (this export) | prior_export=63.19 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
-| `B18_rev_surprise_pair` | last2 Revenue surprises: current=12.25 (this export) | prior_export=12.25 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
+| `B12_institutional_transactions` | 0.14 | **GOOD** |
+| `B13_short_float` | 2.35 | **NEUTRAL** |
+| `B14_earnings_date` | 11/6/2026 8:30:00 AM | **NEUTRAL** |
+| `B17_eps_surprise_pair` | last2 EPS surprises: current=1.34 (this export) | prior_export=1.34 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
+| `B18_rev_surprise_pair` | last2 Revenue surprises: current=52.88 (this export) | prior_export=52.88 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
 
-### PRVA  ·  score **+14**  ·  Health Information Services
-price=24.989999771118164  pair=`2026-11-16→2026-11-17`
+### BLLN  ·  score **+16**  ·  Diagnostics & Research
+price=105.66000366210938  pair=`2026-11-27→2026-11-30`
 
 | Feature | Value (with dates) | Status |
 |---------|--------------------|:------:|
-| `A01_rsi_value` | RSI=68.24 on 2026-11-17; prev RSI=71.43 on 2026-11-16 | **NEUTRAL** |
-| `A02_rsi_cross_30` | above | RSI 71.43@2026-11-16 → 68.24@2026-11-17 vs 30 | rule: cross_up=GOOD | **NEUTRAL** |
-| `A03_rsi_cross_50` | above | RSI 71.43@2026-11-16 → 68.24@2026-11-17 vs 50 | rule: cross_up=GOOD cross_down=BAD | **NEUTRAL** |
-| `A04_rsi_cross_70` | cross_down | RSI 71.43@2026-11-16 → 68.24@2026-11-17 vs 70 | rule: cross_down=BAD | **BAD** |
-| `A05_body_red_green_2day` | STRICT 2-day pair only: 2026-11-16 + 2026-11-17; ratio=GREEN_body_sum/RED_body_sum=30.999 (G=0.6200 R=0.0200); 2026-11-16:GREEN:O=24.6400,C=25.2600,body=+0.6200,vol=1556800.0; 2026-11-17:RED:O=25.0100,C=24.9900,body=-0.0200,vol=1099900.0 | **GOOD** |
-| `A06_volume_red_green_2day` | STRICT 2-day pair only: 2026-11-16 + 2026-11-17; ratio=GREEN_vol/RED_vol=1.415 (Gvol=1556800 Rvol=1099900); 2026-11-16:GREEN:O=24.6400,C=25.2600,body=+0.6200,vol=1556800.0; 2026-11-17:RED:O=25.0100,C=24.9900,body=-0.0200,vol=1099900.0 | **GOOD** |
-| `A07_rvol` | RVOL=0.811 on 2026-11-17: today_vol=1099900 / avg20=1355953 (avg window 2026-10-20→2026-11-16, excludes asof) | **NEUTRAL** |
-| `A08_bollinger_position` | pos=0.717 on 2026-11-17 (price=24.9900, mid=23.1000, upper=25.7354, lower=20.4646; 20d BB) | **NEUTRAL** |
-| `A09_above_sma50` | above=True on 2026-11-17: price=24.9900 vs SMA50=21.4998 dist=+16.23% | **GOOD** |
-| `A10_sma20_50_80_stack` | mixed_20=23.10_50=21.50_80=21.86 on 2026-11-17: SMA20=23.1000 SMA50=21.4998 SMA80=21.8558 | **NEUTRAL** |
-| `A11_three_section_lows` | window=2026-08-17→2026-11-17 (63 bars); S1[2026-08-17→2026-09-15] low=2026-09-09@20.1650; S2[2026-09-16→2026-10-19] low=2026-09-24@18.9150; S3[2026-10-20→2026-11-17] low=2026-11-02@20.7400 | lows=[20.165000915527344, 18.915000915527344, 20.739999771118164] span=9.65% rising_lows=False flatish(≤12%)=True | **GOOD** |
-| `A12_green_body_vs_wick_2day` | pair 2026-11-16+2026-11-17: GREEN body_frac=0.6666673503039451 wick_frac=0.33333264969605486 | **GOOD** |
-| `A13_red_body_vs_wick_2day` | pair 2026-11-16+2026-11-17: RED body_frac=0.015444368019583094 wick_frac=0.984555631980417 | **GOOD** |
-| `A15_tape_recovery_setup` | body_rg_2d=30.99933244325768 need>1.4; red_wick_gt_green=True 5d trail=2026-11-11:RED:body=-0.3300:wick=0.4050; 2026-11-12:RED:body=-0.5100:wick=0.3150; 2026-11-13:GREEN:body=+0.8100:wick=0.3400; 2026-11-16:GREEN:body=+0.6200:wick=0.3100; 2026-11-17:RED:body=-0.0200:wick=1.2750 | **GOOD** |
-| `B01_eps_surprise` | EPS surprise=10.5 (current export asof; earnings_date=11/5/2026 8:30:00 AM) | **GOOD** |
-| `B02_revenue_surprise` | Revenue surprise=7.57 (current export; earnings_date=11/5/2026 8:30:00 AM) | **GOOD** |
-| `B03_sales` | 2434.61 | **NEUTRAL** |
-| `B04_income` | 34.75 | **GOOD** |
-| `B05_profit_margin` | 1.43 | **GOOD** |
+| `A01_rsi_value` | RSI=54.59 on 2026-11-30; prev RSI=41.96 on 2026-11-27 | **NEUTRAL** |
+| `A02_rsi_cross_30` | above | RSI 41.96@2026-11-27 → 54.59@2026-11-30 vs 30 | rule: cross_up=GOOD | **NEUTRAL** |
+| `A03_rsi_cross_50` | cross_up | RSI 41.96@2026-11-27 → 54.59@2026-11-30 vs 50 | rule: cross_up=GOOD cross_down=BAD | **GOOD** |
+| `A04_rsi_cross_70` | below | RSI 41.96@2026-11-27 → 54.59@2026-11-30 vs 70 | rule: cross_down=BAD | **NEUTRAL** |
+| `A05_body_red_green_2day` | STRICT 2-day pair only: 2026-11-27 + 2026-11-30; ratio=GREEN_body_sum/RED_body_sum=905.807 (G=9.0600 R=0.0100); 2026-11-27:RED:O=96.4000,C=96.3900,body=-0.0100,vol=191600.0; 2026-11-30:GREEN:O=96.6000,C=105.6600,body=+9.0600,vol=665100.0 | **GOOD** |
+| `A06_volume_red_green_2day` | STRICT 2-day pair only: 2026-11-27 + 2026-11-30; ratio=GREEN_vol/RED_vol=3.471 (Gvol=665100 Rvol=191600); 2026-11-27:RED:O=96.4000,C=96.3900,body=-0.0100,vol=191600.0; 2026-11-30:GREEN:O=96.6000,C=105.6600,body=+9.0600,vol=665100.0 | **GOOD** |
+| `A07_rvol` | RVOL=0.887 on 2026-11-30: today_vol=665100 / avg20=749506 (avg window 2026-10-30→2026-11-27, excludes asof) | **NEUTRAL** |
+| `A08_bollinger_position` | pos=0.129 on 2026-11-30 (price=105.6600, mid=103.3220, upper=121.4767, lower=85.1673; 20d BB) | **NEUTRAL** |
+| `A09_above_sma50` | above=True on 2026-11-30: price=105.6600 vs SMA50=105.6321 dist=+0.03% | **GOOD** |
+| `A10_sma20_50_80_stack` | mixed_20=103.32_50=105.63_80=102.51 on 2026-11-30: SMA20=103.3220 SMA50=105.6321 SMA80=102.5065 | **NEUTRAL** |
+| `A11_three_section_lows` | window=2026-09-01→2026-11-30 (63 bars); S1[2026-09-01→2026-09-30] low=2026-09-01@90.5300; S2[2026-10-01→2026-10-29] low=2026-10-13@90.4800; S3[2026-10-30→2026-11-30] low=2026-11-18@85.6800 | lows=[90.52999877929688, 90.4800033569336, 85.68000030517578] span=5.66% rising_lows=False flatish(≤12%)=True | **GOOD** |
+| `A12_green_body_vs_wick_2day` | pair 2026-11-27+2026-11-30: GREEN body_frac=0.9710614587268644 wick_frac=0.02893854127313554 | **GOOD** |
+| `A13_red_body_vs_wick_2day` | pair 2026-11-27+2026-11-30: RED body_frac=0.0028334673340768214 wick_frac=0.9971665326659231 | **GOOD** |
+| `A15_tape_recovery_setup` | body_rg_2d=905.8070175438596 need>1.4; red_wick_gt_green=False 5d trail=2026-11-23:GREEN:body=+3.0700:wick=2.0800; 2026-11-24:GREEN:body=+0.4600:wick=4.9900; 2026-11-25:GREEN:body=+0.7300:wick=5.9300; 2026-11-27:RED:body=-0.0100:wick=3.5200; 2026-11-30:GREEN:body=+9.0600:wick=0.2700 | **NEUTRAL** |
+| `B01_eps_surprise` | EPS surprise=119.18 (current export asof; earnings_date=11/4/2026 4:30:00 PM) | **GOOD** |
+| `B02_revenue_surprise` | Revenue surprise=6.2 (current export; earnings_date=11/4/2026 4:30:00 PM) | **GOOD** |
+| `B03_sales` | 436.87 | **NEUTRAL** |
+| `B04_income` | 47.83 | **GOOD** |
+| `B05_profit_margin` | 10.95 | **GOOD** |
 | `B06_profitable` | True | **GOOD** |
-| `B07_target_price` | 31.88 | **NEUTRAL** |
-| `B08_target_price_delta` | delta=0.0 (now=31.88 vs prior_export=31.88 on finviz_2026-11-27) | **NEUTRAL** |
-| `B09_analyst_recom` | 1.17 | **GOOD** |
-| `B10_insider_transactions` | -4.85 | **BAD** |
-| `B11_insider_tx_delta` | delta=0.0 (now=-4.85 vs prior=-4.85 on finviz_2026-11-27) | **NEUTRAL** |
-| `B12_institutional_transactions` | 3.32 | **GOOD** |
-| `B13_short_float` | 3.2 | **NEUTRAL** |
-| `B14_earnings_date` | 11/5/2026 8:30:00 AM | **NEUTRAL** |
-| `B17_eps_surprise_pair` | last2 EPS surprises: current=10.5 (this export) | prior_export=10.5 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
-| `B18_rev_surprise_pair` | last2 Revenue surprises: current=7.57 (this export) | prior_export=7.57 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
+| `B07_target_price` | 129.71 | **NEUTRAL** |
+| `B08_target_price_delta` | delta=0.710000000000008 (now=129.71 vs prior_export=129.0 on finviz_2026-11-27) | **GOOD** |
+| `B09_analyst_recom` | 1.25 | **GOOD** |
+| `B10_insider_transactions` | -2.17 | **BAD** |
+| `B11_insider_tx_delta` | delta=0.0 (now=-2.17 vs prior=-2.17 on finviz_2026-11-27) | **NEUTRAL** |
+| `B12_institutional_transactions` | 8.59 | **GOOD** |
+| `B13_short_float` | 14.63 | **NEUTRAL** |
+| `B14_earnings_date` | 11/4/2026 4:30:00 PM | **NEUTRAL** |
+| `B17_eps_surprise_pair` | last2 EPS surprises: current=119.18 (this export) | prior_export=119.18 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
+| `B18_rev_surprise_pair` | last2 Revenue surprises: current=6.2 (this export) | prior_export=6.2 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
 
-### Q  ·  score **+14**  ·  Semiconductor Equipment & Materials
-price=114.48999786376953  pair=`2026-11-16→2026-11-17`
+### SUNB  ·  score **+16**  ·  Rental & Leasing Services
+price=79.79000091552734  pair=`2026-11-27→2026-11-30`
 
 | Feature | Value (with dates) | Status |
 |---------|--------------------|:------:|
-| `A01_rsi_value` | RSI=44.16 on 2026-11-17; prev RSI=44.60 on 2026-11-16 | **NEUTRAL** |
-| `A02_rsi_cross_30` | above | RSI 44.60@2026-11-16 → 44.16@2026-11-17 vs 30 | rule: cross_up=GOOD | **NEUTRAL** |
-| `A03_rsi_cross_50` | below | RSI 44.60@2026-11-16 → 44.16@2026-11-17 vs 50 | rule: cross_up=GOOD cross_down=BAD | **NEUTRAL** |
-| `A04_rsi_cross_70` | below | RSI 44.60@2026-11-16 → 44.16@2026-11-17 vs 70 | rule: cross_down=BAD | **NEUTRAL** |
-| `A05_body_red_green_2day` | STRICT 2-day pair only: 2026-11-16 + 2026-11-17; ratio=GREEN_body_sum/RED_body_sum=1.838 (G=2.5000 R=1.3600); 2026-11-16:GREEN:O=112.4600,C=114.9600,body=+2.5000,vol=1917700.0; 2026-11-17:RED:O=115.8500,C=114.4900,body=-1.3600,vol=1261600.0 | **GOOD** |
-| `A06_volume_red_green_2day` | STRICT 2-day pair only: 2026-11-16 + 2026-11-17; ratio=GREEN_vol/RED_vol=1.520 (Gvol=1917700 Rvol=1261600); 2026-11-16:GREEN:O=112.4600,C=114.9600,body=+2.5000,vol=1917700.0; 2026-11-17:RED:O=115.8500,C=114.4900,body=-1.3600,vol=1261600.0 | **GOOD** |
-| `A07_rvol` | RVOL=0.549 on 2026-11-17: today_vol=1261600 / avg20=2299229 (avg window 2026-10-20→2026-11-16, excludes asof) | **NEUTRAL** |
-| `A08_bollinger_position` | pos=-0.343 on 2026-11-17 (price=114.4900, mid=117.9800, upper=128.1448, lower=107.8152; 20d BB) | **NEUTRAL** |
-| `A09_above_sma50` | above=False on 2026-11-17: price=114.4900 vs SMA50=121.2262 dist=-5.56% | **BAD** |
-| `A10_sma20_50_80_stack` | bear_aligned_20<50<80 on 2026-11-17: SMA20=117.9800 SMA50=121.2262 SMA80=124.4891 | **BAD** |
-| `A11_three_section_lows` | window=2026-08-20→2026-11-17 (63 bars); S1[2026-08-20→2026-09-18] low=2026-09-15@111.7500; S2[2026-09-21→2026-10-19] low=2026-10-16@115.1000; S3[2026-10-20→2026-11-17] low=2026-10-23@105.0050 | lows=[111.75, 115.0999984741211, 105.00499725341797] span=9.61% rising_lows=False flatish(≤12%)=True | **GOOD** |
-| `A12_green_body_vs_wick_2day` | pair 2026-11-16+2026-11-17: GREEN body_frac=0.5091653808562643 wick_frac=0.4908346191437357 | **GOOD** |
-| `A13_red_body_vs_wick_2day` | pair 2026-11-16+2026-11-17: RED body_frac=0.2682447124681168 wick_frac=0.7317552875318832 | **GOOD** |
-| `A15_tape_recovery_setup` | body_rg_2d=1.838234469140235 need>1.4; red_wick_gt_green=True 5d trail=2026-11-11:RED:body=-2.8000:wick=2.9299; 2026-11-12:RED:body=-0.2300:wick=4.9000; 2026-11-13:RED:body=-2.8800:wick=3.7700; 2026-11-16:GREEN:body=+2.5000:wick=2.4100; 2026-11-17:RED:body=-1.3600:wick=3.7100 | **NEUTRAL** |
-| `B01_eps_surprise` | EPS surprise=21.45 (current export asof; earnings_date=11/4/2026 8:30:00 AM) | **GOOD** |
-| `B02_revenue_surprise` | Revenue surprise=4.73 (current export; earnings_date=11/4/2026 8:30:00 AM) | **GOOD** |
-| `B03_sales` | 5490.0 | **NEUTRAL** |
-| `B04_income` | 558.0 | **GOOD** |
-| `B05_profit_margin` | 10.16 | **GOOD** |
+| `A01_rsi_value` | RSI=53.10 on 2026-11-30; prev RSI=46.23 on 2026-11-27 | **NEUTRAL** |
+| `A02_rsi_cross_30` | above | RSI 46.23@2026-11-27 → 53.10@2026-11-30 vs 30 | rule: cross_up=GOOD | **NEUTRAL** |
+| `A03_rsi_cross_50` | cross_up | RSI 46.23@2026-11-27 → 53.10@2026-11-30 vs 50 | rule: cross_up=GOOD cross_down=BAD | **GOOD** |
+| `A04_rsi_cross_70` | below | RSI 46.23@2026-11-27 → 53.10@2026-11-30 vs 70 | rule: cross_down=BAD | **NEUTRAL** |
+| `A05_body_red_green_2day` | STRICT 2-day pair only: 2026-11-27 + 2026-11-30; ratio=GREEN_body_sum/RED_body_sum=99.000 (G=3.8400 R=0.0000); 2026-11-27:GREEN:O=75.4400,C=76.6300,body=+1.1900,vol=1622700.0; 2026-11-30:GREEN:O=77.1400,C=79.7900,body=+2.6500,vol=10168300.0 | **GOOD** |
+| `A06_volume_red_green_2day` | STRICT 2-day pair only: 2026-11-27 + 2026-11-30; ratio=GREEN_vol/RED_vol=99.000 (Gvol=11791000 Rvol=0); 2026-11-27:GREEN:O=75.4400,C=76.6300,body=+1.1900,vol=1622700.0; 2026-11-30:GREEN:O=77.1400,C=79.7900,body=+2.6500,vol=10168300.0 | **GOOD** |
+| `A07_rvol` | RVOL=3.796 on 2026-11-30: today_vol=10168300 / avg20=2678927 (avg window 2026-10-30→2026-11-27, excludes asof) | **GOOD** |
+| `A08_bollinger_position` | pos=0.081 on 2026-11-30 (price=79.7900, mid=79.2615, upper=85.8191, lower=72.7039; 20d BB) | **NEUTRAL** |
+| `A09_above_sma50` | above=True on 2026-11-30: price=79.7900 vs SMA50=77.8486 dist=+2.49% | **GOOD** |
+| `A10_sma20_50_80_stack` | bull_aligned_20>50>80 on 2026-11-30: SMA20=79.2615 SMA50=77.8486 SMA80=76.7875 | **GOOD** |
+| `A11_three_section_lows` | window=2026-09-01→2026-11-30 (63 bars); S1[2026-09-01→2026-09-30] low=2026-09-03@64.8700; S2[2026-10-01→2026-10-29] low=2026-10-01@72.0200; S3[2026-10-30→2026-11-30] low=2026-11-25@70.8100 | lows=[64.87000274658203, 72.0199966430664, 70.80999755859375] span=11.02% rising_lows=False flatish(≤12%)=True | **GOOD** |
+| `A12_green_body_vs_wick_2day` | pair 2026-11-27+2026-11-30: GREEN body_frac=0.7690592035792934 wick_frac=0.23094079642070664 | **GOOD** |
+| `A13_red_body_vs_wick_2day` | pair 2026-11-27+2026-11-30: RED body_frac=nan wick_frac=nan | **NEUTRAL** |
+| `A15_tape_recovery_setup` | body_rg_2d=99.0 need>1.4; red_wick_gt_green=True 5d trail=2026-11-23:RED:body=-0.4700:wick=1.8100; 2026-11-24:RED:body=-0.9500:wick=2.6000; 2026-11-25:GREEN:body=+3.0100:wick=0.9800; 2026-11-27:GREEN:body=+1.1900:wick=0.4800; 2026-11-30:GREEN:body=+2.6500:wick=0.5600 | **GOOD** |
+| `B01_eps_surprise` | EPS surprise=13.87 (current export asof; earnings_date=12/8/2026 8:30:00 AM) | **GOOD** |
+| `B02_revenue_surprise` | Revenue surprise=3.79 (current export; earnings_date=12/8/2026 8:30:00 AM) | **GOOD** |
+| `B03_sales` | 11468.0 | **NEUTRAL** |
+| `B04_income` | 1390.0 | **GOOD** |
+| `B05_profit_margin` | 12.12 | **GOOD** |
 | `B06_profitable` | True | **GOOD** |
-| `B07_target_price` | 175.8 | **NEUTRAL** |
-| `B08_target_price_delta` | delta=0.0 (now=175.8 vs prior_export=175.8 on finviz_2026-11-27) | **NEUTRAL** |
-| `B09_analyst_recom` | 1.31 | **GOOD** |
-| `B10_insider_transactions` | 0.14 | **GOOD** |
-| `B11_insider_tx_delta` | delta=0.12000000000000001 (now=0.14 vs prior=0.02 on finviz_2026-11-27) | **GOOD** |
-| `B12_institutional_transactions` | 0.44 | **GOOD** |
-| `B13_short_float` | 2.14 | **NEUTRAL** |
-| `B14_earnings_date` | 11/4/2026 8:30:00 AM | **NEUTRAL** |
-| `B17_eps_surprise_pair` | last2 EPS surprises: current=21.45 (this export) | prior_export=21.45 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
-| `B18_rev_surprise_pair` | last2 Revenue surprises: current=4.73 (this export) | prior_export=4.73 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
+| `B07_target_price` | 90.35 | **NEUTRAL** |
+| `B08_target_price_delta` | delta=0.0799999999999983 (now=90.35 vs prior_export=90.27 on finviz_2026-11-27) | **GOOD** |
+| `B09_analyst_recom` | 2.0 | **GOOD** |
+| `B10_insider_transactions` | -0.39 | **BAD** |
+| `B11_insider_tx_delta` | delta=0.0 (now=-0.39 vs prior=-0.39 on finviz_2026-11-27) | **NEUTRAL** |
+| `B12_institutional_transactions` | -1.29 | **BAD** |
+| `B13_short_float` | 1.45 | **NEUTRAL** |
+| `B14_earnings_date` | 12/8/2026 8:30:00 AM | **NEUTRAL** |
+| `B17_eps_surprise_pair` | last2 EPS surprises: current=13.87 (this export) | prior_export=13.87 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
+| `B18_rev_surprise_pair` | last2 Revenue surprises: current=3.79 (this export) | prior_export=3.79 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
 
-### REYN  ·  score **+14**  ·  Packaging & Containers
-price=24.90999984741211  pair=`2026-11-16→2026-11-17`
+### RNW  ·  score **+16**  ·  Utilities - Renewable
+price=6.920000076293945  pair=`2026-11-27→2026-11-30`
 
 | Feature | Value (with dates) | Status |
 |---------|--------------------|:------:|
-| `A01_rsi_value` | RSI=59.70 on 2026-11-17; prev RSI=63.27 on 2026-11-16 | **NEUTRAL** |
-| `A02_rsi_cross_30` | above | RSI 63.27@2026-11-16 → 59.70@2026-11-17 vs 30 | rule: cross_up=GOOD | **NEUTRAL** |
-| `A03_rsi_cross_50` | above | RSI 63.27@2026-11-16 → 59.70@2026-11-17 vs 50 | rule: cross_up=GOOD cross_down=BAD | **NEUTRAL** |
-| `A04_rsi_cross_70` | below | RSI 63.27@2026-11-16 → 59.70@2026-11-17 vs 70 | rule: cross_down=BAD | **NEUTRAL** |
-| `A05_body_red_green_2day` | STRICT 2-day pair only: 2026-11-16 + 2026-11-17; ratio=GREEN_body_sum/RED_body_sum=3.273 (G=0.3600 R=0.1100); 2026-11-16:GREEN:O=24.8500,C=25.2100,body=+0.3600,vol=1172300.0; 2026-11-17:RED:O=25.0200,C=24.9100,body=-0.1100,vol=1073300.0 | **GOOD** |
-| `A06_volume_red_green_2day` | STRICT 2-day pair only: 2026-11-16 + 2026-11-17; ratio=GREEN_vol/RED_vol=1.092 (Gvol=1172300 Rvol=1073300); 2026-11-16:GREEN:O=24.8500,C=25.2100,body=+0.3600,vol=1172300.0; 2026-11-17:RED:O=25.0200,C=24.9100,body=-0.1100,vol=1073300.0 | **GOOD** |
-| `A07_rvol` | RVOL=0.870 on 2026-11-17: today_vol=1073300 / avg20=1233827 (avg window 2026-10-20→2026-11-16, excludes asof) | **NEUTRAL** |
-| `A08_bollinger_position` | pos=0.482 on 2026-11-17 (price=24.9100, mid=24.1015, upper=25.7794, lower=22.4236; 20d BB) | **NEUTRAL** |
-| `A09_above_sma50` | above=True on 2026-11-17: price=24.9100 vs SMA50=22.8762 dist=+8.89% | **GOOD** |
-| `A10_sma20_50_80_stack` | mixed_20=24.10_50=22.88_80=23.81 on 2026-11-17: SMA20=24.1015 SMA50=22.8762 SMA80=23.8114 | **NEUTRAL** |
-| `A11_three_section_lows` | window=2026-08-17→2026-11-17 (63 bars); S1[2026-08-17→2026-09-15] low=2026-09-11@21.2650; S2[2026-09-16→2026-10-19] low=2026-10-01@21.4000; S3[2026-10-20→2026-11-17] low=2026-10-21@22.5300 | lows=[21.264999389648438, 21.399999618530273, 22.530000686645508] span=5.95% rising_lows=True flatish(≤12%)=True | **GOOD** |
-| `A12_green_body_vs_wick_2day` | pair 2026-11-16+2026-11-17: GREEN body_frac=0.6545440043279535 wick_frac=0.34545599567204655 | **GOOD** |
-| `A13_red_body_vs_wick_2day` | pair 2026-11-16+2026-11-17: RED body_frac=0.194691161726132 wick_frac=0.805308838273868 | **GOOD** |
-| `A15_tape_recovery_setup` | body_rg_2d=3.2726973227909557 need>1.4; red_wick_gt_green=True 5d trail=2026-11-11:RED:body=-0.1800:wick=0.4800; 2026-11-12:RED:body=-0.3300:wick=0.3300; 2026-11-13:GREEN:body=+0.1600:wick=0.2750; 2026-11-16:GREEN:body=+0.3600:wick=0.1900; 2026-11-17:RED:body=-0.1100:wick=0.4550 | **GOOD** |
-| `B01_eps_surprise` | EPS surprise=1.64 (current export asof; earnings_date=11/4/2026 8:30:00 AM) | **GOOD** |
-| `B02_revenue_surprise` | Revenue surprise=0.51 (current export; earnings_date=11/4/2026 8:30:00 AM) | **GOOD** |
-| `B03_sales` | 3799.0 | **NEUTRAL** |
-| `B04_income` | 324.0 | **GOOD** |
-| `B05_profit_margin` | 8.53 | **GOOD** |
+| `A01_rsi_value` | RSI=52.36 on 2026-11-30; prev RSI=54.62 on 2026-11-27 | **NEUTRAL** |
+| `A02_rsi_cross_30` | above | RSI 54.62@2026-11-27 → 52.36@2026-11-30 vs 30 | rule: cross_up=GOOD | **NEUTRAL** |
+| `A03_rsi_cross_50` | above | RSI 54.62@2026-11-27 → 52.36@2026-11-30 vs 50 | rule: cross_up=GOOD cross_down=BAD | **NEUTRAL** |
+| `A04_rsi_cross_70` | below | RSI 54.62@2026-11-27 → 52.36@2026-11-30 vs 70 | rule: cross_down=BAD | **NEUTRAL** |
+| `A05_body_red_green_2day` | STRICT 2-day pair only: 2026-11-27 + 2026-11-30; ratio=GREEN_body_sum/RED_body_sum=99.000 (G=0.0300 R=0.0000); 2026-11-27:GREEN:O=6.9000,C=6.9300,body=+0.0300,vol=792300.0; 2026-11-30:DOJI:O=6.9200,C=6.9200,body=+0.0000,vol=954200.0 | **GOOD** |
+| `A06_volume_red_green_2day` | STRICT 2-day pair only: 2026-11-27 + 2026-11-30; ratio=GREEN_vol/RED_vol=2.661 (Gvol=1269400 Rvol=477100); 2026-11-27:GREEN:O=6.9000,C=6.9300,body=+0.0300,vol=792300.0; 2026-11-30:DOJI:O=6.9200,C=6.9200,body=+0.0000,vol=954200.0 | **GOOD** |
+| `A07_rvol` | RVOL=0.543 on 2026-11-30: today_vol=954200 / avg20=1757525 (avg window 2026-10-30→2026-11-27, excludes asof) | **NEUTRAL** |
+| `A08_bollinger_position` | pos=-0.114 on 2026-11-30 (price=6.9200, mid=6.9270, upper=6.9886, lower=6.8654; 20d BB) | **NEUTRAL** |
+| `A09_above_sma50` | above=True on 2026-11-30: price=6.9200 vs SMA50=6.8880 dist=+0.46% | **GOOD** |
+| `A10_sma20_50_80_stack` | bull_aligned_20>50>80 on 2026-11-30: SMA20=6.9270 SMA50=6.8880 SMA80=6.8238 | **GOOD** |
+| `A11_three_section_lows` | window=2026-08-27→2026-11-30 (63 bars); S1[2026-08-27→2026-09-25] low=2026-08-31@6.7800; S2[2026-09-28→2026-10-29] low=2026-10-01@6.8300; S3[2026-10-30→2026-11-30] low=2026-11-02@6.8350 | lows=[6.78000020980835, 6.829999923706055, 6.835000038146973] span=0.81% rising_lows=True flatish(≤12%)=True | **GOOD** |
+| `A12_green_body_vs_wick_2day` | pair 2026-11-27+2026-11-30: GREEN body_frac=0.5999923706345724 wick_frac=0.40000762936542755 | **GOOD** |
+| `A13_red_body_vs_wick_2day` | pair 2026-11-27+2026-11-30: RED body_frac=nan wick_frac=nan | **NEUTRAL** |
+| `A15_tape_recovery_setup` | body_rg_2d=99.0 need>1.4; red_wick_gt_green=True 5d trail=2026-11-23:GREEN:body=+0.0200:wick=0.0300; 2026-11-24:GREEN:body=+0.0050:wick=0.0200; 2026-11-25:RED:body=-0.0200:wick=0.0400; 2026-11-27:GREEN:body=+0.0300:wick=0.0200; 2026-11-30:DOJI:body=+0.0000:wick=0.0300 | **GOOD** |
+| `B01_eps_surprise` | EPS surprise=0.82 (current export asof; earnings_date=11/2/2026 4:30:00 PM) | **GOOD** |
+| `B02_revenue_surprise` | Revenue surprise=11.68 (current export; earnings_date=11/2/2026 4:30:00 PM) | **GOOD** |
+| `B03_sales` | 1586.65 | **NEUTRAL** |
+| `B04_income` | 136.33 | **GOOD** |
+| `B05_profit_margin` | 8.59 | **GOOD** |
 | `B06_profitable` | True | **GOOD** |
-| `B07_target_price` | 26.5 | **NEUTRAL** |
-| `B08_target_price_delta` | delta=0.0 (now=26.5 vs prior_export=26.5 on finviz_2026-11-27) | **NEUTRAL** |
-| `B09_analyst_recom` | 2.62 | **NEUTRAL** |
-| `B10_insider_transactions` | -0.02 | **BAD** |
-| `B11_insider_tx_delta` | delta=0.0 (now=-0.02 vs prior=-0.02 on finviz_2026-11-27) | **NEUTRAL** |
-| `B12_institutional_transactions` | 0.46 | **GOOD** |
-| `B13_short_float` | 16.58 | **NEUTRAL** |
-| `B14_earnings_date` | 11/4/2026 8:30:00 AM | **NEUTRAL** |
-| `B17_eps_surprise_pair` | last2 EPS surprises: current=1.64 (this export) | prior_export=1.64 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
-| `B18_rev_surprise_pair` | last2 Revenue surprises: current=0.51 (this export) | prior_export=0.51 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
+| `B07_target_price` | 7.51 | **NEUTRAL** |
+| `B08_target_price_delta` | delta=0.0 (now=7.51 vs prior_export=7.51 on finviz_2026-11-27) | **NEUTRAL** |
+| `B09_analyst_recom` | 2.5 | **GOOD** |
+| `B10_insider_transactions` | 0.0 | **NEUTRAL** |
+| `B11_insider_tx_delta` | delta=0.0 (now=0.0 vs prior=0.0 on finviz_2026-11-27) | **NEUTRAL** |
+| `B12_institutional_transactions` | 1.16 | **GOOD** |
+| `B13_short_float` | 2.04 | **NEUTRAL** |
+| `B14_earnings_date` | 11/2/2026 4:30:00 PM | **NEUTRAL** |
+| `B17_eps_surprise_pair` | last2 EPS surprises: current=0.82 (this export) | prior_export=0.82 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
+| `B18_rev_surprise_pair` | last2 Revenue surprises: current=11.68 (this export) | prior_export=11.68 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
 
-### ELV  ·  score **+14**  ·  Healthcare Plans
-price=433.92999267578125  pair=`2026-11-16→2026-11-17`
-
-| Feature | Value (with dates) | Status |
-|---------|--------------------|:------:|
-| `A01_rsi_value` | RSI=55.47 on 2026-11-17; prev RSI=63.73 on 2026-11-16 | **NEUTRAL** |
-| `A02_rsi_cross_30` | above | RSI 63.73@2026-11-16 → 55.47@2026-11-17 vs 30 | rule: cross_up=GOOD | **NEUTRAL** |
-| `A03_rsi_cross_50` | above | RSI 63.73@2026-11-16 → 55.47@2026-11-17 vs 50 | rule: cross_up=GOOD cross_down=BAD | **NEUTRAL** |
-| `A04_rsi_cross_70` | below | RSI 63.73@2026-11-16 → 55.47@2026-11-17 vs 70 | rule: cross_down=BAD | **NEUTRAL** |
-| `A05_body_red_green_2day` | STRICT 2-day pair only: 2026-11-16 + 2026-11-17; ratio=GREEN_body_sum/RED_body_sum=1.968 (G=8.0100 R=4.0700); 2026-11-16:GREEN:O=438.2700,C=446.2800,body=+8.0100,vol=2280400.0; 2026-11-17:RED:O=438.0000,C=433.9300,body=-4.0700,vol=1175000.0 | **GOOD** |
-| `A06_volume_red_green_2day` | STRICT 2-day pair only: 2026-11-16 + 2026-11-17; ratio=GREEN_vol/RED_vol=1.941 (Gvol=2280400 Rvol=1175000); 2026-11-16:GREEN:O=438.2700,C=446.2800,body=+8.0100,vol=2280400.0; 2026-11-17:RED:O=438.0000,C=433.9300,body=-4.0700,vol=1175000.0 | **GOOD** |
-| `A07_rvol` | RVOL=0.825 on 2026-11-17: today_vol=1175000 / avg20=1424736 (avg window 2026-10-20→2026-11-16, excludes asof) | **NEUTRAL** |
-| `A08_bollinger_position` | pos=0.295 on 2026-11-17 (price=433.9300, mid=428.2500, upper=447.5018, lower=408.9982; 20d BB) | **NEUTRAL** |
-| `A09_above_sma50` | above=True on 2026-11-17: price=433.9300 vs SMA50=415.6624 dist=+4.39% | **GOOD** |
-| `A10_sma20_50_80_stack` | bull_aligned_20>50>80 on 2026-11-17: SMA20=428.2500 SMA50=415.6624 SMA80=406.8119 | **GOOD** |
-| `A11_three_section_lows` | window=2026-08-17→2026-11-17 (63 bars); S1[2026-08-17→2026-09-15] low=2026-08-17@388.1200; S2[2026-09-16→2026-10-19] low=2026-10-01@375.7400; S3[2026-10-20→2026-11-17] low=2026-11-02@406.9000 | lows=[388.1199951171875, 375.739990234375, 406.8999938964844] span=8.29% rising_lows=False flatish(≤12%)=True | **GOOD** |
-| `A12_green_body_vs_wick_2day` | pair 2026-11-16+2026-11-17: GREEN body_frac=0.8754085675787452 wick_frac=0.12459143242125485 | **GOOD** |
-| `A13_red_body_vs_wick_2day` | pair 2026-11-16+2026-11-17: RED body_frac=0.47769929508854375 wick_frac=0.5223007049114562 | **GOOD** |
-| `A15_tape_recovery_setup` | body_rg_2d=1.968057825832671 need>1.4; red_wick_gt_green=True 5d trail=2026-11-11:GREEN:body=+0.5400:wick=8.0000; 2026-11-12:RED:body=-3.8800:wick=3.9700; 2026-11-13:RED:body=-2.4900:wick=10.3700; 2026-11-16:GREEN:body=+8.0100:wick=1.1400; 2026-11-17:RED:body=-4.0700:wick=4.4500 | **GOOD** |
-| `B01_eps_surprise` | EPS surprise=48.28 (current export asof; earnings_date=10/21/2026 8:30:00 AM) | **GOOD** |
-| `B02_revenue_surprise` | Revenue surprise=2.35 (current export; earnings_date=10/21/2026 8:30:00 AM) | **GOOD** |
-| `B03_sales` | 201831.0 | **NEUTRAL** |
-| `B04_income` | 5139.0 | **GOOD** |
-| `B05_profit_margin` | 2.55 | **GOOD** |
-| `B06_profitable` | True | **GOOD** |
-| `B07_target_price` | 479.62 | **NEUTRAL** |
-| `B08_target_price_delta` | delta=0.0 (now=479.62 vs prior_export=479.62 on finviz_2026-11-27) | **NEUTRAL** |
-| `B09_analyst_recom` | 1.81 | **GOOD** |
-| `B10_insider_transactions` | -1.52 | **BAD** |
-| `B11_insider_tx_delta` | delta=0.0 (now=-1.52 vs prior=-1.52 on finviz_2026-11-27) | **NEUTRAL** |
-| `B12_institutional_transactions` | -1.62 | **BAD** |
-| `B13_short_float` | 2.26 | **NEUTRAL** |
-| `B14_earnings_date` | 10/21/2026 8:30:00 AM | **NEUTRAL** |
-| `B17_eps_surprise_pair` | last2 EPS surprises: current=48.28 (this export) | prior_export=48.28 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
-| `B18_rev_surprise_pair` | last2 Revenue surprises: current=2.35 (this export) | prior_export=2.35 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
-
-### SWBI  ·  score **+14**  ·  Aerospace & Defense
-price=16.110000610351562  pair=`2026-11-16→2026-11-17`
+### SWBI  ·  score **+15**  ·  Aerospace & Defense
+price=15.529999732971191  pair=`2026-11-27→2026-11-30`
 
 | Feature | Value (with dates) | Status |
 |---------|--------------------|:------:|
-| `A01_rsi_value` | RSI=69.53 on 2026-11-17; prev RSI=67.87 on 2026-11-16 | **NEUTRAL** |
-| `A02_rsi_cross_30` | above | RSI 67.87@2026-11-16 → 69.53@2026-11-17 vs 30 | rule: cross_up=GOOD | **NEUTRAL** |
-| `A03_rsi_cross_50` | above | RSI 67.87@2026-11-16 → 69.53@2026-11-17 vs 50 | rule: cross_up=GOOD cross_down=BAD | **NEUTRAL** |
-| `A04_rsi_cross_70` | below | RSI 67.87@2026-11-16 → 69.53@2026-11-17 vs 70 | rule: cross_down=BAD | **NEUTRAL** |
-| `A05_body_red_green_2day` | STRICT 2-day pair only: 2026-11-16 + 2026-11-17; ratio=GREEN_body_sum/RED_body_sum=99.000 (G=0.6000 R=0.0000); 2026-11-16:GREEN:O=15.5900,C=15.9100,body=+0.3200,vol=707300.0; 2026-11-17:GREEN:O=15.8300,C=16.1100,body=+0.2800,vol=912900.0 | **GOOD** |
-| `A06_volume_red_green_2day` | STRICT 2-day pair only: 2026-11-16 + 2026-11-17; ratio=GREEN_vol/RED_vol=99.000 (Gvol=1620200 Rvol=0); 2026-11-16:GREEN:O=15.5900,C=15.9100,body=+0.3200,vol=707300.0; 2026-11-17:GREEN:O=15.8300,C=16.1100,body=+0.2800,vol=912900.0 | **GOOD** |
-| `A07_rvol` | RVOL=1.287 on 2026-11-17: today_vol=912900 / avg20=709401 (avg window 2026-10-20→2026-11-16, excludes asof) | **NEUTRAL** |
-| `A08_bollinger_position` | pos=0.793 on 2026-11-17 (price=16.1100, mid=14.5530, upper=16.5165, lower=12.5895; 20d BB) | **NEUTRAL** |
-| `A09_above_sma50` | above=True on 2026-11-17: price=16.1100 vs SMA50=14.2226 dist=+13.27% | **GOOD** |
-| `A10_sma20_50_80_stack` | bull_aligned_20>50>80 on 2026-11-17: SMA20=14.5530 SMA50=14.2226 SMA80=14.1021 | **GOOD** |
-| `A11_three_section_lows` | window=2026-08-20→2026-11-17 (63 bars); S1[2026-08-20→2026-09-18] low=2026-09-03@12.0900; S2[2026-09-21→2026-10-19] low=2026-09-21@13.5700; S3[2026-10-20→2026-11-17] low=2026-11-02@13.1200 | lows=[12.09000015258789, 13.569999694824219, 13.119999885559082] span=12.24% rising_lows=False flatish(≤12%)=False | **NEUTRAL** |
-| `A12_green_body_vs_wick_2day` | pair 2026-11-16+2026-11-17: GREEN body_frac=0.718146717536931 wick_frac=0.2818532824630689 | **GOOD** |
-| `A13_red_body_vs_wick_2day` | pair 2026-11-16+2026-11-17: RED body_frac=nan wick_frac=nan | **NEUTRAL** |
-| `A15_tape_recovery_setup` | body_rg_2d=99.0 need>1.4; red_wick_gt_green=False 5d trail=2026-11-11:GREEN:body=+0.2300:wick=0.3960; 2026-11-12:RED:body=-0.1500:wick=0.3100; 2026-11-13:GREEN:body=+0.0500:wick=0.6300; 2026-11-16:GREEN:body=+0.3200:wick=0.0500; 2026-11-17:GREEN:body=+0.2800:wick=0.2100 | **NEUTRAL** |
+| `A01_rsi_value` | RSI=55.89 on 2026-11-30; prev RSI=51.14 on 2026-11-27 | **NEUTRAL** |
+| `A02_rsi_cross_30` | above | RSI 51.14@2026-11-27 → 55.89@2026-11-30 vs 30 | rule: cross_up=GOOD | **NEUTRAL** |
+| `A03_rsi_cross_50` | above | RSI 51.14@2026-11-27 → 55.89@2026-11-30 vs 50 | rule: cross_up=GOOD cross_down=BAD | **NEUTRAL** |
+| `A04_rsi_cross_70` | below | RSI 51.14@2026-11-27 → 55.89@2026-11-30 vs 70 | rule: cross_down=BAD | **NEUTRAL** |
+| `A05_body_red_green_2day` | STRICT 2-day pair only: 2026-11-27 + 2026-11-30; ratio=GREEN_body_sum/RED_body_sum=99.000 (G=0.7500 R=0.0000); 2026-11-27:GREEN:O=14.7500,C=15.0700,body=+0.3200,vol=414300.0; 2026-11-30:GREEN:O=15.1000,C=15.5300,body=+0.4300,vol=678300.0 | **GOOD** |
+| `A06_volume_red_green_2day` | STRICT 2-day pair only: 2026-11-27 + 2026-11-30; ratio=GREEN_vol/RED_vol=99.000 (Gvol=1092600 Rvol=0); 2026-11-27:GREEN:O=14.7500,C=15.0700,body=+0.3200,vol=414300.0; 2026-11-30:GREEN:O=15.1000,C=15.5300,body=+0.4300,vol=678300.0 | **GOOD** |
+| `A07_rvol` | RVOL=0.881 on 2026-11-30: today_vol=678300 / avg20=770286 (avg window 2026-10-30→2026-11-27, excludes asof) | **NEUTRAL** |
+| `A08_bollinger_position` | pos=0.225 on 2026-11-30 (price=15.5300, mid=15.1460, upper=16.8547, lower=13.4373; 20d BB) | **NEUTRAL** |
+| `A09_above_sma50` | above=True on 2026-11-30: price=15.5300 vs SMA50=14.5686 dist=+6.60% | **GOOD** |
+| `A10_sma20_50_80_stack` | bull_aligned_20>50>80 on 2026-11-30: SMA20=15.1460 SMA50=14.5686 SMA80=14.1704 | **GOOD** |
+| `A11_three_section_lows` | window=2026-09-01→2026-11-30 (63 bars); S1[2026-09-01→2026-09-30] low=2026-09-03@12.0900; S2[2026-10-01→2026-10-29] low=2026-10-23@13.3200; S3[2026-10-30→2026-11-30] low=2026-11-02@13.1200 | lows=[12.09000015258789, 13.319999694824219, 13.119999885559082] span=10.17% rising_lows=False flatish(≤12%)=True | **GOOD** |
+| `A12_green_body_vs_wick_2day` | pair 2026-11-27+2026-11-30: GREEN body_frac=0.7387340922007518 wick_frac=0.2612659077992482 | **GOOD** |
+| `A13_red_body_vs_wick_2day` | pair 2026-11-27+2026-11-30: RED body_frac=nan wick_frac=nan | **NEUTRAL** |
+| `A15_tape_recovery_setup` | body_rg_2d=99.0 need>1.4; red_wick_gt_green=True 5d trail=2026-11-23:GREEN:body=+0.3900:wick=0.3000; 2026-11-24:RED:body=-0.5100:wick=0.1700; 2026-11-25:RED:body=-0.2500:wick=0.5700; 2026-11-27:GREEN:body=+0.3200:wick=0.1400; 2026-11-30:GREEN:body=+0.4300:wick=0.1200 | **NEUTRAL** |
 | `B01_eps_surprise` | EPS surprise=209.09 (current export asof; earnings_date=12/3/2026 4:30:00 PM) | **GOOD** |
 | `B02_revenue_surprise` | Revenue surprise=14.07 (current export; earnings_date=12/3/2026 4:30:00 PM) | **GOOD** |
 | `B03_sales` | 551.35 | **NEUTRAL** |
@@ -396,185 +288,293 @@ price=16.110000610351562  pair=`2026-11-16→2026-11-17`
 | `B17_eps_surprise_pair` | last2 EPS surprises: current=209.09 (this export) | prior_export=209.09 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
 | `B18_rev_surprise_pair` | last2 Revenue surprises: current=14.07 (this export) | prior_export=14.07 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
 
-### PBH  ·  score **+14**  ·  Drug Manufacturers - Specialty & Generic
-price=48.220001220703125  pair=`2026-11-16→2026-11-17`
+### BMY  ·  score **+15**  ·  Drug Manufacturers - General
+price=62.150001525878906  pair=`2026-11-27→2026-11-30`
 
 | Feature | Value (with dates) | Status |
 |---------|--------------------|:------:|
-| `A01_rsi_value` | RSI=53.02 on 2026-11-17; prev RSI=52.44 on 2026-11-16 | **NEUTRAL** |
-| `A02_rsi_cross_30` | above | RSI 52.44@2026-11-16 → 53.02@2026-11-17 vs 30 | rule: cross_up=GOOD | **NEUTRAL** |
-| `A03_rsi_cross_50` | above | RSI 52.44@2026-11-16 → 53.02@2026-11-17 vs 50 | rule: cross_up=GOOD cross_down=BAD | **NEUTRAL** |
-| `A04_rsi_cross_70` | below | RSI 52.44@2026-11-16 → 53.02@2026-11-17 vs 70 | rule: cross_down=BAD | **NEUTRAL** |
-| `A05_body_red_green_2day` | STRICT 2-day pair only: 2026-11-16 + 2026-11-17; ratio=GREEN_body_sum/RED_body_sum=99.000 (G=1.9300 R=0.0000); 2026-11-16:GREEN:O=46.7000,C=48.0000,body=+1.3000,vol=531100.0; 2026-11-17:GREEN:O=47.5900,C=48.2200,body=+0.6300,vol=597800.0 | **GOOD** |
-| `A06_volume_red_green_2day` | STRICT 2-day pair only: 2026-11-16 + 2026-11-17; ratio=GREEN_vol/RED_vol=99.000 (Gvol=1128900 Rvol=0); 2026-11-16:GREEN:O=46.7000,C=48.0000,body=+1.3000,vol=531100.0; 2026-11-17:GREEN:O=47.5900,C=48.2200,body=+0.6300,vol=597800.0 | **GOOD** |
-| `A07_rvol` | RVOL=0.955 on 2026-11-17: today_vol=597800 / avg20=626078 (avg window 2026-10-20→2026-11-16, excludes asof) | **NEUTRAL** |
-| `A08_bollinger_position` | pos=0.176 on 2026-11-17 (price=48.2200, mid=47.3355, upper=52.3735, lower=42.2975; 20d BB) | **NEUTRAL** |
-| `A09_above_sma50` | above=True on 2026-11-17: price=48.2200 vs SMA50=47.4578 dist=+1.61% | **GOOD** |
-| `A10_sma20_50_80_stack` | bear_aligned_20<50<80 on 2026-11-17: SMA20=47.3355 SMA50=47.4578 SMA80=49.0572 | **BAD** |
-| `A11_three_section_lows` | window=2026-08-17→2026-11-17 (63 bars); S1[2026-08-17→2026-09-15] low=2026-09-15@46.3800; S2[2026-09-16→2026-10-19] low=2026-09-21@44.4600; S3[2026-10-20→2026-11-17] low=2026-11-06@41.7700 | lows=[46.380001068115234, 44.459999084472656, 41.77000045776367] span=11.04% rising_lows=False flatish(≤12%)=True | **GOOD** |
-| `A12_green_body_vs_wick_2day` | pair 2026-11-16+2026-11-17: GREEN body_frac=0.6328525327731764 wick_frac=0.36714746722682357 | **GOOD** |
-| `A13_red_body_vs_wick_2day` | pair 2026-11-16+2026-11-17: RED body_frac=nan wick_frac=nan | **NEUTRAL** |
-| `A15_tape_recovery_setup` | body_rg_2d=99.0 need>1.4; red_wick_gt_green=True 5d trail=2026-11-11:RED:body=-0.1000:wick=0.9927; 2026-11-12:GREEN:body=+0.6000:wick=0.8700; 2026-11-13:GREEN:body=+0.5000:wick=0.6800; 2026-11-16:GREEN:body=+1.3000:wick=0.3200; 2026-11-17:GREEN:body=+0.6300:wick=0.7300 | **GOOD** |
-| `B01_eps_surprise` | EPS surprise=5.32 (current export asof; earnings_date=11/5/2026 8:30:00 AM) | **GOOD** |
-| `B02_revenue_surprise` | Revenue surprise=2.18 (current export; earnings_date=11/5/2026 8:30:00 AM) | **GOOD** |
-| `B03_sales` | 1167.08 | **NEUTRAL** |
-| `B04_income` | 155.1 | **GOOD** |
-| `B05_profit_margin` | 13.29 | **GOOD** |
+| `A01_rsi_value` | RSI=52.86 on 2026-11-30; prev RSI=49.01 on 2026-11-27 | **NEUTRAL** |
+| `A02_rsi_cross_30` | above | RSI 49.01@2026-11-27 → 52.86@2026-11-30 vs 30 | rule: cross_up=GOOD | **NEUTRAL** |
+| `A03_rsi_cross_50` | cross_up | RSI 49.01@2026-11-27 → 52.86@2026-11-30 vs 50 | rule: cross_up=GOOD cross_down=BAD | **GOOD** |
+| `A04_rsi_cross_70` | below | RSI 49.01@2026-11-27 → 52.86@2026-11-30 vs 70 | rule: cross_down=BAD | **NEUTRAL** |
+| `A05_body_red_green_2day` | STRICT 2-day pair only: 2026-11-27 + 2026-11-30; ratio=GREEN_body_sum/RED_body_sum=1.842 (G=0.7000 R=0.3800); 2026-11-27:RED:O=61.5000,C=61.1200,body=-0.3800,vol=8354700.0; 2026-11-30:GREEN:O=61.4500,C=62.1500,body=+0.7000,vol=21964700.0 | **GOOD** |
+| `A06_volume_red_green_2day` | STRICT 2-day pair only: 2026-11-27 + 2026-11-30; ratio=GREEN_vol/RED_vol=2.629 (Gvol=21964700 Rvol=8354700); 2026-11-27:RED:O=61.5000,C=61.1200,body=-0.3800,vol=8354700.0; 2026-11-30:GREEN:O=61.4500,C=62.1500,body=+0.7000,vol=21964700.0 | **GOOD** |
+| `A07_rvol` | RVOL=2.109 on 2026-11-30: today_vol=21964700 / avg20=10415743 (avg window 2026-10-30→2026-11-27, excludes asof) | **GOOD** |
+| `A08_bollinger_position` | pos=0.121 on 2026-11-30 (price=62.1500, mid=61.7730, upper=64.8969, lower=58.6491; 20d BB) | **NEUTRAL** |
+| `A09_above_sma50` | above=True on 2026-11-30: price=62.1500 vs SMA50=61.2390 dist=+1.49% | **GOOD** |
+| `A10_sma20_50_80_stack` | mixed_20=61.77_50=61.24_80=62.81 on 2026-11-30: SMA20=61.7730 SMA50=61.2390 SMA80=62.8061 | **NEUTRAL** |
+| `A11_three_section_lows` | window=2026-09-01→2026-11-30 (63 bars); S1[2026-09-01→2026-09-30] low=2026-09-24@60.6000; S2[2026-10-01→2026-10-29] low=2026-10-13@56.1500; S3[2026-10-30→2026-11-30] low=2026-11-19@57.8800 | lows=[60.599998474121094, 56.150001525878906, 57.880001068115234] span=7.93% rising_lows=False flatish(≤12%)=True | **GOOD** |
+| `A12_green_body_vs_wick_2day` | pair 2026-11-27+2026-11-30: GREEN body_frac=0.4022997829566132 wick_frac=0.5977002170433867 | **BAD** |
+| `A13_red_body_vs_wick_2day` | pair 2026-11-27+2026-11-30: RED body_frac=0.4578337063779133 wick_frac=0.5421662936220867 | **GOOD** |
+| `A15_tape_recovery_setup` | body_rg_2d=1.8421020930582743 need>1.4; red_wick_gt_green=False 5d trail=2026-11-23:GREEN:body=+0.8400:wick=0.8100; 2026-11-24:GREEN:body=+2.1200:wick=0.2800; 2026-11-25:RED:body=-0.6900:wick=0.5500; 2026-11-27:RED:body=-0.3800:wick=0.4500; 2026-11-30:GREEN:body=+0.7000:wick=1.0400 | **NEUTRAL** |
+| `B01_eps_surprise` | EPS surprise=22.86 (current export asof; earnings_date=10/29/2026 8:30:00 AM) | **GOOD** |
+| `B02_revenue_surprise` | Revenue surprise=2.72 (current export; earnings_date=10/29/2026 8:30:00 AM) | **GOOD** |
+| `B03_sales` | 50049.0 | **NEUTRAL** |
+| `B04_income` | 9243.0 | **GOOD** |
+| `B05_profit_margin` | 18.47 | **GOOD** |
 | `B06_profitable` | True | **GOOD** |
-| `B07_target_price` | 65.25 | **NEUTRAL** |
-| `B08_target_price_delta` | delta=0.0 (now=65.25 vs prior_export=65.25 on finviz_2026-11-27) | **NEUTRAL** |
-| `B09_analyst_recom` | 1.71 | **GOOD** |
+| `B07_target_price` | 65.09 | **NEUTRAL** |
+| `B08_target_price_delta` | delta=0.04999999999999716 (now=65.09 vs prior_export=65.04 on finviz_2026-11-27) | **GOOD** |
+| `B09_analyst_recom` | 2.5 | **GOOD** |
+| `B10_insider_transactions` | -0.16 | **BAD** |
+| `B11_insider_tx_delta` | delta=0.0 (now=-0.16 vs prior=-0.16 on finviz_2026-11-27) | **NEUTRAL** |
+| `B12_institutional_transactions` | 0.36 | **GOOD** |
+| `B13_short_float` | 2.31 | **NEUTRAL** |
+| `B14_earnings_date` | 10/29/2026 8:30:00 AM | **NEUTRAL** |
+| `B17_eps_surprise_pair` | last2 EPS surprises: current=22.86 (this export) | prior_export=22.86 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
+| `B18_rev_surprise_pair` | last2 Revenue surprises: current=2.72 (this export) | prior_export=2.72 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
+
+### BAM  ·  score **+15**  ·  Asset Management
+price=54.29999923706055  pair=`2026-11-27→2026-11-30`
+
+| Feature | Value (with dates) | Status |
+|---------|--------------------|:------:|
+| `A01_rsi_value` | RSI=66.23 on 2026-11-30; prev RSI=64.07 on 2026-11-27 | **NEUTRAL** |
+| `A02_rsi_cross_30` | above | RSI 64.07@2026-11-27 → 66.23@2026-11-30 vs 30 | rule: cross_up=GOOD | **NEUTRAL** |
+| `A03_rsi_cross_50` | above | RSI 64.07@2026-11-27 → 66.23@2026-11-30 vs 50 | rule: cross_up=GOOD cross_down=BAD | **NEUTRAL** |
+| `A04_rsi_cross_70` | below | RSI 64.07@2026-11-27 → 66.23@2026-11-30 vs 70 | rule: cross_down=BAD | **NEUTRAL** |
+| `A05_body_red_green_2day` | STRICT 2-day pair only: 2026-11-27 + 2026-11-30; ratio=GREEN_body_sum/RED_body_sum=99.000 (G=1.7100 R=0.0000); 2026-11-27:GREEN:O=52.9100,C=53.5600,body=+0.6500,vol=794300.0; 2026-11-30:GREEN:O=53.2400,C=54.3000,body=+1.0600,vol=3395300.0 | **GOOD** |
+| `A06_volume_red_green_2day` | STRICT 2-day pair only: 2026-11-27 + 2026-11-30; ratio=GREEN_vol/RED_vol=99.000 (Gvol=4189600 Rvol=0); 2026-11-27:GREEN:O=52.9100,C=53.5600,body=+0.6500,vol=794300.0; 2026-11-30:GREEN:O=53.2400,C=54.3000,body=+1.0600,vol=3395300.0 | **GOOD** |
+| `A07_rvol` | RVOL=1.009 on 2026-11-30: today_vol=3395300 / avg20=3365441 (avg window 2026-10-30→2026-11-27, excludes asof) | **NEUTRAL** |
+| `A08_bollinger_position` | pos=0.787 on 2026-11-30 (price=54.3000, mid=51.8285, upper=54.9687, lower=48.6883; 20d BB) | **NEUTRAL** |
+| `A09_above_sma50` | above=True on 2026-11-30: price=54.3000 vs SMA50=48.1806 dist=+12.70% | **GOOD** |
+| `A10_sma20_50_80_stack` | mixed_20=51.83_50=48.18_80=49.10 on 2026-11-30: SMA20=51.8285 SMA50=48.1806 SMA80=49.0981 | **NEUTRAL** |
+| `A11_three_section_lows` | window=2026-09-01→2026-11-30 (63 bars); S1[2026-09-01→2026-09-30] low=2026-09-28@43.6200; S2[2026-10-01→2026-10-29] low=2026-10-01@43.7600; S3[2026-10-30→2026-11-30] low=2026-10-30@47.5550 | lows=[43.619998931884766, 43.7599983215332, 47.55500030517578] span=9.02% rising_lows=True flatish(≤12%)=True | **GOOD** |
+| `A12_green_body_vs_wick_2day` | pair 2026-11-27+2026-11-30: GREEN body_frac=0.6928409563833048 wick_frac=0.3071590436166952 | **GOOD** |
+| `A13_red_body_vs_wick_2day` | pair 2026-11-27+2026-11-30: RED body_frac=nan wick_frac=nan | **NEUTRAL** |
+| `A15_tape_recovery_setup` | body_rg_2d=99.0 need>1.4; red_wick_gt_green=True 5d trail=2026-11-23:RED:body=-0.8300:wick=0.6100; 2026-11-24:GREEN:body=+1.0900:wick=0.2400; 2026-11-25:GREEN:body=+2.2700:wick=0.6000; 2026-11-27:GREEN:body=+0.6500:wick=0.2200; 2026-11-30:GREEN:body=+1.0600:wick=0.6000 | **GOOD** |
+| `B01_eps_surprise` | EPS surprise=0.97 (current export asof; earnings_date=11/6/2026 8:30:00 AM) | **GOOD** |
+| `B02_revenue_surprise` | Revenue surprise=0.68 (current export; earnings_date=11/6/2026 8:30:00 AM) | **GOOD** |
+| `B03_sales` | 6634.0 | **NEUTRAL** |
+| `B04_income` | 4726.0 | **GOOD** |
+| `B05_profit_margin` | 71.24 | **GOOD** |
+| `B06_profitable` | True | **GOOD** |
+| `B07_target_price` | 57.49 | **NEUTRAL** |
+| `B08_target_price_delta` | delta=0.0 (now=57.49 vs prior_export=57.49 on finviz_2026-11-27) | **NEUTRAL** |
+| `B09_analyst_recom` | 2.05 | **GOOD** |
 | `B10_insider_transactions` | 0.0 | **NEUTRAL** |
 | `B11_insider_tx_delta` | delta=0.0 (now=0.0 vs prior=0.0 on finviz_2026-11-27) | **NEUTRAL** |
-| `B12_institutional_transactions` | 2.96 | **GOOD** |
-| `B13_short_float` | 7.84 | **NEUTRAL** |
-| `B14_earnings_date` | 11/5/2026 8:30:00 AM | **NEUTRAL** |
-| `B17_eps_surprise_pair` | last2 EPS surprises: current=5.32 (this export) | prior_export=5.32 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
-| `B18_rev_surprise_pair` | last2 Revenue surprises: current=2.18 (this export) | prior_export=2.18 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
+| `B12_institutional_transactions` | 0.39 | **GOOD** |
+| `B13_short_float` | 5.65 | **NEUTRAL** |
+| `B14_earnings_date` | 11/6/2026 8:30:00 AM | **NEUTRAL** |
+| `B17_eps_surprise_pair` | last2 EPS surprises: current=0.97 (this export) | prior_export=0.97 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
+| `B18_rev_surprise_pair` | last2 Revenue surprises: current=0.68 (this export) | prior_export=0.68 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
 
-### SEZL  ·  score **+14**  ·  Credit Services
-price=154.25  pair=`2026-11-16→2026-11-17`
-
-| Feature | Value (with dates) | Status |
-|---------|--------------------|:------:|
-| `A01_rsi_value` | RSI=61.36 on 2026-11-17; prev RSI=69.34 on 2026-11-16 | **NEUTRAL** |
-| `A02_rsi_cross_30` | above | RSI 69.34@2026-11-16 → 61.36@2026-11-17 vs 30 | rule: cross_up=GOOD | **NEUTRAL** |
-| `A03_rsi_cross_50` | above | RSI 69.34@2026-11-16 → 61.36@2026-11-17 vs 50 | rule: cross_up=GOOD cross_down=BAD | **NEUTRAL** |
-| `A04_rsi_cross_70` | below | RSI 69.34@2026-11-16 → 61.36@2026-11-17 vs 70 | rule: cross_down=BAD | **NEUTRAL** |
-| `A05_body_red_green_2day` | STRICT 2-day pair only: 2026-11-16 + 2026-11-17; ratio=GREEN_body_sum/RED_body_sum=1.313 (G=7.9200 R=6.0300); 2026-11-16:GREEN:O=154.0000,C=161.9200,body=+7.9200,vol=788700.0; 2026-11-17:RED:O=160.2800,C=154.2500,body=-6.0300,vol=447500.0 | **GOOD** |
-| `A06_volume_red_green_2day` | STRICT 2-day pair only: 2026-11-16 + 2026-11-17; ratio=GREEN_vol/RED_vol=1.762 (Gvol=788700 Rvol=447500); 2026-11-16:GREEN:O=154.0000,C=161.9200,body=+7.9200,vol=788700.0; 2026-11-17:RED:O=160.2800,C=154.2500,body=-6.0300,vol=447500.0 | **GOOD** |
-| `A07_rvol` | RVOL=0.693 on 2026-11-17: today_vol=447500 / avg20=645774 (avg window 2026-10-20→2026-11-16, excludes asof) | **NEUTRAL** |
-| `A08_bollinger_position` | pos=0.527 on 2026-11-17 (price=154.2500, mid=141.5625, upper=165.6455, lower=117.4795; 20d BB) | **NEUTRAL** |
-| `A09_above_sma50` | above=True on 2026-11-17: price=154.2500 vs SMA50=127.0919 dist=+21.37% | **GOOD** |
-| `A10_sma20_50_80_stack` | mixed_20=141.56_50=127.09_80=129.33 on 2026-11-17: SMA20=141.5625 SMA50=127.0919 SMA80=129.3347 | **NEUTRAL** |
-| `A11_three_section_lows` | window=2026-08-20→2026-11-17 (63 bars); S1[2026-08-20→2026-09-18] low=2026-09-01@112.4100; S2[2026-09-21→2026-10-19] low=2026-09-24@104.8700; S3[2026-10-20→2026-11-17] low=2026-11-03@121.4100 | lows=[112.41000366210938, 104.87000274658203, 121.41000366210938] span=15.77% rising_lows=False flatish(≤12%)=False | **NEUTRAL** |
-| `A12_green_body_vs_wick_2day` | pair 2026-11-16+2026-11-17: GREEN body_frac=0.5424659681759988 wick_frac=0.45753403182400126 | **GOOD** |
-| `A13_red_body_vs_wick_2day` | pair 2026-11-16+2026-11-17: RED body_frac=0.41962427475598674 wick_frac=0.5803757252440133 | **GOOD** |
-| `A15_tape_recovery_setup` | body_rg_2d=1.3134327980525429 need>1.4; red_wick_gt_green=True 5d trail=2026-11-11:GREEN:body=+1.2100:wick=4.3800; 2026-11-12:GREEN:body=+4.0200:wick=5.6700; 2026-11-13:RED:body=-2.5400:wick=4.5300; 2026-11-16:GREEN:body=+7.9200:wick=6.6800; 2026-11-17:RED:body=-6.0300:wick=8.3400 | **NEUTRAL** |
-| `B01_eps_surprise` | EPS surprise=6.8 (current export asof; earnings_date=11/4/2026 4:30:00 PM) | **GOOD** |
-| `B02_revenue_surprise` | Revenue surprise=7.41 (current export; earnings_date=11/4/2026 4:30:00 PM) | **GOOD** |
-| `B03_sales` | 581.59 | **NEUTRAL** |
-| `B04_income` | 182.58 | **GOOD** |
-| `B05_profit_margin` | 31.39 | **GOOD** |
-| `B06_profitable` | True | **GOOD** |
-| `B07_target_price` | 189.86 | **NEUTRAL** |
-| `B08_target_price_delta` | delta=0.0 (now=189.86 vs prior_export=189.86 on finviz_2026-11-27) | **NEUTRAL** |
-| `B09_analyst_recom` | 1.75 | **GOOD** |
-| `B10_insider_transactions` | -0.77 | **BAD** |
-| `B11_insider_tx_delta` | delta=0.0 (now=-0.77 vs prior=-0.77 on finviz_2026-11-27) | **NEUTRAL** |
-| `B12_institutional_transactions` | 1.1 | **GOOD** |
-| `B13_short_float` | 24.09 | **GOOD** |
-| `B14_earnings_date` | 11/4/2026 4:30:00 PM | **NEUTRAL** |
-| `B17_eps_surprise_pair` | last2 EPS surprises: current=6.8 (this export) | prior_export=6.8 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
-| `B18_rev_surprise_pair` | last2 Revenue surprises: current=7.41 (this export) | prior_export=7.41 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
-
-### TRP  ·  score **+14**  ·  Oil & Gas Midstream
-price=64.44000244140625  pair=`2026-11-16→2026-11-17`
+### CURI  ·  score **+15**  ·  Broadcasting
+price=2.7699999809265137  pair=`2026-11-27→2026-11-30`
 
 | Feature | Value (with dates) | Status |
 |---------|--------------------|:------:|
-| `A01_rsi_value` | RSI=60.33 on 2026-11-17; prev RSI=58.82 on 2026-11-16 | **NEUTRAL** |
-| `A02_rsi_cross_30` | above | RSI 58.82@2026-11-16 → 60.33@2026-11-17 vs 30 | rule: cross_up=GOOD | **NEUTRAL** |
-| `A03_rsi_cross_50` | above | RSI 58.82@2026-11-16 → 60.33@2026-11-17 vs 50 | rule: cross_up=GOOD cross_down=BAD | **NEUTRAL** |
-| `A04_rsi_cross_70` | below | RSI 58.82@2026-11-16 → 60.33@2026-11-17 vs 70 | rule: cross_down=BAD | **NEUTRAL** |
-| `A05_body_red_green_2day` | STRICT 2-day pair only: 2026-11-16 + 2026-11-17; ratio=GREEN_body_sum/RED_body_sum=1.324 (G=0.4900 R=0.3700); 2026-11-16:RED:O=64.5200,C=64.1500,body=-0.3700,vol=1265500.0; 2026-11-17:GREEN:O=63.9500,C=64.4400,body=+0.4900,vol=2171600.0 | **GOOD** |
-| `A06_volume_red_green_2day` | STRICT 2-day pair only: 2026-11-16 + 2026-11-17; ratio=GREEN_vol/RED_vol=1.716 (Gvol=2171600 Rvol=1265500); 2026-11-16:RED:O=64.5200,C=64.1500,body=-0.3700,vol=1265500.0; 2026-11-17:GREEN:O=63.9500,C=64.4400,body=+0.4900,vol=2171600.0 | **GOOD** |
-| `A07_rvol` | RVOL=1.085 on 2026-11-17: today_vol=2171600 / avg20=2000616 (avg window 2026-10-20→2026-11-16, excludes asof) | **NEUTRAL** |
-| `A08_bollinger_position` | pos=0.587 on 2026-11-17 (price=64.4400, mid=63.3325, upper=65.2196, lower=61.4454; 20d BB) | **NEUTRAL** |
-| `A09_above_sma50` | above=True on 2026-11-17: price=64.4400 vs SMA50=61.5334 dist=+4.72% | **GOOD** |
-| `A10_sma20_50_80_stack` | mixed_20=63.33_50=61.53_80=62.38 on 2026-11-17: SMA20=63.3325 SMA50=61.5334 SMA80=62.3816 | **NEUTRAL** |
-| `A11_three_section_lows` | window=2026-08-20→2026-11-17 (63 bars); S1[2026-08-20→2026-09-18] low=2026-09-11@60.3700; S2[2026-09-21→2026-10-19] low=2026-09-29@57.2700; S3[2026-10-20→2026-11-17] low=2026-11-06@60.7800 | lows=[60.369998931884766, 57.27000045776367, 60.779998779296875] span=6.13% rising_lows=False flatish(≤12%)=True | **GOOD** |
-| `A12_green_body_vs_wick_2day` | pair 2026-11-16+2026-11-17: GREEN body_frac=0.521277027465749 wick_frac=0.478722972534251 | **GOOD** |
-| `A13_red_body_vs_wick_2day` | pair 2026-11-16+2026-11-17: RED body_frac=0.4683477068384405 wick_frac=0.5316522931615595 | **GOOD** |
-| `A15_tape_recovery_setup` | body_rg_2d=1.3243463378422962 need>1.4; red_wick_gt_green=False 5d trail=2026-11-11:GREEN:body=+0.8000:wick=0.2600; 2026-11-12:DOJI:body=+0.0000:wick=0.6700; 2026-11-13:RED:body=-0.2200:wick=0.2600; 2026-11-16:RED:body=-0.3700:wick=0.4200; 2026-11-17:GREEN:body=+0.4900:wick=0.4500 | **NEUTRAL** |
-| `B01_eps_surprise` | EPS surprise=8.03 (current export asof; earnings_date=11/5/2026 8:30:00 AM) | **GOOD** |
-| `B02_revenue_surprise` | Revenue surprise=0.06 (current export; earnings_date=11/5/2026 8:30:00 AM) | **GOOD** |
-| `B03_sales` | 11717.85 | **NEUTRAL** |
-| `B04_income` | 2804.06 | **GOOD** |
-| `B05_profit_margin` | 23.93 | **GOOD** |
+| `A01_rsi_value` | RSI=52.90 on 2026-11-30; prev RSI=48.93 on 2026-11-27 | **NEUTRAL** |
+| `A02_rsi_cross_30` | above | RSI 48.93@2026-11-27 → 52.90@2026-11-30 vs 30 | rule: cross_up=GOOD | **NEUTRAL** |
+| `A03_rsi_cross_50` | cross_up | RSI 48.93@2026-11-27 → 52.90@2026-11-30 vs 50 | rule: cross_up=GOOD cross_down=BAD | **GOOD** |
+| `A04_rsi_cross_70` | below | RSI 48.93@2026-11-27 → 52.90@2026-11-30 vs 70 | rule: cross_down=BAD | **NEUTRAL** |
+| `A05_body_red_green_2day` | STRICT 2-day pair only: 2026-11-27 + 2026-11-30; ratio=GREEN_body_sum/RED_body_sum=99.000 (G=0.1700 R=0.0000); 2026-11-27:GREEN:O=2.6000,C=2.6600,body=+0.0600,vol=223600.0; 2026-11-30:GREEN:O=2.6600,C=2.7700,body=+0.1100,vol=683000.0 | **GOOD** |
+| `A06_volume_red_green_2day` | STRICT 2-day pair only: 2026-11-27 + 2026-11-30; ratio=GREEN_vol/RED_vol=99.000 (Gvol=906600 Rvol=0); 2026-11-27:GREEN:O=2.6000,C=2.6600,body=+0.0600,vol=223600.0; 2026-11-30:GREEN:O=2.6600,C=2.7700,body=+0.1100,vol=683000.0 | **GOOD** |
+| `A07_rvol` | RVOL=0.715 on 2026-11-30: today_vol=683000 / avg20=954956 (avg window 2026-10-30→2026-11-27, excludes asof) | **NEUTRAL** |
+| `A08_bollinger_position` | pos=0.234 on 2026-11-30 (price=2.7700, mid=2.6617, upper=3.1236, lower=2.1999; 20d BB) | **NEUTRAL** |
+| `A09_above_sma50` | above=True on 2026-11-30: price=2.7700 vs SMA50=2.7599 dist=+0.37% | **GOOD** |
+| `A10_sma20_50_80_stack` | bear_aligned_20<50<80 on 2026-11-30: SMA20=2.6617 SMA50=2.7599 SMA80=2.7894 | **BAD** |
+| `A11_three_section_lows` | window=2026-09-01→2026-11-30 (63 bars); S1[2026-09-01→2026-09-30] low=2026-09-09@2.5900; S2[2026-10-01→2026-10-29] low=2026-10-29@2.5200; S3[2026-10-30→2026-11-30] low=2026-11-11@2.3250 | lows=[2.5899999141693115, 2.5199999809265137, 2.325000047683716] span=11.40% rising_lows=False flatish(≤12%)=True | **GOOD** |
+| `A12_green_body_vs_wick_2day` | pair 2026-11-27+2026-11-30: GREEN body_frac=0.6275662021007333 wick_frac=0.37243379789926667 | **GOOD** |
+| `A13_red_body_vs_wick_2day` | pair 2026-11-27+2026-11-30: RED body_frac=nan wick_frac=nan | **NEUTRAL** |
+| `A15_tape_recovery_setup` | body_rg_2d=99.0 need>1.4; red_wick_gt_green=False 5d trail=2026-11-23:RED:body=-0.1150:wick=0.0700; 2026-11-24:GREEN:body=+0.0600:wick=0.0810; 2026-11-25:GREEN:body=+0.0500:wick=0.1000; 2026-11-27:GREEN:body=+0.0600:wick=0.0500; 2026-11-30:GREEN:body=+0.1100:wick=0.0450 | **NEUTRAL** |
+| `B01_eps_surprise` | EPS surprise=166.67 (current export asof; earnings_date=11/11/2026 4:30:00 PM) | **GOOD** |
+| `B02_revenue_surprise` | Revenue surprise=3.74 (current export; earnings_date=11/11/2026 4:30:00 PM) | **GOOD** |
+| `B03_sales` | 78.33 | **NEUTRAL** |
+| `B04_income` | 8.61 | **GOOD** |
+| `B05_profit_margin` | 10.99 | **GOOD** |
 | `B06_profitable` | True | **GOOD** |
-| `B07_target_price` | 65.75 | **NEUTRAL** |
-| `B08_target_price_delta` | delta=0.0 (now=65.75 vs prior_export=65.75 on finviz_2026-11-27) | **NEUTRAL** |
-| `B09_analyst_recom` | 3.33 | **NEUTRAL** |
-| `B10_insider_transactions` | 0.0 | **NEUTRAL** |
-| `B11_insider_tx_delta` | delta=0.0 (now=0.0 vs prior=0.0 on finviz_2026-11-27) | **NEUTRAL** |
-| `B12_institutional_transactions` | 1.5 | **GOOD** |
-| `B13_short_float` | 0.91 | **NEUTRAL** |
-| `B14_earnings_date` | 11/5/2026 8:30:00 AM | **NEUTRAL** |
-| `B17_eps_surprise_pair` | last2 EPS surprises: current=8.03 (this export) | prior_export=8.03 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
+| `B07_target_price` | 4.5 | **NEUTRAL** |
+| `B08_target_price_delta` | delta=0.0 (now=4.5 vs prior_export=4.5 on finviz_2026-11-27) | **NEUTRAL** |
+| `B09_analyst_recom` | 1.0 | **GOOD** |
+| `B10_insider_transactions` | 0.73 | **GOOD** |
+| `B11_insider_tx_delta` | delta=0.0 (now=0.73 vs prior=0.73 on finviz_2026-11-27) | **NEUTRAL** |
+| `B12_institutional_transactions` | 0.33 | **GOOD** |
+| `B13_short_float` | 5.25 | **NEUTRAL** |
+| `B14_earnings_date` | 11/11/2026 4:30:00 PM | **NEUTRAL** |
+| `B17_eps_surprise_pair` | last2 EPS surprises: current=166.67 (this export) | prior_export=166.67 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
+| `B18_rev_surprise_pair` | last2 Revenue surprises: current=3.74 (this export) | prior_export=3.74 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
+
+### HONA  ·  score **+15**  ·  Aerospace & Defense
+price=164.74000549316406  pair=`2026-11-27→2026-11-30`
+
+| Feature | Value (with dates) | Status |
+|---------|--------------------|:------:|
+| `A01_rsi_value` | RSI=54.55 on 2026-11-30; prev RSI=57.64 on 2026-11-27 | **NEUTRAL** |
+| `A02_rsi_cross_30` | above | RSI 57.64@2026-11-27 → 54.55@2026-11-30 vs 30 | rule: cross_up=GOOD | **NEUTRAL** |
+| `A03_rsi_cross_50` | above | RSI 57.64@2026-11-27 → 54.55@2026-11-30 vs 50 | rule: cross_up=GOOD cross_down=BAD | **NEUTRAL** |
+| `A04_rsi_cross_70` | below | RSI 57.64@2026-11-27 → 54.55@2026-11-30 vs 70 | rule: cross_down=BAD | **NEUTRAL** |
+| `A05_body_red_green_2day` | STRICT 2-day pair only: 2026-11-27 + 2026-11-30; ratio=GREEN_body_sum/RED_body_sum=2.592 (G=7.3600 R=2.8400); 2026-11-27:GREEN:O=160.2400,C=167.6000,body=+7.3600,vol=1906300.0; 2026-11-30:RED:O=167.5800,C=164.7400,body=-2.8400,vol=5059800.0 | **GOOD** |
+| `A06_volume_red_green_2day` | STRICT 2-day pair only: 2026-11-27 + 2026-11-30; ratio=GREEN_vol/RED_vol=0.377 (Gvol=1906300 Rvol=5059800); 2026-11-27:GREEN:O=160.2400,C=167.6000,body=+7.3600,vol=1906300.0; 2026-11-30:RED:O=167.5800,C=164.7400,body=-2.8400,vol=5059800.0 | **BAD** |
+| `A07_rvol` | RVOL=1.624 on 2026-11-30: today_vol=5059800 / avg20=3115817 (avg window 2026-10-30→2026-11-27, excludes asof) | **GOOD** |
+| `A08_bollinger_position` | pos=0.426 on 2026-11-30 (price=164.7400, mid=159.7165, upper=171.5116, lower=147.9214; 20d BB) | **NEUTRAL** |
+| `A09_above_sma50` | above=True on 2026-11-30: price=164.7400 vs SMA50=160.0630 dist=+2.92% | **GOOD** |
+| `A10_sma20_50_80_stack` | bear_aligned_20<50<80 on 2026-11-30: SMA20=159.7165 SMA50=160.0630 SMA80=160.6752 | **BAD** |
+| `A11_three_section_lows` | window=2026-09-01→2026-11-30 (63 bars); S1[2026-09-01→2026-09-30] low=2026-09-10@149.1900; S2[2026-10-01→2026-10-29] low=2026-10-08@149.8800; S3[2026-10-30→2026-11-30] low=2026-11-06@147.4000 | lows=[149.19000244140625, 149.8800048828125, 147.39999389648438] span=1.68% rising_lows=False flatish(≤12%)=True | **GOOD** |
+| `A12_green_body_vs_wick_2day` | pair 2026-11-27+2026-11-30: GREEN body_frac=0.9351976082269547 wick_frac=0.06480239177304524 | **GOOD** |
+| `A13_red_body_vs_wick_2day` | pair 2026-11-27+2026-11-30: RED body_frac=0.46103809245433514 wick_frac=0.5389619075456649 | **GOOD** |
+| `A15_tape_recovery_setup` | body_rg_2d=2.5915528524301266 need>1.4; red_wick_gt_green=True 5d trail=2026-11-23:RED:body=-2.4500:wick=2.1000; 2026-11-24:GREEN:body=+1.2100:wick=3.2200; 2026-11-25:GREEN:body=+5.8400:wick=2.4400; 2026-11-27:GREEN:body=+7.3600:wick=0.5100; 2026-11-30:RED:body=-2.8400:wick=3.3200 | **GOOD** |
+| `B01_eps_surprise` | EPS surprise=18.34 (current export asof; earnings_date=10/28/2026 4:30:00 PM) | **GOOD** |
+| `B02_revenue_surprise` | Revenue surprise=1.7 (current export; earnings_date=10/28/2026 4:30:00 PM) | **GOOD** |
+| `B03_sales` | 18338.0 | **NEUTRAL** |
+| `B04_income` | 1898.0 | **GOOD** |
+| `B05_profit_margin` | 10.35 | **GOOD** |
+| `B06_profitable` | True | **GOOD** |
+| `B07_target_price` | 187.2 | **NEUTRAL** |
+| `B08_target_price_delta` | delta=0.0 (now=187.2 vs prior_export=187.2 on finviz_2026-11-27) | **NEUTRAL** |
+| `B09_analyst_recom` | 2.42 | **GOOD** |
+| `B10_insider_transactions` | 7.21 | **GOOD** |
+| `B11_insider_tx_delta` | delta=0.0 (now=7.21 vs prior=7.21 on finviz_2026-11-27) | **NEUTRAL** |
+| `B12_institutional_transactions` | 4.38 | **GOOD** |
+| `B13_short_float` | 2.86 | **NEUTRAL** |
+| `B14_earnings_date` | 10/28/2026 4:30:00 PM | **NEUTRAL** |
+| `B17_eps_surprise_pair` | last2 EPS surprises: current=18.34 (this export) | prior_export=18.34 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
+| `B18_rev_surprise_pair` | last2 Revenue surprises: current=1.7 (this export) | prior_export=1.7 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
+
+### CBRL  ·  score **+15**  ·  Restaurants
+price=75.7300033569336  pair=`2026-11-27→2026-11-30`
+
+| Feature | Value (with dates) | Status |
+|---------|--------------------|:------:|
+| `A01_rsi_value` | RSI=64.37 on 2026-11-30; prev RSI=66.86 on 2026-11-27 | **NEUTRAL** |
+| `A02_rsi_cross_30` | above | RSI 66.86@2026-11-27 → 64.37@2026-11-30 vs 30 | rule: cross_up=GOOD | **NEUTRAL** |
+| `A03_rsi_cross_50` | above | RSI 66.86@2026-11-27 → 64.37@2026-11-30 vs 50 | rule: cross_up=GOOD cross_down=BAD | **NEUTRAL** |
+| `A04_rsi_cross_70` | below | RSI 66.86@2026-11-27 → 64.37@2026-11-30 vs 70 | rule: cross_down=BAD | **NEUTRAL** |
+| `A05_body_red_green_2day` | STRICT 2-day pair only: 2026-11-27 + 2026-11-30; ratio=GREEN_body_sum/RED_body_sum=5.600 (G=1.4000 R=0.2500); 2026-11-27:GREEN:O=75.1900,C=76.5900,body=+1.4000,vol=370500.0; 2026-11-30:RED:O=75.9800,C=75.7300,body=-0.2500,vol=1051300.0 | **GOOD** |
+| `A06_volume_red_green_2day` | STRICT 2-day pair only: 2026-11-27 + 2026-11-30; ratio=GREEN_vol/RED_vol=0.352 (Gvol=370500 Rvol=1051300); 2026-11-27:GREEN:O=75.1900,C=76.5900,body=+1.4000,vol=370500.0; 2026-11-30:RED:O=75.9800,C=75.7300,body=-0.2500,vol=1051300.0 | **BAD** |
+| `A07_rvol` | RVOL=1.548 on 2026-11-30: today_vol=1051300 / avg20=679104 (avg window 2026-10-30→2026-11-27, excludes asof) | **GOOD** |
+| `A08_bollinger_position` | pos=0.703 on 2026-11-30 (price=75.7300, mid=70.1535, upper=78.0892, lower=62.2178; 20d BB) | **NEUTRAL** |
+| `A09_above_sma50` | above=True on 2026-11-30: price=75.7300 vs SMA50=63.9732 dist=+18.38% | **GOOD** |
+| `A10_sma20_50_80_stack` | bull_aligned_20>50>80 on 2026-11-30: SMA20=70.1535 SMA50=63.9732 SMA80=60.2354 | **GOOD** |
+| `A11_three_section_lows` | window=2026-09-01→2026-11-30 (63 bars); S1[2026-09-01→2026-09-30] low=2026-09-17@42.8700; S2[2026-10-01→2026-10-29] low=2026-10-01@51.6500; S3[2026-10-30→2026-11-30] low=2026-11-11@63.4800 | lows=[42.869998931884766, 51.650001525878906, 63.47999954223633] span=48.08% rising_lows=True flatish(≤12%)=False | **GOOD** |
+| `A12_green_body_vs_wick_2day` | pair 2026-11-27+2026-11-30: GREEN body_frac=0.6451590220303348 wick_frac=0.35484097796966524 | **GOOD** |
+| `A13_red_body_vs_wick_2day` | pair 2026-11-27+2026-11-30: RED body_frac=0.0825082840653862 wick_frac=0.9174917159346138 | **GOOD** |
+| `A15_tape_recovery_setup` | body_rg_2d=5.5999755859375 need>1.4; red_wick_gt_green=True 5d trail=2026-11-23:GREEN:body=+2.2200:wick=1.8000; 2026-11-24:GREEN:body=+0.1900:wick=1.9300; 2026-11-25:GREEN:body=+0.8300:wick=1.5200; 2026-11-27:GREEN:body=+1.4000:wick=0.7700; 2026-11-30:RED:body=-0.2500:wick=2.7800 | **GOOD** |
+| `B01_eps_surprise` | EPS surprise=469.95 (current export asof; earnings_date=12/2/2026 8:30:00 AM) | **GOOD** |
+| `B02_revenue_surprise` | Revenue surprise=1.77 (current export; earnings_date=12/2/2026 8:30:00 AM) | **GOOD** |
+| `B03_sales` | 3318.71 | **NEUTRAL** |
+| `B04_income` | 31.68 | **GOOD** |
+| `B05_profit_margin` | 0.95 | **GOOD** |
+| `B06_profitable` | True | **GOOD** |
+| `B07_target_price` | 54.14 | **NEUTRAL** |
+| `B08_target_price_delta` | delta=0.0 (now=54.14 vs prior_export=54.14 on finviz_2026-11-27) | **NEUTRAL** |
+| `B09_analyst_recom` | 3.2 | **NEUTRAL** |
+| `B10_insider_transactions` | -0.71 | **BAD** |
+| `B11_insider_tx_delta` | delta=0.0 (now=-0.71 vs prior=-0.71 on finviz_2026-11-27) | **NEUTRAL** |
+| `B12_institutional_transactions` | 3.84 | **GOOD** |
+| `B13_short_float` | 24.79 | **GOOD** |
+| `B14_earnings_date` | 12/2/2026 8:30:00 AM | **NEUTRAL** |
+| `B17_eps_surprise_pair` | last2 EPS surprises: current=469.95 (this export) | prior_export=469.95 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
+| `B18_rev_surprise_pair` | last2 Revenue surprises: current=1.77 (this export) | prior_export=1.77 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
+
+### MAX  ·  score **+15**  ·  Internet Content & Information
+price=13.59000015258789  pair=`2026-11-27→2026-11-30`
+
+| Feature | Value (with dates) | Status |
+|---------|--------------------|:------:|
+| `A01_rsi_value` | RSI=52.25 on 2026-11-30; prev RSI=45.86 on 2026-11-27 | **NEUTRAL** |
+| `A02_rsi_cross_30` | above | RSI 45.86@2026-11-27 → 52.25@2026-11-30 vs 30 | rule: cross_up=GOOD | **NEUTRAL** |
+| `A03_rsi_cross_50` | cross_up | RSI 45.86@2026-11-27 → 52.25@2026-11-30 vs 50 | rule: cross_up=GOOD cross_down=BAD | **GOOD** |
+| `A04_rsi_cross_70` | below | RSI 45.86@2026-11-27 → 52.25@2026-11-30 vs 70 | rule: cross_down=BAD | **NEUTRAL** |
+| `A05_body_red_green_2day` | STRICT 2-day pair only: 2026-11-27 + 2026-11-30; ratio=GREEN_body_sum/RED_body_sum=99.000 (G=0.9900 R=0.0000); 2026-11-27:GREEN:O=12.6400,C=13.0300,body=+0.3900,vol=435400.0; 2026-11-30:GREEN:O=12.9900,C=13.5900,body=+0.6000,vol=1231800.0 | **GOOD** |
+| `A06_volume_red_green_2day` | STRICT 2-day pair only: 2026-11-27 + 2026-11-30; ratio=GREEN_vol/RED_vol=99.000 (Gvol=1667200 Rvol=0); 2026-11-27:GREEN:O=12.6400,C=13.0300,body=+0.3900,vol=435400.0; 2026-11-30:GREEN:O=12.9900,C=13.5900,body=+0.6000,vol=1231800.0 | **GOOD** |
+| `A07_rvol` | RVOL=1.062 on 2026-11-30: today_vol=1231800 / avg20=1159510 (avg window 2026-10-30→2026-11-27, excludes asof) | **NEUTRAL** |
+| `A08_bollinger_position` | pos=-0.394 on 2026-11-30 (price=13.5900, mid=14.1685, upper=15.6372, lower=12.6998; 20d BB) | **NEUTRAL** |
+| `A09_above_sma50` | above=True on 2026-11-30: price=13.5900 vs SMA50=12.1396 dist=+11.95% | **GOOD** |
+| `A10_sma20_50_80_stack` | mixed_20=14.17_50=12.14_80=12.24 on 2026-11-30: SMA20=14.1685 SMA50=12.1396 SMA80=12.2393 | **NEUTRAL** |
+| `A11_three_section_lows` | window=2026-09-01→2026-11-30 (63 bars); S1[2026-09-01→2026-09-30] low=2026-09-29@9.0500; S2[2026-10-01→2026-10-29] low=2026-10-01@9.4400; S3[2026-10-30→2026-11-30] low=2026-11-27@12.5100 | lows=[9.050000190734863, 9.4399995803833, 12.510000228881836] span=38.23% rising_lows=True flatish(≤12%)=False | **GOOD** |
+| `A12_green_body_vs_wick_2day` | pair 2026-11-27+2026-11-30: GREEN body_frac=0.5760868311354733 wick_frac=0.4239131688645267 | **GOOD** |
+| `A13_red_body_vs_wick_2day` | pair 2026-11-27+2026-11-30: RED body_frac=nan wick_frac=nan | **NEUTRAL** |
+| `A15_tape_recovery_setup` | body_rg_2d=99.0 need>1.4; red_wick_gt_green=True 5d trail=2026-11-23:RED:body=-0.0400:wick=0.3500; 2026-11-24:RED:body=-0.3200:wick=0.5600; 2026-11-25:RED:body=-0.5200:wick=0.4250; 2026-11-27:GREEN:body=+0.3900:wick=0.3900; 2026-11-30:GREEN:body=+0.6000:wick=0.3200 | **GOOD** |
+| `B01_eps_surprise` | EPS surprise=63.18 (current export asof; earnings_date=10/28/2026 4:30:00 PM) | **GOOD** |
+| `B02_revenue_surprise` | Revenue surprise=8.05 (current export; earnings_date=10/28/2026 4:30:00 PM) | **GOOD** |
+| `B03_sales` | 1293.98 | **NEUTRAL** |
+| `B04_income` | 108.06 | **GOOD** |
+| `B05_profit_margin` | 8.35 | **GOOD** |
+| `B06_profitable` | True | **GOOD** |
+| `B07_target_price` | 16.0 | **NEUTRAL** |
+| `B08_target_price_delta` | delta=0.0 (now=16.0 vs prior_export=16.0 on finviz_2026-11-27) | **NEUTRAL** |
+| `B09_analyst_recom` | 1.67 | **GOOD** |
+| `B10_insider_transactions` | -24.4 | **BAD** |
+| `B11_insider_tx_delta` | delta=0.0 (now=-24.4 vs prior=-24.4 on finviz_2026-11-27) | **NEUTRAL** |
+| `B12_institutional_transactions` | 1.16 | **GOOD** |
+| `B13_short_float` | 12.58 | **NEUTRAL** |
+| `B14_earnings_date` | 10/28/2026 4:30:00 PM | **NEUTRAL** |
+| `B17_eps_surprise_pair` | last2 EPS surprises: current=63.18 (this export) | prior_export=63.18 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
+| `B18_rev_surprise_pair` | last2 Revenue surprises: current=8.05 (this export) | prior_export=8.05 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
+
+### GLOB  ·  score **+15**  ·  Information Technology Services
+price=50.810001373291016  pair=`2026-11-27→2026-11-30`
+
+| Feature | Value (with dates) | Status |
+|---------|--------------------|:------:|
+| `A01_rsi_value` | RSI=64.16 on 2026-11-30; prev RSI=66.05 on 2026-11-27 | **NEUTRAL** |
+| `A02_rsi_cross_30` | above | RSI 66.05@2026-11-27 → 64.16@2026-11-30 vs 30 | rule: cross_up=GOOD | **NEUTRAL** |
+| `A03_rsi_cross_50` | above | RSI 66.05@2026-11-27 → 64.16@2026-11-30 vs 50 | rule: cross_up=GOOD cross_down=BAD | **NEUTRAL** |
+| `A04_rsi_cross_70` | below | RSI 66.05@2026-11-27 → 64.16@2026-11-30 vs 70 | rule: cross_down=BAD | **NEUTRAL** |
+| `A05_body_red_green_2day` | STRICT 2-day pair only: 2026-11-27 + 2026-11-30; ratio=GREEN_body_sum/RED_body_sum=6.049 (G=1.2400 R=0.2050); 2026-11-27:GREEN:O=50.1600,C=51.4000,body=+1.2400,vol=649700.0; 2026-11-30:RED:O=51.0150,C=50.8100,body=-0.2050,vol=1356700.0 | **GOOD** |
+| `A06_volume_red_green_2day` | STRICT 2-day pair only: 2026-11-27 + 2026-11-30; ratio=GREEN_vol/RED_vol=0.479 (Gvol=649700 Rvol=1356700); 2026-11-27:GREEN:O=50.1600,C=51.4000,body=+1.2400,vol=649700.0; 2026-11-30:RED:O=51.0150,C=50.8100,body=-0.2050,vol=1356700.0 | **BAD** |
+| `A07_rvol` | RVOL=0.975 on 2026-11-30: today_vol=1356700 / avg20=1391980 (avg window 2026-10-30→2026-11-27, excludes asof) | **NEUTRAL** |
+| `A08_bollinger_position` | pos=0.670 on 2026-11-30 (price=50.8100, mid=46.5825, upper=52.8962, lower=40.2688; 20d BB) | **NEUTRAL** |
+| `A09_above_sma50` | above=True on 2026-11-30: price=50.8100 vs SMA50=41.7534 dist=+21.69% | **GOOD** |
+| `A10_sma20_50_80_stack` | bull_aligned_20>50>80 on 2026-11-30: SMA20=46.5825 SMA50=41.7534 SMA80=40.6241 | **GOOD** |
+| `A11_three_section_lows` | window=2026-09-01→2026-11-30 (63 bars); S1[2026-09-01→2026-09-30] low=2026-09-29@33.0000; S2[2026-10-01→2026-10-29] low=2026-10-08@34.6000; S3[2026-10-30→2026-11-30] low=2026-11-20@39.1200 | lows=[33.0, 34.599998474121094, 39.119998931884766] span=18.55% rising_lows=True flatish(≤12%)=False | **GOOD** |
+| `A12_green_body_vs_wick_2day` | pair 2026-11-27+2026-11-30: GREEN body_frac=0.6108386325711451 wick_frac=0.38916136742885493 | **GOOD** |
+| `A13_red_body_vs_wick_2day` | pair 2026-11-27+2026-11-30: RED body_frac=0.1459057920844499 wick_frac=0.8540942079155501 | **GOOD** |
+| `A15_tape_recovery_setup` | body_rg_2d=6.04884720593982 need>1.4; red_wick_gt_green=True 5d trail=2026-11-23:GREEN:body=+3.8500:wick=0.3800; 2026-11-24:GREEN:body=+3.8400:wick=1.7600; 2026-11-25:RED:body=-0.0400:wick=1.7400; 2026-11-27:GREEN:body=+1.2400:wick=0.7900; 2026-11-30:RED:body=-0.2050:wick=1.2000 | **GOOD** |
+| `B01_eps_surprise` | EPS surprise=0.07 (current export asof; earnings_date=11/19/2026 4:30:00 PM) | **GOOD** |
+| `B02_revenue_surprise` | Revenue surprise=0.06 (current export; earnings_date=11/19/2026 4:30:00 PM) | **GOOD** |
+| `B03_sales` | 2445.11 | **NEUTRAL** |
+| `B04_income` | 94.23 | **GOOD** |
+| `B05_profit_margin` | 3.85 | **GOOD** |
+| `B06_profitable` | True | **GOOD** |
+| `B07_target_price` | 53.0 | **NEUTRAL** |
+| `B08_target_price_delta` | delta=0.0 (now=53.0 vs prior_export=53.0 on finviz_2026-11-27) | **NEUTRAL** |
+| `B09_analyst_recom` | 2.2 | **GOOD** |
+| `B10_insider_transactions` | 0.94 | **GOOD** |
+| `B11_insider_tx_delta` | delta=0.0 (now=0.94 vs prior=0.94 on finviz_2026-11-27) | **NEUTRAL** |
+| `B12_institutional_transactions` | -11.67 | **BAD** |
+| `B13_short_float` | 23.0 | **GOOD** |
+| `B14_earnings_date` | 11/19/2026 4:30:00 PM | **NEUTRAL** |
+| `B17_eps_surprise_pair` | last2 EPS surprises: current=0.07 (this export) | prior_export=0.07 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
 | `B18_rev_surprise_pair` | last2 Revenue surprises: current=0.06 (this export) | prior_export=0.06 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
 
-### SKT  ·  score **+13**  ·  REIT - Retail
-price=39.470001220703125  pair=`2026-11-16→2026-11-17`
+### WTRG  ·  score **+14**  ·  Utilities - Regulated Water
+price=46.040000915527344  pair=`2026-11-27→2026-11-30`
 
 | Feature | Value (with dates) | Status |
 |---------|--------------------|:------:|
-| `A01_rsi_value` | RSI=70.72 on 2026-11-17; prev RSI=71.22 on 2026-11-16 | **BAD** |
-| `A02_rsi_cross_30` | above | RSI 71.22@2026-11-16 → 70.72@2026-11-17 vs 30 | rule: cross_up=GOOD | **NEUTRAL** |
-| `A03_rsi_cross_50` | above | RSI 71.22@2026-11-16 → 70.72@2026-11-17 vs 50 | rule: cross_up=GOOD cross_down=BAD | **NEUTRAL** |
-| `A04_rsi_cross_70` | above | RSI 71.22@2026-11-16 → 70.72@2026-11-17 vs 70 | rule: cross_down=BAD | **NEUTRAL** |
-| `A05_body_red_green_2day` | STRICT 2-day pair only: 2026-11-16 + 2026-11-17; ratio=GREEN_body_sum/RED_body_sum=1.214 (G=0.3400 R=0.2800); 2026-11-16:RED:O=39.7800,C=39.5000,body=-0.2800,vol=675000.0; 2026-11-17:GREEN:O=39.1300,C=39.4700,body=+0.3400,vol=1050600.0 | **GOOD** |
-| `A06_volume_red_green_2day` | STRICT 2-day pair only: 2026-11-16 + 2026-11-17; ratio=GREEN_vol/RED_vol=1.556 (Gvol=1050600 Rvol=675000); 2026-11-16:RED:O=39.7800,C=39.5000,body=-0.2800,vol=675000.0; 2026-11-17:GREEN:O=39.1300,C=39.4700,body=+0.3400,vol=1050600.0 | **GOOD** |
-| `A07_rvol` | RVOL=1.186 on 2026-11-17: today_vol=1050600 / avg20=885722 (avg window 2026-10-20→2026-11-16, excludes asof) | **NEUTRAL** |
-| `A08_bollinger_position` | pos=0.512 on 2026-11-17 (price=39.4700, mid=37.9525, upper=40.9177, lower=34.9873; 20d BB) | **NEUTRAL** |
-| `A09_above_sma50` | above=True on 2026-11-17: price=39.4700 vs SMA50=36.4988 dist=+8.14% | **GOOD** |
-| `A10_sma20_50_80_stack` | mixed_20=37.95_50=36.50_80=37.54 on 2026-11-17: SMA20=37.9525 SMA50=36.4988 SMA80=37.5402 | **NEUTRAL** |
-| `A11_three_section_lows` | window=2026-08-17→2026-11-17 (63 bars); S1[2026-08-17→2026-09-15] low=2026-09-15@35.9200; S2[2026-09-16→2026-10-19] low=2026-10-01@34.0100; S3[2026-10-20→2026-11-17] low=2026-10-20@35.1500 | lows=[35.91999816894531, 34.0099983215332, 35.150001525878906] span=5.62% rising_lows=False flatish(≤12%)=True | **GOOD** |
-| `A12_green_body_vs_wick_2day` | pair 2026-11-16+2026-11-17: GREEN body_frac=0.5312507450587702 wick_frac=0.46874925494122976 | **GOOD** |
-| `A13_red_body_vs_wick_2day` | pair 2026-11-16+2026-11-17: RED body_frac=0.47457407946206315 wick_frac=0.5254259205379368 | **GOOD** |
-| `A15_tape_recovery_setup` | body_rg_2d=1.214291553133515 need>1.4; red_wick_gt_green=False 5d trail=2026-11-11:GREEN:body=+0.3200:wick=0.2700; 2026-11-12:GREEN:body=+0.0100:wick=0.4300; 2026-11-13:RED:body=-0.3700:wick=0.2200; 2026-11-16:RED:body=-0.2800:wick=0.3100; 2026-11-17:GREEN:body=+0.3400:wick=0.3000 | **NEUTRAL** |
-| `B01_eps_surprise` | EPS surprise=9.27 (current export asof; earnings_date=11/4/2026 4:30:00 PM) | **GOOD** |
-| `B02_revenue_surprise` | Revenue surprise=0.13 (current export; earnings_date=11/4/2026 4:30:00 PM) | **GOOD** |
-| `B03_sales` | 624.82 | **NEUTRAL** |
-| `B04_income` | 127.67 | **GOOD** |
-| `B05_profit_margin` | 20.43 | **GOOD** |
+| `A01_rsi_value` | RSI=60.94 on 2026-11-30; prev RSI=65.94 on 2026-11-27 | **NEUTRAL** |
+| `A02_rsi_cross_30` | above | RSI 65.94@2026-11-27 → 60.94@2026-11-30 vs 30 | rule: cross_up=GOOD | **NEUTRAL** |
+| `A03_rsi_cross_50` | above | RSI 65.94@2026-11-27 → 60.94@2026-11-30 vs 50 | rule: cross_up=GOOD cross_down=BAD | **NEUTRAL** |
+| `A04_rsi_cross_70` | below | RSI 65.94@2026-11-27 → 60.94@2026-11-30 vs 70 | rule: cross_down=BAD | **NEUTRAL** |
+| `A05_body_red_green_2day` | STRICT 2-day pair only: 2026-11-27 + 2026-11-30; ratio=GREEN_body_sum/RED_body_sum=2.250 (G=0.8100 R=0.3600); 2026-11-27:GREEN:O=45.8300,C=46.6400,body=+0.8100,vol=2812000.0; 2026-11-30:RED:O=46.4000,C=46.0400,body=-0.3600,vol=3891500.0 | **GOOD** |
+| `A06_volume_red_green_2day` | STRICT 2-day pair only: 2026-11-27 + 2026-11-30; ratio=GREEN_vol/RED_vol=0.723 (Gvol=2812000 Rvol=3891500); 2026-11-27:GREEN:O=45.8300,C=46.6400,body=+0.8100,vol=2812000.0; 2026-11-30:RED:O=46.4000,C=46.0400,body=-0.3600,vol=3891500.0 | **BAD** |
+| `A07_rvol` | RVOL=1.673 on 2026-11-30: today_vol=3891500 / avg20=2326485 (avg window 2026-10-30→2026-11-27, excludes asof) | **GOOD** |
+| `A08_bollinger_position` | pos=0.608 on 2026-11-30 (price=46.0400, mid=45.2540, upper=46.5466, lower=43.9614; 20d BB) | **NEUTRAL** |
+| `A09_above_sma50` | above=True on 2026-11-30: price=46.0400 vs SMA50=42.4204 dist=+8.53% | **GOOD** |
+| `A10_sma20_50_80_stack` | bull_aligned_20>50>80 on 2026-11-30: SMA20=45.2540 SMA50=42.4204 SMA80=41.7806 | **GOOD** |
+| `A11_three_section_lows` | window=2026-08-27→2026-11-30 (63 bars); S1[2026-08-27→2026-09-25] low=2026-09-25@39.2400; S2[2026-09-28→2026-10-29] low=2026-10-01@38.1900; S3[2026-10-30→2026-11-30] low=2026-10-30@42.5700 | lows=[39.2400016784668, 38.189998626708984, 42.56999969482422] span=11.47% rising_lows=False flatish(≤12%)=True | **GOOD** |
+| `A12_green_body_vs_wick_2day` | pair 2026-11-27+2026-11-30: GREEN body_frac=0.9204546439749269 wick_frac=0.07954535602507304 | **GOOD** |
+| `A13_red_body_vs_wick_2day` | pair 2026-11-27+2026-11-30: RED body_frac=0.44444653756310754 wick_frac=0.5555534624368925 | **GOOD** |
+| `A15_tape_recovery_setup` | body_rg_2d=2.249989403636672 need>1.4; red_wick_gt_green=True 5d trail=2026-11-23:GREEN:body=+0.0900:wick=0.7400; 2026-11-24:GREEN:body=+0.9400:wick=0.2400; 2026-11-25:GREEN:body=+0.2400:wick=0.3800; 2026-11-27:GREEN:body=+0.8100:wick=0.0700; 2026-11-30:RED:body=-0.3600:wick=0.4500 | **GOOD** |
+| `B01_eps_surprise` | EPS surprise=13.7 (current export asof; earnings_date=11/3/2026 4:30:00 PM) | **GOOD** |
+| `B02_revenue_surprise` | Revenue surprise=12.84 (current export; earnings_date=11/3/2026 4:30:00 PM) | **GOOD** |
+| `B03_sales` | 2599.98 | **NEUTRAL** |
+| `B04_income` | 566.63 | **GOOD** |
+| `B05_profit_margin` | 21.79 | **GOOD** |
 | `B06_profitable` | True | **GOOD** |
-| `B07_target_price` | 41.1 | **NEUTRAL** |
-| `B08_target_price_delta` | delta=0.0 (now=41.1 vs prior_export=41.1 on finviz_2026-11-27) | **NEUTRAL** |
-| `B09_analyst_recom` | 2.73 | **NEUTRAL** |
-| `B10_insider_transactions` | 0.0 | **NEUTRAL** |
-| `B11_insider_tx_delta` | delta=0.0 (now=0.0 vs prior=0.0 on finviz_2026-11-27) | **NEUTRAL** |
-| `B12_institutional_transactions` | 1.59 | **GOOD** |
-| `B13_short_float` | 6.19 | **NEUTRAL** |
-| `B14_earnings_date` | 11/4/2026 4:30:00 PM | **NEUTRAL** |
-| `B17_eps_surprise_pair` | last2 EPS surprises: current=9.27 (this export) | prior_export=9.27 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
-| `B18_rev_surprise_pair` | last2 Revenue surprises: current=0.13 (this export) | prior_export=0.13 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
-
-### REZI  ·  score **+13**  ·  Industrial Distribution
-price=21.43000030517578  pair=`2026-11-16→2026-11-17`
-
-| Feature | Value (with dates) | Status |
-|---------|--------------------|:------:|
-| `A01_rsi_value` | RSI=60.56 on 2026-11-17; prev RSI=63.16 on 2026-11-16 | **NEUTRAL** |
-| `A02_rsi_cross_30` | above | RSI 63.16@2026-11-16 → 60.56@2026-11-17 vs 30 | rule: cross_up=GOOD | **NEUTRAL** |
-| `A03_rsi_cross_50` | above | RSI 63.16@2026-11-16 → 60.56@2026-11-17 vs 50 | rule: cross_up=GOOD cross_down=BAD | **NEUTRAL** |
-| `A04_rsi_cross_70` | below | RSI 63.16@2026-11-16 → 60.56@2026-11-17 vs 70 | rule: cross_down=BAD | **NEUTRAL** |
-| `A05_body_red_green_2day` | STRICT 2-day pair only: 2026-11-16 + 2026-11-17; ratio=GREEN_body_sum/RED_body_sum=2.947 (G=0.5600 R=0.1900); 2026-11-16:GREEN:O=21.2300,C=21.7900,body=+0.5600,vol=1569900.0; 2026-11-17:RED:O=21.6200,C=21.4300,body=-0.1900,vol=1135600.0 | **GOOD** |
-| `A06_volume_red_green_2day` | STRICT 2-day pair only: 2026-11-16 + 2026-11-17; ratio=GREEN_vol/RED_vol=1.382 (Gvol=1569900 Rvol=1135600); 2026-11-16:GREEN:O=21.2300,C=21.7900,body=+0.5600,vol=1569900.0; 2026-11-17:RED:O=21.6200,C=21.4300,body=-0.1900,vol=1135600.0 | **GOOD** |
-| `A07_rvol` | RVOL=0.610 on 2026-11-17: today_vol=1135600 / avg20=1861725 (avg window 2026-10-20→2026-11-16, excludes asof) | **NEUTRAL** |
-| `A08_bollinger_position` | pos=0.594 on 2026-11-17 (price=21.4300, mid=19.5790, upper=22.6966, lower=16.4614; 20d BB) | **NEUTRAL** |
-| `A09_above_sma50` | above=True on 2026-11-17: price=21.4300 vs SMA50=18.8234 dist=+13.85% | **GOOD** |
-| `A10_sma20_50_80_stack` | mixed_20=19.58_50=18.82_80=20.21 on 2026-11-17: SMA20=19.5790 SMA50=18.8234 SMA80=20.2107 | **NEUTRAL** |
-| `A11_three_section_lows` | window=2026-08-17→2026-11-17 (63 bars); S1[2026-08-17→2026-09-15] low=2026-09-10@18.5000; S2[2026-09-16→2026-10-19] low=2026-10-16@16.3400; S3[2026-10-20→2026-11-17] low=2026-10-20@16.4800 | lows=[18.5, 16.34000015258789, 16.479999542236328] span=13.22% rising_lows=False flatish(≤12%)=False | **NEUTRAL** |
-| `A12_green_body_vs_wick_2day` | pair 2026-11-16+2026-11-17: GREEN body_frac=0.4827598680640738 wick_frac=0.5172401319359262 | **BAD** |
-| `A13_red_body_vs_wick_2day` | pair 2026-11-16+2026-11-17: RED body_frac=0.2567575578712952 wick_frac=0.7432424421287048 | **GOOD** |
-| `A15_tape_recovery_setup` | body_rg_2d=2.947367364352758 need>1.4; red_wick_gt_green=False 5d trail=2026-11-11:GREEN:body=+2.3400:wick=1.1500; 2026-11-12:RED:body=-1.9400:wick=0.4100; 2026-11-13:RED:body=-0.2000:wick=1.0600; 2026-11-16:GREEN:body=+0.5600:wick=0.6000; 2026-11-17:RED:body=-0.1900:wick=0.5500 | **NEUTRAL** |
-| `B01_eps_surprise` | EPS surprise=55.04 (current export asof; earnings_date=11/10/2026 4:30:00 PM) | **GOOD** |
-| `B02_revenue_surprise` | Revenue surprise=2.02 (current export; earnings_date=11/10/2026 4:30:00 PM) | **GOOD** |
-| `B03_sales` | 6515.0 | **NEUTRAL** |
-| `B04_income` | 240.0 | **GOOD** |
-| `B05_profit_margin` | 3.68 | **GOOD** |
-| `B06_profitable` | True | **GOOD** |
-| `B07_target_price` | 27.8 | **NEUTRAL** |
-| `B08_target_price_delta` | delta=0.0 (now=27.8 vs prior_export=27.8 on finviz_2026-11-27) | **NEUTRAL** |
-| `B09_analyst_recom` | 1.43 | **GOOD** |
-| `B10_insider_transactions` | 0.22 | **GOOD** |
-| `B11_insider_tx_delta` | delta=0.0 (now=0.22 vs prior=0.22 on finviz_2026-11-27) | **NEUTRAL** |
-| `B12_institutional_transactions` | 5.39 | **GOOD** |
-| `B13_short_float` | 5.22 | **NEUTRAL** |
-| `B14_earnings_date` | 11/10/2026 4:30:00 PM | **NEUTRAL** |
-| `B17_eps_surprise_pair` | last2 EPS surprises: current=55.04 (this export) | prior_export=55.04 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
-| `B18_rev_surprise_pair` | last2 Revenue surprises: current=2.02 (this export) | prior_export=2.02 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
+| `B07_target_price` | 40.33 | **NEUTRAL** |
+| `B08_target_price_delta` | delta=0.0 (now=40.33 vs prior_export=40.33 on finviz_2026-11-27) | **NEUTRAL** |
+| `B09_analyst_recom` | 3.14 | **NEUTRAL** |
+| `B10_insider_transactions` | -0.43 | **BAD** |
+| `B11_insider_tx_delta` | delta=0.0 (now=-0.43 vs prior=-0.43 on finviz_2026-11-27) | **NEUTRAL** |
+| `B12_institutional_transactions` | 0.84 | **GOOD** |
+| `B13_short_float` | 2.72 | **NEUTRAL** |
+| `B14_earnings_date` | 11/3/2026 4:30:00 PM | **NEUTRAL** |
+| `B17_eps_surprise_pair` | last2 EPS surprises: current=13.7 (this export) | prior_export=13.7 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
+| `B18_rev_surprise_pair` | last2 Revenue surprises: current=12.84 (this export) | prior_export=12.84 (finviz_2026-11-27) | GOOD if latest beat (and better if both beat) | **GOOD** |
 
 CSV: `data/ab_checklist/2026-11-30_ab_checklist.csv`
 Columns: `val_*`, `flag_*`, `status_*`, `pair_day_a`, `pair_day_b`.

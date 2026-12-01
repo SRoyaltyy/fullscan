@@ -2159,6 +2159,30 @@
       "workflow": "Stock Book ALL (one-shot)",
       "run_id": "46577812633",
       "manifest": "research/input_freeze/2026-11-30/manifest.json"
+    },
+    {
+      "path": "data/ab_checklist/2026-11-30_ab_checklist.csv",
+      "at": "2026-12-01T04:59:28-05:00",
+      "commit_msg": "chore: ab checklist 2026-12-01",
+      "workflow": "A+B1 Checklist (liquid universe)",
+      "run_id": "46618347330",
+      "manifest": "research/input_freeze/2026-11-30/manifest.json"
+    },
+    {
+      "path": "data/ab_checklist/2026-11-30_ab_checklist.json",
+      "at": "2026-12-01T04:59:28-05:00",
+      "commit_msg": "chore: ab checklist 2026-12-01",
+      "workflow": "A+B1 Checklist (liquid universe)",
+      "run_id": "46618347330",
+      "manifest": "research/input_freeze/2026-11-30/manifest.json"
+    },
+    {
+      "path": "data/ab_checklist/2026-11-30_ab_checklist_enriched.csv",
+      "at": "2026-12-01T04:59:28-05:00",
+      "commit_msg": "chore: ab checklist 2026-12-01",
+      "workflow": "A+B1 Checklist (liquid universe)",
+      "run_id": "46618347330",
+      "manifest": "research/input_freeze/2026-11-30/manifest.json"
     }
   ]
 }
