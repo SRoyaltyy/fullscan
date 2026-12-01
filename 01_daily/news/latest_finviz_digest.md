@@ -1,12 +1,12 @@
-# Finviz Daily Digest — 2026-11-30
+# Finviz Daily Digest — 2026-12-01
 
-_Generated 2026-11-30T05:09:52.110958-05:00 · export=data/exports/finviz_2026-11-30.csv · ticker digests=333 · high-signal=48_
+_Generated 2026-12-01T04:50:29.752877-05:00 · export=data/exports/finviz_2026-11-30.csv · ticker digests=333 · high-signal=48_
 
 ## Major indices (live quote page)
 
-- **S&P 500 (SPY)**: S&P 500, Nasdaq End Best Week In Over A Year As AI Optimism Makes Comeback  VZ, ANT, ADBE, TSLA In Focus
-- **Nasdaq-100 (QQQ)**: Consumer ETFs Wrapped Up A Green Week As ANF, KSS, DKS Lead Gains: URBN, BJ, MTN Lag
-- **Dow Jones (DIA)**: S&P 500, Nasdaq End Best Week In Over A Year As AI Optimism Makes Comeback  VZ, ANT, ADBE, TSLA In Focus
+- **S&P 500 (SPY)**: S&P 500, Nasdaq Gain As AI Trade Steams Ahead, But Drop For Second Straight Month   ANT, NVDA, HOOD, BE In Focus
+- **Nasdaq-100 (QQQ)**: S&P 500, Nasdaq Gain As AI Trade Steams Ahead, But Drop For Second Straight Month   ANT, NVDA, HOOD, BE In Focus
+- **Dow Jones (DIA)**: S&P 500, Nasdaq Gain As AI Trade Steams Ahead, But Drop For Second Straight Month   ANT, NVDA, HOOD, BE In Focus
 - **Russell 2000 (IWM)**: Is AI's Circular Money Machine In Peril?
 
 ## High-signal ticker digests (ranked)

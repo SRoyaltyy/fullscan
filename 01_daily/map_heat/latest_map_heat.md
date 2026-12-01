@@ -1,6 +1,6 @@
-# MAP HEAT — 2026-11-30
+# MAP HEAT — 2026-12-01
 
-Export `finviz_2026-11-30.csv` · 11786 names · generated 2026-11-30T05:12:29.624846-05:00
+Export `finviz_2026-11-30.csv` · 11786 names · generated 2026-12-01T04:52:53.632447-05:00
 
 ## TAPE (live futures)
 | Contract | Last | Change |
@@ -69,8 +69,6 @@ Export `finviz_2026-11-30.csv` · 11786 names · generated 2026-11-30T05:12:29.6
 **SIZE GATE on** — high-impact print and/or mega-cap earnings today.
 
 Econ (importance ≥ 2):
-- 09:45 ET  Chicago PMI  actual —  cons 54.6  surprise —  prev 55.3
-- 10:30 ET  Dallas Fed Manufacturing Index  actual —  cons 10.2  surprise —  prev 13.4
 - 10:00 ET  ISM Manufacturing PMI  actual —  cons 55  surprise —  prev 55.5
 - 10:00 ET  JOLTs Job Openings  actual —  cons 7.46M  surprise —  prev 7.523M
 - 10:00 ET  Fed Bowman Testimony  actual —  cons —  surprise —  prev —
@@ -82,14 +80,14 @@ Econ (importance ≥ 2):
 - 10:30 ET  EIA Crude Oil Stocks Change  actual —  cons —  surprise —  prev 1.11M
 - 10:30 ET  EIA Gasoline Stocks Change  actual —  cons —  surprise —  prev 1.733M
 - 08:30 ET  Initial Jobless Claims  actual —  cons 195K  surprise —  prev 189K
-- 10:00 ET  ISM Services PMI  actual —  cons 54.5  surprise —  prev 54.5
-- 10:00 ET  Factory Orders MoM  actual —  cons 0.5%  surprise —  prev 1.8%
+- 10:00 ET  ISM Services PMI  actual —  cons 54.6  surprise —  prev 54.5
+- 10:00 ET  Factory Orders MoM  actual —  cons 0.4%  surprise —  prev 1.8%
 - 08:30 ET  Non Farm Payrolls  actual —  cons 90K  surprise —  prev 165K
 - 08:30 ET  Unemployment Rate  actual —  cons 4.1%  surprise —  prev 4.1%
 - 08:30 ET  Average Hourly Earnings MoM  actual —  cons 0.3%  surprise —  prev 0.4%
-- 08:30 ET  Average Hourly Earnings YoY  actual —  cons —  surprise —  prev 3.1%
+- 08:30 ET  Average Hourly Earnings YoY  actual —  cons 3%  surprise —  prev 3.1%
 - 08:30 ET  Participation Rate  actual —  cons —  surprise —  prev 61.9%
-- 10:00 ET  Michigan Consumer Sentiment Prel  actual —  cons 52.6  surprise —  prev 51.5
+- 10:00 ET  Michigan Consumer Sentiment Prel  actual —  cons 52.5  surprise —  prev 51.5
 - 08:15 ET  ADP Employment Change Weekly  actual —  cons —  surprise —  prev 21.0K
 - 08:30 ET  Balance of Trade  actual —  cons —  surprise —  prev -$105B
 - 08:30 ET  Exports  actual —  cons —  surprise —  prev $321.5B
@@ -109,58 +107,60 @@ Econ (importance ≥ 2):
 - 14:30 ET  Fed Press Conference  actual —  cons —  surprise —  prev —
 - 08:30 ET  Core Inflation Rate MoM  actual —  cons —  surprise —  prev 0.3%
 - 08:30 ET  Core Inflation Rate YoY  actual —  cons —  surprise —  prev —
+- 08:30 ET  Inflation Rate MoM  actual —  cons —  surprise —  prev 0.4%
+- 08:30 ET  Inflation Rate YoY  actual —  cons —  surprise —  prev —
 
 Mega-cap earnings:
 - AMC **AVGO**  EPS est 3.8302  (Broadcom Inc)
+- AMC **MU**  EPS est 38.255  (Micron Technology Inc)
 - AMC **COST**  EPS est 4.924  (Costco Wholesale Corp)
 - AMC **ORCL**  EPS est 1.8894  (Oracle Corp)
 - BMO **RY**  EPS est 2.9164  (Royal Bank Of Canada)
 - BMO **TD**  EPS est 1.7683  (Toronto Dominion Bank)
-- AMC **CRM**  EPS est 3.4471  (Salesforce Inc)
+- AMC **CRM**  EPS est 3.4474  (Salesforce Inc)
+- BMO **ACN**  EPS est 3.9491  (Accenture plc)
 - AMC **MRVL**  EPS est 1.1005  (Marvell Technology Inc)
 - BMO **BMO**  EPS est 2.6447  (Bank of Montreal)
 - BMO **BNS**  EPS est 1.5256  (Bank Of Nova Scotia)
 - AMC **SNOW**  EPS est 0.5983  (Snowflake Inc)
 - BMO **CM**  EPS est 1.77  (Canadian Imperial Bank Of Commerce)
 - AMC **ADBE**  EPS est 6.3298  (Adobe Inc)
-- AMC **SNPS**  EPS est 4.1206  (Synopsys Inc)
-- BMO **AZO**  EPS est 35.4251  (Autozone Inc)
+- AMC **SNPS**  EPS est 4.1207  (Synopsys Inc)
+- AMC **NKE**  EPS est 0.3821  (Nike Inc)
+- BMO **AZO**  EPS est 35.2351  (Autozone Inc)
 - AMC **VEEV**  EPS est 2.3443  (Veeva Systems Inc)
-- BMO **KR**  EPS est 1.164  (Kroger Co)
 - BMO **CIEN**  EPS est 2.0771  (CIENA Corp)
+- BMO **KR**  EPS est 1.164  (Kroger Co)
 - AMC **OKTA**  EPS est 0.9342  (Okta Inc)
 - AMC **NTAP**  EPS est 2.6124  (Netapp Inc)
 - BMO **SUNB**  EPS est 1.2649  (Sunbelt Rentals Holdings Inc)
+- BMO **DG**  EPS est 1.4131  (Dollar General Corp)
 - BMO **CPRT**  EPS est 0.3923  (Copart Inc)
-- BMO **DG**  EPS est 1.4117  (Dollar General Corp)
-- AMC **ULTA**  EPS est 5.6995  (Ulta Beauty Inc)
+- AMC **ULTA**  EPS est 5.6994  (Ulta Beauty Inc)
 - AMC **TCOM**  EPS est 1.2372  (Trip.com Group Ltd ADR)
-- AMC **CASY**  EPS est 5.8265  (Casey\u0027s General Stores Inc)
 - AMC **MDB**  EPS est 1.6108  (MongoDB Inc)
-- AMC **RBRK**  EPS est 0.0822  (Rubrik Inc)
+- AMC **CASY**  EPS est 5.8065  (Casey\u0027s General Stores Inc)
 - AMC **IOT**  EPS est 0.1881  (Samsara Inc)
 - AMC **CRDO**  EPS est 1.2856  (Credo Technology Group Holding Ltd)
 - BMO **LEN**  EPS est 1.2783  (Lennar Corp)
+- BMO **GIS**  EPS est 0.9388  (General Mills Inc)
 - AMC **NDSN**  EPS est 3.455  (Nordson Corp)
-- AMC **DOCU**  EPS est 1.1798  (DocuSign Inc)
-- AMC **TOL**  EPS est 4.872  (Toll Brothers Inc)
+- AMC **DOCU**  EPS est 1.1804  (DocuSign Inc)
+- AMC **TOL**  EPS est 4.8708  (Toll Brothers Inc)
 - BMO **SAIL**  EPS est 0.0795  (Sailpoint Inc)
 - BMO **BF-A**  EPS est 0.4612  (Brown-Forman Corp)
 - BMO **BF-B**  EPS est 0.4624  (Brown-Forman Corp)
-- BMO **HRL**  EPS est 0.3722  (Hormel Foods Corp)
 - AMC **GWRE**  EPS est 0.7424  (Guidewire Software Inc)
-- AMC **LULU**  EPS est 1.0096  (Lululemon Athletica Inc)
-- AMC **FIVE**  EPS est 1.1975  (Five Below Inc)
 
 Options event-vol flags (NOT direction):
-- **AVGO** exp 2026-11-30 ATM IV 0.002 implied move +0.0% put/call OI —
-- **COST** exp 2026-12-04 ATM IV 0.0005 implied move +0.0% put/call OI —
-- **ORCL** exp 2026-12-04 ATM IV 0.002 implied move +0.0% put/call OI —
-- **RY** exp 2026-12-18 ATM IV 0.002 implied move +0.0% put/call OI —
-- **TD** exp 2026-12-18 ATM IV 0.0078 implied move +0.2% put/call OI —
-- **CRM** exp 2026-12-04 ATM IV 0.0039 implied move +0.0% put/call OI —
-- **MRVL** exp 2026-12-04 ATM IV 0.0039 implied move +0.0% put/call OI —
-- **BMO** exp 2026-12-18 ATM IV 0.0039 implied move +0.1% put/call OI —
+- **AVGO** exp 2026-12-02 ATM IV 0.0039 implied move +0.0% put/call OI —
+- **MU** exp 2026-12-02 ATM IV 0.002 implied move +0.0% put/call OI —
+- **COST** exp 2026-12-04 ATM IV 0.0005 implied move 0.0% put/call OI —
+- **ORCL** exp 2026-12-04 ATM IV 0.0078 implied move +0.1% put/call OI —
+- **RY** exp 2026-12-18 ATM IV 0.0078 implied move +0.2% put/call OI —
+- **TD** exp 2026-12-18 ATM IV 0.0039 implied move +0.1% put/call OI —
+- **CRM** exp 2026-12-04 ATM IV 0.0078 implied move +0.1% put/call OI —
+- **ACN** exp 2026-12-04 ATM IV 0.0039 implied move +0.0% put/call OI —
 
 ## SECTOR RS (live groups, else export median)
 | Sector | 1d | 1w | rvol |
@@ -280,31 +280,31 @@ COLD (1w):
 - **Sector Rotation / Combinations** 0.0% 1d -2.9% 1w · FV, GRNY, SECT
 
 ## TICKER-TAGGED NEWS (Finviz v=3)
-- 9 min **MSTR** Bitcoin back below $60k as traders assess turmoil in Trump-linked token (MarketWatch)
-- 11 min **MRVL,OKTA,NVDA,CRM** Stock market today: Dow, S&P 500, Nasdaq futures rise as stocks look to build on last week's gains (Yahoo Finance)
-- 12 min **HCM** Grant of Awards under Long Term Incentive Plan (GlobeNewswire)
-- 12 min **JG** Aurora Mobile's MoonFox Data Publishes the China AI Usage Index (GlobeNewswire)
-- 12 min **HCM** HUTCHMED Announces ORPATHYS plus TAGRISSO Granted Priority Review in the US for Patients with MET-driven EGFR-mutated Lung Cancer After Progression on TAGRISSO (GlobeNewswire)
-- 20 min **BBVA,SAN** Spains benchmark stock index rises as right-wing parties win election majority (Euronews)
-- 20 min **MT** Ukraine's steel towns risk becoming "zombie cities" as ArcelorMittal puts 14,500 workers on furlough (IntelliNews)
-- 23 min **RBRK,MRVL,SNOW,NNE,CRM** Slow start to a busy week of economic data (MarketWatch)
-- 26 min **NVDA** Bitcoin Chops Around $60,000 as Fear Lingers After Drop to $55,100 (Unchained)
-- 32 min **DBVT** DBV Technologies shares plunge as FDA sets standard review for allergy patch (Investing.com)
-- 33 min **TSLA,NVDA,SPCX** Futures rise amid renewed AI optimism; Huang saga in focus - whats moving markets (Investing.com)
-- 38 min **ANT,NVDA** Nvidia, the OpenAI crystal ball, and a curiously strong US consumer: What to watch this week (Yahoo Finance)
-- 47 min **IHG** IHG signs deal to debut voco brand in Maldives (Hotel Management Network)
-- 47 min **VALN** Valneva jumps 6% after $53 mln U.S. military vaccine supply deal (Investing.com)
-- 50 min **SPGI** Hungary steps back from junk as S&P follows Moody's to a stable outlook, with Fitch next (IntelliNews)
-- 51 min **SHEL** Transaction in Own Shares (GlobeNewswire)
-- 53 min **JEF** Jefferies initiates Alfa Laval at Buy, sees 22% upside on AI cooling, shipbuilding (Investing.com)
-- 1 hour **ASST** Strive Executive Says Bitcoins Fixed Supply Makes It Irreplaceable: Predicts 2030s Bewilderment Over Todays Prices (Stocktwits)
-- 1 hour **ALGT** Allegiant Launches Cyber Monday and Travel Tuesday Sale with Savings on Flights, Rental Cars and More (PR Newswire)
-- 1 hour **YRD** Kaplan Fox Encourages Yiren Digital Ltd. (YRD) Investors Seeking Recovery to Contact the Firm Before December 28, 2026 (Newsfile)
-- 1 hour **SKHY** S&P 500 to extend rally as chip stocks climb following South Korea bounce (MarketWatch)
-- 1 hour **SKHY,RBRK,MRVL,SNOW,NNE** Stock Market Today: Dow, S&P 500 and Nasdaq set to rise; chip names jump as South Korea moves to support its market: live updates (MarketWatch)
-- 1 hour **ANF,KSS,QQQ,URBN,XLP** Consumer ETFs Wrapped Up A Green Week As ANF, KSS, DKS Lead Gains: URBN, BJ, MTN Lag (Stocktwits)
-- 1 hour **NVDA** European shares extend rally to hit one-week highs ahead of key inflation data (Investing.com)
-- 1 hour **CME** Dollar hovers near 20-month high on AI rally, hawkish Fed bets (Reuters)
+- 9 min **CRDO,MRVL,OKTA,NIO,NTAP** Marvell headlines Tuesday's earnings slate (MarketWatch)
+- 11 min **SHEL** Transaction in Own Shares (GlobeNewswire)
+- 21 min **MICC** Director/PDMR Shareholding (GlobeNewswire)
+- 23 min **MRVL,NVDA** Huang to meet with U.S. lawmakers; Marvell to report - whats moving markets (Investing.com)
+- 27 min **DB** 4 years after ChatGPT, Deutsche Bank sees 'warning signs' for AI stocks (Yahoo Finance)
+- 27 min **NVDA** Stocks start December higher as dollar eases, Fed and AI in focus (Reuters)
+- 29 min **SHEL** Voting Rights and Capital (GlobeNewswire)
+- 31 min **E** Argentina's $50.75bn LNG bet has FID, but contracts and debt remain open (IntelliNews)
+- 37 min **NVDA** Stock market today: Dow, S&P 500, Nasdaq futures edge higher as AI trade steadies (Yahoo Finance)
+- 37 min **YRD** Kaplan Fox Urges Investors of Yiren Digital Ltd. (YRD) to Seek a Leadership Role Before December 28, 2026 (Newsfile)
+- 39 min **XPEV** XPeng Seeks to Monetize Self-Driving Technology With Robotaxi Partnerships (The Wall Street Journal)
+- 47 min **GXIG** Gerresheimer shares jump 5% after PPP business sale closes early (Investing.com)
+- 51 min **XCUR** Exicure, Inc. Announces Closing of US$1.1 Million Private Placement and Regained Compliance with Nasdaq Stockholders' Equity Requirement (GlobeNewswire)
+- 52 min **MKL** Markel unveils AI-powered Marine War Breach Agent to help keep global trade moving through high-risk regions (PR Newswire)
+- 56 min **JPM** JPMorgan cuts Lufthansa, sees Maersk most at risk in 2027 Europe transport outlook (Investing.com)
+- 58 min **ANT** 'Biggest Loser From Anthropic's IPO': Sam Altman's OpenAI Reportedly Struggles to Secure $20 Billion Funding as Investor Concerns Mount (Benzinga Private Markets)
+- 1 hour **RIO** FTSE 100 today: Stocks rise as miners gain for third straight session (Investing.com)
+- 1 hour **JEM** 707 Cayman Holdings (Nasdaq: JEM) signs MOU with Precious Choice Global to explore computing infrastructure for AI and cryptocurrency projects (GlobeNewswire)
+- 1 hour **BX** CPE nears acquisition of Blackstone-backed ShyaHsin Packaging  report (Packaging Gateway)
+- 1 hour **MAR** Marriott and SAMHI Hotels partner for Outdoor Collections APAC debut (Hotel Management Network)
+- 1 hour **MRVL,NVDA** Stock Market Today: Dow, S&P 500 and Nasdaq consolidate after latest rally; AI caution as Nvidia's Jensen Huang faces Washington grilling; Marvell results on tap: live updates (MarketWatch)
+- 1 hour **MRVL,NVDA** S&P 500 set for steady start as Huang prepares for congressional scrutiny (MarketWatch)
+- 1 hour **NVDA** US issues advisory saying China is riskier for business (Reuters)
+- 1 hour **NVDA** European shares kick off Dec at over one-week highs  ahead of CPI (Investing.com)
+- 1 hour **KKR** KKR to acquire majority stake in packaging manufacturer Logoplaste (Packaging Gateway)
 
 ## NOTES
 - Captains = top 2 by market cap. RUT needs ≥ $5m 20-day dollar volume.
