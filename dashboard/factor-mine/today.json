@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T18:35:40.539087-05:00",
+  "generated_at": "2026-11-30T19:12:53.321727-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
@@ -924,13 +924,13 @@
       "date": "2026-11-30",
       "ok": true,
       "pushed": true,
-      "at": "2026-11-30T18:21:01.689094-05:00",
+      "at": "2026-11-30T18:36:11.791658-05:00",
       "files": [
         {
           "path": "data/day_board/today.json",
           "ok": true,
           "reason": "",
-          "size": 32990,
+          "size": 40959,
           "preview": "2026-11-30 BUY \u2014 \u00b7 SELL EXFY, RBBN, CSIQ, AMBA, HUBG, BLND, SUPX, FUBO"
         },
         {
@@ -941,17 +941,17 @@
           "preview": "keys: date, generated_at, overall, ranker_ready, counts, dates, href, pages"
         },
         {
-          "path": "data/day_board/2026-11-30.after-freeze-1.json",
+          "path": "data/day_board/2026-11-30.after-freeze-2.json",
           "ok": true,
           "reason": "",
-          "size": 99824,
+          "size": 109768,
           "preview": "keys: date, generated_at, overall, ranker_ready, blockers, counts, processes, news_mode, news_mode_reason, selections, lands, href"
         },
         {
-          "path": "data/day_board/2026-11-30_tickets.after-freeze-1.json",
+          "path": "data/day_board/2026-11-30_tickets.after-freeze-2.json",
           "ok": true,
           "reason": "",
-          "size": 63693,
+          "size": 73997,
           "preview": "2026-11-30 BUY \u2014 \u00b7 SELL EXFY, RBBN, CSIQ, AMBA, HUBG, BLND, SUPX, FUBO"
         },
         {
@@ -993,7 +993,7 @@
           "path": "dashboard/factor-mine/today.json",
           "ok": true,
           "reason": "",
-          "size": 63693,
+          "size": 73997,
           "preview": "2026-11-30 BUY \u2014 \u00b7 SELL EXFY, RBBN, CSIQ, AMBA, HUBG, BLND, SUPX, FUBO"
         },
         {
@@ -1180,7 +1180,7 @@
       "date": "2026-11-30",
       "ok": true,
       "pushed": true,
-      "at": "2026-11-30T18:21:44.895015-05:00",
+      "at": "2026-11-30T18:36:48.139330-05:00",
       "files": [
         {
           "path": "03_scoreboard/PAPER_TRADING.md",
@@ -1205,7 +1205,7 @@
       "date": "2026-11-30",
       "ok": true,
       "pushed": true,
-      "at": "2026-11-30T18:35:02.189778-05:00",
+      "at": "2026-11-30T19:12:28.636275-05:00",
       "files": [
         {
           "path": "01_daily/weather/2026-11-30_weather.json",
@@ -1234,6 +1234,13 @@
           "reason": "",
           "size": 9663,
           "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 4.4, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 1.385, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': 2.99, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 1.1, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 1.3599999999999999, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 0.98, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 4.875, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 1.6349999999999998, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}"
+        },
+        {
+          "path": "01_daily/weather/2026-11-30_weather.after-freeze-3.json",
+          "ok": true,
+          "reason": "",
+          "size": 9663,
+          "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 4.4, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 1.385, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': 2.99, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 1.1, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 1.3599999999999999, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 0.98, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 4.875, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 1.6349999999999998, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}"
         }
       ],
       "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 4.4, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 1.385, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': 2.99, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 1.1, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 1.3599999999999999, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 0.98, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 4.875, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 1.6349999999999998, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'} \u00b7 # Weather report \u2014 2026-11-30\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade. \u00b7 weather sectors 11 \u00b7 Basic Materials={'score': 4.4, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 1.385, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': 2.99, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': "
@@ -1244,7 +1251,7 @@
       "date": "2026-11-30",
       "ok": true,
       "pushed": true,
-      "at": "2026-11-30T18:35:20.745942-05:00",
+      "at": "2026-11-30T19:12:38.423415-05:00",
       "files": [
         {
           "path": "data/join/2026-11-30_ranked.csv",
@@ -1269,7 +1276,7 @@
       "date": "2026-11-30",
       "ok": true,
       "pushed": true,
-      "at": "2026-11-30T18:35:27.516520-05:00",
+      "at": "2026-11-30T19:12:43.323107-05:00",
       "files": [
         {
           "path": "data/peers/2026-11-30_peer_rs.csv",
