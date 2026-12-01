@@ -21,88 +21,88 @@
     "reaction_in_title": 1400,
     "impulse_updown_listed": 18018,
     "graded_articles": {
-      "0-1d": 2076,
-      "2d": 2048,
-      "3d": 2028,
-      "4d": 2001,
-      "5d": 1962,
-      "1-4w": 10046
+      "0-1d": 2079,
+      "2d": 2063,
+      "3d": 2048,
+      "4d": 2028,
+      "5d": 1999,
+      "1-4w": 10418
     }
   },
   "hit_rates": {
     "0-1d": {
-      "hits": 1864,
-      "n_calls": 3804,
-      "hit_rate": 0.49,
-      "graded_articles": 2076
+      "hits": 1865,
+      "n_calls": 3808,
+      "hit_rate": 0.4898,
+      "graded_articles": 2079
     },
     "2d": {
-      "hits": 1788,
-      "n_calls": 3756,
-      "hit_rate": 0.476,
-      "graded_articles": 2048
+      "hits": 1808,
+      "n_calls": 3787,
+      "hit_rate": 0.4774,
+      "graded_articles": 2063
     },
     "3d": {
-      "hits": 1710,
-      "n_calls": 3722,
-      "hit_rate": 0.4594,
-      "graded_articles": 2028
+      "hits": 1722,
+      "n_calls": 3756,
+      "hit_rate": 0.4585,
+      "graded_articles": 2048
     },
     "4d": {
-      "hits": 1726,
-      "n_calls": 3671,
-      "hit_rate": 0.4702,
-      "graded_articles": 2001
+      "hits": 1743,
+      "n_calls": 3722,
+      "hit_rate": 0.4683,
+      "graded_articles": 2028
     },
     "5d": {
-      "hits": 1682,
-      "n_calls": 3577,
-      "hit_rate": 0.4702,
-      "graded_articles": 1962
+      "hits": 1738,
+      "n_calls": 3667,
+      "hit_rate": 0.474,
+      "graded_articles": 1999
     },
     "1-4w": {
-      "hits": 7063,
-      "n_calls": 15215,
-      "hit_rate": 0.4642,
-      "graded_articles": 10046
+      "hits": 7266,
+      "n_calls": 15683,
+      "hit_rate": 0.4633,
+      "graded_articles": 10418
     }
   },
   "hit_rates_broad_short": {
     "0-1d": {
-      "hits": 9619,
-      "n_calls": 19677,
-      "hit_rate": 0.4888,
-      "graded_articles": 13547
+      "hits": 9624,
+      "n_calls": 19682,
+      "hit_rate": 0.489,
+      "graded_articles": 13550
     },
     "2d": {
-      "hits": 9721,
-      "n_calls": 19540,
-      "hit_rate": 0.4975,
-      "graded_articles": 13460
+      "hits": 9764,
+      "n_calls": 19609,
+      "hit_rate": 0.4979,
+      "graded_articles": 13505
     },
     "3d": {
-      "hits": 9646,
-      "n_calls": 19473,
-      "hit_rate": 0.4954,
-      "graded_articles": 13414
+      "hits": 9674,
+      "n_calls": 19534,
+      "hit_rate": 0.4952,
+      "graded_articles": 13454
     },
     "4d": {
-      "hits": 9648,
-      "n_calls": 19396,
-      "hit_rate": 0.4974,
-      "graded_articles": 13366
+      "hits": 9672,
+      "n_calls": 19467,
+      "hit_rate": 0.4968,
+      "graded_articles": 13408
     },
     "5d": {
-      "hits": 9484,
-      "n_calls": 19246,
-      "hit_rate": 0.4928,
-      "graded_articles": 13290
+      "hits": 9572,
+      "n_calls": 19382,
+      "hit_rate": 0.4939,
+      "graded_articles": 13358
     }
   },
   "rippers": {
     "0-1d": {
       "ge_5_n": 1049,
-      "ge_10_n": 579,
+      "ge_10_n": 580,
       "ge_5": [
         {
           "ticker": "ADMA",
@@ -4965,15 +4965,6 @@
           "event_class": "guidance"
         },
         {
-          "ticker": "TOVX",
-          "direction": "up",
-          "ret": 6.67,
-          "entry_date": "2026-11-12",
-          "published_at": "2026-11-12 08:09:21",
-          "title": "Theriva Biologics: Q3 Earnings Snapshot",
-          "event_class": "print_vs_priced"
-        },
-        {
           "ticker": "UAMY",
           "direction": "down",
           "ret": -6.67,
@@ -6853,6 +6844,15 @@
           "published_at": "2026-11-19 19:06:31",
           "title": "TSMC halts advanced chip orders from Chinese designers in Taiwan",
           "event_class": "access_control"
+        },
+        {
+          "ticker": "COGT",
+          "direction": "up",
+          "ret": 5.77,
+          "entry_date": "2026-11-30",
+          "published_at": "2026-11-27 18:55:00",
+          "title": "Cogent Biosciences gains FDA approval for Ekitna combo in GIST",
+          "event_class": "gate"
         },
         {
           "ticker": "EPRT",
@@ -14408,6 +14408,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "VESI",
+          "direction": "down",
+          "ret": -10.43,
+          "entry_date": "2026-11-30",
+          "published_at": "2026-11-25 05:30:00",
+          "title": "Vesicor Therapeutics Holdings Inc. Targets Initiation of Human Clinical Trials in Late 2027 for VES991, a Potential First-in-Class Oral RNA Therapeutic for Glioblastoma",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "CHYM",
           "direction": "up",
           "ret": 10.42,
@@ -14761,8 +14770,8 @@
       ]
     },
     "2d": {
-      "ge_5_n": 1899,
-      "ge_10_n": 1237,
+      "ge_5_n": 1911,
+      "ge_10_n": 1252,
       "ge_5": [
         {
           "ticker": "BBDC",
@@ -14799,6 +14808,24 @@
           "published_at": "2026-11-03 12:51:00",
           "title": "XPLR Infrastructure Swings To A Big EPS Beat, But Trimmed 2026 Guidance And A Lower 2027 Outlook Define The Quarter",
           "event_class": "guidance"
+        },
+        {
+          "ticker": "HP",
+          "direction": "up",
+          "ret": 9.96,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 16:45:54",
+          "title": "HP stock reverses course after hours despite quarterly results beat, dividend bump",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "HP",
+          "direction": "up",
+          "ret": 9.96,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 19:11:58",
+          "title": "HP Beats Consensus But Falls Short Of The Whisper As Tariff Refunds Mask A Deepening PC Margin Squeeze",
+          "event_class": "print_vs_priced"
         },
         {
           "ticker": "PL",
@@ -15033,6 +15060,15 @@
           "published_at": "2026-08-05 17:54:40",
           "title": "Carriage Services: Q2 Earnings Snapshot",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "NVD",
+          "direction": "down",
+          "ret": -9.82,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 11:25:00",
+          "title": "US moves to add Singapore cloud firm Megaspeed to Entity List over China chip concerns",
+          "event_class": "access_control"
         },
         {
           "ticker": "AIOT",
@@ -15438,6 +15474,42 @@
           "published_at": "2026-08-14 16:50:51",
           "title": "Digi Power X Inc. Q2 2026 Earnings Call Summary",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "KSS",
+          "direction": "up",
+          "ret": 9.6,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:24:26",
+          "title": "Retailers Sanguine for Black Friday",
+          "event_class": "guidance"
+        },
+        {
+          "ticker": "KSS",
+          "direction": "up",
+          "ret": 9.6,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:24:26",
+          "title": "Retailers Sanguine for Black Friday",
+          "event_class": "guidance"
+        },
+        {
+          "ticker": "KSS",
+          "direction": "up",
+          "ret": 9.6,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:24:26",
+          "title": "Retailers Sanguine for Black Friday",
+          "event_class": "guidance"
+        },
+        {
+          "ticker": "KSS",
+          "direction": "up",
+          "ret": 9.6,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:24:26",
+          "title": "Retailers Sanguine for Black Friday",
+          "event_class": "guidance"
         },
         {
           "ticker": "AVPT",
@@ -27032,6 +27104,42 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "NVDA",
+          "direction": "up",
+          "ret": 5.89,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 14:44:43",
+          "title": "Dollar slips as Nvidia-fueled AI rally fades",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "NVDA",
+          "direction": "up",
+          "ret": 5.89,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 19:16:31",
+          "title": "Nvidia-Backed Nscale Reportedly Eyes Private Route As AI Market Sell-Off Clouds $35B IPO Plans",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "NVDA",
+          "direction": "up",
+          "ret": 5.89,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 19:16:31",
+          "title": "Nvidia-Backed Nscale Reportedly Eyes Private Route As AI Market Sell-Off Clouds $35B IPO Plans",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "NVDA",
+          "direction": "up",
+          "ret": 5.89,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 19:16:31",
+          "title": "Nvidia-Backed Nscale Reportedly Eyes Private Route As AI Market Sell-Off Clouds $35B IPO Plans",
+          "event_class": "listing_flow"
+        },
+        {
           "ticker": "ULTA",
           "direction": "up",
           "ret": 5.88,
@@ -28020,6 +28128,15 @@
           "published_at": "2026-11-11 05:45:39",
           "title": "Draganfly Misses Badly And Pushes Its Revenue Inflection Into 2027, Even As Canadian Defence Wins Start To Land",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "MINE",
+          "direction": "down",
+          "ret": -5.67,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:25:00",
+          "title": "Mayfair Gold Announces Overnight Marketed Public Offering",
+          "event_class": "dilution"
         },
         {
           "ticker": "GEO",
@@ -34972,6 +35089,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "HPE",
+          "direction": "up",
+          "ret": 19.1,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 16:45:54",
+          "title": "HP stock reverses course after hours despite quarterly results beat, dividend bump",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "CLMT",
           "direction": "up",
           "ret": 19.08,
@@ -35177,6 +35303,33 @@
           "published_at": "2026-11-05 21:19:19",
           "title": "Cryoport Misses On EPS But Beats On Revenue And Raises Guidance Again, While Its Regulatory Catalyst Calendar Keeps Shrinking",
           "event_class": "guidance"
+        },
+        {
+          "ticker": "NBIS",
+          "direction": "up",
+          "ret": 18.48,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 19:16:31",
+          "title": "Nvidia-Backed Nscale Reportedly Eyes Private Route As AI Market Sell-Off Clouds $35B IPO Plans",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "NBIS",
+          "direction": "up",
+          "ret": 18.48,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 19:16:31",
+          "title": "Nvidia-Backed Nscale Reportedly Eyes Private Route As AI Market Sell-Off Clouds $35B IPO Plans",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "NBIS",
+          "direction": "up",
+          "ret": 18.48,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 19:16:31",
+          "title": "Nvidia-Backed Nscale Reportedly Eyes Private Route As AI Market Sell-Off Clouds $35B IPO Plans",
+          "event_class": "listing_flow"
         },
         {
           "ticker": "KZIA",
@@ -35536,6 +35689,15 @@
           "entry_date": "2026-08-14",
           "published_at": "2026-08-14 08:30:00",
           "title": "Nauticus Robotics, Inc. Q2 2026 Earnings Call Summary",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "COSM",
+          "direction": "up",
+          "ret": 17.36,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 09:50:00",
+          "title": "Noble Capital Markets Maintains Outperform Rating and $28.00 Price Target on Cosmos Health in Updated Research Report",
           "event_class": "print_vs_priced"
         },
         {
@@ -37654,6 +37816,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "COGT",
+          "direction": "up",
+          "ret": 14.04,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 11:33:21",
+          "title": "COGT Stock Heads For Best Session In Over A Year After FDA Approves Gastrointestinal Cancer Drug",
+          "event_class": "gate"
+        },
+        {
           "ticker": "ASPS",
           "direction": "down",
           "ret": -14.02,
@@ -38527,6 +38698,69 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "TEK",
+          "direction": "up",
+          "ret": 13.32,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:08:15",
+          "title": "Anthropic Has Been Straight Down Since Its IPO",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "TEK",
+          "direction": "up",
+          "ret": 13.32,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:08:15",
+          "title": "Anthropic Has Been Straight Down Since Its IPO",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "TEK",
+          "direction": "up",
+          "ret": 13.32,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:08:15",
+          "title": "Anthropic Has Been Straight Down Since Its IPO",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "TEK",
+          "direction": "up",
+          "ret": 13.32,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:08:15",
+          "title": "Anthropic Has Been Straight Down Since Its IPO",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "TEK",
+          "direction": "up",
+          "ret": 13.32,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:08:15",
+          "title": "Anthropic Has Been Straight Down Since Its IPO",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "TEK",
+          "direction": "up",
+          "ret": 13.32,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:08:15",
+          "title": "Anthropic Has Been Straight Down Since Its IPO",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "TEK",
+          "direction": "up",
+          "ret": 13.32,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:08:15",
+          "title": "Anthropic Has Been Straight Down Since Its IPO",
+          "event_class": "listing_flow"
+        },
+        {
           "ticker": "ALGT",
           "direction": "up",
           "ret": 13.3,
@@ -39094,6 +39328,15 @@
           "event_class": "market_structure"
         },
         {
+          "ticker": "TITN",
+          "direction": "up",
+          "ret": 12.85,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 10:15:05",
+          "title": "Titan Machinery Swings To A Surprise Profit On Margin Repair, But A Held Outlook Keeps The Trough Story Unresolved",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "MXCT",
           "direction": "up",
           "ret": 12.82,
@@ -39659,6 +39902,15 @@
           "published_at": "2026-10-28 14:37:43",
           "title": "Jones Lang LaSalle: Q3 Earnings Snapshot",
           "event_class": "guidance"
+        },
+        {
+          "ticker": "HDL",
+          "direction": "down",
+          "ret": -12.3,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-25 06:00:00",
+          "title": "Super Hi Reports Unaudited Financial Results for the Third Quarter of 2026",
+          "event_class": "print_vs_priced"
         },
         {
           "ticker": "MGN",
@@ -42993,8 +43245,8 @@
       ]
     },
     "3d": {
-      "ge_5_n": 2049,
-      "ge_10_n": 1482,
+      "ge_5_n": 2054,
+      "ge_10_n": 1491,
       "ge_5": [
         {
           "ticker": "HOOD",
@@ -45038,6 +45290,15 @@
           "published_at": "2026-10-10 11:30:21",
           "title": "Datadog Stock Jumped 7% to a 52-Week High. Heres What Its Doubled Valuation Has to Survive",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "CAPR",
+          "direction": "up",
+          "ret": 9.19,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-23 18:45:32",
+          "title": "CAPR Stock Clocks Worst Day Ever After FDA Rejects Approval For DMD Therapy: Company Reportedly Considering Draconian Job Cuts",
+          "event_class": "gate"
         },
         {
           "ticker": "DCH",
@@ -47225,6 +47486,15 @@
           "published_at": "2026-11-20 10:46:00",
           "title": "It's a Tough Time for Software Stocks. What Does Wall Street Think of Elastic?",
           "event_class": "guidance"
+        },
+        {
+          "ticker": "HQI",
+          "direction": "up",
+          "ret": 8.36,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-23 16:05:00",
+          "title": "HireQuest Announces Extension of Existing $20 Million Share Repurchase Program",
+          "event_class": "capital_return"
         },
         {
           "ticker": "EVR",
@@ -54643,6 +54913,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "DOUG",
+          "direction": "up",
+          "ret": 6.16,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-23 11:31:54",
+          "title": "Anthropics IPO Could Lift NYC Luxury Rentals and Sales",
+          "event_class": "listing_flow"
+        },
+        {
           "ticker": "COSM",
           "direction": "up",
           "ret": 6.15,
@@ -55235,6 +55514,15 @@
           "published_at": "2026-11-12 19:00:39",
           "title": "Dragonfly Energy Misses As RV Weakness Overwhelms A Real Trucking Inflection, And The Balance Sheet Becomes The Story",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "GTLB",
+          "direction": "up",
+          "ret": 6.03,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-23 14:10:50",
+          "title": "GitLab Must Prove Its Bookings Surge Was No Fluke As Flex Muddies The Numbers",
+          "event_class": "demand"
         },
         {
           "ticker": "GAP",
@@ -58430,6 +58718,15 @@
           "published_at": "2026-11-04 16:22:41",
           "title": "Horace Mann Doubles Consensus And Raises Guidance Again, But Its Own Normalized Earnings Math Tempers The Record Quarter",
           "event_class": "guidance"
+        },
+        {
+          "ticker": "GMRS",
+          "direction": "up",
+          "ret": 5.46,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-24 06:00:00",
+          "title": "GMR Solutions Inc. Announces $75 Million Share Repurchase Authorization",
+          "event_class": "capital_return"
         },
         {
           "ticker": "CMCSA",
@@ -62178,6 +62475,15 @@
           "event_class": "guidance"
         },
         {
+          "ticker": "SIND",
+          "direction": "up",
+          "ret": 38.18,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-24 08:36:00",
+          "title": "Sinda Ltd. Authorizes Up to $50 Million Share Repurchase Program",
+          "event_class": "capital_return"
+        },
+        {
           "ticker": "PEPG",
           "direction": "up",
           "ret": 38.1,
@@ -65751,6 +66057,15 @@
           "event_class": "dilution"
         },
         {
+          "ticker": "ZH",
+          "direction": "up",
+          "ret": 18.03,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-24 04:34:00",
+          "title": "Zhihu Inc. Reports Unaudited Third Quarter 2026 Financial Results",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "BZFD",
           "direction": "down",
           "ret": -18.02,
@@ -68766,6 +69081,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "CENTA",
+          "direction": "down",
+          "ret": -13.89,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-23 17:06:29",
+          "title": "Central Garden & Pet falls on weak guidance, revenue miss",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "ZS",
           "direction": "up",
           "ret": 13.88,
@@ -69025,6 +69349,15 @@
           "published_at": "2026-11-02 08:00:00",
           "title": "Capstone Sees Improving Winter Conditions Supporting Stronger Seasonal Outlook",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "NYXH",
+          "direction": "down",
+          "ret": -13.64,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-23 16:05:00",
+          "title": "Nyxoah Initiates Enforcement of Unified Patent Court Decision Against Inspire Medical Systems",
+          "event_class": "product_harm"
         },
         {
           "ticker": "ALMR",
@@ -70755,6 +71088,15 @@
           "event_class": "guidance"
         },
         {
+          "ticker": "EPSN",
+          "direction": "up",
+          "ret": 12.34,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-23 16:05:00",
+          "title": "Epsilon Announces Third Quarter 2026 Results and Fourth Quarter 2026 Update",
+          "event_class": "guidance"
+        },
+        {
           "ticker": "MKSI",
           "direction": "up",
           "ret": 12.33,
@@ -71646,6 +71988,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "SIG",
+          "direction": "up",
+          "ret": 11.76,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-23 14:57:00",
+          "title": "Signet Jewelers could raise guidance as UBS lifts target",
+          "event_class": "guidance"
+        },
+        {
           "ticker": "VLRS",
           "direction": "up",
           "ret": 11.75,
@@ -71662,6 +72013,24 @@
           "published_at": "2026-08-06 15:02:13",
           "title": "Oscar Health Inc (OSCR) (Q2 2026) Earnings Call Highlights: Record Profitability and Raised ...",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "CRWD",
+          "direction": "up",
+          "ret": 11.74,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-23 22:46:03",
+          "title": "CrowdStrike CEO Sees $185B Opportunity, Says Zscaler Deal Will Create A Winning Combination Amid Rising AI Threats",
+          "event_class": "guidance"
+        },
+        {
+          "ticker": "CRWD",
+          "direction": "up",
+          "ret": 11.74,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-23 22:46:03",
+          "title": "CrowdStrike CEO Sees $185B Opportunity, Says Zscaler Deal Will Create A Winning Combination Amid Rising AI Threats",
+          "event_class": "guidance"
         },
         {
           "ticker": "MARA",
@@ -74418,6 +74787,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "BBIO",
+          "direction": "up",
+          "ret": 10.19,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-23 16:45:00",
+          "title": "BridgeBio Trading Halted After FDA Approves First-Ever Muscular Dystrophy Drug",
+          "event_class": "gate"
+        },
+        {
           "ticker": "CNL",
           "direction": "down",
           "ret": -10.18,
@@ -74780,8 +75158,8 @@
       ]
     },
     "4d": {
-      "ge_5_n": 2168,
-      "ge_10_n": 1722,
+      "ge_5_n": 2172,
+      "ge_10_n": 1732,
       "ge_5": [
         {
           "ticker": "NVDA",
@@ -76287,6 +76665,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "FRVO",
+          "direction": "down",
+          "ret": -9.44,
+          "entry_date": "2026-11-23",
+          "published_at": "2026-11-23 07:15:00",
+          "title": "Fervo Energy Company Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - FRVO",
+          "event_class": "blast_legal"
+        },
+        {
           "ticker": "JAKK",
           "direction": "up",
           "ret": 9.43,
@@ -76609,6 +76996,15 @@
           "published_at": "2026-10-26 16:30:00",
           "title": "Howmet Aerospace Inc. stock outperforms competitors on strong trading day",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "ESTC",
+          "direction": "up",
+          "ret": 9.26,
+          "entry_date": "2026-11-23",
+          "published_at": "2026-11-20 10:46:00",
+          "title": "It's a Tough Time for Software Stocks. What Does Wall Street Think of Elastic?",
+          "event_class": "guidance"
         },
         {
           "ticker": "UCL",
@@ -81642,6 +82038,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "SNDL",
+          "direction": "up",
+          "ret": 7.51,
+          "entry_date": "2026-11-23",
+          "published_at": "2026-11-23 07:00:00",
+          "title": "SNDL Announces Renewal of Share Repurchase Program",
+          "event_class": "capital_return"
+        },
+        {
           "ticker": "REPL",
           "direction": "down",
           "ret": -7.5,
@@ -85897,6 +86302,15 @@
           "published_at": "2026-10-06 16:46:43",
           "title": "Lucid Faces A Long And Difficult Journey, BNP Says After Q3 Delivery Miss",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "NVO",
+          "direction": "up",
+          "ret": 6.5,
+          "entry_date": "2026-11-23",
+          "published_at": "2026-11-20 13:06:17",
+          "title": "Novo Gets FDA Approval For First-Of-Its-Kind Weekly Growth Hormone Treatment For Children With Turner Syndrome",
+          "event_class": "gate"
         },
         {
           "ticker": "OCTV",
@@ -94334,6 +94748,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "BNAI",
+          "direction": "up",
+          "ret": 207.45,
+          "entry_date": "2026-11-23",
+          "published_at": "2026-11-23 06:35:00",
+          "title": "Brand Engagement Network Reports Third Quarter 2026 Results",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "PMI",
           "direction": "up",
           "ret": 206.25,
@@ -96008,6 +96431,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "FCHL",
+          "direction": "down",
+          "ret": -28.57,
+          "entry_date": "2026-11-23",
+          "published_at": "2026-11-20 15:10:00",
+          "title": "Fitness Champs Holdings Limited Announces Closing of $5 Million Public Offering and Addresses Nasdaq Deficiency Notice",
+          "event_class": "dilution"
+        },
+        {
           "ticker": "GRNT",
           "direction": "up",
           "ret": 28.51,
@@ -96501,6 +96933,15 @@
           "published_at": "2026-11-12 15:05:00",
           "title": "Knightscope Reports Third Quarter Revenue Up 177% Year Over Year to $8.7 Million",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "VNET",
+          "direction": "down",
+          "ret": -26.42,
+          "entry_date": "2026-11-23",
+          "published_at": "2026-11-23 09:11:13",
+          "title": "VNET Misses Badly On Earnings As A Pivot To Capital Discipline Papers Over Cooling Wholesale Momentum",
+          "event_class": "guidance"
         },
         {
           "ticker": "FEMY",
@@ -99950,6 +100391,15 @@
           "event_class": "peer_spill"
         },
         {
+          "ticker": "MNRO",
+          "direction": "down",
+          "ret": -17.25,
+          "entry_date": "2026-11-23",
+          "published_at": "2026-11-23 09:09:37",
+          "title": "Monro stock tumbles as company suspends dividend payments",
+          "event_class": "capital_return"
+        },
+        {
           "ticker": "TSAT",
           "direction": "down",
           "ret": -17.24,
@@ -103134,6 +103584,60 @@
           "published_at": "2026-11-11 08:45:44",
           "title": "Gogoro's Record 24.4% Gross Margin Is Overshadowed By Its First Revenue Guidance Cut As Q2's Recovery Story Stalls",
           "event_class": "guidance"
+        },
+        {
+          "ticker": "ANT",
+          "direction": "up",
+          "ret": 13.67,
+          "entry_date": "2026-11-23",
+          "published_at": "2026-11-20 20:30:25",
+          "title": "Nasdaq 100 Ends Worst Week Since 2020, S&P 500 In Correction Territory As AI Rout Sours Sentiment    ANT, NVDA, TTWO, ZS, CRWD In Focus",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "ANT",
+          "direction": "up",
+          "ret": 13.67,
+          "entry_date": "2026-11-23",
+          "published_at": "2026-11-20 20:30:25",
+          "title": "Nasdaq 100 Ends Worst Week Since 2020, S&P 500 In Correction Territory As AI Rout Sours Sentiment    ANT, NVDA, TTWO, ZS, CRWD In Focus",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "ANT",
+          "direction": "up",
+          "ret": 13.67,
+          "entry_date": "2026-11-23",
+          "published_at": "2026-11-20 20:30:25",
+          "title": "Nasdaq 100 Ends Worst Week Since 2020, S&P 500 In Correction Territory As AI Rout Sours Sentiment    ANT, NVDA, TTWO, ZS, CRWD In Focus",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "ANT",
+          "direction": "up",
+          "ret": 13.67,
+          "entry_date": "2026-11-23",
+          "published_at": "2026-11-20 20:30:25",
+          "title": "Nasdaq 100 Ends Worst Week Since 2020, S&P 500 In Correction Territory As AI Rout Sours Sentiment    ANT, NVDA, TTWO, ZS, CRWD In Focus",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "ANT",
+          "direction": "up",
+          "ret": 13.67,
+          "entry_date": "2026-11-23",
+          "published_at": "2026-11-20 20:30:25",
+          "title": "Nasdaq 100 Ends Worst Week Since 2020, S&P 500 In Correction Territory As AI Rout Sours Sentiment    ANT, NVDA, TTWO, ZS, CRWD In Focus",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "ANT",
+          "direction": "up",
+          "ret": 13.67,
+          "entry_date": "2026-11-23",
+          "published_at": "2026-11-20 20:30:25",
+          "title": "Nasdaq 100 Ends Worst Week Since 2020, S&P 500 In Correction Territory As AI Rout Sours Sentiment    ANT, NVDA, TTWO, ZS, CRWD In Focus",
+          "event_class": "listing_flow"
         },
         {
           "ticker": "BJDX",
@@ -109798,8 +110302,8 @@
       ]
     },
     "5d": {
-      "ge_5_n": 2261,
-      "ge_10_n": 1881,
+      "ge_5_n": 2288,
+      "ge_10_n": 1903,
       "ge_5": [
         {
           "ticker": "NE",
@@ -110556,6 +111060,42 @@
           "published_at": "2026-11-02 16:05:00",
           "title": "CONMED Corporation to Participate in the Jefferies Global Healthcare Conference",
           "event_class": "guidance"
+        },
+        {
+          "ticker": "ALNY",
+          "direction": "up",
+          "ret": 9.63,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 10:10:00",
+          "title": "With FDA nod, Regeneron brings an RNAi drug to autoimmune disease",
+          "event_class": "gate"
+        },
+        {
+          "ticker": "ALNY",
+          "direction": "up",
+          "ret": 9.63,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 10:10:00",
+          "title": "With FDA nod, Regeneron brings an RNAi drug to autoimmune disease",
+          "event_class": "gate"
+        },
+        {
+          "ticker": "ALNY",
+          "direction": "up",
+          "ret": 9.63,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 10:10:00",
+          "title": "With FDA nod, Regeneron brings an RNAi drug to autoimmune disease",
+          "event_class": "gate"
+        },
+        {
+          "ticker": "ALNY",
+          "direction": "up",
+          "ret": 9.63,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-20 07:00:00",
+          "title": "Alnylam to Webcast Presentations at Upcoming December Investor Conferences",
+          "event_class": "gate"
         },
         {
           "ticker": "HALO",
@@ -114491,6 +115031,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "SKHY",
+          "direction": "up",
+          "ret": 8.35,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 18:36:02",
+          "title": "Record profits but record outflows: 'Sell Korea' trade stalks Seoul market",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "PBYI",
           "direction": "up",
           "ret": 8.34,
@@ -115442,6 +115991,15 @@
           "entry_date": "2026-08-13",
           "published_at": "2026-08-12 14:20:00",
           "title": "Will Trump accounts and grandparent 529s bring down the price of college in the future?",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "TEN",
+          "direction": "up",
+          "ret": 8.07,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 17:12:14",
+          "title": "TEN Posts Record Q3 On Surging Tanker Rates And Vessel-Sale Gains, Doubles Its Dividend, But Utilization, Costs And Backlog Show Strain",
           "event_class": "print_vs_priced"
         },
         {
@@ -117479,6 +118037,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "FUTU",
+          "direction": "up",
+          "ret": 7.5,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 14:14:54",
+          "title": "Moomoo CEO says retail investors used options to hedge, position for Anthropic IPO",
+          "event_class": "listing_flow"
+        },
+        {
           "ticker": "BBD",
           "direction": "down",
           "ret": -7.49,
@@ -118262,6 +118829,15 @@
           "event_class": "peer_spill"
         },
         {
+          "ticker": "FRO",
+          "direction": "up",
+          "ret": 7.27,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-20 05:20:57",
+          "title": "BJ's Wholesale headlines earnings slate",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "FDXF",
           "direction": "up",
           "ret": 7.26,
@@ -118368,6 +118944,24 @@
           "published_at": "2026-08-06 19:18:34",
           "title": "Mativ Holdings Inc (MATV) (Q2 2026) Earnings Call Highlights: Record EBITDA and Strategic ...",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "MATX",
+          "direction": "down",
+          "ret": -7.2,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 14:07:00",
+          "title": "Port Workers in L.A. and Long Beach Poised to Strike. Here's Who Will Feel the Pain.",
+          "event_class": "labor_stop"
+        },
+        {
+          "ticker": "MATX",
+          "direction": "down",
+          "ret": -7.2,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 14:07:00",
+          "title": "Port Workers in L.A. and Long Beach Poised to Strike. Here's Who Will Feel the Pain.",
+          "event_class": "labor_stop"
         },
         {
           "ticker": "NEU",
@@ -119223,6 +119817,15 @@
           "published_at": "2026-11-04 20:44:48",
           "title": "The ONE Group Reports Positive 3Q Transaction Growth, Stronger Cash Flow",
           "event_class": "guidance"
+        },
+        {
+          "ticker": "BAI",
+          "direction": "up",
+          "ret": 7.02,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 17:35:00",
+          "title": "Anthropic's IPO Was a Success, but You Don't Need to Chase the Stock",
+          "event_class": "listing_flow"
         },
         {
           "ticker": "APP",
@@ -122060,6 +122663,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "DAO",
+          "direction": "down",
+          "ret": -6.46,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 17:11:15",
+          "title": "Youdao Stays Profitable, But Q3 Revenue Turns Lower In All Three Segments",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "ATEX",
           "direction": "down",
           "ret": -6.45,
@@ -122895,6 +123507,51 @@
           "published_at": "2026-11-02 02:36:34",
           "title": "POSCO Holdings Q3 profit misses estimates as lithium weakness hits battery unit",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "NVDA",
+          "direction": "up",
+          "ret": 6.29,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 16:21:28",
+          "title": "Nvidia, Broadcom, and Micron stocks decline as Anthropic goes public",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "NVDA",
+          "direction": "up",
+          "ret": 6.29,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 15:44:06",
+          "title": "Nvidia Up 8.9% After a Strong Anthropic IPO? Thats What Tilts New Investing Tool Modeled",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "NVDA",
+          "direction": "up",
+          "ret": 6.29,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 16:05:00",
+          "title": "Docusign to Announce Third Quarter Fiscal 2027 Financial Results on December 3, 2026",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "NVDA",
+          "direction": "up",
+          "ret": 6.29,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 16:21:28",
+          "title": "Nvidia, Broadcom, and Micron stocks decline as Anthropic goes public",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "NVDA",
+          "direction": "up",
+          "ret": 6.29,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-20 07:20:04",
+          "title": "Nasdaq Futures Slide, Anthropic Shares Reverse IPO Gains  LITE, IREN, SNDK, NVDA In Focus",
+          "event_class": "listing_flow"
         },
         {
           "ticker": "TU",
@@ -125426,6 +126083,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "IREN",
+          "direction": "up",
+          "ret": 5.83,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-20 07:20:04",
+          "title": "Nasdaq Futures Slide, Anthropic Shares Reverse IPO Gains  LITE, IREN, SNDK, NVDA In Focus",
+          "event_class": "listing_flow"
+        },
+        {
           "ticker": "UPST",
           "direction": "up",
           "ret": 5.82,
@@ -125541,6 +126207,15 @@
           "published_at": "2026-11-06 13:25:56",
           "title": "Cloudflare earnings analysis: questions answered and next catalysts",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "AS",
+          "direction": "up",
+          "ret": 5.8,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-20 06:21:50",
+          "title": "Amer Sports raises FY outlook on positive sales momentum",
+          "event_class": "guidance"
         },
         {
           "ticker": "HYLN",
@@ -126830,6 +127505,33 @@
           "event_class": "peer_spill"
         },
         {
+          "ticker": "XOVR",
+          "direction": "up",
+          "ret": 5.57,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 22:46:43",
+          "title": "Anthropic Soared in Its IPO. The ETFs That Held It Didnt",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "XOVR",
+          "direction": "up",
+          "ret": 5.57,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 22:46:43",
+          "title": "Anthropic Soared in Its IPO. The ETFs That Held It Didnt",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "XOVR",
+          "direction": "up",
+          "ret": 5.57,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 22:46:43",
+          "title": "Anthropic Soared in Its IPO. The ETFs That Held It Didnt",
+          "event_class": "listing_flow"
+        },
+        {
           "ticker": "OBAI",
           "direction": "down",
           "ret": -5.56,
@@ -126909,6 +127611,15 @@
           "published_at": "2026-09-10 16:15:00",
           "title": "Dexcom Appoints Glenn Boehnlein to Board of Directors",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "ARKK",
+          "direction": "up",
+          "ret": 5.55,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-20 08:59:00",
+          "title": "Cathie Wood Loaded Up On Anthropics Stock During IPO",
+          "event_class": "listing_flow"
         },
         {
           "ticker": "UFPT",
@@ -128277,6 +128988,15 @@
           "published_at": "2026-09-16 08:30:05",
           "title": "Should Record Revenue Make IonQ Stock Feel Safer?",
           "event_class": "gate"
+        },
+        {
+          "ticker": "AMGN",
+          "direction": "up",
+          "ret": 5.3,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-20 01:46:27",
+          "title": "Ondo, Securitize, Robinhood, xStocks Rush to Tokenize Anthropic IPO on Day 1",
+          "event_class": "listing_flow"
         },
         {
           "ticker": "KDP",
@@ -129699,6 +130419,33 @@
           "published_at": "2026-10-29 13:51:00",
           "title": "Night of the Living Tariff Refund: Why Polaris Stock Refuses to Die",
           "event_class": "guidance"
+        },
+        {
+          "ticker": "WSM",
+          "direction": "down",
+          "ret": -5.05,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 13:11:00",
+          "title": "Williams-Sonoma Stock Is Worst in S&P 500 Today. It's Another Victim of the Housing Slump.",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "WSM",
+          "direction": "down",
+          "ret": -5.05,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 13:11:00",
+          "title": "Williams-Sonoma Stock Is Worst in S&P 500 Today. It's Another Victim of the Housing Slump.",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "WSM",
+          "direction": "down",
+          "ret": -5.05,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 13:11:00",
+          "title": "Williams-Sonoma Stock Is Worst in S&P 500 Today. It's Another Victim of the Housing Slump.",
+          "event_class": "print_vs_priced"
         },
         {
           "ticker": "AR",
@@ -132268,6 +133015,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "ZS",
+          "direction": "up",
+          "ret": 28.48,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 16:16:00",
+          "title": "Bridgewater Warns of AI Security Risk as Anthropic Shares Rise in Debut",
+          "event_class": "peer_spill"
+        },
+        {
           "ticker": "NDLS",
           "direction": "up",
           "ret": 28.45,
@@ -133984,6 +134740,60 @@
           "entry_date": "2026-08-14",
           "published_at": "2026-08-14 08:30:00",
           "title": "MDxHealth S.A. Q2 2026 Earnings Call Summary",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "KSS",
+          "direction": "up",
+          "ret": 22.16,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 11:00:05",
+          "title": "The Week Ahead: Thanksgiving Week Brings More Inflation Data",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "KSS",
+          "direction": "up",
+          "ret": 22.16,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 11:00:05",
+          "title": "The Week Ahead: Thanksgiving Week Brings More Inflation Data",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "KSS",
+          "direction": "up",
+          "ret": 22.16,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 11:00:05",
+          "title": "The Week Ahead: Thanksgiving Week Brings More Inflation Data",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "KSS",
+          "direction": "up",
+          "ret": 22.16,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 11:00:05",
+          "title": "The Week Ahead: Thanksgiving Week Brings More Inflation Data",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "KSS",
+          "direction": "up",
+          "ret": 22.16,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 11:00:05",
+          "title": "The Week Ahead: Thanksgiving Week Brings More Inflation Data",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "KSS",
+          "direction": "up",
+          "ret": 22.16,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 11:00:05",
+          "title": "The Week Ahead: Thanksgiving Week Brings More Inflation Data",
           "event_class": "print_vs_priced"
         },
         {
@@ -136460,6 +137270,15 @@
           "published_at": "2026-08-10 06:00:00",
           "title": "Greenwich LifeSciences Extends Lock-up of Directors and Officers to January 31, 2027",
           "event_class": "listing_flow"
+        },
+        {
+          "ticker": "TDTH",
+          "direction": "down",
+          "ret": -17.5,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 09:45:00",
+          "title": "Trident Secures US$15 Million Private Placement at US$1.50 per Share to Fund Expansion into Energy Infrastructure for Data Centres",
+          "event_class": "dilution"
         },
         {
           "ticker": "SECZ",
@@ -142195,6 +143014,51 @@
           "event_class": "guidance"
         },
         {
+          "ticker": "PLTR",
+          "direction": "up",
+          "ret": 12.48,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 13:00:00",
+          "title": "Forget data centers. The next great AI stocks are hiding in plain sight in these four sectors.",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "PLTR",
+          "direction": "up",
+          "ret": 12.48,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 13:00:00",
+          "title": "Forget data centers. The next great AI stocks are hiding in plain sight in these four sectors.",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "PLTR",
+          "direction": "up",
+          "ret": 12.48,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 13:00:00",
+          "title": "Forget data centers. The next great AI stocks are hiding in plain sight in these four sectors.",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "PLTR",
+          "direction": "up",
+          "ret": 12.48,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-20 08:30:00",
+          "title": "Ondas, Palantir and Regna AI Host Key Defense Technology Leaders to Accelerate the Path from AI Innovation to Fielded Capability",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "PLTR",
+          "direction": "up",
+          "ret": 12.48,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-20 08:30:00",
+          "title": "Ondas, Palantir and Regna AI Host Key Defense Technology Leaders to Accelerate the Path from AI Innovation to Fielded Capability",
+          "event_class": "listing_flow"
+        },
+        {
           "ticker": "NCLD",
           "direction": "up",
           "ret": 12.47,
@@ -142897,6 +143761,78 @@
           "event_class": "guidance"
         },
         {
+          "ticker": "WDC",
+          "direction": "up",
+          "ret": 12.06,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 17:40:39",
+          "title": "Is Tech in a Bear Market? 20 Tech Stocks Fall Up to 76% From Highs",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "WDC",
+          "direction": "up",
+          "ret": 12.06,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 17:40:39",
+          "title": "Is Tech in a Bear Market? 20 Tech Stocks Fall Up to 76% From Highs",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "WDC",
+          "direction": "up",
+          "ret": 12.06,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 17:40:39",
+          "title": "Is Tech in a Bear Market? 20 Tech Stocks Fall Up to 76% From Highs",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "WDC",
+          "direction": "up",
+          "ret": 12.06,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 17:40:39",
+          "title": "Is Tech in a Bear Market? 20 Tech Stocks Fall Up to 76% From Highs",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "WDC",
+          "direction": "up",
+          "ret": 12.06,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 17:40:39",
+          "title": "Is Tech in a Bear Market? 20 Tech Stocks Fall Up to 76% From Highs",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "WDC",
+          "direction": "up",
+          "ret": 12.06,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 17:40:39",
+          "title": "Is Tech in a Bear Market? 20 Tech Stocks Fall Up to 76% From Highs",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "WDC",
+          "direction": "up",
+          "ret": 12.06,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 17:40:39",
+          "title": "Is Tech in a Bear Market? 20 Tech Stocks Fall Up to 76% From Highs",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "WDC",
+          "direction": "up",
+          "ret": 12.06,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-19 17:40:39",
+          "title": "Is Tech in a Bear Market? 20 Tech Stocks Fall Up to 76% From Highs",
+          "event_class": "listing_flow"
+        },
+        {
           "ticker": "PACB",
           "direction": "down",
           "ret": -12.05,
@@ -143327,6 +144263,15 @@
           "published_at": "2026-09-02 12:34:04",
           "title": "What's the Real Fuel for Apple Stock's Next Climb?",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "IESC",
+          "direction": "up",
+          "ret": 11.91,
+          "entry_date": "2026-11-20",
+          "published_at": "2026-11-20 07:45:00",
+          "title": "IES Holdings Reports Fiscal 2026 Fourth Quarter and Full Year Results; Board Authorizes Additional $350 Million for Share Repurchase Program",
+          "event_class": "capital_return"
         },
         {
           "ticker": "CTKB",
@@ -147113,7 +148058,7 @@
     "agree_5d": true,
     "ret_20d": 2.11,
     "agree_20d": true,
-    "note": "window open (1-6m not elapsed; through 2026-11-27)",
+    "note": "window open (1-6m not elapsed; through 2026-11-30)",
     "clock_rule": "Friday 2026-09-18 16:01 is after the cash close. Entry is Monday 2026-09-21 open→close for 0-1d, never Friday cash. Published at/after 09:30 ET (09:30+30m included) waits for the next RTH."
   },
   "harvest_source_mix": {
@@ -147135,29 +148080,29 @@
     "hit_rates": {
       "singleton": {
         "0-1d": {
-          "hits": 936,
-          "n": 1968,
-          "hit_rate": 0.4756
+          "hits": 937,
+          "n": 1972,
+          "hit_rate": 0.4752
         },
         "2d": {
-          "hits": 952,
-          "n": 1948,
-          "hit_rate": 0.4887
+          "hits": 961,
+          "n": 1963,
+          "hit_rate": 0.4896
         },
         "3d": {
-          "hits": 920,
-          "n": 1925,
+          "hits": 931,
+          "n": 1948,
           "hit_rate": 0.4779
         },
         "4d": {
-          "hits": 926,
-          "n": 1894,
-          "hit_rate": 0.4889
+          "hits": 934,
+          "n": 1925,
+          "hit_rate": 0.4852
         },
         "5d": {
-          "hits": 917,
-          "n": 1858,
-          "hit_rate": 0.4935
+          "hits": 940,
+          "n": 1892,
+          "hit_rate": 0.4968
         }
       },
       "converge": {
@@ -147167,9 +148112,9 @@
           "hit_rate": 0.5122
         },
         "2d": {
-          "hits": 87,
-          "n": 204,
-          "hit_rate": 0.4265
+          "hits": 88,
+          "n": 205,
+          "hit_rate": 0.4293
         },
         "3d": {
           "hits": 92,
@@ -147182,9 +148127,9 @@
           "hit_rate": 0.4412
         },
         "5d": {
-          "hits": 89,
-          "n": 198,
-          "hit_rate": 0.4495
+          "hits": 92,
+          "n": 204,
+          "hit_rate": 0.451
         }
       },
       "clash": {
@@ -147505,7 +148450,7 @@
         "direction": "up",
         "ret_1d": -12.53,
         "ret_2d": 8.26,
-        "ret_5d": null,
+        "ret_5d": 6.29,
         "titles": [
           "Nvidia, Broadcom, and Micron stocks decline as Anthropic goes public",
           "Nvidia Up 8.9% After a Strong Anthropic IPO? Thats What Tilts New Investing Tool Modeled",
