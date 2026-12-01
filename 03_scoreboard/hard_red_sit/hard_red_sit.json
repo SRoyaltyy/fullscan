@@ -2901,7 +2901,7 @@
   },
   "per_sleeve": {
     "tag": "RESEARCH",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "live_sit": true,
     "keep_bar_unchanged": true,
     "n_sit": 1,
@@ -2929,7 +2929,7 @@
             "side": "long",
             "open": null,
             "px": 64.8,
-            "px_src": "session_export+elite_live_skipped",
+            "px_src": "preopen_export",
             "low": null,
             "scoops": {
               "0.5": {
@@ -2965,7 +2965,7 @@
             "side": "long",
             "open": null,
             "px": 59.76,
-            "px_src": "session_export+elite_live_skipped",
+            "px_src": "preopen_export",
             "low": null,
             "scoops": {
               "0.5": {
@@ -3001,7 +3001,7 @@
             "side": "long",
             "open": null,
             "px": 5.31,
-            "px_src": "session_export+elite_live_skipped",
+            "px_src": "preopen_export",
             "low": null,
             "scoops": {
               "0.5": {
@@ -3037,7 +3037,7 @@
             "side": "long",
             "open": null,
             "px": 21.21,
-            "px_src": "session_export+elite_live_skipped",
+            "px_src": "preopen_export",
             "low": null,
             "scoops": {
               "0.5": {
@@ -3073,7 +3073,7 @@
             "side": "long",
             "open": null,
             "px": 41.71,
-            "px_src": "session_export+elite_live_skipped",
+            "px_src": "preopen_export",
             "low": null,
             "scoops": {
               "0.5": {
@@ -3109,7 +3109,7 @@
             "side": "long",
             "open": null,
             "px": 136.8,
-            "px_src": "session_export+elite_live_skipped",
+            "px_src": "preopen_export",
             "low": null,
             "scoops": {
               "0.5": {
@@ -3145,7 +3145,7 @@
             "side": "long",
             "open": null,
             "px": 63.99,
-            "px_src": "session_export+elite_live_skipped",
+            "px_src": "preopen_export",
             "low": null,
             "scoops": {
               "0.5": {
@@ -3181,7 +3181,7 @@
             "side": "long",
             "open": null,
             "px": 61.37,
-            "px_src": "session_export+elite_live_skipped",
+            "px_src": "preopen_export",
             "low": null,
             "scoops": {
               "0.5": {
@@ -3217,7 +3217,7 @@
             "side": "long",
             "open": null,
             "px": 14.21,
-            "px_src": "session_export+elite_live_skipped",
+            "px_src": "preopen_export",
             "low": null,
             "scoops": {
               "0.5": {
@@ -3253,7 +3253,7 @@
             "side": "long",
             "open": null,
             "px": 36.41,
-            "px_src": "session_export+elite_live_skipped",
+            "px_src": "preopen_export",
             "low": null,
             "scoops": {
               "0.5": {
@@ -3289,7 +3289,7 @@
             "side": "long",
             "open": null,
             "px": 6.41,
-            "px_src": "session_export+elite_live_skipped",
+            "px_src": "preopen_export",
             "low": null,
             "scoops": {
               "0.5": {
@@ -3325,7 +3325,7 @@
             "side": "long",
             "open": null,
             "px": 66.88,
-            "px_src": "session_export+elite_live_skipped",
+            "px_src": "preopen_export",
             "low": null,
             "scoops": {
               "0.5": {
