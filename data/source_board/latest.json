@@ -1,6 +1,6 @@
 {
- "date": "2026-11-30",
- "generated_at": "2026-11-30T09:54:18.105450+00:00",
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T03:54:33.195608+00:00",
  "catalog": {
   "generated_at": "2026-11-28T20:56:46.102906+00:00",
   "channels": 365,
@@ -34,55 +34,73 @@
   }
  },
  "collect": {
-  "generated_at": "2026-11-30T09:53:56.718352+00:00",
+  "generated_at": "2026-12-01T03:54:14.315486+00:00",
   "enabled_sources": 119,
   "sources_ok": 118,
   "sources_failed": 1,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 1772,
-   "old": 1281,
-   "future": 0,
-   "undated": 281,
-   "new": 164,
-   "duplicates": 327
+   "observed": 2013,
+   "old": 1367,
+   "future": 8,
+   "undated": 360,
+   "new": 107,
+   "duplicates": 531
   },
-  "current_dated_documents": 238
+  "current_dated_documents": 293
  },
  "new_today": {
-  "count": 164,
+  "count": 107,
   "by_source": {
-   "us-federal-register": 143,
-   "in-rbi-cc71120b98": 8,
-   "jp-boj-d488538690": 3,
-   "ch-snb-b0f42db828": 3,
-   "de-bundesbank-027ac4024f": 2,
-   "uk-govuk-consultation_outcome": 1,
-   "us-occ-6f63126133": 1,
-   "uk-boe-4feb372611": 1,
-   "se-riksbank-8ea6f8481e": 1,
-   "no-norges-5079edc79e": 1
+   "uk-govuk-regulation": 17,
+   "us-doj-b3d27e1dc3": 17,
+   "uk-govuk-consultation_outcome": 11,
+   "eu-commission-07d4f58ccf": 10,
+   "in-rbi-cc71120b98": 10,
+   "in-rbi-738b09bded": 4,
+   "uk-govuk-decision": 3,
+   "us-govinfo-dcpd": 3,
+   "us-fda-03f7703006": 3,
+   "eu-council-9d9e9444da": 3,
+   "jp-meti-index": 3,
+   "us-white-house-0691096d16": 2,
+   "us-itc-index": 2,
+   "eu-ecb-991c113079": 2,
+   "uk-fca-7b9977ec8e": 2,
+   "ca-boc-a5cb9e38c1": 2,
+   "us-doj-e05071794d": 1,
+   "us-fdic-index": 1,
+   "us-fda-2cdcdcca63": 1,
+   "us-fda-5696b24295": 1,
+   "us-fcc-685c5e7dd2": 1,
+   "us-fcc-eeb7d739be": 1,
+   "us-dol-99f477805a": 1,
+   "us-nlrb-7c63020d7d": 1,
+   "eu-esma-73e01d4013": 1,
+   "eu-eba-60bdc59843": 1,
+   "cn-state-council-index": 1,
+   "de-bundesbank-027ac4024f": 1,
+   "de-bundesbank-e5b1c4a067": 1
   },
   "by_class": {
-   "routine": 132,
-   "high": 16,
-   "watch": 15,
+   "routine": 54,
+   "high": 10,
+   "docket": 5,
+   "watch": 37,
    "noise": 1
   }
  },
  "parsed_today": {
-  "count": 50,
+  "count": 3,
   "by_class": {
-   "high": 16,
-   "routine": 18,
-   "watch": 15,
-   "noise": 1
+   "routine": 1,
+   "watch": 2
   }
  },
  "n_failures": 1,
  "dates": [
-  "2026-11-30"
+  "2026-12-01"
  ],
- "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2026-11-30.json",
+ "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2026-12-01.json",
  "pages": "https://sroyaltyy.github.io/fullscan/dashboard/source-board/"
 }
