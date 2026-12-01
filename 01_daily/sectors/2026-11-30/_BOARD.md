@@ -1,6 +1,6 @@
 # Sector Board — 2026-11-30
 
-Generated: **2026-12-01T16:52:38.578142-05:00** (America/New_York)
+Generated: **2026-12-01T17:10:37.992495-05:00** (America/New_York)
 
 Birds-eye of all 11 Finviz sectors. Individual write-ups live next to this file (`technology_predict.md`, etc.).
 

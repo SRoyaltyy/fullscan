@@ -1,6 +1,6 @@
 # News Actions — Backtest Report
 
-_Generated 2026-12-01 16:56 EST_
+_Generated 2026-12-01 17:11 EST_
 
 How to read this: each section is one prediction day. **Entry** is the open of the first trading day at/after the signal timestamp (same day if the signal ran pre-market, next day otherwise). A buy is `ever ✓` if price traded ABOVE the entry open at any point within the tracked window (up to 14 trading days); a sell/short is `ever ✓` if price traded BELOW it. `now%` is the return at the latest close in the window.
 
@@ -53,9 +53,9 @@ Entry: **2026-12-01** open — window through **2026-12-01** (still open)
 | SKYW | sell | -5.2 | 81.15 | 2026-12-01 | -1.85 | +1.44 (2026-12-01) | ✓ |
 | ALGT | sell | -5.2 | 95.32 | 2026-12-01 | -1.13 | +1.40 (2026-12-01) | ✓ |
 | FSLR | sell | -4.4 | 152.2 | 2026-12-01 | -2.22 | +2.57 (2026-12-01) | ✓ |
-| ENPH | sell | -4.4 | 22.555 | 2026-12-01 | -0.24 | +2.63 (2026-12-01) | ✓ |
+| ENPH | sell | -4.4 | 22.44 | 2026-12-01 | -0.75 | +2.11 (2026-12-01) | ✓ |
 | NXT | sell | -4.4 | 75.16 | 2026-12-01 | -4.52 | +1.69 (2026-12-01) | ✓ |
-| RUN | sell | -4.4 | 6.92 | 2026-12-01 | -3.22 | +0.29 (2026-12-01) | ✓ |
+| RUN | sell | -4.4 | 6.935 | 2026-12-01 | -3.01 | +0.51 (2026-12-01) | ✓ |
 | ARRY | sell | -4.4 | 4.5 | 2026-12-01 | -7.98 | +1.12 (2026-12-01) | ✓ |
 | SHLS | sell | -4.4 | 7.7 | 2026-12-01 | -9.20 | +1.58 (2026-12-01) | ✓ |
 | CEG | buy | +4.0 | 244.0 | 2026-12-01 | +3.86 | +4.09 (2026-12-01) | ✓ |
@@ -100,10 +100,10 @@ Entry: **2026-12-01** open — window through **2026-12-01** (still open)
 | CNL | sell | -1.1 | 10.37 | 2026-12-01 | +0.10 | +1.62 (2026-12-01) | ✓ |
 | RGLD | sell | -1.1 | 255.72 | 2026-12-01 | +1.20 | +2.01 (2026-12-01) | ✓ |
 | ASML | sell | -0.2 | 1324.75 | 2026-12-01 | -0.58 | +2.51 (2026-12-01) | ✓ |
-| AMAT | sell | -0.2 | 339.23 | 2026-12-01 | -1.83 | +2.07 (2026-12-01) | ✓ |
+| AMAT | sell | -0.2 | 339.65 | 2026-12-01 | -1.71 | +2.19 (2026-12-01) | ✓ |
 | LRCX | sell | -0.2 | 202.37 | 2026-12-01 | -2.30 | +1.80 (2026-12-01) | ✓ |
 | ONTO | sell | -0.2 | 196.99 | 2026-12-01 | -0.39 | +3.83 (2026-12-01) | ✓ |
-| AMKR | sell | -0.2 | 36.94 | 2026-12-01 | -0.03 | +3.33 (2026-12-01) | ✓ |
+| AMKR | sell | -0.2 | 36.57 | 2026-12-01 | -1.03 | +2.29 (2026-12-01) | ✓ |
 | ICHR | sell | -0.2 | 28.0 | 2026-12-01 | -2.41 | +5.30 (2026-12-01) | ✓ |
 | NANO | sell | -0.2 | 3.84 | 2026-12-01 | -1.54 | +2.13 (2026-12-01) | ✓ |
 | KLAC | sell | -0.2 | 150.065 | 2026-12-01 | -1.70 | +3.02 (2026-12-01) | ✓ |
