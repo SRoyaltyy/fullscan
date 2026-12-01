@@ -1,6 +1,6 @@
 # News Actions — Backtest Report
 
-_Generated 2026-12-01 17:11 EST_
+_Generated 2026-12-01 17:14 EST_
 
 How to read this: each section is one prediction day. **Entry** is the open of the first trading day at/after the signal timestamp (same day if the signal ran pre-market, next day otherwise). A buy is `ever ✓` if price traded ABOVE the entry open at any point within the tracked window (up to 14 trading days); a sell/short is `ever ✓` if price traded BELOW it. `now%` is the return at the latest close in the window.
 
@@ -55,7 +55,7 @@ Entry: **2026-12-01** open — window through **2026-12-01** (still open)
 | FSLR | sell | -4.4 | 152.2 | 2026-12-01 | -2.22 | +2.57 (2026-12-01) | ✓ |
 | ENPH | sell | -4.4 | 22.44 | 2026-12-01 | -0.75 | +2.11 (2026-12-01) | ✓ |
 | NXT | sell | -4.4 | 75.16 | 2026-12-01 | -4.52 | +1.69 (2026-12-01) | ✓ |
-| RUN | sell | -4.4 | 6.935 | 2026-12-01 | -3.01 | +0.51 (2026-12-01) | ✓ |
+| RUN | sell | -4.4 | 6.92 | 2026-12-01 | -3.22 | +0.29 (2026-12-01) | ✓ |
 | ARRY | sell | -4.4 | 4.5 | 2026-12-01 | -7.98 | +1.12 (2026-12-01) | ✓ |
 | SHLS | sell | -4.4 | 7.7 | 2026-12-01 | -9.20 | +1.58 (2026-12-01) | ✓ |
 | CEG | buy | +4.0 | 244.0 | 2026-12-01 | +3.86 | +4.09 (2026-12-01) | ✓ |

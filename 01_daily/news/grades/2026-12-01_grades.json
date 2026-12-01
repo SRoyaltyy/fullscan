@@ -701,14 +701,14 @@
         "tariff_semis_solar"
       ],
       "entry_date": "2026-12-01",
-      "entry_open": 6.935,
+      "entry_open": 6.92,
       "window_through": "2026-12-01",
       "trading_days_elapsed": 0,
       "complete": false,
       "latest_close": 7.15,
-      "current_return_pct": -3.01,
+      "current_return_pct": -3.22,
       "horizon_returns_pct": {},
-      "mfe_pct": 0.51,
+      "mfe_pct": 0.29,
       "mfe_day": "2026-12-01",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-01"
@@ -2072,7 +2072,7 @@
         "n": 47,
         "wins": 47,
         "win_rate": 100.0,
-        "avg": 1.93
+        "avg": 1.92
       },
       "close_5d": null
     }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T17:11:49.357991-05:00",
+  "updated_at": "2026-12-01T17:14:42.149350-05:00",
   "grading_rule": {
     "entry": "open of first trading day at/after generated_at (same day if signal < 09:30 ET, else next day)",
     "window_trading_days": 14,
@@ -154253,14 +154253,14 @@
         "tariff_semis_solar"
       ],
       "entry_date": "2026-12-01",
-      "entry_open": 6.935,
+      "entry_open": 6.92,
       "window_through": "2026-12-01",
       "trading_days_elapsed": 0,
       "complete": false,
       "latest_close": 7.15,
-      "current_return_pct": -3.01,
+      "current_return_pct": -3.22,
       "horizon_returns_pct": {},
-      "mfe_pct": 0.51,
+      "mfe_pct": 0.29,
       "mfe_day": "2026-12-01",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-01"
