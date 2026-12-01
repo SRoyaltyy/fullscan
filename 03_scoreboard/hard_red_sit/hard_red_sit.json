@@ -2925,10 +2925,10 @@
         "short_only": [],
         "dip_scoop": [
           {
-            "ticker": "BHR",
+            "ticker": "SU",
             "side": "long",
             "open": null,
-            "px": 1.76,
+            "px": 64.8,
             "px_src": "session_export+elite_live_skipped",
             "low": null,
             "scoops": {
@@ -2961,10 +2961,10 @@
             "tag": "RESEARCH"
           },
           {
-            "ticker": "KXIN",
+            "ticker": "KNTK",
             "side": "long",
             "open": null,
-            "px": 2.5,
+            "px": 59.76,
             "px_src": "session_export+elite_live_skipped",
             "low": null,
             "scoops": {
@@ -2997,10 +2997,10 @@
             "tag": "RESEARCH"
           },
           {
-            "ticker": "EMBC",
+            "ticker": "IRWD",
             "side": "long",
             "open": null,
-            "px": 8.15,
+            "px": 5.31,
             "px_src": "session_export+elite_live_skipped",
             "low": null,
             "scoops": {
@@ -3033,10 +3033,10 @@
             "tag": "RESEARCH"
           },
           {
-            "ticker": "ALXO",
+            "ticker": "VOR",
             "side": "long",
             "open": null,
-            "px": 1.42,
+            "px": 21.21,
             "px_src": "session_export+elite_live_skipped",
             "low": null,
             "scoops": {

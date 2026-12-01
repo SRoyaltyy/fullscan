@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30T19:12:28.507223-05:00",
+ "generated_at": "2026-11-30T23:56:11.339310-05:00",
  "stance_vocabulary": [
   "favorable",
   "neutral",
@@ -20,13 +20,13 @@
   "dgs10_current": 4.94,
   "dollar": "strong",
   "dollar_source": "dxy",
-  "dxy_pct_1d": 0.4,
+  "dxy_pct_1d": 0.35,
   "vix_ratio": 0.97,
   "vix_spot": 21.96,
   "vix_delta_1d": -1.85,
   "vix_ratio_source": "vix/vix3m",
   "vix": "falling",
-  "oil_pct_1d": -0.84,
+  "oil_pct_1d": 0.7,
   "oil": "flat",
   "fear_greed": null,
   "fear_greed_label": null,
