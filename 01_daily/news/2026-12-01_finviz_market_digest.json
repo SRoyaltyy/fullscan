@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T04:50:41.938206-05:00",
+  "timezone": "America/New_York",
+  "source": "live",
+  "source_url": "https://elite.finviz.com/",
+  "archive_snapshot_ts": null,
+  "archive_snapshot_at": null,
+  "archive_url": null,
+  "clock_legal": true,
+  "clock_same_morning": true,
+  "clock_use": "same_morning",
+  "clock_legal_for": "2026-12-01",
+  "clock_rule": "Live: Generated must be before 09:30 ET on this date or leave missing. Wayback: capture before 09:30 ET that day is legal for that morning's Pre-Open. Afternoon Wayback is legal for the NEXT session open only (prior-day close recap), marked by clock_legal_for. Gaps stay gaps. Capture only — not tape_anchor / predict / #210.",
+  "kind": "finviz_homepage_market_digest",
+  "represents": "Finviz homepage market-day prose. Same-morning Pre-Open when Generated is before 09:30 ET; afternoon Wayback is a prior-day close recap legal for the next session only. Not quote-page ticker blurbs.",
+  "error": null,
+  "headline": "US stocks set to open higher as futures gain with oil advancing on Middle East tensions ahead of ISM and JOLTS data",
+  "raw_text": "- S&P 500 futures (@ES) rise about 0.3%, Dow Jones futures (@YM) gain about 0.3%, Nasdaq 100 futures (@NQ) climb about 0.3%, and Russell 2000 futures (@ER2) advance about 0.4%, with small-caps slightly outperforming pre-market.\n- Crypto-linked stocks rally, with MicroStrategy (MSTR) up about 9% after the MSCI deletion takes effect and Bitcoin (@BTC) retakes $60,000, Coinbase (COIN) gaining about 7% after Jefferies initiated coverage with a Buy rating, Robinhood (HOOD) adding roughly 7%, Marathon Digital (MARA) up about 5% after completing its Long Ridge Energy acquisition, Riot Platforms (RIOT) adding around 3%, and Hut 8 (HUT) up about 3% after disclosing a proposed stockholder lawsuit settlement.\n- AI-related names rebound as Intel (INTC) rises about 1% pre-market, Marvell Technology (MRVL) gains about 2% ahead of its earnings report after the close, and Meta Platforms (META) edges higher after the European Commission closed two DSA investigation strands, helping it avoid a potential EU fine.\n- Small-cap stock SRTM (SRTM) jumps about 114% pre-market amid low-float chatter following a reverse split, with no clear new catalyst identified.\n- LICN (LICN) surges about 73% in early trading, extending its rally after Monday's Hong Kong capital announcement.\n- A router glitch reported at 4:14 AM ET by an F.A.A. contractor triggered a nationwide ground stop, a development that may weigh on airline and travel-related stocks.\n- Asian equity markets trade firmer with Japan’s Nikkei (@NKD) up 0.47% and Hong Kong’s Hang Seng gaining 0.92%, while European indices are modestly positive to mixed.\n- WTI crude futures (@CL) climb about 0.6% amid elevated Middle East tensions, adding support to energy-related shares.\n- The US data calendar features ISM Manufacturing PMI and JOLTS Job Openings at 10:00 AM ET, with investors also focused on this week’s payrolls and the Federal Reserve policy outlook.\n- Earnings before the bell include Copart (CPRT) and NIO (NIO), while Marvell Technology (MRVL), Okta (OKTA), and NetApp (NTAP) are scheduled to report after the close.",
+  "raw_summary_md": "- **S&P 500 futures** ([@ES](https://finviz.com/futures_charts?t=ES)) rise about 0.3%, **Dow Jones futures** ([@YM](https://finviz.com/futures_charts?t=YM)) gain about 0.3%, **Nasdaq 100 futures** ([@NQ](https://finviz.com/futures_charts?t=NQ)) climb about 0.3%, and **Russell 2000 futures** ([@ER2](https://finviz.com/futures_charts?t=ER2)) advance about 0.4%, with **small-caps slightly outperforming** pre-market.\n- Crypto-linked stocks rally, with **MicroStrategy** ([MSTR](https://finviz.com/quote?t=MSTR)) **up about 9%** after the MSCI deletion takes effect and **Bitcoin** ([@BTC](https://finviz.com/futures_charts?t=BTC)) retakes $60,000, **Coinbase** ([COIN](https://finviz.com/quote?t=COIN)) gaining about 7% after Jefferies initiated coverage with a Buy rating, **Robinhood** ([HOOD](https://finviz.com/quote?t=HOOD)) adding roughly 7%, **Marathon Digital** ([MARA](https://finviz.com/quote?t=MARA)) up about 5% after completing its Long Ridge Energy acquisition, **Riot Platforms** ([RIOT](https://finviz.com/quote?t=RIOT)) adding around 3%, and **Hut 8** ([HUT](https://finviz.com/quote?t=HUT)) up about 3% after disclosing a proposed stockholder lawsuit settlement.\n- AI-related names rebound as **Intel** ([INTC](https://finviz.com/quote?t=INTC)) rises about 1% pre-market, **Marvell Technology** ([MRVL](https://finviz.com/quote?t=MRVL)) gains about 2% ahead of its earnings report after the close, and **Meta Platforms** ([META](https://finviz.com/quote?t=META)) edges higher after the European Commission **closed two DSA investigation strands**, helping it avoid a potential EU fine.\n- Small-cap stock **SRTM** ([SRTM](https://finviz.com/quote?t=SRTM)) **jumps about 114%** pre-market amid low-float chatter following a reverse split, with no clear new catalyst identified.\n- **LICN** ([LICN](https://finviz.com/quote?t=LICN)) **surges about 73%** in early trading, extending its rally after Monday's Hong Kong capital announcement.\n- A router glitch reported at 4:14 AM ET by an F.A.A. contractor triggered a **nationwide ground stop**, a development that may weigh on airline and travel-related stocks.\n- Asian equity markets **trade firmer** with Japan’s **Nikkei** ([@NKD](https://finviz.com/futures_charts?t=NKD)) up 0.47% and Hong Kong’s Hang Seng gaining 0.92%, while European indices are modestly positive to mixed.\n- **WTI crude futures** ([@CL](https://finviz.com/futures_charts?t=CL)) **climb about 0.6%** amid elevated Middle East tensions, adding support to energy-related shares.\n- The US data calendar features **ISM Manufacturing PMI** and **JOLTS Job Openings** at 10:00 AM ET, with investors also focused on this week’s payrolls and the Federal Reserve policy outlook.\n- Earnings **before the bell** include **Copart** ([CPRT](https://finviz.com/quote?t=CPRT)) and **NIO** ([NIO](https://finviz.com/quote?t=NIO)), while **Marvell Technology** ([MRVL](https://finviz.com/quote?t=MRVL)), **Okta** ([OKTA](https://finviz.com/quote?t=OKTA)), and **NetApp** ([NTAP](https://finviz.com/quote?t=NTAP)) are scheduled to report **after the close**.",
+  "index_moves": [],
+  "oil": null,
+  "cpi": null,
+  "fed_odds": null,
+  "named_tickers": [
+    "MSTR",
+    "COIN",
+    "HOOD",
+    "MARA",
+    "RIOT",
+    "HUT",
+    "INTC",
+    "MRVL",
+    "META",
+    "SRTM",
+    "LICN",
+    "CPRT",
+    "NIO",
+    "OKTA",
+    "NTAP"
+  ],
+  "named_leaders": [
+    "MSTR",
+    "COIN",
+    "HOOD",
+    "MARA",
+    "RIOT",
+    "HUT",
+    "INTC",
+    "MRVL",
+    "META",
+    "SRTM",
+    "LICN",
+    "CPRT",
+    "NIO",
+    "OKTA",
+    "NTAP"
+  ],
+  "calendar": [
+    "LICN (LICN) surges about 73% in early trading, extending its rally after Monday's Hong Kong capital announcement.",
+    "The US data calendar features ISM Manufacturing PMI and JOLTS Job Openings at 10:00 AM ET, with investors also focused on this week’s payrolls and the Federal Reserve policy outlook."
+  ],
+  "prior_close": {
+    "spx": null,
+    "nasdaq": null,
+    "dow": null
+  },
+  "cpi_fed": {
+    "cpi": null,
+    "fed_odds": null
+  },
+  "next_session_calendar": {
+    "housing": false,
+    "retail": false,
+    "fed": true,
+    "bullets": [
+      "LICN (LICN) surges about 73% in early trading, extending its rally after Monday's Hong Kong capital announcement.",
+      "The US data calendar features ISM Manufacturing PMI and JOLTS Job Openings at 10:00 AM ET, with investors also focused on this week’s payrolls and the Federal Reserve policy outlook."
+    ],
+    "text": "LICN (LICN) surges about 73% in early trading, extending its rally after Monday's Hong Kong capital announcement. The US data calendar features ISM Manufacturing PMI and JOLTS Job Openings at 10:00 AM ET, with investors also focused on this week’s payrolls and the Federal Reserve policy outlook."
+  },
+  "earnings_slate": {
+    "tickers": [
+      "CPRT",
+      "NIO",
+      "MRVL",
+      "OKTA",
+      "NTAP"
+    ],
+    "text": "Earnings before the bell include Copart (CPRT) and NIO (NIO), while Marvell Technology (MRVL), Okta (OKTA), and NetApp (NTAP) are scheduled to report after the close."
+  },
+  "geo_grain": {
+    "geo": true,
+    "grain": false,
+    "flags": [
+      "geo"
+    ],
+    "text": "WTI crude futures (@CL) climb about 0.6% amid elevated Middle East tensions, adding support to energy-related shares."
+  },
+  "finviz_id": 356220,
+  "finviz_ticker": "$MARKET",
+  "finviz_published_at": "2026-12-01T04:37:54.807",
+  "finviz_source": "market_summary",
+  "finviz_sentiment": "good"
+}
