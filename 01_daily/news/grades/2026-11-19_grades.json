@@ -48,7 +48,7 @@
         "3d": -3.65,
         "5d": -2.27
       },
-      "mfe_pct": 0.33,
+      "mfe_pct": 0.34,
       "mfe_day": "2026-11-30",
       "ever_profitable": true,
       "first_profitable_day": "2026-11-19"
@@ -100,7 +100,7 @@
         "3d": -1.24,
         "5d": 0.27
       },
-      "mfe_pct": 2.98,
+      "mfe_pct": 2.99,
       "mfe_day": "2026-11-30",
       "ever_profitable": true,
       "first_profitable_day": "2026-11-19"
@@ -256,7 +256,7 @@
         "3d": 0.6,
         "5d": 2.4
       },
-      "mfe_pct": 3.88,
+      "mfe_pct": 3.9,
       "mfe_day": "2026-11-30",
       "ever_profitable": true,
       "first_profitable_day": "2026-11-19"
@@ -880,7 +880,7 @@
         "3d": -1.88,
         "5d": -2.74
       },
-      "mfe_pct": 0.29,
+      "mfe_pct": 0.27,
       "mfe_day": "2026-11-30",
       "ever_profitable": true,
       "first_profitable_day": "2026-11-19"
@@ -1062,8 +1062,8 @@
         "3d": 3.09,
         "5d": 3.09
       },
-      "mfe_pct": 6.76,
-      "mfe_day": "2026-11-23",
+      "mfe_pct": 7.14,
+      "mfe_day": "2026-11-30",
       "ever_profitable": true,
       "first_profitable_day": "2026-11-19"
     },
@@ -2425,8 +2425,8 @@
         "3d": -2.79,
         "5d": 0.56
       },
-      "mfe_pct": 1.4,
-      "mfe_day": "2026-11-27",
+      "mfe_pct": 1.9,
+      "mfe_day": "2026-11-30",
       "ever_profitable": true,
       "first_profitable_day": "2026-11-19"
     },
@@ -2829,7 +2829,7 @@
         "n": 39,
         "wins": 39,
         "win_rate": 100.0,
-        "avg": 8.13
+        "avg": 8.14
       },
       "close_5d": {
         "n": 39,
