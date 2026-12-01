@@ -1,6 +1,6 @@
 {
   "stage": "outcome",
-  "fetched_at": "2026-12-01T16:54:26.815533-05:00",
+  "fetched_at": "2026-12-01T17:12:53.941770-05:00",
   "fred": {
     "DGS30": {
       "available": true,
@@ -88,41 +88,41 @@
     "CL=F": {
       "available": true,
       "date": "2026-12-01",
-      "last": 86.35,
-      "pct_1d": 4.79
+      "last": 86.33,
+      "pct_1d": 4.77
     },
     "BZ=F": {
       "available": true,
       "date": "2026-12-01",
-      "last": 92.04,
-      "pct_1d": -3.78
+      "last": 92.0,
+      "pct_1d": -3.83
     },
     "GC=F": {
       "available": true,
       "date": "2026-12-01",
-      "last": 3631.4,
-      "pct_1d": -0.94
+      "last": 3632.0,
+      "pct_1d": -0.92
     },
     "DXY": {
       "available": true,
       "date": "2026-12-01",
       "source": "DX-Y.NYB",
-      "pct_1d": 0.34,
-      "pct_1m": 2.81
+      "pct_1d": 0.33,
+      "pct_1m": 2.8
     }
   },
   "futures": {
     "ES=F": {
       "available": true,
       "date": "2026-12-01",
-      "last": 7418.75,
-      "pct_1d": 0.92
+      "last": 7416.5,
+      "pct_1d": 0.89
     },
     "NQ=F": {
       "available": true,
       "date": "2026-12-01",
-      "last": 27550.0,
-      "pct_1d": 1.66
+      "last": 27545.0,
+      "pct_1d": 1.64
     }
   },
   "finviz_futures_tape": {
