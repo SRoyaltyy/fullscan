@@ -161,3 +161,5 @@ date,strat,side,rule,n_keep,n_add,n_drop,n_book_buy,mine_only_1d,n_bought,bought
 2026-11-27,boring_winners_overlay,sell,none,,,,,,0,,1,GORO,0,,0,,,,,,0,0,0,0,book SELL ∩ fade
 2026-11-30,boring_winners_overlay,buy,hot_ab_peer,0.0,5.0,0.0,0.0,,5,KNTK BBD VRSN ATAT RIG,11,A ADMA ALEC ANF BRBR EWTX GLOB KSS RKT RZLT XNCR,0,,5,,,,,,0,0,0,0,"1d BUY walk × mined stacks: keep / drop fade / swap stack-less / add gated extras → scalp `hot+ab+peer` (70.6% hit, small n)"
 2026-11-30,boring_winners_overlay,sell,fade,,,,,,3,EXFY CSIQ FUBO,0,,0,,3,,,,,,0,0,0,0,book SELL ∩ fade
+2026-12-01,boring_winners_overlay,buy,blue_white,0.0,4.0,0.0,0.0,,4,SM CORT TRAX IOVA,5,ATAT BBD KNTK RIG VRSN,0,,4,,,,,,0,0,0,0,1d BUY walk × mined stacks: keep / drop fade / swap stack-less / add gated extras → swing `blue+white` (white only with blue)
+2026-12-01,boring_winners_overlay,sell,none,,,,,,0,,3,CSIQ EXFY FUBO,0,,0,,,,,,0,0,0,0,book SELL ∩ fade
