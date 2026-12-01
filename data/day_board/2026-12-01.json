@@ -1623,6 +1623,14 @@
       "workflow": "Finviz ALL (GH-hosted Elite)",
       "run_id": "46701223103",
       "manifest": "research/input_freeze/2026-12-01/manifest.json"
+    },
+    {
+      "path": "01_daily/map_heat/2026-12-01_map_heat.json",
+      "at": "2026-12-01T12:35:14-05:00",
+      "commit_msg": "auto: finviz ALL (export+digest+groups+tape+colors) [2026-12-01]",
+      "workflow": "Finviz ALL (GH-hosted Elite)",
+      "run_id": "46701223103",
+      "manifest": "research/input_freeze/2026-12-01/manifest.json"
     }
   ]
 }
