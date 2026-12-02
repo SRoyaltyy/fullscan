@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T02:35:28.402744-05:00",
+  "generated_at": "2026-12-02T02:35:40.728435-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
@@ -90,7 +90,7 @@
       "inputs_ready": true,
       "n_req_ok": 1,
       "n_req": 1,
-      "n_opt_ok": 1,
+      "n_opt_ok": 3,
       "n_opt": 5,
       "files": [
         {
@@ -127,10 +127,10 @@
           "name": "Homepage warm-up JSON (*_finviz_market_digest)",
           "path": "01_daily/news/2026-12-02_finviz_market_digest.json",
           "role": "optional",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
+          "status": "OK",
+          "reason": "",
+          "size": 8608,
+          "said": "US stocks closed higher as AI trade steadied and semiconductors advanced while yields and oil climbed on firm ISM and jobs data amid news of Warren Buffett's death \u00b7 leaders CAH, NVDA, AMD, AVGO, MU, CBRS \u00b7 neutral",
           "bullets": []
         },
         {
@@ -138,11 +138,14 @@
           "name": "Homepage warm-up MD (*_finviz_market_digest)",
           "path": "01_daily/news/2026-12-02_finviz_market_digest.md",
           "role": "optional",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "OK",
+          "reason": "",
+          "size": 3776,
+          "said": "Finviz homepage market digest \u2014 2026-12-02",
+          "bullets": [
+            "Generated:** 2026-12-02T02:35:40.277178-05:00 (America/New_York)",
+            "Source:** `live`"
+          ]
         },
         {
           "key": "market_digest_close_json",
@@ -182,7 +185,7 @@
       "inputs_ready": false,
       "n_req_ok": 2,
       "n_req": 9,
-      "n_opt_ok": 0,
+      "n_opt_ok": 1,
       "n_opt": 14,
       "files": [
         {
@@ -205,10 +208,10 @@
           "name": "Homepage warm-up JSON (*_finviz_market_digest)",
           "path": "01_daily/news/2026-12-02_finviz_market_digest.json",
           "role": "optional",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
+          "status": "OK",
+          "reason": "",
+          "size": 8608,
+          "said": "US stocks closed higher as AI trade steadied and semiconductors advanced while yields and oil climbed on firm ISM and jobs data amid news of Warren Buffett's death \u00b7 leaders CAH, NVDA, AMD, AVGO, MU, CBRS \u00b7 neutral",
           "bullets": []
         },
         {
@@ -905,6 +908,31 @@
         }
       ],
       "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample \u00b7 # Finviz Daily Digest \u2014 2026-12-02\n_Generated 2026-12-02T02:35:27.808505-05:00 \u00b7 export=data/exports/finviz_2026-12-01.csv \u00b7 ticker digests=752 \u00b7 high-signal=117_ \u00b7 11771 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAA\", \"AAAA\", \"AAAB\" \u00b7 keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample"
+    },
+    {
+      "key": "finviz_market_digest",
+      "title": "Finviz homepage market digest",
+      "date": "2026-12-02",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-02T02:35:40.303770-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-12-02_finviz_market_digest.json",
+          "ok": true,
+          "reason": "",
+          "size": 8608,
+          "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for"
+        },
+        {
+          "path": "01_daily/news/2026-12-02_finviz_market_digest.md",
+          "ok": true,
+          "reason": "",
+          "size": 3776,
+          "preview": "# Finviz homepage market digest \u2014 2026-12-02\n**Generated:** 2026-12-02T02:35:40.277178-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US stocks closed higher as AI trade steadied and semiconductors advanced while yields and oil climbed on firm ISM and jobs data amid news of Warren Buffett's death\n**Prior close:** SPX +0.81%  Nasdaq +1.31%  Dow +0.22%\n**SPX:** +0.81%  **Nasdaq:** +1.31%  **Dow:** +0.22%\n**Oil:** \u2014\n**CPI/Fed:** \u2014\n**Leaders:** CAH, NVDA, AMD, AVGO, MU, CBRS, BE, SPCX, DELL, HOOD, MRVL, MDB, OKTA, GTLB\n**Next session:** housing no \u00b7 retail no \u00b7 Fed no\n**Earnings slate:** \u2014\n**Geo/grain:** geo\n**Clock legal for:** 2026-12-02\n**Clock use:** `same_morning`"
+        }
+      ],
+      "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for \u00b7 # Finviz homepage market digest \u2014 2026-12-02\n**Generated:** 2026-12-02T02:35:40.277178-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US stocks closed higher as AI trade steadied and semiconductors advanced while yields and oil climbed on firm ISM and jobs data amid news of Warren Buffett's death\n**Prior close:** SPX +0.81%  Nasdaq +1.31%  Dow +0.22%\n**SPX:** +0.81%  **Nasdaq:** +1.31%  **Dow:** +0.22%\n**Oil:** \u2014\n**CPI/Fed:** \u2014\n**Leaders:** CAH, NVDA, AMD, AVGO, MU, CBRS, BE, SPCX, DELL, HOOD, MRVL, MDB, OKTA, GTLB\n**Next session:** housing no \u00b7 retail no \u00b7 Fed no\n**Earnings slate:** \u2014\n**Geo/grain:** geo\n**Clock legal for:** 2026-12-02\n**Clock use:** `same_morning`"
     }
   ],
   "href": {

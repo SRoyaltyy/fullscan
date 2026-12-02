@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T02:35:40.277178-05:00",
+  "timezone": "America/New_York",
+  "source": "live",
+  "source_url": "https://elite.finviz.com/",
+  "archive_snapshot_ts": null,
+  "archive_snapshot_at": null,
+  "archive_url": null,
+  "clock_legal": true,
+  "clock_same_morning": true,
+  "clock_use": "same_morning",
+  "clock_legal_for": "2026-12-02",
+  "clock_rule": "Live: Generated must be before 09:30 ET on this date or leave missing. Wayback: capture before 09:30 ET that day is legal for that morning's Pre-Open. Afternoon Wayback is legal for the NEXT session open only (prior-day close recap), marked by clock_legal_for. Gaps stay gaps. Capture only — not tape_anchor / predict / #210.",
+  "kind": "finviz_homepage_market_digest",
+  "represents": "Finviz homepage market-day prose. Same-morning Pre-Open when Generated is before 09:30 ET; afternoon Wayback is a prior-day close recap legal for the next session only. Not quote-page ticker blurbs.",
+  "error": null,
+  "headline": "US stocks closed higher as AI trade steadied and semiconductors advanced while yields and oil climbed on firm ISM and jobs data amid news of Warren Buffett's death",
+  "raw_text": "- The S&P 500 ($SPX) rose 0.81% to 7,404.20, the Nasdaq ($COMP) gained 1.31% to 24,800.05, the Dow Jones Industrial Average ($DJI) added 0.22% to 50,935.33 for a sixth straight advance, and the Russell 2000 (IWM) climbed 0.54% to 2,766.06 as the AI trade steadied for a third session.\n- Six of 11 S&P 500 ($SPX) sectors ended higher, led by communication services up 3.19%, industrials up 1.76%, and information technology up 1.66%, while health care fell about 1.37% with Cardinal Health (CAH) down 5.53% as a key laggard.\n- Nvidia (NVDA) gained 2.8%, Advanced Micro Devices (AMD) climbed 8.4% after announcing a multiyear partnership to supply CPUs and other technology for Waymo’s self-driving vehicles, Broadcom (AVGO) rose 5.41% after Morgan Stanley named it the top semiconductor pick, and Micron Technology (MU) advanced 5.96% after disclosing additional long-term customer agreements, as the PHLX semiconductor index jumped 4.7%, helped by Nvidia (NVDA) CEO Jensen Huang’s Capitol Hill testimony on chip export controls, a new multiyear AI inference deal with Cerebras Systems (CBRS), and Trump’s support for Huang amid reports the administration weighed a stake in Nvidia (NVDA).\n- Cerebras Systems (CBRS) shares surged after securing a new multiyear AI inference partnership with Nvidia (NVDA).\n- Bloom Energy (BE) jumped 18.09% after reports it will supply power systems for a SpaceX (SPCX) Texas data center project.\n- Dell Technologies (DELL) rose 7.5% on AI infrastructure demand, while Robinhood Markets (HOOD) gained 6.52% after announcing weekend trading beginning in January.\n- ISM manufacturing held at 55.4 and JOLTS job openings rose to 7.7 million, pushing the 10-year Treasury yield (@10Y) up to about 5.07% and coinciding with WTI crude (@CL) edging higher on Middle East developments.\n- Legendary investor Warren Buffett died at age 96, and Berkshire Hathaway (BRK-B) edged lower in after-hours trading following the news.\n- After the bell, Marvell Technology (MRVL), MongoDB (MDB), Okta (OKTA), and GitLab all beat earnings estimates; GitLab (GTLB) jumped more than 28% after raising guidance, while Marvell shares fell in extended trading after Q4 revenue guidance came in below Wall Street’s high-end estimate despite upbeat results.",
+  "raw_summary_md": "- The **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) rose 0.81% to 7,404.20, the **Nasdaq** ([$COMP](https://finviz.com/index/COMP?p=d)) gained 1.31% to 24,800.05, the **Dow Jones Industrial Average** ([$DJI](https://finviz.com/index/DJI?p=d)) added 0.22% to 50,935.33 for a **sixth straight advance**, and the **Russell 2000** ([IWM](https://finviz.com/quote?t=IWM)) climbed 0.54% to 2,766.06 as the AI trade steadied for a third session.\n- Six of 11 **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) sectors ended higher, led by communication services up **3.19%**, industrials up 1.76%, and information technology up 1.66%, while health care fell about 1.37% with **Cardinal Health** ([CAH](https://finviz.com/quote?t=CAH)) down **5.53%** as a key laggard.\n- **Nvidia** ([NVDA](https://finviz.com/quote?t=NVDA)) gained 2.8%, **Advanced Micro Devices** ([AMD](https://finviz.com/quote?t=AMD)) climbed 8.4% after announcing a multiyear partnership to supply CPUs and other technology for Waymo’s self-driving vehicles, **Broadcom** ([AVGO](https://finviz.com/quote?t=AVGO)) rose 5.41% after Morgan Stanley named it the top semiconductor pick, and **Micron Technology** ([MU](https://finviz.com/quote?t=MU)) advanced 5.96% after disclosing additional long-term customer agreements, as the PHLX **semiconductor index jumped 4.7%**, helped by **Nvidia** ([NVDA](https://finviz.com/quote?t=NVDA)) CEO Jensen Huang’s Capitol Hill testimony on chip export controls, a new **multiyear AI inference deal** with **Cerebras Systems** ([CBRS](https://finviz.com/quote?t=CBRS)), and Trump’s support for Huang amid reports the administration weighed a stake in **Nvidia** ([NVDA](https://finviz.com/quote?t=NVDA)).\n- **Cerebras Systems** ([CBRS](https://finviz.com/quote?t=CBRS)) shares surged after securing a new multiyear **AI inference partnership** with **Nvidia** ([NVDA](https://finviz.com/quote?t=NVDA)).\n- **Bloom Energy** ([BE](https://finviz.com/quote?t=BE)) jumped **18.09%** after reports it will supply power systems for a **SpaceX** ([SPCX](https://finviz.com/quote?t=SPCX)) Texas data center project.\n- **Dell Technologies** ([DELL](https://finviz.com/quote?t=DELL)) rose **7.5%** on AI infrastructure demand, while **Robinhood Markets** ([HOOD](https://finviz.com/quote?t=HOOD)) gained 6.52% after announcing **weekend trading** beginning in January.\n- ISM manufacturing held at 55.4 and JOLTS job openings rose to 7.7 million, pushing the **10-year Treasury yield** ([@10Y](https://finviz.com/futures_charts?t=10Y)) up to about **5.07%** and coinciding with **WTI crude** ([@CL](https://finviz.com/futures_charts?t=CL)) edging higher on **Middle East developments**.\n- Legendary investor Warren Buffett **died at age 96**, and **Berkshire Hathaway** ([BRK-B](https://finviz.com/quote?t=BRK-B)) edged lower in after-hours trading following the news.\n- After the bell, **Marvell Technology** ([MRVL](https://finviz.com/quote?t=MRVL)), **MongoDB** ([MDB](https://finviz.com/quote?t=MDB)), **Okta** ([OKTA](https://finviz.com/quote?t=OKTA)), and GitLab all beat earnings estimates; **GitLab** ([GTLB](https://finviz.com/quote?t=GTLB)) jumped **more than 28%** after **raising guidance**, while Marvell shares fell in extended trading after Q4 revenue guidance came in below Wall Street’s high-end estimate despite upbeat results.",
+  "index_moves": [
+    {
+      "name": "S&P 500",
+      "code": "SPX",
+      "change_pct": 0.81,
+      "verb": "rose"
+    },
+    {
+      "name": "Nasdaq",
+      "code": "COMP",
+      "change_pct": 1.31,
+      "verb": "gained"
+    },
+    {
+      "name": "Dow Jones Industrial Average",
+      "code": "DJI",
+      "change_pct": 0.22,
+      "verb": "added"
+    },
+    {
+      "name": "Russell 2000",
+      "code": "RUT",
+      "change_pct": 0.54,
+      "verb": "climbed"
+    }
+  ],
+  "oil": null,
+  "cpi": null,
+  "fed_odds": null,
+  "named_tickers": [
+    "CAH",
+    "NVDA",
+    "AMD",
+    "AVGO",
+    "MU",
+    "CBRS",
+    "BE",
+    "SPCX",
+    "DELL",
+    "HOOD",
+    "MRVL",
+    "MDB",
+    "OKTA",
+    "GTLB"
+  ],
+  "named_leaders": [
+    "CAH",
+    "NVDA",
+    "AMD",
+    "AVGO",
+    "MU",
+    "CBRS",
+    "BE",
+    "SPCX",
+    "DELL",
+    "HOOD",
+    "MRVL",
+    "MDB",
+    "OKTA",
+    "GTLB"
+  ],
+  "calendar": [],
+  "prior_close": {
+    "spx": 0.81,
+    "nasdaq": 1.31,
+    "dow": 0.22
+  },
+  "cpi_fed": {
+    "cpi": null,
+    "fed_odds": null
+  },
+  "next_session_calendar": {
+    "housing": false,
+    "retail": false,
+    "fed": false,
+    "bullets": [],
+    "text": ""
+  },
+  "earnings_slate": {
+    "tickers": [],
+    "text": ""
+  },
+  "geo_grain": {
+    "geo": true,
+    "grain": false,
+    "flags": [
+      "geo"
+    ],
+    "text": "ISM manufacturing held at 55.4 and JOLTS job openings rose to 7.7 million, pushing the 10-year Treasury yield (@10Y) up to about 5.07% and coinciding with WTI crude (@CL) edging higher on Middle East developments."
+  },
+  "finviz_id": 357368,
+  "finviz_ticker": "$MARKET",
+  "finviz_published_at": "2026-12-01T20:38:25.857",
+  "finviz_source": "market_summary",
+  "finviz_sentiment": "neutral"
+}
