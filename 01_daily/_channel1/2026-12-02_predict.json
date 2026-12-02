@@ -1,6 +1,6 @@
 {
   "stage": "predict",
-  "fetched_at": "2026-12-02T07:40:55.915708-05:00",
+  "fetched_at": "2026-12-02T09:11:23.781738-05:00",
   "fred": {
     "DGS30": {
       "available": true,
@@ -36,11 +36,11 @@
     },
     "SOFR": {
       "available": true,
-      "date": "2026-11-30",
-      "current": 4.03,
-      "delta_1d": 0.05,
-      "delta_1w": 0.11,
-      "delta_1m": 0.09
+      "date": "2026-12-01",
+      "current": 4.02,
+      "delta_1d": -0.01,
+      "delta_1w": 0.1,
+      "delta_1m": 0.08
     },
     "IORB": {
       "available": true,
@@ -70,59 +70,59 @@
   "vix": {
     "vix": {
       "date": "2026-12-02",
-      "current": 19.31,
-      "delta_1d": 0.05,
-      "delta_1w": -8.98
+      "current": 19.08,
+      "delta_1d": -0.18,
+      "delta_1w": -9.21
     },
     "vix3m": {
       "date": "2026-12-01",
       "current": 20.78,
       "source": "^VIX3M"
     },
-    "ratio": 0.929,
+    "ratio": 0.918,
     "ratio_source": "vix/vix3m",
-    "vix_ma20": 23.92,
-    "ratio_ma20": 0.807
+    "vix_ma20": 23.91,
+    "ratio_ma20": 0.798
   },
   "commodities_fx": {
     "CL=F": {
       "available": true,
       "date": "2026-12-02",
-      "last": 87.75,
-      "pct_1d": 1.55
+      "last": 86.92,
+      "pct_1d": 0.59
     },
     "BZ=F": {
       "available": true,
       "date": "2026-12-02",
-      "last": 96.21,
-      "pct_1d": 1.5
+      "last": 92.64,
+      "pct_1d": -2.27
     },
     "GC=F": {
       "available": true,
       "date": "2026-12-02",
-      "last": 3663.9,
-      "pct_1d": 1.0
+      "last": 3687.1,
+      "pct_1d": 1.64
     },
     "DXY": {
       "available": true,
       "date": "2026-12-02",
       "source": "DX-Y.NYB",
-      "pct_1d": 0.01,
-      "pct_1m": 2.93
+      "pct_1d": 0.13,
+      "pct_1m": 3.05
     }
   },
   "futures": {
     "ES=F": {
       "available": true,
       "date": "2026-12-02",
-      "last": 7418.75,
-      "pct_1d": 0.05
+      "last": 7432.0,
+      "pct_1d": 0.23
     },
     "NQ=F": {
       "available": true,
       "date": "2026-12-02",
-      "last": 27410.75,
-      "pct_1d": -0.55
+      "last": 27478.0,
+      "pct_1d": -0.31
     }
   },
   "finviz_futures_tape": {
@@ -526,105 +526,108 @@
         "FTSE": {
           "available": true,
           "date": "2026-12-02",
-          "last": 10852.83,
-          "pct_1d": 0.63
+          "last": 10871.0,
+          "pct_1d": 0.79
         },
         "DAX": {
           "available": true,
           "date": "2026-12-02",
-          "last": 25733.23,
-          "pct_1d": 0.68
+          "last": 25754.16,
+          "pct_1d": 0.76
         },
         "CAC": {
           "available": true,
           "date": "2026-12-02",
-          "last": 8312.54,
-          "pct_1d": 1.15
+          "last": 8330.39,
+          "pct_1d": 1.37
         },
         "EuroStoxx50": {
           "available": true,
           "date": "2026-12-02",
-          "last": 6187.48,
-          "pct_1d": 0.82
+          "last": 6200.94,
+          "pct_1d": 1.04
         }
       },
-      "composite_avg": 0.82
+      "composite_avg": 0.99
     }
   },
   "etf_premarket": {
     "XLB": {
       "available": true,
       "prev_close": 51.69,
-      "last": 52.04,
-      "as_of": "2026-12-02T07:32:55-05:00",
-      "pct_vs_prev_close": 0.68
+      "last": 52.16,
+      "as_of": "2026-12-02T08:35:00-05:00",
+      "pct_vs_prev_close": 0.91
     },
     "XLC": {
       "available": true,
       "prev_close": 110.9,
-      "last": 110.56,
-      "as_of": "2026-12-02T04:15:00-05:00",
-      "pct_vs_prev_close": -0.31
+      "last": 111.5,
+      "as_of": "2026-12-02T08:30:00-05:00",
+      "pct_vs_prev_close": 0.54
     },
     "XLE": {
       "available": true,
       "prev_close": 63.11,
-      "last": 63.85,
-      "as_of": "2026-12-02T07:35:00-05:00",
-      "pct_vs_prev_close": 1.17
+      "last": 63.86,
+      "as_of": "2026-12-02T09:08:07-05:00",
+      "pct_vs_prev_close": 1.19
     },
     "XLF": {
       "available": true,
       "prev_close": 56.83,
-      "last": 57.05,
-      "as_of": "2026-12-02T07:35:00-05:00",
-      "pct_vs_prev_close": 0.39
+      "last": 57.24,
+      "as_of": "2026-12-02T09:01:22-05:00",
+      "pct_vs_prev_close": 0.72
     },
     "XLI": {
-      "available": false,
-      "prev_close": 170.02000427246094
+      "available": true,
+      "prev_close": 170.02,
+      "last": 169.92,
+      "as_of": "2026-12-02T08:30:00-05:00",
+      "pct_vs_prev_close": -0.06
     },
     "XLK": {
       "available": true,
       "prev_close": 165.56,
-      "last": 163.82,
-      "as_of": "2026-12-02T07:30:12-05:00",
-      "pct_vs_prev_close": -1.05
+      "last": 164.19,
+      "as_of": "2026-12-02T09:02:45-05:00",
+      "pct_vs_prev_close": -0.83
     },
     "XLP": {
       "available": true,
       "prev_close": 90.53,
-      "last": 90.9,
-      "as_of": "2026-12-02T07:20:00-05:00",
-      "pct_vs_prev_close": 0.41
+      "last": 91.11,
+      "as_of": "2026-12-02T09:05:07-05:00",
+      "pct_vs_prev_close": 0.65
     },
     "XLRE": {
       "available": true,
       "prev_close": 43.58,
-      "last": 43.59,
-      "as_of": "2026-12-02T06:10:00-05:00",
-      "pct_vs_prev_close": 0.02
+      "last": 43.78,
+      "as_of": "2026-12-02T08:15:00-05:00",
+      "pct_vs_prev_close": 0.47
     },
     "XLU": {
       "available": true,
       "prev_close": 43.88,
-      "last": 43.95,
-      "as_of": "2026-12-02T07:24:26-05:00",
-      "pct_vs_prev_close": 0.15
+      "last": 44.04,
+      "as_of": "2026-12-02T09:10:44-05:00",
+      "pct_vs_prev_close": 0.35
     },
     "XLV": {
       "available": true,
       "prev_close": 180.79,
-      "last": 182.71,
-      "as_of": "2026-12-02T07:20:00-05:00",
-      "pct_vs_prev_close": 1.06
+      "last": 182.56,
+      "as_of": "2026-12-02T09:05:00-05:00",
+      "pct_vs_prev_close": 0.98
     },
     "XLY": {
       "available": true,
       "prev_close": 121.42,
-      "last": 122.16,
-      "as_of": "2026-12-02T07:15:00-05:00",
-      "pct_vs_prev_close": 0.61
+      "last": 121.52,
+      "as_of": "2026-12-02T08:15:00-05:00",
+      "pct_vs_prev_close": 0.09
     }
   },
   "yield_spx_corr": {

@@ -1,6 +1,6 @@
 # Stock book — 2026-12-02
 
-_Generated 2026-12-02T07:41:34.950739-05:00_
+_Generated 2026-12-02T09:11:50.314424-05:00_
 
 This file is the **human read** of one run. CSV/JSON next to it are the machine files.
 
@@ -54,17 +54,17 @@ Decision domains: **MKT · parent · child · company · setup · flow**. Measur
 | 2 | **CADL** | 🟡🟡🟢🟡🟡🟢 | blocked | direct high digest (stale/undated): Jefferies and BofA downgraded Candel Therapeutics, cutting price targets to $4 and $1, respectively, over FDA concerns about CAN-2409’s filing prospects.; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.48); setup=YELLOW; flow=GREEN |
 | 3 | **IBRX** | 🟡🟡🟢🟡🔴🟢 | blocked | direct high digest (stale/undated): ImmunityBio submitted an sBLA seeking FDA approval of ANKTIVA plus BCG as a first-line treatment for BCG-naïve bladder cancer.; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup RED / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.48); setup=RED; flow=GREEN |
 | 4 | **RKT** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Mortgage Finance +0.7% d1 / +4.2% 1w / +6.7% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 5 | **MYGN** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Diagnostics & Research +1.1% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 6 | **BMRN** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 7 | **DNLI** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 5 | **BMRN** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 6 | **DNLI** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 7 | **MYGN** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Diagnostics & Research +1.1% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
 | 8 | **AGEN** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 9 | **RZLT** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 10 | **UNCY** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 11 | **VCYT** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Diagnostics & Research +1.1% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 12 | **PYXS** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 13 | **TRVI** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 14 | **SANA** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 15 | **SLDB** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 9 | **TRVI** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 10 | **PYXS** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 11 | **UNCY** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 12 | **RZLT** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 13 | **VCYT** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Diagnostics & Research +1.1% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 14 | **FRNM** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Diagnostics & Research +1.1% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 15 | **SANA** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
 
 ### Bear decisions
 
@@ -83,8 +83,8 @@ Decision domains: **MKT · parent · child · company · setup · flow**. Measur
 | 11 | **WRD** | 🟡🔴🔴🟡🔴🟢 | Software - Application | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4% |
 | 12 | **GORO** | 🟡🔴🔴🟡🔴🟡 | Gold | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -4.0% |
 | 13 | **LSPD** | 🟡🔴🔴🟡🔴🟡 | Software - Application | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4% |
-| 14 | **GLOO** | 🟡🔴🔴🟡🔴🟢 | Software - Application | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4% |
-| 15 | **AIOT** | 🟡🔴🔴🟡🔴🟢 | Software - Application | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4% |
+| 14 | **AIOT** | 🟡🔴🔴🟡🔴🟢 | Software - Application | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4% |
+| 15 | **GLOO** | 🟡🔴🔴🟡🔴🟢 | Software - Application | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4% |
 
 ## Finviz outperform board (industry + theme)
 
@@ -300,8 +300,8 @@ _no names passed the BUY mask_
 - **J** (large, Industrials, $17.3B) score -0.950. join=-0.90; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red
 - **EMBJ** (large, Industrials, $13.4B) score -0.947. join=-0.90; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red; v2 domain alarm; v2 domain region red
 - **CAT** (mega, Industrials, $269.4B) score -0.942. join=-0.88; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red
-- **UAL** (large, Industrials, $34.7B) score -0.941. join=-0.97; news=-0.77; ev=hormuz_energy_risk; cond=neutral; lane=blocked; blocked=parent sector RED; setup RED; legacy region red; v2 domain alarm; v2 domain region red
 - **TT** (large, Industrials, $90.7B) score -0.941. join=-0.97; cond=neutral; lane=blocked; blocked=parent sector RED; setup YELLOW; legacy region red
+- **UAL** (large, Industrials, $34.7B) score -0.941. join=-0.97; news=-0.77; ev=hormuz_energy_risk; cond=neutral; lane=blocked; blocked=parent sector RED; setup RED; legacy region red; v2 domain alarm; v2 domain region red
 - **TRI** (large, Industrials, $45.9B) score -0.937. join=-0.97; cond=neutral; lane=blocked; blocked=parent sector RED; setup YELLOW; v2 domain alarm
 
 ## Files for this run
