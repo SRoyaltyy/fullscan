@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T09:23:20.809383-05:00",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T07:48:07.519331-05:00",
   "featured": [
     "combo_sh_5050_shared",
     "union_news_pack_net2_h1",
@@ -14,13 +14,13 @@
   ],
   "quote": {
     "src": "preopen_export",
-    "at": "2026-12-01T09:23:19.321499-05:00",
+    "at": "2026-12-02T07:48:06.296830-05:00",
     "after_open": false,
-    "n": 11774,
+    "n": 11754,
     "error": null,
     "live": false
   },
-  "banner": "Elite export as of 09:23 ET (not live)",
+  "banner": "Elite export as of 07:48 ET (not live)",
   "clock_rule": "px is Finviz Elite Price from a fresh post-09:30 Overview export when live is allowed. Theme Radar close dump and yesterday Price are never live.",
   "sleeves": {
     "combo_sh_5050_shared": {
