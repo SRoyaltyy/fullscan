@@ -1,59 +1,53 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T07:41:05.890815-05:00",
+  "generated_at": "2026-12-02T07:48:08.661743-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
-    "ok": 3,
-    "partial": 3,
+    "ok": 4,
+    "partial": 2,
     "fail": 2,
     "n": 8
   },
   "buy_1d": [],
-  "sell_1d": [],
+  "sell_1d": [
+    {
+      "ticker": "DQ",
+      "score": -0.001371970263883887
+    },
+    {
+      "ticker": "LODE",
+      "score": -0.04349949307493703
+    },
+    {
+      "ticker": "HUCK",
+      "score": -0.02835550359530503
+    },
+    {
+      "ticker": "NFGC",
+      "score": 0.036590007894105714
+    },
+    {
+      "ticker": "JKS",
+      "score": 0.023370343302838242
+    },
+    {
+      "ticker": "NEWP",
+      "score": 0.01835895070307375
+    },
+    {
+      "ticker": "NCMI",
+      "score": -0.009391049296926274
+    },
+    {
+      "ticker": "HSLV",
+      "score": 0.02604827922525696
+    }
+  ],
   "flatten": {},
   "general": {},
   "sectors": {},
   "lands": [
-    {
-      "key": "finviz_digest",
-      "title": "Finviz digest",
-      "date": "2026-12-02",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-12-02T02:35:27.974070-05:00",
-      "files": [
-        {
-          "path": "01_daily/news/2026-12-02_finviz_digest.json",
-          "ok": true,
-          "reason": "",
-          "size": 84887,
-          "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample"
-        },
-        {
-          "path": "01_daily/news/2026-12-02_finviz_digest.md",
-          "ok": true,
-          "reason": "",
-          "size": 11053,
-          "preview": "# Finviz Daily Digest \u2014 2026-12-02\n_Generated 2026-12-02T02:35:27.808505-05:00 \u00b7 export=data/exports/finviz_2026-12-01.csv \u00b7 ticker digests=752 \u00b7 high-signal=117_"
-        },
-        {
-          "path": "data/finviz/latest.csv",
-          "ok": true,
-          "reason": "",
-          "size": 10882765,
-          "preview": "11771 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAA\", \"AAAA\", \"AAAB\""
-        },
-        {
-          "path": "01_daily/news/2026-12-02_finviz_digest_preopen.json",
-          "ok": true,
-          "reason": "",
-          "size": 84887,
-          "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample"
-        }
-      ],
-      "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample \u00b7 # Finviz Daily Digest \u2014 2026-12-02\n_Generated 2026-12-02T02:35:27.808505-05:00 \u00b7 export=data/exports/finviz_2026-12-01.csv \u00b7 ticker digests=752 \u00b7 high-signal=117_ \u00b7 11771 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAA\", \"AAAA\", \"AAAB\" \u00b7 keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample"
-    },
     {
       "key": "finviz_market_digest",
       "title": "Finviz homepage market digest",
@@ -228,6 +222,59 @@
         }
       ],
       "preview": "5879 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 REGN, ETON, GCT, LLY, CDNA"
+    },
+    {
+      "key": "stock_book",
+      "title": "Stock book + green",
+      "date": "2026-12-02",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-02T07:48:08.075740-05:00",
+      "files": [
+        {
+          "path": "data/stock_book/2026-12-02_stock_book.json",
+          "ok": true,
+          "reason": "",
+          "size": 828325,
+          "preview": "1d BUY \u2014 \u00b7 SELL DQ, LODE, HUCK, NFGC, JKS, NEWP, NCMI, HSLV"
+        },
+        {
+          "path": "data/stock_book/2026-12-02_green.json",
+          "ok": true,
+          "reason": "",
+          "size": 633,
+          "preview": "green 0 \u00b7 "
+        },
+        {
+          "path": "data/stock_book/2026-12-02_input_health.json",
+          "ok": true,
+          "reason": "",
+          "size": 2709,
+          "preview": "keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst"
+        },
+        {
+          "path": "data/stock_book/2026-12-02_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 6410,
+          "preview": "2026-12-02 BUY \u2014 \u00b7 SELL DQ, LODE, HUCK, NFGC, JKS, NEWP, NCMI, HSLV"
+        },
+        {
+          "path": "data/stock_book/latest_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 6410,
+          "preview": "2026-12-02 BUY \u2014 \u00b7 SELL DQ, LODE, HUCK, NFGC, JKS, NEWP, NCMI, HSLV"
+        },
+        {
+          "path": "01_daily/2026-12-02_stock_book.md",
+          "ok": true,
+          "reason": "",
+          "size": 25101,
+          "preview": "# Stock book \u2014 2026-12-02\n_Generated 2026-12-02T07:41:34.950739-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+        }
+      ],
+      "preview": "1d BUY \u2014 \u00b7 SELL DQ, LODE, HUCK, NFGC, JKS, NEWP, NCMI, HSLV \u00b7 green 0 \u00b7  \u00b7 keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst \u00b7 2026-12-02 BUY \u2014 \u00b7 SELL DQ, LODE, HUCK, NFGC, JKS, NEWP, NCMI, HSLV \u00b7 2026-12-02 BUY \u2014 \u00b7 SELL DQ, LODE, HUCK, NFGC, JKS, NEWP, NCMI, HSLV \u00b7 # Stock book \u2014 2026-12-02\n_Generated 2026-12-02T07:41:34.950739-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
     }
   ],
   "day_board": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"
