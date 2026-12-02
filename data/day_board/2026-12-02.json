@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T07:40:56.645825-05:00",
+  "generated_at": "2026-12-02T07:41:05.890815-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
@@ -1107,6 +1107,24 @@
         }
       ],
       "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 5.96, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 3.665, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': 2.23, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 1.4, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 7.745, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 1.63, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 6.725, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 4.38, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'} \u00b7 # Weather report \u2014 2026-12-02\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
+    },
+    {
+      "key": "join",
+      "title": "Join / match rank",
+      "date": "2026-12-02",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-02T07:41:05.453786-05:00",
+      "files": [
+        {
+          "path": "data/join/2026-12-02_ranked.csv",
+          "ok": true,
+          "reason": "",
+          "size": 2223149,
+          "preview": "5879 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 REGN, ETON, GCT, LLY, CDNA"
+        }
+      ],
+      "preview": "5879 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 REGN, ETON, GCT, LLY, CDNA"
     }
   ],
   "href": {
