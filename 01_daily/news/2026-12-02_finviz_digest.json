@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T02:35:27.808505-05:00",
+  "generated_at": "2026-12-02T04:49:22.647019-05:00",
   "export_used": "data/exports/finviz_2026-12-01.csv",
   "ticker_digest_count": 752,
   "signal_count": 117,
@@ -8,7 +8,7 @@
     {
       "ticker": "SPY",
       "index": "S&P 500",
-      "digest": "Stock Market: Will S&P 500 Open Up or Down Today?",
+      "digest": "Top Sectors to Target During December Trading",
       "source": "finviz_elite_news",
       "error": null
     },

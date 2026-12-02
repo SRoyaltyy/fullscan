@@ -1,10 +1,10 @@
 # Finviz Daily Digest — 2026-12-02
 
-_Generated 2026-12-02T02:35:27.808505-05:00 · export=data/exports/finviz_2026-12-01.csv · ticker digests=752 · high-signal=117_
+_Generated 2026-12-02T04:49:22.647019-05:00 · export=data/exports/finviz_2026-12-01.csv · ticker digests=752 · high-signal=117_
 
 ## Major indices (live quote page)
 
-- **S&P 500 (SPY)**: Stock Market: Will S&P 500 Open Up or Down Today?
+- **S&P 500 (SPY)**: Top Sectors to Target During December Trading
 - **Nasdaq-100 (QQQ)**: S&P 500, Nasdaq Gain On Support From Revival In AI Trade  AMD, NVDA, TSLA, CBRS In Focus
 - **Dow Jones (DIA)**: S&P 500, Nasdaq Gain On Support From Revival In AI Trade  AMD, NVDA, TSLA, CBRS In Focus
 - **Russell 2000 (IWM)**: These small-cap stocks are relatively cheap and expected to soar, analysts say
