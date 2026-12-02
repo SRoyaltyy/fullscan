@@ -1,12 +1,12 @@
-# Weather report — 2026-12-01
+# Weather report — 2026-12-02
 
 Is today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade.
 
 ## Snapshot
 
 - **Risk state:** UNKNOWN
-- **Yields:** rising (fred_dgs10) | **Dollar:** flat (dxy) | **Oil:** rising | **VIX:** calm (ratio 0.93 via vix/vix3m) spot 20.98
-- **Fear & Greed:** n/a | **Yield/SPX 5d corr:** +0.37
+- **Yields:** flat (fred_dgs10) | **Dollar:** flat (dxy) | **Oil:** rising | **VIX:** falling (ratio 0.93 via vix/vix3m) spot 19.26
+- **Fear & Greed:** n/a | **Yield/SPX 5d corr:** +0.74
 - **High-impact events:** 0 bullish vs 0 bearish
 - ⚠️ **Data gaps:** general predict run, general predict factor scoreboard, event scanner output
 
@@ -14,17 +14,17 @@ Is today good for each *kind* of stock? Labels come from `data/universe/`; this 
 
 | Label | Weather | Conf | Why |
 |---|---|---|---|
-| sector:Basic Materials | 🌤️ favorable | medium | finviz sector median week +4.40% [tape] |
-| sector:Communication Services | ⛅ neutral | medium | finviz sector median week +1.39% [tape] |
-| sector:Consumer Cyclical | 🌤️ favorable | medium | finviz sector median week +2.99% [tape] |
-| sector:Consumer Defensive | ⛅ neutral | medium | finviz sector median week +1.10% [tape] |
-| sector:Energy | ⛅ neutral | medium | finviz sector median week +1.36% [tape] |
-| sector:Financial | ⛅ neutral | medium | finviz sector median week +0.98% [tape] |
-| sector:Healthcare | 🌤️ favorable | medium | finviz sector median week +4.88% [tape] |
+| sector:Basic Materials | 🌤️ favorable | medium | finviz sector median week +5.96% [tape] |
+| sector:Communication Services | 🌤️ favorable | medium | finviz sector median week +3.67% [tape] |
+| sector:Consumer Cyclical | 🌤️ favorable | medium | finviz sector median week +2.23% [tape] |
+| sector:Consumer Defensive | ⛅ neutral | medium | finviz sector median week +1.40% [tape] |
+| sector:Energy | 🌤️ favorable | medium | finviz sector median week +7.75% [tape] |
+| sector:Financial | 🌤️ favorable | medium | finviz sector median week +1.63% [tape] |
+| sector:Healthcare | 🌤️ favorable | medium | finviz sector median week +6.72% [tape] |
 | sector:Industrials | 🌧️ hostile | medium | news_judge SECTOR Industrials [bearish] |
-| sector:Real Estate | 🌤️ favorable | medium | finviz sector median week +3.11% [tape] |
-| sector:Technology | ⛅ neutral | medium | finviz sector median week +1.48% [tape] |
-| sector:Utilities | 🌤️ favorable | medium | finviz sector median week +1.89% [tape] |
+| sector:Real Estate | ⛅ neutral | medium | finviz sector median week +1.04% [tape] |
+| sector:Technology | 🌤️ favorable | medium | finviz sector median week +4.32% [tape] |
+| sector:Utilities | ⛅ neutral | medium | finviz sector median week +0.96% [tape] |
 
 ## Size
 
@@ -40,8 +40,8 @@ Is today good for each *kind* of stock? Labels come from `data/universe/`; this 
 
 | Label | Weather | Conf | Why |
 |---|---|---|---|
-| beta:high | ⛅ neutral | low | risk-unknown, VIX calm |
-| beta:low | ⛅ neutral | low | risk-unknown, VIX calm |
+| beta:high | ⛅ neutral | low | risk-unknown, VIX falling |
+| beta:low | ⛅ neutral | low | risk-unknown, VIX falling |
 | beta:mid | ⛅ neutral | low | beta-neutral zone |
 
 ## Short interest (multiplier, not direction)
@@ -65,16 +65,16 @@ Is today good for each *kind* of stock? Labels come from `data/universe/`; this 
 
 | Label | Weather | Conf | Why |
 |---|---|---|---|
-| style:growth | 🌧️ hostile | medium | yields rising — long-duration growth de-rates [factor: Bond yields] |
-| style:value | 🌤️ favorable | medium | rising yields/reflation favors value & cyclicals [factor: Bond yields] |
+| style:growth | ⛅ neutral | low | yields flat/unknown |
+| style:value | ⛅ neutral | low | yields flat/unknown |
 | style:blend | ⛅ neutral | low | — |
 
 ## Leverage
 
 | Label | Weather | Conf | Why |
 |---|---|---|---|
-| lev:high | 🌧️ hostile | medium | yields rising — leverage amplifies the downside [factors + general] |
-| lev:low | 🌤️ favorable | low | balance-sheet strength preferred in stress |
+| lev:high | ⛅ neutral | low | — |
+| lev:low | ⛅ neutral | low | — |
 | lev:mid | ⛅ neutral | low | — |
 | lev:neg_equity | 🌧️ hostile | low | negative equity is distressed in any regime |
 
