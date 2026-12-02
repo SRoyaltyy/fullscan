@@ -2,7 +2,7 @@
 
 _starts 10-08 open, no past days. Parent recipe `union_hot_n4_holdup` (same selection and exits); candidates only from inputs committed before 09:30 ET._
 
-Equity: 9292.17 | days: 38
+Equity: 9292.17 | days: 39
 
 | date | S | picks | buys | sells | cash | equity | mean% | sit / reason |
 |---|---|---|---|---|---|---|---|---|
@@ -44,3 +44,4 @@ Equity: 9292.17 | days: 38
 | 2026-11-27 | None | - | - | - | 9292.17 | 9292.17 | 0.0 | seal not committed before 09:30 ET: never committed |
 | 2026-11-30 | None | - | - | - | 9292.17 | 9292.17 | 0.0 | seal not committed before 09:30 ET: never committed |
 | 2026-12-01 | None | - | - | - | 9292.17 | 9292.17 | 0.0 | seal not committed before 09:30 ET: never committed |
+| 2026-12-02 | None | - | - | - | 9292.17 | 9292.17 | 0.0 | seal not committed before 09:30 ET: never committed |

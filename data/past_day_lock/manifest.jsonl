@@ -17074,3 +17074,5 @@
 {"date":"2026-12-01","kind":"day","name":"","record":"flatten_robust","sealed_at":"2026-12-02T12:53:34Z","sha256":"f3ab8ba2953e07d26eaf5cb37e40d454fe0310e9ec4a468e0ea7955b5f8d42b7"}
 {"date":"2026-12-01","kind":"day","name":"union_hot_n4_h1_preopen","record":"factor_mine","sha256":"b25446f272299b77cd603d5d0d078c3779d674e7b9530150364845b5ef7879f1"}
 {"date":"2026-12-01","kind":"day","name":"union_hot_n4_holdup_preopen","record":"factor_mine","sha256":"da0a68ecb607f0b80d5889940f01f7e747fd0e3b84f68727362c296f87ea5451"}
+{"date":"2026-12-02","kind":"day","name":"union_hot_n4_h1_preopen","record":"factor_mine","sha256":"0cb0ff31619d501bd38451c9a85fd2c7a4003264487fb52b0a0e1ba0d2a1217f"}
+{"date":"2026-12-02","kind":"day","name":"union_hot_n4_holdup_preopen","record":"factor_mine","sha256":"b7c74bbb8f571255c4460b02e502cbe9b25284a3c0f36113122f0636ad2b43af"}
