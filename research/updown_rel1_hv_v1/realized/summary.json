@@ -1,8 +1,8 @@
 {
  "strategy": "updown_rel1_hv_v1",
  "label": "paper only \u2014 failed multiple-testing haircut (t 2.02 vs 3.37)",
- "days_locked": 38,
- "days_realized": 37,
+ "days_locked": 40,
+ "days_realized": 38,
  "days_missed": 0,
  "missed_dates": [],
  "rule": {
@@ -11,44 +11,44 @@
   "missed": "Missed days (not frozen before 09:25 ET) are recorded in MISSED.jsonl, never back-filled, and earn nothing."
  },
  "gross": {
-  "cum": 0.0364804903,
-  "mean_bp": 15.174554288,
-  "t_nw": 0.3148228718
+  "cum": 0.0928669077,
+  "mean_bp": 29.0944712785,
+  "t_nw": 0.6754746962
  },
  "net5": {
-  "cum": -0.0140182817,
-  "mean_bp": 1.7042840178,
-  "t_nw": 0.0352565516
+  "cum": 0.0380039128,
+  "mean_bp": 15.5471028574,
+  "t_nw": 0.3598174023
  },
  "net10": {
-  "cum": -0.0621224252,
-  "mean_bp": -11.7659862525,
-  "t_nw": -0.2426930059
+  "cum": -0.014176401,
+  "mean_bp": 1.9997344364,
+  "t_nw": 0.0461334331
  },
  "net15": {
-  "cum": -0.1079423725,
-  "mean_bp": -25.2362565228,
-  "t_nw": -0.5190017029
+  "cum": -0.0638017118,
+  "mean_bp": -11.5476339847,
+  "t_nw": -0.2655366036
  },
  "hedged_net10": {
-  "cum": -0.1404854527,
-  "mean_bp": -36.5897095874,
-  "t_nw": -0.8171836702
+  "cum": -0.1026766833,
+  "mean_bp": -24.0505724781,
+  "t_nw": -0.5633506111
  },
  "iwm_oo1": {
-  "cum": -0.0126504547,
-  "mean_bp": -2.4895782568,
-  "t_nw": -0.1329653307
+  "cum": -0.0145911862,
+  "mean_bp": -2.9413254649,
+  "t_nw": -0.1630534384
  },
  "rand_med_net10": {
-  "cum": -0.1224091414,
-  "mean_bp": -35.227419955,
-  "t_nw": -76.7210958604
+  "cum": -0.1254444974,
+  "mean_bp": -35.2105760079,
+  "t_nw": -78.8423270785
  },
  "best_stock": "TTMI",
- "best_stock_contrib": 0.0184692037,
- "net10_ex_best_cum": -0.0786937995,
- "mean_turnover": 2.6940540541,
- "status": "collecting (37 realized days; kill check from day 20/60, promotion review not before day 120)",
+ "best_stock_contrib": 0.0197449497,
+ "net10_ex_best_cum": -0.0327700981,
+ "mean_turnover": 2.7094736842,
+ "status": "collecting (38 realized days; kill check from day 20/60, promotion review not before day 120)",
  "killed": false
 }
