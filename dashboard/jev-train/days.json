@@ -696,6 +696,18 @@
       "parsed": true,
       "digest": true,
       "judge": true
+    },
+    {
+      "date": "2026-12-01",
+      "parsed": true,
+      "digest": true,
+      "judge": true
+    },
+    {
+      "date": "2026-12-02",
+      "parsed": true,
+      "digest": true,
+      "judge": true
     }
   ]
 }
