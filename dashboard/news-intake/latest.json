@@ -1,57 +1,57 @@
 {
   "version": "free-intake-v2",
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T04:48:12.613892+00:00",
-  "window_start": "2026-11-30T04:43:12.896931+00:00",
-  "window_end": "2026-12-02T04:43:12.896931+00:00",
+  "generated_at": "2026-12-02T05:36:37.313714+00:00",
+  "window_start": "2026-11-30T05:29:27.482757+00:00",
+  "window_end": "2026-12-02T05:29:27.482757+00:00",
   "collection_profile": "quick",
-  "document_count": 4863,
-  "incoming_observations": 5316,
-  "candidate_count": 1320,
-  "review_count": 3543,
-  "dated_count": 4793,
-  "today_hk_count": 2196,
+  "document_count": 5604,
+  "incoming_observations": 5279,
+  "candidate_count": 1471,
+  "review_count": 4133,
+  "dated_count": 5520,
+  "today_hk_count": 2556,
   "class_counts": {
-    "corporate_action_mna": 183,
-    "insider_flow": 148,
-    "access_control": 123,
-    "listing_flow": 121,
-    "gate": 111,
-    "factor_impulse": 108,
-    "capital_return": 107,
-    "print_vs_priced": 106,
-    "dilution": 103,
-    "key_person": 103,
-    "blast_cyber": 103,
-    "blast_legal": 99,
-    "regime_state": 95,
-    "credit_funding": 94,
-    "cat_weather": 87,
-    "tax_fiscal": 84,
-    "corporate_action_spinoff": 84,
-    "subsidy": 77,
-    "distress_restruct": 73,
-    "trial_readout": 63,
-    "labor_stop": 59,
-    "capacity": 58,
-    "price_cap": 48,
-    "strategic_review": 41,
-    "statement_public": 38,
-    "demand": 38,
-    "product_harm": 32,
+    "corporate_action_mna": 234,
+    "insider_flow": 151,
+    "listing_flow": 145,
+    "access_control": 136,
+    "capital_return": 135,
+    "gate": 133,
+    "print_vs_priced": 124,
+    "credit_funding": 122,
+    "blast_legal": 119,
+    "dilution": 112,
+    "factor_impulse": 112,
+    "blast_cyber": 110,
+    "key_person": 108,
+    "tax_fiscal": 104,
+    "corporate_action_spinoff": 103,
+    "regime_state": 101,
+    "cat_weather": 92,
+    "subsidy": 81,
+    "distress_restruct": 79,
+    "trial_readout": 75,
+    "labor_stop": 61,
+    "capacity": 60,
+    "strategic_review": 57,
+    "price_cap": 50,
+    "statement_public": 44,
+    "demand": 42,
+    "product_harm": 35,
     "input_cost": 32,
-    "guidance": 30,
-    "blast_ops": 28,
-    "market_structure": 26,
-    "preannounce": 20,
+    "guidance": 31,
+    "blast_ops": 30,
+    "market_structure": 27,
+    "preannounce": 22,
+    "labor_organize": 19,
     "standard_mandate": 19,
-    "labor_organize": 17,
     "flow_index": 15,
     "regime_break": 13,
     "reserve_revision": 13,
+    "integrity": 10,
     "activist_campaign": 10,
     "rumor": 8,
-    "integrity": 7,
     "deal_review": 6,
     "inventory_print": 4,
     "channel_stock": 3,
@@ -65,72 +65,71 @@
   },
   "extraction": {
     "page_text": 10,
-    "google_link_unresolved": 4618,
-    "pending": 235,
+    "google_link_unresolved": 5352,
+    "pending": 232,
     "extraction_dead_letter": 0
   },
   "source_count": 123,
   "polled_sources": 123,
   "coverage_status": "degraded",
-  "unique_headline_count": 4588,
+  "unique_headline_count": 5180,
   "theme_counts": {
-    "AI models, products and infrastructure": 317,
-    "Energy, commodities and shipping": 300,
-    "Capital returns and financing": 235,
-    "Acquisitions and business restructurings": 233,
-    "Personnel and governance": 218,
-    "Courts, regulation and investigations": 192,
-    "Central banks, inflation and rates": 189,
-    "Drug approvals and clinical trials": 178,
-    "Semiconductors and hardware": 155,
-    "Contracts, orders and capacity": 136,
-    "Operational, cyber and labour disruptions": 132,
-    "Earnings and guidance": 129,
-    "Government, legislation and trade": 127
+    "AI models, products and infrastructure": 344,
+    "Energy, commodities and shipping": 326,
+    "Capital returns and financing": 280,
+    "Acquisitions and business restructurings": 278,
+    "Personnel and governance": 243,
+    "Courts, regulation and investigations": 241,
+    "Central banks, inflation and rates": 200,
+    "Drug approvals and clinical trials": 200,
+    "Semiconductors and hardware": 172,
+    "Government, legislation and trade": 154,
+    "Earnings and guidance": 150,
+    "Contracts, orders and capacity": 147,
+    "Operational, cyber and labour disruptions": 140
   },
   "source_issues": [
     "rss_yahoo_finance",
     "rss_ap_business",
     "rss_ap_topnews",
     "official_bls",
-    "official_ftc",
     "lane_gate",
     "lane_breakup_remedy",
+    "lane_tax_fiscal",
     "lane_policy_personnel",
     "lane_access_control",
-    "lane_tax_fiscal",
+    "official_ftc",
     "lane_subsidy",
     "lane_print_vs_priced",
     "lane_factor_impulse",
-    "lane_capital_return",
-    "lane_dilution",
+    "lane_corporate_action_spinoff",
     "lane_corporate_action_mna",
+    "lane_dilution",
     "lane_credit_funding",
+    "lane_capital_return",
     "lane_distress_restruct",
     "lane_insider_flow",
     "lane_key_person",
-    "lane_blast_legal",
     "lane_blast_cyber",
-    "lane_corporate_action_spinoff",
+    "lane_blast_legal",
     "lane_listing_flow",
     "lane_cat_weather",
     "lane_regime_state",
-    "topic_fda",
     "topic_technology",
-    "topic_government",
-    "topic_business",
-    "topic_fed",
     "topic_products",
-    "topic_legislation",
+    "topic_fed",
+    "topic_fda",
+    "topic_government",
     "topic_judgments",
-    "official_commerce",
     "topic_geopolitics",
     "topic_central_banks",
+    "official_commerce",
     "publisher_bloomberg",
     "sec_8-K",
     "sec_6-K",
-    "sec_4",
+    "official_court_search",
     "sec_SC_13D",
+    "sec_4",
     "sec_SCHEDULE_13D",
     "sec_S-1",
     "sec_S-3",
@@ -144,7 +143,7 @@
     {
       "source": "company_aws_blog",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:13.583014+00:00",
+      "checked_at": "2026-12-02T05:29:28.409317+00:00",
       "status": "ok",
       "fetched": 20,
       "in_window": 3,
@@ -152,12 +151,12 @@
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.16
+      "duration_seconds": 0.36
     },
     {
       "source": "company_google_blog",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:13.523373+00:00",
+      "checked_at": "2026-12-02T05:29:28.285398+00:00",
       "status": "ok",
       "fetched": 20,
       "in_window": 12,
@@ -165,12 +164,12 @@
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.17
+      "duration_seconds": 0.16
     },
     {
       "source": "company_microsoft_blog",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:13.513759+00:00",
+      "checked_at": "2026-12-02T05:29:28.246410+00:00",
       "status": "ok",
       "fetched": 10,
       "in_window": 0,
@@ -178,12 +177,12 @@
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.09
+      "duration_seconds": 0.23
     },
     {
       "source": "company_nvidia_blog",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:13.508010+00:00",
+      "checked_at": "2026-12-02T05:29:28.212160+00:00",
       "status": "ok",
       "fetched": 18,
       "in_window": 14,
@@ -191,12 +190,12 @@
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.26
+      "duration_seconds": 0.36
     },
     {
       "source": "company_openai_blog",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:13.581541+00:00",
+      "checked_at": "2026-12-02T05:29:28.397020+00:00",
       "status": "ok",
       "fetched": 1434,
       "in_window": 2,
@@ -204,29 +203,29 @@
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.12
+      "duration_seconds": 0.24
     },
     {
       "source": "exchange_search",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:16.428684+00:00",
+      "checked_at": "2026-12-02T05:29:31.430890+00:00",
       "status": "ok",
-      "fetched": 37,
-      "in_window": 32,
+      "fetched": 58,
+      "in_window": 42,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [
         "listing_flow"
       ],
-      "duration_seconds": 0.24
+      "duration_seconds": 0.32
     },
     {
       "source": "index_search",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:16.508948+00:00",
+      "checked_at": "2026-12-02T05:29:31.491437+00:00",
       "status": "ok",
-      "fetched": 26,
+      "fetched": 27,
       "in_window": 22,
       "undated": 0,
       "saturated": false,
@@ -234,40 +233,40 @@
       "classes": [
         "flow_index"
       ],
-      "duration_seconds": 0.29
+      "duration_seconds": 0.32
     },
     {
       "source": "issuer_ir_search",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:16.014203+00:00",
+      "checked_at": "2026-12-02T05:29:31.018567+00:00",
       "status": "ok",
-      "fetched": 12,
-      "in_window": 11,
+      "fetched": 11,
+      "in_window": 10,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.28
+      "duration_seconds": 0.31
     },
     {
       "source": "lane_access_control",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:13.898447+00:00",
+      "checked_at": "2026-12-02T05:29:28.771872+00:00",
       "status": "partial_saturated",
       "fetched": 100,
-      "in_window": 98,
+      "in_window": 97,
       "undated": 0,
       "saturated": true,
       "requests": 1,
       "classes": [
         "access_control"
       ],
-      "duration_seconds": 0.41
+      "duration_seconds": 0.49
     },
     {
       "source": "lane_activist_campaign",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.498988+00:00",
+      "checked_at": "2026-12-02T05:29:29.455401+00:00",
       "status": "ok",
       "fetched": 10,
       "in_window": 8,
@@ -277,57 +276,57 @@
       "classes": [
         "activist_campaign"
       ],
-      "duration_seconds": 0.25
+      "duration_seconds": 0.3
     },
     {
       "source": "lane_blast_cyber",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.813531+00:00",
+      "checked_at": "2026-12-02T05:29:29.729737+00:00",
       "status": "partial_saturated",
       "fetched": 100,
-      "in_window": 100,
+      "in_window": 99,
       "undated": 0,
       "saturated": true,
       "requests": 1,
       "classes": [
         "blast_cyber"
       ],
-      "duration_seconds": 0.4
+      "duration_seconds": 0.43
     },
     {
       "source": "lane_blast_legal",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.720756+00:00",
+      "checked_at": "2026-12-02T05:29:29.670335+00:00",
       "status": "partial_saturated",
       "fetched": 100,
-      "in_window": 100,
+      "in_window": 99,
       "undated": 0,
       "saturated": true,
       "requests": 1,
       "classes": [
         "blast_legal"
       ],
-      "duration_seconds": 0.43
+      "duration_seconds": 0.59
     },
     {
       "source": "lane_blast_ops",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.751345+00:00",
+      "checked_at": "2026-12-02T05:29:29.682097+00:00",
       "status": "ok",
-      "fetched": 39,
-      "in_window": 33,
+      "fetched": 41,
+      "in_window": 35,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [
         "blast_ops"
       ],
-      "duration_seconds": 0.33
+      "duration_seconds": 0.37
     },
     {
       "source": "lane_breakup_remedy",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.049773+00:00",
+      "checked_at": "2026-12-02T05:29:28.897645+00:00",
       "status": "empty_unverified",
       "fetched": 0,
       "in_window": 0,
@@ -337,57 +336,57 @@
       "classes": [
         "breakup_remedy"
       ],
-      "duration_seconds": 0.17
+      "duration_seconds": 0.22
     },
     {
       "source": "lane_capacity",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:13.599350+00:00",
+      "checked_at": "2026-12-02T05:29:28.443554+00:00",
       "status": "ok",
-      "fetched": 87,
-      "in_window": 69,
+      "fetched": 65,
+      "in_window": 53,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [
         "capacity"
       ],
-      "duration_seconds": 0.64
+      "duration_seconds": 0.36
     },
     {
       "source": "lane_capital_return",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.313212+00:00",
+      "checked_at": "2026-12-02T05:29:29.258278+00:00",
       "status": "partial_saturated",
       "fetched": 100,
-      "in_window": 99,
+      "in_window": 100,
       "undated": 0,
       "saturated": true,
       "requests": 1,
       "classes": [
         "capital_return"
       ],
-      "duration_seconds": 0.4
+      "duration_seconds": 0.49
     },
     {
       "source": "lane_cat_weather",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.874326+00:00",
+      "checked_at": "2026-12-02T05:29:29.863756+00:00",
       "status": "partial_saturated",
       "fetched": 100,
-      "in_window": 93,
+      "in_window": 91,
       "undated": 0,
       "saturated": true,
       "requests": 1,
       "classes": [
         "cat_weather"
       ],
-      "duration_seconds": 0.45
+      "duration_seconds": 0.51
     },
     {
       "source": "lane_channel_stock",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:13.705070+00:00",
+      "checked_at": "2026-12-02T05:29:28.489376+00:00",
       "status": "ok",
       "fetched": 23,
       "in_window": 16,
@@ -397,12 +396,12 @@
       "classes": [
         "channel_stock"
       ],
-      "duration_seconds": 0.31
+      "duration_seconds": 0.36
     },
     {
       "source": "lane_corporate_action_mna",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.275857+00:00",
+      "checked_at": "2026-12-02T05:29:29.239255+00:00",
       "status": "partial_saturated",
       "fetched": 100,
       "in_window": 100,
@@ -412,72 +411,72 @@
       "classes": [
         "corporate_action_mna"
       ],
-      "duration_seconds": 0.54
+      "duration_seconds": 0.43
     },
     {
       "source": "lane_corporate_action_spinoff",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.287697+00:00",
+      "checked_at": "2026-12-02T05:29:29.246859+00:00",
       "status": "partial_saturated",
       "fetched": 100,
-      "in_window": 87,
+      "in_window": 80,
       "undated": 0,
       "saturated": true,
       "requests": 1,
       "classes": [
         "corporate_action_spinoff"
       ],
-      "duration_seconds": 0.94
+      "duration_seconds": 0.42
     },
     {
       "source": "lane_credit_funding",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.378751+00:00",
+      "checked_at": "2026-12-02T05:29:29.259516+00:00",
       "status": "partial_saturated",
       "fetched": 100,
-      "in_window": 99,
+      "in_window": 100,
       "undated": 0,
       "saturated": true,
       "requests": 1,
       "classes": [
         "credit_funding"
       ],
-      "duration_seconds": 0.46
+      "duration_seconds": 0.47
     },
     {
       "source": "lane_deal_review",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.705450+00:00",
+      "checked_at": "2026-12-02T05:29:29.633512+00:00",
       "status": "ok",
-      "fetched": 10,
-      "in_window": 10,
+      "fetched": 14,
+      "in_window": 13,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [
         "deal_review"
       ],
-      "duration_seconds": 0.24
+      "duration_seconds": 0.29
     },
     {
       "source": "lane_demand",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:13.601045+00:00",
+      "checked_at": "2026-12-02T05:29:28.445140+00:00",
       "status": "ok",
-      "fetched": 41,
-      "in_window": 38,
+      "fetched": 49,
+      "in_window": 46,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [
         "demand"
       ],
-      "duration_seconds": 0.36
+      "duration_seconds": 0.37
     },
     {
       "source": "lane_dilution",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.299512+00:00",
+      "checked_at": "2026-12-02T05:29:29.247685+00:00",
       "status": "partial_saturated",
       "fetched": 100,
       "in_window": 100,
@@ -487,12 +486,12 @@
       "classes": [
         "dilution"
       ],
-      "duration_seconds": 0.42
+      "duration_seconds": 0.43
     },
     {
       "source": "lane_distress_restruct",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.429823+00:00",
+      "checked_at": "2026-12-02T05:29:29.302438+00:00",
       "status": "partial_saturated",
       "fetched": 100,
       "in_window": 99,
@@ -502,12 +501,12 @@
       "classes": [
         "distress_restruct"
       ],
-      "duration_seconds": 0.44
+      "duration_seconds": 0.47
     },
     {
       "source": "lane_factor_impulse",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.235954+00:00",
+      "checked_at": "2026-12-02T05:29:29.188274+00:00",
       "status": "partial_saturated",
       "fetched": 100,
       "in_window": 99,
@@ -517,27 +516,27 @@
       "classes": [
         "factor_impulse"
       ],
-      "duration_seconds": 0.42
+      "duration_seconds": 0.45
     },
     {
       "source": "lane_flow_forced_liq",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:15.083747+00:00",
+      "checked_at": "2026-12-02T05:29:29.939707+00:00",
       "status": "ok",
-      "fetched": 25,
-      "in_window": 21,
+      "fetched": 23,
+      "in_window": 19,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [
         "flow_forced_liq"
       ],
-      "duration_seconds": 0.32
+      "duration_seconds": 0.3
     },
     {
       "source": "lane_flow_index",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.950392+00:00",
+      "checked_at": "2026-12-02T05:29:29.920906+00:00",
       "status": "ok",
       "fetched": 25,
       "in_window": 21,
@@ -547,12 +546,12 @@
       "classes": [
         "flow_index"
       ],
-      "duration_seconds": 0.32
+      "duration_seconds": 0.35
     },
     {
       "source": "lane_flow_mechanical",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:15.008524+00:00",
+      "checked_at": "2026-12-02T05:29:29.922245+00:00",
       "status": "ok",
       "fetched": 1,
       "in_window": 0,
@@ -562,12 +561,12 @@
       "classes": [
         "flow_mechanical"
       ],
-      "duration_seconds": 0.23
+      "duration_seconds": 0.24
     },
     {
       "source": "lane_fx_translation",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.063434+00:00",
+      "checked_at": "2026-12-02T05:29:28.965374+00:00",
       "status": "ok",
       "fetched": 4,
       "in_window": 3,
@@ -577,27 +576,27 @@
       "classes": [
         "fx_translation"
       ],
-      "duration_seconds": 0.22
+      "duration_seconds": 0.29
     },
     {
       "source": "lane_gate",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:13.739701+00:00",
+      "checked_at": "2026-12-02T05:29:28.575789+00:00",
       "status": "partial_saturated",
       "fetched": 100,
-      "in_window": 90,
+      "in_window": 92,
       "undated": 0,
       "saturated": true,
       "requests": 1,
       "classes": [
         "gate"
       ],
-      "duration_seconds": 0.44
+      "duration_seconds": 0.47
     },
     {
       "source": "lane_guidance",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.180014+00:00",
+      "checked_at": "2026-12-02T05:29:29.054278+00:00",
       "status": "ok",
       "fetched": 14,
       "in_window": 13,
@@ -607,14 +606,14 @@
       "classes": [
         "guidance"
       ],
-      "duration_seconds": 0.26
+      "duration_seconds": 0.31
     },
     {
       "source": "lane_input_cost",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:13.644918+00:00",
+      "checked_at": "2026-12-02T05:29:28.476379+00:00",
       "status": "ok",
-      "fetched": 30,
+      "fetched": 31,
       "in_window": 26,
       "undated": 0,
       "saturated": false,
@@ -622,12 +621,12 @@
       "classes": [
         "input_cost"
       ],
-      "duration_seconds": 0.28
+      "duration_seconds": 0.31
     },
     {
       "source": "lane_insider_flow",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.465489+00:00",
+      "checked_at": "2026-12-02T05:29:29.453933+00:00",
       "status": "partial_saturated",
       "fetched": 100,
       "in_window": 99,
@@ -642,52 +641,52 @@
     {
       "source": "lane_integrity",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.435676+00:00",
+      "checked_at": "2026-12-02T05:29:29.322962+00:00",
       "status": "ok",
-      "fetched": 15,
-      "in_window": 14,
+      "fetched": 16,
+      "in_window": 15,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [
         "integrity"
       ],
-      "duration_seconds": 0.27
+      "duration_seconds": 0.28
     },
     {
       "source": "lane_inventory_print",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:13.697507+00:00",
+      "checked_at": "2026-12-02T05:29:28.484650+00:00",
       "status": "ok",
-      "fetched": 18,
-      "in_window": 16,
+      "fetched": 12,
+      "in_window": 11,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [
         "inventory_print"
       ],
-      "duration_seconds": 0.25
+      "duration_seconds": 0.29
     },
     {
       "source": "lane_ip_ruling",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:13.767422+00:00",
+      "checked_at": "2026-12-02T05:29:28.682683+00:00",
       "status": "ok",
-      "fetched": 5,
-      "in_window": 3,
+      "fetched": 6,
+      "in_window": 4,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [
         "ip_ruling"
       ],
-      "duration_seconds": 0.21
+      "duration_seconds": 0.28
     },
     {
       "source": "lane_key_person",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.436773+00:00",
+      "checked_at": "2026-12-02T05:29:29.365914+00:00",
       "status": "partial_saturated",
       "fetched": 100,
       "in_window": 100,
@@ -697,57 +696,57 @@
       "classes": [
         "key_person"
       ],
-      "duration_seconds": 0.47
+      "duration_seconds": 0.5
     },
     {
       "source": "lane_labor_organize",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.868609+00:00",
+      "checked_at": "2026-12-02T05:29:29.769053+00:00",
       "status": "ok",
-      "fetched": 23,
-      "in_window": 22,
+      "fetched": 24,
+      "in_window": 23,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [
         "labor_organize"
       ],
-      "duration_seconds": 0.35
+      "duration_seconds": 0.31
     },
     {
       "source": "lane_labor_stop",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.857230+00:00",
+      "checked_at": "2026-12-02T05:29:29.750542+00:00",
       "status": "ok",
-      "fetched": 74,
-      "in_window": 66,
+      "fetched": 68,
+      "in_window": 62,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [
         "labor_stop"
       ],
-      "duration_seconds": 0.39
+      "duration_seconds": 0.41
     },
     {
       "source": "lane_listing_flow",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.911467+00:00",
+      "checked_at": "2026-12-02T05:29:29.870498+00:00",
       "status": "partial_saturated",
       "fetched": 100,
-      "in_window": 97,
+      "in_window": 98,
       "undated": 0,
       "saturated": true,
       "requests": 1,
       "classes": [
         "listing_flow"
       ],
-      "duration_seconds": 0.4
+      "duration_seconds": 0.47
     },
     {
       "source": "lane_lockup_expiry",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.949077+00:00",
+      "checked_at": "2026-12-02T05:29:29.885491+00:00",
       "status": "ok",
       "fetched": 7,
       "in_window": 3,
@@ -757,29 +756,29 @@
       "classes": [
         "lockup_expiry"
       ],
-      "duration_seconds": 0.22
+      "duration_seconds": 0.26
     },
     {
       "source": "lane_market_structure",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:13.960517+00:00",
+      "checked_at": "2026-12-02T05:29:28.800511+00:00",
       "status": "ok",
       "fetched": 64,
-      "in_window": 56,
+      "in_window": 55,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [
         "market_structure"
       ],
-      "duration_seconds": 0.34
+      "duration_seconds": 0.45
     },
     {
       "source": "lane_peer_spill",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.222898+00:00",
+      "checked_at": "2026-12-02T05:29:29.122111+00:00",
       "status": "ok",
-      "fetched": 12,
+      "fetched": 11,
       "in_window": 10,
       "undated": 0,
       "saturated": false,
@@ -787,12 +786,12 @@
       "classes": [
         "peer_spill"
       ],
-      "duration_seconds": 0.24
+      "duration_seconds": 0.33
     },
     {
       "source": "lane_policy_personnel",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.085617+00:00",
+      "checked_at": "2026-12-02T05:29:29.020244+00:00",
       "status": "empty_unverified",
       "fetched": 0,
       "in_window": 0,
@@ -802,57 +801,57 @@
       "classes": [
         "policy_personnel"
       ],
-      "duration_seconds": 0.19
+      "duration_seconds": 0.23
     },
     {
       "source": "lane_preannounce",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.220848+00:00",
+      "checked_at": "2026-12-02T05:29:29.097162+00:00",
       "status": "ok",
-      "fetched": 35,
-      "in_window": 20,
+      "fetched": 46,
+      "in_window": 26,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [
         "preannounce"
       ],
-      "duration_seconds": 0.28
+      "duration_seconds": 0.36
     },
     {
       "source": "lane_price_cap",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.010149+00:00",
+      "checked_at": "2026-12-02T05:29:28.834640+00:00",
       "status": "ok",
-      "fetched": 63,
-      "in_window": 61,
+      "fetched": 65,
+      "in_window": 63,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [
         "price_cap"
       ],
-      "duration_seconds": 0.37
+      "duration_seconds": 0.35
     },
     {
       "source": "lane_print_vs_priced",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.132341+00:00",
+      "checked_at": "2026-12-02T05:29:29.043780+00:00",
       "status": "partial_saturated",
       "fetched": 100,
-      "in_window": 84,
+      "in_window": 85,
       "undated": 0,
       "saturated": true,
       "requests": 1,
       "classes": [
         "print_vs_priced"
       ],
-      "duration_seconds": 0.43
+      "duration_seconds": 0.46
     },
     {
       "source": "lane_product_harm",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.838017+00:00",
+      "checked_at": "2026-12-02T05:29:29.748592+00:00",
       "status": "ok",
       "fetched": 19,
       "in_window": 14,
@@ -862,57 +861,57 @@
       "classes": [
         "product_harm"
       ],
-      "duration_seconds": 0.32
+      "duration_seconds": 0.27
     },
     {
       "source": "lane_regime_break",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:15.159165+00:00",
+      "checked_at": "2026-12-02T05:29:30.049783+00:00",
       "status": "ok",
-      "fetched": 53,
-      "in_window": 39,
+      "fetched": 24,
+      "in_window": 18,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [
         "regime_break"
       ],
-      "duration_seconds": 0.38
+      "duration_seconds": 0.32
     },
     {
       "source": "lane_regime_state",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:15.153195+00:00",
+      "checked_at": "2026-12-02T05:29:30.015665+00:00",
       "status": "partial_saturated",
       "fetched": 100,
-      "in_window": 98,
+      "in_window": 99,
       "undated": 0,
       "saturated": true,
       "requests": 1,
       "classes": [
         "regime_state"
       ],
-      "duration_seconds": 0.47
+      "duration_seconds": 0.49
     },
     {
       "source": "lane_regulatory_probe",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.656214+00:00",
+      "checked_at": "2026-12-02T05:29:29.601624+00:00",
       "status": "ok",
-      "fetched": 16,
-      "in_window": 14,
+      "fetched": 19,
+      "in_window": 16,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [
         "regulatory_probe"
       ],
-      "duration_seconds": 0.29
+      "duration_seconds": 0.34
     },
     {
       "source": "lane_reserve_revision",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:13.721018+00:00",
+      "checked_at": "2026-12-02T05:29:28.537684+00:00",
       "status": "ok",
       "fetched": 19,
       "in_window": 18,
@@ -922,12 +921,12 @@
       "classes": [
         "reserve_revision"
       ],
-      "duration_seconds": 0.33
+      "duration_seconds": 0.36
     },
     {
       "source": "lane_rumor",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:15.216121+00:00",
+      "checked_at": "2026-12-02T05:29:30.147223+00:00",
       "status": "ok",
       "fetched": 19,
       "in_window": 18,
@@ -937,12 +936,12 @@
       "classes": [
         "rumor"
       ],
-      "duration_seconds": 0.27
+      "duration_seconds": 0.29
     },
     {
       "source": "lane_sanction_lift",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:13.925087+00:00",
+      "checked_at": "2026-12-02T05:29:28.773944+00:00",
       "status": "ok",
       "fetched": 2,
       "in_window": 2,
@@ -952,12 +951,12 @@
       "classes": [
         "sanction_lift"
       ],
-      "duration_seconds": 0.21
+      "duration_seconds": 0.25
     },
     {
       "source": "lane_sovereign_credit",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.715576+00:00",
+      "checked_at": "2026-12-02T05:29:29.662974+00:00",
       "status": "ok",
       "fetched": 5,
       "in_window": 4,
@@ -967,102 +966,102 @@
       "classes": [
         "sovereign_credit"
       ],
-      "duration_seconds": 0.29
+      "duration_seconds": 0.26
     },
     {
       "source": "lane_standard_mandate",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:13.950578+00:00",
+      "checked_at": "2026-12-02T05:29:28.788927+00:00",
       "status": "ok",
-      "fetched": 26,
-      "in_window": 23,
+      "fetched": 25,
+      "in_window": 22,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [
         "standard_mandate"
       ],
-      "duration_seconds": 0.27
+      "duration_seconds": 0.31
     },
     {
       "source": "lane_statement_public",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:15.164777+00:00",
+      "checked_at": "2026-12-02T05:29:30.082797+00:00",
       "status": "ok",
-      "fetched": 20,
-      "in_window": 16,
+      "fetched": 22,
+      "in_window": 17,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [
         "statement_public"
       ],
-      "duration_seconds": 0.32
+      "duration_seconds": 0.35
     },
     {
       "source": "lane_strategic_review",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.558177+00:00",
+      "checked_at": "2026-12-02T05:29:29.506396+00:00",
       "status": "ok",
-      "fetched": 44,
-      "in_window": 43,
+      "fetched": 60,
+      "in_window": 58,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [
         "strategic_review"
       ],
-      "duration_seconds": 0.3
+      "duration_seconds": 0.38
     },
     {
       "source": "lane_subsidy",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:14.016525+00:00",
+      "checked_at": "2026-12-02T05:29:28.851473+00:00",
       "status": "partial_saturated",
       "fetched": 100,
-      "in_window": 92,
+      "in_window": 91,
       "undated": 0,
       "saturated": true,
       "requests": 1,
       "classes": [
         "subsidy"
       ],
-      "duration_seconds": 0.42
+      "duration_seconds": 0.47
     },
     {
       "source": "lane_tax_fiscal",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:13.972705+00:00",
+      "checked_at": "2026-12-02T05:29:28.819581+00:00",
       "status": "partial_saturated",
       "fetched": 100,
-      "in_window": 98,
+      "in_window": 95,
       "undated": 0,
       "saturated": true,
       "requests": 1,
       "classes": [
         "tax_fiscal"
       ],
-      "duration_seconds": 0.46
+      "duration_seconds": 0.42
     },
     {
       "source": "lane_trial_readout",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:13.759459+00:00",
+      "checked_at": "2026-12-02T05:29:28.638442+00:00",
       "status": "ok",
-      "fetched": 69,
-      "in_window": 66,
+      "fetched": 81,
+      "in_window": 78,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [
         "trial_readout"
       ],
-      "duration_seconds": 0.33
+      "duration_seconds": 0.42
     },
     {
       "source": "official_bea",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:13.297326+00:00",
+      "checked_at": "2026-12-02T05:29:28.056887+00:00",
       "status": "ok",
       "fetched": 50,
       "in_window": 0,
@@ -1070,12 +1069,12 @@
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.46
+      "duration_seconds": 0.35
     },
     {
       "source": "official_bls",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:13.283451+00:00",
+      "checked_at": "2026-12-02T05:29:28.055517+00:00",
       "status": "fallback_search",
       "fetched": 0,
       "in_window": 11,
@@ -1086,12 +1085,12 @@
       "error": "HTTPError: HTTP Error 403: Forbidden",
       "fallback_query": "site:bls.gov (release OR employment OR inflation)",
       "fallback_count": 11,
-      "duration_seconds": 0.32
+      "duration_seconds": 0.48
     },
     {
       "source": "official_boe",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:13.330127+00:00",
+      "checked_at": "2026-12-02T05:29:28.143294+00:00",
       "status": "ok",
       "fetched": 50,
       "in_window": 2,
@@ -1099,12 +1098,12 @@
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.57
+      "duration_seconds": 0.54
     },
     {
       "source": "official_commerce",
       "kind": "page",
-      "checked_at": "2026-12-02T04:43:15.722559+00:00",
+      "checked_at": "2026-12-02T05:29:30.684971+00:00",
       "status": "failed",
       "fetched": 0,
       "in_window": 0,
@@ -1115,43 +1114,43 @@
       "error": "HTTPError: HTTP Error 403: Forbidden",
       "fallback_query": "site:commerce.gov/news/press-releases",
       "fallback_count": 0,
-      "duration_seconds": 0.23
+      "duration_seconds": 0.33
     },
     {
       "source": "official_congress_search",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:16.276227+00:00",
+      "checked_at": "2026-12-02T05:29:31.333410+00:00",
       "status": "ok",
       "fetched": 62,
-      "in_window": 40,
+      "in_window": 41,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [
         "tax_fiscal"
       ],
-      "duration_seconds": 0.27
+      "duration_seconds": 0.42
     },
     {
       "source": "official_court_search",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:16.289957+00:00",
-      "status": "ok",
-      "fetched": 60,
-      "in_window": 41,
+      "checked_at": "2026-12-02T05:29:31.411397+00:00",
+      "status": "partial_saturated",
+      "fetched": 100,
+      "in_window": 79,
       "undated": 0,
-      "saturated": false,
+      "saturated": true,
       "requests": 1,
       "classes": [
         "blast_legal",
         "ip_ruling"
       ],
-      "duration_seconds": 0.35
+      "duration_seconds": 0.46
     },
     {
       "source": "official_doj",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:13.497599+00:00",
+      "checked_at": "2026-12-02T05:29:28.203598+00:00",
       "status": "ok",
       "fetched": 25,
       "in_window": 17,
@@ -1159,14 +1158,14 @@
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.09
+      "duration_seconds": 0.19
     },
     {
       "source": "official_doj_search",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:16.245317+00:00",
+      "checked_at": "2026-12-02T05:29:31.285741+00:00",
       "status": "ok",
-      "fetched": 70,
+      "fetched": 69,
       "in_window": 49,
       "undated": 0,
       "saturated": false,
@@ -1175,12 +1174,12 @@
         "blast_legal",
         "regulatory_probe"
       ],
-      "duration_seconds": 0.28
+      "duration_seconds": 0.33
     },
     {
       "source": "official_ecb",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:13.319672+00:00",
+      "checked_at": "2026-12-02T05:29:28.113954+00:00",
       "status": "ok",
       "fetched": 15,
       "in_window": 3,
@@ -1188,12 +1187,12 @@
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.74
+      "duration_seconds": 0.72
     },
     {
       "source": "official_fda_releases",
       "kind": "page",
-      "checked_at": "2026-12-02T04:43:15.711284+00:00",
+      "checked_at": "2026-12-02T05:29:30.671650+00:00",
       "status": "ok",
       "fetched": 10,
       "in_window": 10,
@@ -1201,15 +1200,15 @@
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.16
+      "duration_seconds": 0.24
     },
     {
       "source": "official_fda_search",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:16.113471+00:00",
+      "checked_at": "2026-12-02T05:29:31.089004+00:00",
       "status": "ok",
-      "fetched": 70,
-      "in_window": 58,
+      "fetched": 81,
+      "in_window": 66,
       "undated": 0,
       "saturated": false,
       "requests": 1,
@@ -1217,12 +1216,12 @@
         "gate",
         "product_harm"
       ],
-      "duration_seconds": 0.32
+      "duration_seconds": 0.34
     },
     {
       "source": "official_fed_releases",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:13.175761+00:00",
+      "checked_at": "2026-12-02T05:29:27.900121+00:00",
       "status": "ok",
       "fetched": 20,
       "in_window": 1,
@@ -1230,12 +1229,12 @@
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.12
+      "duration_seconds": 0.14
     },
     {
       "source": "official_fed_search",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:16.162582+00:00",
+      "checked_at": "2026-12-02T05:29:31.152052+00:00",
       "status": "ok",
       "fetched": 3,
       "in_window": 2,
@@ -1246,12 +1245,12 @@
         "statement_public",
         "factor_impulse"
       ],
-      "duration_seconds": 0.35
+      "duration_seconds": 0.26
     },
     {
       "source": "official_fed_speeches",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:13.282528+00:00",
+      "checked_at": "2026-12-02T05:29:28.037247+00:00",
       "status": "ok",
       "fetched": 15,
       "in_window": 0,
@@ -1259,12 +1258,12 @@
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.05
+      "duration_seconds": 0.08
     },
     {
       "source": "official_federal_register",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:16.008964+00:00",
+      "checked_at": "2026-12-02T05:29:30.965431+00:00",
       "status": "ok",
       "fetched": 100,
       "in_window": 3,
@@ -1272,12 +1271,12 @@
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.15
+      "duration_seconds": 0.19
     },
     {
       "source": "official_ftc",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:13.473646+00:00",
+      "checked_at": "2026-12-02T05:29:28.196529+00:00",
       "status": "fallback_search",
       "fetched": 0,
       "in_window": 2,
@@ -1288,12 +1287,12 @@
       "error": "HTTPError: HTTP Error 403: Forbidden",
       "fallback_query": "site:ftc.gov (merger OR order OR complaint)",
       "fallback_count": 2,
-      "duration_seconds": 0.54
+      "duration_seconds": 1.11
     },
     {
       "source": "official_ftc_search",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:16.208629+00:00",
+      "checked_at": "2026-12-02T05:29:31.217058+00:00",
       "status": "ok",
       "fetched": 38,
       "in_window": 2,
@@ -1304,12 +1303,12 @@
         "deal_review",
         "regulatory_probe"
       ],
-      "duration_seconds": 0.04
+      "duration_seconds": 0.07
     },
     {
       "source": "official_scotus",
       "kind": "page",
-      "checked_at": "2026-12-02T04:43:15.780840+00:00",
+      "checked_at": "2026-12-02T05:29:30.738133+00:00",
       "status": "ok",
       "fetched": 50,
       "in_window": 50,
@@ -1317,12 +1316,12 @@
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.21
+      "duration_seconds": 0.48
     },
     {
       "source": "official_treasury",
       "kind": "page",
-      "checked_at": "2026-12-02T04:43:15.716692+00:00",
+      "checked_at": "2026-12-02T05:29:30.678502+00:00",
       "status": "ok",
       "fetched": 10,
       "in_window": 10,
@@ -1330,25 +1329,25 @@
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.11
+      "duration_seconds": 0.19
     },
     {
       "source": "publisher_associated_press",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:15.630738+00:00",
+      "checked_at": "2026-12-02T05:29:30.502517+00:00",
       "status": "ok",
-      "fetched": 17,
-      "in_window": 14,
+      "fetched": 19,
+      "in_window": 16,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.28
+      "duration_seconds": 0.31
     },
     {
       "source": "publisher_bloomberg",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:15.690018+00:00",
+      "checked_at": "2026-12-02T05:29:30.622492+00:00",
       "status": "partial_saturated",
       "fetched": 100,
       "in_window": 99,
@@ -1356,25 +1355,25 @@
       "saturated": true,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.52
+      "duration_seconds": 0.47
     },
     {
       "source": "publisher_reuters",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:15.625052+00:00",
+      "checked_at": "2026-12-02T05:29:30.482732+00:00",
       "status": "ok",
       "fetched": 99,
-      "in_window": 99,
+      "in_window": 98,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.49
+      "duration_seconds": 0.48
     },
     {
       "source": "rss_aljazeera_economy",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:12.915592+00:00",
+      "checked_at": "2026-12-02T05:29:27.558974+00:00",
       "status": "ok",
       "fetched": 25,
       "in_window": 25,
@@ -1382,57 +1381,57 @@
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.21
+      "duration_seconds": 0.19
     },
     {
       "source": "rss_ap_business",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:12.902998+00:00",
+      "checked_at": "2026-12-02T05:29:27.552939+00:00",
       "status": "fallback_search",
       "fetched": 0,
-      "in_window": 96,
+      "in_window": 97,
       "undated": 0,
       "saturated": true,
       "requests": 2,
       "classes": [],
       "error": "HTTPError: HTTP Error 403: Forbidden",
       "fallback_query": "site:apnews.com (business OR companies OR markets)",
-      "fallback_count": 96,
-      "duration_seconds": 0.57
+      "fallback_count": 97,
+      "duration_seconds": 0.65
     },
     {
       "source": "rss_ap_topnews",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:12.902415+00:00",
+      "checked_at": "2026-12-02T05:29:27.547260+00:00",
       "status": "fallback_search",
       "fetched": 0,
-      "in_window": 95,
+      "in_window": 79,
       "undated": 0,
       "saturated": true,
       "requests": 2,
       "classes": [],
       "error": "HTTPError: HTTP Error 403: Forbidden",
       "fallback_query": "site:apnews.com (government OR technology OR economy)",
-      "fallback_count": 95,
-      "duration_seconds": 0.61
+      "fallback_count": 79,
+      "duration_seconds": 0.7
     },
     {
       "source": "rss_bbc_business",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:12.910697+00:00",
+      "checked_at": "2026-12-02T05:29:27.556207+00:00",
       "status": "ok",
       "fetched": 55,
-      "in_window": 27,
+      "in_window": 28,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.27
+      "duration_seconds": 0.17
     },
     {
       "source": "rss_bbc_world",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:12.908671+00:00",
+      "checked_at": "2026-12-02T05:29:27.553929+00:00",
       "status": "ok",
       "fetched": 25,
       "in_window": 24,
@@ -1440,12 +1439,12 @@
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.24
+      "duration_seconds": 0.17
     },
     {
       "source": "rss_cnbc_economy",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:12.900362+00:00",
+      "checked_at": "2026-12-02T05:29:27.544549+00:00",
       "status": "ok",
       "fetched": 30,
       "in_window": 8,
@@ -1453,12 +1452,12 @@
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.13
+      "duration_seconds": 0.18
     },
     {
       "source": "rss_cnbc_finance",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:12.901014+00:00",
+      "checked_at": "2026-12-02T05:29:27.545359+00:00",
       "status": "ok",
       "fetched": 30,
       "in_window": 4,
@@ -1466,12 +1465,12 @@
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.14
+      "duration_seconds": 0.16
     },
     {
       "source": "rss_dw_business",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:12.917711+00:00",
+      "checked_at": "2026-12-02T05:29:27.564550+00:00",
       "status": "ok",
       "fetched": 20,
       "in_window": 2,
@@ -1479,12 +1478,12 @@
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.73
+      "duration_seconds": 0.92
     },
     {
       "source": "rss_dw_world",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:12.915981+00:00",
+      "checked_at": "2026-12-02T05:29:27.562741+00:00",
       "status": "ok",
       "fetched": 11,
       "in_window": 11,
@@ -1492,41 +1491,41 @@
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.37
+      "duration_seconds": 0.93
     },
     {
       "source": "rss_ft_world",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:12.976471+00:00",
+      "checked_at": "2026-12-02T05:29:27.709016+00:00",
       "status": "ok",
-      "fetched": 13,
-      "in_window": 13,
+      "fetched": 11,
+      "in_window": 11,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.34
+      "duration_seconds": 0.35
     },
     {
       "source": "rss_google_business",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:13.026378+00:00",
+      "checked_at": "2026-12-02T05:29:27.720200+00:00",
       "status": "ok",
-      "fetched": 54,
-      "in_window": 54,
+      "fetched": 53,
+      "in_window": 53,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.14
+      "duration_seconds": 0.18
     },
     {
       "source": "rss_google_commodities",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:13.102287+00:00",
+      "checked_at": "2026-12-02T05:29:27.735192+00:00",
       "status": "ok",
       "fetched": 100,
-      "in_window": 23,
+      "in_window": 22,
       "undated": 0,
       "saturated": false,
       "requests": 1,
@@ -1536,72 +1535,72 @@
     {
       "source": "rss_google_geopolitics",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:13.121479+00:00",
+      "checked_at": "2026-12-02T05:29:27.753990+00:00",
       "status": "ok",
-      "fetched": 100,
-      "in_window": 15,
+      "fetched": 57,
+      "in_window": 16,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.6
+      "duration_seconds": 0.44
     },
     {
       "source": "rss_google_macro",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:13.101008+00:00",
+      "checked_at": "2026-12-02T05:29:27.725263+00:00",
       "status": "ok",
-      "fetched": 87,
-      "in_window": 68,
+      "fetched": 85,
+      "in_window": 66,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.4
+      "duration_seconds": 0.42
     },
     {
       "source": "rss_google_markets",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:13.041421+00:00",
+      "checked_at": "2026-12-02T05:29:27.723941+00:00",
       "status": "ok",
       "fetched": 100,
-      "in_window": 99,
+      "in_window": 100,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.47
+      "duration_seconds": 0.56
     },
     {
       "source": "rss_google_us",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:13.170927+00:00",
+      "checked_at": "2026-12-02T05:29:27.863388+00:00",
       "status": "ok",
-      "fetched": 51,
-      "in_window": 51,
+      "fetched": 55,
+      "in_window": 55,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.35
+      "duration_seconds": 0.19
     },
     {
       "source": "rss_google_world",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:13.151596+00:00",
+      "checked_at": "2026-12-02T05:29:27.862190+00:00",
       "status": "ok",
-      "fetched": 51,
-      "in_window": 51,
+      "fetched": 53,
+      "in_window": 53,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.13
+      "duration_seconds": 0.58
     },
     {
       "source": "rss_marketwatch_pulse",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:12.901408+00:00",
+      "checked_at": "2026-12-02T05:29:27.545885+00:00",
       "status": "ok",
       "fetched": 30,
       "in_window": 0,
@@ -1609,12 +1608,12 @@
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.2
+      "duration_seconds": 0.32
     },
     {
       "source": "rss_marketwatch_top",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:12.901833+00:00",
+      "checked_at": "2026-12-02T05:29:27.546344+00:00",
       "status": "ok",
       "fetched": 10,
       "in_window": 10,
@@ -1622,12 +1621,12 @@
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.2
+      "duration_seconds": 0.32
     },
     {
       "source": "rss_yahoo_finance",
       "kind": "feed",
-      "checked_at": "2026-12-02T04:43:12.917958+00:00",
+      "checked_at": "2026-12-02T05:29:27.564992+00:00",
       "status": "failed",
       "fetched": 0,
       "in_window": 0,
@@ -1636,12 +1635,12 @@
       "requests": 1,
       "classes": [],
       "error": "HTTPError: HTTP Error 404: Not Found",
-      "duration_seconds": 0.06
+      "duration_seconds": 0.17
     },
     {
       "source": "sec_4",
       "kind": "sec",
-      "checked_at": "2026-12-02T04:43:15.868018+00:00",
+      "checked_at": "2026-12-02T05:29:30.814797+00:00",
       "status": "fallback_search",
       "fetched": 0,
       "in_window": 100,
@@ -1652,12 +1651,12 @@
       "error": "HTTPError: HTTP Error 403: Forbidden",
       "fallback_query": "\"Form 4\" (insider OR filed OR filing)",
       "fallback_count": 100,
-      "duration_seconds": 0.98
+      "duration_seconds": 1.17
     },
     {
       "source": "sec_6-K",
       "kind": "sec",
-      "checked_at": "2026-12-02T04:43:15.830849+00:00",
+      "checked_at": "2026-12-02T05:29:30.802609+00:00",
       "status": "fallback_search",
       "fetched": 0,
       "in_window": 100,
@@ -1668,28 +1667,28 @@
       "error": "HTTPError: HTTP Error 403: Forbidden",
       "fallback_query": "\"6-K\" (filed OR filing OR announces)",
       "fallback_count": 100,
-      "duration_seconds": 0.69
+      "duration_seconds": 0.8
     },
     {
       "source": "sec_8-K",
       "kind": "sec",
-      "checked_at": "2026-12-02T04:43:15.818936+00:00",
+      "checked_at": "2026-12-02T05:29:30.788450+00:00",
       "status": "fallback_search",
       "fetched": 0,
-      "in_window": 64,
+      "in_window": 100,
       "undated": 0,
-      "saturated": false,
+      "saturated": true,
       "requests": 2,
       "classes": [],
       "error": "HTTPError: HTTP Error 403: Forbidden",
       "fallback_query": "\"8-K\" (filed OR filing OR announces)",
-      "fallback_count": 64,
-      "duration_seconds": 0.46
+      "fallback_count": 100,
+      "duration_seconds": 0.7
     },
     {
       "source": "sec_S-1",
       "kind": "sec",
-      "checked_at": "2026-12-02T04:43:15.914170+00:00",
+      "checked_at": "2026-12-02T05:29:30.904807+00:00",
       "status": "fallback_search",
       "fetched": 0,
       "in_window": 16,
@@ -1700,12 +1699,12 @@
       "error": "HTTPError: HTTP Error 403: Forbidden",
       "fallback_query": "\"S-1\" (IPO OR registration OR filed)",
       "fallback_count": 16,
-      "duration_seconds": 1.48
+      "duration_seconds": 1.58
     },
     {
       "source": "sec_S-3",
       "kind": "sec",
-      "checked_at": "2026-12-02T04:43:15.953302+00:00",
+      "checked_at": "2026-12-02T05:29:30.910881+00:00",
       "status": "fallback_search",
       "fetched": 0,
       "in_window": 10,
@@ -1716,73 +1715,73 @@
       "error": "HTTPError: HTTP Error 403: Forbidden",
       "fallback_query": "\"S-3\" (registration OR offering OR filed)",
       "fallback_count": 10,
-      "duration_seconds": 1.86
+      "duration_seconds": 1.8
     },
     {
       "source": "sec_SCHEDULE_13D",
       "kind": "sec",
-      "checked_at": "2026-12-02T04:43:15.912705+00:00",
+      "checked_at": "2026-12-02T05:29:30.866145+00:00",
       "status": "fallback_search",
       "fetched": 0,
-      "in_window": 26,
+      "in_window": 19,
       "undated": 0,
       "saturated": false,
       "requests": 2,
       "classes": [],
       "error": "HTTPError: HTTP Error 403: Forbidden",
       "fallback_query": "\"Schedule 13D\" (stake OR filed OR activist)",
-      "fallback_count": 26,
-      "duration_seconds": 1.32
+      "fallback_count": 19,
+      "duration_seconds": 1.33
     },
     {
       "source": "sec_SC_13D",
       "kind": "sec",
-      "checked_at": "2026-12-02T04:43:15.887476+00:00",
+      "checked_at": "2026-12-02T05:29:30.836683+00:00",
       "status": "fallback_search",
       "fetched": 0,
-      "in_window": 36,
+      "in_window": 19,
       "undated": 0,
       "saturated": false,
       "requests": 2,
       "classes": [],
       "error": "HTTPError: HTTP Error 403: Forbidden",
       "fallback_query": "\"13D\" (stake OR filed OR activist)",
-      "fallback_count": 36,
-      "duration_seconds": 1.09
+      "fallback_count": 19,
+      "duration_seconds": 1.13
     },
     {
       "source": "sec_SC_TO-T",
       "kind": "sec",
-      "checked_at": "2026-12-02T04:43:15.993561+00:00",
+      "checked_at": "2026-12-02T05:29:30.959099+00:00",
       "status": "fallback_search",
       "fetched": 0,
-      "in_window": 13,
+      "in_window": 12,
       "undated": 0,
       "saturated": false,
       "requests": 2,
       "classes": [],
       "error": "HTTPError: HTTP Error 403: Forbidden",
       "fallback_query": "\"tender offer\" (SEC OR filed OR filing)",
-      "fallback_count": 13,
-      "duration_seconds": 1.92
+      "fallback_count": 12,
+      "duration_seconds": 2.11
     },
     {
       "source": "topic_business",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:15.218443+00:00",
-      "status": "partial_saturated",
-      "fetched": 100,
-      "in_window": 90,
+      "checked_at": "2026-12-02T05:29:30.155573+00:00",
+      "status": "ok",
+      "fetched": 29,
+      "in_window": 27,
       "undated": 0,
-      "saturated": true,
+      "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.5
+      "duration_seconds": 0.33
     },
     {
       "source": "topic_central_banks",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:15.489180+00:00",
+      "checked_at": "2026-12-02T05:29:30.430827+00:00",
       "status": "partial_saturated",
       "fetched": 100,
       "in_window": 99,
@@ -1790,25 +1789,25 @@
       "saturated": true,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.52
+      "duration_seconds": 0.53
     },
     {
       "source": "topic_corporate_announcements",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:15.484129+00:00",
+      "checked_at": "2026-12-02T05:29:30.374711+00:00",
       "status": "ok",
-      "fetched": 71,
-      "in_window": 64,
+      "fetched": 52,
+      "in_window": 49,
       "undated": 0,
       "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.43
+      "duration_seconds": 0.36
     },
     {
       "source": "topic_fda",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:15.252016+00:00",
+      "checked_at": "2026-12-02T05:29:30.240582+00:00",
       "status": "partial_saturated",
       "fetched": 100,
       "in_window": 97,
@@ -1816,12 +1815,51 @@
       "saturated": true,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.38
+      "duration_seconds": 0.44
     },
     {
       "source": "topic_fed",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:15.266636+00:00",
+      "checked_at": "2026-12-02T05:29:30.257946+00:00",
+      "status": "partial_saturated",
+      "fetched": 100,
+      "in_window": 97,
+      "undated": 0,
+      "saturated": true,
+      "requests": 1,
+      "classes": [],
+      "duration_seconds": 0.42
+    },
+    {
+      "source": "topic_geopolitics",
+      "kind": "search",
+      "checked_at": "2026-12-02T05:29:30.434417+00:00",
+      "status": "partial_saturated",
+      "fetched": 100,
+      "in_window": 100,
+      "undated": 0,
+      "saturated": true,
+      "requests": 1,
+      "classes": [],
+      "duration_seconds": 0.47
+    },
+    {
+      "source": "topic_government",
+      "kind": "search",
+      "checked_at": "2026-12-02T05:29:30.269039+00:00",
+      "status": "partial_saturated",
+      "fetched": 100,
+      "in_window": 100,
+      "undated": 0,
+      "saturated": true,
+      "requests": 1,
+      "classes": [],
+      "duration_seconds": 0.53
+    },
+    {
+      "source": "topic_judgments",
+      "kind": "search",
+      "checked_at": "2026-12-02T05:29:30.372444+00:00",
       "status": "partial_saturated",
       "fetched": 100,
       "in_window": 99,
@@ -1832,61 +1870,22 @@
       "duration_seconds": 0.46
     },
     {
-      "source": "topic_geopolitics",
-      "kind": "search",
-      "checked_at": "2026-12-02T04:43:15.540079+00:00",
-      "status": "partial_saturated",
-      "fetched": 100,
-      "in_window": 99,
-      "undated": 0,
-      "saturated": true,
-      "requests": 1,
-      "classes": [],
-      "duration_seconds": 0.47
-    },
-    {
-      "source": "topic_government",
-      "kind": "search",
-      "checked_at": "2026-12-02T04:43:15.311257+00:00",
-      "status": "partial_saturated",
-      "fetched": 100,
-      "in_window": 100,
-      "undated": 0,
-      "saturated": true,
-      "requests": 1,
-      "classes": [],
-      "duration_seconds": 0.4
-    },
-    {
-      "source": "topic_judgments",
-      "kind": "search",
-      "checked_at": "2026-12-02T04:43:15.399512+00:00",
-      "status": "partial_saturated",
-      "fetched": 100,
-      "in_window": 100,
-      "undated": 0,
-      "saturated": true,
-      "requests": 1,
-      "classes": [],
-      "duration_seconds": 0.49
-    },
-    {
       "source": "topic_legislation",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:15.320246+00:00",
-      "status": "partial_saturated",
-      "fetched": 100,
-      "in_window": 100,
+      "checked_at": "2026-12-02T05:29:30.344951+00:00",
+      "status": "ok",
+      "fetched": 92,
+      "in_window": 92,
       "undated": 0,
-      "saturated": true,
+      "saturated": false,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.5
+      "duration_seconds": 0.44
     },
     {
       "source": "topic_products",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:15.238635+00:00",
+      "checked_at": "2026-12-02T05:29:30.163486+00:00",
       "status": "partial_saturated",
       "fetched": 100,
       "in_window": 100,
@@ -1894,12 +1893,12 @@
       "saturated": true,
       "requests": 1,
       "classes": [],
-      "duration_seconds": 0.54
+      "duration_seconds": 0.51
     },
     {
       "source": "topic_technology",
       "kind": "search",
-      "checked_at": "2026-12-02T04:43:15.229993+00:00",
+      "checked_at": "2026-12-02T05:29:30.162558+00:00",
       "status": "partial_saturated",
       "fetched": 100,
       "in_window": 100,
