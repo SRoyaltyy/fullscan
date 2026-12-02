@@ -1,5 +1,984 @@
 [
   {
+    "title": "Pipeline Screening Directions – 2026",
+    "url": "https://www.gov.uk/government/publications/pipeline-screening-directions-2026",
+    "native_id": "/government/publications/pipeline-screening-directions-2026",
+    "published_at": "2026-12-02T11:10:15+00:00",
+    "published_raw": "2026-12-02T11:10:15Z",
+    "document_type": "decision",
+    "issuer": "Offshore Petroleum Regulator for Environment and Decommissioning",
+    "issuer_ids": [
+      "uk-gov:offshore-petroleum-regulator-for-environment-and-decommissioning"
+    ],
+    "summary": "Screening Directions",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Offshore Petroleum Regulator for Environment and Decommissioning",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 10821,
+    "first_seen": "2026-11-17T21:46:57.732960+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "CAC Outcome: RMT & First Rail Stirling Limited",
+    "url": "https://www.gov.uk/government/publications/cac-outcome-rmt-first-rail-stirling-limited",
+    "native_id": "/government/publications/cac-outcome-rmt-first-rail-stirling-limited",
+    "published_at": "2026-12-02T09:16:59+00:00",
+    "published_raw": "2026-12-02T09:16:59Z",
+    "document_type": "decision",
+    "issuer": "Central Arbitration Committee",
+    "issuer_ids": [
+      "uk-gov:central-arbitration-committee"
+    ],
+    "summary": "Outcome(s) by the Central Arbitration Committee on an application from RMT.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Central Arbitration Committee",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 13427,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Air Plan Approval; Michigan; Redesignation of the Detroit, MI Area to Attainment of the 2015 Ozone Standards",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24390/air-plan-approval-michigan-redesignation-of-the-detroit-mi-area-to-attainment-of-the-2015-ozone",
+    "native_id": "2026-24390",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "published_raw": "2026-12-02",
+    "document_type": "Rule",
+    "issuer": "Environmental Protection Agency",
+    "issuer_ids": [
+      "us-fr:145"
+    ],
+    "summary": "The U.S. Environmental Protection Agency (EPA) is approving a request from the Michigan Department of Environment, Great Lakes, and Energy (EGLE) to redesignate the Detroit, Michigan area to attainment for the 2015 ozone National Ambient Air Quality Standards (NAAQS) because the request meets the statutory requirements for redesignation under the Clean Air Act (CAA). EGLE submitted this request on January 3, 2022, and submitted a supplement to this request on May 18, 2026. The EPA is also approving, as a revision to the Michigan State Implementation Plan (SIP), the State's updated maintenance plan for the 2015 ozone NAAQS through 2040 in the Detroit area, including motor vehicle emissions budgets for 2035 and 2040, for both volatile organic compounds (VOC) and oxides of nitrogen (NO X ). The EPA is also finding these maintenance plan budgets adequate. Additionally, the EPA is adjusting the SIP submission and control measure implementation deadlines for certain Moderate requirements. Finally, the EPA is taking final agency action on an exceptional events request submitted by EGLE on April 15, 2026, and concurred on by the EPA on June 4, 2026.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-02/pdf/2026-24390.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Environmental Protection Agency",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 13364,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Medical Devices; Radiology Devices; Classification of the Radiology Software for Opportunistic Evaluation of Low Bone Mineral Density",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24391/medical-devices-radiology-devices-classification-of-the-radiology-software-for-opportunistic",
+    "native_id": "2026-24391",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "published_raw": "2026-12-02",
+    "document_type": "Rule",
+    "issuer": "Health and Human Services Department; Food and Drug Administration",
+    "issuer_ids": [
+      "us-fr:221",
+      "us-fr:199"
+    ],
+    "summary": "The Food and Drug Administration (FDA) is classifying the radiology software for opportunistic evaluation of low bone mineral density into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the radiology software for opportunistic evaluation of low bone mineral density. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-02/pdf/2026-24391.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Health and Human Services Department; Food and Drug Administration",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 13363,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Medical Devices; Cardiovascular Devices; Classification of the Temporary Coil Embolization Assist Device for Peripheral Vascular Use",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24395/medical-devices-cardiovascular-devices-classification-of-the-temporary-coil-embolization-assist",
+    "native_id": "2026-24395",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "published_raw": "2026-12-02",
+    "document_type": "Rule",
+    "issuer": "Health and Human Services Department; Food and Drug Administration",
+    "issuer_ids": [
+      "us-fr:221",
+      "us-fr:199"
+    ],
+    "summary": "The Food and Drug Administration (FDA) is classifying the temporary coil embolization assist device for peripheral vascular use into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the temporary coil embolization assist device for peripheral vascular use. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-02/pdf/2026-24395.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Health and Human Services Department; Food and Drug Administration",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 13359,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Cod by Catcher Vessels Less Than 50 Feet Length Overall Using Hook-and-Line Gear in the Central Regulatory Area of the Gulf of Alaska",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24405/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-cod-by-catcher-vessels-less-than-50-feet",
+    "native_id": "2026-24405",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "published_raw": "2026-12-02",
+    "document_type": "Rule",
+    "issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
+    "issuer_ids": [
+      "us-fr:54",
+      "us-fr:361"
+    ],
+    "summary": "NMFS is prohibiting directed fishing for Pacific cod by catcher vessels less than 50 feet (15.2 meters (m)) length overall using hook-and-line (HAL) gear in the Central Regulatory Area of the Gulf of Alaska (GOA). This action is necessary to prevent exceeding the 2026 Pacific cod total allowable catch (TAC) allocated to catcher vessels less than 50 feet (15.2 m) length overall using HAL gear in the Central Regulatory Area of the GOA.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-02/pdf/2026-24405.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 13349,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Atka Mackerel in the Central Aleutian District of the Bering Sea and Aleutian Islands Management Area",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24409/fisheries-of-the-exclusive-economic-zone-off-alaska-atka-mackerel-in-the-central-aleutian-district",
+    "native_id": "2026-24409",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "published_raw": "2026-12-02",
+    "document_type": "Rule",
+    "issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
+    "issuer_ids": [
+      "us-fr:54",
+      "us-fr:361"
+    ],
+    "summary": "NMFS is prohibiting directed fishing for Atka mackerel in the Central Aleutian District (CAI) of the Bering Sea and Aleutian Islands management area (BSAI) by vessels participating in the BSAI trawl limited access sector fishery. This action is necessary to prevent exceeding the 2026 total allowable catch (TAC) of Atka mackerel in the CAI allocated to vessels participating in the BSAI trawl limited access sector fishery.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-02/pdf/2026-24409.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 13345,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "International Mailing Services: Classification and Country Name Changes",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24416/international-mailing-services-classification-and-country-name-changes",
+    "native_id": "2026-24416",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "published_raw": "2026-12-02",
+    "document_type": "Rule",
+    "issuer": "Postal Service",
+    "issuer_ids": [
+      "us-fr:410"
+    ],
+    "summary": "The Postal Service is revising Mailing Standards of the United States Postal Service, International Mail Manual (IMM[supreg]), to terminate Inbound International Reply Coupons service as established by the Governors of the United States Postal Service and to update the country name of Nauru to the Republic of Naoero and the short name Naoero, as applicable.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-02/pdf/2026-24416.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Postal Service",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 13338,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Special Registrations for Telemedicine and Limited State Telemedicine Registrations",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations",
+    "native_id": "2026-24421",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "published_raw": "2026-12-02",
+    "document_type": "Rule",
+    "issuer": "Justice Department; Drug Enforcement Administration",
+    "issuer_ids": [
+      "us-fr:268",
+      "us-fr:116"
+    ],
+    "summary": "The Ryan Haight Online Pharmacy Consumer Protection Act of 2008 (the Ryan Haight Act) generally requires an in-person medical evaluation prior to the issuance of a prescription for controlled substances but provides an exception to this in-person medical evaluation requirement where the practitioner is engaged in the \"practice of telemedicine\" within the meaning of the Ryan Haight Act. This Final Rule amends the Drug Enforcement Administration's (DEA) rules by establishing the Special Registration framework authorizing two sub-types of Special Registration: (1) the Telemedicine Prescribing Registration, authorizing qualified practitioners to prescribe schedule III-V controlled substances via telemedicine; and (2) the Advanced Telemedicine Prescribing Registration, authorizing qualified specialized practitioners (e.g., psychiatrists, hospice care physicians) to prescribe schedule II-V controlled substances via telemedicine. This Final Rule also creates heightened prescription, recordkeeping, and reporting requirements. DEA believes such changes are necessary to effectively expand patient access to controlled substance medications via telemedicine while mitigating the risks of divers",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-02/pdf/2026-24421.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Justice Department; Drug Enforcement Administration",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 13333,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Financial Data Transparency Act Joint Data Standards; Redesignation of Regulations",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24423/financial-data-transparency-act-joint-data-standards-redesignation-of-regulations",
+    "native_id": "2026-24423",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "published_raw": "2026-12-02",
+    "document_type": "Rule",
+    "issuer": "Treasury Department; Comptroller of the Currency",
+    "issuer_ids": [
+      "us-fr:497",
+      "us-fr:80"
+    ],
+    "summary": "The rule redesignates the OCC's regulations for establishing data standards to promote interoperability of financial regulatory data as required by the Financial Data Transparency Act of 2022 (FDTA). Specifically, this action redesignates the OCC's FDTA regulations to a new part of the Code of Federal Regulations and makes no changes to the existing regulatory text.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-02/pdf/2026-24423.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Treasury Department; Comptroller of the Currency",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 13331,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Air Plan Approval; Oklahoma; Regional Haze Plan for the First Implementation Revision; Revision to State Implementation Plan and Requirements",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24426/air-plan-approval-oklahoma-regional-haze-plan-for-the-first-implementation-revision-revision-to",
+    "native_id": "2026-24426",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "published_raw": "2026-12-02",
+    "document_type": "Rule",
+    "issuer": "Environmental Protection Agency",
+    "issuer_ids": [
+      "us-fr:145"
+    ],
+    "summary": "Pursuant to the Federal Clean Air Act (CAA or the Act), the Environmental Protection Agency (EPA) is approving the State implementation plan (SIP) revision submitted by the State of Oklahoma on March 12, 2026, (Oklahoma's 2026 SIP submission) for the regional haze program's first implementation (planning) period. Oklahoma's 2026 SIP submission revises previously approved source-specific requirements for the American Electric Power/Public Service of Oklahoma (AEP/PSO) Northeastern Power Station as part of the State's long-term strategy for the first planning period. The EPA finds that this SIP revision meets the requirements of the CAA and the Regional Haze Rule (RHR).",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-02/pdf/2026-24426.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Environmental Protection Agency",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 13328,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Presidential Determination With Respect to the Efforts of Foreign Governments Regarding Trafficking in Persons",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24498/presidential-determination-with-respect-to-the-efforts-of-foreign-governments-regarding-trafficking",
+    "native_id": "2026-24498",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "published_raw": "2026-12-02",
+    "document_type": "Presidential Document",
+    "issuer": "Executive Office of the President",
+    "issuer_ids": [
+      "us-fr:538"
+    ],
+    "summary": "",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-02/pdf/2026-24498.pdf",
+    "source_metadata": {
+      "document_type": "Presidential Document",
+      "document_stage": "presidential_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Executive Office of the President",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 13310,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Presidential Determination on Eligibility of the Syrian Arab Republic To Receive Defense Articles and Defense Services Under the Foreign Assistance Act of 1961 and the Arms Export Control Act",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24499/presidential-determination-on-eligibility-of-the-syrian-arab-republic-to-receive-defense-articles",
+    "native_id": "2026-24499",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "published_raw": "2026-12-02",
+    "document_type": "Presidential Document",
+    "issuer": "Executive Office of the President",
+    "issuer_ids": [
+      "us-fr:538"
+    ],
+    "summary": "",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-02/pdf/2026-24499.pdf",
+    "source_metadata": {
+      "document_type": "Presidential Document",
+      "document_stage": "presidential_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Executive Office of the President",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 13309,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Thanksgiving Day, 2026",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24500/thanksgiving-day-2026",
+    "native_id": "2026-24500",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "published_raw": "2026-12-02",
+    "document_type": "Presidential Document",
+    "issuer": "Executive Office of the President",
+    "issuer_ids": [
+      "us-fr:538"
+    ],
+    "summary": "",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-02/pdf/2026-24500.pdf",
+    "source_metadata": {
+      "document_type": "Presidential Document",
+      "document_stage": "presidential_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Executive Office of the President",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 13308,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "DCPD-202600721 - Remarks at a Campaign Rally for Kentucky Republican Candidates in Highland Heights, Kentucky",
+    "url": "https://www.govinfo.gov/app/details/DCPD-202600721",
+    "native_id": "DCPD-202600721",
+    "published_at": "2026-12-01T21:55:01+00:00",
+    "published_raw": "Tue, 01 Dec 2026 21:55:01 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "presidential_document",
+      "document_stage": "presidential_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Compilation of Presidential Documents",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-dcpd",
+    "n": 13473,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "us-govinfo-dcpd"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 144 - Claiming Age Clarity Act",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ144",
+    "native_id": "PLAW-119publ144",
+    "published_at": "2026-12-01T18:53:00+00:00",
+    "published_raw": "Tue, 01 Dec 2026 18:53:00 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 13472,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "FE Commissioner intervention: Richmond and Hillcroft Adult Community College 2026",
+    "url": "https://www.gov.uk/government/publications/fe-commissioner-intervention-richmond-and-hillcroft-adult-community-college-2026",
+    "native_id": "/government/publications/fe-commissioner-intervention-richmond-and-hillcroft-adult-community-college-2026",
+    "published_at": "2026-12-01T17:48:14+00:00",
+    "published_raw": "2026-12-01T17:48:14Z",
+    "document_type": "decision",
+    "issuer": "Department for Education",
+    "issuer_ids": [
+      "uk-gov:department-for-education"
+    ],
+    "summary": "FE Commissioner's intervention report summary on Richmond and Hillcroft Adult Community College, and the Minister for Skills' letter to the chair.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Department for Education",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 13428,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "CAC Outcome: UNISON & Caremark Barnsley",
+    "url": "https://www.gov.uk/government/publications/cac-outcome-unison-caremark-barnsley",
+    "native_id": "/government/publications/cac-outcome-unison-caremark-barnsley",
+    "published_at": "2026-12-01T16:31:33+00:00",
+    "published_raw": "2026-12-01T16:31:33Z",
+    "document_type": "decision",
+    "issuer": "Central Arbitration Committee",
+    "issuer_ids": [
+      "uk-gov:central-arbitration-committee"
+    ],
+    "summary": "Outcome(s) by the Central Arbitration Committee on an application from UNISON.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Central Arbitration Committee",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 13429,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "CAC Outcome: UNISON & Caremark (Hull, East Riding, York and Selby)",
+    "url": "https://www.gov.uk/government/publications/cac-outcome-unison-caremark-hull-east-riding-york-and-selby",
+    "native_id": "/government/publications/cac-outcome-unison-caremark-hull-east-riding-york-and-selby",
+    "published_at": "2026-12-01T16:31:31+00:00",
+    "published_raw": "2026-12-01T16:31:31Z",
+    "document_type": "decision",
+    "issuer": "Central Arbitration Committee",
+    "issuer_ids": [
+      "uk-gov:central-arbitration-committee"
+    ],
+    "summary": "Outcome(s) by the Central Arbitration Committee on an application from UNISON.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Central Arbitration Committee",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 13430,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "CAC Outcome: GMB & Astley Signs",
+    "url": "https://www.gov.uk/government/publications/cac-outcome-gmb-astley-signs",
+    "native_id": "/government/publications/cac-outcome-gmb-astley-signs",
+    "published_at": "2026-12-01T16:28:28+00:00",
+    "published_raw": "2026-12-01T16:28:28Z",
+    "document_type": "decision",
+    "issuer": "Central Arbitration Committee",
+    "issuer_ids": [
+      "uk-gov:central-arbitration-committee"
+    ],
+    "summary": "Outcome(s) by the Central Arbitration Committee on an application from GMB.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Central Arbitration Committee",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 13431,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "CAC Outcome: RMT & Irish Ferries (U.K.) Services Limited",
+    "url": "https://www.gov.uk/government/publications/cac-outcome-rmt-irish-ferries-uk-services-limited",
+    "native_id": "/government/publications/cac-outcome-rmt-irish-ferries-uk-services-limited",
+    "published_at": "2026-12-01T16:26:25+00:00",
+    "published_raw": "2026-12-01T16:26:25Z",
+    "document_type": "decision",
+    "issuer": "Central Arbitration Committee",
+    "issuer_ids": [
+      "uk-gov:central-arbitration-committee"
+    ],
+    "summary": "Outcome(s) by the Central Arbitration Committee on an application from the RMT.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Central Arbitration Committee",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 13432,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Malden Manor Primary and Nursery School: 1 December 2026",
+    "url": "https://www.gov.uk/government/publications/malden-manor-primary-and-nursery-school-1-december-2026",
+    "native_id": "/government/publications/malden-manor-primary-and-nursery-school-1-december-2026",
+    "published_at": "2026-12-01T15:55:06+00:00",
+    "published_raw": "2026-12-01T15:55:06Z",
+    "document_type": "decision",
+    "issuer": "Office of the Schools Adjudicator",
+    "issuer_ids": [
+      "uk-gov:office-of-the-schools-adjudicator"
+    ],
+    "summary": "The schools adjudicator’s admission variation decision about Malden Manor Primary and Nursery School.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Office of the Schools Adjudicator",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 13433,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Deep Drilling Screening Directions – 2026",
+    "url": "https://www.gov.uk/government/publications/deep-drilling-screening-directions-2026",
+    "native_id": "/government/publications/deep-drilling-screening-directions-2026",
+    "published_at": "2026-12-01T15:06:09+00:00",
+    "published_raw": "2026-12-01T15:06:09Z",
+    "document_type": "decision",
+    "issuer": "Offshore Petroleum Regulator for Environment and Decommissioning",
+    "issuer_ids": [
+      "uk-gov:offshore-petroleum-regulator-for-environment-and-decommissioning"
+    ],
+    "summary": "Screening Directions",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Offshore Petroleum Regulator for Environment and Decommissioning",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 3303,
+    "first_seen": "2026-10-16T10:36:18.842579+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 146 - An act to authorize the Secretary of the Army to convey to the State of North Carolina a certain parcel of real property located at Fort Bragg, North Carolina, on which the State shall construct a veterans' State home, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ146",
+    "native_id": "PLAW-119publ146",
+    "published_at": "2026-12-01T14:54:00+00:00",
+    "published_raw": "Tue, 01 Dec 2026 14:54:00 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 13471,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 143 - Common Cents Act",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ143",
+    "native_id": "PLAW-119publ143",
+    "published_at": "2026-12-01T14:54:00+00:00",
+    "published_raw": "Tue, 01 Dec 2026 14:54:00 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 13470,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 145 - Criminal History Access Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ145",
+    "native_id": "PLAW-119publ145",
+    "published_at": "2026-12-01T14:54:00+00:00",
+    "published_raw": "Tue, 01 Dec 2026 14:54:00 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 13469,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "CAC Outcome: Prospect & MUBI UK LIMITED",
+    "url": "https://www.gov.uk/government/publications/cac-outcome-prospect-mubi-uk-limited",
+    "native_id": "/government/publications/cac-outcome-prospect-mubi-uk-limited",
+    "published_at": "2026-12-01T13:17:20+00:00",
+    "published_raw": "2026-12-01T13:17:20Z",
+    "document_type": "decision",
+    "issuer": "Central Arbitration Committee",
+    "issuer_ids": [
+      "uk-gov:central-arbitration-committee"
+    ],
+    "summary": "Outcome(s) by the Central Arbitration Committee on an application from Prospect.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Central Arbitration Committee",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 8072,
+    "first_seen": "2026-11-02T22:20:55.750782+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Company Names Tribunal undefended decisions and orders",
+    "url": "https://www.gov.uk/government/publications/company-names-tribunal-undefended-decisions-and-orders",
+    "native_id": "/government/publications/company-names-tribunal-undefended-decisions-and-orders",
+    "published_at": "2026-12-01T13:10:54+00:00",
+    "published_raw": "2026-12-01T13:10:54Z",
+    "document_type": "decision",
+    "issuer": "Company Names Tribunal",
+    "issuer_ids": [
+      "uk-gov:company-names-tribunal"
+    ],
+    "summary": "Decisions and orders of the Company Names Tribunal - undefended.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Company Names Tribunal",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 2103,
+    "first_seen": "2026-10-15T12:16:32.997656+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Company Names Tribunal decision: Bosch Ver Ltd",
+    "url": "https://www.gov.uk/government/publications/company-names-tribunal-decision-bosch-ver-ltd",
+    "native_id": "/government/publications/company-names-tribunal-decision-bosch-ver-ltd",
+    "published_at": "2026-12-01T13:09:53+00:00",
+    "published_raw": "2026-12-01T13:09:53Z",
+    "document_type": "decision",
+    "issuer": "Company Names Tribunal",
+    "issuer_ids": [
+      "uk-gov:company-names-tribunal"
+    ],
+    "summary": "Decision for applicant Robert Bosch GmbH registration number 16823285 applicant successful.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Company Names Tribunal",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 13434,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Orphan registered medicinal products",
+    "url": "https://www.gov.uk/government/publications/orphan-registered-medicinal-products",
+    "native_id": "/government/publications/orphan-registered-medicinal-products",
+    "published_at": "2026-12-01T11:56:41+00:00",
+    "published_raw": "2026-12-01T11:56:41Z",
+    "document_type": "decision",
+    "issuer": "Medicines and Healthcare products Regulatory Agency",
+    "issuer_ids": [
+      "uk-gov:medicines-and-healthcare-products-regulatory-agency"
+    ],
+    "summary": "A list of authorised orphan medicinal products registered by the UK licensing authority.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Medicines and Healthcare products Regulatory Agency",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 4,
+    "first_seen": "2026-10-15T10:17:11.133023+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Teacher misconduct panel outcome: Mr Thomas Carr",
+    "url": "https://www.gov.uk/government/publications/teacher-misconduct-panel-outcome-mr-thomas-carr",
+    "native_id": "/government/publications/teacher-misconduct-panel-outcome-mr-thomas-carr",
+    "published_at": "2026-12-01T11:43:00+00:00",
+    "published_raw": "2026-12-01T11:43:00Z",
+    "document_type": "decision",
+    "issuer": "Teaching Regulation Agency",
+    "issuer_ids": [
+      "uk-gov:teaching-regulation-agency"
+    ],
+    "summary": "Professional conduct panel outcome, including decision and reasons.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Teaching Regulation Agency",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 13435,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Company Names Tribunal decision: Ferrowick Limited",
+    "url": "https://www.gov.uk/government/publications/company-names-tribunal-decision-ferrowick-limited",
+    "native_id": "/government/publications/company-names-tribunal-decision-ferrowick-limited",
+    "published_at": "2026-12-01T11:00:10+00:00",
+    "published_raw": "2026-12-01T11:00:10Z",
+    "document_type": "decision",
+    "issuer": "Company Names Tribunal",
+    "issuer_ids": [
+      "uk-gov:company-names-tribunal"
+    ],
+    "summary": "Decision for applicant Hamoki Limited registration number 17330726 applicant successful.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Company Names Tribunal",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 13436,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Company Names Tribunal decision: Kitnetic Solutions Ltd",
+    "url": "https://www.gov.uk/government/publications/company-names-tribunal-decision-kitnetic-solutions-ltd",
+    "native_id": "/government/publications/company-names-tribunal-decision-kitnetic-solutions-ltd",
+    "published_at": "2026-12-01T10:59:47+00:00",
+    "published_raw": "2026-12-01T10:59:47Z",
+    "document_type": "decision",
+    "issuer": "Company Names Tribunal",
+    "issuer_ids": [
+      "uk-gov:company-names-tribunal"
+    ],
+    "summary": "Decision for applicant Kitnetic Ltd registration number 17050846 applicant successful.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Company Names Tribunal",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 13437,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Oaklands Farm Solar Park: non-material change, Planning Act 2008",
+    "url": "https://www.gov.uk/government/publications/oaklands-farm-solar-park-non-material-change-planning-act-2008",
+    "native_id": "/government/publications/oaklands-farm-solar-park-non-material-change-planning-act-2008",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "published_raw": "2026-12-01T00:00:00Z",
+    "document_type": "decision",
+    "issuer": "Department for Energy Security and Net Zero",
+    "issuer_ids": [
+      "uk-gov:department-for-energy-security-and-net-zero"
+    ],
+    "summary": "Decision by the Secretary of State on an application for a non-material change relating to a solar farm plus energy storage with associated infrastructure and connection to the grid.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Department for Energy Security and Net Zero",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 13438,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
     "title": "DCPD-202600726 - Executive Order 14437-Advancing Women's Health To Improve Outcomes in All Phases of Life",
     "url": "https://www.govinfo.gov/app/details/DCPD-202600726",
     "native_id": "DCPD-202600726",
@@ -18,7 +997,7 @@
     "primary_source_id": "us-govinfo-dcpd",
     "n": 13234,
     "first_seen": "2026-12-01T03:54:14.315486+00:00",
-    "last_seen": "2026-12-01T03:54:14.315486+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
     "source_ids": [
       "us-govinfo-dcpd"
     ]
@@ -42,7 +1021,7 @@
     "primary_source_id": "us-govinfo-dcpd",
     "n": 13233,
     "first_seen": "2026-12-01T03:54:14.315486+00:00",
-    "last_seen": "2026-12-01T03:54:14.315486+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
     "source_ids": [
       "us-govinfo-dcpd"
     ]
@@ -66,7 +1045,7 @@
     "primary_source_id": "us-govinfo-dcpd",
     "n": 13232,
     "first_seen": "2026-12-01T03:54:14.315486+00:00",
-    "last_seen": "2026-12-01T03:54:14.315486+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
     "source_ids": [
       "us-govinfo-dcpd"
     ]
@@ -90,7 +1069,7 @@
     "primary_source_id": "us-govinfo-plaw",
     "n": 5409,
     "first_seen": "2026-10-19T19:21:25.980956+00:00",
-    "last_seen": "2026-12-01T03:54:14.315486+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
     "source_ids": [
       "us-govinfo-plaw"
     ]
@@ -119,7 +1098,36 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 13201,
     "first_seen": "2026-12-01T03:54:14.315486+00:00",
-    "last_seen": "2026-12-01T03:54:14.315486+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Acquisition of Gumtree.com Limited by FE International Limited: notices of final order and variation",
+    "url": "https://www.gov.uk/government/publications/acquisition-of-gumtreecom-limited-by-fe-international-limited-notices-of-final-order-and-variation",
+    "native_id": "/government/publications/acquisition-of-gumtreecom-limited-by-fe-international-limited-notices-of-final-order-and-variation",
+    "published_at": "2026-11-30T16:53:32+00:00",
+    "published_raw": "2026-11-30T16:53:32Z",
+    "document_type": "decision",
+    "issuer": "Cabinet Office",
+    "issuer_ids": [
+      "uk-gov:cabinet-office"
+    ],
+    "summary": "Acquisition of Gumtree.com Limited by FE International Limited: notices of final order and variation",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Cabinet Office",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 13439,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -177,7 +1185,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 7106,
     "first_seen": "2026-10-28T19:21:07.640451+00:00",
-    "last_seen": "2026-12-01T03:54:14.315486+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -206,7 +1214,36 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 13203,
     "first_seen": "2026-12-01T03:54:14.315486+00:00",
-    "last_seen": "2026-12-01T03:54:14.315486+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Brookside Primary School: 30 November 2026",
+    "url": "https://www.gov.uk/government/publications/brookside-primary-school-30-november-2026",
+    "native_id": "/government/publications/brookside-primary-school-30-november-2026",
+    "published_at": "2026-11-30T00:00:00+00:00",
+    "published_raw": "2026-11-30T00:00:00Z",
+    "document_type": "decision",
+    "issuer": "Office of the Schools Adjudicator",
+    "issuer_ids": [
+      "uk-gov:office-of-the-schools-adjudicator"
+    ],
+    "summary": "The schools adjudicator’s admission variation decision about Brookside Primary School.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Office of the Schools Adjudicator",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 13440,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -236,7 +1273,7 @@
     "primary_source_id": "us-federal-register",
     "n": 13137,
     "first_seen": "2026-11-30T09:53:56.718352+00:00",
-    "last_seen": "2026-12-01T03:54:14.315486+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -267,7 +1304,7 @@
     "primary_source_id": "us-federal-register",
     "n": 13133,
     "first_seen": "2026-11-30T09:53:56.718352+00:00",
-    "last_seen": "2026-12-01T03:54:14.315486+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -298,7 +1335,7 @@
     "primary_source_id": "us-federal-register",
     "n": 13132,
     "first_seen": "2026-11-30T09:53:56.718352+00:00",
-    "last_seen": "2026-12-01T03:54:14.315486+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -329,7 +1366,7 @@
     "primary_source_id": "us-federal-register",
     "n": 13131,
     "first_seen": "2026-11-30T09:53:56.718352+00:00",
-    "last_seen": "2026-12-01T03:54:14.315486+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -360,7 +1397,7 @@
     "primary_source_id": "us-federal-register",
     "n": 13130,
     "first_seen": "2026-11-30T09:53:56.718352+00:00",
-    "last_seen": "2026-12-01T03:54:14.315486+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -391,7 +1428,7 @@
     "primary_source_id": "us-federal-register",
     "n": 13119,
     "first_seen": "2026-11-30T09:53:56.718352+00:00",
-    "last_seen": "2026-12-01T03:54:14.315486+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -422,7 +1459,7 @@
     "primary_source_id": "us-federal-register",
     "n": 13101,
     "first_seen": "2026-11-30T09:53:56.718352+00:00",
-    "last_seen": "2026-12-01T03:54:14.315486+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -452,7 +1489,7 @@
     "primary_source_id": "us-federal-register",
     "n": 13094,
     "first_seen": "2026-11-30T09:53:56.718352+00:00",
-    "last_seen": "2026-12-01T03:54:14.315486+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -485,7 +1522,7 @@
     "primary_source_id": "us-federal-register",
     "n": 13039,
     "first_seen": "2026-11-30T09:53:56.718352+00:00",
-    "last_seen": "2026-12-01T03:54:14.315486+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -516,7 +1553,7 @@
     "primary_source_id": "us-federal-register",
     "n": 13038,
     "first_seen": "2026-11-30T09:53:56.718352+00:00",
-    "last_seen": "2026-12-01T03:54:14.315486+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -547,7 +1584,7 @@
     "primary_source_id": "us-federal-register",
     "n": 13037,
     "first_seen": "2026-11-30T09:53:56.718352+00:00",
-    "last_seen": "2026-12-01T03:54:14.315486+00:00",
+    "last_seen": "2026-12-02T11:50:14.146778+00:00",
     "source_ids": [
       "us-federal-register"
     ]

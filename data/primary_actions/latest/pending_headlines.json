@@ -1,10 +1,1438 @@
 [
   {
-    "n": 13201,
-    "title": "Baroness Gustafsson - former Minister of State (Minister for Investment), jointly in the Department for Business and Trade and HM Treasury - advice under the Business Appointment Rules",
-    "url": "https://www.gov.uk/government/publications/poppy-gustafsson-minister-of-state-minister-for-investment-jointly-in-the-department-for-business-and-trade-and-hm-treasury-advice-under-the-b",
-    "published_at": "2026-11-30T17:29:08+00:00",
-    "official_issuer": "Independent Adviser on Ministerial Standards",
+    "n": 13308,
+    "title": "Thanksgiving Day, 2026",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24500/thanksgiving-day-2026",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Executive Office of the President",
+    "document_type": "Presidential Document",
+    "document_stage": "presidential_document_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13309,
+    "title": "Presidential Determination on Eligibility of the Syrian Arab Republic To Receive Defense Articles and Defense Services Under the Foreign Assistance Act of 1961 and the Arms Export Control Act",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24499/presidential-determination-on-eligibility-of-the-syrian-arab-republic-to-receive-defense-articles",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Executive Office of the President",
+    "document_type": "Presidential Document",
+    "document_stage": "presidential_document_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13310,
+    "title": "Presidential Determination With Respect to the Efforts of Foreign Governments Regarding Trafficking in Persons",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24498/presidential-determination-with-respect-to-the-efforts-of-foreign-governments-regarding-trafficking",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Executive Office of the President",
+    "document_type": "Presidential Document",
+    "document_stage": "presidential_document_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13311,
+    "title": "Sunshine Act Meetings",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24444/sunshine-act-meetings",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Equal Employment Opportunity Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13312,
+    "title": "Information Collection Activities; Submission to the Office of Management and Budget for Review and Approval; Comment Request; Cybersecurity and Infrastructure Security Agency Vulnerability Assessments",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24442/information-collection-activities-submission-to-the-office-of-management-and-budget-for-review-and",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Homeland Security Department",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13313,
+    "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Extension: Investment Company Act Form N-17f-1",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24441/agency-information-collection-activities-submission-for-omb-review-comment-request-extension",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Securities and Exchange Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13314,
+    "title": "Proposed Exemption for Certain Prohibited Transactions Involving Sculptor Capital Management, Inc. and Its Affiliates (Sculptor) Located in New York, NY",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24440/proposed-exemption-for-certain-prohibited-transactions-involving-sculptor-capital-management-inc-and",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Labor Department; Employee Benefits Security Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13315,
+    "title": "60-Day Notice for the “NEA Arts in Health Resource Hub”",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24439/60-day-notice-for-the-nea-arts-in-health-resource-hub",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "National Foundation on the Arts and the Humanities; National Endowment for the Arts",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13316,
+    "title": "Tart Cherries Grown in Michigan, New York, Pennsylvania, Oregon, Utah, Washington, and Wisconsin; Notice of Request for Extension and Revision of a Currently Approved Information Collection",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24438/tart-cherries-grown-in-michigan-new-york-pennsylvania-oregon-utah-washington-and-wisconsin-notice-of",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Agriculture Department; Agricultural Marketing Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13317,
+    "title": "Agency Information Collection Activities; Administration of U.S. Fish and Wildlife Service Investigational New Animal Drug (INAD) Program",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24437/agency-information-collection-activities-administration-of-us-fish-and-wildlife-service",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Interior Department; Fish and Wildlife Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13318,
+    "title": "Amendment of Class D and Class E Airspace; Naples, FL",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24436/amendment-of-class-d-and-class-e-airspace-naples-fl",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Transportation Department; Federal Aviation Administration",
+    "document_type": "Proposed Rule",
+    "document_stage": "proposal_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13319,
+    "title": "Notice of Intent To Request Revision and Extension of a Currently Approved Information Collection",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24435/notice-of-intent-to-request-revision-and-extension-of-a-currently-approved-information-collection",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Agriculture Department; National Agricultural Statistics Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13320,
+    "title": "Annual Financial and Actuarial Information Reporting",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24434/annual-financial-and-actuarial-information-reporting",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Pension Benefit Guaranty Corporation",
+    "document_type": "Proposed Rule",
+    "document_stage": "proposal_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13321,
+    "title": "Information Collection; Special Use Administration",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24433/information-collection-special-use-administration",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Agriculture Department; Forest Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13322,
+    "title": "Notice of Intent To Request Revision and Extension of a Currently Approved Information Collection",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24432/notice-of-intent-to-request-revision-and-extension-of-a-currently-approved-information-collection",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Agriculture Department; National Agricultural Statistics Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13323,
+    "title": "Richard G. Kantwill, D.D.S.; Decision and Order",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24431/richard-g-kantwill-dds-decision-and-order",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Justice Department; Drug Enforcement Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13324,
+    "title": "Krista J. Blackstone, P.A.; Decision and Order",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24430/krista-j-blackstone-pa-decision-and-order",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Justice Department; Drug Enforcement Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13325,
+    "title": "Notice of Determinations; Culturally Significant Objects Being Imported for Exhibition-Determinations: “Mondrian Boogie Woogie” Exhibition",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24429/notice-of-determinations-culturally-significant-objects-being-imported-for-exhibition-determinations",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "State Department",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13326,
+    "title": "Agency Information Collection Activities: Proposed Request",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24428/agency-information-collection-activities-proposed-request",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Social Security Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13327,
+    "title": "Fisheries of the Northeastern United States; Atlantic Surfclam and Ocean Quahog Fisheries; Proposed 2027-2028 Fishing Quotas",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24427/fisheries-of-the-northeastern-united-states-atlantic-surfclam-and-ocean-quahog-fisheries-proposed",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
+    "document_type": "Proposed Rule",
+    "document_stage": "proposal_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13328,
+    "title": "Air Plan Approval; Oklahoma; Regional Haze Plan for the First Implementation Revision; Revision to State Implementation Plan and Requirements",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24426/air-plan-approval-oklahoma-regional-haze-plan-for-the-first-implementation-revision-revision-to",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Environmental Protection Agency",
+    "document_type": "Rule",
+    "document_stage": "final_rule_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13329,
+    "title": "Importer of Controlled Substances Application: Mylan Technologies Inc.",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24425/importer-of-controlled-substances-application-mylan-technologies-inc",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Justice Department; Drug Enforcement Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13330,
+    "title": "Bulk Manufacturer of Controlled Substances Application: Groff NA Hemplex LLC",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24424/bulk-manufacturer-of-controlled-substances-application-groff-na-hemplex-llc",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Justice Department; Drug Enforcement Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13331,
+    "title": "Financial Data Transparency Act Joint Data Standards; Redesignation of Regulations",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24423/financial-data-transparency-act-joint-data-standards-redesignation-of-regulations",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Treasury Department; Comptroller of the Currency",
+    "document_type": "Rule",
+    "document_stage": "final_rule_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13332,
+    "title": "Blue Energy Global, Inc.; Blue Energy Center-Port of Victoria Nuclear Unit 1; Phased Construction Permit Application-Limited Work Authorization",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24422/blue-energy-global-inc-blue-energy-center-port-of-victoria-nuclear-unit-1-phased-construction-permit",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Nuclear Regulatory Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13333,
+    "title": "Special Registrations for Telemedicine and Limited State Telemedicine Registrations",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Justice Department; Drug Enforcement Administration",
+    "document_type": "Rule",
+    "document_stage": "final_rule_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13334,
+    "title": "Determination Under the Textile and Apparel Commercial Availability Provision of the Dominican Republic-Central America-United States Free Trade Agreement (“CAFTA-DR”)",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24420/determination-under-the-textile-and-apparel-commercial-availability-provision-of-the-dominican",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Committee for the Implementation of Textile Agreements",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13335,
+    "title": "Notice of Determinations; Culturally Significant Objects Being Imported for Exhibition-Determinations: “Pablo Bronstein: The Temple of Solomon and Its Principal Contents” Exhibition",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24419/notice-of-determinations-culturally-significant-objects-being-imported-for-exhibition-determinations",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "State Department",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13336,
+    "title": "Notice of Permit Applications Received Under the Antarctic Conservation Act of 1978",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24418/notice-of-permit-applications-received-under-the-antarctic-conservation-act-of-1978",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "National Science Foundation",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13337,
+    "title": "Formations of, Acquisitions by, and Mergers of Bank Holding Companies",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24417/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Federal Reserve System",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13338,
+    "title": "International Mailing Services: Classification and Country Name Changes",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24416/international-mailing-services-classification-and-country-name-changes",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Postal Service",
+    "document_type": "Rule",
+    "document_stage": "final_rule_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13339,
+    "title": "Wooden Fence Components From China; Determinations",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24415/wooden-fence-components-from-china-determinations",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "International Trade Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13340,
+    "title": "Notice of Intent To Prepare an Environmental Impact Statement (EIS) for the Proposed Runway 2L/20R Extension Project at Nashville International Airport (BNA), Nashville, Davidson County, Tennessee",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24414/notice-of-intent-to-prepare-an-environmental-impact-statement-eis-for-the-proposed-runway-2l20r",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Transportation Department; Federal Aviation Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13341,
+    "title": "Combined Notice of Filings #1",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24413/combined-notice-of-filings-1",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Energy Department; Federal Energy Regulatory Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13342,
+    "title": "Vector Pipeline L.P.; Notice of Application and Establishing Intervention Deadline",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24412/vector-pipeline-lp-notice-of-application-and-establishing-intervention-deadline",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Energy Department; Federal Energy Regulatory Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13343,
+    "title": "D'Lo Gas Storage, LLC; Notice of Application and Establishing Intervention Deadline",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24411/dlo-gas-storage-llc-notice-of-application-and-establishing-intervention-deadline",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Energy Department; Federal Energy Regulatory Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13344,
+    "title": "Columbia Gas Transmission, LLC; Notice of Request Under Blanket Authorization and Establishing Intervention and Protest Deadline",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24410/columbia-gas-transmission-llc-notice-of-request-under-blanket-authorization-and-establishing",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Energy Department; Federal Energy Regulatory Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13345,
+    "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Atka Mackerel in the Central Aleutian District of the Bering Sea and Aleutian Islands Management Area",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24409/fisheries-of-the-exclusive-economic-zone-off-alaska-atka-mackerel-in-the-central-aleutian-district",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
+    "document_type": "Rule",
+    "document_stage": "final_rule_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13346,
+    "title": "New Postal Products",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24408/new-postal-products",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Postal Regulatory Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13347,
+    "title": "Tobacco Inspection and Grading Services: Notice of Request for a Reinstatement of a Previously Approved Information Collection",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24407/tobacco-inspection-and-grading-services-notice-of-request-for-a-reinstatement-of-a-previously",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Agriculture Department; Agricultural Marketing Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13348,
+    "title": "In the Matter of Duke Energy Carolinas, LLC; Brunswick Steam Electric Plant, Units 1 and 2; Shearon Harris Nuclear Power Plant, Unit 1; H.B. Robinson Steam Electric Plant, Unit 2; H.B. Robinson Steam Electric Plant, Unit 2 Independent Spent Fuel Storage Installation; Approval of Transfer of Licenses and Conforming Amendments",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24406/in-the-matter-of-duke-energy-carolinas-llc-brunswick-steam-electric-plant-units-1-and-2-shearon",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Nuclear Regulatory Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13349,
+    "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Cod by Catcher Vessels Less Than 50 Feet Length Overall Using Hook-and-Line Gear in the Central Regulatory Area of the Gulf of Alaska",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24405/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-cod-by-catcher-vessels-less-than-50-feet",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
+    "document_type": "Rule",
+    "document_stage": "final_rule_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13350,
+    "title": "Sunshine Act Meetings",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24404/sunshine-act-meetings",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Unified Carrier Registration Plan",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13351,
+    "title": "Fisheries of the Northeastern United States; Mid-Atlantic Blueline Tilefish Fisheries; 2027-2029 Specifications",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24403/fisheries-of-the-northeastern-united-states-mid-atlantic-blueline-tilefish-fisheries-2027-2029",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
+    "document_type": "Proposed Rule",
+    "document_stage": "proposal_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13352,
+    "title": "Notice of Request for Extension of Approval of an Information Collection; Approval of Laboratories To Conduct Official Testing",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24402/notice-of-request-for-extension-of-approval-of-an-information-collection-approval-of-laboratories-to",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Agriculture Department; Animal and Plant Health Inspection Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13353,
+    "title": "Notice of Request for Revision to and Extension of Approval of an Information Collection; Revisions to Import Regulations for Horses",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24401/notice-of-request-for-revision-to-and-extension-of-approval-of-an-information-collection-revisions",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Agriculture Department; Animal and Plant Health Inspection Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13354,
+    "title": "Notice of Request for Revision to and Extension of Approval of an Information Collection; Imports of Live Fish, Fertilized Eggs, and Gametes From Tilapia Lake Virus-Susceptible Species",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24400/notice-of-request-for-revision-to-and-extension-of-approval-of-an-information-collection-imports-of",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Agriculture Department; Animal and Plant Health Inspection Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13355,
+    "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Bering Sea and Aleutian Islands; 2027 and 2028 Harvest Specifications for Groundfish",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24399/fisheries-of-the-exclusive-economic-zone-off-alaska-bering-sea-and-aleutian-islands-2027-and-2028",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
+    "document_type": "Proposed Rule",
+    "document_stage": "proposal_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13356,
+    "title": "Marine Mammal Protection Act List of Fisheries for 2026",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24398/marine-mammal-protection-act-list-of-fisheries-for-2026",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13357,
+    "title": "Revising Requirements for Attorney Fee Awards",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24397/revising-requirements-for-attorney-fee-awards",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Merit Systems Protection Board",
+    "document_type": "Proposed Rule",
+    "document_stage": "proposal_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13358,
+    "title": "Meeting of the Advisory Committee on Audit and Financial Management",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24396/meeting-of-the-advisory-committee-on-audit-and-financial-management",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Small Business Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13359,
+    "title": "Medical Devices; Cardiovascular Devices; Classification of the Temporary Coil Embolization Assist Device for Peripheral Vascular Use",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24395/medical-devices-cardiovascular-devices-classification-of-the-temporary-coil-embolization-assist",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Health and Human Services Department; Food and Drug Administration",
+    "document_type": "Rule",
+    "document_stage": "final_rule_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13360,
+    "title": "Katelyn May Grummel: Final Debarment Order",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24394/katelyn-may-grummel-final-debarment-order",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Health and Human Services Department; Food and Drug Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13361,
+    "title": "Medical Devices; Exemption From Premarket Notification: Sunlamp Products Using Light-Emitting Diode (LED) Ultraviolet Light Sources for Aesthetic Tanning",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24393/medical-devices-exemption-from-premarket-notification-sunlamp-products-using-light-emitting-diode",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Health and Human Services Department; Food and Drug Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13362,
+    "title": "Recommendations for Testing Blood Donations for Human T-Lymphotropic Viruses I and II; Draft Guidance for Industry; Availability",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24392/recommendations-for-testing-blood-donations-for-human-t-lymphotropic-viruses-i-and-ii-draft-guidance",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Health and Human Services Department; Food and Drug Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13363,
+    "title": "Medical Devices; Radiology Devices; Classification of the Radiology Software for Opportunistic Evaluation of Low Bone Mineral Density",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24391/medical-devices-radiology-devices-classification-of-the-radiology-software-for-opportunistic",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Health and Human Services Department; Food and Drug Administration",
+    "document_type": "Rule",
+    "document_stage": "final_rule_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13364,
+    "title": "Air Plan Approval; Michigan; Redesignation of the Detroit, MI Area to Attainment of the 2015 Ozone Standards",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24390/air-plan-approval-michigan-redesignation-of-the-detroit-mi-area-to-attainment-of-the-2015-ozone",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Environmental Protection Agency",
+    "document_type": "Rule",
+    "document_stage": "final_rule_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13365,
+    "title": "Name of Information Collection: Generic Clearance for NASA Citizen Science and Crowdsourcing Projects",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24389/name-of-information-collection-generic-clearance-for-nasa-citizen-science-and-crowdsourcing-projects",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "National Aeronautics and Space Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13366,
+    "title": "Licensing Support Network Advisory Review Panel",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24388/licensing-support-network-advisory-review-panel",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Nuclear Regulatory Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13367,
+    "title": "Notice of Final Federal Agency Actions on Proposed Transportation Project in California",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24386/notice-of-final-federal-agency-actions-on-proposed-transportation-project-in-california",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Transportation Department; Federal Highway Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13368,
+    "title": "Notice of Final Federal Agency Actions on Proposed Transportation Project in California",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24385/notice-of-final-federal-agency-actions-on-proposed-transportation-project-in-california",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Transportation Department; Federal Highway Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13369,
+    "title": "Notice of Final Federal Agency Actions on Proposed Transportation Project in California",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24384/notice-of-final-federal-agency-actions-on-proposed-transportation-project-in-california",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Transportation Department; Federal Highway Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13370,
+    "title": "Notice of Final Federal Agency Actions on Proposed Transportation Project in California",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24383/notice-of-final-federal-agency-actions-on-proposed-transportation-project-in-california",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Transportation Department; Federal Highway Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13371,
+    "title": "Certain Steel Wheels From the People's Republic of China: Preliminary Affirmative Determination of Circumvention of the Antidumping Duty and Countervailing Duty Orders",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24377/certain-steel-wheels-from-the-peoples-republic-of-china-preliminary-affirmative-determination-of",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Commerce Department; International Trade Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13372,
+    "title": "Certain Stainless Steel Plate in Coils From Taiwan: Final Results of Antidumping Duty Administrative Review; 2024-2025",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24376/certain-stainless-steel-plate-in-coils-from-taiwan-final-results-of-antidumping-duty-administrative",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Commerce Department; International Trade Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13373,
+    "title": "Initiation of Five-Year (Sunset) Reviews",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24375/initiation-of-five-year-sunset-reviews",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Commerce Department; International Trade Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13374,
+    "title": "Self-Regulatory Organizations; CME Securities Clearing Inc.; Order Approving of Proposed Rule Change To Adopt Standards for Establishing Cross-Margin Arrangements and Adopt a Cross-Margin Arrangement with Chicago Mercantile Exchange Inc.",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24374/self-regulatory-organizations-cme-securities-clearing-inc-order-approving-of-proposed-rule-change-to",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Securities and Exchange Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13375,
+    "title": "Submission for OMB Review; Comment Request",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24373/submission-for-omb-review-comment-request",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "official_issuer": "Defense Department; Army Department",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13376,
+    "title": "Request for Information Regarding Information Technology Exams",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24372/request-for-information-regarding-information-technology-exams",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Federal Deposit Insurance Corporation",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13377,
+    "title": "Self-Regulatory Organizations; Cboe Futures Exchange, LLC; Notice of a Filing of a Proposed Rule Change Regarding Application of CFE Rules To Reference Interests",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24371/self-regulatory-organizations-cboe-futures-exchange-llc-notice-of-a-filing-of-a-proposed-rule-change",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Securities and Exchange Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13378,
+    "title": "United States Mexico Canada Agreement (USMCA), Article 10.12; Binational Panel Review: Notice of Completion of Panel Review",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24370/united-states-mexico-canada-agreement-usmca-article-1012-binational-panel-review-notice-of",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Commerce Department; International Trade Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13379,
+    "title": "United States Mexico Canada Agreement (USMCA), Article 10.12; Binational Panel Review: Notice of Completion of Panel Review",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24369/united-states-mexico-canada-agreement-usmca-article-1012-binational-panel-review-notice-of",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Commerce Department; International Trade Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13380,
+    "title": "Deregistration Under Section 8(f) of the Investment Company Act of 1940",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24368/deregistration-under-section-8f-of-the-investment-company-act-of-1940",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Securities and Exchange Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13381,
+    "title": "Notice of Final Determination: Case No. ICTS-2025-006, RETN US LLC",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24367/notice-of-final-determination-case-no-icts-2025-006-retn-us-llc",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Commerce Department; Industry and Security Bureau",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13382,
+    "title": "Center for Scientific Review; Amended Notice of Meeting",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24366/center-for-scientific-review-amended-notice-of-meeting",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Health and Human Services Department; National Institutes of Health",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13383,
+    "title": "Harvest Fuel Relief Program, Payment Rates for Title I Commodities",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24365/harvest-fuel-relief-program-payment-rates-for-title-i-commodities",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Agriculture Department; Commodity Credit Corporation",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13384,
+    "title": "National Institute of Allergy and Infectious Diseases; Notice of Meeting",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24364/national-institute-of-allergy-and-infectious-diseases-notice-of-meeting",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Health and Human Services Department; National Institutes of Health",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13385,
+    "title": "Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24363/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Federal Reserve System",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13386,
+    "title": "Combined Notice of Filings #1",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24362/combined-notice-of-filings-1",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Energy Department; Federal Energy Regulatory Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13387,
+    "title": "Combined Notice of Filings",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24361/combined-notice-of-filings",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Energy Department; Federal Energy Regulatory Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13388,
+    "title": "Southern Star Central Gas Pipeline Company, Inc.; Notice of Request Under Blanket Authorization and Establishing Intervention and Protest Deadline",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24360/southern-star-central-gas-pipeline-company-inc-notice-of-request-under-blanket-authorization-and",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Energy Department; Federal Energy Regulatory Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13389,
+    "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget for Review and Approval; Comment Request; EIB 00-02, Annual Competitiveness Report Survey of Exporters and Lenders",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24359/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-for",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Export-Import Bank",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13390,
+    "title": "Current List of HHS-Certified Laboratories and Instrumented Initial Testing Facilities Which Meet Minimum Standards To Engage in Urine and Oral Fluid Drug Testing for Federal Agencies",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24358/current-list-of-hhs-certified-laboratories-and-instrumented-initial-testing-facilities-which-meet",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Health and Human Services Department; Substance Abuse and Mental Health Services Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13391,
+    "title": "Presidential Declaration of a Major Disaster for the State of Florida",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24357/presidential-declaration-of-a-major-disaster-for-the-state-of-florida",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Small Business Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13392,
+    "title": "Self-Regulatory Organizations; NYSE Texas, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 7.11 Limit Up-Limit Down and Trading Pauses in Individual Securities Due to Extraordinary Market Volatility",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24356/self-regulatory-organizations-nyse-texas-inc-notice-of-filing-and-immediate-effectiveness-of",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Securities and Exchange Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13393,
+    "title": "Safety Zone; Charleston Captain of the Port Zone, Charleston, SC",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24354/safety-zone-charleston-captain-of-the-port-zone-charleston-sc",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Homeland Security Department; Coast Guard",
+    "document_type": "Proposed Rule",
+    "document_stage": "proposal_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13394,
+    "title": "Realty Action: Recreation and Public Purposes Act: City of Deadwood, Lawrence County, SD",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24353/realty-action-recreation-and-public-purposes-act-city-of-deadwood-lawrence-county-sd",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Interior Department; Land Management Bureau",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13395,
+    "title": "Proposed Information Collection Activity; Tribal Maternal, Infant, and Early Childhood Home Visiting Program: Development and Implementation Grants Community Needs and Readiness Assessment Guidance and Implementation Plan Guidance",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24352/proposed-information-collection-activity-tribal-maternal-infant-and-early-childhood-home-visiting",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Health and Human Services Department; Children and Families Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13396,
+    "title": "Proposed Information Collection Activity; Advance Planning Document Process",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24351/proposed-information-collection-activity-advance-planning-document-process",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Health and Human Services Department; Children and Families Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13397,
+    "title": "SMR, LLC; Palisades SMR, LLC; Pioneer Units 1 and 2; Receipt of Construction Permit Application",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24350/smr-llc-palisades-smr-llc-pioneer-units-1-and-2-receipt-of-construction-permit-application",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Nuclear Regulatory Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13398,
+    "title": "Firearms License Processes When Changing Control",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24349/firearms-license-processes-when-changing-control",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Justice Department; Alcohol, Tobacco, Firearms, and Explosives Bureau",
+    "document_type": "Proposed Rule",
+    "document_stage": "proposal_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13399,
+    "title": "Coastal Zone Management Act Regulations Governing the Review of State Coastal Zone Management Programs and National Estuarine Research Reserves and Governing the Federal Consistency Requirement",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24348/coastal-zone-management-act-regulations-governing-the-review-of-state-coastal-zone-management",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
+    "document_type": "Proposed Rule",
+    "document_stage": "proposal_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13400,
+    "title": "Notice of Public Comment Period on Proposed Shooting Closure and Proposed Supplementary Rules for Selected Public Lands in the Salt Lake Field Office, UT",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24347/notice-of-public-comment-period-on-proposed-shooting-closure-and-proposed-supplementary-rules-for",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Interior Department; Land Management Bureau",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13401,
+    "title": "Notice of Intended Repatriation: Gregg Museum of Art & Design, Raleigh, NC",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24343/notice-of-intended-repatriation-gregg-museum-of-art-and-design-raleigh-nc",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Interior Department; National Park Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13402,
+    "title": "Notice of Intended Repatriation: Fenimore Art Museum, Cooperstown, NY",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24342/notice-of-intended-repatriation-fenimore-art-museum-cooperstown-ny",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Interior Department; National Park Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13403,
+    "title": "Notice of Intended Repatriation: Yale Peabody Museum, Yale University, New Haven, CT",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24341/notice-of-intended-repatriation-yale-peabody-museum-yale-university-new-haven-ct",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Interior Department; National Park Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13404,
+    "title": "Notice of Intended Repatriation: Thomas Burke Memorial Washington State Museum, University of Washington, Seattle, WA",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24340/notice-of-intended-repatriation-thomas-burke-memorial-washington-state-museum-university-of",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Interior Department; National Park Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13405,
+    "title": "Notice of Inventory Completion: University of California, Santa Barbara, Repository for Archaeological and Ethnographic Collections, Santa Barbara, CA",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24339/notice-of-inventory-completion-university-of-california-santa-barbara-repository-for-archaeological",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Interior Department; National Park Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13406,
+    "title": "Notice of Inventory Completion: University of Michigan, Ann Arbor MI",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24338/notice-of-inventory-completion-university-of-michigan-ann-arbor-mi",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Interior Department; National Park Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13407,
+    "title": "Notice of Intended Repatriation: Missouri Historical Society, St. Louis, MO",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24337/notice-of-intended-repatriation-missouri-historical-society-st-louis-mo",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Interior Department; National Park Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13408,
+    "title": "Notice of Inventory Completion: Missouri Historical Society, St. Louis, MO",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24336/notice-of-inventory-completion-missouri-historical-society-st-louis-mo",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Interior Department; National Park Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13409,
+    "title": "Notice of Inventory Completion: Missouri Historical Society, St. Louis, MO",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24335/notice-of-inventory-completion-missouri-historical-society-st-louis-mo",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Interior Department; National Park Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13410,
+    "title": "Notice of Inventory Completion: U.S. Department of Defense, Defense Health Agency, National Museum of Health and Medicine, Silver Spring, MD",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24334/notice-of-inventory-completion-us-department-of-defense-defense-health-agency-national-museum-of",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Interior Department; National Park Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13411,
+    "title": "Notice of Inventory Completion: Beloit College, Logan Museum of Anthropology, Beloit, WI",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24333/notice-of-inventory-completion-beloit-college-logan-museum-of-anthropology-beloit-wi",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Interior Department; National Park Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13412,
+    "title": "Notice of Inventory Completion: University of Wisconsin-Green Bay, Green Bay, WI",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24332/notice-of-inventory-completion-university-of-wisconsin-green-bay-green-bay-wi",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Interior Department; National Park Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13413,
+    "title": "Notice of Inventory Completion: University of California, Berkeley, Berkeley, CA",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24331/notice-of-inventory-completion-university-of-california-berkeley-berkeley-ca",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Interior Department; National Park Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13414,
+    "title": "Notice of Inventory Completion: University of California, Berkeley, Berkeley, CA",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24330/notice-of-inventory-completion-university-of-california-berkeley-berkeley-ca",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Interior Department; National Park Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13415,
+    "title": "Notice of Inventory Completion: University of California, Berkeley, Berkeley, CA",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24329/notice-of-inventory-completion-university-of-california-berkeley-berkeley-ca",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Interior Department; National Park Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13416,
+    "title": "Notice of Inventory Completion: University of California, Berkeley, Berkeley, CA",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24328/notice-of-inventory-completion-university-of-california-berkeley-berkeley-ca",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Interior Department; National Park Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13417,
+    "title": "Notice of Inventory Completion: University of California, Berkeley, Berkeley, CA",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24327/notice-of-inventory-completion-university-of-california-berkeley-berkeley-ca",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Interior Department; National Park Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13418,
+    "title": "Notice of Inventory Completion: University of California, Berkeley, Berkeley, CA",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24326/notice-of-inventory-completion-university-of-california-berkeley-berkeley-ca",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Interior Department; National Park Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13419,
+    "title": "Notice of Inventory Completion: University of California, Berkeley, Berkeley, CA",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24325/notice-of-inventory-completion-university-of-california-berkeley-berkeley-ca",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Interior Department; National Park Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13420,
+    "title": "Notice of Inventory Completion: University of California, Berkeley, Berkeley, CA",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24324/notice-of-inventory-completion-university-of-california-berkeley-berkeley-ca",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Interior Department; National Park Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 13421,
+    "title": "Exchange Fund Bills Tender Results",
+    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261201-4/",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Hong Kong Monetary Authority",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "hk-hkma-public-press"
+    ]
+  },
+  {
+    "n": 13422,
+    "title": "AoF Financial Leaders Programme Completes 2026 Field Trip to Beijing",
+    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261201-3/",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Hong Kong Monetary Authority",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "hk-hkma-public-press"
+    ]
+  },
+  {
+    "n": 13423,
+    "title": "Monetary Statistics for October 2026",
+    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261130-6/",
+    "published_at": "2026-11-30T00:00:00+00:00",
+    "official_issuer": "Hong Kong Monetary Authority",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "hk-hkma-public-press"
+    ]
+  },
+  {
+    "n": 13424,
+    "title": "Residential Mortgage Survey Results for October 2026",
+    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261130-5/",
+    "published_at": "2026-11-30T00:00:00+00:00",
+    "official_issuer": "Hong Kong Monetary Authority",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "hk-hkma-public-press"
+    ]
+  },
+  {
+    "n": 13425,
+    "title": "International Reserves and Foreign Currency Liquidity",
+    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261130-4/",
+    "published_at": "2026-11-30T00:00:00+00:00",
+    "official_issuer": "Hong Kong Monetary Authority",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "hk-hkma-public-press"
+    ]
+  },
+  {
+    "n": 13426,
+    "title": "Exchange Fund Abridged Balance Sheet and Currency Board Account",
+    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261130-3/",
+    "published_at": "2026-11-30T00:00:00+00:00",
+    "official_issuer": "Hong Kong Monetary Authority",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "hk-hkma-public-press"
+    ]
+  },
+  {
+    "n": 13427,
+    "title": "CAC Outcome: RMT & First Rail Stirling Limited",
+    "url": "https://www.gov.uk/government/publications/cac-outcome-rmt-first-rail-stirling-limited",
+    "published_at": "2026-12-02T09:16:59+00:00",
+    "official_issuer": "Central Arbitration Committee",
     "document_type": "decision",
     "document_stage": "decision_published",
     "source_ids": [
@@ -12,9 +1440,141 @@
     ]
   },
   {
-    "n": 13202,
-    "title": "Acquisition of Gumtree.com Limited by FE International Limited: notices of final order and variation\" rather than just \"notice\" of final order and variation",
-    "url": "https://www.gov.uk/government/publications/acquisition-of-gumtreecom-limited-by-fe-international-limited-notices-of-final-order-and-variation-rather-than-just-notice-of-final-order-and-variatio",
+    "n": 13428,
+    "title": "FE Commissioner intervention: Richmond and Hillcroft Adult Community College 2026",
+    "url": "https://www.gov.uk/government/publications/fe-commissioner-intervention-richmond-and-hillcroft-adult-community-college-2026",
+    "published_at": "2026-12-01T17:48:14+00:00",
+    "official_issuer": "Department for Education",
+    "document_type": "decision",
+    "document_stage": "decision_published",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "n": 13429,
+    "title": "CAC Outcome: UNISON & Caremark Barnsley",
+    "url": "https://www.gov.uk/government/publications/cac-outcome-unison-caremark-barnsley",
+    "published_at": "2026-12-01T16:31:33+00:00",
+    "official_issuer": "Central Arbitration Committee",
+    "document_type": "decision",
+    "document_stage": "decision_published",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "n": 13430,
+    "title": "CAC Outcome: UNISON & Caremark (Hull, East Riding, York and Selby)",
+    "url": "https://www.gov.uk/government/publications/cac-outcome-unison-caremark-hull-east-riding-york-and-selby",
+    "published_at": "2026-12-01T16:31:31+00:00",
+    "official_issuer": "Central Arbitration Committee",
+    "document_type": "decision",
+    "document_stage": "decision_published",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "n": 13431,
+    "title": "CAC Outcome: GMB & Astley Signs",
+    "url": "https://www.gov.uk/government/publications/cac-outcome-gmb-astley-signs",
+    "published_at": "2026-12-01T16:28:28+00:00",
+    "official_issuer": "Central Arbitration Committee",
+    "document_type": "decision",
+    "document_stage": "decision_published",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "n": 13432,
+    "title": "CAC Outcome: RMT & Irish Ferries (U.K.) Services Limited",
+    "url": "https://www.gov.uk/government/publications/cac-outcome-rmt-irish-ferries-uk-services-limited",
+    "published_at": "2026-12-01T16:26:25+00:00",
+    "official_issuer": "Central Arbitration Committee",
+    "document_type": "decision",
+    "document_stage": "decision_published",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "n": 13433,
+    "title": "Malden Manor Primary and Nursery School: 1 December 2026",
+    "url": "https://www.gov.uk/government/publications/malden-manor-primary-and-nursery-school-1-december-2026",
+    "published_at": "2026-12-01T15:55:06+00:00",
+    "official_issuer": "Office of the Schools Adjudicator",
+    "document_type": "decision",
+    "document_stage": "decision_published",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "n": 13434,
+    "title": "Company Names Tribunal decision: Bosch Ver Ltd",
+    "url": "https://www.gov.uk/government/publications/company-names-tribunal-decision-bosch-ver-ltd",
+    "published_at": "2026-12-01T13:09:53+00:00",
+    "official_issuer": "Company Names Tribunal",
+    "document_type": "decision",
+    "document_stage": "decision_published",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "n": 13435,
+    "title": "Teacher misconduct panel outcome: Mr Thomas Carr",
+    "url": "https://www.gov.uk/government/publications/teacher-misconduct-panel-outcome-mr-thomas-carr",
+    "published_at": "2026-12-01T11:43:00+00:00",
+    "official_issuer": "Teaching Regulation Agency",
+    "document_type": "decision",
+    "document_stage": "decision_published",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "n": 13436,
+    "title": "Company Names Tribunal decision: Ferrowick Limited",
+    "url": "https://www.gov.uk/government/publications/company-names-tribunal-decision-ferrowick-limited",
+    "published_at": "2026-12-01T11:00:10+00:00",
+    "official_issuer": "Company Names Tribunal",
+    "document_type": "decision",
+    "document_stage": "decision_published",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "n": 13437,
+    "title": "Company Names Tribunal decision: Kitnetic Solutions Ltd",
+    "url": "https://www.gov.uk/government/publications/company-names-tribunal-decision-kitnetic-solutions-ltd",
+    "published_at": "2026-12-01T10:59:47+00:00",
+    "official_issuer": "Company Names Tribunal",
+    "document_type": "decision",
+    "document_stage": "decision_published",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "n": 13438,
+    "title": "Oaklands Farm Solar Park: non-material change, Planning Act 2008",
+    "url": "https://www.gov.uk/government/publications/oaklands-farm-solar-park-non-material-change-planning-act-2008",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Department for Energy Security and Net Zero",
+    "document_type": "decision",
+    "document_stage": "decision_published",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "n": 13439,
+    "title": "Acquisition of Gumtree.com Limited by FE International Limited: notices of final order and variation",
+    "url": "https://www.gov.uk/government/publications/acquisition-of-gumtreecom-limited-by-fe-international-limited-notices-of-final-order-and-variation",
     "published_at": "2026-11-30T16:53:32+00:00",
     "official_issuer": "Cabinet Office",
     "document_type": "decision",
@@ -24,11 +1584,11 @@
     ]
   },
   {
-    "n": 13203,
-    "title": "Avalon Field Development",
-    "url": "https://www.gov.uk/government/publications/avalon-environmental-statement",
-    "published_at": "2026-11-30T14:09:13+00:00",
-    "official_issuer": "Offshore Petroleum Regulator for Environment and Decommissioning",
+    "n": 13440,
+    "title": "Brookside Primary School: 30 November 2026",
+    "url": "https://www.gov.uk/government/publications/brookside-primary-school-30-november-2026",
+    "published_at": "2026-11-30T00:00:00+00:00",
+    "official_issuer": "Office of the Schools Adjudicator",
     "document_type": "decision",
     "document_stage": "decision_published",
     "source_ids": [
@@ -36,10 +1596,10 @@
     ]
   },
   {
-    "n": 13204,
-    "title": "Regulatory Article (RA) 4000 series: continuing airworthiness engineering regulations (CAE)",
-    "url": "https://www.gov.uk/government/publications/regulatory-article-ra-4000-series-continuing-airworthiness-engineering-regulations-cae",
-    "published_at": "2026-11-30T11:15:24+00:00",
+    "n": 13441,
+    "title": "Manual of Airworthiness Maintenance – Processes (MAM-P)",
+    "url": "https://www.gov.uk/government/publications/manual-of-airworthiness-maintenance-processes-mam-p",
+    "published_at": "2026-12-02T10:35:52+00:00",
     "official_issuer": "Ministry of Defence; Military Aviation Authority",
     "document_type": "regulation",
     "document_stage": "requires_semantic_review",
@@ -48,203 +1608,11 @@
     ]
   },
   {
-    "n": 13205,
-    "title": "Table of contents: 4000 series (CAE) regulatory articles",
-    "url": "https://www.gov.uk/government/publications/table-of-contents-4000-series-cae-regulatory-articles",
-    "published_at": "2026-11-30T11:14:46+00:00",
-    "official_issuer": "Ministry of Defence; Military Aviation Authority",
-    "document_type": "regulation",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "uk-govuk-regulation"
-    ]
-  },
-  {
-    "n": 13206,
-    "title": "Regulatory article (RA) 3000 series: air traffic management regulations (ATM)",
-    "url": "https://www.gov.uk/government/publications/regulatory-article-ra-3000-series-air-traffic-management-regulations-atm",
-    "published_at": "2026-11-30T11:14:09+00:00",
-    "official_issuer": "Ministry of Defence; Military Aviation Authority",
-    "document_type": "regulation",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "uk-govuk-regulation"
-    ]
-  },
-  {
-    "n": 13207,
-    "title": "Table of Contents: 3000 (ATM) regulatory articles",
-    "url": "https://www.gov.uk/government/publications/table-of-contents-3000-atm-regulatory-articles",
-    "published_at": "2026-11-30T11:13:38+00:00",
-    "official_issuer": "Ministry of Defence; Military Aviation Authority",
-    "document_type": "regulation",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "uk-govuk-regulation"
-    ]
-  },
-  {
-    "n": 13208,
-    "title": "Regulatory Article (RA) 2000 series: flying regulations (FLY)",
-    "url": "https://www.gov.uk/government/publications/regulatory-article-ra-2000-series-flying-regulations-fly",
-    "published_at": "2026-11-30T11:11:30+00:00",
-    "official_issuer": "Ministry of Defence; Military Aviation Authority",
-    "document_type": "regulation",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "uk-govuk-regulation"
-    ]
-  },
-  {
-    "n": 13209,
-    "title": "Table of contents: 2000 (FLY) regulatory articles",
-    "url": "https://www.gov.uk/government/publications/table-of-contents-2000-fly-regulatory-articles",
-    "published_at": "2026-11-30T11:10:50+00:00",
-    "official_issuer": "Ministry of Defence; Military Aviation Authority",
-    "document_type": "regulation",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "uk-govuk-regulation"
-    ]
-  },
-  {
-    "n": 13210,
-    "title": "Regulatory article (RA) 1000 series: general regulations (GEN)",
-    "url": "https://www.gov.uk/government/publications/regulatory-article-ra-1000-series-general-regulations-gen",
-    "published_at": "2026-11-30T11:10:26+00:00",
-    "official_issuer": "Ministry of Defence; Military Aviation Authority",
-    "document_type": "regulation",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "uk-govuk-regulation"
-    ]
-  },
-  {
-    "n": 13211,
-    "title": "Regulatory Article (RA) 4815: safety and quality policy, and maintenance procedures",
-    "url": "https://www.gov.uk/government/publications/regulatory-article-ra-4815-safety-and-quality-policy-and-maintenance-procedures",
-    "published_at": "2026-11-30T11:09:48+00:00",
-    "official_issuer": "Ministry of Defence; Military Aviation Authority",
-    "document_type": "regulation",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "uk-govuk-regulation"
-    ]
-  },
-  {
-    "n": 13212,
-    "title": "Regulatory article (RA) 3228: separation standards",
-    "url": "https://www.gov.uk/government/publications/regulatory-article-ra-3228-separation-standards",
-    "published_at": "2026-11-30T11:09:24+00:00",
-    "official_issuer": "Ministry of Defence; Military Aviation Authority",
-    "document_type": "regulation",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "uk-govuk-regulation"
-    ]
-  },
-  {
-    "n": 13213,
-    "title": "Regulatory Article (RA) 2375: qualification, approval and use of aircrew training devices",
-    "url": "https://www.gov.uk/government/publications/regulatory-article-ra-2375-qualification-approval-and-use-of-aircrew-training-devices",
-    "published_at": "2026-11-30T11:08:55+00:00",
-    "official_issuer": "Ministry of Defence; Military Aviation Authority",
-    "document_type": "regulation",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "uk-govuk-regulation"
-    ]
-  },
-  {
-    "n": 13214,
-    "title": "Regulatory Article (RA) 2345: aircrew fatigue management",
-    "url": "https://www.gov.uk/government/publications/regulatory-article-ra-2345-aircrew-fatigue-management",
-    "published_at": "2026-11-30T11:08:23+00:00",
-    "official_issuer": "Ministry of Defence; Military Aviation Authority",
-    "document_type": "regulation",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "uk-govuk-regulation"
-    ]
-  },
-  {
-    "n": 13215,
-    "title": "Regulatory Article (RA) 2325: air weapons carriage, training and demonstrations",
-    "url": "https://www.gov.uk/government/publications/regulatory-article-ra-2325-air-weapons-carriage-training-and-demonstrations",
-    "published_at": "2026-11-30T11:08:00+00:00",
-    "official_issuer": "Ministry of Defence; Military Aviation Authority",
-    "document_type": "regulation",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "uk-govuk-regulation"
-    ]
-  },
-  {
-    "n": 13216,
-    "title": "Regulatory Article (RA) 2305: supervision of flying",
-    "url": "https://www.gov.uk/government/publications/regulatory-article-ra-2305-supervision-of-flying",
-    "published_at": "2026-11-30T11:07:44+00:00",
-    "official_issuer": "Ministry of Defence; Military Aviation Authority",
-    "document_type": "regulation",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "uk-govuk-regulation"
-    ]
-  },
-  {
-    "n": 13217,
-    "title": "Regulatory Article (RA) 2201: carriage of maintenance documents in UK military aircraft",
-    "url": "https://www.gov.uk/government/publications/regulatory-article-ra-2201-carriage-of-maintenance-documents-in-uk-military-aircraft",
-    "published_at": "2026-11-30T11:07:21+00:00",
-    "official_issuer": "Ministry of Defence; Military Aviation Authority",
-    "document_type": "regulation",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "uk-govuk-regulation"
-    ]
-  },
-  {
-    "n": 13218,
-    "title": "Regulatory Article (RA) 1802: aviation greenhouse gas emissions",
-    "url": "https://www.gov.uk/government/publications/regulatory-article-ra-1802-aviation-greenhouse-gas-emissions",
-    "published_at": "2026-11-30T11:05:09+00:00",
-    "official_issuer": "Ministry of Defence; Military Aviation Authority",
-    "document_type": "regulation",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "uk-govuk-regulation"
-    ]
-  },
-  {
-    "n": 13219,
-    "title": "Regulatory Article (RA) 1200: air safety management",
-    "url": "https://www.gov.uk/government/publications/regulatory-article-ra-1200-air-safety-management",
-    "published_at": "2026-11-30T11:04:56+00:00",
-    "official_issuer": "Ministry of Defence; Military Aviation Authority",
-    "document_type": "regulation",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "uk-govuk-regulation"
-    ]
-  },
-  {
-    "n": 13220,
-    "title": "November and January data exchange procedures",
-    "url": "https://www.gov.uk/government/publications/november-and-january-data-exchange-procedures",
-    "published_at": "2026-11-30T11:04:20+00:00",
-    "official_issuer": "Ofqual",
-    "document_type": "regulation",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "uk-govuk-regulation"
-    ]
-  },
-  {
-    "n": 13221,
-    "title": "UK Emissions Trading Scheme: Regional aviation connectivity",
-    "url": "https://www.gov.uk/government/consultations/uk-emissions-trading-scheme-regional-aviation-connectivity",
-    "published_at": "2026-11-30T17:00:01+00:00",
-    "official_issuer": "Department for Energy Security and Net Zero; Department for Transport",
+    "n": 13442,
+    "title": "Proposed decision: SMS investigation into Microsoft’s business software ecosystem",
+    "url": "https://www.gov.uk/government/consultations/proposed-decision-sms-investigation-into-microsofts-business-software-ecosystem",
+    "published_at": "2026-12-02T11:00:37+00:00",
+    "official_issuer": "Competition and Markets Authority",
     "document_type": "consultation_outcome",
     "document_stage": "consultation_response_published",
     "source_ids": [
@@ -252,11 +1620,11 @@
     ]
   },
   {
-    "n": 13222,
-    "title": "UK ETS scope expansion: emissions from international maritime voyages",
-    "url": "https://www.gov.uk/government/consultations/uk-ets-scope-expansion-emissions-from-international-maritime-voyages",
-    "published_at": "2026-11-30T17:00:01+00:00",
-    "official_issuer": "Department for Energy Security and Net Zero",
+    "n": 13443,
+    "title": "2nd Offshore Carbon Dioxide Storage Licensing Round Appropriate Assessment",
+    "url": "https://www.gov.uk/government/consultations/2nd-offshore-carbon-dioxide-storage-licensing-round-appropriate-assessment",
+    "published_at": "2026-12-02T09:05:40+00:00",
+    "official_issuer": "Offshore Petroleum Regulator for Environment and Decommissioning; Department for Energy Security and Net Zero",
     "document_type": "consultation_outcome",
     "document_stage": "consultation_response_published",
     "source_ids": [
@@ -264,11 +1632,11 @@
     ]
   },
   {
-    "n": 13223,
-    "title": "UK Emissions Trading Scheme: Treatment of sustainable aviation fuel",
-    "url": "https://www.gov.uk/government/consultations/uk-emissions-trading-scheme-treatment-of-sustainable-aviation-fuel",
-    "published_at": "2026-11-30T17:00:01+00:00",
-    "official_issuer": "Department for Energy Security and Net Zero",
+    "n": 13444,
+    "title": "Offshore Energy Strategic Environmental Assessment 5 Scoping",
+    "url": "https://www.gov.uk/government/consultations/offshore-energy-strategic-environmental-assessment-5-scoping",
+    "published_at": "2026-12-02T09:03:02+00:00",
+    "official_issuer": "Offshore Petroleum Regulator for Environment and Decommissioning; Department for Energy Security and Net Zero",
     "document_type": "consultation_outcome",
     "document_stage": "consultation_response_published",
     "source_ids": [
@@ -276,106 +1644,346 @@
     ]
   },
   {
-    "n": 13224,
-    "title": "UK ETS scope expansion - CCS: non-pipeline transport of carbon dioxide",
-    "url": "https://www.gov.uk/government/consultations/uk-ets-scope-expansion-ccs-non-pipeline-transport-of-carbon-dioxide",
-    "published_at": "2026-11-30T17:00:01+00:00",
-    "official_issuer": "Department for Energy Security and Net Zero",
-    "document_type": "consultation_outcome",
-    "document_stage": "consultation_response_published",
+    "n": 13445,
+    "title": "Field Safety Notices: 23 to 27 November 2026",
+    "url": "https://www.gov.uk/drug-device-alerts/field-safety-notices-23-to-27-november-2026",
+    "published_at": "2026-12-02T10:54:25+00:00",
+    "official_issuer": "Medicines and Healthcare products Regulatory Agency",
+    "document_type": "medical_safety_alert",
+    "document_stage": "requires_semantic_review",
     "source_ids": [
-      "uk-govuk-consultation_outcome"
+      "uk-govuk-medical_safety_alert"
     ]
   },
   {
-    "n": 13225,
-    "title": "Thames regional flood and coastal committee: composition change",
-    "url": "https://www.gov.uk/government/consultations/thames-regional-flood-and-coastal-committee-membership-change",
-    "published_at": "2026-11-30T16:42:17+00:00",
-    "official_issuer": "Environment Agency",
-    "document_type": "consultation_outcome",
-    "document_stage": "consultation_response_published",
+    "n": 13446,
+    "title": "Product Recall: JoJo Maman Bébé Floral Jacket (2611-0213)",
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-jojo-maman-bebe-floral-jacket-2611-0213",
+    "published_at": "2026-12-02T09:27:37+00:00",
+    "official_issuer": "Office for Product Safety and Standards",
+    "document_type": "product_safety_alert_report_recall",
+    "document_stage": "requires_semantic_review",
     "source_ids": [
-      "uk-govuk-consultation_outcome"
+      "uk-govuk-product_safety_alert_report_recall"
     ]
   },
   {
-    "n": 13226,
-    "title": "16 to 19 performance measures",
-    "url": "https://www.gov.uk/government/consultations/16-to-19-performance-measures",
-    "published_at": "2026-11-30T15:58:39+00:00",
-    "official_issuer": "Department for Education",
-    "document_type": "consultation_outcome",
-    "document_stage": "consultation_response_published",
+    "n": 13447,
+    "title": "Product Recall: International Safety Components (ISC) Ltd REFLEX Mechanical Hitch (2611-0133)",
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-international-safety-components-isc-ltd-reflex-mechanical-hitch-2611-0133",
+    "published_at": "2026-12-01T15:55:04+00:00",
+    "official_issuer": "Office for Product Safety and Standards",
+    "document_type": "product_safety_alert_report_recall",
+    "document_stage": "requires_semantic_review",
     "source_ids": [
-      "uk-govuk-consultation_outcome"
+      "uk-govuk-product_safety_alert_report_recall"
     ]
   },
   {
-    "n": 13227,
-    "title": "16 to 19 level 1 English and maths qualifications",
-    "url": "https://www.gov.uk/government/consultations/16-to-19-level-1-english-and-maths-qualifications",
-    "published_at": "2026-11-30T15:58:35+00:00",
-    "official_issuer": "Department for Education",
-    "document_type": "consultation_outcome",
-    "document_stage": "consultation_response_published",
+    "n": 13448,
+    "title": "Product Safety Report: Yizemay Pocket Bear sold via Amazon (2611-0188)",
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-yizemay-pocket-bear-sold-via-amazon-2611-0188",
+    "published_at": "2026-12-01T14:28:25+00:00",
+    "official_issuer": "Office for Product Safety and Standards",
+    "document_type": "product_safety_alert_report_recall",
+    "document_stage": "requires_semantic_review",
     "source_ids": [
-      "uk-govuk-consultation_outcome"
+      "uk-govuk-product_safety_alert_report_recall"
     ]
   },
   {
-    "n": 13228,
-    "title": "Key stage 4 performance measures and targeted RISE extension",
-    "url": "https://www.gov.uk/government/consultations/key-stage-4-performance-measures-and-targeted-rise-extension",
-    "published_at": "2026-11-30T15:58:26+00:00",
-    "official_issuer": "Department for Education",
-    "document_type": "consultation_outcome",
-    "document_stage": "consultation_response_published",
+    "n": 13449,
+    "title": "Product Safety Report: Beva Multifunctional Extension Socket (2611-0136)",
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-beva-multifunctional-extension-socket-2611-0136",
+    "published_at": "2026-12-01T14:25:55+00:00",
+    "official_issuer": "Office for Product Safety and Standards",
+    "document_type": "product_safety_alert_report_recall",
+    "document_stage": "requires_semantic_review",
     "source_ids": [
-      "uk-govuk-consultation_outcome"
+      "uk-govuk-product_safety_alert_report_recall"
     ]
   },
   {
-    "n": 13229,
-    "title": "Updating foster care standards and guidance",
-    "url": "https://www.gov.uk/government/consultations/updating-foster-care-standards-and-guidance",
-    "published_at": "2026-11-30T12:00:00+00:00",
-    "official_issuer": "Department for Education",
-    "document_type": "consultation_outcome",
-    "document_stage": "consultation_response_published",
+    "n": 13450,
+    "title": "Product Safety Report: Xinrongda Weed Plush Toy sold via Amazon (2611-0198)",
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-xinrongda-weed-plush-toy-sold-via-amazon-2611-0198",
+    "published_at": "2026-12-01T14:24:52+00:00",
+    "official_issuer": "Office for Product Safety and Standards",
+    "document_type": "product_safety_alert_report_recall",
+    "document_stage": "requires_semantic_review",
     "source_ids": [
-      "uk-govuk-consultation_outcome"
+      "uk-govuk-product_safety_alert_report_recall"
     ]
   },
   {
-    "n": 13230,
-    "title": "Fire risk assessors profession",
-    "url": "https://www.gov.uk/government/consultations/fire-risk-assessors-profession",
-    "published_at": "2026-11-30T11:09:51+00:00",
-    "official_issuer": "Ministry of Housing, Communities and Local Government",
-    "document_type": "consultation_outcome",
-    "document_stage": "consultation_response_published",
+    "n": 13451,
+    "title": "Product Safety Report: PEYGRE Angle Grinder Disc sold via Amazon (2611-0219)",
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-peygre-angle-grinder-disc-sold-via-amazon-2611-0219",
+    "published_at": "2026-12-01T14:22:23+00:00",
+    "official_issuer": "Office for Product Safety and Standards",
+    "document_type": "product_safety_alert_report_recall",
+    "document_stage": "requires_semantic_review",
     "source_ids": [
-      "uk-govuk-consultation_outcome"
+      "uk-govuk-product_safety_alert_report_recall"
     ]
   },
   {
-    "n": 13231,
-    "title": "Improving help and child protection: revised framework",
-    "url": "https://www.gov.uk/government/consultations/improving-help-and-child-protection-revised-framework",
-    "published_at": "2026-11-30T10:00:07+00:00",
-    "official_issuer": "Department for Education",
-    "document_type": "consultation_outcome",
-    "document_stage": "consultation_response_published",
+    "n": 13452,
+    "title": "Product Safety Report: YAMUZONG Angle Grinder Disc sold via Amazon (2611-0220)",
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-yamuzong-angle-grinder-disc-sold-via-amazon-2611-0220",
+    "published_at": "2026-12-01T14:19:21+00:00",
+    "official_issuer": "Office for Product Safety and Standards",
+    "document_type": "product_safety_alert_report_recall",
+    "document_stage": "requires_semantic_review",
     "source_ids": [
-      "uk-govuk-consultation_outcome"
+      "uk-govuk-product_safety_alert_report_recall"
     ]
   },
   {
-    "n": 13232,
-    "title": "DCPD-202600718 - Remarks at a Campaign Rally for Georgia Republican Candidates in Dalton, Georgia",
-    "url": "https://www.govinfo.gov/app/details/DCPD-202600718",
-    "published_at": "2026-11-30T22:50:00+00:00",
+    "n": 13453,
+    "title": "Product Safety Report: SUNDELY Angle Grinder Disc sold via Amazon (2611-0221)",
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-sundely-angle-grinder-disc-sold-via-amazon-2611-0221",
+    "published_at": "2026-12-01T14:18:19+00:00",
+    "official_issuer": "Office for Product Safety and Standards",
+    "document_type": "product_safety_alert_report_recall",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "uk-govuk-product_safety_alert_report_recall"
+    ]
+  },
+  {
+    "n": 13454,
+    "title": "Product Safety Report: GIONAR 3 Pcs Angle Grinder Wood Cutting Discs sold via Amazon (2611-0222)",
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-gionar-3-pcs-angle-grinder-wood-cutting-discs-sold-via-amazon-2611-0222",
+    "published_at": "2026-12-01T14:17:10+00:00",
+    "official_issuer": "Office for Product Safety and Standards",
+    "document_type": "product_safety_alert_report_recall",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "uk-govuk-product_safety_alert_report_recall"
+    ]
+  },
+  {
+    "n": 13455,
+    "title": "H.R. 11153 (IH) - Protecting Americans from All-Hazards Preparedness Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11153ih",
+    "published_at": "2026-12-01T06:42:01+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 13456,
+    "title": "H.R. 11167 (IH) - Stamp Out Lung Cancer Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11167ih",
+    "published_at": "2026-12-01T06:43:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 13457,
+    "title": "H.R. 11092 (IH) - Policing Insider Trading in Prediction Markets Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11092ih",
+    "published_at": "2026-12-01T06:43:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 13458,
+    "title": "H.R. 11121 (IH) - Investing in America’s Children Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11121ih",
+    "published_at": "2026-12-02T06:09:06+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 13459,
+    "title": "H.R. 11146 (IH) - Education Technology Standards Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11146ih",
+    "published_at": "2026-12-02T06:09:06+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 13460,
+    "title": "H.R. 11168 (IH) - Strengthening Sanctions on Russia Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11168ih",
+    "published_at": "2026-12-02T06:09:07+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 13461,
+    "title": "H.R. 11145 (IH) - U.S.-Kenya Trade, Research, Agriculture, Commerce, Technology, Opportunities, and Resources Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11145ih",
+    "published_at": "2026-12-02T06:09:07+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 13462,
+    "title": "H.R. 3100 (EH) - Comprehensive Health and Integrity in Licensing and Documentation Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr3100eh",
+    "published_at": "2026-12-02T06:09:07+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 13463,
+    "title": "H.R. 11150 (IH) - The Federal Grant Neutrality Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11150ih",
+    "published_at": "2026-12-02T06:09:07+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 13464,
+    "title": "H.R. 2332 (EH) - States Handling Access to Reciprocity for Employment Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr2332eh",
+    "published_at": "2026-12-02T06:09:07+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 13465,
+    "title": "H.R. 11090 (IH) - Bolstering Long-term Understanding and Exploration of the Great Lakes, Oceans, Bays, and Estuaries Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11090ih",
+    "published_at": "2026-12-02T06:09:08+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 13466,
+    "title": "H.R. 11170 (IH) - Protect College Sports Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11170ih",
+    "published_at": "2026-12-02T06:11:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 13467,
+    "title": "H.R. 185 (EH) - Epstein Files Transparency Act II",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr185eh",
+    "published_at": "2026-12-02T06:11:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 13468,
+    "title": "H.R. 1669 (EH) - An Act To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, and Respond to Health and Wellness Training Program.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr1669eh",
+    "published_at": "2026-12-02T06:11:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 13469,
+    "title": "Public Law 119 - 145 - Criminal History Access Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ145",
+    "published_at": "2026-12-01T14:54:00+00:00",
+    "official_issuer": "Public and Private Laws",
+    "document_type": "public_law",
+    "document_stage": "law_published",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "n": 13470,
+    "title": "Public Law 119 - 143 - Common Cents Act",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ143",
+    "published_at": "2026-12-01T14:54:00+00:00",
+    "official_issuer": "Public and Private Laws",
+    "document_type": "public_law",
+    "document_stage": "law_published",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "n": 13471,
+    "title": "Public Law 119 - 146 - An act to authorize the Secretary of the Army to convey to the State of North Carolina a certain parcel of real property located at Fort Bragg, North Carolina, on which the State shall construct a veterans' State home, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ146",
+    "published_at": "2026-12-01T14:54:00+00:00",
+    "official_issuer": "Public and Private Laws",
+    "document_type": "public_law",
+    "document_stage": "law_published",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "n": 13472,
+    "title": "Public Law 119 - 144 - Claiming Age Clarity Act",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ144",
+    "published_at": "2026-12-01T18:53:00+00:00",
+    "official_issuer": "Public and Private Laws",
+    "document_type": "public_law",
+    "document_stage": "law_published",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "n": 13473,
+    "title": "DCPD-202600721 - Remarks at a Campaign Rally for Kentucky Republican Candidates in Highland Heights, Kentucky",
+    "url": "https://www.govinfo.gov/app/details/DCPD-202600721",
+    "published_at": "2026-12-01T21:55:01+00:00",
     "official_issuer": "Compilation of Presidential Documents",
     "document_type": "presidential_document",
     "document_stage": "presidential_document_published",
@@ -384,58 +1992,70 @@
     ]
   },
   {
-    "n": 13233,
-    "title": "DCPD-202600719 - Executive Order 14436-Implementing the Lindsey O. Graham Sanctioning Russia and Iran Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/DCPD-202600719",
-    "published_at": "2026-11-30T22:50:00+00:00",
-    "official_issuer": "Compilation of Presidential Documents",
-    "document_type": "presidential_document",
-    "document_stage": "presidential_document_published",
+    "n": 13474,
+    "title": "H. Rept. 119-887",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt887",
+    "published_at": "2026-12-01T13:04:00+00:00",
+    "official_issuer": "Congressional Reports",
+    "document_type": "committee_report",
+    "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-govinfo-dcpd"
+      "us-govinfo-crpt"
     ]
   },
   {
-    "n": 13234,
-    "title": "DCPD-202600726 - Executive Order 14437-Advancing Women's Health To Improve Outcomes in All Phases of Life",
-    "url": "https://www.govinfo.gov/app/details/DCPD-202600726",
-    "published_at": "2026-11-30T22:50:00+00:00",
-    "official_issuer": "Compilation of Presidential Documents",
-    "document_type": "presidential_document",
-    "document_stage": "presidential_document_published",
+    "n": 13475,
+    "title": "S. Rept. 119-161",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119srpt161",
+    "published_at": "2026-12-01T13:19:00+00:00",
+    "official_issuer": "Congressional Reports",
+    "document_type": "committee_report",
+    "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-govinfo-dcpd"
+      "us-govinfo-crpt"
     ]
   },
   {
-    "n": 13235,
-    "title": "Nominations Sent to the Senate",
-    "url": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-f999/",
-    "published_at": "2026-12-01T01:53:28+00:00",
-    "official_issuer": "White House presidential actions",
+    "n": 13476,
+    "title": "H. Rept. 119-900",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt900",
+    "published_at": "2026-12-02T10:37:00+00:00",
+    "official_issuer": "Congressional Reports",
+    "document_type": "committee_report",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "n": 13477,
+    "title": "H. Rept. 119-901",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt901",
+    "published_at": "2026-12-02T11:04:00+00:00",
+    "official_issuer": "Congressional Reports",
+    "document_type": "committee_report",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "n": 13480,
+    "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+    "published_at": "2026-12-01T21:00:52+00:00",
+    "official_issuer": "Securities and Exchange Commission",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-white-house-0691096d16"
+      "us-sec-8940dd7737"
     ]
   },
   {
-    "n": 13236,
-    "title": "Nominations Sent to the Senate",
-    "url": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060/",
-    "published_at": "2026-11-30T20:27:43+00:00",
-    "official_issuer": "White House presidential actions",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-white-house-0691096d16"
-    ]
-  },
-  {
-    "n": 13237,
-    "title": "Aryan Brotherhood Associate Sentenced for Two Murders",
-    "url": "https://www.justice.gov/usao-edca/pr/aryan-brotherhood-associate-sentenced-two-murders",
-    "published_at": "2026-11-30T12:00:00+00:00",
+    "n": 13481,
+    "title": "Jefferson Parish Man Guilty of Mail Theft",
+    "url": "https://www.justice.gov/usao-edla/pr/jefferson-parish-man-guilty-mail-theft",
+    "published_at": "2026-12-01T12:00:00+00:00",
     "official_issuer": "Department of Justice",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -444,10 +2064,10 @@
     ]
   },
   {
-    "n": 13238,
-    "title": "Gang member who fled from police in Sacramento sentenced to 30 months in prison for illegal possession of a firearm",
-    "url": "https://www.justice.gov/usao-edca/pr/gang-member-who-fled-police-sacramento-sentenced-30-months-prison-illegal-possession",
-    "published_at": "2026-11-30T12:00:00+00:00",
+    "n": 13482,
+    "title": "Ponchatoula Man Pleads Guilty to Violating the Federal Controlled Substances Act",
+    "url": "https://www.justice.gov/usao-edla/pr/ponchatoula-man-pleads-guilty-violating-federal-controlled-substances-act",
+    "published_at": "2026-12-01T12:00:00+00:00",
     "official_issuer": "Department of Justice",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -456,23 +2076,10 @@
     ]
   },
   {
-    "n": 13239,
-    "title": "Two Kansas Men Convicted of Conspiracy and Holding Minor Girl in Involuntary Servitude Decades Ago",
-    "url": "https://www.justice.gov/opa/pr/two-kansas-men-convicted-conspiracy-and-holding-minor-girl-involuntary-servitude-decades-ago",
-    "published_at": "2026-11-30T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3",
-      "us-doj-e05071794d"
-    ]
-  },
-  {
-    "n": 13240,
-    "title": "Medical Device Company to Pay $53 Million to Resolve False Claims Act Allegations Relating to Improper Inducements",
-    "url": "https://www.justice.gov/usao-nj/pr/medical-device-company-pay-53-million-resolve-false-claims-act-allegations-relating",
-    "published_at": "2026-11-30T12:00:00+00:00",
+    "n": 13483,
+    "title": "Repeat Drug Offender Sentenced to Nearly Six Years in Federal Prison for Fentanyl Trafficking",
+    "url": "https://www.justice.gov/usao-or/pr/repeat-drug-offender-sentenced-nearly-six-years-federal-prison-fentanyl-trafficking",
+    "published_at": "2026-12-01T12:00:00+00:00",
     "official_issuer": "Department of Justice",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -481,10 +2088,10 @@
     ]
   },
   {
-    "n": 13241,
-    "title": "Women Convicted of Defrauding Prichard Water Board Sentenced to Federal Prison and Order to Pay Over $1.2 Million in Restitution",
-    "url": "https://www.justice.gov/usao-sdal/pr/women-convicted-defrauding-prichard-water-board-sentenced-federal-prison-and-order-pay",
-    "published_at": "2026-11-30T12:00:00+00:00",
+    "n": 13484,
+    "title": "Mexico-Based Drug Trafficker Sentenced to 41 Months in Federal Prison for Trafficking Fentanyl, Meth, Heroin, and Cocaine in Oregon",
+    "url": "https://www.justice.gov/usao-or/pr/mexico-based-drug-trafficker-sentenced-41-months-federal-prison-trafficking-fentanyl",
+    "published_at": "2026-12-01T12:00:00+00:00",
     "official_issuer": "Department of Justice",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -493,10 +2100,10 @@
     ]
   },
   {
-    "n": 13242,
-    "title": "Former Prichard Police Officer Sentenced to 14 Months in Prison for Possessing a Firearm That He Stole While On Duty",
-    "url": "https://www.justice.gov/usao-sdal/pr/former-prichard-police-officer-sentenced-14-months-prison-possessing-firearm-he-stole",
-    "published_at": "2026-11-30T12:00:00+00:00",
+    "n": 13485,
+    "title": "Fentanyl Trafficker Sentenced to Five Years in Federal Prison",
+    "url": "https://www.justice.gov/usao-ri/pr/fentanyl-trafficker-sentenced-five-years-federal-prison-0",
+    "published_at": "2026-12-01T12:00:00+00:00",
     "official_issuer": "Department of Justice",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -505,10 +2112,10 @@
     ]
   },
   {
-    "n": 13243,
-    "title": "Eastern Panhandle Drug Dealer Sentenced in Federal Court",
-    "url": "https://www.justice.gov/usao-ndwv/pr/eastern-panhandle-drug-dealer-sentenced-federal-court",
-    "published_at": "2026-11-30T12:00:00+00:00",
+    "n": 13486,
+    "title": "New Orleans Man Pleads Guilty to Importing Drugs from India",
+    "url": "https://www.justice.gov/usao-edla/pr/new-orleans-man-pleads-guilty-importing-drugs-india",
+    "published_at": "2026-12-01T12:00:00+00:00",
     "official_issuer": "Department of Justice",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -517,10 +2124,10 @@
     ]
   },
   {
-    "n": 13244,
-    "title": "Monroeville Drug Dealer Sentenced to 60 Months in Prison",
-    "url": "https://www.justice.gov/usao-sdal/pr/monroeville-drug-dealer-sentenced-60-months-prison",
-    "published_at": "2026-11-30T12:00:00+00:00",
+    "n": 13487,
+    "title": "Former 911 Dispatcher Sentenced to 12 ½ Years in Prison for Trying to Coerce Teen into Sexual Activity",
+    "url": "https://www.justice.gov/usao-edmo/pr/former-911-dispatcher-sentenced-12-12-years-prison-trying-coerce-teen-sexual-activity",
+    "published_at": "2026-12-01T12:00:00+00:00",
     "official_issuer": "Department of Justice",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -529,10 +2136,10 @@
     ]
   },
   {
-    "n": 13245,
-    "title": "Mobile Man Sentenced to Two Years’ Imprisonment for Possessing Firearms and Ammunition",
-    "url": "https://www.justice.gov/usao-sdal/pr/mobile-man-sentenced-two-years-imprisonment-possessing-firearms-and-ammunition",
-    "published_at": "2026-11-30T12:00:00+00:00",
+    "n": 13488,
+    "title": "Two Idaho Men Sentenced to Federal Prison for Separate Sex Crimes Involving Minor Children",
+    "url": "https://www.justice.gov/usao-id/pr/two-idaho-men-sentenced-federal-prison-separate-sex-crimes-involving-minor-children-1",
+    "published_at": "2026-12-01T12:00:00+00:00",
     "official_issuer": "Department of Justice",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -541,23 +2148,10 @@
     ]
   },
   {
-    "n": 13246,
-    "title": "Medical Device Company to Pay $53M to Resolve False Claims Act Allegations Relating to Improper Inducements",
-    "url": "https://www.justice.gov/opa/pr/medical-device-company-pay-53m-resolve-false-claims-act-allegations-relating-improper",
-    "published_at": "2026-11-30T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3",
-      "us-doj-e05071794d"
-    ]
-  },
-  {
-    "n": 13247,
-    "title": "Huntington Man Pleads Guilty to Federal Drug Crime",
-    "url": "https://www.justice.gov/usao-sdwv/pr/huntington-man-pleads-guilty-federal-drug-crime-39",
-    "published_at": "2026-11-30T12:00:00+00:00",
+    "n": 13489,
+    "title": "New Orleans Man Sentenced for Federal Drug Offense",
+    "url": "https://www.justice.gov/usao-edla/pr/new-orleans-man-sentenced-federal-drug-offense",
+    "published_at": "2026-12-01T12:00:00+00:00",
     "official_issuer": "Department of Justice",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -566,23 +2160,10 @@
     ]
   },
   {
-    "n": 13248,
-    "title": "Fort Worth Court Bars Return Preparer From Preparing Returns During Pendency of Lawsuit",
-    "url": "https://www.justice.gov/opa/pr/fort-worth-court-bars-return-preparer-preparing-returns-during-pendency-lawsuit",
-    "published_at": "2026-11-30T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3",
-      "us-doj-e05071794d"
-    ]
-  },
-  {
-    "n": 13249,
-    "title": "Shasta County man sentenced to more than 8 years in prison for a $600,000+ Vehicle Financing Fraud Scheme",
-    "url": "https://www.justice.gov/usao-edca/pr/shasta-county-man-sentenced-more-8-years-prison-600000-vehicle-financing-fraud-scheme",
-    "published_at": "2026-11-30T12:00:00+00:00",
+    "n": 13490,
+    "title": "Department of Justice Announces Nearly $150 Million to Hire More Than 1,000 Law Enforcement Officers and Deputies Including 8 for Nebraska",
+    "url": "https://www.justice.gov/usao-ne/pr/department-justice-announces-nearly-150-million-hire-more-1000-law-enforcement-officers",
+    "published_at": "2026-12-01T12:00:00+00:00",
     "official_issuer": "Department of Justice",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -591,10 +2172,10 @@
     ]
   },
   {
-    "n": 13250,
-    "title": "Ute Mountain Ute Man Sentenced For Abusive Sexual Contact Of A Child",
-    "url": "https://www.justice.gov/usao-co/pr/ute-mountain-ute-man-sentenced-abusive-sexual-contact-child",
-    "published_at": "2026-11-30T12:00:00+00:00",
+    "n": 13491,
+    "title": "Nigerian Man Sentenced for Conspiracy to Commit Wire Fraud",
+    "url": "https://www.justice.gov/usao-ne/pr/nigerian-man-sentenced-conspiracy-commit-wire-fraud",
+    "published_at": "2026-12-01T12:00:00+00:00",
     "official_issuer": "Department of Justice",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -603,10 +2184,10 @@
     ]
   },
   {
-    "n": 13251,
-    "title": "Broome County Man Arrested for Threatening to Blow up Mosque",
-    "url": "https://www.justice.gov/usao-ndny/pr/broome-county-man-arrested-threatening-blow-mosque",
-    "published_at": "2026-11-30T12:00:00+00:00",
+    "n": 13492,
+    "title": "Federal inmate gets 20 years for soliciting murder of prison officials",
+    "url": "https://www.justice.gov/usao-sdtx/pr/federal-inmate-gets-20-years-soliciting-murder-prison-officials",
+    "published_at": "2026-12-01T12:00:00+00:00",
     "official_issuer": "Department of Justice",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -615,10 +2196,10 @@
     ]
   },
   {
-    "n": 13252,
-    "title": "California Man Who Sexually Groomed Connecticut Girl Online Sentenced to 6 Years in Federal Prison",
-    "url": "https://www.justice.gov/usao-ct/pr/california-man-who-sexually-groomed-connecticut-girl-online-sentenced-6-years-federal",
-    "published_at": "2026-11-30T12:00:00+00:00",
+    "n": 13493,
+    "title": "Omaha Man Sentenced to 10 Months for Conspiracy to Commit Bank Fraud and Possessing Stolen Mail",
+    "url": "https://www.justice.gov/usao-ne/pr/omaha-man-sentenced-10-months-conspiracy-commit-bank-fraud-and-possessing-stolen-mail",
+    "published_at": "2026-12-01T12:00:00+00:00",
     "official_issuer": "Department of Justice",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -627,23 +2208,154 @@
     ]
   },
   {
-    "n": 13253,
-    "title": "Florida Businessman Sentenced for Tax Evasion",
-    "url": "https://www.justice.gov/opa/pr/florida-businessman-sentenced-tax-evasion",
-    "published_at": "2026-11-30T12:00:00+00:00",
+    "n": 13494,
+    "title": "Omaha Man Sentenced to 132 months for Possession of Child Pornography",
+    "url": "https://www.justice.gov/usao-ne/pr/omaha-man-sentenced-132-months-possession-child-pornography",
+    "published_at": "2026-12-01T12:00:00+00:00",
     "official_issuer": "Department of Justice",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-doj-b3d27e1dc3",
-      "us-doj-e05071794d"
+      "us-doj-b3d27e1dc3"
     ]
   },
   {
-    "n": 13254,
-    "title": "DOJ Secures Agreement with the State of Alabama and the Alabama Department of Corrections to Resolve Violations of the Eighth Amendment of the U.S. Constitution",
-    "url": "https://www.justice.gov/opa/pr/doj-secures-agreement-state-alabama-and-alabama-department-corrections-resolve-violations",
-    "published_at": "2026-11-30T12:00:00+00:00",
+    "n": 13495,
+    "title": "D.C. Man Sentenced to 118 Months in Narcotics Trafficking Conspiracy Linked to Drug Supplier Incarcerated in Texas",
+    "url": "https://www.justice.gov/usao-dc/pr/dc-man-sentenced-118-months-narcotics-trafficking-conspiracy-linked-drug-supplier",
+    "published_at": "2026-12-01T12:00:00+00:00",
+    "official_issuer": "Department of Justice",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-doj-b3d27e1dc3"
+    ]
+  },
+  {
+    "n": 13496,
+    "title": "Beaumont drug trafficker sentenced to federal prison for dealing methamphetamine in Orange County",
+    "url": "https://www.justice.gov/usao-edtx/pr/beaumont-drug-trafficker-sentenced-federal-prison-dealing-methamphetamine-orange",
+    "published_at": "2026-12-01T12:00:00+00:00",
+    "official_issuer": "Department of Justice",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-doj-b3d27e1dc3"
+    ]
+  },
+  {
+    "n": 13497,
+    "title": "Houston man sent to prison for multiple violent carjackings",
+    "url": "https://www.justice.gov/usao-sdtx/pr/houston-man-sent-prison-multiple-violent-carjackings",
+    "published_at": "2026-12-01T12:00:00+00:00",
+    "official_issuer": "Department of Justice",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-doj-b3d27e1dc3"
+    ]
+  },
+  {
+    "n": 13498,
+    "title": "Jury Convicts D.C. Father Who Terrorized and Abused His Two Children for Years",
+    "url": "https://www.justice.gov/usao-dc/pr/jury-convicts-dc-father-who-terrorized-and-abused-his-two-children-years",
+    "published_at": "2026-12-01T12:00:00+00:00",
+    "official_issuer": "Department of Justice",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-doj-b3d27e1dc3"
+    ]
+  },
+  {
+    "n": 13499,
+    "title": "Jefferson County felon sentenced to federal prison for possession of ammunition",
+    "url": "https://www.justice.gov/usao-edtx/pr/jefferson-county-felon-sentenced-federal-prison-possession-ammunition",
+    "published_at": "2026-12-01T12:00:00+00:00",
+    "official_issuer": "Department of Justice",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-doj-b3d27e1dc3"
+    ]
+  },
+  {
+    "n": 13500,
+    "title": "Browning woman sentenced to 15 months in prison for robbery attempt",
+    "url": "https://www.justice.gov/usao-mt/pr/browning-woman-sentenced-15-months-prison-robbery-attempt",
+    "published_at": "2026-12-01T12:00:00+00:00",
+    "official_issuer": "Department of Justice",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-doj-b3d27e1dc3"
+    ]
+  },
+  {
+    "n": 13501,
+    "title": "Jefferson County felon sentenced to federal prison for firearms violation",
+    "url": "https://www.justice.gov/usao-edtx/pr/jefferson-county-felon-sentenced-federal-prison-firearms-violation-2",
+    "published_at": "2026-12-01T12:00:00+00:00",
+    "official_issuer": "Department of Justice",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-doj-b3d27e1dc3"
+    ]
+  },
+  {
+    "n": 13502,
+    "title": "Naugatuck Man Sentenced to More Than 19 Years in Prison for Sexually Exploiting Dozens of Children He Targeted Online",
+    "url": "https://www.justice.gov/usao-ct/pr/naugatuck-man-sentenced-more-19-years-prison-sexually-exploiting-dozens-children-he",
+    "published_at": "2026-12-01T12:00:00+00:00",
+    "official_issuer": "Department of Justice",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-doj-b3d27e1dc3"
+    ]
+  },
+  {
+    "n": 13503,
+    "title": "Washington man sentenced to 22 years in prison for trafficking large amounts of meth while armed",
+    "url": "https://www.justice.gov/usao-mt/pr/washington-man-sentenced-22-years-prison-trafficking-large-amounts-meth-while-armed",
+    "published_at": "2026-12-01T12:00:00+00:00",
+    "official_issuer": "Department of Justice",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-doj-b3d27e1dc3"
+    ]
+  },
+  {
+    "n": 13504,
+    "title": "Repeat Drug Trafficker Sentenced to More Than 10 Years in Federal Prison for Trafficking Methamphetamine",
+    "url": "https://www.justice.gov/usao-wdar/pr/repeat-drug-trafficker-sentenced-more-10-years-federal-prison-trafficking",
+    "published_at": "2026-12-01T12:00:00+00:00",
+    "official_issuer": "Department of Justice",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-doj-b3d27e1dc3"
+    ]
+  },
+  {
+    "n": 13505,
+    "title": "New Haven Man Sentenced to Nearly 10 Years in Federal Prison for Trafficking Narcotics, Violating Supervised Release",
+    "url": "https://www.justice.gov/usao-ct/pr/new-haven-man-sentenced-nearly-10-years-federal-prison-trafficking-narcotics-violating",
+    "published_at": "2026-12-01T12:00:00+00:00",
+    "official_issuer": "Department of Justice",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-doj-b3d27e1dc3"
+    ]
+  },
+  {
+    "n": 13506,
+    "title": "BMW Agrees to Pay $23.7M To Resolve False Claims Act Allegations Relating to Evaded Customs Duties",
+    "url": "https://www.justice.gov/opa/pr/bmw-agrees-pay-237m-resolve-false-claims-act-allegations-relating-evaded-customs-duties",
+    "published_at": "2026-12-01T12:00:00+00:00",
     "official_issuer": "Department of Justice — RSS Feed",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -652,34 +2364,131 @@
     ]
   },
   {
-    "n": 13257,
-    "title": "FDIC Issues CRA Examination Schedules for First Quarter 2027 and Second Qu…",
-    "url": "https://www.fdic.gov/news/press-releases/2026/fdic-issues-cra-examination-schedules-first-quarter-2027-and-second",
-    "published_at": "2026-11-30T00:00:00+00:00",
-    "official_issuer": "Federal Deposit Insurance Corporation",
+    "n": 13507,
+    "title": "Chinese ‘Businesswoman’ Indicted on Charges of Acting as a Foreign Agent and Making False Statements to Federal Agencies",
+    "url": "https://www.justice.gov/opa/pr/chinese-businesswoman-indicted-charges-acting-foreign-agent-and-making-false-statements",
+    "published_at": "2026-12-01T12:00:00+00:00",
+    "official_issuer": "Department of Justice — RSS Feed",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-fdic-index"
+      "us-doj-e05071794d"
     ]
   },
   {
-    "n": 13258,
-    "title": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen",
-    "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
-    "published_at": "2026-11-30T12:20:00+00:00",
-    "official_issuer": "Food and Drug Administration — Food Safety Recalls",
+    "n": 13508,
+    "title": "Justice Department Obtains Remedies to Restore Competition in Critical Construction Products",
+    "url": "https://www.justice.gov/opa/pr/justice-department-obtains-remedies-restore-competition-critical-construction-products",
+    "published_at": "2026-12-01T12:00:00+00:00",
+    "official_issuer": "Department of Justice — RSS Feed",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-fda-2cdcdcca63"
+      "us-doj-e05071794d"
     ]
   },
   {
-    "n": 13259,
-    "title": "Tropical Disease Priority Review Voucher Program",
-    "url": "http://www.fda.gov/about-fda/center-drug-evaluation-and-research-cder/tropical-disease-priority-review-voucher-program",
-    "published_at": "2026-11-30T15:44:54+00:00",
+    "n": 13509,
+    "title": "Justice Department Supports Christian Groups’ Lawsuits Seeking Relief for Youth and Educational Programs",
+    "url": "https://www.justice.gov/opa/pr/justice-department-supports-christian-groups-lawsuits-seeking-relief-youth-and-educational",
+    "published_at": "2026-12-01T12:00:00+00:00",
+    "official_issuer": "Department of Justice — RSS Feed",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-doj-e05071794d"
+    ]
+  },
+  {
+    "n": 13510,
+    "title": "Mexican Drug Trafficker Pleads Guilty to Drug Trafficking Conspiracy",
+    "url": "https://www.justice.gov/opa/pr/mexican-drug-trafficker-pleads-guilty-drug-trafficking-conspiracy",
+    "published_at": "2026-12-01T12:00:00+00:00",
+    "official_issuer": "Department of Justice — RSS Feed",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-doj-e05071794d"
+    ]
+  },
+  {
+    "n": 13511,
+    "title": "Ambassador Greer to Travel to Boston to Tour Advanced Robotics Facilities and Meet with Students and Faculty in Cambridge",
+    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-travel-boston-tour-advanced-robotics-facilities-and-meet-students-and-faculty",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "United States Trade Representative",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-ustr-index"
+    ]
+  },
+  {
+    "n": 13512,
+    "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+    "published_at": "2026-12-01T21:00:00+00:00",
+    "official_issuer": "Federal Reserve Board — All Press Releases",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-fed-1555c8e0e5",
+      "us-fed-97656cefc7"
+    ]
+  },
+  {
+    "n": 13513,
+    "title": "OCC Reduces Assessment Rates for National Banks and Federal Savings Associations",
+    "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-109.html",
+    "published_at": "2026-12-01T20:00:00+00:00",
+    "official_issuer": "Office of the Comptroller of the Currency",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-occ-6f63126133"
+    ]
+  },
+  {
+    "n": 13514,
+    "title": "OCC Releases CRA Performance Evaluations for 28 National Banks and Federal Savings Associations",
+    "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-108.html",
+    "published_at": "2026-12-01T18:00:00+00:00",
+    "official_issuer": "Office of the Comptroller of the Currency",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-occ-6f63126133"
+    ]
+  },
+  {
+    "n": 13515,
+    "title": "Comptroller Gould Testifies on Agency Priorities",
+    "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-107.html",
+    "published_at": "2026-12-01T15:00:00+00:00",
+    "official_issuer": "Office of the Comptroller of the Currency",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-occ-6f63126133"
+    ]
+  },
+  {
+    "n": 13516,
+    "title": "CFTC Announces 24/7 Trading Roundtable Participants",
+    "url": "https://www.cftc.gov/PressRoom/PressReleases/9332-26",
+    "published_at": "2026-12-01T15:32:00+00:00",
+    "official_issuer": "Commodity Futures Trading Commission",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-cftc-fda5c3631d"
+    ]
+  },
+  {
+    "n": 13517,
+    "title": "Patient-Focused Drug Development",
+    "url": "http://www.fda.gov/about-fda/oncology-center-excellence/patient-focused-drug-development",
+    "published_at": "2026-12-01T18:49:05+00:00",
     "official_issuer": "Food and Drug Administration — What's New: Drugs",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -688,10 +2497,58 @@
     ]
   },
   {
-    "n": 13260,
-    "title": "2026 Biological Device Application Approvals",
-    "url": "http://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2026-biological-device-application-approvals",
-    "published_at": "2026-11-30T15:03:08+00:00",
+    "n": 13518,
+    "title": "Cohesion Biotec Private Limited - 738033 - 11/23/2026",
+    "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/cohesion-biotec-private-limited-738033-11232026",
+    "published_at": "2026-12-01T14:20:09+00:00",
+    "official_issuer": "Food and Drug Administration — What's New: Drugs",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-fda-5696b24295"
+    ]
+  },
+  {
+    "n": 13519,
+    "title": "Conopco Inc. d/b/a Unilever - 738945 - 11/24/2026",
+    "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/conopco-inc-dba-unilever-738945-11242026",
+    "published_at": "2026-12-01T14:20:09+00:00",
+    "official_issuer": "Food and Drug Administration — What's New: Drugs",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-fda-5696b24295"
+    ]
+  },
+  {
+    "n": 13520,
+    "title": "Hunan Bio-Essential Tech Co., LTD - 737356 - 11/19/2026",
+    "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/hunan-bio-essential-tech-co-ltd-737356-11192026",
+    "published_at": "2026-12-01T14:20:08+00:00",
+    "official_issuer": "Food and Drug Administration — What's New: Drugs",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-fda-5696b24295"
+    ]
+  },
+  {
+    "n": 13521,
+    "title": "Illuminate Labs, Inc. - 692688 - 03/18/0026",
+    "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/illuminate-labs-inc-692688-03180026",
+    "published_at": "2026-12-01T14:20:07+00:00",
+    "official_issuer": "Food and Drug Administration — What's New: Drugs",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-fda-5696b24295"
+    ]
+  },
+  {
+    "n": 13522,
+    "title": "Withdrawn Guidances (Biologics)",
+    "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/withdrawn-guidances-biologics",
+    "published_at": "2026-12-01T17:16:15+00:00",
     "official_issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -700,10 +2557,10 @@
     ]
   },
   {
-    "n": 13261,
-    "title": "FDA Grand Rounds - Real-World Evidence Series: Reducing Uncertainty in Regulatory Decisions with Real-World Evidence at the Center for Biologics Evaluation and Research - 12/10/2026",
-    "url": "http://www.fda.gov/science-research/fda-grand-rounds/fda-grand-rounds-real-world-evidence-series-reducing-uncertainty-regulatory-decisions-real-world",
-    "published_at": "2026-11-30T14:27:48+00:00",
+    "n": 13523,
+    "title": "Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II)",
+    "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-serological-tests-reduce-risk-transfusion-transmitted-human-t-lymphotropic-virus-types-i-and-ii",
+    "published_at": "2026-12-01T16:00:06+00:00",
     "official_issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -712,10 +2569,10 @@
     ]
   },
   {
-    "n": 13262,
-    "title": "2026 Biological License Application Supplement Noteworthy Approvals",
-    "url": "http://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2026-biological-license-application-supplement-noteworthy-approvals",
-    "published_at": "2026-11-30T14:14:54+00:00",
+    "n": 13524,
+    "title": "Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry",
+    "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-testing-blood-donations-human-t-lymphotropic-viruses-i-and-ii-draft-guidance",
+    "published_at": "2026-12-01T14:04:01+00:00",
     "official_issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -724,10 +2581,10 @@
     ]
   },
   {
-    "n": 13265,
-    "title": "US Labor Department cites New Jersey food manufacturer for continuing to expose workers to machine hazards",
-    "url": "http://www.dol.gov/newsroom/releases/osha/osha20261130",
-    "published_at": "2026-11-30T12:00:00+00:00",
+    "n": 13529,
+    "title": "US Department of Labor investigation recovers $452K in back wages for 64 workers denied full wages by warehouse operator",
+    "url": "http://www.dol.gov/newsroom/releases/whd/whd20261201",
+    "published_at": "2026-12-01T12:00:00+00:00",
     "official_issuer": "Department of Labor",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -736,22 +2593,10 @@
     ]
   },
   {
-    "n": 13266,
-    "title": "Summary of NLRB Decisions for Week of November 16 - 20, 2026",
-    "url": "https://www.nlrb.gov/cases-decisions/weekly-summaries-decisions/summary-of-nlrb-decisions-for-week-of-november-16-20-1",
-    "published_at": "2026-11-30T16:26:36+00:00",
-    "official_issuer": "National Labor Relations Board — https://www.nlrb.gov/rss/rssWeeklySummaries.xml",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-nlrb-7c63020d7d"
-    ]
-  },
-  {
-    "n": 13267,
-    "title": "Remarks by Commissioner Šefčovič at the press conference following the Foreign Affairs Council (Trade)",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2633",
-    "published_at": "2026-11-30T15:30:30+00:00",
+    "n": 13530,
+    "title": "Speech by Commissioner Lahbib at the Yemen Humanitarian Senior Officials Meeting",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2666",
+    "published_at": "2026-12-02T11:10:06+00:00",
     "official_issuer": "European Commission press and decisions",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -760,10 +2605,10 @@
     ]
   },
   {
-    "n": 13268,
-    "title": "Introductory remarks by Commissioner Kubilius at the Implementation Dialogue on Space",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2632",
-    "published_at": "2026-11-30T14:08:21+00:00",
+    "n": 13531,
+    "title": "EU allocates €93 million in humanitarian aid for Yemen in 2027",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2664",
+    "published_at": "2026-12-02T10:05:53+00:00",
     "official_issuer": "European Commission press and decisions",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -772,10 +2617,10 @@
     ]
   },
   {
-    "n": 13269,
-    "title": "Daily News 30 / 11 / 2026",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2625",
-    "published_at": "2026-11-30T10:59:20+00:00",
+    "n": 13532,
+    "title": "Daily News 02 / 12 / 2026",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2662",
+    "published_at": "2026-12-02T09:53:42+00:00",
     "official_issuer": "European Commission press and decisions",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -784,10 +2629,10 @@
     ]
   },
   {
-    "n": 13270,
-    "title": "Commission partially greenlights Spain's seventh and final payment request for €25.9 billion under NextGenerationEU",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2622",
-    "published_at": "2026-11-30T09:43:07+00:00",
+    "n": 13533,
+    "title": "Commission adopts first action plan to support women in research, innovation and startups",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2657",
+    "published_at": "2026-12-02T08:49:35+00:00",
     "official_issuer": "European Commission press and decisions",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -796,10 +2641,10 @@
     ]
   },
   {
-    "n": 13271,
-    "title": "Commission partially greenlights Romania's final payment request for €6 billion under NextGenerationEU",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2621",
-    "published_at": "2026-11-30T09:41:04+00:00",
+    "n": 13534,
+    "title": "Questions and answers on the European Strategy for Fusion Leadership",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2600",
+    "published_at": "2026-12-01T23:00:00+00:00",
     "official_issuer": "European Commission press and decisions",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -808,10 +2653,10 @@
     ]
   },
   {
-    "n": 13272,
-    "title": "Commission partially greenlights Slovakia's final payment request for €647 million under NextGenerationEU",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2620",
-    "published_at": "2026-11-30T09:39:21+00:00",
+    "n": 13535,
+    "title": "Factsheet: European Research Area Act",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2649",
+    "published_at": "2026-12-01T23:00:00+00:00",
     "official_issuer": "European Commission press and decisions",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -820,10 +2665,10 @@
     ]
   },
   {
-    "n": 13273,
-    "title": "Commission greenlights Italy's final payment request for €28.4 billion under NextGenerationEU",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2619",
-    "published_at": "2026-11-30T09:37:47+00:00",
+    "n": 13536,
+    "title": "Factsheet - Fusion Strategy Launch",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2601",
+    "published_at": "2026-12-01T23:00:00+00:00",
     "official_issuer": "European Commission press and decisions",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -832,10 +2677,10 @@
     ]
   },
   {
-    "n": 13274,
-    "title": "Press statement by President von der Leyen with Jim Hagemann Snabe, Special Envoy for Industrial AI at the European Commission, on the 'Europe's Industrial AI opportunity' blueprint",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2618",
-    "published_at": "2026-11-30T09:23:13+00:00",
+    "n": 13537,
+    "title": "Questions and answers on the European Research Area Act",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2650",
+    "published_at": "2026-12-01T23:00:00+00:00",
     "official_issuer": "European Commission press and decisions",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -844,10 +2689,10 @@
     ]
   },
   {
-    "n": 13275,
-    "title": "President von der Leyen receives Blueprint to power Europe's economy with industrial AI",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2617",
-    "published_at": "2026-11-30T08:27:09+00:00",
+    "n": 13538,
+    "title": "Europe moves to make the Single Market for research and innovation a reality",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2648",
+    "published_at": "2026-12-01T23:00:00+00:00",
     "official_issuer": "European Commission press and decisions",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -856,10 +2701,10 @@
     ]
   },
   {
-    "n": 13276,
-    "title": "Commission accepts Meta's commitments under the DSA to simplify reporting illegal content and challenging content moderation",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2616",
-    "published_at": "2026-11-30T07:57:22+00:00",
+    "n": 13539,
+    "title": "Commission welcomes political agreement to upgrade and modernise Europe's energy infrastructure",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2614",
+    "published_at": "2026-12-01T23:00:00+00:00",
     "official_issuer": "European Commission press and decisions",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -868,10 +2713,10 @@
     ]
   },
   {
-    "n": 13277,
-    "title": "Media advisory - Foreign Affairs Council (Development) 1 December 2026",
-    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/30/media-advisory-foreign-affairs-council-development-of-1-december-2026/",
-    "published_at": "2026-11-30T17:50:00+00:00",
+    "n": 13540,
+    "title": "Grids package: EU set to future-proof its energy infrastructure",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/02/grids-package-eu-set-to-future-proof-its-energy-infrastructure/",
+    "published_at": "2026-12-02T00:20:00+00:00",
     "official_issuer": "Council of the European Union",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -880,10 +2725,10 @@
     ]
   },
   {
-    "n": 13278,
-    "title": "Press briefing - Justice and Home Affairs Council of 3 and 4 December 2026",
-    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/30/press-briefing-justice-and-home-affairs-council-of-3-and-4-december-2026/",
-    "published_at": "2026-11-30T16:30:00+00:00",
+    "n": 13541,
+    "title": "Speech by the President of the Eurogroup, Kyriakos Pierrakakis, at the European Stability Mechanism, Luxembourg, 1 December 2026",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/speech-by-the-president-of-the-eurogroup-kyriakos-pierrakakis-at-the-european-stability-mechanism-luxembourg-1-december-2026/",
+    "published_at": "2026-12-01T20:28:00+00:00",
     "official_issuer": "Council of the European Union",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -892,10 +2737,10 @@
     ]
   },
   {
-    "n": 13279,
-    "title": "EU Integrated Resolve 2026: EU successfully concludes wide crisis response exercise",
-    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/30/eu-integrated-resolve-2026-eu-successfully-concludes-wide-crisis-response-exercise/",
-    "published_at": "2026-11-30T15:50:00+00:00",
+    "n": 13542,
+    "title": "Simplification: Council and Parliament strike deal to cut red tape for small packaging producers",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/simplification-council-and-parliament-strike-deal-to-cut-red-tape-for-small-packaging-producers/",
+    "published_at": "2026-12-01T17:55:00+00:00",
     "official_issuer": "Council of the European Union",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -904,10 +2749,94 @@
     ]
   },
   {
-    "n": 13280,
-    "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-    "published_at": "2026-11-30T14:30:00+00:00",
+    "n": 13543,
+    "title": "Human Rights: Council renews EU sanctions regime for five years",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/human-rights-council-renews-eu-sanctions-regime-for-five-years/",
+    "published_at": "2026-12-01T14:51:00+00:00",
+    "official_issuer": "Council of the European Union",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "eu-council-9d9e9444da"
+    ]
+  },
+  {
+    "n": 13544,
+    "title": "EU agrees on digital travel system to make travel easier and enhance security at borders",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/eu-agrees-on-digital-travel-system-to-make-travel-easier-and-enhance-security-at-borders/",
+    "published_at": "2026-12-01T12:33:00+00:00",
+    "official_issuer": "Council of the European Union",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "eu-council-9d9e9444da"
+    ]
+  },
+  {
+    "n": 13545,
+    "title": "Keynote speech by the President of the Eurogroup, Kyriakos Pierrakakis, at London Business School, 30 November 2026",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/keynote-speech-by-the-president-of-the-eurogroup-kyriakos-pierrakakis-at-london-business-school-30-november-2026/",
+    "published_at": "2026-12-01T10:45:00+00:00",
+    "official_issuer": "Council of the European Union",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "eu-council-9d9e9444da"
+    ]
+  },
+  {
+    "n": 13546,
+    "title": "Mobile satellite services: Council position further strengthens EU connectivity and security",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/mobile-satellite-services-council-position-further-strengthens-eu-connectivity-and-security/",
+    "published_at": "2026-12-01T09:35:00+00:00",
+    "official_issuer": "Council of the European Union",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "eu-council-9d9e9444da"
+    ]
+  },
+  {
+    "n": 13547,
+    "title": "Council adopts conclusions on the evolving role of EU development cooperation and the strategic evaluation of the Team Europe approach",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/council-adopts-conclusions-on-the-evolving-role-of-eu-development-cooperation-and-the-strategic-evaluation-of-the-team-europe-approach/",
+    "published_at": "2026-12-01T08:25:00+00:00",
+    "official_issuer": "Council of the European Union",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "eu-council-9d9e9444da"
+    ]
+  },
+  {
+    "n": 13548,
+    "title": "Carbon border adjustment mechanism: Council and Parliament strike deal on stronger rules",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/",
+    "published_at": "2026-12-01T05:05:00+00:00",
+    "official_issuer": "Council of the European Union",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "eu-council-9d9e9444da"
+    ]
+  },
+  {
+    "n": 13549,
+    "title": "175/2026 : 2 December 2026 - Judgments of the General Court in Cases",
+    "url": "https://curia.europa.eu/site/jcms/p1_1000089957",
+    "published_at": "2026-12-02T08:46:31+00:00",
+    "official_issuer": "Court of Justice of the European Union",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "eu-court-1433471e58"
+    ]
+  },
+  {
+    "n": 13550,
+    "title": "ECB publishes new digital euro progress report",
+    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+    "published_at": "2026-12-02T09:00:00+00:00",
     "official_issuer": "European Central Bank",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -916,10 +2845,10 @@
     ]
   },
   {
-    "n": 13281,
-    "title": "Piero Cipollone: Interview with The Asian Banker",
-    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-    "published_at": "2026-11-30T10:00:00+00:00",
+    "n": 13551,
+    "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+    "published_at": "2026-12-02T08:40:00+00:00",
     "official_issuer": "European Central Bank",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -928,10 +2857,34 @@
     ]
   },
   {
-    "n": 13283,
-    "title": "​Joint Board of Appeal dismisses DallBogg: Life and Health AD’s appeal against EIOPA on access to documents",
-    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/joint-board-appeal-dismisses-dallbogg-life-and-health-ads-appeal-against-eiopa-access-documents",
-    "published_at": "2026-11-30T10:03:11+00:00",
+    "n": 13552,
+    "title": "Piero Cipollone: Interview with The Banker",
+    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+    "published_at": "2026-12-01T08:00:00+00:00",
+    "official_issuer": "European Central Bank",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "eu-ecb-991c113079"
+    ]
+  },
+  {
+    "n": 13553,
+    "title": "Euro area bank interest rate statistics: October 2026",
+    "url": "https://www.ecb.europa.eu//press/stats/mfi/html/ecb.mir2612~27f1addf40.en.html",
+    "published_at": "2026-12-02T09:00:00+00:00",
+    "official_issuer": "European Central Bank — Statistical press releases",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "eu-ecb-fb5fd59aed"
+    ]
+  },
+  {
+    "n": 13555,
+    "title": "​Latest EBA MREL dashboard shows stable requirements and continued preference for bail-in as resolution strategy",
+    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/latest-eba-mrel-dashboard-shows-stable-requirements-and-continued-preference-bail-resolution",
+    "published_at": "2026-12-02T09:20:28+00:00",
     "official_issuer": "European Banking Authority",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -940,10 +2893,47 @@
     ]
   },
   {
-    "n": 13286,
-    "title": "Central Bank Money and Tokenized Wholesale Settlement: Central Bank Design Options and Trade-offs",
-    "url": "https://www.bankofcanada.ca/2026/11/staff-analytical-paper-2026-59/",
-    "published_at": "2026-11-30T12:00:28+00:00",
+    "n": 13556,
+    "title": "​The EBA report highlights rapid stablecoin market growth, market concentration and need for enhanced scrutiny",
+    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-report-highlights-rapid-stablecoin-market-growth-market-concentration-and-need-enhanced-scrutiny",
+    "published_at": "2026-12-01T14:58:38+00:00",
+    "official_issuer": "European Banking Authority",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "eu-eba-60bdc59843"
+    ]
+  },
+  {
+    "n": 13557,
+    "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
+    "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10",
+    "published_at": "2026-12-01T13:17:16+00:00",
+    "official_issuer": "Bank of England",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "uk-boe-4feb372611"
+    ]
+  },
+  {
+    "n": 13562,
+    "title": "Bank of Canada announces finalists for the twelfth annual Governor’s Challenge",
+    "url": "https://www.bankofcanada.ca/2026/12/bank-canada-announces-finalists-twelfth-annual-governors-challenge/",
+    "published_at": "2026-12-01T10:00:54+00:00",
+    "official_issuer": "Bank of Canada — Press",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "ca-boc-1c9979e6ac",
+      "ca-boc-30d6d14378"
+    ]
+  },
+  {
+    "n": 13563,
+    "title": "More Data, Better Core Inflation? Evidence from CPI Disaggregation Using Microdata",
+    "url": "https://www.bankofcanada.ca/2026/12/staff-working-paper-2026-45/",
+    "published_at": "2026-12-01T14:30:01+00:00",
     "official_issuer": "Bank of Canada — Research",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -952,22 +2942,22 @@
     ]
   },
   {
-    "n": 13287,
-    "title": "How online job postings can sharpen readings of the labour market",
-    "url": "https://www.bankofcanada.ca/2026/11/sparks-at-bank-article-2026-27/",
-    "published_at": "2026-11-30T10:30:10+00:00",
-    "official_issuer": "Bank of Canada — Research",
+    "n": 13564,
+    "title": "Christmas holiday statistics publishing schedule - Reserve Bank of New Zealand",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53c0FENWk4dHVQSjJfbktzcGM2ZGdoMDBOejhSN2ZITDVrenRCZ1p5bHVSWVpDd0JCY0tYZmoyN1U3RjlOZml0SFdTN0pSSzNsWllUV1I3Y2IySjJfajE2M3pTX1BUWGdBTlFNZHMtVFV1U2tGLTQ5M3Nzaw",
+    "published_at": "2026-12-01T12:17:09+00:00",
+    "official_issuer": "Reserve Bank of New Zealand (official-site news mirror)",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "ca-boc-a5cb9e38c1"
+      "nz-rbnz-gnews"
     ]
   },
   {
-    "n": 13288,
-    "title": "Money Market Operations as on November 30, 2026",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64088",
-    "published_at": "2026-12-01T09:00:00+00:00",
+    "n": 13565,
+    "title": "RBI releases Annual Report of Ombudsman Scheme, 2025-26",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64104",
+    "published_at": "2026-12-02T17:05:00+00:00",
     "official_issuer": "Reserve Bank of India",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -976,10 +2966,10 @@
     ]
   },
   {
-    "n": 13289,
-    "title": "Change of Name of Andhra Pradesh Regional Office to Amaravati Regional Office",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64087",
-    "published_at": "2026-12-01T09:00:00+00:00",
+    "n": 13566,
+    "title": "Treasury Bills: Full Auction Result",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64103",
+    "published_at": "2026-12-02T14:40:00+00:00",
     "official_issuer": "Reserve Bank of India",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -988,10 +2978,10 @@
     ]
   },
   {
-    "n": 13290,
-    "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 01, 2026",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64086",
-    "published_at": "2026-11-30T19:30:00+00:00",
+    "n": 13567,
+    "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64102",
+    "published_at": "2026-12-02T13:40:00+00:00",
     "official_issuer": "Reserve Bank of India",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -1000,10 +2990,10 @@
     ]
   },
   {
-    "n": 13291,
-    "title": "Revision of Effective date of amalgamation of Indian branches of Emirates NBD Bank (P.J.S.C.) with RBL Bank Limited",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64085",
-    "published_at": "2026-11-30T18:40:00+00:00",
+    "n": 13568,
+    "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – Nasik Jilha Mahila Vikas Sahakari Bank Ltd., Nasik – Extension of Period",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64101",
+    "published_at": "2026-12-02T11:55:00+00:00",
     "official_issuer": "Reserve Bank of India",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -1012,10 +3002,10 @@
     ]
   },
   {
-    "n": 13292,
-    "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series II due on December 01, 2026",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64084",
-    "published_at": "2026-11-30T18:05:00+00:00",
+    "n": 13569,
+    "title": "Result of the Second Overnight Variable Rate Repo (VRR) auction held on December 02, 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64100",
+    "published_at": "2026-12-02T11:30:00+00:00",
     "official_issuer": "Reserve Bank of India",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -1024,10 +3014,10 @@
     ]
   },
   {
-    "n": 13293,
-    "title": "Auction of Government of India Dated Securities",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64083",
-    "published_at": "2026-11-30T18:00:00+00:00",
+    "n": 13570,
+    "title": "RBI to conduct Second Overnight Variable Rate Repo (VRR) auction under LAF on December 02, 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64099",
+    "published_at": "2026-12-02T10:35:00+00:00",
     "official_issuer": "Reserve Bank of India",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -1036,10 +3026,10 @@
     ]
   },
   {
-    "n": 13294,
-    "title": "Monthly Data on India’s International Trade in Services for the Month of October 2026",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64082",
-    "published_at": "2026-11-30T17:55:00+00:00",
+    "n": 13571,
+    "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 02, 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64098",
+    "published_at": "2026-12-02T10:30:00+00:00",
     "official_issuer": "Reserve Bank of India",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -1048,10 +3038,10 @@
     ]
   },
   {
-    "n": 13295,
-    "title": "RBI issues final Guidelines for ‘on tap’ Licensing of Urban Co-operative Banks",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64081",
-    "published_at": "2026-11-30T17:55:00+00:00",
+    "n": 13572,
+    "title": "Money Market Operations as on December 01, 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64097",
+    "published_at": "2026-12-02T09:00:00+00:00",
     "official_issuer": "Reserve Bank of India",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -1060,10 +3050,10 @@
     ]
   },
   {
-    "n": 13296,
-    "title": "Lending and Deposit Rates of Scheduled Commercial Banks – November 2026",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64080",
-    "published_at": "2026-11-30T17:35:00+00:00",
+    "n": 13573,
+    "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 02, 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64096",
+    "published_at": "2026-12-01T19:35:00+00:00",
     "official_issuer": "Reserve Bank of India",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -1072,10 +3062,10 @@
     ]
   },
   {
-    "n": 13297,
-    "title": "All-India House Price Index for Q2:2026-27",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64079",
-    "published_at": "2026-11-30T17:30:00+00:00",
+    "n": 13574,
+    "title": "Developments in India’s Balance of Payments during the Second Quarter (July-September) of 2026-27",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64095",
+    "published_at": "2026-12-01T17:30:00+00:00",
     "official_issuer": "Reserve Bank of India",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -1084,58 +3074,118 @@
     ]
   },
   {
-    "n": 13298,
-    "title": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026",
-    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772&Mode=0",
-    "published_at": "2026-11-30T17:55:00+00:00",
-    "official_issuer": "Reserve Bank of India",
+    "n": 13575,
+    "title": "Japanese Government Bonds Held by the Bank of Japan",
+    "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx",
+    "published_at": "2026-12-02T08:00:00+00:00",
+    "official_issuer": "Bank of Japan",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "in-rbi-738b09bded"
+      "jp-boj-d488538690"
     ]
   },
   {
-    "n": 13299,
-    "title": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026",
-    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13771&Mode=0",
-    "published_at": "2026-11-30T17:55:00+00:00",
-    "official_issuer": "Reserve Bank of India",
+    "n": 13576,
+    "title": "Collateral Accepted by the Bank of Japan (End of Nov.)",
+    "url": "http://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
+    "published_at": "2026-12-02T08:00:00+00:00",
+    "official_issuer": "Bank of Japan",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "in-rbi-738b09bded"
+      "jp-boj-d488538690"
     ]
   },
   {
-    "n": 13300,
-    "title": "Compliance with Hon’ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors. vs Union of India and Ors. (W.P.(C) 289 of 2024) and Amar Jain vs Union of India and Ors. (W.P.(C) 49 of 2025)",
-    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13770&Mode=0",
-    "published_at": "2026-11-30T17:20:00+00:00",
-    "official_issuer": "Reserve Bank of India",
+    "n": 13577,
+    "title": "Bank of Japan Accounts (November 30)",
+    "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
+    "published_at": "2026-12-02T01:00:00+00:00",
+    "official_issuer": "Bank of Japan",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "in-rbi-738b09bded"
+      "jp-boj-d488538690"
     ]
   },
   {
-    "n": 13301,
-    "title": "Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026",
-    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13769&Mode=0",
-    "published_at": "2026-11-30T17:05:00+00:00",
-    "official_issuer": "Reserve Bank of India",
+    "n": 13578,
+    "title": "Average Contract Interest Rates on Loans and Discounts (Oct.)",
+    "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
+    "published_at": "2026-12-01T23:50:00+00:00",
+    "official_issuer": "Bank of Japan",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "in-rbi-738b09bded"
+      "jp-boj-d488538690"
     ]
   },
   {
-    "n": 13306,
-    "title": "Federal Treasury discount paper (Bubills) – Auction result",
-    "url": "https://www.bundesbank.de/en/press/press-releases/federal-securities/federal-treasury-discount-paper-bubills-auction-result--1017464",
-    "published_at": "2026-11-30T10:30:00+00:00",
+    "n": 13579,
+    "title": "Bond Market Survey (November 2026)",
+    "url": "http://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
+    "published_at": "2026-12-01T07:00:00+00:00",
+    "official_issuer": "Bank of Japan",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "jp-boj-d488538690"
+    ]
+  },
+  {
+    "n": 13580,
+    "title": "Renewal of Bilateral Swap Arrangement between Japan and Korea",
+    "url": "http://www.boj.or.jp/en/intl_finance/cooperate/coop261201a.pdf",
+    "published_at": "2026-12-01T05:00:00+00:00",
+    "official_issuer": "Bank of Japan",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "jp-boj-d488538690"
+    ]
+  },
+  {
+    "n": 13581,
+    "title": "Sources of Changes in Current Account Balances and Market Operations (Nov.)",
+    "url": "http://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx",
+    "published_at": "2026-12-01T04:00:00+00:00",
+    "official_issuer": "Bank of Japan",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "jp-boj-d488538690"
+    ]
+  },
+  {
+    "n": 13582,
+    "title": "Recommendation Against MAHLE Japan Ltd. Under the Subcontract Act Prior to Its Amendment - 公正取引委員会",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0Nk5nckJqdWxDOEk3dVZnd19QbVotM25fSTFDNzI4YzkxcnlQdkMxc2Fabm1JbDV5VExtLWd1blpoQldLRlBFUGltUDBvbWFBUW84TUZDN1JXZldKQ3BNamoxeUZfWXBxNUF4MTBsWlJYV3lDU01kLUttdEc",
+    "published_at": "2026-12-01T09:44:26+00:00",
+    "official_issuer": "Japan Fair Trade Commission (official-site news mirror)",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "jp-jftc-gnews"
+    ]
+  },
+  {
+    "n": 13583,
+    "title": "2026-12-01 - Data portal - Interest rates and exchange rates, December 2026",
+    "url": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261201_a",
+    "published_at": "2026-12-01T13:30:00+00:00",
+    "official_issuer": "Swiss National Bank",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "ch-snb-b0f42db828"
+    ]
+  },
+  {
+    "n": 13584,
+    "title": "Announcement of auction – Reopening of Federal Treasury notes",
+    "url": "https://www.bundesbank.de/en/press/press-releases/federal-securities/announcement-of-auction-reopening-of-federal-treasury-notes-945106",
+    "published_at": "2026-12-02T08:30:00+00:00",
     "official_issuer": "Deutsche Bundesbank",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -1144,15 +3194,87 @@
     ]
   },
   {
-    "n": 13307,
-    "title": "Main refinancing operation – Announcement | Tender-ID: 20260106 | Reverse transaction",
-    "url": "https://www.bundesbank.de/en/tasks/monetary-policy/open-market-operations/outstanding-open-market-operations/main-refinancing-operation-announcement-1017502",
-    "published_at": "2026-11-30T14:41:19+00:00",
+    "n": 13585,
+    "title": "3-months Billsof the European Stability Mechanism (ESM) – Auction result",
+    "url": "https://www.bundesbank.de/en/press/press-releases/esm/3-months-billsof-the-european-stability-mechanism-esm-auction-result-945102",
+    "published_at": "2026-12-01T11:30:00+00:00",
+    "official_issuer": "Deutsche Bundesbank",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "de-bundesbank-027ac4024f"
+    ]
+  },
+  {
+    "n": 13586,
+    "title": "Reopening of five-year Federal notes (Bundesobligationen – “Bobls”) – Auction result",
+    "url": "https://www.bundesbank.de/en/press/press-releases/federal-securities/reopening-of-five-year-federal-notes-bundesobligationen-bobls-auction-result--945098",
+    "published_at": "2026-12-01T11:00:00+00:00",
+    "official_issuer": "Deutsche Bundesbank",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "de-bundesbank-027ac4024f"
+    ]
+  },
+  {
+    "n": 13587,
+    "title": "Auction announcement – Reopening Treasury discount paper of the Federal Republic of Germany (Unverzinsliche Schatzanweisungen – “Bubills”)",
+    "url": "https://www.bundesbank.de/en/press/press-releases/federal-securities/auction-announcement-reopening-treasury-discount-paper-of-the-federal-republic-of-germany-unverzinsliche-schatzanweisungen-bubills--945094",
+    "published_at": "2026-12-01T08:30:00+00:00",
+    "official_issuer": "Deutsche Bundesbank",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "de-bundesbank-027ac4024f"
+    ]
+  },
+  {
+    "n": 13588,
+    "title": "Main refinancing operation – Allotment | Tender-ID: 20260106 | Reverse transaction",
+    "url": "https://www.bundesbank.de/en/tasks/monetary-policy/open-market-operations/outstanding-open-market-operations/main-refinancing-operation-allotment-1017502",
+    "published_at": "2026-12-01T10:30:53+00:00",
     "official_issuer": "Deutsche Bundesbank — Outstanding open market operations",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
       "de-bundesbank-e5b1c4a067"
+    ]
+  },
+  {
+    "n": 13589,
+    "title": "FX Liquidity providing operation – Allotment | Tender-ID: 20260107 | Reverse transaction | USD",
+    "url": "https://www.bundesbank.de/en/tasks/monetary-policy/open-market-operations/outstanding-open-market-operations/fx-liquidity-providing-operation-allotment-1017680",
+    "published_at": "2026-12-02T09:50:29+00:00",
+    "official_issuer": "Deutsche Bundesbank — Outstanding open market operations",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "de-bundesbank-e5b1c4a067"
+    ]
+  },
+  {
+    "n": 13590,
+    "title": "What do football and finance have in common? Bundesbank hosts Euro20+ for the eighth time",
+    "url": "https://www.bundesbank.de/en/tasks/topics/what-do-football-and-finance-have-in-common-bundesbank-hosts-euro20-for-the-eighth-time-1017688",
+    "published_at": "2026-11-29T23:00:00+00:00",
+    "official_issuer": "Deutsche Bundesbank — Topics",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "de-bundesbank-fe89ad3ac9"
+    ]
+  },
+  {
+    "n": 13591,
+    "title": "Macroeconomic and Financial Resilience in Asia-Pacific",
+    "url": "https://www.bis.org/speeches/20261201-macroeconomic-and-financial-resilience-asia-pacific",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "official_issuer": "Bank for International Settlements — View feed",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "io-bis-b3dfd5b7aa"
     ]
   }
 ]

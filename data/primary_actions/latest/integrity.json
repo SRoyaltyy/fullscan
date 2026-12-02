@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-01T03:54:33.080880+00:00",
-  "official_unauthenticated_gets": 149,
-  "retained_unique_documents": 13307,
+  "checked_at": "2026-12-02T11:50:25.928945+00:00",
+  "official_unauthenticated_gets": 148,
+  "retained_unique_documents": 13594,
   "sqlite_integrity": "ok",
   "llm_calls": 0,
   "paid_api_calls": 0,
