@@ -1,6 +1,6 @@
-# MAP HEAT — 2026-12-01
+# MAP HEAT — 2026-12-02
 
-Export `finviz_2026-12-01.csv` · 11770 names · generated 2026-12-01T12:31:03.869696-05:00
+Export `finviz_2026-12-01.csv` · 11786 names · generated 2026-12-02T02:37:52.321923-05:00
 
 ## TAPE (live futures)
 | Contract | Last | Change |
@@ -69,12 +69,6 @@ Export `finviz_2026-12-01.csv` · 11770 names · generated 2026-12-01T12:31:03.8
 **SIZE GATE on** — high-impact print and/or mega-cap earnings today.
 
 Econ (importance ≥ 2):
-- 10:00 ET  ISM Manufacturing PMI  actual 55.4  cons 55  surprise 0.4  prev 55.5
-- 10:00 ET  JOLTs Job Openings  actual 7.739M  cons 7.46M  surprise —  prev 7.525M
-- 10:00 ET  Fed Bowman Testimony  actual —  cons —  surprise —  prev —
-- 10:00 ET  ISM Manufacturing Employment  actual 54.2  cons —  surprise —  prev 52.4
-- 11:00 ET  Atlanta Fed GDPNow  actual 3.1%  cons 2.9%  surprise 0.2  prev 2.9%
-- 16:30 ET  API Crude Oil Stock Change  actual —  cons —  surprise —  prev 0.126M
 - 07:00 ET  MBA 30-Year Mortgage Rate  actual —  cons —  surprise —  prev 7.38%
 - 08:15 ET  ADP Employment Change  actual —  cons 80K  surprise —  prev 86K
 - 10:30 ET  EIA Crude Oil Stocks Change  actual —  cons —  surprise —  prev 1.11M
@@ -109,6 +103,12 @@ Econ (importance ≥ 2):
 - 08:30 ET  Core Inflation Rate YoY  actual —  cons —  surprise —  prev —
 - 08:30 ET  Inflation Rate MoM  actual —  cons —  surprise —  prev 0.4%
 - 08:30 ET  Inflation Rate YoY  actual —  cons —  surprise —  prev —
+- 08:30 ET  CPI  actual —  cons —  surprise —  prev 337.51
+- 08:30 ET  CPI s.a  actual —  cons —  surprise —  prev 337.476
+- 08:30 ET  Initial Jobless Claims  actual —  cons —  surprise —  prev —
+- 14:00 ET  Monthly Budget Statement  actual —  cons —  surprise —  prev -$404B
+- 09:40 ET  Fed Goolsbee Speech  actual —  cons —  surprise —  prev —
+- 19:00 ET  G20 Summit  actual —  cons —  surprise —  prev —
 
 Mega-cap earnings:
 - AMC **AVGO**  EPS est 3.8302  (Broadcom Inc)
@@ -119,7 +119,6 @@ Mega-cap earnings:
 - BMO **TD**  EPS est 1.7451  (Toronto Dominion Bank)
 - AMC **CRM**  EPS est 3.4474  (Salesforce Inc)
 - BMO **ACN**  EPS est 3.9491  (Accenture plc)
-- AMC **MRVL**  EPS est 1.1005  (Marvell Technology Inc)
 - BMO **BMO**  EPS est 2.613  (Bank of Montreal)
 - AMC **SNOW**  EPS est 0.5988  (Snowflake Inc)
 - BMO **BNS**  EPS est 1.5121  (Bank Of Nova Scotia)
@@ -131,180 +130,181 @@ Mega-cap earnings:
 - AMC **VEEV**  EPS est 2.3443  (Veeva Systems Inc)
 - BMO **CIEN**  EPS est 2.0771  (CIENA Corp)
 - BMO **KR**  EPS est 1.1649  (Kroger Co)
-- AMC **OKTA**  EPS est 0.9342  (Okta Inc)
-- AMC **NTAP**  EPS est 2.6124  (Netapp Inc)
 - BMO **SUNB**  EPS est 1.2649  (Sunbelt Rentals Holdings Inc)
-- BMO **DG**  EPS est 1.4131  (Dollar General Corp)
-- BMO **CPRT**  EPS est 0.3923  (Copart Inc)
+- BMO **DG**  EPS est 1.4154  (Dollar General Corp)
 - AMC **ULTA**  EPS est 5.6994  (Ulta Beauty Inc)
-- AMC **MDB**  EPS est 1.6108  (MongoDB Inc)
-- AMC **TCOM**  EPS est 1.2372  (Trip.com Group Ltd ADR)
+- BMO **DRI**  EPS est 2.2584  (Darden Restaurants Inc)
 - AMC **CASY**  EPS est 5.7951  (Casey\u0027s General Stores Inc)
 - AMC **IOT**  EPS est 0.1881  (Samsara Inc)
-- AMC **CRDO**  EPS est 1.2856  (Credo Technology Group Holding Ltd)
 - BMO **LEN**  EPS est 1.2783  (Lennar Corp)
 - AMC **NDSN**  EPS est 3.455  (Nordson Corp)
 - BMO **GIS**  EPS est 0.9388  (General Mills Inc)
 - AMC **DOCU**  EPS est 1.1804  (DocuSign Inc)
 - AMC **TOL**  EPS est 4.8708  (Toll Brothers Inc)
 - BMO **SAIL**  EPS est 0.0795  (Sailpoint Inc)
-- BMO **BF-B**  EPS est 0.4624  (Brown-Forman Corp)
 - BMO **BF-A**  EPS est 0.4612  (Brown-Forman Corp)
+- BMO **BF-B**  EPS est 0.4624  (Brown-Forman Corp)
 - AMC **GWRE**  EPS est 0.7424  (Guidewire Software Inc)
+- BMO **HRL**  EPS est 0.3722  (Hormel Foods Corp)
+- AMC **LULU**  EPS est 1.0104  (Lululemon Athletica Inc)
+- AMC **FIVE**  EPS est 1.1966  (Five Below Inc)
+- BMO **FDS**  EPS est 5.0046  (Factset Research Systems Inc)
+- AMC **NTSK**  EPS est -0.033  (Netskope Inc)
+- AMC **COO**  EPS est 1.0684  (Cooper Companies Inc)
 
 Options event-vol flags (NOT direction):
-- **AVGO** exp 2026-12-02 ATM IV 0.4629 implied move +2.4% put/call OI 0.017
-- **MU** exp 2026-12-02 ATM IV 0.6476 implied move +3.4% put/call OI 0.053
-- **COST** exp 2026-12-04 ATM IV 0.2321 implied move +2.1% put/call OI 1.519
-- **ORCL** exp 2026-12-04 ATM IV 0.6621 implied move +6.0% put/call OI 1.15
-- **RY** exp 2026-12-18 ATM IV 0.2886 implied move +6.2% put/call OI 1.579
-- **TD** exp 2026-12-18 ATM IV 0.276 implied move +6.0% put/call OI 1.622
-- **CRM** exp 2026-12-04 ATM IV 1.2606 implied move +11.4% put/call OI 0.454
-- **ACN** exp 2026-12-04 ATM IV 0.5207 implied move +4.7% put/call OI 3.787
+- **AVGO** exp 2026-12-02 ATM IV 0.0039 implied move +0.0% put/call OI —
+- **MU** exp 2026-12-02 ATM IV 0.0039 implied move +0.0% put/call OI —
+- **COST** exp 2026-12-04 ATM IV 0.001 implied move +0.0% put/call OI —
+- **ORCL** exp 2026-12-04 ATM IV 0.0039 implied move +0.0% put/call OI —
+- **RY** exp 2026-12-18 ATM IV 0.002 implied move +0.0% put/call OI —
+- **TD** exp 2026-12-18 ATM IV 0.002 implied move +0.0% put/call OI —
+- **CRM** exp 2026-12-04 ATM IV 0.0039 implied move +0.0% put/call OI —
+- **ACN** exp 2026-12-04 ATM IV 0.002 implied move +0.0% put/call OI —
 
 ## SECTOR RS (live groups, else export median)
 | Sector | 1d | 1w | rvol |
 |---|---:|---:|---:|
-| Basic Materials | +0.7% | +4.8% | 0.83 |
-| Communication Services | +1.3% | +6.1% | 0.95 |
-| Consumer Cyclical | +0.2% | +3.1% | 0.83 |
-| Consumer Defensive | -1.1% | -0.1% | 0.69 |
-| Energy | +1.8% | +5.8% | 0.76 |
-| Financial | +0.4% | +2.4% | 0.93 |
-| Healthcare | -0.2% | +2.8% | 0.89 |
-| Industrials | +1.4% | +4.3% | 0.9 |
-| Real Estate | -0.5% | +1.1% | 0.68 |
-| Technology | +1.6% | +1.9% | 1.1 |
-| Utilities | +0.2% | +1.2% | 0.7 |
+| Basic Materials | -1.5% | -5.6% | 0.03 |
+| Communication Services | -0.7% | -1.8% | 0.05 |
+| Consumer Cyclical | -0.6% | -0.8% | 0.06 |
+| Consumer Defensive | +0.7% | -0.7% | 0.09 |
+| Energy | +0.3% | -5.5% | 0.01 |
+| Financial | +0.2% | -2.5% | 0.07 |
+| Healthcare | +0.8% | -1.8% | 0.13 |
+| Industrials | -0.8% | -2.7% | 0.09 |
+| Real Estate | +0.2% | -1.1% | 0.01 |
+| Technology | -2.3% | -3.1% | 0.25 |
+| Utilities | -0.1% | -0.8% | 0.01 |
 
 ## INDUSTRY_HEAT
 HOT (1w):
-- **Electrical Equipment & Parts** (Industrials)  +8.3% 1d  +13.0% 1w  vs parent +8.7%
-  SPX: VRT +7.0% none, BE +16.9% none · RUT: ENS +2.9% mixed, ENR -2.0% pos
-- **Oil & Gas Drilling** (Energy)  +2.4% 1d  +11.8% 1w  vs parent +5.9%
-  SPX: — · RUT: NE +1.2% neg, RIG +3.2% none
-- **Silver** (Basic Materials)  +0.8% 1d  +11.5% 1w  vs parent +6.7%
-  SPX: — · RUT: —
-- **Advertising Agencies** (Communication Services)  +3.6% 1d  +11.5% 1w  vs parent +5.3%
-  SPX: APP +5.2% none, OMC +0.2% none · RUT: MGNI +1.0% none, LFTO -4.8% none
-- **Broadcasting** (Communication Services)  +3.0% 1d  +10.8% 1w  vs parent +4.7%
-  SPX: — · RUT: SBGI +1.6% none, NMAX +1.7% none
-- **Department Stores** (Consumer Cyclical)  +1.1% 1d  +10.2% 1w  vs parent +7.0%
-  SPX: — · RUT: KSS +1.0% none
-- **Uranium** (Energy)  +2.8% 1d  +10.0% 1w  vs parent +4.2%
-  SPX: — · RUT: UEC +3.5% none, LEU +6.2% none
-- **Coking Coal** (Basic Materials)  +0.9% 1d  +9.9% 1w  vs parent +5.1%
-  SPX: — · RUT: HCC +0.5% none, AMR +1.2% neg
+- **Mortgage Finance** (Financial)  +0.7% 1d  +4.2% 1w  vs parent +6.7%
+  SPX: — · RUT: PFSI 0.0% none, WD 0.0% none
+- **Metal Fabrication** (Industrials)  +2.7% 1d  +3.8% 1w  vs parent +6.5%
+  SPX: — · RUT: CMC 0.0% none, GPGI 0.0% pos
+- **Apparel Retail** (Consumer Cyclical)  +0.2% 1d  +3.7% 1w  vs parent +4.6%
+  SPX: TJX +0.4% none, ROST -0.0% none · RUT: VSXY 0.0% none, URBN +0.4% none
+- **Furnishings, Fixtures & Appliances** (Consumer Cyclical)  +0.7% 1d  +3.6% 1w  vs parent +4.5%
+  SPX: — · RUT: ALH 0.0% pos, HNI 0.0% none
+- **Real Estate - Development** (Real Estate)  +1.8% 1d  +2.9% 1w  vs parent +4.1%
+  SPX: — · RUT: CCS 0.0% none
+- **Home Improvement Retail** (Consumer Cyclical)  -0.0% 1d  +2.2% 1w  vs parent +3.1%
+  SPX: HD -0.0% none, LOW 0.0% none · RUT: —
+- **Residential Construction** (Consumer Cyclical)  +0.7% 1d  +2.2% 1w  vs parent +3.0%
+  SPX: DHI +0.8% none, PHM +0.5% none · RUT: IBP 0.0% none, CVCO 0.0% pos
+- **Building Materials** (Basic Materials)  +0.1% 1d  +1.9% 1w  vs parent +7.6%
+  SPX: CRH +0.2% none, MLM 0.0% none · RUT: USLM 0.0% none, KNF 0.0% neg
 
 COLD (1w):
-- **Grocery Stores** (Consumer Defensive)  -1.5% 1d  -2.2% 1w  vs parent -2.2%
-  SPX: KR -1.4% none · RUT: WMK -1.5% none, YSWY +0.5% none
-- **Staffing & Employment Services** (Industrials)  -1.5% 1d  -2.0% 1w  vs parent -6.3%
-  SPX: — · RUT: KFY -1.2% none, TNET -0.6% none
-- **Semiconductor Equipment & Materials** (Technology)  +1.9% 1d  -1.8% 1w  vs parent -3.7%
-  SPX: AMAT +1.4% none, LRCX +2.9% pos · RUT: ACLS +4.1% none, KLIC +2.1% none
-- **Resorts & Casinos** (Consumer Cyclical)  -1.3% 1d  -1.2% 1w  vs parent -4.3%
-  SPX: LVS -2.3% none, WYNN -3.4% none · RUT: RRR +0.5% neg, VAC +4.0% none
-- **Medical Care Facilities** (Healthcare)  -2.7% 1d  -1.0% 1w  vs parent -3.9%
-  SPX: HCA -4.0% none, UHS -5.0% none · RUT: PACS -2.3% none, CON -1.0% pos
-- **Discount Stores** (Consumer Defensive)  -1.7% 1d  -0.9% 1w  vs parent -0.9%
-  SPX: WMT -2.3% none, COST -0.7% none · RUT: PSMT -0.6% none
-- **Airlines** (Industrials)  -0.7% 1d  -0.7% 1w  vs parent -5.0%
-  SPX: DAL -1.0% none, UAL +0.1% none · RUT: SKYW +0.6% none, ALGT +0.2% none
-- **Packaged Foods** (Consumer Defensive)  -0.9% 1d  -0.5% 1w  vs parent -0.5%
-  SPX: KHC -1.8% none, GIS -2.7% none · RUT: MZTI +0.8% none, CENTA -0.3% neg
+- **Shell Companies** (Financial)  -26.5% 1d  -26.4% 1w  vs parent -24.0%
+  SPX: — · RUT: —
+- **Silver** (Basic Materials)  -2.0% 1d  -13.9% 1w  vs parent -8.2%
+  SPX: — · RUT: —
+- **Other Precious Metals & Mining** (Basic Materials)  -2.4% 1d  -12.9% 1w  vs parent -7.3%
+  SPX: — · RUT: PPTA 0.0% none, MUX 0.0% neg
+- **Copper** (Basic Materials)  -4.0% 1d  -12.2% 1w  vs parent -6.6%
+  SPX: FCX -4.5% none · RUT: IE -2.8% none
+- **Healthcare Plans** (Healthcare)  +0.5% 1d  -11.5% 1w  vs parent -9.7%
+  SPX: UNH +0.3% none, CVS +1.0% none · RUT: OSCR +0.5% none, PGNY 0.0% neg
+- **Gold** (Basic Materials)  -1.6% 1d  -9.6% 1w  vs parent -4.0%
+  SPX: NEM -1.7% none · RUT: SSRM -1.5% none, NG 0.0% none
+- **Oil & Gas Refining & Marketing** (Energy)  -0.3% 1d  -9.2% 1w  vs parent -3.7%
+  SPX: MPC 0.0% none, PSX -0.1% none · RUT: PBF 0.0% pos, DK 0.0% none
+- **Solar** (Technology)  -1.2% 1d  -8.7% 1w  vs parent -5.6%
+  SPX: FSLR -1.4% none · RUT: RUN -2.0% none, SHLS +2.9% none
 
 ## OVERRIDES (industry 1w residual vs parent ≥ 3pp)
-- **SPLIT** Electrical Equipment & Parts +13.0% vs Industrials +4.3%  (gap +8.7%)  SPX VRT,BE · RUT ENS,ENR
-- **SPLIT** Department Stores +10.2% vs Consumer Cyclical +3.1%  (gap +7.0%)  SPX — · RUT KSS
-- **SPLIT** Silver +11.5% vs Basic Materials +4.8%  (gap +6.7%)  SPX — · RUT —
-- **SPLIT** Utilities - Renewable +7.8% vs Utilities +1.2%  (gap +6.6%)  SPX — · RUT ORA
-- **SPLIT** Software - Application +8.3% vs Technology +1.9%  (gap +6.5%)  SPX CRM,UBER · RUT FROG,NAVN
-- **OVERRIDE** Staffing & Employment Services -2.0% vs Industrials +4.3%  (gap -6.3%)  SPX — · RUT KFY,TNET
-- **SPLIT** Oil & Gas Drilling +11.8% vs Energy +5.8%  (gap +5.9%)  SPX — · RUT NE,RIG
-- **SPLIT** Biotechnology +8.5% vs Healthcare +2.8%  (gap +5.7%)  SPX VRTX,REGN · RUT KYMR,PRAX
-- **SPLIT** Advertising Agencies +11.5% vs Communication Services +6.1%  (gap +5.3%)  SPX APP,OMC · RUT MGNI,LFTO
-- **SPLIT** Coking Coal +9.9% vs Basic Materials +4.8%  (gap +5.1%)  SPX — · RUT HCC,AMR
-- **SPLIT** Computer Hardware +6.9% vs Technology +1.9%  (gap +5.1%)  SPX ANET,DELL · RUT QBTS,RGTI
-- **SPLIT** Scientific & Technical Instruments +6.8% vs Technology +1.9%  (gap +4.9%)  SPX GRMN,COHR · RUT ESE,BMI
-- **SPLIT** Solar +6.7% vs Technology +1.9%  (gap +4.9%)  SPX FSLR · RUT RUN,SHLS
-- **SPLIT** Electronic Components +6.7% vs Technology +1.9%  (gap +4.8%)  SPX APH,GLW · RUT PLXS,VSH
-- **SPLIT** Broadcasting +10.8% vs Communication Services +6.1%  (gap +4.7%)  SPX — · RUT SBGI,NMAX
+- **SPLIT** Shell Companies -26.4% vs Financial -2.5%  (gap -24.0%)  SPX — · RUT —
+- **SPLIT** Healthcare Plans -11.5% vs Healthcare -1.8%  (gap -9.7%)  SPX UNH,CVS · RUT OSCR,PGNY
+- **SPLIT** Silver -13.9% vs Basic Materials -5.6%  (gap -8.2%)  SPX — · RUT —
+- **SPLIT** Gambling -8.3% vs Consumer Cyclical -0.8%  (gap -7.5%)  SPX — · RUT SGHC,RSI
+- **SPLIT** Other Precious Metals & Mining -12.9% vs Basic Materials -5.6%  (gap -7.3%)  SPX — · RUT PPTA,MUX
+- **OVERRIDE** Mortgage Finance +4.2% vs Financial -2.5%  (gap +6.7%)  SPX — · RUT PFSI,WD
+- **SPLIT** Copper -12.2% vs Basic Materials -5.6%  (gap -6.6%)  SPX FCX · RUT IE
+- **OVERRIDE** Metal Fabrication +3.8% vs Industrials -2.7%  (gap +6.5%)  SPX — · RUT CMC,GPGI
+- **SPLIT** Solar -8.7% vs Technology -3.1%  (gap -5.6%)  SPX FSLR · RUT RUN,SHLS
+- **SPLIT** Software - Application -8.4% vs Technology -3.1%  (gap -5.4%)  SPX CRM,UBER · RUT FROG,TTAN
+- **SPLIT** Health Information Services -6.8% vs Healthcare -1.8%  (gap -5.0%)  SPX VEEV · RUT BTSG,HNGE
+- **SPLIT** Advertising Agencies -6.4% vs Communication Services -1.8%  (gap -4.6%)  SPX APP,OMC · RUT LFTO,MGNI
+- **OVERRIDE** Apparel Retail +3.7% vs Consumer Cyclical -0.8%  (gap +4.6%)  SPX TJX,ROST · RUT VSXY,URBN
+- **OVERRIDE** Furnishings, Fixtures & Appliances +3.6% vs Consumer Cyclical -0.8%  (gap +4.5%)  SPX — · RUT ALH,HNI
+- **SPLIT** Utilities - Independent Power Producers -4.8% vs Utilities -0.8%  (gap -4.1%)  SPX CEG,VST · RUT HNRG
 
 ## THEME JOIN
 **Energy Traditional** (GICS Energy)
-- Oil / Majors: +5.5% 1w vs parent +5.8% → **AGREE**
-- Oil E&P: +8.0% 1w vs parent +5.8% → **AGREE**
-- Oil Services: +8.3% 1w vs parent +5.8% → **AGREE**
-- Nuclear: +6.2% 1w vs parent +5.8% → **AGREE**
+- Oil / Majors: -4.6% 1w vs parent -5.5% → **AGREE**
+- Oil E&P: -5.6% 1w vs parent -5.5% → **AGREE**
+- Oil Services: -5.2% 1w vs parent -5.5% → **AGREE**
+- Nuclear: -5.5% 1w vs parent -5.5% → **AGREE**
 **Commodities Energy** (GICS Energy, Basic Materials)
-- Uranium: +10.0% 1w vs parent +5.3% → **AGREE**
-- Oil (commodity): +6.3% 1w vs parent +5.3% → **AGREE**
+- Uranium: -6.3% 1w vs parent -5.5% → **AGREE**
+- Oil (commodity): -5.7% 1w vs parent -5.5% → **AGREE**
 **Energy Renewable** (GICS Energy, Utilities, Technology)
-- Solar: +6.7% 1w vs parent +3.0% → **AGREE**
-- Renewable utilities: +7.8% 1w vs parent +3.0% → **AGREE**
+- Solar: -8.7% 1w vs parent -3.1% → **AGREE**
+- Renewable utilities: -4.7% 1w vs parent -3.1% → **AGREE**
 **Commodities Metals** (GICS Basic Materials)
-- Gold: +7.2% 1w vs parent +4.8% → **AGREE**
-- Silver: +11.5% 1w vs parent +4.8% → **AGREE**
-- Copper: +5.1% 1w vs parent +4.8% → **AGREE**
-- Other precious: +9.4% 1w vs parent +4.8% → **AGREE**
+- Gold: -9.6% 1w vs parent -5.6% → **AGREE**
+- Silver: -13.9% 1w vs parent -5.6% → **AGREE**
+- Copper: -12.2% 1w vs parent -5.6% → **AGREE**
+- Other precious: -12.9% 1w vs parent -5.6% → **AGREE**
 **Semiconductors** (GICS Technology)
-- Semis: +1.3% 1w vs parent +1.9% → **AGREE**
-- Semi equipment: -1.8% 1w vs parent +1.9% → **DIVERGE**
+- Semis: -3.8% 1w vs parent -3.1% → **AGREE**
+- Semi equipment: -3.3% 1w vs parent -3.1% → **AGREE**
 **Artificial Intelligence** (GICS Technology)
-- AI compute / semis: +1.3% 1w vs parent +1.9% → **AGREE**
-- Software infra: +0.1% 1w vs parent +1.9% → **AGREE**
+- AI compute / semis: -3.8% 1w vs parent -3.1% → **AGREE**
+- Software infra: -1.6% 1w vs parent -3.1% → **AGREE**
 **Defense & Aerospace** (GICS Industrials)
-- Aero / defense: +4.7% 1w vs parent +4.3% → **AGREE**
+- Aero / defense: -4.3% 1w vs parent -2.7% → **AGREE**
 
 ## FINVIZ THEME ETF TAPE
-- **Space Exploration & Technology** +2.1% 1d +9.2% 1w · NASA, ARKX, UFO
-- **Battery and Energy Storage** +3.0% 1d +8.3% 1w · LIT, BATT, IBAT
-- **Cannabis Based Businesses** +2.5% 1d +7.9% 1w · MSOS, MJ, CNBS
-- **Industrials** +1.5% 1d +7.0% 1w · XLI, ITA, VIS
-- **Communication Services** +1.6% 1d +6.9% 1w · XLC, VOX, FCOM
-- **Materials** +1.1% 1d +6.7% 1w · GDX, XLB, GDXJ
-- **Energy** +2.1% 1d +6.0% 1w · XLE, AMLP, VDE
-- **Fintech** +5.2% 1d +5.6% 1w · ARKF, BLOK, BITQ
-- **Robotics & Automation** +1.8% 1d +4.8% 1w · BAI, AIQ, QTUM
-- **Healthcare** +0.1% 1d +4.4% 1w · XLV, VHT, IBB
-- **Future Mobility Production & Tech** +1.5% 1d +4.3% 1w · DRIV, ROKT, IDRV
-- **Natural Resources** +0.9% 1d +4.3% 1w · GUNR, GNR, PHO
-- **Innovation / Patent Based** +1.4% 1d +3.8% 1w · ARKK, XT, FWD
-- **Technology** +3.0% 1d +3.8% 1w · VGT, XLK, SMH
-- **Economic Environment Themed** +0.7% 1d +3.6% 1w · THRO, SAMT, MSSS
-- **Real Assets** +0.7% 1d +3.3% 1w · VRAI, CSRA, ABLD
-- **Infrastructure** +0.7% 1d +3.2% 1w · PAVE, IGF, GRID
-- **Green Investing** +1.1% 1d +3.1% 1w · SPYX, USCL, NLR
-- **Sector Rotation / Combinations** +0.8% 1d +3.0% 1w · FV, GRNY, SECT
-- **Demographic & Lifestyle Trends** +0.3% 1d +3.0% 1w · FFOX, AGNG, FFND
+- **Cannabis Based Businesses** 0.0% 1d -11.2% 1w · MSOS, MJ, CNBS
+- **Materials** 0.0% 1d -7.1% 1w · GDX, XLB, GDXJ
+- **Space Exploration & Technology** 0.0% 1d -6.6% 1w · NASA, ARKX, UFO
+- **Energy** 0.0% 1d -5.9% 1w · XLE, AMLP, VDE
+- **Fintech** 0.0% 1d -5.9% 1w · ARKF, BLOK, BITQ
+- **Battery and Energy Storage** 0.0% 1d -5.6% 1w · LIT, BATT, IBAT
+- **Natural Resources** 0.0% 1d -5.4% 1w · GUNR, GNR, PHO
+- **Financials** 0.0% 1d -4.7% 1w · XLF, VFH, KBWB
+- **Future Mobility Production & Tech** 0.0% 1d -4.1% 1w · DRIV, ROKT, IDRV
+- **Agri-business** 0.0% 1d -4.0% 1w · MOO, VEGI, KROP
+- **Technology** 0.0% 1d -3.8% 1w · VGT, XLK, SMH
+- **Industrials** 0.0% 1d -3.8% 1w · XLI, ITA, VIS
+- **Metaverse and Web3** 0.0% 1d -3.5% 1w · METV, FMET, GAMR
+- **Real Assets** 0.0% 1d -3.4% 1w · VRAI, CSRA, ABLD
+- **Demographic & Lifestyle Trends** 0.0% 1d -3.3% 1w · FFOX, AGNG, MILN
+- **Communication Services** 0.0% 1d -3.1% 1w · XLC, VOX, FCOM
+- **Green Investing** 0.0% 1d -3.0% 1w · SPYX, USCL, NLR
+- **Lobbying & Regulatory Policy** 0.0% 1d -2.9% 1w · OPPE, SAGP, TOLL
+- **Infrastructure** 0.0% 1d -2.9% 1w · PAVE, IGF, GRID
+- **Sector Rotation / Combinations** 0.0% 1d -2.9% 1w · FV, GRNY, SECT
 
 ## TICKER-TAGGED NEWS (Finviz v=3)
-- 8 min **NVDA** Wall St climbs to two-week highs as bruised AI trade steadies (Reuters)
-- 11 min **PFE** Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal (BioPharma Dive)
-- 12 min **NVDA** Jensen Is Back. The Board Should Go. (Barrons.com)
-- 15 min **AZIO** AZIO AI: $90.1 Million Enterprise GPU Cloud Agreement Covers 576 NVIDIA B300 Blackwell Ultra GPUs Through July 2031 (GlobeNewswire)
-- 17 min **NVDA** Nvidia CEO testifies live updates: Jensen Huang testifies as company's GTC event kicks off in DC (Yahoo Finance)
-- 17 min **CANG** Cango Returns to Profit as Bitcoin Gains Boost Earnings (CryptoProwl)
-- 19 min **BLK** AI Stock Winners Could Broaden Beyond Infrastructure Builders, Says BlackRock   Turns Overweight On US Equities (Stocktwits)
-- 20 min **TRX** TRX Gold Matches EPS On Record Output, But Flat, Costlier FY2027 Guidance And A Slipping Mill Timeline Reset The Story (Earnings Whispers)
-- 22 min **MAT,HAS** Jefferies downgrades Mattel to Hold, favors Hasbro and Spin Master (Investing.com)
-- 23 min **BBD** Brazil's incoming finance minister vows fiscal discipline to support lower rates (Reuters)
-- 23 min **ANT,ARM,NVDA,AAPL** Anthropic Has a Path to Be the Next Apple. There's a Darker Path Too. (Barrons.com)
-- 28 min **NVDA** Dow, Nasdaq Up Triple Digits Amid Fresh Manufacturing Data (Schaeffer's Research)
-- 30 min **ANT,BLK** 13 Investment Must Reads for This Week (Dec. 1, 2026) (Wealth Management)
-- 30 min **FOX,FOXA** Fox Corporation Chief Financial Officer Steve Tomsic to Participate in Upcoming UBS Global Media and Communications Conference 2026 (PR Newswire)
-- 30 min **DASH,DEO** GIFT BIG OR LIL, KEEP IT ICONIC: TEQUILA DON JULIO 1942 AND DOORDASH TAKE THE STRESS OUT OF HOLIDAY GIFTING WITH BIG SEAN AND LIL JON (PR Newswire)
-- 33 min **F** Ford to Stop Making Cars in Germany After a Century in Historic Blow to European Auto Industry (International Business Times)
-- 35 min **NVDA** Stocks climb as post-Nvidia tech rebound holds (AFP)
-- 36 min **NVDA** Lawmakers say they want more detail from Huang as his Washington hearing gets underway (Yahoo Finance)
-- 38 min **NVDA** Stock market today: Dow, S&P 500, Nasdaq rise as oil prices jump, Jensen Huang testifies in D.C. (Yahoo Finance)
-- 39 min **F** Ford to stop making cars in Germany after nearly 100 years: Most expensive place in the world (NY Post)
-- 40 min **ANT** Anthropic Stock Is Trending Today: What's Going On? (Benzinga Prediction Markets)
-- 41 min **SPGI,WB** S&P downgrades Weibo to BBB- on user engagement and ad revenue headwinds (Investing.com)
-- 42 min **BLK** Why BlackRock Is Bullish on U.S. Stocks Again-Just 7 Weeks After It Downgraded Them (Barrons.com)
-- 43 min **BE,CAT** Stock Market Run-up Builds Thanks to an AI Rebound and Rising Oil (Barrons.com)
-- 44 min **F** Ford plans to end vehicle production in Cologne in 2028 (Wards Auto)
+- 10 min **NVDA** Tech firms extend rally but AI trade jolted by remarks on Huang (AFP)
+- 14 min **COIN** Coinbase Says Bitcoin And Ethereum Are Preparing For Quantum Threat, But One Network Is Further Ahead (Stocktwits)
+- 26 min **NCNO** NCino's GAAP EPS Badly Trails A Non-GAAP Bar, But Core Growth Accelerates While Mortgage Weakness Clouds The Q4 Guide (Earnings Whispers)
+- 31 min **BMNR,MSTR,SBET,STRC,UPXI** Bitcoin treasury stocks: bargains and risks after MSCI removal (Investing.com)
+- 37 min **AAPL** Warren Buffett dies: Tributes and reactions mourning the 'Oracle of Omaha' pour in from Greg Abel, Tim Cook, and others (Yahoo Finance)
+- 37 min **CSHR** CoinShares 2027 Outlook: Bitcoin Expected to Trade Between $60,000 and $90,000 Until Inflation Clearly Eases (GlobeNewswire)
+- 37 min **IHG** InterContinental Hotels Group PLC Announces Transaction in Own Shares - December 02 (ACCESSWIRE)
+- 46 min **LMT,MSFT,NVDA,VZ** LMT Stock In Focus: Lockheed Martin CEO Says US Defense Needs A Tech Makeover, And Nvidia Is Already In The Picture (Stocktwits)
+- 1 hour **NVDA** Stocks wobble while dollar climbs on hawkish Fed bets (Reuters)
+- 1 hour **CSCO** Thales Alenia Space, Cisco announce orbit AI partnership (Reuters)
+- 1 hour **NVDA** Nvidia seeks to reassure investors as lawmakers challenge Huang over alleged spy ties (Reuters)
+- 1 hour **AAPL,ANT,COST,CRWD,PANW** Michael Burry Says I Will Short PANW Today After Waiting For Better Entry  Insiders Line Up Over $19M In Share Sales (Stocktwits)
+- 1 hour **AMZN,MSFT,NVDA** European AI stocks: Here are the 10 biggest winners since ChatGPT's launch (Euronews)
+- 1 hour **SPY** Stock Market: Will S&P 500 Open Up or Down Today? (Benzinga Prediction Markets)
+- 1 hour **ALGT** Fast, Free Wi-Fi Powered by Amazon Leo Is Taking Off on Allegiant Flights Beginning in 2028 (PR Newswire)
+- 1 hour **ARGX** argenx Announces Positive Topline Results from Phase 3 EMPASSION Study of Empasiprubart in Multifocal Motor Neuropathy (GlobeNewswire)
+- 1 hour **NATL** NCR Atleos Helps St. Galler Kantonalbank Streamline ATM Software Management (Business Wire)
+- 1 hour **UMAC** UMAC Stock Rises Overnight: Unusual Machines CEO Buys 100,000 Shares Ahead Of Investor Day (Stocktwits)
+- 1 hour **ARKW,SPCX,TSLA** Cathie Woods ARK Sells Tesla And Buys SpaceX  Tesla Influencer Says A Merger Could Put 5 Musk Bets In One Stock (Stocktwits)
+- 1 hour **AMZN** What Bezos Is Really Selling With Amazon's AI Model That Trails a Chinese Rival (BeInCrypto)
+- 2 hours **NVDA** Nvidia reportedly subpoenaed by DOJ as lawmakers flag robust investigation (Investing.com)
+- 2 hours **HOOD,NET,PLTR,TSLA** Cathie Woods Ark Invest Snaps Up $6.1M In Robinhood After HOOD Stock Rebounds, Trims Tech Names (Stocktwits)
+- 2 hours **BABA,NVDA** Tencent, Alibaba, ByteDance shift Nvidia budgets to Chinese chips, Reuters report (Investing.com)
+- 2 hours **HELP** Helus Pharma Announces Pricing of US$125 Million Public Offering of Common Shares (GlobeNewswire)
+- 2 hours **NVDA** Asian Equities Off Their Highs After Nvidia CEO's Testimony (The Wall Street Journal)
 
 ## NOTES
 - Captains = top 2 by market cap. RUT needs ≥ $5m 20-day dollar volume.

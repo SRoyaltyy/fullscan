@@ -1,12 +1,12 @@
-# Finviz Daily Digest — 2026-12-01
+# Finviz Daily Digest — 2026-12-02
 
-_Generated 2026-12-01T12:28:35.304452-05:00 · export=data/exports/finviz_2026-12-01.csv · ticker digests=752 · high-signal=117_
+_Generated 2026-12-02T02:35:27.808505-05:00 · export=data/exports/finviz_2026-12-01.csv · ticker digests=752 · high-signal=117_
 
 ## Major indices (live quote page)
 
-- **S&P 500 (SPY)**: S&P 500, Nasdaq Gain As AI Trade Steams Ahead, But Drop For Second Straight Month   ANT, NVDA, HOOD, BE In Focus
-- **Nasdaq-100 (QQQ)**: S&P 500, Nasdaq Gain As AI Trade Steams Ahead, But Drop For Second Straight Month   ANT, NVDA, HOOD, BE In Focus
-- **Dow Jones (DIA)**: S&P 500, Nasdaq Gain As AI Trade Steams Ahead, But Drop For Second Straight Month   ANT, NVDA, HOOD, BE In Focus
+- **S&P 500 (SPY)**: Stock Market: Will S&P 500 Open Up or Down Today?
+- **Nasdaq-100 (QQQ)**: S&P 500, Nasdaq Gain On Support From Revival In AI Trade  AMD, NVDA, TSLA, CBRS In Focus
+- **Dow Jones (DIA)**: S&P 500, Nasdaq Gain On Support From Revival In AI Trade  AMD, NVDA, TSLA, CBRS In Focus
 - **Russell 2000 (IWM)**: These small-cap stocks are relatively cheap and expected to soar, analysts say
 
 ## High-signal ticker digests (ranked)
