@@ -22,11 +22,11 @@ Rubric hit rates count a call only when q5=impulse, direction in {up, down}, tra
 | reaction-in-title (killed by the router) | 1400 |
 | impulse + up/down + listed | 18018 |
 | graded articles 0-1d | 2079 |
-| graded articles 2d | 2063 |
-| graded articles 3d | 2048 |
-| graded articles 4d | 2028 |
-| graded articles 5d | 1999 |
-| graded articles 1-4w | 10418 |
+| graded articles 2d | 2075 |
+| graded articles 3d | 2072 |
+| graded articles 4d | 2061 |
+| graded articles 5d | 2044 |
+| graded articles 1-4w | 10762 |
 
 ## Hit rates
 
@@ -34,12 +34,12 @@ Rubric column skips long-horizon classes on 0-1d and 2-5d. Broad column keeps th
 
 | horizon | rubric hits | rubric n | rubric rate | broad hits | broad n | broad rate |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 0-1d | 1865 | 3808 | 1865/3808 = 49.0% | 9624 | 19682 | 9624/19682 = 48.9% |
-| 2d | 1808 | 3787 | 1808/3787 = 47.7% | 9764 | 19609 | 9764/19609 = 49.8% |
-| 3d | 1722 | 3756 | 1722/3756 = 45.8% | 9674 | 19534 | 9674/19534 = 49.5% |
-| 4d | 1743 | 3722 | 1743/3722 = 46.8% | 9672 | 19467 | 9672/19467 = 49.7% |
-| 5d | 1738 | 3667 | 1738/3667 = 47.4% | 9572 | 19382 | 9572/19382 = 49.4% |
-| 1-4w | 7266 | 15683 | 7266/15683 = 46.3% | — | — | — |
+| 0-1d | 1869 | 3808 | 1869/3808 = 49.1% | 9628 | 19684 | 9628/19684 = 48.9% |
+| 2d | 1819 | 3799 | 1819/3799 = 47.9% | 9795 | 19668 | 9795/19668 = 49.8% |
+| 3d | 1749 | 3795 | 1749/3795 = 46.1% | 9744 | 19657 | 9744/19657 = 49.6% |
+| 4d | 1775 | 3782 | 1775/3782 = 46.9% | 9744 | 19601 | 9744/19601 = 49.7% |
+| 5d | 1780 | 3747 | 1780/3747 = 47.5% | 9634 | 19519 | 9634/19519 = 49.4% |
+| 1-4w | 7486 | 16206 | 7486/16206 = 46.2% | — | — | — |
 
 ## Convergence / clash ledger
 
@@ -59,8 +59,8 @@ Hit rates grade the entity once per session. Converge uses that side. Clash uses
 
 | bucket | 0-1d | 2d | 3d | 4d | 5d |
 | --- | --- | --- | --- | --- | --- |
-| singleton | 937/1972 = 47.5% | 961/1963 = 49.0% | 931/1948 = 47.8% | 934/1925 = 48.5% | 940/1892 = 49.7% |
-| converge | 105/205 = 51.2% | 88/205 = 42.9% | 92/204 = 45.1% | 90/204 = 44.1% | 92/204 = 45.1% |
+| singleton | 937/1970 = 47.6% | 967/1969 = 49.1% | 943/1965 = 48.0% | 953/1961 = 48.6% | 964/1944 = 49.6% |
+| converge | 105/205 = 51.2% | 88/205 = 42.9% | 93/205 = 45.4% | 91/205 = 44.4% | 92/204 = 45.1% |
 | clash | 6/17 = 35.3% | 8/17 = 47.1% | 11/17 = 64.7% | 6/17 = 35.3% | 6/17 = 35.3% |
 
 ### Top converge names
@@ -100,7 +100,7 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 ### 0-1d
 
 - ≥5% and <10%: **1049**
-- ≥10%: **580**
+- ≥10%: **579**
 
 | threshold | ticker | date | ret | class | title |
 | --- | --- | --- | ---: | --- | --- |
@@ -129,12 +129,12 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | ≥10% | MDXH | 2026-08-14 | +32.89% | print_vs_priced | MDxHealth S.A. Q2 2026 Earnings Call Summary |
 | ≥10% | ALGS | 2026-08-06 | +31.82% | print_vs_priced | Aligos Therapeutics Reports Recent Business Progress and Second Quarter 2026 Financial Results |
 | ≥10% | BDSX | 2026-11-06 | -31.32% | print_vs_priced | Biodesix Announces Third Quarter 2026 Results and Highlights |
-| … | | | | | 1604 more in the JSON |
+| … | | | | | 1603 more in the JSON |
 
 ### 2d
 
-- ≥5% and <10%: **1911**
-- ≥10%: **1252**
+- ≥5% and <10%: **1920**
+- ≥10%: **1255**
 
 | threshold | ticker | date | ret | class | title |
 | --- | --- | --- | ---: | --- | --- |
@@ -163,12 +163,12 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | ≥10% | ABCL | 2026-08-06 | +61.31% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | ABCL | 2026-08-06 | +61.31% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | PMI | 2026-08-20 | +60.31% | print_vs_priced | Picard Medical Reports Second Quarter 2026 Financial Results |
-| … | | | | | 3138 more in the JSON |
+| … | | | | | 3150 more in the JSON |
 
 ### 3d
 
-- ≥5% and <10%: **2054**
-- ≥10%: **1491**
+- ≥5% and <10%: **2066**
+- ≥10%: **1511**
 
 | threshold | ticker | date | ret | class | title |
 | --- | --- | --- | ---: | --- | --- |
@@ -197,12 +197,12 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | ≥10% | ABCL | 2026-08-06 | +68.57% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | ABCL | 2026-08-06 | +68.57% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | ABCL | 2026-08-06 | +68.57% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
-| … | | | | | 3520 more in the JSON |
+| … | | | | | 3552 more in the JSON |
 
 ### 4d
 
-- ≥5% and <10%: **2172**
-- ≥10%: **1732**
+- ≥5% and <10%: **2187**
+- ≥10%: **1758**
 
 | threshold | ticker | date | ret | class | title |
 | --- | --- | --- | ---: | --- | --- |
@@ -231,12 +231,12 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | ≥10% | ABCL | 2026-08-06 | +78.84% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | ABCL | 2026-08-06 | +78.84% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | SECZ | 2026-09-18 | +77.36% | market_structure | Robinhood Rises as the SEC Clears Tokenized Stocks |
-| … | | | | | 3879 more in the JSON |
+| … | | | | | 3920 more in the JSON |
 
 ### 5d
 
-- ≥5% and <10%: **2288**
-- ≥10%: **1903**
+- ≥5% and <10%: **2305**
+- ≥10%: **1922**
 
 | threshold | ticker | date | ret | class | title |
 | --- | --- | --- | ---: | --- | --- |
@@ -245,6 +245,7 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | ≥10% | GAME | 2026-08-13 | +796.41% | print_vs_priced | GameSquare Appoints Tom Wild as Vice President of Creative Strategy for EMEA |
 | ≥10% | CYCU | 2026-08-17 | +616.20% | capital_return | Cycurion Board Authorizes $500,000 Share Repurchase Program, Citing Meaningful Undervaluation |
 | ≥10% | CYCU | 2026-08-14 | +481.33% | print_vs_priced | Cycurion Beats Consensus on Revenue and EPS; Gross Margin Improves Nearly 5x as Company Positions for Stronger |
+| ≥10% | BNAI | 2026-11-23 | +372.49% | print_vs_priced | Brand Engagement Network Reports Third Quarter 2026 Results |
 | ≥10% | PMI | 2026-08-20 | +184.06% | print_vs_priced | Picard Medical Reports Second Quarter 2026 Financial Results |
 | ≥10% | MRNA | 2026-08-18 | +151.95% | gate | Behind the Ticker: How VFLO Beats Growth at Its Own Game |
 | ≥10% | MRNA | 2026-08-18 | +151.95% | gate | Behind the Ticker: How VFLO Beats Growth at Its Own Game |
@@ -264,8 +265,7 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | ≥10% | SSG | 2026-09-01 | +82.03% | print_vs_priced | Shaver Shop Group Ltd (ASX:SSG) (FY 2026) Earnings Call Highlights: Record Sales and Margins ... |
 | ≥10% | ZJYL | 2026-11-03 | +80.69% | peer_spill | Jin Medical Supports the 12th Jiangsu Provincial Games for Persons with Disabilities with Professional Wheelch |
 | ≥10% | PARA | 2026-11-04 | -77.50% | dilution | Parabolic Technologies, Inc. Announces Pricing of $13.5 Million Underwritten Public Offering |
-| ≥10% | BETR | 2026-10-12 | +72.89% | capital_return | Grant Cardone Says He Never Tells Fannie Mae About The Bitcoin In His Real Estate Deals: Its Just Too Much |
-| … | | | | | 4166 more in the JSON |
+| … | | | | | 4202 more in the JSON |
 
 ## AMRX
 
@@ -285,7 +285,7 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | 4d | +4.27% agree=True |
 | 5d | +8.12% agree=True |
 | 1-4w | +2.11% agree=True |
-| note | window open (1-6m not elapsed; through 2026-11-30) |
+| note | window open (1-6m not elapsed; through 2026-12-02) |
 
 Friday 2026-09-18 16:01 is after the cash close. Entry is Monday 2026-09-21 open→close for 0-1d, never Friday cash. Published at/after 09:30 ET (09:30+30m included) waits for the next RTH.
 
