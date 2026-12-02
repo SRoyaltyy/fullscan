@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T04:49:23.230837-05:00",
+  "generated_at": "2026-12-02T07:40:56.645825-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
@@ -296,7 +296,7 @@
           "role": "optional",
           "status": "OK",
           "reason": "",
-          "size": 74816,
+          "size": 74874,
           "said": "91 ticker actions \u00b7 7 events \u00b7 5523 headlines \u00b7 COP BUY, EOG BUY, SM BUY, CHRD BUY, REPX BUY, INR BUY, OXY BUY, FANG BUY",
           "bullets": [
             "BUY COP",
@@ -524,8 +524,8 @@
           "path": "01_daily/weather/2026-12-02_weather.json",
           "role": "required",
           "status": "OK",
-          "reason": "sectors=11 bytes=9392 vix=falling yields=flat",
-          "size": 9392,
+          "reason": "sectors=11 bytes=9382 vix=calm yields=flat",
+          "size": 9382,
           "said": "favorable 7 \u00b7 hostile 1 \u00b7 neutral 3",
           "bullets": [
             "hostile: Industrials"
@@ -578,7 +578,7 @@
       "key": "catalyst",
       "name": "Catalyst dossiers",
       "yaml": "catalyst_daily.yml",
-      "status": "PARTIAL",
+      "status": "FAIL",
       "inputs_ready": true,
       "n_req_ok": 0,
       "n_req": 0,
@@ -592,7 +592,7 @@
           "role": "input",
           "status": "OK",
           "reason": "",
-          "size": 74816,
+          "size": 74874,
           "said": "91 ticker actions \u00b7 7 events \u00b7 5523 headlines \u00b7 COP BUY, EOG BUY, SM BUY, CHRD BUY, REPX BUY, INR BUY, OXY BUY, FANG BUY",
           "bullets": [
             "BUY COP",
@@ -621,11 +621,16 @@
           "name": "Catalyst dossiers JSON",
           "path": "01_daily/catalyst/2026-12-02_dossiers.json",
           "role": "optional",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "FAIL",
+          "reason": "zero usable dossiers (n=8)",
+          "size": 2598,
+          "said": "zero usable dossiers (n=8) \u00b7 0/8 usable \u00b7 Grok \u2192 DeepSeek \u00b7 AVGO, ORCL, CRM, UNH, CVS, OSCR, PGNY, SGHC",
+          "bullets": [
+            "AVGO: OpenClaw and DeepSeek both returned empty for CATALYST STEP1 AVGO",
+            "ORCL: OpenClaw and DeepSeek both returned empty for CATALYST STEP1 ORCL",
+            "CRM: OpenClaw and DeepSeek both returned empty for CATALYST STEP1 CRM",
+            "UNH: OpenClaw and DeepSeek both returned empty for CATALYST STEP1 UNH"
+          ]
         }
       ],
       "said": "91 ticker actions \u00b7 7 events \u00b7 5523 headlines \u00b7 COP BUY, EOG BUY, SM BUY, CHRD BUY, REPX BUY, INR BUY, OXY BUY, FANG BUY",
@@ -644,9 +649,9 @@
       "key": "stock_book",
       "name": "Stock Book ALL",
       "yaml": "stock_book_all.yml",
-      "status": "FAIL",
+      "status": "PARTIAL",
       "inputs_ready": false,
-      "n_req_ok": 0,
+      "n_req_ok": 1,
       "n_req": 4,
       "n_opt_ok": 1,
       "n_opt": 4,
@@ -680,7 +685,7 @@
           "role": "input",
           "status": "OK",
           "reason": "",
-          "size": 74816,
+          "size": 74874,
           "said": "91 ticker actions \u00b7 7 events \u00b7 5523 headlines \u00b7 COP BUY, EOG BUY, SM BUY, CHRD BUY, REPX BUY, INR BUY, OXY BUY, FANG BUY",
           "bullets": [
             "BUY COP",
@@ -721,8 +726,8 @@
           "path": "01_daily/weather/2026-12-02_weather.json",
           "role": "input",
           "status": "OK",
-          "reason": "sectors=11 bytes=9392 vix=falling yields=flat",
-          "size": 9392,
+          "reason": "sectors=11 bytes=9382 vix=calm yields=flat",
+          "size": 9382,
           "said": "favorable 7 \u00b7 hostile 1 \u00b7 neutral 3",
           "bullets": [
             "hostile: Industrials"
@@ -744,11 +749,13 @@
           "name": "Join ranked CSV",
           "path": "data/join/2026-12-02_ranked.csv",
           "role": "required",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "OK",
+          "reason": "rows=5879",
+          "size": 2223149,
+          "said": "203 rows",
+          "bullets": [
+            "REGN, ETON, GCT, LLY, CDNA, TREE, BLLN, KNSA"
+          ]
         },
         {
           "key": "peers",
@@ -820,8 +827,10 @@
           "bullets": []
         }
       ],
-      "said": "",
-      "bullets": []
+      "said": "203 rows",
+      "bullets": [
+        "REGN, ETON, GCT, LLY, CDNA"
+      ]
     },
     {
       "key": "publish",
@@ -1073,6 +1082,31 @@
         }
       ],
       "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample \u00b7 # Finviz Daily Digest \u2014 2026-12-02\n_Generated 2026-12-02T04:49:22.647019-05:00 \u00b7 export=data/exports/finviz_2026-12-01.csv \u00b7 ticker digests=752 \u00b7 high-signal=117_ \u00b7 11771 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAA\", \"AAAA\", \"AAAB\" \u00b7 keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample"
+    },
+    {
+      "key": "weather",
+      "title": "Weather / regime",
+      "date": "2026-12-02",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-02T07:40:56.107180-05:00",
+      "files": [
+        {
+          "path": "01_daily/weather/2026-12-02_weather.json",
+          "ok": true,
+          "reason": "",
+          "size": 9382,
+          "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 5.96, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 3.665, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': 2.23, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 1.4, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 7.745, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 1.63, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 6.725, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 4.38, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}"
+        },
+        {
+          "path": "01_daily/weather/2026-12-02_weather.md",
+          "ok": true,
+          "reason": "",
+          "size": 5032,
+          "preview": "# Weather report \u2014 2026-12-02\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
+        }
+      ],
+      "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 5.96, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 3.665, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': 2.23, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 1.4, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 7.745, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 1.63, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 6.725, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 4.38, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'} \u00b7 # Weather report \u2014 2026-12-02\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
     }
   ],
   "href": {
