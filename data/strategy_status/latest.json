@@ -52,7 +52,7 @@
   }
  },
  "date": "2026-12-02",
- "generated_at": "2026-12-02T09:02:04-05:00",
+ "generated_at": "2026-12-02T09:24:12-05:00",
  "strategies": [
   {
    "buys": [
@@ -5315,8 +5315,8 @@
     "IEX",
     "EXPD",
     "WAB",
-    "ITT",
     "SUNB",
+    "ITT",
     "ARE"
    ],
    "source": "data/day_board/2026-12-02_strategy_tickets.json",
@@ -5340,8 +5340,8 @@
     "IEX",
     "EXPD",
     "WAB",
-    "ITT",
     "SUNB",
+    "ITT",
     "ARE"
    ],
    "source": "data/day_board/2026-12-02_strategy_tickets.json",
@@ -5499,20 +5499,20 @@
   },
   {
    "buys": [
-    "AEHL",
-    "ECX"
+    "GLAS",
+    "ABTC"
    ],
    "family": "flatten_robust",
    "name": "flatten_robust",
    "note": "live flatten_robust card",
    "sells": [
-    "BHR",
-    "KXIN",
-    "BSX",
-    "PBH",
-    "SRRK",
-    "CRON",
-    "EMBC"
+    "AEHL",
+    "ECX",
+    "ALNY",
+    "ARDT",
+    "LFST",
+    "EWTX",
+    "IRWD"
    ],
    "source": "data/day_board/2026-12-02_strategy_tickets.json",
    "status": "OK"
