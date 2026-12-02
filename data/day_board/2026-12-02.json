@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T09:11:31.077250-05:00",
+  "generated_at": "2026-12-02T09:11:58.929634-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
@@ -775,7 +775,7 @@
           "role": "required",
           "status": "OK",
           "reason": "horizons=5 names=108",
-          "size": 828325,
+          "size": 828152,
           "said": "1d BUY \u2014 \u00b7 SELL DQ, LODE, HUCK, NFGC, JKS, NEWP",
           "bullets": []
         },
@@ -786,10 +786,10 @@
           "role": "required",
           "status": "OK",
           "reason": "",
-          "size": 24249,
+          "size": 24258,
           "said": "Stock book \u2014 2026-12-02",
           "bullets": [
-            "_Generated 2026-12-02T07:41:34.950739-05:00_",
+            "_Generated 2026-12-02T09:11:50.314424-05:00_",
             "This file is the **human read** of one run. CSV/JSON next to it are the machine files."
           ]
         },
@@ -825,7 +825,7 @@
           "role": "optional",
           "status": "OK",
           "reason": "live-book poller + today.json (2026-12-02)",
-          "size": 18119017,
+          "size": 18119033,
           "said": "live-book poller + today.json (2026-12-02)",
           "bullets": []
         }
@@ -853,7 +853,7 @@
           "role": "input",
           "status": "OK",
           "reason": "horizons=5 names=108",
-          "size": 828325,
+          "size": 828152,
           "said": "1d BUY \u2014 \u00b7 SELL DQ, LODE, HUCK, NFGC, JKS, NEWP",
           "bullets": []
         },
@@ -864,7 +864,7 @@
           "role": "required",
           "status": "OK",
           "reason": "live-book poller + today.json (2026-12-02)",
-          "size": 18119017,
+          "size": 18119033,
           "said": "live-book poller + today.json (2026-12-02)",
           "bullets": []
         },
@@ -1605,6 +1605,59 @@
         }
       ],
       "preview": "5879 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 REGN, ETON, GCT, CDNA, LLY"
+    },
+    {
+      "key": "stock_book",
+      "title": "Stock book + green",
+      "date": "2026-12-02",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-02T09:11:58.572446-05:00",
+      "files": [
+        {
+          "path": "data/stock_book/2026-12-02_stock_book.json",
+          "ok": true,
+          "reason": "",
+          "size": 828152,
+          "preview": "1d BUY \u2014 \u00b7 SELL DQ, LODE, HUCK, NFGC, JKS, NEWP, NCMI, HSLV"
+        },
+        {
+          "path": "data/stock_book/2026-12-02_green.json",
+          "ok": true,
+          "reason": "",
+          "size": 633,
+          "preview": "green 0 \u00b7 "
+        },
+        {
+          "path": "data/stock_book/2026-12-02_input_health.json",
+          "ok": true,
+          "reason": "",
+          "size": 2709,
+          "preview": "keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst"
+        },
+        {
+          "path": "data/stock_book/2026-12-02_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 6410,
+          "preview": "2026-12-02 BUY \u2014 \u00b7 SELL DQ, LODE, HUCK, NFGC, JKS, NEWP, NCMI, HSLV"
+        },
+        {
+          "path": "data/stock_book/latest_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 6410,
+          "preview": "2026-12-02 BUY \u2014 \u00b7 SELL DQ, LODE, HUCK, NFGC, JKS, NEWP, NCMI, HSLV"
+        },
+        {
+          "path": "01_daily/2026-12-02_stock_book.md",
+          "ok": true,
+          "reason": "",
+          "size": 25110,
+          "preview": "# Stock book \u2014 2026-12-02\n_Generated 2026-12-02T09:11:50.314424-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+        }
+      ],
+      "preview": "1d BUY \u2014 \u00b7 SELL DQ, LODE, HUCK, NFGC, JKS, NEWP, NCMI, HSLV \u00b7 green 0 \u00b7  \u00b7 keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst \u00b7 2026-12-02 BUY \u2014 \u00b7 SELL DQ, LODE, HUCK, NFGC, JKS, NEWP, NCMI, HSLV \u00b7 2026-12-02 BUY \u2014 \u00b7 SELL DQ, LODE, HUCK, NFGC, JKS, NEWP, NCMI, HSLV \u00b7 # Stock book \u2014 2026-12-02\n_Generated 2026-12-02T09:11:50.314424-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
     }
   ],
   "href": {

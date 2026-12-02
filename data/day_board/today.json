@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T09:11:31.077250-05:00",
+  "generated_at": "2026-12-02T09:11:58.929634-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
@@ -55,31 +55,6 @@
   "general": {},
   "sectors": {},
   "lands": [
-    {
-      "key": "weather",
-      "title": "Weather / regime",
-      "date": "2026-12-02",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-12-02T07:40:56.107180-05:00",
-      "files": [
-        {
-          "path": "01_daily/weather/2026-12-02_weather.json",
-          "ok": true,
-          "reason": "",
-          "size": 9382,
-          "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 5.96, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 3.665, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': 2.23, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 1.4, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 7.745, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 1.63, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 6.725, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 4.38, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}"
-        },
-        {
-          "path": "01_daily/weather/2026-12-02_weather.md",
-          "ok": true,
-          "reason": "",
-          "size": 5032,
-          "preview": "# Weather report \u2014 2026-12-02\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
-        }
-      ],
-      "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 5.96, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 3.665, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': 2.23, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 1.4, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 7.745, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 1.63, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 6.725, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 4.38, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'} \u00b7 # Weather report \u2014 2026-12-02\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
-    },
     {
       "key": "join",
       "title": "Join / match rank",
@@ -534,6 +509,59 @@
         }
       ],
       "preview": "5879 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 REGN, ETON, GCT, CDNA, LLY"
+    },
+    {
+      "key": "stock_book",
+      "title": "Stock book + green",
+      "date": "2026-12-02",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-02T09:11:58.572446-05:00",
+      "files": [
+        {
+          "path": "data/stock_book/2026-12-02_stock_book.json",
+          "ok": true,
+          "reason": "",
+          "size": 828152,
+          "preview": "1d BUY \u2014 \u00b7 SELL DQ, LODE, HUCK, NFGC, JKS, NEWP, NCMI, HSLV"
+        },
+        {
+          "path": "data/stock_book/2026-12-02_green.json",
+          "ok": true,
+          "reason": "",
+          "size": 633,
+          "preview": "green 0 \u00b7 "
+        },
+        {
+          "path": "data/stock_book/2026-12-02_input_health.json",
+          "ok": true,
+          "reason": "",
+          "size": 2709,
+          "preview": "keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst"
+        },
+        {
+          "path": "data/stock_book/2026-12-02_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 6410,
+          "preview": "2026-12-02 BUY \u2014 \u00b7 SELL DQ, LODE, HUCK, NFGC, JKS, NEWP, NCMI, HSLV"
+        },
+        {
+          "path": "data/stock_book/latest_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 6410,
+          "preview": "2026-12-02 BUY \u2014 \u00b7 SELL DQ, LODE, HUCK, NFGC, JKS, NEWP, NCMI, HSLV"
+        },
+        {
+          "path": "01_daily/2026-12-02_stock_book.md",
+          "ok": true,
+          "reason": "",
+          "size": 25110,
+          "preview": "# Stock book \u2014 2026-12-02\n_Generated 2026-12-02T09:11:50.314424-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+        }
+      ],
+      "preview": "1d BUY \u2014 \u00b7 SELL DQ, LODE, HUCK, NFGC, JKS, NEWP, NCMI, HSLV \u00b7 green 0 \u00b7  \u00b7 keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst \u00b7 2026-12-02 BUY \u2014 \u00b7 SELL DQ, LODE, HUCK, NFGC, JKS, NEWP, NCMI, HSLV \u00b7 2026-12-02 BUY \u2014 \u00b7 SELL DQ, LODE, HUCK, NFGC, JKS, NEWP, NCMI, HSLV \u00b7 # Stock book \u2014 2026-12-02\n_Generated 2026-12-02T09:11:50.314424-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
     }
   ],
   "day_board": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"
