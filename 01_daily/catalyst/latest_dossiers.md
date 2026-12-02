@@ -1,4 +1,4 @@
-# CATALYST DAILY — 2026-12-01
+# CATALYST DAILY — 2026-12-02
 
 0/8 dossiers · max=8 · routing=Grok → DeepSeek
 
@@ -16,7 +16,7 @@
 - **AVGO** ERROR OpenClaw and DeepSeek both returned empty for CATALYST STEP1 AVGO
 - **ORCL** ERROR OpenClaw and DeepSeek both returned empty for CATALYST STEP1 ORCL
 - **CRM** ERROR OpenClaw and DeepSeek both returned empty for CATALYST STEP1 CRM
-- **UNH** ERROR OpenClaw and DeepSeek both returned empty for CATALYST STEP2 UNH
+- **UNH** ERROR OpenClaw and DeepSeek both returned empty for CATALYST STEP1 UNH
 - **CVS** ERROR OpenClaw and DeepSeek both returned empty for CATALYST STEP1 CVS
 - **OSCR** ERROR OpenClaw and DeepSeek both returned empty for CATALYST STEP1 OSCR
 - **PGNY** ERROR OpenClaw and DeepSeek both returned empty for CATALYST STEP1 PGNY

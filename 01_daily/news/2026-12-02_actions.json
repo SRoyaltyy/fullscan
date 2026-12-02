@@ -2482,5 +2482,7 @@
   "judge_tickers": {
     "XLI": -4.0,
     "XLK": 1.5
-  }
+  },
+  "catalyst_tickers": 0,
+  "catalyst_date": "2026-12-02"
 }
