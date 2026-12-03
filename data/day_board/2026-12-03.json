@@ -3475,6 +3475,54 @@
       "workflow": "Stock Book ALL (one-shot)",
       "run_id": "47123352500",
       "manifest": "research/input_freeze/2026-12-03/manifest.json"
+    },
+    {
+      "path": "01_daily/2026-12-03_stock_book.md",
+      "at": "2026-12-03T09:31:27-05:00",
+      "commit_msg": "auto: stock book leftover sweep",
+      "workflow": "Stock Book ALL (one-shot)",
+      "run_id": "47123352500",
+      "manifest": "research/input_freeze/2026-12-03/manifest.json"
+    },
+    {
+      "path": "01_daily/_channel1/2026-12-03_predict.json",
+      "at": "2026-12-03T09:31:27-05:00",
+      "commit_msg": "auto: stock book leftover sweep",
+      "workflow": "Stock Book ALL (one-shot)",
+      "run_id": "47123352500",
+      "manifest": "research/input_freeze/2026-12-03/manifest.json"
+    },
+    {
+      "path": "01_daily/weather/2026-12-03_weather.json",
+      "at": "2026-12-03T09:31:27-05:00",
+      "commit_msg": "auto: stock book leftover sweep",
+      "workflow": "Stock Book ALL (one-shot)",
+      "run_id": "47123352500",
+      "manifest": "research/input_freeze/2026-12-03/manifest.json"
+    },
+    {
+      "path": "data/day_board/2026-12-03_tickets.json",
+      "at": "2026-12-03T09:31:27-05:00",
+      "commit_msg": "auto: stock book leftover sweep",
+      "workflow": "Stock Book ALL (one-shot)",
+      "run_id": "47123352500",
+      "manifest": "research/input_freeze/2026-12-03/manifest.json"
+    },
+    {
+      "path": "data/stock_book/2026-12-03_input_health.json",
+      "at": "2026-12-03T09:31:27-05:00",
+      "commit_msg": "auto: stock book leftover sweep",
+      "workflow": "Stock Book ALL (one-shot)",
+      "run_id": "47123352500",
+      "manifest": "research/input_freeze/2026-12-03/manifest.json"
+    },
+    {
+      "path": "data/stock_book/2026-12-03_stock_book.json",
+      "at": "2026-12-03T09:31:27-05:00",
+      "commit_msg": "auto: stock book leftover sweep",
+      "workflow": "Stock Book ALL (one-shot)",
+      "run_id": "47123352500",
+      "manifest": "research/input_freeze/2026-12-03/manifest.json"
     }
   ]
 }
