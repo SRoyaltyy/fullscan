@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T05:04:51.506532-05:00",
+  "generated_at": "2026-12-03T05:05:22.968111-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
@@ -15,31 +15,6 @@
   "general": {},
   "sectors": {},
   "lands": [
-    {
-      "key": "map_heat",
-      "title": "Map heat morning overlay",
-      "date": "2026-12-03",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-12-03T04:51:18.909265-05:00",
-      "files": [
-        {
-          "path": "01_daily/map_heat/2026-12-03_map_heat.json",
-          "ok": true,
-          "reason": "",
-          "size": 272919,
-          "preview": "keys: date, generated_at, phase, export, n_tickers, sectors, industries, hot, cold, overrides, themes, theme_tape"
-        },
-        {
-          "path": "01_daily/map_heat/2026-12-03_map_heat.md",
-          "ok": true,
-          "reason": "",
-          "size": 18422,
-          "preview": "# MAP HEAT \u2014 2026-12-03\nExport `finviz_2026-12-02.csv` \u00b7 11786 names \u00b7 generated 2026-12-03T04:51:18.846723-05:00"
-        }
-      ],
-      "preview": "keys: date, generated_at, phase, export, n_tickers, sectors, industries, hot, cold, overrides, themes, theme_tape \u00b7 # MAP HEAT \u2014 2026-12-03\nExport `finviz_2026-12-02.csv` \u00b7 11786 names \u00b7 generated 2026-12-03T04:51:18.846723-05:00"
-    },
     {
       "key": "finviz_digest",
       "title": "Finviz digest",
@@ -200,6 +175,31 @@
         }
       ],
       "preview": "2631 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 CL, CBRL, SLDE, POWW, AES \u00b7 2631 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 CL, CBRL, REYN, SO, SWBI"
+    },
+    {
+      "key": "news_parse",
+      "title": "News parse",
+      "date": "2026-12-03",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-03T05:05:21.817170-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-12-03_parsed.json",
+          "ok": true,
+          "reason": "",
+          "size": 5465819,
+          "preview": "raw=7617 usable=563 single=499 \u00b7 Pictet Says US 10-Year Yield May Briefly Hit 5.5% Before Sliding - Bloomberg.com | Euro zone inflation eases from three-year high \u2014 but rate hike still looms | Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower | Moment missile hits central Kyiv | Iran war live: Houthi missile debris hits Riyadh office tower; four injured"
+        },
+        {
+          "path": "01_daily/news/2026-12-03_parsed.md",
+          "ok": true,
+          "reason": "",
+          "size": 12135,
+          "preview": "# News Parse v2 \u2014 2026-12-03T05:05:21.189868-05:00\nWindow\u224848h | news_mode=on | raw=7617 | usable=563 | single_name=499 | noise_dropped=6394\nusable polarity={'+': 29, '-': 105, 'mixed': 4, 'neutral': 425}"
+        }
+      ],
+      "preview": "raw=7617 usable=563 single=499 \u00b7 Pictet Says US 10-Year Yield May Briefly Hit 5.5% Before Sliding - Bloomberg.com | Euro zone inflation eases from three-year high \u2014 but rate hike still looms | Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower | Moment missile hits central Kyiv | Iran war live: Houthi missile debris hits Riyadh office tower; four injured \u00b7 # News Parse v2 \u2014 2026-12-03T05:05:21.189868-05:00\nWindow\u224848h | news_mode=on | raw=7617 | usable=563 | single_name=499 | noise_dropped=6394\nusable polarity={'+': 29, '-': 105, 'mixed': 4, 'neutral': 425}"
     }
   ],
   "day_board": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"
