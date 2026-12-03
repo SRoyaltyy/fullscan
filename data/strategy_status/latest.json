@@ -53,7 +53,7 @@
   }
  },
  "date": "2026-12-03",
- "generated_at": "2026-12-03T08:27:53-05:00",
+ "generated_at": "2026-12-03T08:40:17-05:00",
  "strategies": [
   {
    "buys": [
@@ -5943,20 +5943,18 @@
   },
   {
    "buys": [
-    "GLAS",
-    "ABTC"
+    "ASPI",
+    "LAES"
    ],
    "family": "flatten_robust",
    "name": "flatten_robust",
    "note": "live flatten_robust card",
    "sells": [
-    "AEHL",
-    "ECX",
-    "ALNY",
-    "ARDT",
-    "LFST",
-    "EWTX",
-    "IRWD"
+    "GLAS",
+    "ABTC",
+    "SU",
+    "KNTK",
+    "VOR"
    ],
    "source": "data/day_board/2026-12-03_strategy_tickets.json",
    "status": "OK"
