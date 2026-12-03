@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T05:03:18.075890-05:00",
+  "generated_at": "2026-12-03T05:03:25.700392-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
@@ -1024,6 +1024,31 @@
         }
       ],
       "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample \u00b7 # Finviz Daily Digest \u2014 2026-12-03\n_Generated 2026-12-03T04:49:04.063938-05:00 \u00b7 export=data/exports/finviz_2026-12-02.csv \u00b7 ticker digests=1072 \u00b7 high-signal=200_"
+    },
+    {
+      "key": "map_heat",
+      "title": "Map heat tables",
+      "date": "2026-12-03",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-03T05:03:25.390066-05:00",
+      "files": [
+        {
+          "path": "01_daily/map_heat/2026-12-03_map_heat.json",
+          "ok": true,
+          "reason": "",
+          "size": 272919,
+          "preview": "keys: date, generated_at, phase, export, n_tickers, sectors, industries, hot, cold, overrides, themes, theme_tape"
+        },
+        {
+          "path": "01_daily/map_heat/2026-12-03_map_heat.md",
+          "ok": true,
+          "reason": "",
+          "size": 18422,
+          "preview": "# MAP HEAT \u2014 2026-12-03\nExport `finviz_2026-12-02.csv` \u00b7 11786 names \u00b7 generated 2026-12-03T04:51:18.846723-05:00"
+        }
+      ],
+      "preview": "keys: date, generated_at, phase, export, n_tickers, sectors, industries, hot, cold, overrides, themes, theme_tape \u00b7 # MAP HEAT \u2014 2026-12-03\nExport `finviz_2026-12-02.csv` \u00b7 11786 names \u00b7 generated 2026-12-03T04:51:18.846723-05:00"
     }
   ],
   "href": {
