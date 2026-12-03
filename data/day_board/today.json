@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T11:49:42.689890-05:00",
+  "generated_at": "2026-12-03T11:49:52.035722-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
@@ -77,12 +77,73 @@
   "sectors": {},
   "lands": [
     {
+      "key": "weather",
+      "title": "Weather / regime",
+      "date": "2026-12-03",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-03T09:11:14.526144-05:00",
+      "files": [
+        {
+          "path": "01_daily/weather/2026-12-03_weather.json",
+          "ok": true,
+          "reason": "",
+          "size": 9722,
+          "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 8.28, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 4.26, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': 0.84, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 1.315, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 6.67, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 2.01, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 4.335, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 5.715, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}"
+        },
+        {
+          "path": "01_daily/weather/2026-12-03_weather.md",
+          "ok": true,
+          "reason": "",
+          "size": 5360,
+          "preview": "# Weather report \u2014 2026-12-03\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
+        }
+      ],
+      "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 8.28, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 4.26, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': 0.84, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 1.315, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 6.67, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 2.01, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 4.335, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 5.715, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'} \u00b7 # Weather report \u2014 2026-12-03\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
+    },
+    {
+      "key": "join",
+      "title": "Join / match rank",
+      "date": "2026-12-03",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-03T09:11:20.534055-05:00",
+      "files": [
+        {
+          "path": "data/join/2026-12-03_ranked.csv",
+          "ok": true,
+          "reason": "",
+          "size": 2280506,
+          "preview": "5881 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 AIG, ADMA, TDC, KNSA, CINF"
+        }
+      ],
+      "preview": "5881 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 AIG, ADMA, TDC, KNSA, CINF"
+    },
+    {
+      "key": "peer_rs",
+      "title": "Peer RS",
+      "date": "2026-12-03",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-03T09:11:25.963524-05:00",
+      "files": [
+        {
+          "path": "data/peers/2026-12-03_peer_rs.csv",
+          "ok": true,
+          "reason": "",
+          "size": 800508,
+          "preview": "4996 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
+        }
+      ],
+      "preview": "4996 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
+    },
+    {
       "key": "stock_book",
       "title": "Stock book + green",
       "date": "2026-12-03",
       "ok": true,
       "pushed": true,
-      "at": "2026-12-03T09:27:52.499909-05:00",
+      "at": "2026-12-03T09:11:42.017146-05:00",
       "files": [
         {
           "path": "data/stock_book/2026-12-03_stock_book.json",
@@ -124,10 +185,10 @@
           "ok": true,
           "reason": "",
           "size": 80169,
-          "preview": "# Stock book \u2014 2026-12-03\n_Generated 2026-12-03T09:27:41.866167-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+          "preview": "# Stock book \u2014 2026-12-03\n_Generated 2026-12-03T09:11:33.285115-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
         }
       ],
-      "preview": "1d BUY ALEC, RKT, CDNA, VCYT, CRL \u00b7 SELL GORO, NCMI, JKS, ENPH, ENVX, XPEV, HUBG, CMRC \u00b7 green 0 \u00b7  \u00b7 keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst \u00b7 2026-12-03 BUY ALEC, RKT, CDNA, VCYT, CRL \u00b7 SELL GORO, NCMI, JKS, ENPH, ENVX, XPEV, HUBG, CMRC \u00b7 2026-12-03 BUY ALEC, RKT, CDNA, VCYT, CRL \u00b7 SELL GORO, NCMI, JKS, ENPH, ENVX, XPEV, HUBG, CMRC \u00b7 # Stock book \u2014 2026-12-03\n_Generated 2026-12-03T09:27:41.866167-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+      "preview": "1d BUY ALEC, RKT, CDNA, VCYT, CRL \u00b7 SELL GORO, NCMI, JKS, ENPH, ENVX, XPEV, HUBG, CMRC \u00b7 green 0 \u00b7  \u00b7 keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst \u00b7 2026-12-03 BUY ALEC, RKT, CDNA, VCYT, CRL \u00b7 SELL GORO, NCMI, JKS, ENPH, ENVX, XPEV, HUBG, CMRC \u00b7 2026-12-03 BUY ALEC, RKT, CDNA, VCYT, CRL \u00b7 SELL GORO, NCMI, JKS, ENPH, ENVX, XPEV, HUBG, CMRC \u00b7 # Stock book \u2014 2026-12-03\n_Generated 2026-12-03T09:11:33.285115-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
     },
     {
       "key": "live_boards",
@@ -135,7 +196,7 @@
       "date": "2026-12-03",
       "ok": true,
       "pushed": true,
-      "at": "2026-12-03T09:28:00.324563-05:00",
+      "at": "2026-12-03T09:11:46.900304-05:00",
       "files": [
         {
           "path": "data/day_board/today.json",
@@ -155,7 +216,7 @@
           "path": "data/day_board/2026-12-03.json",
           "ok": true,
           "reason": "",
-          "size": 161473,
+          "size": 131450,
           "preview": "keys: date, generated_at, overall, ranker_ready, blockers, counts, processes, news_mode, news_mode_reason, selections, lands, href"
         },
         {
@@ -169,14 +230,14 @@
           "path": "data/day_board/strategy_tickets.json",
           "ok": true,
           "reason": "",
-          "size": 846337,
+          "size": 846150,
           "preview": "keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open"
         },
         {
           "path": "data/day_board/2026-12-03_strategy_tickets.json",
           "ok": true,
           "reason": "",
-          "size": 846337,
+          "size": 846150,
           "preview": "keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open"
         },
         {
@@ -197,35 +258,35 @@
           "path": "data/factor_mine/strategy_tickets.json",
           "ok": true,
           "reason": "",
-          "size": 846337,
+          "size": 846150,
           "preview": "keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open"
         },
         {
           "path": "dashboard/factor-mine/today.json",
           "ok": true,
           "reason": "",
-          "size": 124671,
+          "size": 97142,
           "preview": "2026-12-03 BUY ALEC, RKT, CDNA, VCYT, CRL \u00b7 SELL GORO, NCMI, JKS, ENPH, ENVX, XPEV, HUBG, CMRC"
         },
         {
           "path": "dashboard/factor-mine/strategy_tickets.json",
           "ok": true,
           "reason": "",
-          "size": 846337,
+          "size": 846150,
           "preview": "keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open"
         },
         {
           "path": "dashboard/factor-mine/today_strategies.json",
           "ok": true,
           "reason": "",
-          "size": 846337,
+          "size": 846150,
           "preview": "keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open"
         },
         {
           "path": "dashboard/today_strategies.json",
           "ok": true,
           "reason": "",
-          "size": 1200214,
+          "size": 1200027,
           "preview": "2026-12-03 BUY ALEC, RKT, CDNA, VCYT, CRL \u00b7 SELL GORO, NCMI, JKS, ENPH, ENVX, XPEV, HUBG, CMRC"
         },
         {
@@ -391,7 +452,7 @@
       "date": "2026-12-03",
       "ok": true,
       "pushed": true,
-      "at": "2026-12-03T09:28:12.309946-05:00",
+      "at": "2026-12-03T09:11:55.448036-05:00",
       "files": [
         {
           "path": "03_scoreboard/PAPER_TRADING.md",
@@ -416,14 +477,14 @@
       "date": "2026-12-03",
       "ok": true,
       "pushed": true,
-      "at": "2026-12-03T09:30:16.754001-05:00",
+      "at": "2026-12-03T09:13:31.017316-05:00",
       "files": [
         {
           "path": "01_daily/2026-12-03_flatten_card.md",
           "ok": true,
           "reason": "",
-          "size": 3189,
-          "preview": "# flatten_robust card \u2014 2026-12-03\n_Generated 2026-12-03T14:30:15 \u2014 live `flatten_robust`._\n**morning S missing; no flatten (0 priced BUYs, prior book=yes); 16:00 refill robust:3d_size from leftover cash; skip names already held**\n- Score **\u2014** (\u2014) \u00b7 route **io**\n- Cash leftover **$81,559.18** (after 09:30 $81,559.18 \u00b7 after 16:00 $95,331.43)\n- Prior close **$108,073.95** \u00b7 09:30 **$107,779.97** \u00b7 overnight **$-293.98** \u00b7 session **$-10,889.36** \u00b7 16:00 **$96,890.61**\n- Overnight lots **5** \u00b7 priced mover BUYs **0** \u00b7 prior book yes\n- Planned buy cost **$0.00** \u2264 leftover after sells **$95,331.43**"
+          "size": 3476,
+          "preview": "# flatten_robust card \u2014 2026-12-03\n_Generated 2026-12-03T14:13:29 \u2014 live `flatten_robust`._\n**morning S missing; no flatten (0 priced BUYs, prior book=yes); 16:00 refill robust:3d_size from leftover cash; skip names already held**\n- Score **\u2014** (\u2014) \u00b7 route **io**\n- Cash leftover **$81,559.18** (after 09:30 $59,843.40 \u00b7 after 16:00 $86,264.88)\n- Prior close **$108,073.95** \u00b7 09:30 **$108,073.95** \u00b7 overnight **$+0.00** \u00b7 session **$-21,809.07** \u00b7 16:00 **$86,264.88**\n- Overnight lots **5** \u00b7 priced mover BUYs **0** \u00b7 prior book yes\n- Planned buy cost **$21,715.79** \u2264 leftover after sells **$107,980.66**"
         },
         {
           "path": "data/sleeve_merge/today.json",
@@ -436,7 +497,7 @@
           "path": "data/sleeve_merge/today_live.json",
           "ok": true,
           "reason": "",
-          "size": 12778,
+          "size": 13319,
           "preview": "keys: date, policy, generated, score, predict, hard_red, flatten_ok, n_priced_buys, prior_book, route, cash_open, cash_after_0930"
         },
         {
@@ -457,7 +518,7 @@
           "path": "dashboard/sleeve-merge/index.html",
           "ok": true,
           "reason": "",
-          "size": 54617,
+          "size": 54883,
           "preview": "<!doctype html>\n<html><head><meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Combined sleeve \u2014 .io \u00d7 mover</title>\n<style>\n:root{--bg:#0b1020;--card:#131b31;--line:#2b3552;--text:#edf2ff;--muted:#9cabc9}\n*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 system-ui}\nmain{max-width:1240px;margin:auto;padding:16px}h1,h2{margin:.4em 0}\n.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:14px 0}\n.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}\n.card b{display:block;font-size:22px;margin-top:4px}\n.muted{color:var(--muted)}a{color:#93c5fd}\n.sheet{overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:14px 0}\ntable{border-collapse:separate;border-spacing:0;width:100%;background:var(--card)}\nth,td{padding:7px 8"
         },
         {
@@ -468,135 +529,263 @@
           "preview": "keys: date, policy, generated, score, predict, hard_red, flatten_ok, n_priced_buys, prior_book, route, cash_open, cash_after_0930"
         }
       ],
-      "preview": "# flatten_robust card \u2014 2026-12-03\n_Generated 2026-12-03T14:30:15 \u2014 live `flatten_robust`._\n**morning S missing; no flatten (0 priced BUYs, prior book=yes); 16:00 refill robust:3d_size from leftover cash; skip names already held**\n- Score **\u2014** (\u2014) \u00b7 route **io**\n- Cash leftover **$81,559.18** (after 09:30 $81,559.18 \u00b7 after 16:00 $95,331.43)\n- Prior close **$108,073.95** \u00b7 09:30 **$107,779.97** \u00b7 overnight **$-293.98** \u00b7 session **$-10,889.36** \u00b7 16:00 **$96,890.61**\n- Overnight lots **5** \u00b7 priced mover BUYs **0** \u00b7 prior book yes\n- Planned buy cost **$0.00** \u2264 leftover after sells **$95,331.43** \u00b7 2026-11-30 BUY \u2014 \u00b7 SELL \u2014 \u00b7 keys: date, policy, generated, score, predict, hard_red, flatten_ok, n_priced_buys, prior_book, route, cash_open, cash_after_0930 \u00b7 [{\"date\": \"2026-08-13\", \"route\": \"io\", \"score\": 8.525, \"predict\": \"UP\", \"yday_equity\": 100000.0, \"open_cash\": 100000.0, \"open_held\": 0, \"open_equity\": 100000.0, \"overnight_delta\": 0.0, \"session_delta\": -169.94, \"equity\": 99830.06, \"cash\": 9917.52, \"overnight_names\": \"\", \"overnight\": [], \"marks\": [{\"ticker\": \"BTSG\", \"sleeve\": \"io_core\", \"shares_open\": 0, \"shares_close\": 166, \"shares\": 166, \"side\": \"BUY\", \"yday_px\": null, \"open_px"
+      "preview": "# flatten_robust card \u2014 2026-12-03\n_Generated 2026-12-03T14:13:29 \u2014 live `flatten_robust`._\n**morning S missing; no flatten (0 priced BUYs, prior book=yes); 16:00 refill robust:3d_size from leftover cash; skip names already held**\n- Score **\u2014** (\u2014) \u00b7 route **io**\n- Cash leftover **$81,559.18** (after 09:30 $59,843.40 \u00b7 after 16:00 $86,264.88)\n- Prior close **$108,073.95** \u00b7 09:30 **$108,073.95** \u00b7 overnight **$+0.00** \u00b7 session **$-21,809.07** \u00b7 16:00 **$86,264.88**\n- Overnight lots **5** \u00b7 priced mover BUYs **0** \u00b7 prior book yes\n- Planned buy cost **$21,715.79** \u2264 leftover after sells **$107,980.66** \u00b7 2026-11-30 BUY \u2014 \u00b7 SELL \u2014 \u00b7 keys: date, policy, generated, score, predict, hard_red, flatten_ok, n_priced_buys, prior_book, route, cash_open, cash_after_0930 \u00b7 [{\"date\": \"2026-08-13\", \"route\": \"io\", \"score\": 8.525, \"predict\": \"UP\", \"yday_equity\": 100000.0, \"open_cash\": 100000.0, \"open_held\": 0, \"open_equity\": 100000.0, \"overnight_delta\": 0.0, \"session_delta\": -169.94, \"equity\": 99830.06, \"cash\": 9917.52, \"overnight_names\": \"\", \"overnight\": [], \"marks\": [{\"ticker\": \"BTSG\", \"sleeve\": \"io_core\", \"shares_open\": 0, \"shares_close\": 166, \"shares\": 166, \"side\": \"BUY\", \"yday_px\": null, \"ope"
     },
     {
-      "key": "weather",
-      "title": "Weather / regime",
+      "key": "live_boards",
+      "title": "Live 1d BUY/SELL strip",
       "date": "2026-12-03",
       "ok": true,
       "pushed": true,
-      "at": "2026-12-03T11:48:54.265619-05:00",
+      "at": "2026-12-03T11:49:50.792973-05:00",
       "files": [
         {
-          "path": "01_daily/weather/2026-12-03_weather.json",
+          "path": "data/day_board/today.json",
           "ok": true,
           "reason": "",
-          "size": 9722,
-          "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 8.28, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 4.26, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': 0.84, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 1.315, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 6.67, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 2.01, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 4.335, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 5.715, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}"
-        },
-        {
-          "path": "01_daily/weather/2026-12-03_weather.md",
-          "ok": true,
-          "reason": "",
-          "size": 5272,
-          "preview": "# Weather report \u2014 2026-12-03\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
-        },
-        {
-          "path": "01_daily/weather/2026-12-03_weather.after-freeze-1.json",
-          "ok": true,
-          "reason": "",
-          "size": 9612,
-          "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 8.28, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 4.26, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': 0.84, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 1.315, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 6.67, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 2.01, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 4.335, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 5.715, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}"
-        }
-      ],
-      "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 8.28, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 4.26, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': 0.84, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 1.315, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 6.67, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 2.01, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 4.335, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 5.715, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'} \u00b7 # Weather report \u2014 2026-12-03\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade. \u00b7 weather sectors 11 \u00b7 Basic Materials={'score': 8.28, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 4.26, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': 0.84, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 1.315, 'dir': 'flat', 'conf':"
-    },
-    {
-      "key": "join",
-      "title": "Join / match rank",
-      "date": "2026-12-03",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-12-03T11:49:05.406623-05:00",
-      "files": [
-        {
-          "path": "data/join/2026-12-03_ranked.csv",
-          "ok": true,
-          "reason": "",
-          "size": 2280506,
-          "preview": "5881 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 AIG, ADMA, TDC, KNSA, CINF"
-        },
-        {
-          "path": "data/join/2026-12-03_ranked.after-freeze-1.csv",
-          "ok": true,
-          "reason": "",
-          "size": 2280506,
-          "preview": "5881 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 AIG, TDC, ADMA, KNSA, CINF"
-        }
-      ],
-      "preview": "5881 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 AIG, ADMA, TDC, KNSA, CINF \u00b7 5881 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 AIG, TDC, ADMA, KNSA, CINF"
-    },
-    {
-      "key": "peer_rs",
-      "title": "Peer RS",
-      "date": "2026-12-03",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-12-03T11:49:16.408716-05:00",
-      "files": [
-        {
-          "path": "data/peers/2026-12-03_peer_rs.csv",
-          "ok": true,
-          "reason": "",
-          "size": 800508,
-          "preview": "4996 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
-        }
-      ],
-      "preview": "4996 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
-    },
-    {
-      "key": "stock_book",
-      "title": "Stock book + green",
-      "date": "2026-12-03",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-12-03T11:49:41.448755-05:00",
-      "files": [
-        {
-          "path": "data/stock_book/2026-12-03_stock_book.after-freeze-1.json",
-          "ok": true,
-          "reason": "",
-          "size": 1491045,
-          "preview": "1d BUY ALEC, RKT, CDNA, VCYT, CRL \u00b7 SELL GORO, NCMI, JKS, ENPH, ENVX, XPEV, HUBG, CMRC"
-        },
-        {
-          "path": "data/stock_book/2026-12-03_green.json",
-          "ok": true,
-          "reason": "",
-          "size": 585,
-          "preview": "green 0 \u00b7 "
-        },
-        {
-          "path": "data/stock_book/2026-12-03_input_health.after-freeze-1.json",
-          "ok": true,
-          "reason": "",
-          "size": 2615,
-          "preview": "keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst"
-        },
-        {
-          "path": "data/stock_book/2026-12-03_suggestions.json",
-          "ok": true,
-          "reason": "",
-          "size": 12131,
+          "size": 33291,
           "preview": "2026-12-03 BUY ALEC, RKT, CDNA, VCYT, CRL \u00b7 SELL GORO, NCMI, JKS, ENPH, ENVX, XPEV, HUBG, CMRC"
         },
         {
-          "path": "data/stock_book/latest_suggestions.json",
+          "path": "data/day_board/latest.json",
           "ok": true,
           "reason": "",
-          "size": 12131,
+          "size": 1116,
+          "preview": "keys: date, generated_at, overall, ranker_ready, counts, dates, href, pages"
+        },
+        {
+          "path": "data/day_board/2026-12-03.after-freeze-1.json",
+          "ok": true,
+          "reason": "",
+          "size": 195119,
+          "preview": "keys: date, generated_at, overall, ranker_ready, blockers, counts, processes, news_mode, news_mode_reason, selections, lands, href"
+        },
+        {
+          "path": "data/day_board/2026-12-03_tickets.after-freeze-1.json",
+          "ok": true,
+          "reason": "",
+          "size": 153971,
           "preview": "2026-12-03 BUY ALEC, RKT, CDNA, VCYT, CRL \u00b7 SELL GORO, NCMI, JKS, ENPH, ENVX, XPEV, HUBG, CMRC"
         },
         {
-          "path": "01_daily/2026-12-03_stock_book.after-freeze-1.md",
+          "path": "data/day_board/strategy_tickets.json",
           "ok": true,
           "reason": "",
-          "size": 80169,
-          "preview": "# Stock book \u2014 2026-12-03\n_Generated 2026-12-03T11:49:28.555243-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+          "size": 846337,
+          "preview": "keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open"
+        },
+        {
+          "path": "data/day_board/2026-12-03_strategy_tickets.after-freeze-1.json",
+          "ok": true,
+          "reason": "",
+          "size": 846337,
+          "preview": "keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open"
+        },
+        {
+          "path": "data/factor_mine/morning_look/2026-12-03.json",
+          "ok": true,
+          "reason": "",
+          "size": 206205,
+          "preview": "keys: asof_commit, asof_committed_at, cutoff_et, date, n, read_from, rows"
+        },
+        {
+          "path": "data/day_board/today_strategies.json",
+          "ok": true,
+          "reason": "",
+          "size": 1200027,
+          "preview": "2026-12-03 BUY ALEC, RKT, CDNA, VCYT, CRL \u00b7 SELL GORO, NCMI, JKS, ENPH, ENVX, XPEV, HUBG, CMRC"
+        },
+        {
+          "path": "data/factor_mine/strategy_tickets.json",
+          "ok": true,
+          "reason": "",
+          "size": 846337,
+          "preview": "keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open"
+        },
+        {
+          "path": "dashboard/factor-mine/today.json",
+          "ok": true,
+          "reason": "",
+          "size": 153971,
+          "preview": "2026-12-03 BUY ALEC, RKT, CDNA, VCYT, CRL \u00b7 SELL GORO, NCMI, JKS, ENPH, ENVX, XPEV, HUBG, CMRC"
+        },
+        {
+          "path": "dashboard/factor-mine/strategy_tickets.json",
+          "ok": true,
+          "reason": "",
+          "size": 846150,
+          "preview": "keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open"
+        },
+        {
+          "path": "dashboard/factor-mine/today_strategies.json",
+          "ok": true,
+          "reason": "",
+          "size": 846150,
+          "preview": "keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open"
+        },
+        {
+          "path": "dashboard/today_strategies.json",
+          "ok": true,
+          "reason": "",
+          "size": 1200027,
+          "preview": "2026-12-03 BUY ALEC, RKT, CDNA, VCYT, CRL \u00b7 SELL GORO, NCMI, JKS, ENPH, ENVX, XPEV, HUBG, CMRC"
+        },
+        {
+          "path": "data/day_board/hold_live_px.json",
+          "ok": true,
+          "reason": "",
+          "size": 1542,
+          "preview": "keys: date, generated_at, featured, quote, banner, clock_rule, sleeves, n_lots, looker"
+        },
+        {
+          "path": "dashboard/factor-mine/hold_live_px.json",
+          "ok": true,
+          "reason": "",
+          "size": 1591,
+          "preview": "keys: date, generated_at, featured, quote, banner, clock_rule, sleeves, n_lots, looker"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-1.json",
+          "ok": true,
+          "reason": "",
+          "size": 281364,
+          "preview": "2026-11-04 BUY CDNA, BLFS, VEEV, ILMN, PRCH, LAUR, CNK, CHEF \u00b7 SELL NEOV, BIDU, ROIV, BAK, PAL, GFL, VNET, NOK"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-10.json",
+          "ok": true,
+          "reason": "",
+          "size": 1259490,
+          "preview": "2026-11-18 BUY UHS, PAYS, PSN, TTEC, VIV, VRSK, FTNT \u00b7 SELL QBTS, FLNC, QUBT, CWEN, FCEL, RGTI, METC, TE"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-11.json",
+          "ok": true,
+          "reason": "",
+          "size": 1362800,
+          "preview": "2026-11-18 BUY UHS, PAYS, PSN, TTEC, VIV, VRSK, FTNT \u00b7 SELL QBTS, FLNC, QUBT, CWEN, FCEL, RGTI, METC, TE"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-12.json",
+          "ok": true,
+          "reason": "",
+          "size": 1362800,
+          "preview": "2026-11-18 BUY UHS, PAYS, PSN, TTEC, VIV, VRSK, FTNT \u00b7 SELL QBTS, FLNC, QUBT, CWEN, FCEL, RGTI, METC, TE"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-13.json",
+          "ok": true,
+          "reason": "",
+          "size": 1362859,
+          "preview": "2026-11-18 BUY UHS, PAYS, PSN, TTEC, VIV, VRSK, FTNT \u00b7 SELL QBTS, FLNC, QUBT, CWEN, FCEL, RGTI, METC, TE"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-14.json",
+          "ok": true,
+          "reason": "",
+          "size": 1296957,
+          "preview": "2026-11-20 BUY PANW, OKTA, BOX, PM, RBRK, CON, PSN, CLBT \u00b7 SELL QBTS, TE, FLNC, METC, RGTI, FCEL, CWEN, EAF"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-15.json",
+          "ok": true,
+          "reason": "",
+          "size": 1402094,
+          "preview": "2026-11-20 BUY PANW, OKTA, BOX, PM, RBRK, CON, PSN, CLBT \u00b7 SELL QBTS, TE, FLNC, METC, RGTI, FCEL, CWEN, EAF"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-16.json",
+          "ok": true,
+          "reason": "",
+          "size": 1402094,
+          "preview": "2026-11-20 BUY PANW, OKTA, BOX, PM, RBRK, CON, PSN, CLBT \u00b7 SELL QBTS, TE, FLNC, METC, RGTI, FCEL, CWEN, EAF"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-17.json",
+          "ok": true,
+          "reason": "",
+          "size": 1402094,
+          "preview": "2026-11-20 BUY PANW, OKTA, BOX, PM, RBRK, CON, PSN, CLBT \u00b7 SELL QBTS, TE, FLNC, METC, RGTI, FCEL, CWEN, EAF"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-18.json",
+          "ok": true,
+          "reason": "",
+          "size": 1100402,
+          "preview": "2026-11-27 BUY A, ANF, RKT, EWTX, ADMA, RZLT, ALEC, XNCR \u00b7 SELL CSIQ, MSTR, RYDE, WRD, HYMC, BTDR, GORO, MUX"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-19.json",
+          "ok": true,
+          "reason": "",
+          "size": 1185294,
+          "preview": "2026-11-27 BUY A, ANF, RKT, EWTX, ADMA, RZLT, ALEC, XNCR \u00b7 SELL CSIQ, MSTR, RYDE, WRD, HYMC, BTDR, GORO, MUX"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-2.json",
+          "ok": true,
+          "reason": "",
+          "size": 1165723,
+          "preview": "2026-11-04 BUY CDNA, BLFS, VEEV, ILMN, PRCH, LAUR, CNK, TRU \u00b7 SELL NEOV, BIDU, ROIV, BAK, GFL, PAL, VNET, NFLX"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-20.json",
+          "ok": true,
+          "reason": "",
+          "size": 1191148,
+          "preview": "2026-11-27 BUY A, ANF, RKT, EWTX, ADMA, RZLT, ALEC, XNCR \u00b7 SELL CSIQ, MSTR, RYDE, WRD, HYMC, BTDR, GORO, MUX"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-3.json",
+          "ok": true,
+          "reason": "",
+          "size": 885881,
+          "preview": "2026-11-05 BUY XYZ, CDW, KD, JKHY, APPN, VRSN, DBX, MSFT \u00b7 SELL ENVX, AMKR, FCEL, METC, AMPX, EAF, HYLN, RGTI"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-4.json",
+          "ok": true,
+          "reason": "",
+          "size": 1462227,
+          "preview": "2026-11-10 BUY MGNI, TMDX, ETON, WRBY, ADPT, RBLX, SG, SEZL \u00b7 SELL XPRO, KOS, ACDC, BTU, VET, AESI, IEP, SOC"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-5.json",
+          "ok": true,
+          "reason": "",
+          "size": 1410192,
+          "preview": "2026-11-11 BUY HNST, HLF, CLX, PRCH, PFGC, TTD, GCT, ZETA \u00b7 SELL GTM, VSAT, ZS, ENPH, EXFY, ASTS, ECX, CGC"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-6.json",
+          "ok": true,
+          "reason": "",
+          "size": 1388700,
+          "preview": "2026-11-13 BUY PM, CON, NET, ARDT, ATEN \u00b7 SELL BLDP, FLNC, BEP, LTBR, CWEN, AXON, FMC, JBI"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-7.json",
+          "ok": true,
+          "reason": "",
+          "size": 1373415,
+          "preview": "2026-11-13 BUY PM, CON, NET, ARDT, ATEN \u00b7 SELL BLDP, FLNC, BEP, LTBR, CWEN, AXON, FMC, JBI"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-8.json",
+          "ok": true,
+          "reason": "",
+          "size": 1373415,
+          "preview": "2026-11-13 BUY PM, CON, NET, ARDT, ATEN \u00b7 SELL BLDP, FLNC, BEP, LTBR, CWEN, AXON, FMC, JBI"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-9.json",
+          "ok": true,
+          "reason": "",
+          "size": 1373578,
+          "preview": "2026-11-13 BUY PM, CON, NET, ARDT, ATEN \u00b7 SELL BLDP, FLNC, BEP, LTBR, CWEN, AXON, FMC, JBI"
         }
       ],
-      "preview": "1d BUY ALEC, RKT, CDNA, VCYT, CRL \u00b7 SELL GORO, NCMI, JKS, ENPH, ENVX, XPEV, HUBG, CMRC \u00b7 green 0 \u00b7  \u00b7 keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst \u00b7 2026-12-03 BUY ALEC, RKT, CDNA, VCYT, CRL \u00b7 SELL GORO, NCMI, JKS, ENPH, ENVX, XPEV, HUBG, CMRC \u00b7 2026-12-03 BUY ALEC, RKT, CDNA, VCYT, CRL \u00b7 SELL GORO, NCMI, JKS, ENPH, ENVX, XPEV, HUBG, CMRC \u00b7 # Stock book \u2014 2026-12-03\n_Generated 2026-12-03T11:49:28.555243-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+      "preview": "2026-12-03 BUY ALEC, RKT, CDNA, VCYT, CRL \u00b7 SELL GORO, NCMI, JKS, ENPH, ENVX, XPEV, HUBG, CMRC \u00b7 keys: date, generated_at, overall, ranker_ready, counts, dates, href, pages \u00b7 keys: date, generated_at, overall, ranker_ready, blockers, counts, processes, news_mode, news_mode_reason, selections, lands, href \u00b7 2026-12-03 BUY ALEC, RKT, CDNA, VCYT, CRL \u00b7 SELL GORO, NCMI, JKS, ENPH, ENVX, XPEV, HUBG, CMRC \u00b7 keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open \u00b7 keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open \u00b7 keys: asof_commit, asof_committed_at, cutoff_et, date, n, read_from, rows \u00b7 2026-12-03 BUY ALEC, RKT, CDNA, VCYT, CRL \u00b7 SELL GORO, NCMI, JKS, ENPH, ENVX, XPEV, HUBG, CMRC \u00b7 keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open \u00b7 2026-12-03 BUY ALEC, RKT, CDNA, VCYT, CRL \u00b7 SELL GORO, NCMI, JKS, ENPH, ENVX, XPEV, HUBG, CMRC \u00b7 keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open \u00b7 keys: date, generated_at, n, n_ok, famili"
     }
   ],
   "day_board": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"
