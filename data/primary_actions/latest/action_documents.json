@@ -1,5 +1,763 @@
 [
   {
+    "title": "UK-Andean countries committee documents",
+    "url": "https://www.gov.uk/government/publications/uk-andean-countries-committee-documents",
+    "native_id": "/government/publications/uk-andean-countries-committee-documents",
+    "published_at": "2026-12-03T15:41:52+00:00",
+    "published_raw": "2026-12-03T15:41:52Z",
+    "document_type": "decision",
+    "issuer": "Department for Business, Innovation, Science and Trade; Department for Business and Trade",
+    "issuer_ids": [
+      "uk-gov:department-for-business-innovation-science-and-trade",
+      "uk-gov:department-for-business-and-trade"
+    ],
+    "summary": "Decisions, documents and meeting minutes from UK-Andean countries committees.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Department for Business, Innovation, Science and Trade; Department for Business and Trade",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 13720,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Lime Tree Primary School: 3 December 2026",
+    "url": "https://www.gov.uk/government/publications/lime-tree-primary-school-3-december-2026",
+    "native_id": "/government/publications/lime-tree-primary-school-3-december-2026",
+    "published_at": "2026-12-03T14:46:01+00:00",
+    "published_raw": "2026-12-03T14:46:01Z",
+    "document_type": "decision",
+    "issuer": "Office of the Schools Adjudicator",
+    "issuer_ids": [
+      "uk-gov:office-of-the-schools-adjudicator"
+    ],
+    "summary": "The schools adjudicator’s variation decision about Lime Tree Primary School.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Office of the Schools Adjudicator",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 13721,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 148 - An act to expand the sharing of information with respect to suspected violations of intellectual property rights in trade.",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ148",
+    "native_id": "PLAW-119publ148",
+    "published_at": "2026-12-03T14:34:00+00:00",
+    "published_raw": "Thu, 03 Dec 2026 14:34:00 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 13751,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 149 - Veterans' Compensation Cost-of-Living Adjustment Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ149",
+    "native_id": "PLAW-119publ149",
+    "published_at": "2026-12-03T14:34:00+00:00",
+    "published_raw": "Thu, 03 Dec 2026 14:34:00 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 13750,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 147 - Strengthening America's Turning Point Act",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ147",
+    "native_id": "PLAW-119publ147",
+    "published_at": "2026-12-03T14:34:00+00:00",
+    "published_raw": "Thu, 03 Dec 2026 14:34:00 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 13749,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "UK's steel trade measure from 1 July 2026",
+    "url": "https://www.gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026",
+    "native_id": "/government/publications/uks-steel-trade-measure-from-1-july-2026",
+    "published_at": "2026-12-03T10:56:18+00:00",
+    "published_raw": "2026-12-03T10:56:18Z",
+    "document_type": "decision",
+    "issuer": "Department for Business, Innovation, Science and Trade; Department for Business and Trade",
+    "issuer_ids": [
+      "uk-gov:department-for-business-innovation-science-and-trade",
+      "uk-gov:department-for-business-and-trade"
+    ],
+    "summary": "Details about a new steel trade measure from 1 July 2026, which limits tariff-free steel import quota volumes.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Department for Business, Innovation, Science and Trade; Department for Business and Trade",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 8273,
+    "first_seen": "2026-11-03T20:18:37.164529+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "CAC Outcome: Unite the Union & Chester Cathedral",
+    "url": "https://www.gov.uk/government/publications/cac-outcome-unite-the-union-chester-cathedral",
+    "native_id": "/government/publications/cac-outcome-unite-the-union-chester-cathedral",
+    "published_at": "2026-12-03T10:31:15+00:00",
+    "published_raw": "2026-12-03T10:31:15Z",
+    "document_type": "decision",
+    "issuer": "Central Arbitration Committee",
+    "issuer_ids": [
+      "uk-gov:central-arbitration-committee"
+    ],
+    "summary": "Outcome(s) by the Central Arbitration Committee on an application from Unite the Union.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Central Arbitration Committee",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 13722,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Jurisdictional sift: Shaw v Royal College of Nursing",
+    "url": "https://www.gov.uk/government/publications/jurisdictional-sift-shaw-v-royal-college-of-nursing",
+    "native_id": "/government/publications/jurisdictional-sift-shaw-v-royal-college-of-nursing",
+    "published_at": "2026-12-03T09:58:28+00:00",
+    "published_raw": "2026-12-03T09:58:28Z",
+    "document_type": "decision",
+    "issuer": "Certification Officer",
+    "issuer_ids": [
+      "uk-gov:certification-officer"
+    ],
+    "summary": "This document contains the decision made by the Certification Officer in this case.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Certification Officer",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 13723,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Freedom of Information Act: Submission Update",
+    "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24452/freedom-of-information-act-submission-update",
+    "native_id": "2026-24452",
+    "published_at": "2026-12-03T00:00:00+00:00",
+    "published_raw": "2026-12-03",
+    "document_type": "Rule",
+    "issuer": "Personnel Management Office",
+    "issuer_ids": [
+      "us-fr:406"
+    ],
+    "summary": "This interim final rule (IFR) updates the Office of Personnel Management's (OPM) Freedom of Information Act (FOIA) submission procedures to remove obsolete mailing instructions and office addresses and instead to accept FOIA requests through the FOIA.gov portal, through OPM's online FOIA portal, or by email. It also makes conforming amendments to align OPM's procedures to statutory requirements.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24452.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Personnel Management Office",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 13704,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Safety Zone; Missouri River, Mile Marker 377.5-378, Parkville, MO",
+    "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24486/safety-zone-missouri-river-mile-marker-3775-378-parkville-mo",
+    "native_id": "2026-24486",
+    "published_at": "2026-12-03T00:00:00+00:00",
+    "published_raw": "2026-12-03",
+    "document_type": "Rule",
+    "issuer": "Homeland Security Department; Coast Guard",
+    "issuer_ids": [
+      "us-fr:227",
+      "us-fr:53"
+    ],
+    "summary": "The Coast Guard is establishing a temporary safety zone for navigable waters within a 300-foot radius the fireworks launch zone between mile markers 377.5 to 378 in the main channel of the Missouri River. The safety zone is to protect personnel, vessels, and the marine environment from potential hazards created by the fireworks display. Entry of vessels or persons into the zone is prohibited unless specifically authorized by the Captain of the Port Sector Upper Mississippi River or a designated representative.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24486.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Homeland Security Department; Coast Guard",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 13670,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Extension of Import Restrictions Imposed on Archaeological and Ethnological Material of Bolivia",
+    "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24487/extension-of-import-restrictions-imposed-on-archaeological-and-ethnological-material-of-bolivia",
+    "native_id": "2026-24487",
+    "published_at": "2026-12-03T00:00:00+00:00",
+    "published_raw": "2026-12-03",
+    "document_type": "Rule",
+    "issuer": "Homeland Security Department; U.S. Customs and Border Protection",
+    "issuer_ids": [
+      "us-fr:227",
+      "us-fr:501"
+    ],
+    "summary": "This document amends U.S. Customs and Border Protection (CBP) regulations to reflect the extension of import restrictions on certain categories of archaeological and ethnological material from the Plurinational State of Bolivia (Bolivia), which were originally imposed by Treasury Decision (T.D.) 01-86, and last extended by CBP Decision 21-18. The CBP regulations are being amended to reflect further extension of the import restrictions through December 4, 2031.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24487.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Homeland Security Department; U.S. Customs and Border Protection",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 13669,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Reef Fish Fishery of the Gulf of America; 2027 Red Grouper Commercial Quota Retention",
+    "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24490/reef-fish-fishery-of-the-gulf-of-america-2027-red-grouper-commercial-quota-retention",
+    "native_id": "2026-24490",
+    "published_at": "2026-12-03T00:00:00+00:00",
+    "published_raw": "2026-12-03",
+    "document_type": "Rule",
+    "issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
+    "issuer_ids": [
+      "us-fr:54",
+      "us-fr:361"
+    ],
+    "summary": "NMFS issues regulations to implement management measures described in a framework action under the Fishery Management Plan for the Reef Fish Resources of the Gulf (FMP), as prepared by the Gulf Council (Council). This final rule will withhold a portion of the commercial allocation of Gulf of America (Gulf) red grouper for the 2027 fishing year in anticipation of the upcoming rulemaking to implement Amendment 63 to the FMP (Amendment 63). If implemented by NMFS, Amendment 63 would establish a pilot program for setting aside a portion of the red grouper commercial quota for a quota pool. This final rule will withhold a portion of the red grouper commercial quota for the 2027 fishing year in the amount necessary to establish that quota pool. This withheld quota would otherwise be allocated to shareholders in the Individual Fishing Quota program for Gulf groupers and tilefishes (GT-IFQ) program on January 1, 2027.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24490.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 13666,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Uniform Compliance Date for Food Labeling Regulations",
+    "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24517/uniform-compliance-date-for-food-labeling-regulations",
+    "native_id": "2026-24517",
+    "published_at": "2026-12-03T00:00:00+00:00",
+    "published_raw": "2026-12-03",
+    "document_type": "Rule",
+    "issuer": "Health and Human Services Department; Food and Drug Administration",
+    "issuer_ids": [
+      "us-fr:221",
+      "us-fr:199"
+    ],
+    "summary": "The Food and Drug Administration (FDA or we) is establishing January 1, 2030, as the uniform compliance date for food labeling regulations that are published on or after January 1, 2027, and on or before December 31, 2028. We periodically announce uniform compliance dates for new food labeling requirements to minimize the economic impact of labeling changes.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24517.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Health and Human Services Department; Food and Drug Administration",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 13642,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Fraud Civil Remedies",
+    "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24537/fraud-civil-remedies",
+    "native_id": "2026-24537",
+    "published_at": "2026-12-03T00:00:00+00:00",
+    "published_raw": "2026-12-03",
+    "document_type": "Rule",
+    "issuer": "Commerce Department",
+    "issuer_ids": [
+      "us-fr:54"
+    ],
+    "summary": "This final rule updates the Department's administrative procedures for assessing penalties and recovering funds procured by fraud under departmental programs. This rule implements the Administrative False Claims Act of 1986, as amended by the National Defense Authorization Act (NDAA) for Fiscal Year 2025. This final rule implements the NDAA to reflect the updated penalty levels, new definitions, and the option for the Board of Contract Appeals judges to act as presiding officers. This final rule also makes minor clarifications and Department procedural changes.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24537.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Commerce Department",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 13623,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Reforming the High-Cost Program for an All-IP Future, Connect America Fund: A National Broadband Plan for our Future High-Cost Universal Support",
+    "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24570/reforming-the-high-cost-program-for-an-all-ip-future-connect-america-fund-a-national-broadband-plan",
+    "native_id": "2026-24570",
+    "published_at": "2026-12-03T00:00:00+00:00",
+    "published_raw": "2026-12-03",
+    "document_type": "Rule",
+    "issuer": "Federal Communications Commission",
+    "issuer_ids": [
+      "us-fr:161"
+    ],
+    "summary": "In this document, the Federal Communications Commission (the Commission) extends the support term for Alternative Connect America Cost Model (A-CAM) I carriers by two years, through December 31, 2028, aligning their support term with those of Revised A-CAM I and A-CAM II carriers. The extension applies to nine companies, at the holding- company level, and will result in the continued provision of approximately $8 million in annual high-cost support.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24570.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 13600,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Continuation of the National Emergency With Respect to Serious Human Rights Abuse and Corruption",
+    "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24614/continuation-of-the-national-emergency-with-respect-to-serious-human-rights-abuse-and-corruption",
+    "native_id": "2026-24614",
+    "published_at": "2026-12-03T00:00:00+00:00",
+    "published_raw": "2026-12-03",
+    "document_type": "Presidential Document",
+    "issuer": "Executive Office of the President",
+    "issuer_ids": [
+      "us-fr:538"
+    ],
+    "summary": "",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24614.pdf",
+    "source_metadata": {
+      "document_type": "Presidential Document",
+      "document_stage": "presidential_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Executive Office of the President",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 13596,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Continuation of the National Emergency With Respect to the Global Illicit Drug Trade",
+    "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24615/continuation-of-the-national-emergency-with-respect-to-the-global-illicit-drug-trade",
+    "native_id": "2026-24615",
+    "published_at": "2026-12-03T00:00:00+00:00",
+    "published_raw": "2026-12-03",
+    "document_type": "Presidential Document",
+    "issuer": "Executive Office of the President",
+    "issuer_ids": [
+      "us-fr:538"
+    ],
+    "summary": "",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24615.pdf",
+    "source_metadata": {
+      "document_type": "Presidential Document",
+      "document_stage": "presidential_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Executive Office of the President",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 13595,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "DCPD-2026DIGEST - Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/app/details/DCPD-2026DIGEST",
+    "native_id": "DCPD-2026DIGEST",
+    "published_at": "2026-12-02T21:25:00+00:00",
+    "published_raw": "Wed, 02 Dec 2026 21:25:00 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "presidential_document",
+      "document_stage": "presidential_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Compilation of Presidential Documents",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-dcpd",
+    "n": 2481,
+    "first_seen": "2026-10-16T05:53:15.995133+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "source_ids": [
+      "us-govinfo-dcpd"
+    ]
+  },
+  {
+    "title": "DCPD-202600722 - Remarks at a Make America Great Again Inc. Dinner and an Exchange With Reporters in Palm Beach, Florida",
+    "url": "https://www.govinfo.gov/app/details/DCPD-202600722",
+    "native_id": "DCPD-202600722",
+    "published_at": "2026-12-02T21:24:00+00:00",
+    "published_raw": "Wed, 02 Dec 2026 21:24:00 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "presidential_document",
+      "document_stage": "presidential_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Compilation of Presidential Documents",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-dcpd",
+    "n": 13753,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "source_ids": [
+      "us-govinfo-dcpd"
+    ]
+  },
+  {
+    "title": "DCPD-202600724 - Remarks During a Telerally for Texas Republican Candidates",
+    "url": "https://www.govinfo.gov/app/details/DCPD-202600724",
+    "native_id": "DCPD-202600724",
+    "published_at": "2026-12-02T21:24:00+00:00",
+    "published_raw": "Wed, 02 Dec 2026 21:24:00 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "presidential_document",
+      "document_stage": "presidential_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Compilation of Presidential Documents",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-dcpd",
+    "n": 13752,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "source_ids": [
+      "us-govinfo-dcpd"
+    ]
+  },
+  {
+    "title": "DCPD-2026CHECKLIST - Checklist of White House Press Releases",
+    "url": "https://www.govinfo.gov/app/details/DCPD-2026CHECKLIST",
+    "native_id": "DCPD-2026CHECKLIST",
+    "published_at": "2026-12-02T21:24:00+00:00",
+    "published_raw": "Wed, 02 Dec 2026 21:24:00 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "presidential_document",
+      "document_stage": "presidential_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Compilation of Presidential Documents",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-dcpd",
+    "n": 2477,
+    "first_seen": "2026-10-16T05:53:15.995133+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "source_ids": [
+      "us-govinfo-dcpd"
+    ]
+  },
+  {
+    "title": "DCPD-2026ACTSAPPROVED - Acts Approved by the President",
+    "url": "https://www.govinfo.gov/app/details/DCPD-2026ACTSAPPROVED",
+    "native_id": "DCPD-2026ACTSAPPROVED",
+    "published_at": "2026-12-02T21:24:00+00:00",
+    "published_raw": "Wed, 02 Dec 2026 21:24:00 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "presidential_document",
+      "document_stage": "presidential_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Compilation of Presidential Documents",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-dcpd",
+    "n": 2475,
+    "first_seen": "2026-10-16T05:53:15.995133+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "source_ids": [
+      "us-govinfo-dcpd"
+    ]
+  },
+  {
+    "title": "Acquisition of Ultra Cyber Limited by Airbus Defence Limited",
+    "url": "https://www.gov.uk/government/publications/acquisition-of-ultra-cyber-limited-by-airbus-defence-limited",
+    "native_id": "/government/publications/acquisition-of-ultra-cyber-limited-by-airbus-defence-limited",
+    "published_at": "2026-12-02T18:32:23+00:00",
+    "published_raw": "2026-12-02T18:32:23Z",
+    "document_type": "decision",
+    "issuer": "Cabinet Office",
+    "issuer_ids": [
+      "uk-gov:cabinet-office"
+    ],
+    "summary": "Acquisition of Ultra Cyber Limited by Airbus Defence Limited",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Cabinet Office",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 13724,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "CAC Outcome: Equality for Workers Union & Sandrock House Care Home",
+    "url": "https://www.gov.uk/government/publications/cac-outcome-equality-for-workers-union-sandrock-house-care-home",
+    "native_id": "/government/publications/cac-outcome-equality-for-workers-union-sandrock-house-care-home",
+    "published_at": "2026-12-02T14:44:15+00:00",
+    "published_raw": "2026-12-02T14:44:15Z",
+    "document_type": "decision",
+    "issuer": "Central Arbitration Committee",
+    "issuer_ids": [
+      "uk-gov:central-arbitration-committee"
+    ],
+    "summary": "Outcome(s) by the Central Arbitration Committee on an application from Equality for Workers Union.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Central Arbitration Committee",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 13725,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Rachel Reeves - former Chancellor of the Exchequer, HM Treasury - advice under the government’s Business Appointment Rules",
+    "url": "https://www.gov.uk/government/publications/rachel-reeves-former-chancellor-of-the-exchequer-hm-treasury-advice-under-the-governments-business-appointment-rules",
+    "native_id": "/government/publications/rachel-reeves-former-chancellor-of-the-exchequer-hm-treasury-advice-under-the-governments-business-appointment-rules",
+    "published_at": "2026-12-02T14:39:05+00:00",
+    "published_raw": "2026-12-02T14:39:05Z",
+    "document_type": "decision",
+    "issuer": "Independent Adviser on Ministerial Standards",
+    "issuer_ids": [
+      "uk-gov:independent-adviser-on-ministers-interests"
+    ],
+    "summary": "Advice provided to The Rt Hon Rachel Reeves MP, former Chancellor of the Exchequer at HM Treasury, on appointments and employment taken up within two years of leaving office",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Independent Adviser on Ministerial Standards",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 7370,
+    "first_seen": "2026-10-29T18:58:38.270102+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Lord Livermore - former Financial Secretary to the Treasury, HM Treasury - advice under the Business Appointment Rules",
+    "url": "https://www.gov.uk/government/publications/lord-livermore-former-financial-secretary-to-the-treasury-hm-treasury-advice-under-the-business-appointment-rules",
+    "native_id": "/government/publications/lord-livermore-former-financial-secretary-to-the-treasury-hm-treasury-advice-under-the-business-appointment-rules",
+    "published_at": "2026-12-02T14:38:32+00:00",
+    "published_raw": "2026-12-02T14:38:32Z",
+    "document_type": "decision",
+    "issuer": "Independent Adviser on Ministerial Standards",
+    "issuer_ids": [
+      "uk-gov:independent-adviser-on-ministers-interests"
+    ],
+    "summary": "Advice provided to Lord Livermore, former Financial Secretary to the Treasury, HM Treasury, on appointments and employment taken up within two years of leaving office",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Independent Adviser on Ministerial Standards",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 13726,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Woodlands Primary School: 2 December 2026",
+    "url": "https://www.gov.uk/government/publications/woodlands-primary-school-2-december-2026",
+    "native_id": "/government/publications/woodlands-primary-school-2-december-2026",
+    "published_at": "2026-12-02T14:08:12+00:00",
+    "published_raw": "2026-12-02T14:08:12Z",
+    "document_type": "decision",
+    "issuer": "Office of the Schools Adjudicator",
+    "issuer_ids": [
+      "uk-gov:office-of-the-schools-adjudicator"
+    ],
+    "summary": "The schools adjudicator’s admission variation decision about Woodlands Primary School.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Office of the Schools Adjudicator",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 13727,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
     "title": "Pipeline Screening Directions – 2026",
     "url": "https://www.gov.uk/government/publications/pipeline-screening-directions-2026",
     "native_id": "/government/publications/pipeline-screening-directions-2026",
@@ -23,7 +781,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 10821,
     "first_seen": "2026-11-17T21:46:57.732960+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -52,7 +810,65 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 13427,
     "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Wheatley Lane Methodist Primary School: 2 December 2026",
+    "url": "https://www.gov.uk/government/publications/wheatley-lane-methodist-primary-school-2-december-2026",
+    "native_id": "/government/publications/wheatley-lane-methodist-primary-school-2-december-2026",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "published_raw": "2026-12-02T00:00:00Z",
+    "document_type": "decision",
+    "issuer": "Office of the Schools Adjudicator",
+    "issuer_ids": [
+      "uk-gov:office-of-the-schools-adjudicator"
+    ],
+    "summary": "The schools adjudicator’s admission objection decision about Wheatley Lane Methodist Primary School.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Office of the Schools Adjudicator",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 13729,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Beis Yaakov Primary School: 2 December 2026",
+    "url": "https://www.gov.uk/government/publications/beis-yaakov-primary-school-2-december-2026",
+    "native_id": "/government/publications/beis-yaakov-primary-school-2-december-2026",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "published_raw": "2026-12-02T00:00:00Z",
+    "document_type": "decision",
+    "issuer": "Office of the Schools Adjudicator",
+    "issuer_ids": [
+      "uk-gov:office-of-the-schools-adjudicator"
+    ],
+    "summary": "The schools adjudicator’s admission objection decision about Beis Yaakov Primary School.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Office of the Schools Adjudicator",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 13728,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -82,7 +898,7 @@
     "primary_source_id": "us-federal-register",
     "n": 13364,
     "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -113,7 +929,7 @@
     "primary_source_id": "us-federal-register",
     "n": 13363,
     "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -144,7 +960,7 @@
     "primary_source_id": "us-federal-register",
     "n": 13359,
     "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -175,7 +991,7 @@
     "primary_source_id": "us-federal-register",
     "n": 13349,
     "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -206,7 +1022,7 @@
     "primary_source_id": "us-federal-register",
     "n": 13345,
     "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -236,7 +1052,7 @@
     "primary_source_id": "us-federal-register",
     "n": 13338,
     "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -267,7 +1083,7 @@
     "primary_source_id": "us-federal-register",
     "n": 13333,
     "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -298,7 +1114,7 @@
     "primary_source_id": "us-federal-register",
     "n": 13331,
     "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -328,7 +1144,7 @@
     "primary_source_id": "us-federal-register",
     "n": 13328,
     "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -358,7 +1174,7 @@
     "primary_source_id": "us-federal-register",
     "n": 13310,
     "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -388,7 +1204,7 @@
     "primary_source_id": "us-federal-register",
     "n": 13309,
     "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -418,7 +1234,7 @@
     "primary_source_id": "us-federal-register",
     "n": 13308,
     "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -442,7 +1258,7 @@
     "primary_source_id": "us-govinfo-dcpd",
     "n": 13473,
     "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "us-govinfo-dcpd"
     ]
@@ -466,7 +1282,7 @@
     "primary_source_id": "us-govinfo-plaw",
     "n": 13472,
     "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "us-govinfo-plaw"
     ]
@@ -495,7 +1311,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 13428,
     "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -524,7 +1340,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 13429,
     "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -553,7 +1369,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 13430,
     "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -582,7 +1398,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 13431,
     "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -611,7 +1427,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 13432,
     "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -640,7 +1456,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 13433,
     "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -669,7 +1485,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 3303,
     "first_seen": "2026-10-16T10:36:18.842579+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -693,7 +1509,7 @@
     "primary_source_id": "us-govinfo-plaw",
     "n": 13471,
     "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "us-govinfo-plaw"
     ]
@@ -717,7 +1533,7 @@
     "primary_source_id": "us-govinfo-plaw",
     "n": 13470,
     "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "us-govinfo-plaw"
     ]
@@ -741,7 +1557,7 @@
     "primary_source_id": "us-govinfo-plaw",
     "n": 13469,
     "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "us-govinfo-plaw"
     ]
@@ -770,7 +1586,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 8072,
     "first_seen": "2026-11-02T22:20:55.750782+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -799,7 +1615,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 2103,
     "first_seen": "2026-10-15T12:16:32.997656+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -828,7 +1644,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 13434,
     "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -857,7 +1673,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 4,
     "first_seen": "2026-10-15T10:17:11.133023+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -886,7 +1702,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 13435,
     "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -915,7 +1731,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 13436,
     "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -944,7 +1760,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 13437,
     "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -973,7 +1789,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 13438,
     "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -997,7 +1813,7 @@
     "primary_source_id": "us-govinfo-dcpd",
     "n": 13234,
     "first_seen": "2026-12-01T03:54:14.315486+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "us-govinfo-dcpd"
     ]
@@ -1021,7 +1837,7 @@
     "primary_source_id": "us-govinfo-dcpd",
     "n": 13233,
     "first_seen": "2026-12-01T03:54:14.315486+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "us-govinfo-dcpd"
     ]
@@ -1045,7 +1861,7 @@
     "primary_source_id": "us-govinfo-dcpd",
     "n": 13232,
     "first_seen": "2026-12-01T03:54:14.315486+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "us-govinfo-dcpd"
     ]
@@ -1069,7 +1885,7 @@
     "primary_source_id": "us-govinfo-plaw",
     "n": 5409,
     "first_seen": "2026-10-19T19:21:25.980956+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "us-govinfo-plaw"
     ]
@@ -1098,7 +1914,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 13201,
     "first_seen": "2026-12-01T03:54:14.315486+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1127,7 +1943,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 13439,
     "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-03T15:53:56.599015+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1159,434 +1975,6 @@
     "last_seen": "2026-12-01T03:54:14.315486+00:00",
     "source_ids": [
       "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "CAC Outcome: RMT & London Waterbus Company Limited",
-    "url": "https://www.gov.uk/government/publications/cac-outcome-rmt-london-waterbus-company-limited",
-    "native_id": "/government/publications/cac-outcome-rmt-london-waterbus-company-limited",
-    "published_at": "2026-11-30T15:47:17+00:00",
-    "published_raw": "2026-11-30T15:47:17Z",
-    "document_type": "decision",
-    "issuer": "Central Arbitration Committee",
-    "issuer_ids": [
-      "uk-gov:central-arbitration-committee"
-    ],
-    "summary": "Outcome(s) by the Central Arbitration Committee on an application from RMT.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Central Arbitration Committee",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 7106,
-    "first_seen": "2026-10-28T19:21:07.640451+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Avalon Field Development",
-    "url": "https://www.gov.uk/government/publications/avalon-environmental-statement",
-    "native_id": "/government/publications/avalon-environmental-statement",
-    "published_at": "2026-11-30T14:09:13+00:00",
-    "published_raw": "2026-11-30T14:09:13Z",
-    "document_type": "decision",
-    "issuer": "Offshore Petroleum Regulator for Environment and Decommissioning",
-    "issuer_ids": [
-      "uk-gov:offshore-petroleum-regulator-for-environment-and-decommissioning"
-    ],
-    "summary": "Project Summary",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Offshore Petroleum Regulator for Environment and Decommissioning",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 13203,
-    "first_seen": "2026-12-01T03:54:14.315486+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Brookside Primary School: 30 November 2026",
-    "url": "https://www.gov.uk/government/publications/brookside-primary-school-30-november-2026",
-    "native_id": "/government/publications/brookside-primary-school-30-november-2026",
-    "published_at": "2026-11-30T00:00:00+00:00",
-    "published_raw": "2026-11-30T00:00:00Z",
-    "document_type": "decision",
-    "issuer": "Office of the Schools Adjudicator",
-    "issuer_ids": [
-      "uk-gov:office-of-the-schools-adjudicator"
-    ],
-    "summary": "The schools adjudicator’s admission variation decision about Brookside Primary School.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Office of the Schools Adjudicator",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 13440,
-    "first_seen": "2026-12-02T11:50:14.146778+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Data Reporting Requirements for Certain Event Contracts",
-    "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24209/data-reporting-requirements-for-certain-event-contracts",
-    "native_id": "2026-24209",
-    "published_at": "2026-11-30T00:00:00+00:00",
-    "published_raw": "2026-11-30",
-    "document_type": "Rule",
-    "issuer": "Commodity Futures Trading Commission",
-    "issuer_ids": [
-      "us-fr:77"
-    ],
-    "summary": "The Commodity Futures Trading Commission (\"Commission\" or \"CFTC\") is finalizing revisions to the Commission's regulations that set forth an alternate framework for reporting of data for certain fully collateralized event contracts (the \"Final Rule\"). These revisions require certain reporting markets, futures commission merchants, clearing members, and foreign brokers to report certain event contracts pursuant to the regulations in parts 15 through 18 rather than the reporting regulations contained in certain sections of parts 38, 39, 43 and 45.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24209.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Commodity Futures Trading Commission",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 13137,
-    "first_seen": "2026-11-30T09:53:56.718352+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Medical Devices; Gastroenterology-Urology Devices; Classification of the Gastrointestinal Capsule Endoscopy Analysis Software Device",
-    "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24213/medical-devices-gastroenterology-urology-devices-classification-of-the-gastrointestinal-capsule",
-    "native_id": "2026-24213",
-    "published_at": "2026-11-30T00:00:00+00:00",
-    "published_raw": "2026-11-30",
-    "document_type": "Rule",
-    "issuer": "Health and Human Services Department; Food and Drug Administration",
-    "issuer_ids": [
-      "us-fr:221",
-      "us-fr:199"
-    ],
-    "summary": "The Food and Drug Administration (FDA) is classifying the gastrointestinal capsule endoscopy analysis software device into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the gastrointestinal capsule endoscopy analysis software device. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24213.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Health and Human Services Department; Food and Drug Administration",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 13133,
-    "first_seen": "2026-11-30T09:53:56.718352+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Medical Devices; Radiology Devices; Classification of the Post-Ablation Tissue Response Prediction Software",
-    "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24214/medical-devices-radiology-devices-classification-of-the-post-ablation-tissue-response-prediction",
-    "native_id": "2026-24214",
-    "published_at": "2026-11-30T00:00:00+00:00",
-    "published_raw": "2026-11-30",
-    "document_type": "Rule",
-    "issuer": "Health and Human Services Department; Food and Drug Administration",
-    "issuer_ids": [
-      "us-fr:221",
-      "us-fr:199"
-    ],
-    "summary": "The Food and Drug Administration (FDA) is classifying the post-ablation tissue response prediction software into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the post-ablation tissue response prediction software. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24214.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Health and Human Services Department; Food and Drug Administration",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 13132,
-    "first_seen": "2026-11-30T09:53:56.718352+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments",
-    "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24215/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures",
-    "native_id": "2026-24215",
-    "published_at": "2026-11-30T00:00:00+00:00",
-    "published_raw": "2026-11-30",
-    "document_type": "Rule",
-    "issuer": "Transportation Department; Federal Aviation Administration",
-    "issuer_ids": [
-      "us-fr:492",
-      "us-fr:159"
-    ],
-    "summary": "This rule establishes, amends, suspends, or removes Standard Instrument Approach Procedures (SIAPS) and associated Takeoff Minimums and Obstacle Departure procedures (ODPs) for operations at certain airports. These regulatory actions are needed because of the adoption of new or revised criteria, or because of changes occurring in the National Airspace System, such as the commissioning of new navigational facilities, adding new obstacles, or changing air traffic requirements. These changes are designed to provide safe and efficient use of the navigable airspace and to promote safe flight operations under instrument flight rules at the affected airports.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24215.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Transportation Department; Federal Aviation Administration",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 13131,
-    "first_seen": "2026-11-30T09:53:56.718352+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments",
-    "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24216/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures",
-    "native_id": "2026-24216",
-    "published_at": "2026-11-30T00:00:00+00:00",
-    "published_raw": "2026-11-30",
-    "document_type": "Rule",
-    "issuer": "Transportation Department; Federal Aviation Administration",
-    "issuer_ids": [
-      "us-fr:492",
-      "us-fr:159"
-    ],
-    "summary": "This rule amends, suspends, or removes Standard Instrument Approach Procedures (SIAPs) and associated Takeoff Minimums and Obstacle Departure Procedures for operations at certain airports. These regulatory actions are needed because of the adoption of new or revised criteria, or because of changes occurring in the National Airspace System, such as the commissioning of new navigational facilities, adding new obstacles, or changing air traffic requirements. These changes are designed to provide for the safe and efficient use of the navigable airspace and to promote safe flight operations under instrument flight rules at the affected airports.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24216.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Transportation Department; Federal Aviation Administration",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 13130,
-    "first_seen": "2026-11-30T09:53:56.718352+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "The Safer Affordable Fuel-Efficient (SAFE) Vehicles Rule III for Model Years 2022 to 2031 Passenger Cars and Light Trucks; Correction",
-    "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24227/the-safer-affordable-fuel-efficient-safe-vehicles-rule-iii-for-model-years-2022-to-2031-passenger",
-    "native_id": "2026-24227",
-    "published_at": "2026-11-30T00:00:00+00:00",
-    "published_raw": "2026-11-30",
-    "document_type": "Rule",
-    "issuer": "Transportation Department; National Highway Traffic Safety Administration",
-    "issuer_ids": [
-      "us-fr:492",
-      "us-fr:345"
-    ],
-    "summary": "This document corrects technical errors in the final rule that appeared in the Federal Register on September 30, 2026, entitled \"The Safer Affordable Fuel-Efficient (SAFE) Vehicles Rule III for Model Years 2022 to 2031 Passenger Cars and Light Trucks.\" That document finalized amendments to fuel economy standards for light-duty vehicles for model years (MYs) 2022-2026 and MYs 2027-2031. The final rule also finalized amendments to compliance aspects of the program, including to vehicle classification and other compliance pathways.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24227.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Transportation Department; National Highway Traffic Safety Administration",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 13119,
-    "first_seen": "2026-11-30T09:53:56.718352+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Magnuson-Stevens Act Provisions; Fisheries Off West Coast States; Pacific Coast Groundfish Fishery; Pacific Coast Groundfish Fishery Management Plan; Amendment 38; 2027-28 Biennial Specifications and Management Measures",
-    "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24262/magnuson-stevens-act-provisions-fisheries-off-west-coast-states-pacific-coast-groundfish-fishery",
-    "native_id": "2026-24262",
-    "published_at": "2026-11-30T00:00:00+00:00",
-    "published_raw": "2026-11-30",
-    "document_type": "Rule",
-    "issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
-    "issuer_ids": [
-      "us-fr:54",
-      "us-fr:361"
-    ],
-    "summary": "This rule implements 2027-28 harvest specifications and management measures for groundfish caught in the U.S. exclusive economic zone (EEZ) seaward of Washington, Oregon, and California, consistent with the Magnuson-Stevens Fishery Conservation and Management Act (MSA) and the Pacific Coast Groundfish Fishery Management Plan (Groundfish FMP). This rule also includes regulations to implement amendment 38 to the Groundfish FMP, which removes rebuilding plan requirements for yelloweye rockfish and California quillback rockfish. Lastly, this rule includes regulations that modify select fishery closures that apply to both groundfish and Pacific halibut.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24262.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 13101,
-    "first_seen": "2026-11-30T09:53:56.718352+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "International Competitive Services Product and Price Changes",
-    "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24269/international-competitive-services-product-and-price-changes",
-    "native_id": "2026-24269",
-    "published_at": "2026-11-30T00:00:00+00:00",
-    "published_raw": "2026-11-30",
-    "document_type": "Rule",
-    "issuer": "Postal Service",
-    "issuer_ids": [
-      "us-fr:410"
-    ],
-    "summary": "The Postal Service is revising Mailing Standards of the United States Postal Service, International Mail Manual (IMM[supreg]), and Notice 123, Price List, to reflect prices, product features, and classification changes to Competitive Services and other changes, as established by the Governors of the Postal Service.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24269.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Postal Service",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 13094,
-    "first_seen": "2026-11-30T09:53:56.718352+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Appraisals for Higher-Priced Mortgage Loans Exemption Threshold",
-    "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24344/appraisals-for-higher-priced-mortgage-loans-exemption-threshold",
-    "native_id": "2026-24344",
-    "published_at": "2026-11-30T00:00:00+00:00",
-    "published_raw": "2026-11-30",
-    "document_type": "Rule",
-    "issuer": "Treasury Department; Comptroller of the Currency; Federal Reserve System; Consumer Financial Protection Bureau",
-    "issuer_ids": [
-      "us-fr:497",
-      "us-fr:80",
-      "us-fr:188",
-      "us-fr:573"
-    ],
-    "summary": "The OCC, the Board, and the Bureau are finalizing amendments to the official interpretations for their regulations that implement section 129H of the Truth in Lending Act (TILA). Section 129H of TILA establishes special appraisal requirements for \"higher-risk mortgages,\" termed \"higher-priced mortgage loans\" or \"HPMLs\" in the agencies' regulations. The regulations provide that transactions of $25,000 or less are exempt from these requirements, adjusted annually based on any annual percentage increase in the Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI-W). Based on the CPI-W in effect as of June 1, 2026, the exemption threshold will increase from $34,200 to $35,500, effective January 1, 2027.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24344.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Treasury Department; Comptroller of the Currency; Federal Reserve System; Consumer Financial Protection Bureau",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 13039,
-    "first_seen": "2026-11-30T09:53:56.718352+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Consumer Leasing (Regulation M)",
-    "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24345/consumer-leasing-regulation-m",
-    "native_id": "2026-24345",
-    "published_at": "2026-11-30T00:00:00+00:00",
-    "published_raw": "2026-11-30",
-    "document_type": "Rule",
-    "issuer": "Federal Reserve System; Consumer Financial Protection Bureau",
-    "issuer_ids": [
-      "us-fr:188",
-      "us-fr:573"
-    ],
-    "summary": "The Board and the Bureau (collectively, Agencies) are finalizing amendments to the official interpretations for the Agencies' regulations that implement the Consumer Leasing Act (CLA). The Dodd- Frank Wall Street Reform and Consumer Protection Act (Dodd-Frank Act) amended the CLA to require that the dollar threshold for exempt consumer leases be adjusted annually by the annual percentage increase in the Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI-W). Based on the annual percentage increase in the CPI-W as of June 1, 2026, the exemption threshold will increase from $73,400 to $76,300, effective January 1, 2027. Because the Dodd-Frank Act also requires similar adjustments in the Truth in Lending Act's threshold for exempt consumer credit transactions, the Agencies are making similar amendments to each of their respective regulations implementing the Truth in Lending Act elsewhere in the Rules section of this issue of the Federal Register.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24345.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Reserve System; Consumer Financial Protection Bureau",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 13038,
-    "first_seen": "2026-11-30T09:53:56.718352+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Truth in Lending (Regulation Z)",
-    "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24346/truth-in-lending-regulation-z",
-    "native_id": "2026-24346",
-    "published_at": "2026-11-30T00:00:00+00:00",
-    "published_raw": "2026-11-30",
-    "document_type": "Rule",
-    "issuer": "Federal Reserve System; Consumer Financial Protection Bureau",
-    "issuer_ids": [
-      "us-fr:188",
-      "us-fr:573"
-    ],
-    "summary": "The Board and the Bureau (collectively, Agencies) are publishing final rules amending the official interpretations for the Agencies' regulations that implement the Truth in Lending Act (TILA). The Dodd-Frank Wall Street Reform and Consumer Protection Act (Dodd- Frank Act) amended TILA to require that the dollar threshold for exempt consumer credit transactions be adjusted annually by the annual percentage increase in the Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI-W). Based on the annual percentage increase in the CPI-W as of June 1, 2026, the exemption threshold will increase from $73,400 to $76,300 effective January 1, 2027. Because the Dodd- Frank Act also requires similar adjustments in the Consumer Leasing Act's threshold for exempt consumer leases, the Agencies are making similar amendments to each of their respective regulations implementing the Consumer Leasing Act elsewhere in the Rules section of this issue of the Federal Register.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24346.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Reserve System; Consumer Financial Protection Bureau",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 13037,
-    "first_seen": "2026-11-30T09:53:56.718352+00:00",
-    "last_seen": "2026-12-02T11:50:14.146778+00:00",
-    "source_ids": [
-      "us-federal-register"
     ]
   }
 ]
