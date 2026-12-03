@@ -1,12 +1,12 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T05:05:32.248014-05:00",
+  "generated_at": "2026-12-03T05:05:51.770916-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
     "ok": 4,
-    "partial": 3,
-    "fail": 1,
+    "partial": 4,
+    "fail": 0,
     "n": 8
   },
   "buy_1d": [],
@@ -15,31 +15,6 @@
   "general": {},
   "sectors": {},
   "lands": [
-    {
-      "key": "finviz_digest",
-      "title": "Finviz digest",
-      "date": "2026-12-03",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-12-03T05:03:17.703398-05:00",
-      "files": [
-        {
-          "path": "01_daily/news/2026-12-03_finviz_digest.json",
-          "ok": true,
-          "reason": "",
-          "size": 88499,
-          "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample"
-        },
-        {
-          "path": "01_daily/news/2026-12-03_finviz_digest.md",
-          "ok": true,
-          "reason": "",
-          "size": 11789,
-          "preview": "# Finviz Daily Digest \u2014 2026-12-03\n_Generated 2026-12-03T04:49:04.063938-05:00 \u00b7 export=data/exports/finviz_2026-12-02.csv \u00b7 ticker digests=1072 \u00b7 high-signal=200_"
-        }
-      ],
-      "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample \u00b7 # Finviz Daily Digest \u2014 2026-12-03\n_Generated 2026-12-03T04:49:04.063938-05:00 \u00b7 export=data/exports/finviz_2026-12-02.csv \u00b7 ticker digests=1072 \u00b7 high-signal=200_"
-    },
     {
       "key": "map_heat",
       "title": "Map heat tables",
@@ -200,6 +175,31 @@
         }
       ],
       "preview": "raw=7617 usable=563 single=499 \u00b7 Pictet Says US 10-Year Yield May Briefly Hit 5.5% Before Sliding - Bloomberg.com | Euro zone inflation eases from three-year high \u2014 but rate hike still looms | Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower | Moment missile hits central Kyiv | Iran war live: Houthi missile debris hits Riyadh office tower; four injured \u00b7 # News Parse v2 \u2014 2026-12-03T05:05:21.189868-05:00\nWindow\u224848h | news_mode=on | raw=7617 | usable=563 | single_name=499 | noise_dropped=6394\nusable polarity={'+': 29, '-': 105, 'mixed': 4, 'neutral': 425}"
+    },
+    {
+      "key": "news_actions",
+      "title": "News actions",
+      "date": "2026-12-03",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-03T05:05:50.697238-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-12-03_actions.json",
+          "ok": true,
+          "reason": "",
+          "size": 67096,
+          "preview": "keys: generated_at, hours, raw_headlines, news_source, news_mode, unique_events, universe_rows, interactions, reasoned_events, edge_actions, ticker_actions, judge_tickers"
+        },
+        {
+          "path": "01_daily/news/2026-12-03_actions.md",
+          "ok": true,
+          "reason": "",
+          "size": 15595,
+          "preview": "# News \u2192 Actions v4 (full framework) \u2014 2026-12-03T05:05:50.680388-05:00\nraw=7616 unique_events=7 tickers=76"
+        }
+      ],
+      "preview": "keys: generated_at, hours, raw_headlines, news_source, news_mode, unique_events, universe_rows, interactions, reasoned_events, edge_actions, ticker_actions, judge_tickers \u00b7 # News \u2192 Actions v4 (full framework) \u2014 2026-12-03T05:05:50.680388-05:00\nraw=7616 unique_events=7 tickers=76"
     }
   ],
   "day_board": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"
