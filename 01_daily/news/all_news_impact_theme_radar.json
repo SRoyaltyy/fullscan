@@ -12,97 +12,97 @@
     }
   },
   "watermark": {
-    "deterministic::news_impact_v2::theme_radar_elite": 79184
+    "deterministic::news_impact_v2::theme_radar_elite": 81502
   },
   "funnel": {
-    "elite_raw_titles": 750882,
-    "unique": 79184,
-    "non_weather": 34379,
-    "reaction_in_title": 1400,
-    "impulse_updown_listed": 18018,
+    "elite_raw_titles": 769953,
+    "unique": 81502,
+    "non_weather": 34842,
+    "reaction_in_title": 1440,
+    "impulse_updown_listed": 18165,
     "graded_articles": {
-      "0-1d": 2079,
-      "2d": 2075,
-      "3d": 2072,
-      "4d": 2061,
-      "5d": 2044,
-      "1-4w": 10762
+      "0-1d": 2122,
+      "2d": 2088,
+      "3d": 2077,
+      "4d": 2070,
+      "5d": 2057,
+      "1-4w": 11058
     }
   },
   "hit_rates": {
     "0-1d": {
-      "hits": 1869,
-      "n_calls": 3808,
-      "hit_rate": 0.4908,
-      "graded_articles": 2079
+      "hits": 1892,
+      "n_calls": 3857,
+      "hit_rate": 0.4905,
+      "graded_articles": 2122
     },
     "2d": {
-      "hits": 1819,
-      "n_calls": 3799,
+      "hits": 1826,
+      "n_calls": 3814,
       "hit_rate": 0.4788,
-      "graded_articles": 2075
+      "graded_articles": 2088
     },
     "3d": {
       "hits": 1749,
-      "n_calls": 3795,
-      "hit_rate": 0.4609,
-      "graded_articles": 2072
+      "n_calls": 3803,
+      "hit_rate": 0.4599,
+      "graded_articles": 2077
     },
     "4d": {
-      "hits": 1775,
-      "n_calls": 3782,
-      "hit_rate": 0.4693,
-      "graded_articles": 2061
+      "hits": 1780,
+      "n_calls": 3795,
+      "hit_rate": 0.469,
+      "graded_articles": 2070
     },
     "5d": {
-      "hits": 1780,
-      "n_calls": 3747,
-      "hit_rate": 0.475,
-      "graded_articles": 2044
+      "hits": 1795,
+      "n_calls": 3778,
+      "hit_rate": 0.4751,
+      "graded_articles": 2057
     },
     "1-4w": {
-      "hits": 7486,
-      "n_calls": 16206,
-      "hit_rate": 0.4619,
-      "graded_articles": 10762
+      "hits": 7639,
+      "n_calls": 16549,
+      "hit_rate": 0.4616,
+      "graded_articles": 11058
     }
   },
   "hit_rates_broad_short": {
     "0-1d": {
-      "hits": 9628,
-      "n_calls": 19684,
+      "hits": 9686,
+      "n_calls": 19803,
       "hit_rate": 0.4891,
-      "graded_articles": 13552
+      "graded_articles": 13653
     },
     "2d": {
-      "hits": 9795,
-      "n_calls": 19668,
+      "hits": 9809,
+      "n_calls": 19697,
       "hit_rate": 0.498,
-      "graded_articles": 13542
+      "graded_articles": 13566
     },
     "3d": {
-      "hits": 9744,
-      "n_calls": 19657,
-      "hit_rate": 0.4957,
-      "graded_articles": 13533
+      "hits": 9747,
+      "n_calls": 19672,
+      "hit_rate": 0.4955,
+      "graded_articles": 13541
     },
     "4d": {
-      "hits": 9744,
-      "n_calls": 19601,
-      "hit_rate": 0.4971,
-      "graded_articles": 13500
+      "hits": 9764,
+      "n_calls": 19650,
+      "hit_rate": 0.4969,
+      "graded_articles": 13524
     },
     "5d": {
-      "hits": 9634,
-      "n_calls": 19519,
-      "hit_rate": 0.4936,
-      "graded_articles": 13448
+      "hits": 9672,
+      "n_calls": 19588,
+      "hit_rate": 0.4938,
+      "graded_articles": 13491
     }
   },
   "rippers": {
     "0-1d": {
-      "ge_5_n": 1049,
-      "ge_10_n": 579,
+      "ge_5_n": 1053,
+      "ge_10_n": 581,
       "ge_5": [
         {
           "ticker": "ADMA",
@@ -375,6 +375,15 @@
           "event_class": "dilution"
         },
         {
+          "ticker": "SCNI",
+          "direction": "down",
+          "ret": -9.72,
+          "entry_date": "2026-10-16",
+          "published_at": "2026-10-16 08:00:00",
+          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
+          "event_class": "dilution"
+        },
+        {
           "ticker": "ICFI",
           "direction": "up",
           "ret": 9.71,
@@ -400,15 +409,6 @@
           "published_at": "2026-08-07 01:12:13",
           "title": "Innovate Corp (VATE) (Q2 2026) Earnings Call Highlights: Record Infrastructure Performance and ...",
           "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "SCNI",
-          "direction": "down",
-          "ret": -9.68,
-          "entry_date": "2026-10-16",
-          "published_at": "2026-10-16 08:00:00",
-          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
-          "event_class": "dilution"
         },
         {
           "ticker": "APPN",
@@ -582,6 +582,15 @@
           "event_class": "market_structure"
         },
         {
+          "ticker": "RBBN",
+          "direction": "up",
+          "ret": 9.48,
+          "entry_date": "2026-12-01",
+          "published_at": "2026-12-01 08:00:00",
+          "title": "CC Communications Selects Ribbon to Build High-Capacity Data Center Interconnect Network",
+          "event_class": "capacity"
+        },
+        {
           "ticker": "TNON",
           "direction": "down",
           "ret": -9.47,
@@ -625,15 +634,6 @@
           "published_at": "2026-11-04 16:15:13",
           "title": "BlueLinx Beats On Price And Structural Margins, But Falling Specialty Volumes And A Softer Q4 Outlook Cloud The Quarter",
           "event_class": "guidance"
-        },
-        {
-          "ticker": "MDXH",
-          "direction": "down",
-          "ret": -9.44,
-          "entry_date": "2026-10-30",
-          "published_at": "2026-10-29 16:00:00",
-          "title": "Mdxhealth to Release Third Quarter 2026 Financial Results on November 12",
-          "event_class": "print_vs_priced"
         },
         {
           "ticker": "VPG",
@@ -1707,6 +1707,15 @@
           "event_class": "guidance"
         },
         {
+          "ticker": "DBI",
+          "direction": "down",
+          "ret": -8.55,
+          "entry_date": "2026-12-02",
+          "published_at": "2026-12-01 14:56:00",
+          "title": "Designer Brands faces earnings misses and guidance downgrade, UBS warns",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "NTWK",
           "direction": "up",
           "ret": 8.53,
@@ -2181,6 +2190,15 @@
           "entry_date": "2026-11-05",
           "published_at": "2026-11-05 09:00:05",
           "title": "The unanswered questions for Elon Musk as he sets out to take on Big Wireless",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "HMR",
+          "direction": "down",
+          "ret": -8.23,
+          "entry_date": "2026-12-01",
+          "published_at": "2026-11-30 11:10:47",
+          "title": "Heidmar Posts Record Profit And A Big EPS Beat, But A Revenue Miss And A Cooler Freight Outlook Complicate The Story",
           "event_class": "print_vs_priced"
         },
         {
@@ -4965,6 +4983,15 @@
           "event_class": "guidance"
         },
         {
+          "ticker": "TOVX",
+          "direction": "up",
+          "ret": 6.67,
+          "entry_date": "2026-11-12",
+          "published_at": "2026-11-12 08:09:21",
+          "title": "Theriva Biologics: Q3 Earnings Snapshot",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "UAMY",
           "direction": "down",
           "ret": -6.67,
@@ -4990,6 +5017,15 @@
           "published_at": "2026-10-29 08:06:21",
           "title": "Telesat: Q3 Earnings Snapshot",
           "event_class": "guidance"
+        },
+        {
+          "ticker": "AESI",
+          "direction": "up",
+          "ret": 6.63,
+          "entry_date": "2026-12-02",
+          "published_at": "2026-12-01 17:12:00",
+          "title": "MongoDB Stock Tripped Up by Slowing Growth After Earnings Beat",
+          "event_class": "print_vs_priced"
         },
         {
           "ticker": "AHCO",
@@ -7296,15 +7332,6 @@
           "event_class": "print_vs_priced"
         },
         {
-          "ticker": "MDXH",
-          "direction": "down",
-          "ret": -5.63,
-          "entry_date": "2026-11-05",
-          "published_at": "2026-11-04 18:07:21",
-          "title": "MDxHealth Faces Credibility Test After Pre-Announced Revenue Miss And Suspended 2026 Outlook",
-          "event_class": "print_vs_priced"
-        },
-        {
           "ticker": "NBIS",
           "direction": "up",
           "ret": 5.63,
@@ -7455,6 +7482,15 @@
           "entry_date": "2026-11-10",
           "published_at": "2026-11-09 16:14:59",
           "title": "The Trade Desk: Q3 Earnings Snapshot",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "TCOM",
+          "direction": "up",
+          "ret": 5.61,
+          "entry_date": "2026-12-02",
+          "published_at": "2026-12-01 17:10:05",
+          "title": "Trip.com: Q3 Earnings Snapshot",
           "event_class": "print_vs_priced"
         },
         {
@@ -10997,6 +11033,15 @@
           "event_class": "guidance"
         },
         {
+          "ticker": "NTSK",
+          "direction": "up",
+          "ret": 17.52,
+          "entry_date": "2026-12-03",
+          "published_at": "2026-12-02 16:16:47",
+          "title": "Netskope: Fiscal Q3 Earnings Snapshot",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "KDK",
           "direction": "up",
           "ret": 17.43,
@@ -11094,6 +11139,15 @@
           "published_at": "2026-08-11 09:27:01",
           "title": "Earnings To Watch: Southland Holdings Inc (SLND) Q2 2026 -- GF Value Sees 321% Upside",
           "event_class": "gate"
+        },
+        {
+          "ticker": "DXLG",
+          "direction": "down",
+          "ret": -17.15,
+          "entry_date": "2026-12-03",
+          "published_at": "2026-12-03 07:08:09",
+          "title": "Destination XL: Fiscal Q3 Earnings Snapshot",
+          "event_class": "print_vs_priced"
         },
         {
           "ticker": "CBAT",
@@ -11319,6 +11373,15 @@
           "published_at": "2026-11-04 16:25:20",
           "title": "Mayville Engineering Misses The Whisper As Datacenter Demand Surges But Profit And Cash Guidance Slip Again",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "GFAI",
+          "direction": "up",
+          "ret": 16.34,
+          "entry_date": "2026-11-30",
+          "published_at": "2026-11-30 08:30:00",
+          "title": "Guardforce AI Signs Agreement to Subscribe for 60% Interest of Leyo to Build DVGO's AI-Native Service Provider Network",
+          "event_class": "capacity"
         },
         {
           "ticker": "BHC",
@@ -11670,15 +11733,6 @@
           "published_at": "2026-08-04 16:05:00",
           "title": "Thryv to Host Virtual Investor Product Demo for New Growth Platform on Aug. 6, 2026",
           "event_class": "guidance"
-        },
-        {
-          "ticker": "FCHL",
-          "direction": "down",
-          "ret": -15.38,
-          "entry_date": "2026-11-19",
-          "published_at": "2026-11-19 08:36:00",
-          "title": "Fitness Champs Holdings Limited Announces Pricing of $5 Million Public Offering",
-          "event_class": "dilution"
         },
         {
           "ticker": "RUM",
@@ -14761,8 +14815,8 @@
       ]
     },
     "2d": {
-      "ge_5_n": 1920,
-      "ge_10_n": 1255,
+      "ge_5_n": 1924,
+      "ge_10_n": 1254,
       "ge_5": [
         {
           "ticker": "BBDC",
@@ -16133,24 +16187,6 @@
           "event_class": "print_vs_priced"
         },
         {
-          "ticker": "BEPC",
-          "direction": "up",
-          "ret": 9.4,
-          "entry_date": "2026-11-30",
-          "published_at": "2026-11-27 16:05:00",
-          "title": "Brookfield Renewable Provides Update on Simplification and Declares Quarterly Distribution",
-          "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "BEPC",
-          "direction": "up",
-          "ret": 9.4,
-          "entry_date": "2026-11-30",
-          "published_at": "2026-11-27 16:05:00",
-          "title": "Brookfield Renewable Provides Update on Simplification and Declares Quarterly Distribution",
-          "event_class": "print_vs_priced"
-        },
-        {
           "ticker": "SNOW",
           "direction": "up",
           "ret": 9.39,
@@ -16193,6 +16229,24 @@
           "entry_date": "2026-08-14",
           "published_at": "2026-08-13 21:02:45",
           "title": "OptimumBank Holdings Inc (OPHC) (Q2 2026) Earnings Call Highlights: Record Net Income and ...",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "BEPC",
+          "direction": "up",
+          "ret": 9.37,
+          "entry_date": "2026-11-30",
+          "published_at": "2026-11-27 16:05:00",
+          "title": "Brookfield Renewable Provides Update on Simplification and Declares Quarterly Distribution",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "BEPC",
+          "direction": "up",
+          "ret": 9.37,
+          "entry_date": "2026-11-30",
+          "published_at": "2026-11-27 16:05:00",
+          "title": "Brookfield Renewable Provides Update on Simplification and Declares Quarterly Distribution",
           "event_class": "print_vs_priced"
         },
         {
@@ -16547,15 +16601,6 @@
           "event_class": "print_vs_priced"
         },
         {
-          "ticker": "COGT",
-          "direction": "up",
-          "ret": 9.16,
-          "entry_date": "2026-11-30",
-          "published_at": "2026-11-27 18:55:00",
-          "title": "Cogent Biosciences gains FDA approval for Ekitna combo in GIST",
-          "event_class": "gate"
-        },
-        {
           "ticker": "IMSR",
           "direction": "up",
           "ret": 9.15,
@@ -16671,6 +16716,15 @@
           "published_at": "2026-09-15 10:50:41",
           "title": "Teradyne India Office Expands Semiconductor Manufacturing Support in Bengaluru",
           "event_class": "capacity"
+        },
+        {
+          "ticker": "SXTP",
+          "direction": "up",
+          "ret": 9.09,
+          "entry_date": "2026-10-27",
+          "published_at": "2026-10-27 08:06:00",
+          "title": "60 Degrees Pharmaceuticals Announces Clinical Improvement and Negative PCR Results in All Completed Expanded Access Babesiosis Study Patients",
+          "event_class": "gate"
         },
         {
           "ticker": "FLY",
@@ -18464,6 +18518,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "COGT",
+          "direction": "up",
+          "ret": 8.3,
+          "entry_date": "2026-11-30",
+          "published_at": "2026-11-27 18:55:00",
+          "title": "Cogent Biosciences gains FDA approval for Ekitna combo in GIST",
+          "event_class": "gate"
+        },
+        {
           "ticker": "PRLD",
           "direction": "up",
           "ret": 8.28,
@@ -18993,6 +19056,15 @@
           "published_at": "2026-11-04 18:04:42",
           "title": "Interparfums: Q3 Earnings Snapshot",
           "event_class": "guidance"
+        },
+        {
+          "ticker": "SECZ",
+          "direction": "down",
+          "ret": -8.1,
+          "entry_date": "2026-12-01",
+          "published_at": "2026-11-30 16:30:00",
+          "title": "Securitize Joins MSCI USA Small Cap Index",
+          "event_class": "flow_index"
         },
         {
           "ticker": "APXC",
@@ -29426,6 +29498,15 @@
           "event_class": "guidance"
         },
         {
+          "ticker": "PSHG",
+          "direction": "up",
+          "ret": 5.46,
+          "entry_date": "2026-12-01",
+          "published_at": "2026-12-01 09:27:00",
+          "title": "Performance Shipping Inc. Reports Financial Results With Record High Net Income for the Third Quarter and Nine Months Ended September 30, 2026",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "EH",
           "direction": "down",
           "ret": -5.45,
@@ -30360,6 +30441,15 @@
           "published_at": "2026-11-11 10:46:01",
           "title": "Anterix Beats On A Narrower-Than-Expected Loss, But Its Spectrum Story Is Outrunning Its Contract Book",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "CHRD",
+          "direction": "down",
+          "ret": -5.29,
+          "entry_date": "2026-12-01",
+          "published_at": "2026-12-01 08:37:48",
+          "title": "Chord Energy Expects Fourth-Quarter Oil Production Near Lower End of Guidance Following Organic Chloride Testing",
+          "event_class": "guidance"
         },
         {
           "ticker": "TRUP",
@@ -32146,15 +32236,6 @@
           "event_class": "print_vs_priced"
         },
         {
-          "ticker": "FCHL",
-          "direction": "down",
-          "ret": -82.05,
-          "entry_date": "2026-11-19",
-          "published_at": "2026-11-19 08:36:00",
-          "title": "Fitness Champs Holdings Limited Announces Pricing of $5 Million Public Offering",
-          "event_class": "dilution"
-        },
-        {
           "ticker": "NUWE",
           "direction": "up",
           "ret": 81.19,
@@ -32270,6 +32351,15 @@
           "published_at": "2026-08-19 17:30:00",
           "title": "Picard Medical Reports Second Quarter 2026 Financial Results",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "GFAI",
+          "direction": "up",
+          "ret": 59.92,
+          "entry_date": "2026-11-30",
+          "published_at": "2026-11-30 08:30:00",
+          "title": "Guardforce AI Signs Agreement to Subscribe for 60% Interest of Leyo to Build DVGO's AI-Native Service Provider Network",
+          "event_class": "capacity"
         },
         {
           "ticker": "BWMN",
@@ -33721,6 +33811,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "RBBN",
+          "direction": "up",
+          "ret": 24.14,
+          "entry_date": "2026-12-01",
+          "published_at": "2026-12-01 08:00:00",
+          "title": "CC Communications Selects Ribbon to Build High-Capacity Data Center Interconnect Network",
+          "event_class": "capacity"
+        },
+        {
           "ticker": "CLYM",
           "direction": "up",
           "ret": 24.13,
@@ -34412,15 +34511,6 @@
           "published_at": "2026-09-12 08:30:00",
           "title": "Rent the Runway, Inc. Q2 2026 Earnings Call Summary",
           "event_class": "guidance"
-        },
-        {
-          "ticker": "FCHL",
-          "direction": "down",
-          "ret": -21.43,
-          "entry_date": "2026-11-23",
-          "published_at": "2026-11-20 15:10:00",
-          "title": "Fitness Champs Holdings Limited Announces Closing of $5 Million Public Offering and Addresses Nasdaq Deficiency Notice",
-          "event_class": "dilution"
         },
         {
           "ticker": "ALMU",
@@ -35467,6 +35557,15 @@
           "event_class": "flow_index"
         },
         {
+          "ticker": "SCNI",
+          "direction": "down",
+          "ret": -18.25,
+          "entry_date": "2026-10-16",
+          "published_at": "2026-10-16 08:00:00",
+          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
+          "event_class": "dilution"
+        },
+        {
           "ticker": "SERV",
           "direction": "up",
           "ret": 18.25,
@@ -35483,15 +35582,6 @@
           "published_at": "2026-11-05 21:39:58",
           "title": "Serve Robotics Beats And Lifts Its Outlook, But A Sequential Revenue Dip And Heavy Cash Burn Keep The Turnaround Unproven",
           "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "SCNI",
-          "direction": "down",
-          "ret": -18.21,
-          "entry_date": "2026-10-16",
-          "published_at": "2026-10-16 08:00:00",
-          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
-          "event_class": "dilution"
         },
         {
           "ticker": "CCOI",
@@ -36347,15 +36437,6 @@
           "published_at": "2026-09-02 09:17:56",
           "title": "Three Infrastructure Layers Are Converging Into a Single Investable Thesis for Tokenized Finance",
           "event_class": "market_structure"
-        },
-        {
-          "ticker": "INVZ",
-          "direction": "down",
-          "ret": -16.29,
-          "entry_date": "2026-11-12",
-          "published_at": "2026-11-11 10:47:19",
-          "title": "Innoviz's Narrower Per-Share Loss Hides A Revenue Miss, A One-Third Guidance Cut And A Bet On Defense",
-          "event_class": "guidance"
         },
         {
           "ticker": "CTM",
@@ -40138,15 +40219,6 @@
           "event_class": "guidance"
         },
         {
-          "ticker": "MDXH",
-          "direction": "down",
-          "ret": -12.22,
-          "entry_date": "2026-10-30",
-          "published_at": "2026-10-29 16:00:00",
-          "title": "Mdxhealth to Release Third Quarter 2026 Financial Results on November 12",
-          "event_class": "print_vs_priced"
-        },
-        {
           "ticker": "SNDK",
           "direction": "up",
           "ret": 12.21,
@@ -42055,6 +42127,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "TTRX",
+          "direction": "down",
+          "ret": -10.95,
+          "entry_date": "2026-12-01",
+          "published_at": "2026-12-01 07:00:00",
+          "title": "Turn Therapeutics Set to Join the Russell 2000 and Russell 3000 Indexes",
+          "event_class": "flow_index"
+        },
+        {
           "ticker": "SUPN",
           "direction": "up",
           "ret": 10.92,
@@ -43344,8 +43425,8 @@
       ]
     },
     "3d": {
-      "ge_5_n": 2066,
-      "ge_10_n": 1511,
+      "ge_5_n": 2074,
+      "ge_10_n": 1509,
       "ge_5": [
         {
           "ticker": "HOOD",
@@ -47263,6 +47344,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "COGT",
+          "direction": "up",
+          "ret": 8.5,
+          "entry_date": "2026-11-30",
+          "published_at": "2026-11-27 18:55:00",
+          "title": "Cogent Biosciences gains FDA approval for Ekitna combo in GIST",
+          "event_class": "gate"
+        },
+        {
           "ticker": "LCNB",
           "direction": "up",
           "ret": 8.49,
@@ -47830,15 +47920,6 @@
           "event_class": "print_vs_priced"
         },
         {
-          "ticker": "LEN",
-          "direction": "down",
-          "ret": -8.31,
-          "entry_date": "2026-11-27",
-          "published_at": "2026-11-27 04:38:00",
-          "title": "Lennar Corporation Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - LEN",
-          "event_class": "blast_legal"
-        },
-        {
           "ticker": "COLM",
           "direction": "up",
           "ret": 8.29,
@@ -48208,6 +48289,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "SXTP",
+          "direction": "up",
+          "ret": 8.17,
+          "entry_date": "2026-10-27",
+          "published_at": "2026-10-27 08:06:00",
+          "title": "60 Degrees Pharmaceuticals Announces Clinical Improvement and Negative PCR Results in All Completed Expanded Access Babesiosis Study Patients",
+          "event_class": "gate"
+        },
+        {
           "ticker": "ACEL",
           "direction": "up",
           "ret": 8.17,
@@ -48251,6 +48341,15 @@
           "published_at": "2026-11-05 08:34:50",
           "title": "Lipocine: Q3 Earnings Snapshot",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "LEN",
+          "direction": "down",
+          "ret": -8.16,
+          "entry_date": "2026-11-27",
+          "published_at": "2026-11-27 04:38:00",
+          "title": "Lennar Corporation Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - LEN",
+          "event_class": "blast_legal"
         },
         {
           "ticker": "CRGY",
@@ -48638,51 +48737,6 @@
           "published_at": "2026-10-29 10:50:46",
           "title": "Enerpac Tool Group Beats On Accelerating Sales, But Margin Erosion Keeps The EPS Beat Thin Heading Into The SFE Era",
           "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "COGT",
-          "direction": "up",
-          "ret": 8.05,
-          "entry_date": "2026-11-27",
-          "published_at": "2026-11-25 11:24:00",
-          "title": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
-          "event_class": "gate"
-        },
-        {
-          "ticker": "COGT",
-          "direction": "up",
-          "ret": 8.05,
-          "entry_date": "2026-11-27",
-          "published_at": "2026-11-25 11:24:00",
-          "title": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
-          "event_class": "gate"
-        },
-        {
-          "ticker": "COGT",
-          "direction": "up",
-          "ret": 8.05,
-          "entry_date": "2026-11-27",
-          "published_at": "2026-11-25 11:24:00",
-          "title": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
-          "event_class": "gate"
-        },
-        {
-          "ticker": "COGT",
-          "direction": "up",
-          "ret": 8.05,
-          "entry_date": "2026-11-27",
-          "published_at": "2026-11-25 11:24:00",
-          "title": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
-          "event_class": "gate"
-        },
-        {
-          "ticker": "COGT",
-          "direction": "up",
-          "ret": 8.05,
-          "entry_date": "2026-11-27",
-          "published_at": "2026-11-25 11:24:00",
-          "title": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
-          "event_class": "gate"
         },
         {
           "ticker": "RPAY",
@@ -51248,6 +51302,51 @@
           "published_at": "2026-11-10 06:00:00",
           "title": "Terrestrial Energy Reports Third Quarter 2026 Results",
           "event_class": "guidance"
+        },
+        {
+          "ticker": "COGT",
+          "direction": "up",
+          "ret": 7.2,
+          "entry_date": "2026-11-27",
+          "published_at": "2026-11-25 11:24:00",
+          "title": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
+          "event_class": "gate"
+        },
+        {
+          "ticker": "COGT",
+          "direction": "up",
+          "ret": 7.2,
+          "entry_date": "2026-11-27",
+          "published_at": "2026-11-25 11:24:00",
+          "title": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
+          "event_class": "gate"
+        },
+        {
+          "ticker": "COGT",
+          "direction": "up",
+          "ret": 7.2,
+          "entry_date": "2026-11-27",
+          "published_at": "2026-11-25 11:24:00",
+          "title": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
+          "event_class": "gate"
+        },
+        {
+          "ticker": "COGT",
+          "direction": "up",
+          "ret": 7.2,
+          "entry_date": "2026-11-27",
+          "published_at": "2026-11-25 11:24:00",
+          "title": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
+          "event_class": "gate"
+        },
+        {
+          "ticker": "COGT",
+          "direction": "up",
+          "ret": 7.2,
+          "entry_date": "2026-11-27",
+          "published_at": "2026-11-25 11:24:00",
+          "title": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
+          "event_class": "gate"
         },
         {
           "ticker": "MC",
@@ -53912,6 +54011,15 @@
           "published_at": "2026-11-06 08:30:00",
           "title": "ZenaTech's Drone as a Service Enters Solar Surveying Market with U.S. School Contract Wins, Targeting $600,000 in Revenue from First Solar Client",
           "event_class": "gate"
+        },
+        {
+          "ticker": "NAVN",
+          "direction": "up",
+          "ret": 6.42,
+          "entry_date": "2026-11-30",
+          "published_at": "2026-11-27 14:02:00",
+          "title": "IPO Stock Of The Week: Software Leader Navan Hits Buy Point As Market Tries To Rebound",
+          "event_class": "listing_flow"
         },
         {
           "ticker": "BHC",
@@ -56596,6 +56704,24 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "MDLN",
+          "direction": "down",
+          "ret": -5.85,
+          "entry_date": "2026-11-27",
+          "published_at": "2026-11-25 17:18:00",
+          "title": "Medline Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights MDLN",
+          "event_class": "blast_legal"
+        },
+        {
+          "ticker": "MDLN",
+          "direction": "down",
+          "ret": -5.85,
+          "entry_date": "2026-11-27",
+          "published_at": "2026-11-27 04:34:00",
+          "title": "Medline Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - MDLN",
+          "event_class": "blast_legal"
+        },
+        {
           "ticker": "CRMD",
           "direction": "up",
           "ret": 5.84,
@@ -57511,15 +57637,6 @@
           "entry_date": "2026-11-12",
           "published_at": "2026-11-11 11:41:46",
           "title": "Flex LNG Posts Record Third Quarter, But Softer Guidance And Shrinking Backlog Signal Fading Momentum",
-          "event_class": "guidance"
-        },
-        {
-          "ticker": "LI",
-          "direction": "down",
-          "ret": -5.69,
-          "entry_date": "2026-11-27",
-          "published_at": "2026-11-25 15:44:32",
-          "title": "Li Auto earnings analysis: questions answered and next catalysts",
           "event_class": "guidance"
         },
         {
@@ -59341,6 +59458,24 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "SHOE",
+          "direction": "down",
+          "ret": -5.38,
+          "entry_date": "2026-11-27",
+          "published_at": "2026-11-25 15:08:44",
+          "title": "Why Kohls Footwear Sales Grew in Q3 and Shoe Stations Didnt",
+          "event_class": "guidance"
+        },
+        {
+          "ticker": "SHOE",
+          "direction": "down",
+          "ret": -5.38,
+          "entry_date": "2026-11-27",
+          "published_at": "2026-11-25 15:08:44",
+          "title": "Why Kohls Footwear Sales Grew in Q3 and Shoe Stations Didnt",
+          "event_class": "guidance"
+        },
+        {
           "ticker": "LDOS",
           "direction": "up",
           "ret": 5.37,
@@ -60970,6 +61105,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "PBR",
+          "direction": "down",
+          "ret": -5.14,
+          "entry_date": "2026-11-27",
+          "published_at": "2026-11-26 07:21:51",
+          "title": "OEEG 2026: international offshore buyers meet Chinas supply chain as sanctioned investment heads for $137bn",
+          "event_class": "access_control"
+        },
+        {
           "ticker": "MTD",
           "direction": "up",
           "ret": 5.13,
@@ -61364,6 +61508,15 @@
           "published_at": "2026-11-05 12:50:27",
           "title": "Ralph Lauren Beats And Raises Again, But Its Own Guide Points To A Much Slower Second Half",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "LI",
+          "direction": "down",
+          "ret": -5.08,
+          "entry_date": "2026-11-27",
+          "published_at": "2026-11-25 15:44:32",
+          "title": "Li Auto earnings analysis: questions answered and next catalysts",
+          "event_class": "guidance"
         },
         {
           "ticker": "HPP",
@@ -62061,15 +62214,6 @@
           "event_class": "dilution"
         },
         {
-          "ticker": "FCHL",
-          "direction": "down",
-          "ret": -87.18,
-          "entry_date": "2026-11-19",
-          "published_at": "2026-11-19 08:36:00",
-          "title": "Fitness Champs Holdings Limited Announces Pricing of $5 Million Public Offering",
-          "event_class": "dilution"
-        },
-        {
           "ticker": "JZ",
           "direction": "up",
           "ret": 85.0,
@@ -62194,6 +62338,15 @@
           "published_at": "2026-11-16 18:43:45",
           "title": "Parabolic Misses As Acquisition Doubles Revenue, But Shrinking Legacy Sales And Dilution Overshadow Its Balance-Sheet Repair",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "GFAI",
+          "direction": "up",
+          "ret": 61.09,
+          "entry_date": "2026-11-30",
+          "published_at": "2026-11-30 08:30:00",
+          "title": "Guardforce AI Signs Agreement to Subscribe for 60% Interest of Leyo to Build DVGO's AI-Native Service Provider Network",
+          "event_class": "capacity"
         },
         {
           "ticker": "AEYE",
@@ -62373,6 +62526,15 @@
           "entry_date": "2026-11-13",
           "published_at": "2026-11-12 19:06:42",
           "title": "Solesence Posts A Record Quarter With 39% Gross Margin, But Trims Its Full-Year EBITDA Goal And Signals Slower 2027 Growth",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "TLSA",
+          "direction": "up",
+          "ret": 44.93,
+          "entry_date": "2026-11-27",
+          "published_at": "2026-11-27 09:10:00",
+          "title": "Tiziana Life Sciences reports clean safety record for nasal foralumab across four CNS indications",
           "event_class": "print_vs_priced"
         },
         {
@@ -62664,15 +62826,6 @@
           "event_class": "dilution"
         },
         {
-          "ticker": "TLSA",
-          "direction": "up",
-          "ret": 39.32,
-          "entry_date": "2026-11-27",
-          "published_at": "2026-11-27 09:10:00",
-          "title": "Tiziana Life Sciences reports clean safety record for nasal foralumab across four CNS indications",
-          "event_class": "print_vs_priced"
-        },
-        {
           "ticker": "IHRT",
           "direction": "down",
           "ret": -38.45,
@@ -62754,15 +62907,6 @@
           "event_class": "print_vs_priced"
         },
         {
-          "ticker": "ECX",
-          "direction": "up",
-          "ret": 37.32,
-          "entry_date": "2026-11-27",
-          "published_at": "2026-11-27 06:00:00",
-          "title": "ECARX Announces US$20 million Share Repurchase Program",
-          "event_class": "capital_return"
-        },
-        {
           "ticker": "JMIA",
           "direction": "down",
           "ret": -37.28,
@@ -62806,6 +62950,15 @@
           "published_at": "2026-11-04 19:14:55",
           "title": "Purple Innovation Misses Badly As Wholesale Collapses, EBITDA Guidance Is Cut Again, And The April Debt Maturity Looms",
           "event_class": "guidance"
+        },
+        {
+          "ticker": "ECX",
+          "direction": "up",
+          "ret": 36.76,
+          "entry_date": "2026-11-27",
+          "published_at": "2026-11-27 06:00:00",
+          "title": "ECARX Announces US$20 million Share Repurchase Program",
+          "event_class": "capital_return"
         },
         {
           "ticker": "FNKO",
@@ -63402,15 +63555,6 @@
           "event_class": "print_vs_priced"
         },
         {
-          "ticker": "FCHL",
-          "direction": "down",
-          "ret": -28.57,
-          "entry_date": "2026-11-23",
-          "published_at": "2026-11-20 15:10:00",
-          "title": "Fitness Champs Holdings Limited Announces Closing of $5 Million Public Offering and Addresses Nasdaq Deficiency Notice",
-          "event_class": "dilution"
-        },
-        {
           "ticker": "GMAB",
           "direction": "up",
           "ret": 28.48,
@@ -63656,7 +63800,7 @@
         {
           "ticker": "SCNI",
           "direction": "down",
-          "ret": -26.75,
+          "ret": -26.77,
           "entry_date": "2026-10-16",
           "published_at": "2026-10-16 08:00:00",
           "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
@@ -65938,15 +66082,6 @@
           "published_at": "2026-08-14 08:31:00",
           "title": "AIB Data Centers Reports 570 MW of Identified AI/HPC Capacity Potential in Second Quarter 2026",
           "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "INVZ",
-          "direction": "down",
-          "ret": -19.1,
-          "entry_date": "2026-11-12",
-          "published_at": "2026-11-11 10:47:19",
-          "title": "Innoviz's Narrower Per-Share Loss Hides A Revenue Miss, A One-Third Guidance Cut And A Bet On Defense",
-          "event_class": "guidance"
         },
         {
           "ticker": "CCOI",
@@ -70071,15 +70206,6 @@
           "event_class": "dilution"
         },
         {
-          "ticker": "MDXH",
-          "direction": "down",
-          "ret": -13.33,
-          "entry_date": "2026-10-30",
-          "published_at": "2026-10-29 16:00:00",
-          "title": "Mdxhealth to Release Third Quarter 2026 Financial Results on November 12",
-          "event_class": "print_vs_priced"
-        },
-        {
           "ticker": "CRDF",
           "direction": "up",
           "ret": 13.33,
@@ -70410,15 +70536,6 @@
           "entry_date": "2026-10-28",
           "published_at": "2026-10-28 07:30:00",
           "title": "FDOT Increases Rekor Contract Ceiling by 94% to $9.5 Million",
-          "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "MDXH",
-          "direction": "down",
-          "ret": -13.12,
-          "entry_date": "2026-11-05",
-          "published_at": "2026-11-04 18:07:21",
-          "title": "MDxHealth Faces Credibility Test After Pre-Announced Revenue Miss And Suspended 2026 Outlook",
           "event_class": "print_vs_priced"
         },
         {
@@ -71994,15 +72111,6 @@
           "entry_date": "2026-09-10",
           "published_at": "2026-09-10 07:20:28",
           "title": "Nordic American Tankers Ltd's Dividend Analysis",
-          "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "FORTY",
-          "direction": "up",
-          "ret": 11.96,
-          "entry_date": "2026-11-27",
-          "published_at": "2026-11-25 10:02:00",
-          "title": "Formula Systems Reports Third Quarter and Nine-Month Period Ended September 30, 2026 Financial Results",
           "event_class": "print_vs_priced"
         },
         {
@@ -73833,6 +73941,15 @@
           "event_class": "guidance"
         },
         {
+          "ticker": "FORTY",
+          "direction": "up",
+          "ret": 10.93,
+          "entry_date": "2026-11-27",
+          "published_at": "2026-11-25 10:02:00",
+          "title": "Formula Systems Reports Third Quarter and Nine-Month Period Ended September 30, 2026 Financial Results",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "LIDR",
           "direction": "up",
           "ret": 10.92,
@@ -75111,6 +75228,24 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "BEPC",
+          "direction": "up",
+          "ret": 10.22,
+          "entry_date": "2026-11-30",
+          "published_at": "2026-11-27 16:05:00",
+          "title": "Brookfield Renewable Provides Update on Simplification and Declares Quarterly Distribution",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "BEPC",
+          "direction": "up",
+          "ret": 10.22,
+          "entry_date": "2026-11-30",
+          "published_at": "2026-11-27 16:05:00",
+          "title": "Brookfield Renewable Provides Update on Simplification and Declares Quarterly Distribution",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "PDFS",
           "direction": "up",
           "ret": 10.2,
@@ -75545,8 +75680,8 @@
       ]
     },
     "4d": {
-      "ge_5_n": 2187,
-      "ge_10_n": 1758,
+      "ge_5_n": 2198,
+      "ge_10_n": 1755,
       "ge_5": [
         {
           "ticker": "NVDA",
@@ -76089,6 +76224,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "NVD",
+          "direction": "down",
+          "ret": -9.82,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 11:25:00",
+          "title": "US moves to add Singapore cloud firm Megaspeed to Entity List over China chip concerns",
+          "event_class": "access_control"
+        },
+        {
           "ticker": "LUCK",
           "direction": "down",
           "ret": -9.81,
@@ -76123,15 +76267,6 @@
           "published_at": "2026-10-19 16:01:00",
           "title": "Heartflow to Report Third Quarter 2026 Financial Results on November 12, 2026",
           "event_class": "guidance"
-        },
-        {
-          "ticker": "NVD",
-          "direction": "down",
-          "ret": -9.79,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 11:25:00",
-          "title": "US moves to add Singapore cloud firm Megaspeed to Entity List over China chip concerns",
-          "event_class": "access_control"
         },
         {
           "ticker": "LDOS",
@@ -77079,6 +77214,15 @@
           "event_class": "blast_legal"
         },
         {
+          "ticker": "HDL",
+          "direction": "down",
+          "ret": -9.44,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-25 06:00:00",
+          "title": "Super Hi Reports Unaudited Financial Results for the Third Quarter of 2026",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "JAKK",
           "direction": "up",
           "ret": 9.43,
@@ -77113,6 +77257,15 @@
           "published_at": "2026-11-15 18:21:09",
           "title": "Americans fear the worst after Pentagon doomsday prepping, Black October cyberattacks, stock crash, spy scandal, Microsoft outage, and airport chaos",
           "event_class": "blast_cyber"
+        },
+        {
+          "ticker": "SHOE",
+          "direction": "down",
+          "ret": -9.43,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:09:04",
+          "title": "Shoe Station Group Dramatically Halts Store Conversions, to Revert Most Locations to Original Banner",
+          "event_class": "guidance"
         },
         {
           "ticker": "ASTH",
@@ -77925,6 +78078,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "SRXH",
+          "direction": "up",
+          "ret": 9.04,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 16:05:00",
+          "title": "SRX Global Acknowledges Receipt of Schedule 13D Filing by Certain Stockholders",
+          "event_class": "capital_return"
+        },
+        {
           "ticker": "CZWI",
           "direction": "up",
           "ret": 9.03,
@@ -78364,6 +78526,15 @@
           "published_at": "2026-10-13 00:04:22",
           "title": "Why Did PLTR, DT, DDOG Stocks Surge To 52-Week Highs Today?",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "LEN",
+          "direction": "down",
+          "ret": -8.84,
+          "entry_date": "2026-11-27",
+          "published_at": "2026-11-27 04:38:00",
+          "title": "Lennar Corporation Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - LEN",
+          "event_class": "blast_legal"
         },
         {
           "ticker": "BDC",
@@ -80175,15 +80346,6 @@
           "event_class": "guidance"
         },
         {
-          "ticker": "SHOE",
-          "direction": "down",
-          "ret": -8.23,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 17:09:04",
-          "title": "Shoe Station Group Dramatically Halts Store Conversions, to Revert Most Locations to Original Banner",
-          "event_class": "guidance"
-        },
-        {
           "ticker": "MTDR",
           "direction": "up",
           "ret": 8.22,
@@ -80506,15 +80668,6 @@
           "published_at": "2026-10-16 19:17:00",
           "title": "Robbins LLP Urges Investors Who Lost Money Investing in Qfin Holdings, Inc. to Contact the Firm for Information About Their Rights Against QFIN",
           "event_class": "blast_legal"
-        },
-        {
-          "ticker": "MDXH",
-          "direction": "down",
-          "ret": -8.12,
-          "entry_date": "2026-11-05",
-          "published_at": "2026-11-04 18:07:21",
-          "title": "MDxHealth Faces Credibility Test After Pre-Announced Revenue Miss And Suspended 2026 Outlook",
-          "event_class": "print_vs_priced"
         },
         {
           "ticker": "ENLT",
@@ -81055,15 +81208,6 @@
           "published_at": "2026-08-07 08:30:00",
           "title": "Hyperfine, Inc. Q2 2026 Earnings Call Summary",
           "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "SRXH",
-          "direction": "up",
-          "ret": 7.94,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 16:05:00",
-          "title": "SRX Global Acknowledges Receipt of Schedule 13D Filing by Certain Stockholders",
-          "event_class": "capital_return"
         },
         {
           "ticker": "SCHW",
@@ -82884,6 +83028,24 @@
           "event_class": "guidance"
         },
         {
+          "ticker": "CRM",
+          "direction": "down",
+          "ret": -7.42,
+          "entry_date": "2026-11-27",
+          "published_at": "2026-11-27 08:00:00",
+          "title": "Salesforce, Snowflake, Four Security Software Leaders Headline Barrage Of Tech Earnings",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "CRM",
+          "direction": "down",
+          "ret": -7.42,
+          "entry_date": "2026-11-27",
+          "published_at": "2026-11-27 08:00:00",
+          "title": "Salesforce, Snowflake, Four Security Software Leaders Headline Barrage Of Tech Earnings",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "IONS",
           "direction": "up",
           "ret": 7.41,
@@ -82972,6 +83134,51 @@
           "published_at": "2026-11-16 17:05:16",
           "title": "Powell Industries beats estimates on strong order growth",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "COGT",
+          "direction": "up",
+          "ret": 7.39,
+          "entry_date": "2026-11-27",
+          "published_at": "2026-11-25 11:24:00",
+          "title": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
+          "event_class": "gate"
+        },
+        {
+          "ticker": "COGT",
+          "direction": "up",
+          "ret": 7.39,
+          "entry_date": "2026-11-27",
+          "published_at": "2026-11-25 11:24:00",
+          "title": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
+          "event_class": "gate"
+        },
+        {
+          "ticker": "COGT",
+          "direction": "up",
+          "ret": 7.39,
+          "entry_date": "2026-11-27",
+          "published_at": "2026-11-25 11:24:00",
+          "title": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
+          "event_class": "gate"
+        },
+        {
+          "ticker": "COGT",
+          "direction": "up",
+          "ret": 7.39,
+          "entry_date": "2026-11-27",
+          "published_at": "2026-11-25 11:24:00",
+          "title": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
+          "event_class": "gate"
+        },
+        {
+          "ticker": "COGT",
+          "direction": "up",
+          "ret": 7.39,
+          "entry_date": "2026-11-27",
+          "published_at": "2026-11-25 11:24:00",
+          "title": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
+          "event_class": "gate"
         },
         {
           "ticker": "DAR",
@@ -84045,6 +84252,15 @@
           "event_class": "guidance"
         },
         {
+          "ticker": "BILI",
+          "direction": "up",
+          "ret": 7.14,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-25 01:41:59",
+          "title": "Bilibili HK shares jump over 7% as Q3 beat snap 10-session losing streak",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "TRVG",
           "direction": "up",
           "ret": 7.13,
@@ -84702,6 +84918,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "BURL",
+          "direction": "down",
+          "ret": -6.97,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 11:11:31",
+          "title": "Burlington Clears Consensus But Misses The Whisper As Comps Fade, Guidance Is Cut And A Modest 2027 Plan Takes Shape",
+          "event_class": "guidance"
+        },
+        {
           "ticker": "KRYS",
           "direction": "down",
           "ret": -6.96,
@@ -84808,6 +85033,15 @@
           "published_at": "2026-11-12 10:55:09",
           "title": "Stratasys Beats A Low Bar, But The Guidance Cut And Markforged Exit Overshadow Its Best Quarter Of 2026",
           "event_class": "guidance"
+        },
+        {
+          "ticker": "PBR",
+          "direction": "down",
+          "ret": -6.95,
+          "entry_date": "2026-11-27",
+          "published_at": "2026-11-26 07:21:51",
+          "title": "OEEG 2026: international offshore buyers meet Chinas supply chain as sanctioned investment heads for $137bn",
+          "event_class": "access_control"
         },
         {
           "ticker": "ERII",
@@ -88338,15 +88572,6 @@
           "event_class": "print_vs_priced"
         },
         {
-          "ticker": "BILI",
-          "direction": "up",
-          "ret": 6.16,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-25 01:41:59",
-          "title": "Bilibili HK shares jump over 7% as Q3 beat snap 10-session losing streak",
-          "event_class": "print_vs_priced"
-        },
-        {
           "ticker": "MATV",
           "direction": "up",
           "ret": 6.15,
@@ -88687,6 +88912,15 @@
           "published_at": "2026-11-16 01:59:04",
           "title": "Apache North Sea workers stage third strike round, Unite says production halted",
           "event_class": "labor_stop"
+        },
+        {
+          "ticker": "HPQ",
+          "direction": "up",
+          "ret": 6.11,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 19:11:58",
+          "title": "HP Beats Consensus But Falls Short Of The Whisper As Tariff Refunds Mask A Deepening PC Margin Squeeze",
+          "event_class": "print_vs_priced"
         },
         {
           "ticker": "RBBN",
@@ -89904,42 +90138,6 @@
           "event_class": "capital_return"
         },
         {
-          "ticker": "KSS",
-          "direction": "up",
-          "ret": 5.89,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 17:24:26",
-          "title": "Retailers Sanguine for Black Friday",
-          "event_class": "guidance"
-        },
-        {
-          "ticker": "KSS",
-          "direction": "up",
-          "ret": 5.89,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 17:24:26",
-          "title": "Retailers Sanguine for Black Friday",
-          "event_class": "guidance"
-        },
-        {
-          "ticker": "KSS",
-          "direction": "up",
-          "ret": 5.89,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 17:24:26",
-          "title": "Retailers Sanguine for Black Friday",
-          "event_class": "guidance"
-        },
-        {
-          "ticker": "KSS",
-          "direction": "up",
-          "ret": 5.89,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 17:24:26",
-          "title": "Retailers Sanguine for Black Friday",
-          "event_class": "guidance"
-        },
-        {
           "ticker": "BARK",
           "direction": "up",
           "ret": 5.88,
@@ -90876,15 +91074,6 @@
           "event_class": "capital_return"
         },
         {
-          "ticker": "BURL",
-          "direction": "down",
-          "ret": -5.75,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 11:11:31",
-          "title": "Burlington Clears Consensus But Misses The Whisper As Comps Fade, Guidance Is Cut And A Modest 2027 Plan Takes Shape",
-          "event_class": "guidance"
-        },
-        {
           "ticker": "POST",
           "direction": "down",
           "ret": -5.74,
@@ -90982,15 +91171,6 @@
           "published_at": "2026-10-07 08:22:17",
           "title": "Shell refining margins reach record highs as wars hit supply",
           "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "COP",
-          "direction": "up",
-          "ret": 5.72,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 10:21:00",
-          "title": "Libya and Iraq Could Be the Next Big Headache for Oil Markets",
-          "event_class": "capital_return"
         },
         {
           "ticker": "BMRN",
@@ -92901,6 +93081,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "LI",
+          "direction": "down",
+          "ret": -5.4,
+          "entry_date": "2026-11-27",
+          "published_at": "2026-11-25 15:44:32",
+          "title": "Li Auto earnings analysis: questions answered and next catalysts",
+          "event_class": "guidance"
+        },
+        {
           "ticker": "NRC",
           "direction": "up",
           "ret": 5.39,
@@ -93198,42 +93387,6 @@
           "event_class": "print_vs_priced"
         },
         {
-          "ticker": "NVDA",
-          "direction": "up",
-          "ret": 5.34,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 14:44:43",
-          "title": "Dollar slips as Nvidia-fueled AI rally fades",
-          "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "NVDA",
-          "direction": "up",
-          "ret": 5.34,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 19:16:31",
-          "title": "Nvidia-Backed Nscale Reportedly Eyes Private Route As AI Market Sell-Off Clouds $35B IPO Plans",
-          "event_class": "listing_flow"
-        },
-        {
-          "ticker": "NVDA",
-          "direction": "up",
-          "ret": 5.34,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 19:16:31",
-          "title": "Nvidia-Backed Nscale Reportedly Eyes Private Route As AI Market Sell-Off Clouds $35B IPO Plans",
-          "event_class": "listing_flow"
-        },
-        {
-          "ticker": "NVDA",
-          "direction": "up",
-          "ret": 5.34,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 19:16:31",
-          "title": "Nvidia-Backed Nscale Reportedly Eyes Private Route As AI Market Sell-Off Clouds $35B IPO Plans",
-          "event_class": "listing_flow"
-        },
-        {
           "ticker": "BTSG",
           "direction": "up",
           "ret": 5.33,
@@ -93349,6 +93502,42 @@
           "published_at": "2026-11-10 09:15:00",
           "title": "Quantum eMotion Expands Its Cybersecurity Portfolio with eShield-Q Gateway Capability, Targeting Today's AI-Driven Cyberattacks and Tomorrow's Quantum Threats",
           "event_class": "blast_cyber"
+        },
+        {
+          "ticker": "NVDA",
+          "direction": "up",
+          "ret": 5.32,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 14:44:43",
+          "title": "Dollar slips as Nvidia-fueled AI rally fades",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "NVDA",
+          "direction": "up",
+          "ret": 5.32,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 19:16:31",
+          "title": "Nvidia-Backed Nscale Reportedly Eyes Private Route As AI Market Sell-Off Clouds $35B IPO Plans",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "NVDA",
+          "direction": "up",
+          "ret": 5.32,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 19:16:31",
+          "title": "Nvidia-Backed Nscale Reportedly Eyes Private Route As AI Market Sell-Off Clouds $35B IPO Plans",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "NVDA",
+          "direction": "up",
+          "ret": 5.32,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 19:16:31",
+          "title": "Nvidia-Backed Nscale Reportedly Eyes Private Route As AI Market Sell-Off Clouds $35B IPO Plans",
+          "event_class": "listing_flow"
         },
         {
           "ticker": "UAL",
@@ -93898,6 +94087,42 @@
           "published_at": "2026-08-12 08:30:00",
           "title": "Organigram Global Inc. Q3 2026 Earnings Call Summary",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "KSS",
+          "direction": "up",
+          "ret": 5.22,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:24:26",
+          "title": "Retailers Sanguine for Black Friday",
+          "event_class": "guidance"
+        },
+        {
+          "ticker": "KSS",
+          "direction": "up",
+          "ret": 5.22,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:24:26",
+          "title": "Retailers Sanguine for Black Friday",
+          "event_class": "guidance"
+        },
+        {
+          "ticker": "KSS",
+          "direction": "up",
+          "ret": 5.22,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:24:26",
+          "title": "Retailers Sanguine for Black Friday",
+          "event_class": "guidance"
+        },
+        {
+          "ticker": "KSS",
+          "direction": "up",
+          "ret": 5.22,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:24:26",
+          "title": "Retailers Sanguine for Black Friday",
+          "event_class": "guidance"
         },
         {
           "ticker": "BBIO",
@@ -95106,6 +95331,15 @@
           "event_class": "peer_spill"
         },
         {
+          "ticker": "COP",
+          "direction": "up",
+          "ret": 5.02,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 10:21:00",
+          "title": "Libya and Iraq Could Be the Next Big Headache for Oil Markets",
+          "event_class": "capital_return"
+        },
+        {
           "ticker": "FNLC",
           "direction": "up",
           "ret": 5.01,
@@ -95375,15 +95609,6 @@
           "entry_date": "2026-10-09",
           "published_at": "2026-10-08 10:43:01",
           "title": "DarkIris Prices $6 Million Public Offering at $1.44 Per Unit With Potential for Significant Share Dilution",
-          "event_class": "dilution"
-        },
-        {
-          "ticker": "FCHL",
-          "direction": "down",
-          "ret": -85.9,
-          "entry_date": "2026-11-19",
-          "published_at": "2026-11-19 08:36:00",
-          "title": "Fitness Champs Holdings Limited Announces Pricing of $5 Million Public Offering",
           "event_class": "dilution"
         },
         {
@@ -95817,6 +96042,15 @@
           "published_at": "2026-11-04 19:14:55",
           "title": "Purple Innovation Misses Badly As Wholesale Collapses, EBITDA Guidance Is Cut Again, And The April Debt Maturity Looms",
           "event_class": "guidance"
+        },
+        {
+          "ticker": "TLSA",
+          "direction": "up",
+          "ret": 43.48,
+          "entry_date": "2026-11-27",
+          "published_at": "2026-11-27 09:10:00",
+          "title": "Tiziana Life Sciences reports clean safety record for nasal foralumab across four CNS indications",
+          "event_class": "print_vs_priced"
         },
         {
           "ticker": "VERI",
@@ -96611,6 +96845,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "ECX",
+          "direction": "up",
+          "ret": 31.95,
+          "entry_date": "2026-11-27",
+          "published_at": "2026-11-27 06:00:00",
+          "title": "ECARX Announces US$20 million Share Repurchase Program",
+          "event_class": "capital_return"
+        },
+        {
           "ticker": "UEIC",
           "direction": "up",
           "ret": 31.87,
@@ -96854,33 +97097,6 @@
           "event_class": "guidance"
         },
         {
-          "ticker": "NBIS",
-          "direction": "up",
-          "ret": 29.21,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 19:16:31",
-          "title": "Nvidia-Backed Nscale Reportedly Eyes Private Route As AI Market Sell-Off Clouds $35B IPO Plans",
-          "event_class": "listing_flow"
-        },
-        {
-          "ticker": "NBIS",
-          "direction": "up",
-          "ret": 29.21,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 19:16:31",
-          "title": "Nvidia-Backed Nscale Reportedly Eyes Private Route As AI Market Sell-Off Clouds $35B IPO Plans",
-          "event_class": "listing_flow"
-        },
-        {
-          "ticker": "NBIS",
-          "direction": "up",
-          "ret": 29.21,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 19:16:31",
-          "title": "Nvidia-Backed Nscale Reportedly Eyes Private Route As AI Market Sell-Off Clouds $35B IPO Plans",
-          "event_class": "listing_flow"
-        },
-        {
           "ticker": "TGL",
           "direction": "down",
           "ret": -29.16,
@@ -96996,15 +97212,6 @@
           "published_at": "2026-10-26 16:10:00",
           "title": "Custom Truck One Source, Inc. Reports Record Third Quarter 2026 Results and Increases Full Year 2026 Adjusted EBITDA and SER Revenue Guidance",
           "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "FCHL",
-          "direction": "down",
-          "ret": -28.57,
-          "entry_date": "2026-11-23",
-          "published_at": "2026-11-20 15:10:00",
-          "title": "Fitness Champs Holdings Limited Announces Closing of $5 Million Public Offering and Addresses Nasdaq Deficiency Notice",
-          "event_class": "dilution"
         },
         {
           "ticker": "GRNT",
@@ -97340,6 +97547,33 @@
           "event_class": "dilution"
         },
         {
+          "ticker": "NBIS",
+          "direction": "up",
+          "ret": 27.17,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 19:16:31",
+          "title": "Nvidia-Backed Nscale Reportedly Eyes Private Route As AI Market Sell-Off Clouds $35B IPO Plans",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "NBIS",
+          "direction": "up",
+          "ret": 27.17,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 19:16:31",
+          "title": "Nvidia-Backed Nscale Reportedly Eyes Private Route As AI Market Sell-Off Clouds $35B IPO Plans",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "NBIS",
+          "direction": "up",
+          "ret": 27.17,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 19:16:31",
+          "title": "Nvidia-Backed Nscale Reportedly Eyes Private Route As AI Market Sell-Off Clouds $35B IPO Plans",
+          "event_class": "listing_flow"
+        },
+        {
           "ticker": "SSTK",
           "direction": "down",
           "ret": -27.12,
@@ -97468,7 +97702,7 @@
         {
           "ticker": "SCNI",
           "direction": "down",
-          "ret": -26.66,
+          "ret": -26.65,
           "entry_date": "2026-10-16",
           "published_at": "2026-10-16 08:00:00",
           "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
@@ -98375,6 +98609,15 @@
           "event_class": "guidance"
         },
         {
+          "ticker": "HPE",
+          "direction": "up",
+          "ret": 23.05,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 16:45:54",
+          "title": "HP stock reverses course after hours despite quarterly results beat, dividend bump",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "AEON",
           "direction": "up",
           "ret": 23.03,
@@ -98498,15 +98741,6 @@
           "entry_date": "2026-08-18",
           "published_at": "2026-08-17 23:31:14",
           "title": "CBRS Stock Pops 15% As Wedbush Flags 'Progression' In $20B OpenAI Deal, GPT-5.6 Sol Ultrafast Boost",
-          "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "HPE",
-          "direction": "up",
-          "ret": 22.61,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 16:45:54",
-          "title": "HP stock reverses course after hours despite quarterly results beat, dividend bump",
           "event_class": "print_vs_priced"
         },
         {
@@ -100247,15 +100481,6 @@
           "event_class": "print_vs_priced"
         },
         {
-          "ticker": "INVZ",
-          "direction": "down",
-          "ret": -18.54,
-          "entry_date": "2026-11-12",
-          "published_at": "2026-11-11 10:47:19",
-          "title": "Innoviz's Narrower Per-Share Loss Hides A Revenue Miss, A One-Third Guidance Cut And A Bet On Defense",
-          "event_class": "guidance"
-        },
-        {
           "ticker": "SSP",
           "direction": "up",
           "ret": 18.52,
@@ -100677,15 +100902,6 @@
           "published_at": "2026-08-07 01:08:08",
           "title": "Omada Health Inc (OMDA) (Q2 2026) Earnings Call Highlights: Record Revenue and Profitability ...",
           "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "COGT",
-          "direction": "up",
-          "ret": 17.69,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 11:33:21",
-          "title": "COGT Stock Heads For Best Session In Over A Year After FDA Approves Gastrointestinal Cancer Drug",
-          "event_class": "gate"
         },
         {
           "ticker": "RXST",
@@ -101255,6 +101471,15 @@
           "event_class": "guidance"
         },
         {
+          "ticker": "COGT",
+          "direction": "up",
+          "ret": 16.76,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 11:33:21",
+          "title": "COGT Stock Heads For Best Session In Over A Year After FDA Approves Gastrointestinal Cancer Drug",
+          "event_class": "gate"
+        },
+        {
           "ticker": "TRT",
           "direction": "down",
           "ret": -16.75,
@@ -101441,15 +101666,6 @@
           "entry_date": "2026-11-06",
           "published_at": "2026-11-05 15:05:00",
           "title": "JFrog Announces Third Quarter 2026 Results",
-          "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "MDXH",
-          "direction": "down",
-          "ret": -16.43,
-          "entry_date": "2026-11-13",
-          "published_at": "2026-11-12 19:41:17",
-          "title": "MDxHealth Misses Badly As Sales-Force Exodus Stalls Growth And Wipes Out 2026 Guidance",
           "event_class": "print_vs_priced"
         },
         {
@@ -101657,15 +101873,6 @@
           "entry_date": "2026-08-20",
           "published_at": "2026-08-20 01:02:31",
           "title": "Accuray Inc (ARAY) (Q4 2026) Earnings Call Highlights: Strategic Transformation and Financial ...",
-          "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "MDXH",
-          "direction": "down",
-          "ret": -16.11,
-          "entry_date": "2026-10-30",
-          "published_at": "2026-10-29 16:00:00",
-          "title": "Mdxhealth to Release Third Quarter 2026 Financial Results on November 12",
           "event_class": "print_vs_priced"
         },
         {
@@ -102378,6 +102585,69 @@
           "published_at": "2026-08-18 13:16:19",
           "title": "Hims & Hers CEO Andrew Dudum pushes back on FTC lawsuit",
           "event_class": "guidance"
+        },
+        {
+          "ticker": "TEK",
+          "direction": "up",
+          "ret": 15.23,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:08:15",
+          "title": "Anthropic Has Been Straight Down Since Its IPO",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "TEK",
+          "direction": "up",
+          "ret": 15.23,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:08:15",
+          "title": "Anthropic Has Been Straight Down Since Its IPO",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "TEK",
+          "direction": "up",
+          "ret": 15.23,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:08:15",
+          "title": "Anthropic Has Been Straight Down Since Its IPO",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "TEK",
+          "direction": "up",
+          "ret": 15.23,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:08:15",
+          "title": "Anthropic Has Been Straight Down Since Its IPO",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "TEK",
+          "direction": "up",
+          "ret": 15.23,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:08:15",
+          "title": "Anthropic Has Been Straight Down Since Its IPO",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "TEK",
+          "direction": "up",
+          "ret": 15.23,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:08:15",
+          "title": "Anthropic Has Been Straight Down Since Its IPO",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "TEK",
+          "direction": "up",
+          "ret": 15.23,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:08:15",
+          "title": "Anthropic Has Been Straight Down Since Its IPO",
+          "event_class": "listing_flow"
         },
         {
           "ticker": "IRTC",
@@ -103154,69 +103424,6 @@
           "event_class": "print_vs_priced"
         },
         {
-          "ticker": "TEK",
-          "direction": "up",
-          "ret": 14.77,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 17:08:15",
-          "title": "Anthropic Has Been Straight Down Since Its IPO",
-          "event_class": "listing_flow"
-        },
-        {
-          "ticker": "TEK",
-          "direction": "up",
-          "ret": 14.77,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 17:08:15",
-          "title": "Anthropic Has Been Straight Down Since Its IPO",
-          "event_class": "listing_flow"
-        },
-        {
-          "ticker": "TEK",
-          "direction": "up",
-          "ret": 14.77,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 17:08:15",
-          "title": "Anthropic Has Been Straight Down Since Its IPO",
-          "event_class": "listing_flow"
-        },
-        {
-          "ticker": "TEK",
-          "direction": "up",
-          "ret": 14.77,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 17:08:15",
-          "title": "Anthropic Has Been Straight Down Since Its IPO",
-          "event_class": "listing_flow"
-        },
-        {
-          "ticker": "TEK",
-          "direction": "up",
-          "ret": 14.77,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 17:08:15",
-          "title": "Anthropic Has Been Straight Down Since Its IPO",
-          "event_class": "listing_flow"
-        },
-        {
-          "ticker": "TEK",
-          "direction": "up",
-          "ret": 14.77,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 17:08:15",
-          "title": "Anthropic Has Been Straight Down Since Its IPO",
-          "event_class": "listing_flow"
-        },
-        {
-          "ticker": "TEK",
-          "direction": "up",
-          "ret": 14.77,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 17:08:15",
-          "title": "Anthropic Has Been Straight Down Since Its IPO",
-          "event_class": "listing_flow"
-        },
-        {
           "ticker": "WAY",
           "direction": "up",
           "ret": 14.75,
@@ -103793,6 +104000,15 @@
           "event_class": "guidance"
         },
         {
+          "ticker": "XRTX",
+          "direction": "down",
+          "ret": -14.15,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 16:05:00",
+          "title": "XORTX Advances Planned Health Canada and FDA Submissions for XORLO Clinical Trial,  Targeted for Year End 2026",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "CNH",
           "direction": "up",
           "ret": 14.13,
@@ -103934,15 +104150,6 @@
           "entry_date": "2026-09-03",
           "published_at": "2026-09-03 07:11:00",
           "title": "Ciena Stock Rises as AI Drives Demand and Leads to an Earnings Beat",
-          "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "XRTX",
-          "direction": "down",
-          "ret": -13.99,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 16:05:00",
-          "title": "XORTX Advances Planned Health Canada and FDA Submissions for XORLO Clinical Trial,  Targeted for Year End 2026",
           "event_class": "print_vs_priced"
         },
         {
@@ -104124,6 +104331,15 @@
           "published_at": "2026-11-09 16:47:00",
           "title": "USA Rare Earth Announces Start of Commercial-Scale Shipments and Sale of Heavy Rare Earth MREC from Serra Verde to US SIIE, LLC",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "DY",
+          "direction": "up",
+          "ret": 13.78,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 11:11:57",
+          "title": "Dycom Beats And Raises Again, But An Earlier Fiber-To-The-Home Slowdown Rewrites The FY28 Story",
+          "event_class": "guidance"
         },
         {
           "ticker": "SABR",
@@ -104792,6 +105008,15 @@
           "event_class": "blast_legal"
         },
         {
+          "ticker": "COSM",
+          "direction": "up",
+          "ret": 13.22,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 09:50:00",
+          "title": "Noble Capital Markets Maintains Outperform Rating and $28.00 Price Target on Cosmos Health in Updated Research Report",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "ZVRA",
           "direction": "up",
           "ret": 13.2,
@@ -104826,15 +105051,6 @@
           "published_at": "2026-11-18 16:30:00",
           "title": "Beam Global Reports Third Quarter 2026 Operating Results",
           "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "DY",
-          "direction": "up",
-          "ret": 13.17,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 11:11:57",
-          "title": "Dycom Beats And Raises Again, But An Earlier Fiber-To-The-Home Slowdown Rewrites The FY28 Story",
-          "event_class": "guidance"
         },
         {
           "ticker": "PARA",
@@ -105287,6 +105503,15 @@
           "event_class": "product_harm"
         },
         {
+          "ticker": "SCNI",
+          "direction": "down",
+          "ret": -12.92,
+          "entry_date": "2026-10-14",
+          "published_at": "2026-10-14 08:00:00",
+          "title": "Scinai Immunotherapeutics Announces $4.0 Million Financing Through a Private Placement and Warrant Inducement",
+          "event_class": "dilution"
+        },
+        {
           "ticker": "VNDA",
           "direction": "down",
           "ret": -12.91,
@@ -105312,15 +105537,6 @@
           "published_at": "2026-10-01 21:00:38",
           "title": "Bassett Furniture Industries Inc (BSET) (Q3 2026) Earnings Call Highlights: Revenue Growth and ...",
           "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "SCNI",
-          "direction": "down",
-          "ret": -12.88,
-          "entry_date": "2026-10-14",
-          "published_at": "2026-10-14 08:00:00",
-          "title": "Scinai Immunotherapeutics Announces $4.0 Million Financing Through a Private Placement and Warrant Inducement",
-          "event_class": "dilution"
         },
         {
           "ticker": "JBSS",
@@ -106619,30 +106835,21 @@
           "event_class": "guidance"
         },
         {
-          "ticker": "HP",
-          "direction": "up",
-          "ret": 12.12,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 16:45:54",
-          "title": "HP stock reverses course after hours despite quarterly results beat, dividend bump",
-          "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "HP",
-          "direction": "up",
-          "ret": 12.12,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 19:11:58",
-          "title": "HP Beats Consensus But Falls Short Of The Whisper As Tariff Refunds Mask A Deepening PC Margin Squeeze",
-          "event_class": "print_vs_priced"
-        },
-        {
           "ticker": "FC",
           "direction": "down",
           "ret": -12.11,
           "entry_date": "2026-11-05",
           "published_at": "2026-11-04 16:15:00",
           "title": "Franklin Covey Reports Financial Results for Fourth Quarter and Full Fiscal 2026",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "TITN",
+          "direction": "up",
+          "ret": 12.09,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 10:15:05",
+          "title": "Titan Machinery Swings To A Surprise Profit On Margin Repair, But A Held Outlook Keeps The Trough Story Unresolved",
           "event_class": "print_vs_priced"
         },
         {
@@ -107870,15 +108077,6 @@
           "event_class": "guidance"
         },
         {
-          "ticker": "COSM",
-          "direction": "up",
-          "ret": 11.57,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 09:50:00",
-          "title": "Noble Capital Markets Maintains Outperform Rating and $28.00 Price Target on Cosmos Health in Updated Research Report",
-          "event_class": "print_vs_priced"
-        },
-        {
           "ticker": "CRCL",
           "direction": "down",
           "ret": -11.53,
@@ -108408,6 +108606,24 @@
           "published_at": "2026-11-23 16:05:00",
           "title": "Epsilon Announces Third Quarter 2026 Results and Fourth Quarter 2026 Update",
           "event_class": "guidance"
+        },
+        {
+          "ticker": "HP",
+          "direction": "up",
+          "ret": 11.28,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 16:45:54",
+          "title": "HP stock reverses course after hours despite quarterly results beat, dividend bump",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "HP",
+          "direction": "up",
+          "ret": 11.28,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 19:11:58",
+          "title": "HP Beats Consensus But Falls Short Of The Whisper As Tariff Refunds Mask A Deepening PC Margin Squeeze",
+          "event_class": "print_vs_priced"
         },
         {
           "ticker": "HURN",
@@ -110246,15 +110462,6 @@
           "event_class": "guidance"
         },
         {
-          "ticker": "TITN",
-          "direction": "up",
-          "ret": 10.31,
-          "entry_date": "2026-11-25",
-          "published_at": "2026-11-24 10:15:05",
-          "title": "Titan Machinery Swings To A Surprise Profit On Margin Repair, But A Held Outlook Keeps The Trough Story Unresolved",
-          "event_class": "print_vs_priced"
-        },
-        {
           "ticker": "GPMT",
           "direction": "down",
           "ret": -10.29,
@@ -111058,8 +111265,8 @@
       ]
     },
     "5d": {
-      "ge_5_n": 2305,
-      "ge_10_n": 1922,
+      "ge_5_n": 2320,
+      "ge_10_n": 1934,
       "ge_5": [
         {
           "ticker": "NE",
@@ -111096,15 +111303,6 @@
           "published_at": "2026-10-19 16:01:00",
           "title": "Unusual Machines Completes Acquisition of Upgrade Energy, Expanding U.S. Drone Battery Manufacturing",
           "event_class": "capacity"
-        },
-        {
-          "ticker": "BBIO",
-          "direction": "up",
-          "ret": 9.97,
-          "entry_date": "2026-11-24",
-          "published_at": "2026-11-23 16:45:00",
-          "title": "BridgeBio Trading Halted After FDA Approves First-Ever Muscular Dystrophy Drug",
-          "event_class": "gate"
         },
         {
           "ticker": "ONEW",
@@ -111249,15 +111447,6 @@
           "published_at": "2026-11-04 15:01:00",
           "title": "Cirrus Logic Reports Fiscal Second Quarter Revenue of $559.5 Million",
           "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "CZZL",
-          "direction": "down",
-          "ret": -9.88,
-          "entry_date": "2026-11-24",
-          "published_at": "2026-11-23 12:33:00",
-          "title": "Cizzle Brands Corporation Announces Closing of US$15,150,000 Public Offering",
-          "event_class": "dilution"
         },
         {
           "ticker": "AAON",
@@ -112565,15 +112754,6 @@
           "event_class": "print_vs_priced"
         },
         {
-          "ticker": "MDB",
-          "direction": "down",
-          "ret": -9.38,
-          "entry_date": "2026-11-24",
-          "published_at": "2026-11-23 14:40:23",
-          "title": "MongoDB's Conservative Atlas Guide Faces A Test As Shares Slide Toward Post-Earnings Lows",
-          "event_class": "print_vs_priced"
-        },
-        {
           "ticker": "FISI",
           "direction": "up",
           "ret": 9.37,
@@ -113834,6 +114014,15 @@
           "event_class": "gate"
         },
         {
+          "ticker": "HDL",
+          "direction": "down",
+          "ret": -8.96,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-25 06:00:00",
+          "title": "Super Hi Reports Unaudited Financial Results for the Third Quarter of 2026",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "BKE",
           "direction": "down",
           "ret": -8.95,
@@ -114527,6 +114716,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "BBIO",
+          "direction": "up",
+          "ret": 8.75,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-23 16:45:00",
+          "title": "BridgeBio Trading Halted After FDA Approves First-Ever Muscular Dystrophy Drug",
+          "event_class": "gate"
+        },
+        {
           "ticker": "CIA",
           "direction": "down",
           "ret": -8.74,
@@ -114660,6 +114858,24 @@
           "published_at": "2026-11-08 23:13:51",
           "title": "Why Did MRNA, XERS, VIR Stocks Surge To 52-Week Highs Last Week?",
           "event_class": "guidance"
+        },
+        {
+          "ticker": "HP",
+          "direction": "up",
+          "ret": 8.72,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 16:45:54",
+          "title": "HP stock reverses course after hours despite quarterly results beat, dividend bump",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "HP",
+          "direction": "up",
+          "ret": 8.72,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 19:11:58",
+          "title": "HP Beats Consensus But Falls Short Of The Whisper As Tariff Refunds Mask A Deepening PC Margin Squeeze",
+          "event_class": "print_vs_priced"
         },
         {
           "ticker": "TH",
@@ -116300,6 +116516,15 @@
           "event_class": "capital_return"
         },
         {
+          "ticker": "NVD",
+          "direction": "down",
+          "ret": -8.22,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 11:25:00",
+          "title": "US moves to add Singapore cloud firm Megaspeed to Entity List over China chip concerns",
+          "event_class": "access_control"
+        },
+        {
           "ticker": "LUMN",
           "direction": "up",
           "ret": 8.21,
@@ -116469,6 +116694,15 @@
           "published_at": "2026-10-19 16:31:00",
           "title": "F.N.B. Corporation Reports Third Quarter 2026 Earnings",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "GMRS",
+          "direction": "up",
+          "ret": 8.19,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-24 06:00:00",
+          "title": "GMR Solutions Inc. Announces $75 Million Share Repurchase Authorization",
+          "event_class": "capital_return"
         },
         {
           "ticker": "CALM",
@@ -119639,6 +119873,42 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "KSS",
+          "direction": "up",
+          "ret": 7.27,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:24:26",
+          "title": "Retailers Sanguine for Black Friday",
+          "event_class": "guidance"
+        },
+        {
+          "ticker": "KSS",
+          "direction": "up",
+          "ret": 7.27,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:24:26",
+          "title": "Retailers Sanguine for Black Friday",
+          "event_class": "guidance"
+        },
+        {
+          "ticker": "KSS",
+          "direction": "up",
+          "ret": 7.27,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:24:26",
+          "title": "Retailers Sanguine for Black Friday",
+          "event_class": "guidance"
+        },
+        {
+          "ticker": "KSS",
+          "direction": "up",
+          "ret": 7.27,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:24:26",
+          "title": "Retailers Sanguine for Black Friday",
+          "event_class": "guidance"
+        },
+        {
           "ticker": "FDXF",
           "direction": "up",
           "ret": 7.26,
@@ -119763,6 +120033,15 @@
           "published_at": "2026-11-19 14:07:00",
           "title": "Port Workers in L.A. and Long Beach Poised to Strike. Here's Who Will Feel the Pain.",
           "event_class": "labor_stop"
+        },
+        {
+          "ticker": "SHOE",
+          "direction": "down",
+          "ret": -7.2,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:09:04",
+          "title": "Shoe Station Group Dramatically Halts Store Conversions, to Revert Most Locations to Original Banner",
+          "event_class": "guidance"
         },
         {
           "ticker": "NEU",
@@ -120168,15 +120447,6 @@
           "published_at": "2026-11-09 11:20:00",
           "title": "DraftKings Stock Battered by Earnings Aftermath. Here's What Wall Street Is Saying.",
           "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "HQI",
-          "direction": "up",
-          "ret": 7.12,
-          "entry_date": "2026-11-24",
-          "published_at": "2026-11-23 16:05:00",
-          "title": "HireQuest Announces Extension of Existing $20 Million Share Repurchase Program",
-          "event_class": "capital_return"
         },
         {
           "ticker": "CAR",
@@ -121385,6 +121655,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "HQI",
+          "direction": "up",
+          "ret": 6.85,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-23 16:05:00",
+          "title": "HireQuest Announces Extension of Existing $20 Million Share Repurchase Program",
+          "event_class": "capital_return"
+        },
+        {
           "ticker": "ASPS",
           "direction": "down",
           "ret": -6.84,
@@ -122429,15 +122708,6 @@
           "event_class": "print_vs_priced"
         },
         {
-          "ticker": "COP",
-          "direction": "up",
-          "ret": 6.67,
-          "entry_date": "2026-11-24",
-          "published_at": "2026-11-23 11:19:08",
-          "title": "ConocoPhillips Strikes $4.4 Billion North Sea Deal. US Oil Giant Set To Exit Norway After 50 Years.",
-          "event_class": "capital_return"
-        },
-        {
           "ticker": "MP",
           "direction": "up",
           "ret": 6.66,
@@ -122759,6 +123029,15 @@
           "entry_date": "2026-11-06",
           "published_at": "2026-11-05 13:12:06",
           "title": "CION Misses On NII As Rapid Deleveraging Shrinks Earnings Power And Forces A 17% Distribution Cut",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "XRTX",
+          "direction": "down",
+          "ret": -6.6,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 16:05:00",
+          "title": "XORTX Advances Planned Health Canada and FDA Submissions for XORLO Clinical Trial,  Targeted for Year End 2026",
           "event_class": "print_vs_priced"
         },
         {
@@ -124290,6 +124569,15 @@
           "published_at": "2026-10-22 18:43:33",
           "title": "Dover Hits The Whisper As A 35% Backlog Surge Shifts The Story Toward 2027",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "SRXH",
+          "direction": "up",
+          "ret": 6.3,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 16:05:00",
+          "title": "SRX Global Acknowledges Receipt of Schedule 13D Filing by Certain Stockholders",
+          "event_class": "capital_return"
         },
         {
           "ticker": "FLGT",
@@ -125948,6 +126236,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "BURL",
+          "direction": "down",
+          "ret": -6.02,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 11:11:31",
+          "title": "Burlington Clears Consensus But Misses The Whisper As Comps Fade, Guidance Is Cut And A Modest 2027 Plan Takes Shape",
+          "event_class": "guidance"
+        },
+        {
           "ticker": "META",
           "direction": "down",
           "ret": -6.01,
@@ -126200,22 +126497,13 @@
           "event_class": "listing_flow"
         },
         {
-          "ticker": "SECZ",
+          "ticker": "COP",
           "direction": "up",
           "ret": 5.97,
           "entry_date": "2026-11-24",
-          "published_at": "2026-11-23 10:19:27",
-          "title": "NYSE Parent's Tokenized Stock Venture Set To Open With 113 Assets. Apple, Nvidia And Tesla Stay Out.",
-          "event_class": "market_structure"
-        },
-        {
-          "ticker": "SECZ",
-          "direction": "up",
-          "ret": 5.97,
-          "entry_date": "2026-11-24",
-          "published_at": "2026-11-23 10:19:27",
-          "title": "NYSE Parent's Tokenized Stock Venture Set To Open With 113 Assets. Apple, Nvidia And Tesla Stay Out.",
-          "event_class": "market_structure"
+          "published_at": "2026-11-23 11:19:08",
+          "title": "ConocoPhillips Strikes $4.4 Billion North Sea Deal. US Oil Giant Set To Exit Norway After 50 Years.",
+          "event_class": "capital_return"
         },
         {
           "ticker": "EMAT",
@@ -126983,6 +127271,24 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "PTON",
+          "direction": "up",
+          "ret": 5.82,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-23 17:57:42",
+          "title": "Peloton stock rises on $300M share buyback authorization",
+          "event_class": "capital_return"
+        },
+        {
+          "ticker": "PTON",
+          "direction": "up",
+          "ret": 5.82,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-23 17:57:42",
+          "title": "Peloton stock rises on $300M share buyback authorization",
+          "event_class": "capital_return"
+        },
+        {
           "ticker": "DHX",
           "direction": "up",
           "ret": 5.81,
@@ -127305,6 +127611,33 @@
           "published_at": "2026-11-05 21:22:45",
           "title": "FIGS Beats And Raises For A Fourth Straight Call, But A Jordan Supply Squeeze Caps Near-Term Upside",
           "event_class": "guidance"
+        },
+        {
+          "ticker": "BBIO",
+          "direction": "up",
+          "ret": 5.76,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 12:36:18",
+          "title": "BBIO Stock Gains On FDAs Welgemda Approval: BofA Calls It A Win On Several Levels, While Citi Stays More Muted",
+          "event_class": "gate"
+        },
+        {
+          "ticker": "BBIO",
+          "direction": "up",
+          "ret": 5.76,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-25 07:45:00",
+          "title": "A $41 Billion Deal and Three New Approvals Fill Biotech's Holiday Week",
+          "event_class": "gate"
+        },
+        {
+          "ticker": "BBIO",
+          "direction": "up",
+          "ret": 5.76,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-25 07:45:00",
+          "title": "A $41 Billion Deal and Three New Approvals Fill Biotech's Holiday Week",
+          "event_class": "gate"
         },
         {
           "ticker": "RCL",
@@ -127667,15 +128000,6 @@
           "event_class": "print_vs_priced"
         },
         {
-          "ticker": "CMBT",
-          "direction": "up",
-          "ret": 5.69,
-          "entry_date": "2026-11-24",
-          "published_at": "2026-11-24 01:06:00",
-          "title": "PRESS RELEASE: CMB.TECH announces Q3 2026 results",
-          "event_class": "print_vs_priced"
-        },
-        {
           "ticker": "PERI",
           "direction": "up",
           "ret": 5.68,
@@ -127701,6 +128025,15 @@
           "published_at": "2026-11-12 08:19:36",
           "title": "Mobility Global Raises FY2026 EBITDA Guidance as Q3 Revenue Increases 7.4% to $478 Million",
           "event_class": "guidance"
+        },
+        {
+          "ticker": "HQY",
+          "direction": "up",
+          "ret": 5.68,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-23 14:11:15",
+          "title": "HealthEquity's Record Margins Face A Durability Test As Street Leans To Top Of Guidance",
+          "event_class": "print_vs_priced"
         },
         {
           "ticker": "BMI",
@@ -129332,6 +129665,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "CMBT",
+          "direction": "up",
+          "ret": 5.41,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-24 01:06:00",
+          "title": "PRESS RELEASE: CMB.TECH announces Q3 2026 results",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "ULTA",
           "direction": "up",
           "ret": 5.4,
@@ -129800,6 +130142,15 @@
           "event_class": "guidance"
         },
         {
+          "ticker": "HPQ",
+          "direction": "up",
+          "ret": 5.31,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 19:11:58",
+          "title": "HP Beats Consensus But Falls Short Of The Whisper As Tariff Refunds Mask A Deepening PC Margin Squeeze",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "ZTS",
           "direction": "down",
           "ret": -5.3,
@@ -129978,24 +130329,6 @@
           "published_at": "2026-11-05 16:01:00",
           "title": "PDF Solutions Reports Third Quarter 2026 Financial Results",
           "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "PTON",
-          "direction": "up",
-          "ret": 5.27,
-          "entry_date": "2026-11-24",
-          "published_at": "2026-11-23 17:57:42",
-          "title": "Peloton stock rises on $300M share buyback authorization",
-          "event_class": "capital_return"
-        },
-        {
-          "ticker": "PTON",
-          "direction": "up",
-          "ret": 5.27,
-          "entry_date": "2026-11-24",
-          "published_at": "2026-11-23 17:57:42",
-          "title": "Peloton stock rises on $300M share buyback authorization",
-          "event_class": "capital_return"
         },
         {
           "ticker": "AMSF",
@@ -130554,6 +130887,15 @@
           "published_at": "2026-11-05 09:58:01",
           "title": "Stoneridge Beats On Adjusted EPS And Raises Sales Outlook, But Margin Erosion And An Arbitration Charge Cloud The Profit Story",
           "event_class": "guidance"
+        },
+        {
+          "ticker": "BILI",
+          "direction": "up",
+          "ret": 5.19,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-25 01:41:59",
+          "title": "Bilibili HK shares jump over 7% as Q3 beat snap 10-session losing streak",
+          "event_class": "print_vs_priced"
         },
         {
           "ticker": "APH",
@@ -131971,15 +132313,6 @@
           "event_class": "guidance"
         },
         {
-          "ticker": "FCHL",
-          "direction": "down",
-          "ret": -87.18,
-          "entry_date": "2026-11-19",
-          "published_at": "2026-11-19 08:36:00",
-          "title": "Fitness Champs Holdings Limited Announces Pricing of $5 Million Public Offering",
-          "event_class": "dilution"
-        },
-        {
           "ticker": "PMI",
           "direction": "up",
           "ret": 86.75,
@@ -132556,13 +132889,31 @@
           "event_class": "print_vs_priced"
         },
         {
-          "ticker": "FCHL",
-          "direction": "down",
-          "ret": -42.86,
-          "entry_date": "2026-11-23",
-          "published_at": "2026-11-20 15:10:00",
-          "title": "Fitness Champs Holdings Limited Announces Closing of $5 Million Public Offering and Addresses Nasdaq Deficiency Notice",
-          "event_class": "dilution"
+          "ticker": "NBIS",
+          "direction": "up",
+          "ret": 42.74,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 19:16:31",
+          "title": "Nvidia-Backed Nscale Reportedly Eyes Private Route As AI Market Sell-Off Clouds $35B IPO Plans",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "NBIS",
+          "direction": "up",
+          "ret": 42.74,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 19:16:31",
+          "title": "Nvidia-Backed Nscale Reportedly Eyes Private Route As AI Market Sell-Off Clouds $35B IPO Plans",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "NBIS",
+          "direction": "up",
+          "ret": 42.74,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 19:16:31",
+          "title": "Nvidia-Backed Nscale Reportedly Eyes Private Route As AI Market Sell-Off Clouds $35B IPO Plans",
+          "event_class": "listing_flow"
         },
         {
           "ticker": "OABI",
@@ -132880,6 +133231,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "SIND",
+          "direction": "up",
+          "ret": 38.04,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-24 08:36:00",
+          "title": "Sinda Ltd. Authorizes Up to $50 Million Share Repurchase Program",
+          "event_class": "capital_return"
+        },
+        {
           "ticker": "FEIM",
           "direction": "up",
           "ret": 37.86,
@@ -132914,15 +133274,6 @@
           "published_at": "2026-11-09 18:57:13",
           "title": "Bakkt Bets Everything On A Fourth-Quarter Volume Ramp As Q3 Volume Slips, Cash Shrinks And Warrant Gains Carry Profits",
           "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "INVZ",
-          "direction": "down",
-          "ret": -37.08,
-          "entry_date": "2026-11-12",
-          "published_at": "2026-11-11 10:47:19",
-          "title": "Innoviz's Narrower Per-Share Loss Hides A Revenue Miss, A One-Third Guidance Cut And A Bet On Defense",
-          "event_class": "guidance"
         },
         {
           "ticker": "HIHO",
@@ -133139,15 +133490,6 @@
           "published_at": "2026-08-11 08:30:00",
           "title": "Rumble Inc. Q2 2026 Earnings Call Summary",
           "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "SIND",
-          "direction": "up",
-          "ret": 34.87,
-          "entry_date": "2026-11-24",
-          "published_at": "2026-11-24 08:36:00",
-          "title": "Sinda Ltd. Authorizes Up to $50 Million Share Repurchase Program",
-          "event_class": "capital_return"
         },
         {
           "ticker": "ECOR",
@@ -133539,7 +133881,7 @@
         {
           "ticker": "SCNI",
           "direction": "down",
-          "ret": -32.23,
+          "ret": -32.17,
           "entry_date": "2026-10-16",
           "published_at": "2026-10-16 08:00:00",
           "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
@@ -134066,6 +134408,15 @@
           "published_at": "2026-08-14 08:40:00",
           "title": "MicroVision Announces Pricing of $17.0 Million Public Offering",
           "event_class": "dilution"
+        },
+        {
+          "ticker": "HPE",
+          "direction": "up",
+          "ret": 28.06,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 16:45:54",
+          "title": "HP stock reverses course after hours despite quarterly results beat, dividend bump",
+          "event_class": "print_vs_priced"
         },
         {
           "ticker": "AUTL",
@@ -135130,15 +135481,6 @@
           "event_class": "guidance"
         },
         {
-          "ticker": "MDXH",
-          "direction": "down",
-          "ret": -23.57,
-          "entry_date": "2026-11-13",
-          "published_at": "2026-11-12 19:41:17",
-          "title": "MDxHealth Misses Badly As Sales-Force Exodus Stalls Growth And Wipes Out 2026 Guidance",
-          "event_class": "print_vs_priced"
-        },
-        {
           "ticker": "VISN",
           "direction": "down",
           "ret": -23.53,
@@ -135272,6 +135614,15 @@
           "published_at": "2026-08-17 23:31:14",
           "title": "CBRS Stock Pops 15% As Wedbush Flags 'Progression' In $20B OpenAI Deal, GPT-5.6 Sol Ultrafast Boost",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "GTLB",
+          "direction": "up",
+          "ret": 23.22,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-23 14:10:50",
+          "title": "GitLab Must Prove Its Bookings Surge Was No Fluke As Flex Muddies The Numbers",
+          "event_class": "demand"
         },
         {
           "ticker": "GSHD",
@@ -135807,7 +136158,7 @@
         {
           "ticker": "SCNI",
           "direction": "down",
-          "ret": -21.97,
+          "ret": -21.99,
           "entry_date": "2026-10-14",
           "published_at": "2026-10-14 08:00:00",
           "title": "Scinai Immunotherapeutics Announces $4.0 Million Financing Through a Private Placement and Warrant Inducement",
@@ -137092,6 +137443,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "COSM",
+          "direction": "up",
+          "ret": 19.42,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 09:50:00",
+          "title": "Noble Capital Markets Maintains Outperform Rating and $28.00 Price Target on Cosmos Health in Updated Research Report",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "LUNG",
           "direction": "up",
           "ret": 19.41,
@@ -137135,15 +137495,6 @@
           "published_at": "2026-09-03 16:05:00",
           "title": "American Outdoor Brands, Inc. Reports First Quarter Fiscal 2027 Financial Results",
           "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "GTLB",
-          "direction": "up",
-          "ret": 19.36,
-          "entry_date": "2026-11-24",
-          "published_at": "2026-11-23 14:10:50",
-          "title": "GitLab Must Prove Its Bookings Surge Was No Fluke As Flex Muddies The Numbers",
-          "event_class": "demand"
         },
         {
           "ticker": "GUTS",
@@ -137488,6 +137839,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "ZH",
+          "direction": "up",
+          "ret": 18.85,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-24 04:34:00",
+          "title": "Zhihu Inc. Reports Unaudited Third Quarter 2026 Financial Results",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "TDOC",
           "direction": "up",
           "ret": 18.81,
@@ -137513,6 +137873,69 @@
           "published_at": "2026-11-02 10:44:02",
           "title": "Nvidia and AMD Are Backing a $6 Billion AI Startup Taking on Grok",
           "event_class": "guidance"
+        },
+        {
+          "ticker": "TEK",
+          "direction": "up",
+          "ret": 18.79,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:08:15",
+          "title": "Anthropic Has Been Straight Down Since Its IPO",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "TEK",
+          "direction": "up",
+          "ret": 18.79,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:08:15",
+          "title": "Anthropic Has Been Straight Down Since Its IPO",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "TEK",
+          "direction": "up",
+          "ret": 18.79,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:08:15",
+          "title": "Anthropic Has Been Straight Down Since Its IPO",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "TEK",
+          "direction": "up",
+          "ret": 18.79,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:08:15",
+          "title": "Anthropic Has Been Straight Down Since Its IPO",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "TEK",
+          "direction": "up",
+          "ret": 18.79,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:08:15",
+          "title": "Anthropic Has Been Straight Down Since Its IPO",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "TEK",
+          "direction": "up",
+          "ret": 18.79,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:08:15",
+          "title": "Anthropic Has Been Straight Down Since Its IPO",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "TEK",
+          "direction": "up",
+          "ret": 18.79,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 17:08:15",
+          "title": "Anthropic Has Been Straight Down Since Its IPO",
+          "event_class": "listing_flow"
         },
         {
           "ticker": "NCNO",
@@ -137602,15 +138025,6 @@
           "entry_date": "2026-11-02",
           "published_at": "2026-11-02 08:30:00",
           "title": "Kosmos Energy debt reduction welcomed by Jefferies after third-quarter results",
-          "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "ZH",
-          "direction": "up",
-          "ret": 18.65,
-          "entry_date": "2026-11-24",
-          "published_at": "2026-11-24 04:34:00",
-          "title": "Zhihu Inc. Reports Unaudited Third Quarter 2026 Financial Results",
           "event_class": "print_vs_priced"
         },
         {
@@ -138757,6 +139171,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "COGT",
+          "direction": "up",
+          "ret": 16.97,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 11:33:21",
+          "title": "COGT Stock Heads For Best Session In Over A Year After FDA Approves Gastrointestinal Cancer Drug",
+          "event_class": "gate"
+        },
+        {
           "ticker": "CWST",
           "direction": "up",
           "ret": 16.96,
@@ -139225,6 +139648,15 @@
           "event_class": "capital_return"
         },
         {
+          "ticker": "CENTA",
+          "direction": "down",
+          "ret": -16.45,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-23 17:06:29",
+          "title": "Central Garden & Pet falls on weak guidance, revenue miss",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "ABAT",
           "direction": "down",
           "ret": -16.44,
@@ -139349,6 +139781,15 @@
           "published_at": "2026-11-10 16:05:00",
           "title": "Bionano Reports Third Quarter 2026 Results and Provides a Business Update",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "SXTP",
+          "direction": "up",
+          "ret": 16.23,
+          "entry_date": "2026-10-27",
+          "published_at": "2026-10-27 08:06:00",
+          "title": "60 Degrees Pharmaceuticals Announces Clinical Improvement and Negative PCR Results in All Completed Expanded Access Babesiosis Study Patients",
+          "event_class": "gate"
         },
         {
           "ticker": "TELA",
@@ -140338,15 +140779,6 @@
           "entry_date": "2026-08-13",
           "published_at": "2026-08-13 08:30:00",
           "title": "Global Water Resources, Inc. Q2 2026 Earnings Call Summary",
-          "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "CENTA",
-          "direction": "down",
-          "ret": -15.05,
-          "entry_date": "2026-11-24",
-          "published_at": "2026-11-23 17:06:29",
-          "title": "Central Garden & Pet falls on weak guidance, revenue miss",
           "event_class": "print_vs_priced"
         },
         {
@@ -141610,6 +142042,15 @@
           "event_class": "guidance"
         },
         {
+          "ticker": "TITN",
+          "direction": "up",
+          "ret": 14.07,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 10:15:05",
+          "title": "Titan Machinery Swings To A Surprise Profit On Margin Repair, But A Held Outlook Keeps The Trough Story Unresolved",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "GANX",
           "direction": "up",
           "ret": 14.04,
@@ -141979,6 +142420,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "DDOG",
+          "direction": "up",
+          "ret": 13.77,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-24 02:12:30",
+          "title": "Datadog beat earningsthen its biggest AI customer hit the brakes",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "LCLN",
           "direction": "up",
           "ret": 13.76,
@@ -142319,6 +142769,24 @@
           "published_at": "2026-11-06 10:51:21",
           "title": "Ready Capital Narrows Its Core Loss And Clears 2026 Maturities, But Book Value Erosion And A Longer Path To Breakeven Overshadow The Beat",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "CRWD",
+          "direction": "up",
+          "ret": 13.64,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-23 22:46:03",
+          "title": "CrowdStrike CEO Sees $185B Opportunity, Says Zscaler Deal Will Create A Winning Combination Amid Rising AI Threats",
+          "event_class": "guidance"
+        },
+        {
+          "ticker": "CRWD",
+          "direction": "up",
+          "ret": 13.64,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-23 22:46:03",
+          "title": "CrowdStrike CEO Sees $185B Opportunity, Says Zscaler Deal Will Create A Winning Combination Amid Rising AI Threats",
+          "event_class": "guidance"
         },
         {
           "ticker": "OCC",
@@ -142699,30 +143167,12 @@
           "event_class": "print_vs_priced"
         },
         {
-          "ticker": "JAGX",
-          "direction": "down",
-          "ret": -13.4,
-          "entry_date": "2026-11-24",
-          "published_at": "2026-11-24 09:00:00",
-          "title": "Jaguar Health Family Company Napo Pharmaceuticals Successfully Completes Manufacture of Process Validation Batches of Lyophilized Crofelemer Formulation, a Critical Component of it",
-          "event_class": "print_vs_priced"
-        },
-        {
           "ticker": "CTVA",
           "direction": "down",
           "ret": -13.39,
           "entry_date": "2026-11-13",
           "published_at": "2026-11-12 16:42:12",
           "title": "Corteva Misses Badly And Cuts 2026 EBITDA Outlook As Brazil Breaks Down, Overshadowing Strong New-Product Growth",
-          "event_class": "guidance"
-        },
-        {
-          "ticker": "EPSN",
-          "direction": "up",
-          "ret": 13.39,
-          "entry_date": "2026-11-24",
-          "published_at": "2026-11-23 16:05:00",
-          "title": "Epsilon Announces Third Quarter 2026 Results and Fourth Quarter 2026 Update",
           "event_class": "guidance"
         },
         {
@@ -143084,6 +143534,15 @@
           "published_at": "2026-10-28 11:36:14",
           "title": "Jersey Mike's Beats On EBITDA And Returns Capital Fast, But Comp Guidance Loses Its Ceiling",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "DY",
+          "direction": "up",
+          "ret": 13.16,
+          "entry_date": "2026-11-25",
+          "published_at": "2026-11-24 11:11:57",
+          "title": "Dycom Beats And Raises Again, But An Earlier Fiber-To-The-Home Slowdown Rewrites The FY28 Story",
+          "event_class": "guidance"
         },
         {
           "ticker": "AMWL",
@@ -143462,15 +143921,6 @@
           "published_at": "2026-11-11 08:45:44",
           "title": "Gogoro's Record 24.4% Gross Margin Is Overshadowed By Its First Revenue Guidance Cut As Q2's Recovery Story Stalls",
           "event_class": "guidance"
-        },
-        {
-          "ticker": "MDXH",
-          "direction": "down",
-          "ret": -12.78,
-          "entry_date": "2026-10-30",
-          "published_at": "2026-10-29 16:00:00",
-          "title": "Mdxhealth to Release Third Quarter 2026 Financial Results on November 12",
-          "event_class": "print_vs_priced"
         },
         {
           "ticker": "TYRA",
@@ -144004,6 +144454,15 @@
           "event_class": "guidance"
         },
         {
+          "ticker": "EPSN",
+          "direction": "up",
+          "ret": 12.55,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-23 16:05:00",
+          "title": "Epsilon Announces Third Quarter 2026 Results and Fourth Quarter 2026 Update",
+          "event_class": "guidance"
+        },
+        {
           "ticker": "ZVRA",
           "direction": "up",
           "ret": 12.54,
@@ -144038,15 +144497,6 @@
           "published_at": "2026-10-12 06:30:00",
           "title": "Hyperscale Data Announces a Two Hundred Million Dollar Reduction in the Amount of Sales that May Be Made under the Sales Agreement Providing for Its Current ATM Offering",
           "event_class": "dilution"
-        },
-        {
-          "ticker": "MDXH",
-          "direction": "down",
-          "ret": -12.5,
-          "entry_date": "2026-11-05",
-          "published_at": "2026-11-04 18:07:21",
-          "title": "MDxHealth Faces Credibility Test After Pre-Announced Revenue Miss And Suspended 2026 Outlook",
-          "event_class": "print_vs_priced"
         },
         {
           "ticker": "FCEL",
@@ -144931,6 +145381,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "CZZL",
+          "direction": "down",
+          "ret": -12.04,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-23 12:33:00",
+          "title": "Cizzle Brands Corporation Announces Closing of US$15,150,000 Public Offering",
+          "event_class": "dilution"
+        },
+        {
           "ticker": "MTSI",
           "direction": "up",
           "ret": 12.03,
@@ -144992,15 +145451,6 @@
           "published_at": "2026-08-26 17:01:20",
           "title": "TORM PLC (TRMD) (Q2 2026) Earnings Call Highlights: Record TCE Earnings of USD512 Million and ...",
           "event_class": "guidance"
-        },
-        {
-          "ticker": "DDOG",
-          "direction": "up",
-          "ret": 11.99,
-          "entry_date": "2026-11-24",
-          "published_at": "2026-11-24 02:12:30",
-          "title": "Datadog beat earningsthen its biggest AI customer hit the brakes",
-          "event_class": "print_vs_priced"
         },
         {
           "ticker": "BEAT",
@@ -145324,6 +145774,15 @@
           "entry_date": "2026-09-03",
           "published_at": "2026-09-02 12:34:04",
           "title": "What's the Real Fuel for Apple Stock's Next Climb?",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "MDB",
+          "direction": "down",
+          "ret": -11.92,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-23 14:40:23",
+          "title": "MongoDB's Conservative Atlas Guide Faces A Test As Shares Slide Toward Post-Earnings Lows",
           "event_class": "print_vs_priced"
         },
         {
@@ -146287,6 +146746,15 @@
           "entry_date": "2026-10-15",
           "published_at": "2026-10-14 12:13:00",
           "title": "Toy prices jump 4.2% ahead of the holidays",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "JAGX",
+          "direction": "down",
+          "ret": -11.34,
+          "entry_date": "2026-11-24",
+          "published_at": "2026-11-24 09:00:00",
+          "title": "Jaguar Health Family Company Napo Pharmaceuticals Successfully Completes Manufacture of Process Validation Batches of Lyophilized Crofelemer Formulation, a Critical Component of it",
           "event_class": "print_vs_priced"
         },
         {
@@ -148198,24 +148666,6 @@
           "event_class": "dilution"
         },
         {
-          "ticker": "CRWD",
-          "direction": "up",
-          "ret": 10.34,
-          "entry_date": "2026-11-24",
-          "published_at": "2026-11-23 22:46:03",
-          "title": "CrowdStrike CEO Sees $185B Opportunity, Says Zscaler Deal Will Create A Winning Combination Amid Rising AI Threats",
-          "event_class": "guidance"
-        },
-        {
-          "ticker": "CRWD",
-          "direction": "up",
-          "ret": 10.34,
-          "entry_date": "2026-11-24",
-          "published_at": "2026-11-23 22:46:03",
-          "title": "CrowdStrike CEO Sees $185B Opportunity, Says Zscaler Deal Will Create A Winning Combination Amid Rising AI Threats",
-          "event_class": "guidance"
-        },
-        {
           "ticker": "AAL",
           "direction": "down",
           "ret": -10.33,
@@ -149138,58 +149588,58 @@
     "agree_5d": true,
     "ret_20d": 2.11,
     "agree_20d": true,
-    "note": "window open (1-6m not elapsed; through 2026-12-02)",
+    "note": "window open (1-6m not elapsed; through 2026-12-03)",
     "clock_rule": "Friday 2026-09-18 16:01 is after the cash close. Entry is Monday 2026-09-21 open→close for 0-1d, never Friday cash. Published at/after 09:30 ET (09:30+30m included) waits for the next RTH."
   },
   "harvest_source_mix": {
     "raw": {
-      "theme_radar_elite": 750882
+      "theme_radar_elite": 769953
     },
     "unique": {
-      "theme_radar_elite": 79184
+      "theme_radar_elite": 81502
     }
   },
   "ledger": {
     "counts": {
-      "singleton": 12086,
-      "converge": 1043,
-      "clash": 188,
-      "converge_up": 700,
-      "converge_down": 343
+      "singleton": 12215,
+      "converge": 1048,
+      "clash": 189,
+      "converge_up": 703,
+      "converge_down": 345
     },
     "hit_rates": {
       "singleton": {
         "0-1d": {
-          "hits": 937,
-          "n": 1970,
-          "hit_rate": 0.4756
+          "hits": 955,
+          "n": 2013,
+          "hit_rate": 0.4744
         },
         "2d": {
-          "hits": 967,
-          "n": 1969,
-          "hit_rate": 0.4911
+          "hits": 974,
+          "n": 1983,
+          "hit_rate": 0.4912
         },
         "3d": {
           "hits": 943,
-          "n": 1965,
-          "hit_rate": 0.4799
+          "n": 1972,
+          "hit_rate": 0.4782
         },
         "4d": {
-          "hits": 953,
-          "n": 1961,
-          "hit_rate": 0.486
+          "hits": 954,
+          "n": 1964,
+          "hit_rate": 0.4857
         },
         "5d": {
-          "hits": 964,
-          "n": 1944,
-          "hit_rate": 0.4959
+          "hits": 968,
+          "n": 1958,
+          "hit_rate": 0.4944
         }
       },
       "converge": {
         "0-1d": {
-          "hits": 105,
-          "n": 205,
-          "hit_rate": 0.5122
+          "hits": 107,
+          "n": 208,
+          "hit_rate": 0.5144
         },
         "2d": {
           "hits": 88,
@@ -149207,9 +149657,9 @@
           "hit_rate": 0.4439
         },
         "5d": {
-          "hits": 92,
-          "n": 204,
-          "hit_rate": 0.451
+          "hits": 93,
+          "n": 205,
+          "hit_rate": 0.4537
         }
       },
       "clash": {
@@ -149759,7 +150209,7 @@
         ]
       }
     ],
-    "n_name_groups": 13317,
+    "n_name_groups": 13452,
     "n_theme_groups": 17,
     "theme_note": "Theme groups are router factor/macro keys only. They are not a second trade. The Elite Sector column is not a key.",
     "amrx_week": {

@@ -16,17 +16,17 @@ Rubric hit rates count a call only when q5=impulse, direction in {up, down}, tra
 
 | step | n |
 | --- | ---: |
-| Elite raw titles | 750882 |
-| unique (ticker + title, earliest News Time) | 79184 |
-| non-weather | 34379 |
-| reaction-in-title (killed by the router) | 1400 |
-| impulse + up/down + listed | 18018 |
-| graded articles 0-1d | 2079 |
-| graded articles 2d | 2075 |
-| graded articles 3d | 2072 |
-| graded articles 4d | 2061 |
-| graded articles 5d | 2044 |
-| graded articles 1-4w | 10762 |
+| Elite raw titles | 769953 |
+| unique (ticker + title, earliest News Time) | 81502 |
+| non-weather | 34842 |
+| reaction-in-title (killed by the router) | 1440 |
+| impulse + up/down + listed | 18165 |
+| graded articles 0-1d | 2122 |
+| graded articles 2d | 2088 |
+| graded articles 3d | 2077 |
+| graded articles 4d | 2070 |
+| graded articles 5d | 2057 |
+| graded articles 1-4w | 11058 |
 
 ## Hit rates
 
@@ -34,12 +34,12 @@ Rubric column skips long-horizon classes on 0-1d and 2-5d. Broad column keeps th
 
 | horizon | rubric hits | rubric n | rubric rate | broad hits | broad n | broad rate |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 0-1d | 1869 | 3808 | 1869/3808 = 49.1% | 9628 | 19684 | 9628/19684 = 48.9% |
-| 2d | 1819 | 3799 | 1819/3799 = 47.9% | 9795 | 19668 | 9795/19668 = 49.8% |
-| 3d | 1749 | 3795 | 1749/3795 = 46.1% | 9744 | 19657 | 9744/19657 = 49.6% |
-| 4d | 1775 | 3782 | 1775/3782 = 46.9% | 9744 | 19601 | 9744/19601 = 49.7% |
-| 5d | 1780 | 3747 | 1780/3747 = 47.5% | 9634 | 19519 | 9634/19519 = 49.4% |
-| 1-4w | 7486 | 16206 | 7486/16206 = 46.2% | — | — | — |
+| 0-1d | 1892 | 3857 | 1892/3857 = 49.1% | 9686 | 19803 | 9686/19803 = 48.9% |
+| 2d | 1826 | 3814 | 1826/3814 = 47.9% | 9809 | 19697 | 9809/19697 = 49.8% |
+| 3d | 1749 | 3803 | 1749/3803 = 46.0% | 9747 | 19672 | 9747/19672 = 49.5% |
+| 4d | 1780 | 3795 | 1780/3795 = 46.9% | 9764 | 19650 | 9764/19650 = 49.7% |
+| 5d | 1795 | 3778 | 1795/3778 = 47.5% | 9672 | 19588 | 9672/19588 = 49.4% |
+| 1-4w | 7639 | 16549 | 7639/16549 = 46.2% | — | — | — |
 
 ## Convergence / clash ledger
 
@@ -47,20 +47,20 @@ One entity per session. n_bull / n_bear count impulse up/down stories after titl
 
 Direct = the article names the ticker. Indirect = substitute / stays_out / arms_dealer / peer / sector basket from the family template. Theme groups are router factor/macro keys only. They are not a second trade. The Elite Sector column is not a key.
 
-Router theme keys (not traded): **17**. Name groups: **13317**.
+Router theme keys (not traded): **17**. Name groups: **13452**.
 
 | bucket | groups |
 | --- | ---: |
-| singleton | 12086 |
-| converge | 1043 (up 700, down 343) |
-| clash | 188 |
+| singleton | 12215 |
+| converge | 1048 (up 703, down 345) |
+| clash | 189 |
 
 Hit rates grade the entity once per session. Converge uses that side. Clash uses the net side (net 0 is ungraded). Long-horizon classes are out of these denominators.
 
 | bucket | 0-1d | 2d | 3d | 4d | 5d |
 | --- | --- | --- | --- | --- | --- |
-| singleton | 937/1970 = 47.6% | 967/1969 = 49.1% | 943/1965 = 48.0% | 953/1961 = 48.6% | 964/1944 = 49.6% |
-| converge | 105/205 = 51.2% | 88/205 = 42.9% | 93/205 = 45.4% | 91/205 = 44.4% | 92/204 = 45.1% |
+| singleton | 955/2013 = 47.4% | 974/1983 = 49.1% | 943/1972 = 47.8% | 954/1964 = 48.6% | 968/1958 = 49.4% |
+| converge | 107/208 = 51.4% | 88/205 = 42.9% | 93/205 = 45.4% | 91/205 = 44.4% | 93/205 = 45.4% |
 | clash | 6/17 = 35.3% | 8/17 = 47.1% | 11/17 = 64.7% | 6/17 = 35.3% | 6/17 = 35.3% |
 
 ### Top converge names
@@ -99,8 +99,8 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 
 ### 0-1d
 
-- ≥5% and <10%: **1049**
-- ≥10%: **579**
+- ≥5% and <10%: **1053**
+- ≥10%: **581**
 
 | threshold | ticker | date | ret | class | title |
 | --- | --- | --- | ---: | --- | --- |
@@ -129,12 +129,12 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | ≥10% | MDXH | 2026-08-14 | +32.89% | print_vs_priced | MDxHealth S.A. Q2 2026 Earnings Call Summary |
 | ≥10% | ALGS | 2026-08-06 | +31.82% | print_vs_priced | Aligos Therapeutics Reports Recent Business Progress and Second Quarter 2026 Financial Results |
 | ≥10% | BDSX | 2026-11-06 | -31.32% | print_vs_priced | Biodesix Announces Third Quarter 2026 Results and Highlights |
-| … | | | | | 1603 more in the JSON |
+| … | | | | | 1609 more in the JSON |
 
 ### 2d
 
-- ≥5% and <10%: **1920**
-- ≥10%: **1255**
+- ≥5% and <10%: **1924**
+- ≥10%: **1254**
 
 | threshold | ticker | date | ret | class | title |
 | --- | --- | --- | ---: | --- | --- |
@@ -149,7 +149,6 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | ≥10% | DKI | 2026-10-09 | -86.13% | dilution | DarkIris Prices $6 Million Public Offering at $1.44 Per Unit With Potential for Significant Share Dilution |
 | ≥10% | OLB | 2026-10-07 | +84.43% | capital_return | The OLB Group Launches Share Buyback; Suspends ATM Program |
 | ≥10% | ALGS | 2026-08-06 | +83.01% | print_vs_priced | Aligos Therapeutics Reports Recent Business Progress and Second Quarter 2026 Financial Results |
-| ≥10% | FCHL | 2026-11-19 | -82.05% | dilution | Fitness Champs Holdings Limited Announces Pricing of $5 Million Public Offering |
 | ≥10% | NUWE | 2026-10-27 | +81.19% | gate | Nuwellis Announces Acceptance of Multicenter Pediatric Aquadex Study in Pediatric Nephrology |
 | ≥10% | AEYE | 2026-10-27 | +74.32% | guidance | AudioEye Beats As AI Efficiencies Drive Margins And First GAAP Profit, But Revenue Growth Slows To 7% |
 | ≥10% | JZ | 2026-10-09 | +73.75% | capital_return | Jianzhi Education Announces Share Repurchase Program |
@@ -163,12 +162,13 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | ≥10% | ABCL | 2026-08-06 | +61.31% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | ABCL | 2026-08-06 | +61.31% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | PMI | 2026-08-20 | +60.31% | print_vs_priced | Picard Medical Reports Second Quarter 2026 Financial Results |
-| … | | | | | 3150 more in the JSON |
+| ≥10% | GFAI | 2026-11-30 | +59.92% | capacity | Guardforce AI Signs Agreement to Subscribe for 60% Interest of Leyo to Build DVGO's AI-Native Service Provider |
+| … | | | | | 3153 more in the JSON |
 
 ### 3d
 
-- ≥5% and <10%: **2066**
-- ≥10%: **1511**
+- ≥5% and <10%: **2074**
+- ≥10%: **1509**
 
 | threshold | ticker | date | ret | class | title |
 | --- | --- | --- | ---: | --- | --- |
@@ -185,7 +185,6 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | ≥10% | PMI | 2026-08-24 | +100.66% | print_vs_priced | Picard Medical Shares Soar After Quarterly Revenue Beats Forecasts |
 | ≥10% | YQ | 2026-09-03 | +95.30% | capital_return | 17 Education & Technology Group Inc. Announces New Share Repurchase Program of Up to US$10 Million |
 | ≥10% | DKI | 2026-10-09 | -89.03% | dilution | DarkIris Prices $6 Million Public Offering at $1.44 Per Unit With Potential for Significant Share Dilution |
-| ≥10% | FCHL | 2026-11-19 | -87.18% | dilution | Fitness Champs Holdings Limited Announces Pricing of $5 Million Public Offering |
 | ≥10% | JZ | 2026-10-09 | +85.00% | capital_return | Jianzhi Education Announces Share Repurchase Program |
 | ≥10% | QMCO | 2026-08-11 | +79.82% | print_vs_priced | Quantum Corp (QMCO) (Q1 2027) Earnings Call Highlights: Debt-Free Turnaround with Record ... |
 | ≥10% | QMCO | 2026-08-11 | +79.82% | print_vs_priced | Quantum Corporation Q1 2027 Earnings Call Summary |
@@ -197,12 +196,13 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | ≥10% | ABCL | 2026-08-06 | +68.57% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | ABCL | 2026-08-06 | +68.57% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | ABCL | 2026-08-06 | +68.57% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
-| … | | | | | 3552 more in the JSON |
+| ≥10% | CUE | 2026-11-17 | -68.13% | print_vs_priced | Cue Biopharma Reports Third Quarter 2026 Financial Results and Recent Business Highlights |
+| … | | | | | 3558 more in the JSON |
 
 ### 4d
 
-- ≥5% and <10%: **2187**
-- ≥10%: **1758**
+- ≥5% and <10%: **2198**
+- ≥10%: **1755**
 
 | threshold | ticker | date | ret | class | title |
 | --- | --- | --- | ---: | --- | --- |
@@ -222,7 +222,6 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | ≥10% | QMCO | 2026-08-06 | +92.63% | print_vs_priced | IonQ CEO Niccolo de Masi: Quantum growth accelerates with record demand |
 | ≥10% | OLB | 2026-10-07 | +90.05% | capital_return | The OLB Group Launches Share Buyback; Suspends ATM Program |
 | ≥10% | DKI | 2026-10-09 | -89.84% | dilution | DarkIris Prices $6 Million Public Offering at $1.44 Per Unit With Potential for Significant Share Dilution |
-| ≥10% | FCHL | 2026-11-19 | -85.90% | dilution | Fitness Champs Holdings Limited Announces Pricing of $5 Million Public Offering |
 | ≥10% | JZ | 2026-10-09 | +83.75% | capital_return | Jianzhi Education Announces Share Repurchase Program |
 | ≥10% | SSG | 2026-09-01 | +81.88% | print_vs_priced | Shaver Shop Group Ltd (ASX:SSG) (FY 2026) Earnings Call Highlights: Record Sales and Margins ... |
 | ≥10% | YQ | 2026-09-03 | +81.84% | capital_return | 17 Education & Technology Group Inc. Announces New Share Repurchase Program of Up to US$10 Million |
@@ -231,12 +230,13 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | ≥10% | ABCL | 2026-08-06 | +78.84% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | ABCL | 2026-08-06 | +78.84% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | SECZ | 2026-09-18 | +77.36% | market_structure | Robinhood Rises as the SEC Clears Tokenized Stocks |
-| … | | | | | 3920 more in the JSON |
+| ≥10% | SECZ | 2026-09-18 | +77.36% | market_structure | Securitize Surges After SEC Clears Path for Tokenized Stock Trading |
+| … | | | | | 3928 more in the JSON |
 
 ### 5d
 
-- ≥5% and <10%: **2305**
-- ≥10%: **1922**
+- ≥5% and <10%: **2320**
+- ≥10%: **1934**
 
 | threshold | ticker | date | ret | class | title |
 | --- | --- | --- | ---: | --- | --- |
@@ -258,14 +258,14 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | ≥10% | ABCL | 2026-08-06 | +89.46% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | ABCL | 2026-08-06 | +89.46% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | ABCL | 2026-08-06 | +89.46% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
-| ≥10% | FCHL | 2026-11-19 | -87.18% | dilution | Fitness Champs Holdings Limited Announces Pricing of $5 Million Public Offering |
 | ≥10% | PMI | 2026-08-24 | +86.75% | print_vs_priced | Picard Medical Shares Soar After Quarterly Revenue Beats Forecasts |
 | ≥10% | NUWE | 2026-10-27 | +85.27% | gate | Nuwellis Announces Acceptance of Multicenter Pediatric Aquadex Study in Pediatric Nephrology |
 | ≥10% | GCTK | 2026-09-02 | +85.10% | capacity | Lokahi Therapeutics Expands ai² Futures Lab Asset Origination Network Through Collaboration with San Diego Sta |
 | ≥10% | SSG | 2026-09-01 | +82.03% | print_vs_priced | Shaver Shop Group Ltd (ASX:SSG) (FY 2026) Earnings Call Highlights: Record Sales and Margins ... |
 | ≥10% | ZJYL | 2026-11-03 | +80.69% | peer_spill | Jin Medical Supports the 12th Jiangsu Provincial Games for Persons with Disabilities with Professional Wheelch |
 | ≥10% | PARA | 2026-11-04 | -77.50% | dilution | Parabolic Technologies, Inc. Announces Pricing of $13.5 Million Underwritten Public Offering |
-| … | | | | | 4202 more in the JSON |
+| ≥10% | BETR | 2026-10-12 | +72.89% | capital_return | Grant Cardone Says He Never Tells Fannie Mae About The Bitcoin In His Real Estate Deals: Its Just Too Much |
+| … | | | | | 4229 more in the JSON |
 
 ## AMRX
 
@@ -285,7 +285,7 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | 4d | +4.27% agree=True |
 | 5d | +8.12% agree=True |
 | 1-4w | +2.11% agree=True |
-| note | window open (1-6m not elapsed; through 2026-12-02) |
+| note | window open (1-6m not elapsed; through 2026-12-03) |
 
 Friday 2026-09-18 16:01 is after the cash close. Entry is Monday 2026-09-21 open→close for 0-1d, never Friday cash. Published at/after 09:30 ET (09:30+30m included) waits for the next RTH.
 
@@ -306,13 +306,13 @@ Elite is in the book. `unused_readonly` applies only when no snapshot file is on
 
 | source | raw titles | unique |
 | --- | ---: | ---: |
-| theme_radar_elite | 750882 | 79184 |
+| theme_radar_elite | 769953 | 81502 |
 
-theme_radar_elite unique n = **79184**.
+theme_radar_elite unique n = **81502**.
 
 ## Hopper watermark (lane::model::source)
 
-- `deterministic::news_impact_v2::theme_radar_elite`: 79184
+- `deterministic::news_impact_v2::theme_radar_elite`: 81502
 
 ## FOMC / macro collapse
 
