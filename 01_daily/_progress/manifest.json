@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T16:07:52-05:00",
+  "updated_at": "2026-12-03T16:08:33-05:00",
   "runs": [
     {
       "date": "2026-11-24",
@@ -224,12 +224,6 @@
       "updated_at": "2026-12-03T12:51:11-05:00"
     },
     {
-      "date": "2026-12-02",
-      "workflow": "postclose",
-      "file": "2026-12-02_postclose.json",
-      "updated_at": "2026-12-03T12:55:24-05:00"
-    },
-    {
       "date": "2026-12-03",
       "workflow": "factor_mine",
       "file": "2026-12-03_factor_mine.json",
@@ -239,7 +233,13 @@
       "date": "2026-12-03",
       "workflow": "homepage_digest",
       "file": "2026-12-03_homepage_digest.json",
-      "updated_at": "2026-12-03T16:07:52-05:00"
+      "updated_at": "2026-12-03T16:07:36-05:00"
+    },
+    {
+      "date": "2026-12-02",
+      "workflow": "postclose",
+      "file": "2026-12-02_postclose.json",
+      "updated_at": "2026-12-03T16:08:33-05:00"
     }
   ]
 }
