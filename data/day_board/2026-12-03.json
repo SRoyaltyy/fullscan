@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T07:34:53.017540-05:00",
+  "generated_at": "2026-12-03T07:41:21.655076-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
@@ -8,8 +8,8 @@
     "MISSING News judge MD `01_daily/news/2026-12-03_judge.md` \u2014 missing"
   ],
   "counts": {
-    "ok": 4,
-    "partial": 3,
+    "ok": 6,
+    "partial": 1,
     "fail": 1,
     "n": 8
   },
@@ -654,11 +654,11 @@
       "key": "stock_book",
       "name": "Stock Book ALL",
       "yaml": "stock_book_all.yml",
-      "status": "PARTIAL",
+      "status": "OK",
       "inputs_ready": false,
-      "n_req_ok": 2,
+      "n_req_ok": 4,
       "n_req": 4,
-      "n_opt_ok": 1,
+      "n_opt_ok": 3,
       "n_opt": 4,
       "files": [
         {
@@ -782,10 +782,10 @@
           "name": "Stock book JSON",
           "path": "data/stock_book/2026-12-03_stock_book.json",
           "role": "required",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
+          "status": "OK",
+          "reason": "horizons=5 names=213",
+          "size": 1491045,
+          "said": "1d BUY ALEC, RKT, CDNA, VCYT, CRL \u00b7 SELL GORO, NCMI, JKS, ENPH, ENVX, XPEV",
           "bullets": []
         },
         {
@@ -793,21 +793,24 @@
           "name": "Stock book MD",
           "path": "01_daily/2026-12-03_stock_book.md",
           "role": "required",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "OK",
+          "reason": "",
+          "size": 79042,
+          "said": "Stock book \u2014 2026-12-03",
+          "bullets": [
+            "_Generated 2026-12-03T07:35:02.649059-05:00_",
+            "This file is the **human read** of one run. CSV/JSON next to it are the machine files."
+          ]
         },
         {
           "key": "green",
           "name": "Green-pile JSON",
           "path": "data/stock_book/2026-12-03_green.json",
           "role": "optional",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
+          "status": "OK",
+          "reason": "",
+          "size": 585,
+          "said": "0 green \u00b7",
           "bullets": []
         },
         {
@@ -829,10 +832,10 @@
           "name": "Dashboard HTML",
           "path": "dashboard/index.html",
           "role": "optional",
-          "status": "FAIL",
-          "reason": "session 2026-12-03 not in dashboard dates (last=2026-12-01)",
-          "size": 18119017,
-          "said": "session 2026-12-03 not in dashboard dates (last=2026-12-01)",
+          "status": "OK",
+          "reason": "live-book poller + today.json (2026-12-03)",
+          "size": 18119033,
+          "said": "live-book poller + today.json (2026-12-03)",
           "bullets": []
         }
       ],
@@ -845,9 +848,9 @@
       "key": "publish",
       "name": "Dashboard / .io",
       "yaml": "deploy-dashboard.yml",
-      "status": "PARTIAL",
-      "inputs_ready": false,
-      "n_req_ok": 1,
+      "status": "OK",
+      "inputs_ready": true,
+      "n_req_ok": 2,
       "n_req": 2,
       "n_opt_ok": 0,
       "n_opt": 1,
@@ -857,10 +860,10 @@
           "name": "Stock book JSON",
           "path": "data/stock_book/2026-12-03_stock_book.json",
           "role": "input",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
+          "status": "OK",
+          "reason": "horizons=5 names=213",
+          "size": 1491045,
+          "said": "1d BUY ALEC, RKT, CDNA, VCYT, CRL \u00b7 SELL GORO, NCMI, JKS, ENPH, ENVX, XPEV",
           "bullets": []
         },
         {
@@ -868,10 +871,10 @@
           "name": "Dashboard HTML (repo)",
           "path": "dashboard/index.html",
           "role": "required",
-          "status": "FAIL",
-          "reason": "session 2026-12-03 not in dashboard dates (last=2026-12-01)",
-          "size": 18119017,
-          "said": "session 2026-12-03 not in dashboard dates (last=2026-12-01)",
+          "status": "OK",
+          "reason": "live-book poller + today.json (2026-12-03)",
+          "size": 18119033,
+          "said": "live-book poller + today.json (2026-12-03)",
           "bullets": []
         },
         {
@@ -907,8 +910,62 @@
   "news_mode": "on",
   "news_mode_reason": "",
   "selections": {
-    "buy_1d": [],
-    "sell_1d": [],
+    "buy_1d": [
+      {
+        "ticker": "ALEC",
+        "score": 0.876636744101861
+      },
+      {
+        "ticker": "RKT",
+        "score": 0.7015739299016447
+      },
+      {
+        "ticker": "CDNA",
+        "score": 0.7638511263388283
+      },
+      {
+        "ticker": "VCYT",
+        "score": 0.8283726761382855
+      },
+      {
+        "ticker": "CRL",
+        "score": 0.39869802177419833
+      }
+    ],
+    "sell_1d": [
+      {
+        "ticker": "GORO",
+        "score": -0.19250221284076802
+      },
+      {
+        "ticker": "NCMI",
+        "score": -0.42544418393591854
+      },
+      {
+        "ticker": "JKS",
+        "score": -0.3319202748948806
+      },
+      {
+        "ticker": "ENPH",
+        "score": -0.4394073508151653
+      },
+      {
+        "ticker": "ENVX",
+        "score": -0.21425216632303148
+      },
+      {
+        "ticker": "XPEV",
+        "score": -0.34422783403928253
+      },
+      {
+        "ticker": "HUBG",
+        "score": -0.19604450747717217
+      },
+      {
+        "ticker": "CMRC",
+        "score": -0.28364133865397256
+      }
+    ],
     "flatten": {},
     "general": {},
     "sectors": {},
@@ -1477,6 +1534,59 @@
         }
       ],
       "preview": "4996 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
+    },
+    {
+      "key": "stock_book",
+      "title": "Stock book + green",
+      "date": "2026-12-03",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-03T07:41:20.517560-05:00",
+      "files": [
+        {
+          "path": "data/stock_book/2026-12-03_stock_book.json",
+          "ok": true,
+          "reason": "",
+          "size": 1491045,
+          "preview": "1d BUY ALEC, RKT, CDNA, VCYT, CRL \u00b7 SELL GORO, NCMI, JKS, ENPH, ENVX, XPEV, HUBG, CMRC"
+        },
+        {
+          "path": "data/stock_book/2026-12-03_green.json",
+          "ok": true,
+          "reason": "",
+          "size": 585,
+          "preview": "green 0 \u00b7 "
+        },
+        {
+          "path": "data/stock_book/2026-12-03_input_health.json",
+          "ok": true,
+          "reason": "",
+          "size": 2615,
+          "preview": "keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst"
+        },
+        {
+          "path": "data/stock_book/2026-12-03_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 12131,
+          "preview": "2026-12-03 BUY ALEC, RKT, CDNA, VCYT, CRL \u00b7 SELL GORO, NCMI, JKS, ENPH, ENVX, XPEV, HUBG, CMRC"
+        },
+        {
+          "path": "data/stock_book/latest_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 12131,
+          "preview": "2026-12-03 BUY ALEC, RKT, CDNA, VCYT, CRL \u00b7 SELL GORO, NCMI, JKS, ENPH, ENVX, XPEV, HUBG, CMRC"
+        },
+        {
+          "path": "01_daily/2026-12-03_stock_book.md",
+          "ok": true,
+          "reason": "",
+          "size": 80169,
+          "preview": "# Stock book \u2014 2026-12-03\n_Generated 2026-12-03T07:35:02.649059-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+        }
+      ],
+      "preview": "1d BUY ALEC, RKT, CDNA, VCYT, CRL \u00b7 SELL GORO, NCMI, JKS, ENPH, ENVX, XPEV, HUBG, CMRC \u00b7 green 0 \u00b7  \u00b7 keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst \u00b7 2026-12-03 BUY ALEC, RKT, CDNA, VCYT, CRL \u00b7 SELL GORO, NCMI, JKS, ENPH, ENVX, XPEV, HUBG, CMRC \u00b7 2026-12-03 BUY ALEC, RKT, CDNA, VCYT, CRL \u00b7 SELL GORO, NCMI, JKS, ENPH, ENVX, XPEV, HUBG, CMRC \u00b7 # Stock book \u2014 2026-12-03\n_Generated 2026-12-03T07:35:02.649059-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
     }
   ],
   "href": {
