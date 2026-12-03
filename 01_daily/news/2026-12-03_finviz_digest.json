@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T05:09:30.473233-05:00",
+  "generated_at": "2026-12-03T08:23:02.444305-05:00",
   "export_used": "data/exports/finviz_2026-12-03.csv",
   "ticker_digest_count": 1051,
   "signal_count": 195,
@@ -45,7 +45,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "ABBV",
@@ -57,7 +57,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "ABT",
@@ -69,7 +69,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "AMZN",
@@ -81,7 +81,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "BMO",
@@ -93,7 +93,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "BNS",
@@ -105,7 +105,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "BSX",
@@ -117,7 +117,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "CRM",
@@ -129,7 +129,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "ENB",
@@ -141,7 +141,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "GSK",
@@ -153,7 +153,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "MA",
@@ -165,7 +165,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "MDT",
@@ -177,7 +177,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "NVO",
@@ -189,7 +189,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "PFE",
@@ -201,7 +201,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "RIO",
@@ -213,7 +213,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "SNOW",
@@ -225,7 +225,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "TRGP",
@@ -237,7 +237,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "TT",
@@ -249,7 +249,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "V",
@@ -261,7 +261,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "WMB",
@@ -273,7 +273,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "ALAB",
@@ -285,7 +285,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "CACI",
@@ -297,7 +297,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "CPRT",
@@ -309,7 +309,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "CRCL",
@@ -321,7 +321,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "CRDO",
@@ -333,7 +333,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "CTSH",
@@ -345,7 +345,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "DCI",
@@ -357,7 +357,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "DOC",
@@ -369,7 +369,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "EVR",
@@ -381,7 +381,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "F",
@@ -393,7 +393,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "FISV",
@@ -405,7 +405,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "FIVE",
@@ -417,7 +417,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "FSLR",
@@ -429,7 +429,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "HAS",
@@ -441,7 +441,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "ILMN",
@@ -453,7 +453,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "LDOS",
@@ -465,7 +465,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "LOGI",
@@ -477,7 +477,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "LULU",
@@ -489,7 +489,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "MDB",
@@ -501,7 +501,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "NTAP",
@@ -513,7 +513,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "NTSK",
@@ -525,7 +525,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "OKTA",
@@ -537,7 +537,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "PYPL",
@@ -549,7 +549,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "RBRK",
@@ -561,7 +561,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "RIG",
@@ -573,7 +573,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "SJM",
@@ -585,7 +585,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "TCOM",
@@ -597,7 +597,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "TEM",
@@ -609,7 +609,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "TIGO",
@@ -621,7 +621,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "VRSN",
@@ -633,7 +633,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "ACHR",
@@ -645,7 +645,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "AEO",
@@ -657,7 +657,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "ASAN",
@@ -669,7 +669,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "ASR",
@@ -681,7 +681,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "AVAV",
@@ -693,7 +693,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "AYI",
@@ -705,7 +705,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "BCPC",
@@ -717,7 +717,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "BHF",
@@ -729,7 +729,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "BLKB",
@@ -741,7 +741,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "BRX",
@@ -753,7 +753,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     }
   ],
   "by_sector": {
@@ -768,7 +768,7 @@
         "has_signal": true,
         "rank": 2.8,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "CRM",
@@ -780,7 +780,7 @@
         "has_signal": true,
         "rank": 2.8,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "SNOW",
@@ -792,7 +792,7 @@
         "has_signal": true,
         "rank": 2.8,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "ALAB",
@@ -804,7 +804,7 @@
         "has_signal": true,
         "rank": 2.4,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "CACI",
@@ -816,7 +816,7 @@
         "has_signal": true,
         "rank": 2.4,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "CRDO",
@@ -828,7 +828,7 @@
         "has_signal": true,
         "rank": 2.4,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "CTSH",
@@ -840,7 +840,7 @@
         "has_signal": true,
         "rank": 2.4,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "FISV",
@@ -852,7 +852,7 @@
         "has_signal": true,
         "rank": 2.4,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       }
     ],
     "Healthcare": [
@@ -866,7 +866,7 @@
         "has_signal": true,
         "rank": 2.8,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "ABT",
@@ -878,7 +878,7 @@
         "has_signal": true,
         "rank": 2.8,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "BSX",
@@ -890,7 +890,7 @@
         "has_signal": true,
         "rank": 2.8,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "GSK",
@@ -902,7 +902,7 @@
         "has_signal": true,
         "rank": 2.8,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "MDT",
@@ -914,7 +914,7 @@
         "has_signal": true,
         "rank": 2.8,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "NVO",
@@ -926,7 +926,7 @@
         "has_signal": true,
         "rank": 2.8,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "PFE",
@@ -938,7 +938,7 @@
         "has_signal": true,
         "rank": 2.8,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "ILMN",
@@ -950,7 +950,7 @@
         "has_signal": true,
         "rank": 2.4,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       }
     ],
     "Financial": [
@@ -964,7 +964,7 @@
         "has_signal": true,
         "rank": 2.8,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "BNS",
@@ -976,7 +976,7 @@
         "has_signal": true,
         "rank": 2.8,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "MA",
@@ -988,7 +988,7 @@
         "has_signal": true,
         "rank": 2.8,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "V",
@@ -1000,7 +1000,7 @@
         "has_signal": true,
         "rank": 2.8,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "CRCL",
@@ -1012,7 +1012,7 @@
         "has_signal": true,
         "rank": 2.4,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "EVR",
@@ -1024,7 +1024,7 @@
         "has_signal": true,
         "rank": 2.4,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "PYPL",
@@ -1036,7 +1036,7 @@
         "has_signal": true,
         "rank": 2.4,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "BHF",
@@ -1048,7 +1048,7 @@
         "has_signal": true,
         "rank": 2.15,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       }
     ],
     "Consumer Cyclical": [
@@ -1062,7 +1062,7 @@
         "has_signal": true,
         "rank": 2.8,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "F",
@@ -1074,7 +1074,7 @@
         "has_signal": true,
         "rank": 2.4,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "FIVE",
@@ -1086,7 +1086,7 @@
         "has_signal": true,
         "rank": 2.4,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "HAS",
@@ -1098,7 +1098,7 @@
         "has_signal": true,
         "rank": 2.4,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "LULU",
@@ -1110,7 +1110,7 @@
         "has_signal": true,
         "rank": 2.4,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "TCOM",
@@ -1122,7 +1122,7 @@
         "has_signal": true,
         "rank": 2.4,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "AEO",
@@ -1134,7 +1134,7 @@
         "has_signal": true,
         "rank": 2.15,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       }
     ],
     "Industrials": [
@@ -1148,7 +1148,7 @@
         "has_signal": true,
         "rank": 2.8,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "CPRT",
@@ -1160,7 +1160,7 @@
         "has_signal": true,
         "rank": 2.4,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "DCI",
@@ -1172,7 +1172,7 @@
         "has_signal": true,
         "rank": 2.4,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "ACHR",
@@ -1184,7 +1184,7 @@
         "has_signal": true,
         "rank": 2.15,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "ASR",
@@ -1196,7 +1196,7 @@
         "has_signal": true,
         "rank": 2.15,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "AVAV",
@@ -1208,7 +1208,7 @@
         "has_signal": true,
         "rank": 2.15,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "AYI",
@@ -1220,7 +1220,7 @@
         "has_signal": true,
         "rank": 2.15,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       }
     ],
     "Energy": [
@@ -1234,7 +1234,7 @@
         "has_signal": true,
         "rank": 2.8,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "TRGP",
@@ -1246,7 +1246,7 @@
         "has_signal": true,
         "rank": 2.8,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "WMB",
@@ -1258,7 +1258,7 @@
         "has_signal": true,
         "rank": 2.8,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "RIG",
@@ -1270,7 +1270,7 @@
         "has_signal": true,
         "rank": 2.4,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       }
     ],
     "Basic Materials": [
@@ -1284,7 +1284,7 @@
         "has_signal": true,
         "rank": 2.8,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "BCPC",
@@ -1296,7 +1296,7 @@
         "has_signal": true,
         "rank": 2.15,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       }
     ],
     "Real Estate": [
@@ -1310,7 +1310,7 @@
         "has_signal": true,
         "rank": 2.4,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       },
       {
         "ticker": "BRX",
@@ -1322,7 +1322,7 @@
         "has_signal": true,
         "rank": 2.15,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       }
     ],
     "Consumer Defensive": [
@@ -1336,7 +1336,7 @@
         "has_signal": true,
         "rank": 2.4,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       }
     ],
     "Communication Services": [
@@ -1350,11 +1350,11 @@
         "has_signal": true,
         "rank": 2.4,
         "source": "finviz_export",
-        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+        "scraped_at": "2026-12-03T08:22:45.202930-05:00"
       }
     ]
   },
-  "scraped_at": "2026-12-03T05:09:11.736811-05:00",
+  "scraped_at": "2026-12-03T08:22:45.202930-05:00",
   "all_ticker_digests_sample": [
     {
       "ticker": "AAPL",
@@ -1366,7 +1366,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "ABBV",
@@ -1378,7 +1378,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "ABT",
@@ -1390,7 +1390,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "AMZN",
@@ -1402,7 +1402,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "BMO",
@@ -1414,7 +1414,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "BNS",
@@ -1426,7 +1426,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "BSX",
@@ -1438,7 +1438,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "CRM",
@@ -1450,7 +1450,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "ENB",
@@ -1462,7 +1462,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "GSK",
@@ -1474,7 +1474,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "MA",
@@ -1486,7 +1486,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "MDT",
@@ -1498,7 +1498,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "NVO",
@@ -1510,7 +1510,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "PFE",
@@ -1522,7 +1522,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "RIO",
@@ -1534,7 +1534,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "SNOW",
@@ -1546,7 +1546,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "TRGP",
@@ -1558,7 +1558,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "TT",
@@ -1570,7 +1570,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "V",
@@ -1582,7 +1582,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "WMB",
@@ -1594,7 +1594,7 @@
       "has_signal": true,
       "rank": 2.8,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "ALAB",
@@ -1606,7 +1606,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "CACI",
@@ -1618,7 +1618,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "CPRT",
@@ -1630,7 +1630,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "CRCL",
@@ -1642,7 +1642,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "CRDO",
@@ -1654,7 +1654,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "CTSH",
@@ -1666,7 +1666,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "DCI",
@@ -1678,7 +1678,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "DOC",
@@ -1690,7 +1690,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "EVR",
@@ -1702,7 +1702,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "F",
@@ -1714,7 +1714,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "FISV",
@@ -1726,7 +1726,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "FIVE",
@@ -1738,7 +1738,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "FSLR",
@@ -1750,7 +1750,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "HAS",
@@ -1762,7 +1762,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "ILMN",
@@ -1774,7 +1774,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "LDOS",
@@ -1786,7 +1786,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "LOGI",
@@ -1798,7 +1798,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "LULU",
@@ -1810,7 +1810,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "MDB",
@@ -1822,7 +1822,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "NTAP",
@@ -1834,7 +1834,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "NTSK",
@@ -1846,7 +1846,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "OKTA",
@@ -1858,7 +1858,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "PYPL",
@@ -1870,7 +1870,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "RBRK",
@@ -1882,7 +1882,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "RIG",
@@ -1894,7 +1894,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "SJM",
@@ -1906,7 +1906,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "TCOM",
@@ -1918,7 +1918,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "TEM",
@@ -1930,7 +1930,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "TIGO",
@@ -1942,7 +1942,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "VRSN",
@@ -1954,7 +1954,7 @@
       "has_signal": true,
       "rank": 2.4,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "ACHR",
@@ -1966,7 +1966,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "AEO",
@@ -1978,7 +1978,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "ASAN",
@@ -1990,7 +1990,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "ASR",
@@ -2002,7 +2002,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "AVAV",
@@ -2014,7 +2014,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "AYI",
@@ -2026,7 +2026,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "BCPC",
@@ -2038,7 +2038,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "BHF",
@@ -2050,7 +2050,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "BLKB",
@@ -2062,7 +2062,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "BRX",
@@ -2074,7 +2074,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "CGNX",
@@ -2086,7 +2086,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "CHA",
@@ -2098,7 +2098,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "CHRD",
@@ -2110,7 +2110,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "DIOD",
@@ -2122,7 +2122,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "DNTH",
@@ -2134,7 +2134,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "DRS",
@@ -2146,7 +2146,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "DSGX",
@@ -2158,7 +2158,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "DV",
@@ -2170,7 +2170,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "EEFT",
@@ -2182,7 +2182,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "GRFS",
@@ -2194,7 +2194,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "GTLB",
@@ -2206,7 +2206,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "HCM",
@@ -2218,7 +2218,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "HQY",
@@ -2230,7 +2230,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "IBRX",
@@ -2242,7 +2242,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "IDYA",
@@ -2254,7 +2254,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "KNF",
@@ -2266,7 +2266,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "LIVN",
@@ -2278,7 +2278,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "M",
@@ -2290,7 +2290,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "MAAS",
@@ -2302,7 +2302,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     },
     {
       "ticker": "MNDY",
@@ -2314,7 +2314,7 @@
       "has_signal": true,
       "rank": 2.15,
       "source": "finviz_export",
-      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      "scraped_at": "2026-12-03T08:22:45.202930-05:00"
     }
   ]
 }

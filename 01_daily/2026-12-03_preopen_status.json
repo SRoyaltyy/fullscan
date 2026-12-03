@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T05:07:45.900773-05:00",
+  "generated_at": "2026-12-03T08:23:02.825623-05:00",
   "run_id": "47077882372",
   "runner": "GitHub Actions 1000076644",
   "all_ok": false,
@@ -155,14 +155,14 @@
         "ok": true,
         "reason": "",
         "path": "01_daily/news/2026-12-03_finviz_digest.json",
-        "size": 88499
+        "size": 98785
       },
       {
         "kind": "finviz_market_digest",
         "ok": true,
         "reason": "",
         "path": "01_daily/news/2026-12-03_finviz_market_digest.json",
-        "size": 7248
+        "size": 6793
       },
       {
         "kind": "finviz_market_digest",
@@ -176,7 +176,7 @@
         "ok": true,
         "reason": "",
         "path": "01_daily/map_heat/2026-12-03_map_heat.json",
-        "size": 272919
+        "size": 273100
       },
       {
         "kind": "map_heat_baseline",
