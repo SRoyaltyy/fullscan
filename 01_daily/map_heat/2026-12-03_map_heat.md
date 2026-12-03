@@ -1,6 +1,6 @@
 # MAP HEAT — 2026-12-03
 
-Export `finviz_2026-12-02.csv` · 11786 names · generated 2026-12-03T04:51:18.846723-05:00
+Export `finviz_2026-12-03.csv` · 11786 names · generated 2026-12-03T05:12:00.157013-05:00
 
 ## TAPE (live futures)
 | Contract | Last | Change |
@@ -277,18 +277,23 @@ COLD (1w):
 - **Sector Rotation / Combinations** 0.0% 1d -2.9% 1w · FV, GRNY, SECT
 
 ## TICKER-TAGGED NEWS (Finviz v=3)
-- 13 min **NET,ANT,AMZN,AAPL** Elon Musk Jokes Bitcoin Is Safe For Now as NSAs Post-Quantum Guidelines Trigger Industry Unease (Benzinga Prediction Markets)
-- 15 min **CRM,NVDA** Huang to make public testimony; Salesforce shares slide - whats moving markets (Investing.com)
-- 16 min **ANT** 'Do not ignore this'  Big Tech warns world to adopt advanced encryption as AI advances (Reuters)
-- 16 min **NET,MSFT** 'Do not ignore this'  Big Tech warns world to adopt advanced encryption as AI advances (Reuters)
-- 20 min **BMNR** Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger (MarketWatch)
-- 29 min **IHG** IHG partners with Adilla to open voco Madinah East (Hotel Management Network)
-- 32 min **NVDA** Stock market today: Dow futures, S&P 500 and Nasdaq futures fall ahead of Nvidia CEO hearing (Yahoo Finance)
-- 36 min **MAR** Indias Chalet Hotels plans 50% workforce growth by 2030  report (Hotel Management Network)
-- 45 min **BHVN** Biohaven and SK Biopharmaceuticals Close Strategic Global Licensing Agreement for Kv7 Ion Channel Platform and Opakalim, Biohaven's Lead Candidate for Epilepsy (PR Newswire)
-- 46 min **STM,AAOI,LITE,MRVL** After Marvells $80B Lumentum Bet, STMicroelectronics Snaps Up Photonics Startup: AAOI, COHR, LITE Gain Overnight (Stocktwits)
-- 59 min **RIO** FTSE 100 today: Stocks up after record close above Feb peak, miners lead (Investing.com)
-- 59 min **EBAY** EBAY Stock Heads For 4th Year Of Gains: Morningstar Says eBays Capital Light Model, Advertising Boom Could Fuel More Upside (Stocktwits)
+- 1 min **TSLA** Elon Musk just perfectly explained why bitcoin prices have plunged (Yahoo Finance)
+- 4 min **XE** Centrica and X-energy First to be Accepted into United Kingdom's Advanced Nuclear Pipeline (GlobeNewswire)
+- 9 min **ANT** Anthropic stock eyes an all-time high (Yahoo Finance)
+- 11 min **NVDA** Stock market today: Dow futures, S&P 500 and Nasdaq futures fall ahead of Nvidia CEO hearing (Yahoo Finance)
+- 12 min **S,DG,DOCU,PATH,VEEV** Dollar General leads eclectic batch of earnings (MarketWatch)
+- 12 min **NVDA** Stock Futures Mixed as Investors Await Huang Testimony (The Wall Street Journal)
+- 34 min **NET,ANT,AMZN,AAPL** Elon Musk Jokes Bitcoin Is Safe For Now as NSAs Post-Quantum Guidelines Trigger Industry Unease (Benzinga Prediction Markets)
+- 36 min **CRM,NVDA** Huang to make public testimony; Salesforce shares slide - whats moving markets (Investing.com)
+- 37 min **ANT** 'Do not ignore this'  Big Tech warns world to adopt advanced encryption as AI advances (Reuters)
+- 37 min **NET,MSFT** 'Do not ignore this'  Big Tech warns world to adopt advanced encryption as AI advances (Reuters)
+- 40 min **BMNR** Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger (MarketWatch)
+- 50 min **IHG** IHG partners with Adilla to open voco Madinah East (Hotel Management Network)
+- 56 min **MAR** Indias Chalet Hotels plans 50% workforce growth by 2030  report (Hotel Management Network)
+- 1 hour **BHVN** Biohaven and SK Biopharmaceuticals Close Strategic Global Licensing Agreement for Kv7 Ion Channel Platform and Opakalim, Biohaven's Lead Candidate for Epilepsy (PR Newswire)
+- 1 hour **STM,LITE,AAOI,MRVL** After Marvells $80B Lumentum Bet, STMicroelectronics Snaps Up Photonics Startup: AAOI, COHR, LITE Gain Overnight (Stocktwits)
+- 1 hour **RIO** FTSE 100 today: Stocks up after record close above Feb peak, miners lead (Investing.com)
+- 1 hour **EBAY** EBAY Stock Heads For 4th Year Of Gains: Morningstar Says eBays Capital Light Model, Advertising Boom Could Fuel More Upside (Stocktwits)
 - 1 hour **JEM** 707 Cayman Holdings (Nasdaq: JEM) and Lingcrest Ltd. Sign Non-Binding Memorandum of Understanding to Explore Establishing International Garment Supply Chain Investment Fund (GlobeNewswire)
 - 1 hour **DB,SABR** Deutsche Bank initiates Buy on Admiral, Hold on Sabre amid UK motor market outlook (Investing.com)
 - 1 hour **ANT** Stock Market Today: Nasdaq to climb as cybersecurity stocks jump after encryption warning; Dow and S&P 500 set to slip; Jensen Huang faces grilling in public hearing: live updates (MarketWatch)
@@ -297,11 +302,6 @@ COLD (1w):
 - 1 hour **NET,ANT,MSFT,AMZN,AAPL** Tech Majors Commit To New Encryption Standard After Govt Push  Musk Calls It Very Important, Cloudflare CEO Says Do Not Ignore (Stocktwits)
 - 1 hour **NVDA** Asian tech firms lead markets higher as traders brush off Wall St swoon (AFP)
 - 1 hour **HPE** HPE Accelerates Secure, Self-Driving Networking With New Agentic AI and Security Innovations (Business Wire)
-- 1 hour **MRVL** Marvell pivots scale-up strategy to Ethernet, sidelining UALink (DigiTimes)
-- 1 hour **NVDA** European shares gain on industrials, tech boost ahead of Huang testimony, economic data (Reuters)
-- 1 hour **NVDA** Nvidia CEO Jensen Huang to testify publicly as US chip inquiry widens (Euronews)
-- 1 hour **TSM** Ayar Labs, MediaTek tape out multiple optical engines on TSMC's COUPE platform (DigiTimes)
-- 1 hour **FANG** FireBird Energy III and Talon Royalties II secure over $1bn in funding (Offshore Technology)
 
 ## NOTES
 - Captains = top 2 by market cap. RUT needs ≥ $5m 20-day dollar volume.
