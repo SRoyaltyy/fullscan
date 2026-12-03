@@ -5,8 +5,8 @@
   "run_id": "47077880818",
   "model": "",
   "started_at": "2026-12-03T05:09:11-05:00",
-  "updated_at": "2026-12-03T08:22:44-05:00",
-  "heartbeat_at": "2026-12-03T08:22:44-05:00",
+  "updated_at": "2026-12-03T08:23:15-05:00",
+  "heartbeat_at": "2026-12-03T08:23:15-05:00",
   "stages": [
     {
       "name": "elite",
@@ -21,9 +21,9 @@
     },
     {
       "name": "digest",
-      "state": "running",
+      "state": "ok",
       "started_at": "2026-12-03T05:09:11-05:00",
-      "ended_at": "",
+      "ended_at": "2026-12-03T08:23:15-05:00",
       "heartbeat_at": "2026-12-03T08:22:44-05:00",
       "done": 1,
       "total": 1,
