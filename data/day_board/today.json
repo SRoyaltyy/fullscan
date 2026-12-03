@@ -1,12 +1,12 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T05:04:18.390969-05:00",
+  "generated_at": "2026-12-03T05:04:51.506532-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
-    "ok": 3,
+    "ok": 4,
     "partial": 3,
-    "fail": 2,
+    "fail": 1,
     "n": 8
   },
   "buy_1d": [],
@@ -15,31 +15,6 @@
   "general": {},
   "sectors": {},
   "lands": [
-    {
-      "key": "finviz_market_digest",
-      "title": "Finviz homepage market digest",
-      "date": "2026-12-03",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-12-03T04:49:14.233918-05:00",
-      "files": [
-        {
-          "path": "01_daily/news/2026-12-03_finviz_market_digest.json",
-          "ok": true,
-          "reason": "",
-          "size": 7248,
-          "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for"
-        },
-        {
-          "path": "01_daily/news/2026-12-03_finviz_market_digest.md",
-          "ok": true,
-          "reason": "",
-          "size": 3163,
-          "preview": "# Finviz homepage market digest \u2014 2026-12-03\n**Generated:** 2026-12-03T04:49:14.221780-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US stocks set for a lower open as Nvidia faces chip-diversion scrutiny and US data loom amid a busy bank and retail earnings slate\n**Prior close:** SPX \u2014  Nasdaq \u2014  Dow \u2014\n**SPX:** \u2014  **Nasdaq:** \u2014  **Dow:** \u2014\n**Oil:** crude $86.0\n**CPI/Fed:** \u2014\n**Leaders:** NVDA, DG, BMBL, PATH, XOM, CVX, COP, RY, TD, CM, KR, HRL, VEEV, ULTA\n**Next session:** housing no \u00b7 retail no \u00b7 Fed no\n**Earnings slate:** DG, PATH, RY, TD, CM, KR, HRL, VEEV, ULTA\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-12-03\n**Clock use:** `same_morning`"
-        }
-      ],
-      "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for \u00b7 # Finviz homepage market digest \u2014 2026-12-03\n**Generated:** 2026-12-03T04:49:14.221780-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US stocks set for a lower open as Nvidia faces chip-diversion scrutiny and US data loom amid a busy bank and retail earnings slate\n**Prior close:** SPX \u2014  Nasdaq \u2014  Dow \u2014\n**SPX:** \u2014  **Nasdaq:** \u2014  **Dow:** \u2014\n**Oil:** crude $86.0\n**CPI/Fed:** \u2014\n**Leaders:** NVDA, DG, BMBL, PATH, XOM, CVX, COP, RY, TD, CM, KR, HRL, VEEV, ULTA\n**Next session:** housing no \u00b7 retail no \u00b7 Fed no\n**Earnings slate:** DG, PATH, RY, TD, CM, KR, HRL, VEEV, ULTA\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-12-03\n**Clock use:** `same_morning`"
-    },
     {
       "key": "map_heat",
       "title": "Map heat morning overlay",
@@ -200,6 +175,31 @@
         }
       ],
       "preview": "5881 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 ETON, ADMA, TDC, AIG, BLLN"
+    },
+    {
+      "key": "ab",
+      "title": "AB checklist",
+      "date": "2026-12-03",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-03T05:04:50.635435-05:00",
+      "files": [
+        {
+          "path": "data/ab_checklist/2026-12-03_ab_checklist.csv",
+          "ok": true,
+          "reason": "",
+          "size": 7537014,
+          "preview": "2631 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 CL, CBRL, SLDE, POWW, AES"
+        },
+        {
+          "path": "data/ab_checklist/2026-12-03_ab_checklist_enriched.csv",
+          "ok": true,
+          "reason": "",
+          "size": 8304526,
+          "preview": "2631 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 CL, CBRL, REYN, SO, SWBI"
+        }
+      ],
+      "preview": "2631 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 CL, CBRL, SLDE, POWW, AES \u00b7 2631 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 CL, CBRL, REYN, SO, SWBI"
     }
   ],
   "day_board": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"
