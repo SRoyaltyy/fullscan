@@ -1,10 +1,10 @@
-# Finviz Daily Digest — 2026-12-02
+# Finviz Daily Digest — 2026-12-03
 
-_Generated 2026-12-02T17:49:22.522756-05:00 · export=data/exports/finviz_2026-12-02.csv · ticker digests=1072 · high-signal=200_
+_Generated 2026-12-03T04:49:04.063938-05:00 · export=data/exports/finviz_2026-12-02.csv · ticker digests=1072 · high-signal=200_
 
 ## Major indices (live quote page)
 
-- **S&P 500 (SPY)**: The World's Greatest Stock Picker's Lasting Lesson: Don't Pick Stocks
+- **S&P 500 (SPY)**: Stock Market: Will S&P 500 Open Up or Down Today?
 - **Nasdaq-100 (QQQ)**: Earned Interest: Are Perps Just Retail Gambling?
 - **Dow Jones (DIA)**: S&P 500, Nasdaq Gain On Support From Revival In AI Trade  AMD, NVDA, TSLA, CBRS In Focus
 - **Russell 2000 (IWM)**: Earned Interest: Are Perps Just Retail Gambling?

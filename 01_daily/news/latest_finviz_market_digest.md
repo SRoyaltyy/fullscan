@@ -1,45 +1,46 @@
-# Finviz homepage market digest — 2026-12-02
+# Finviz homepage market digest — 2026-12-03
 
-**Generated:** 2026-12-02T02:35:40.277178-05:00 (America/New_York)
+**Generated:** 2026-12-03T04:49:14.221780-05:00 (America/New_York)
 **Source:** `live`
-**Banner:** US stocks closed higher as AI trade steadied and semiconductors advanced while yields and oil climbed on firm ISM and jobs data amid news of Warren Buffett's death
-**Prior close:** SPX +0.81%  Nasdaq +1.31%  Dow +0.22%
-**SPX:** +0.81%  **Nasdaq:** +1.31%  **Dow:** +0.22%
-**Oil:** —
+**Banner:** US stocks set for a lower open as Nvidia faces chip-diversion scrutiny and US data loom amid a busy bank and retail earnings slate
+**Prior close:** SPX —  Nasdaq —  Dow —
+**SPX:** —  **Nasdaq:** —  **Dow:** —
+**Oil:** crude $86.0
 **CPI/Fed:** —
-**Leaders:** CAH, NVDA, AMD, AVGO, MU, CBRS, BE, SPCX, DELL, HOOD, MRVL, MDB, OKTA, GTLB
+**Leaders:** NVDA, DG, BMBL, PATH, XOM, CVX, COP, RY, TD, CM, KR, HRL, VEEV, ULTA
 **Next session:** housing no · retail no · Fed no
-**Earnings slate:** —
-**Geo/grain:** geo
-**Clock legal for:** 2026-12-02
+**Earnings slate:** DG, PATH, RY, TD, CM, KR, HRL, VEEV, ULTA
+**Geo/grain:** —
+**Clock legal for:** 2026-12-03
 **Clock use:** `same_morning`
 
 ## Clock
 
-Capture is **before 09:30 ET on this date**, so it is legal for that morning's Pre-Open (`clock_legal_for` = 2026-12-02).
+Capture is **before 09:30 ET on this date**, so it is legal for that morning's Pre-Open (`clock_legal_for` = 2026-12-03).
 
 Homepage `$MARKET` prose — **not** `YYYY-MM-DD_finviz_digest.md` (quote-page headlines + ticker blurbs). Capture only. Not wired into tape_anchor / predict / #210.
 
 ## Theme Radar
 
-- **Prior close:** SPX +0.81% · Nasdaq +1.31% · Dow +0.22%
-- **Oil:** —
+- **Prior close:** SPX — · Nasdaq — · Dow —
+- **Oil:** crude $86.0
 - **CPI / Fed-odds:** —
-- **Named leaders:** CAH, NVDA, AMD, AVGO, MU, CBRS, BE, SPCX, DELL, HOOD, MRVL, MDB, OKTA, GTLB
+- **Named leaders:** NVDA, DG, BMBL, PATH, XOM, CVX, COP, RY, TD, CM, KR, HRL, VEEV, ULTA
 - **Next-session calendar:** housing no · retail no · Fed no
-- **Earnings slate:** —
-- **Geo / grain:** geo
+- **Earnings slate:** DG, PATH, RY, TD, CM, KR, HRL, VEEV, ULTA
+- **Geo / grain:** —
 
 ## Narrative
 
-**US stocks closed higher as AI trade steadied and semiconductors advanced while yields and oil climbed on firm ISM and jobs data amid news of Warren Buffett's death**
+**US stocks set for a lower open as Nvidia faces chip-diversion scrutiny and US data loom amid a busy bank and retail earnings slate**
 
-- The S&P 500 ($SPX) rose 0.81% to 7,404.20, the Nasdaq ($COMP) gained 1.31% to 24,800.05, the Dow Jones Industrial Average ($DJI) added 0.22% to 50,935.33 for a sixth straight advance, and the Russell 2000 (IWM) climbed 0.54% to 2,766.06 as the AI trade steadied for a third session.
-- Six of 11 S&P 500 ($SPX) sectors ended higher, led by communication services up 3.19%, industrials up 1.76%, and information technology up 1.66%, while health care fell about 1.37% with Cardinal Health (CAH) down 5.53% as a key laggard.
-- Nvidia (NVDA) gained 2.8%, Advanced Micro Devices (AMD) climbed 8.4% after announcing a multiyear partnership to supply CPUs and other technology for Waymo’s self-driving vehicles, Broadcom (AVGO) rose 5.41% after Morgan Stanley named it the top semiconductor pick, and Micron Technology (MU) advanced 5.96% after disclosing additional long-term customer agreements, as the PHLX semiconductor index jumped 4.7%, helped by Nvidia (NVDA) CEO Jensen Huang’s Capitol Hill testimony on chip export controls, a new multiyear AI inference deal with Cerebras Systems (CBRS), and Trump’s support for Huang amid reports the administration weighed a stake in Nvidia (NVDA).
-- Cerebras Systems (CBRS) shares surged after securing a new multiyear AI inference partnership with Nvidia (NVDA).
-- Bloom Energy (BE) jumped 18.09% after reports it will supply power systems for a SpaceX (SPCX) Texas data center project.
-- Dell Technologies (DELL) rose 7.5% on AI infrastructure demand, while Robinhood Markets (HOOD) gained 6.52% after announcing weekend trading beginning in January.
-- ISM manufacturing held at 55.4 and JOLTS job openings rose to 7.7 million, pushing the 10-year Treasury yield (@10Y) up to about 5.07% and coinciding with WTI crude (@CL) edging higher on Middle East developments.
-- Legendary investor Warren Buffett died at age 96, and Berkshire Hathaway (BRK-B) edged lower in after-hours trading following the news.
-- After the bell, Marvell Technology (MRVL), MongoDB (MDB), Okta (OKTA), and GitLab all beat earnings estimates; GitLab (GTLB) jumped more than 28% after raising guidance, while Marvell shares fell in extended trading after Q4 revenue guidance came in below Wall Street’s high-end estimate despite upbeat results.
+- S&P 500 futures (@ES) are down roughly 0.4%, Dow Jones futures (@YM) are off about 0.6%, Nasdaq 100 futures (@NQ) are down about 0.2%, and Russell 2000 futures (@ER2) are lower by roughly 0.3% as Wall Street digests the Dow ($DJI)’s seventh straight gain
+- Nvidia (NVDA) slips about 0.8% pre-market after reports it halted server shipments for compliance rechecks, leaving buyers facing delays of more than eight weeks, as CEO Jensen Huang acknowledged under oath that some AI chips were diverted to China
+- Dollar General (DG) gains about 1.6% in pre-market trade ahead of earnings due before the bell
+- Bumble (BMBL) trades roughly flat after delivering better-than-expected core earnings in its latest report
+- UiPath (PATH) declines in early trading ahead of earnings due after the close
+- Exxon Mobil (XOM) and Chevron (CVX) tick modestly lower after Exxon targeted 10% production growth and $20 billion in share buybacks and Chevron (CVX) set 2027 organic capital spending at $18.5–$19.5 billion, while ConocoPhillips (COP) is little changed as crude (@CL) holds near $86 per barrel and gold (@GC) sees limited moves
+- Royal Bank of Canada (RY), TD Bank (TD), Canadian Imperial Bank of Commerce (CM), Kroger (KR), Dollar General (DG), and Hormel Foods (HRL) are scheduled to report earnings before the opening bell
+- Veeva Systems (VEEV) and Ulta Beauty (ULTA) are among the companies set to report earnings after the close
+- Initial jobless claims data are due at 8:30 AM ET, followed by the ISM services PMI at 10:00 AM ET
+- Asian markets traded mixed overnight while European shares opened modestly higher, setting a cautious global backdrop for US trading
