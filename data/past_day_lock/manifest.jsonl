@@ -17079,3 +17079,4 @@
 {"date":"2026-12-01","kind":"day","name":"","record":"paper_equity","sha256":"2717f3666404c39db814c672b4fb662961116c3a5c3b2cd542d43456a1b07d4d"}
 {"date":"2026-12-01","kind":"day","name":"","record":"paper_trades","sha256":"7f5dda08f5a4c6a8a3473085cef12f4eb664a2140a8fb1309b06455a85589804"}
 {"date":"2026-12-02","kind":"day","name":"","record":"flatten_robust","sealed_at":"2026-12-03T13:34:14Z","sha256":"b863a025d9b7bd112234ceae9059113d3e57a4b7fea76a03687a07b858ab88a3"}
+{"date":"2026-12-03","kind":"day","name":"","record":"strategy_tickets","sha256":"72343a31a3ae91c103e4434befc743861b01b23e237b28d6b54a729560ab9aa8"}
