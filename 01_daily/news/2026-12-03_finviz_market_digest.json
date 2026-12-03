@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T05:09:39.896836-05:00",
+  "generated_at": "2026-12-03T08:23:09.849333-05:00",
   "timezone": "America/New_York",
   "source": "live",
   "source_url": "https://elite.finviz.com/",
@@ -15,40 +15,50 @@
   "kind": "finviz_homepage_market_digest",
   "represents": "Finviz homepage market-day prose. Same-morning Pre-Open when Generated is before 09:30 ET; afternoon Wayback is a prior-day close recap legal for the next session only. Not quote-page ticker blurbs.",
   "error": null,
-  "headline": "US futures point lower as Nvidia CEO faces Senate scrutiny and traders await jobless claims and ISM services data",
-  "raw_text": "- S&P 500 futures (@ES) fall about 0.6%, Dow futures (@YM) lose 0.64%, Nasdaq 100 futures (@NQ) slip about 0.5% and Russell 2000 futures (@ER2) are down 0.29% as US stocks are set to open lower amid Nvidia (NVDA)’s Senate scrutiny.\n- Nvidia (NVDA) trades about 1.6% lower pre-market after reports it halted server shipments for compliance rechecks, with CEO Jensen Huang acknowledging under oath that some AI chips were diverted to China.\n- Cybersecurity stocks climb pre-market after Big Tech warnings on encryption risks, while bitcoin (@BTC) slumps according to MarketWatch reporting after 4 AM ET.\n- Exxon Mobil (XOM) slips after targeting 10% production growth and $20 billion in share buybacks, Chevron (CVX) eases after setting 2027 organic capital spending at $18.5–$19.5 billion and ConocoPhillips (COP) is little changed, even as oil (@CL) recently declined near $86 per barrel while gold (@GC) rose.\n- Dollar General (DG) rises about 2.8% ahead of its results, with earnings before the bell from Kroger (KR), Dollar General (DG), Hormel Foods (HRL) and Canadian banks Royal Bank of Canada (RY), TD Bank (TD) and Canadian Imperial Bank of Commerce (CM).\n- Veeva Systems (VEEV) and Ulta Beauty (ULTA) are among companies scheduled to report earnings after the close.\n- Initial jobless claims data are due at 8:30 AM ET, followed by the ISM Services PMI at 10:00 AM ET.\n- Asian markets were mixed overnight, while European shares edge modestly higher in early trade.\n- Investors weigh the Dow’s seventh straight gain yesterday against growing wariness around earnings strength and regulatory scrutiny.",
-  "raw_summary_md": "- **S&P 500 futures** ([@ES](https://finviz.com/futures_charts?t=ES)) fall about 0.6%, **Dow futures** ([@YM](https://finviz.com/futures_charts?t=YM)) lose 0.64%, **Nasdaq 100 futures** ([@NQ](https://finviz.com/futures_charts?t=NQ)) slip about 0.5% and **Russell 2000 futures** ([@ER2](https://finviz.com/futures_charts?t=ER2)) are down 0.29% as US stocks are set to **open lower** amid **Nvidia** ([NVDA](https://finviz.com/quote?t=NVDA))’s **Senate scrutiny**.\n- **Nvidia** ([NVDA](https://finviz.com/quote?t=NVDA)) trades about **1.6% lower** pre-market after reports it **halted server shipments** for compliance rechecks, with CEO Jensen Huang acknowledging under oath that some AI chips were diverted to China.\n- Cybersecurity stocks **climb pre-market** after Big Tech warnings on encryption risks, while **bitcoin** ([@BTC](https://finviz.com/futures_charts?t=BTC)) **slumps** according to MarketWatch reporting after 4 AM ET.\n- **Exxon Mobil** ([XOM](https://finviz.com/quote?t=XOM)) slips after targeting 10% production growth and $20 billion in share buybacks, **Chevron** ([CVX](https://finviz.com/quote?t=CVX)) eases after setting 2027 organic capital spending at $18.5–$19.5 billion and **ConocoPhillips** ([COP](https://finviz.com/quote?t=COP)) is little changed, even as **oil** ([@CL](https://finviz.com/futures_charts?t=CL)) recently declined **near $86 per barrel** while **gold** ([@GC](https://finviz.com/futures_charts?t=GC)) rose.\n- **Dollar General** ([DG](https://finviz.com/quote?t=DG)) rises about **2.8%** ahead of its results, with earnings before the bell from **Kroger** ([KR](https://finviz.com/quote?t=KR)), **Dollar General** ([DG](https://finviz.com/quote?t=DG)), **Hormel Foods** ([HRL](https://finviz.com/quote?t=HRL)) and Canadian banks **Royal Bank of Canada** ([RY](https://finviz.com/quote?t=RY)), **TD Bank** ([TD](https://finviz.com/quote?t=TD)) and **Canadian Imperial Bank of Commerce** ([CM](https://finviz.com/quote?t=CM)).\n- **Veeva Systems** ([VEEV](https://finviz.com/quote?t=VEEV)) and **Ulta Beauty** ([ULTA](https://finviz.com/quote?t=ULTA)) are among companies scheduled to report earnings **after the close**.\n- **Initial jobless claims** data are due at 8:30 AM ET, followed by the **ISM Services PMI** at 10:00 AM ET.\n- Asian markets were **mixed overnight**, while European shares **edge modestly higher** in early trade.\n- Investors weigh the Dow’s **seventh straight gain** yesterday against **growing wariness** around earnings strength and regulatory scrutiny.",
+  "headline": "US equity futures point to a weaker open as AI security warnings and Nvidia’s Senate testimony pressure risk assets ahead of US data releases",
+  "raw_text": "- Salesforce (CRM) drops about 10% pre-market after issuing weak Q4 guidance that missed estimates despite a revenue beat\n- Five Below (FIVE) rises around 6% in pre-market trading on a raised full-year outlook and results that exceeded forecasts\n- Snowflake (SNOW) gains roughly 5% pre-market after lifting its full-year outlook and reporting revenue ahead of expectations\n- Palo Alto Networks (PANW) rallies roughly 11%, with CrowdStrike (CRWD) and Cloudflare (NET) also higher, as cybersecurity and quantum names gain on AI-encryption concerns\n- Bitcoin (@BTC) declines and bitcoin-linked stocks MicroStrategy (MSTR) and Coinbase (COIN) trade lower, while gold (@GC) strengthens as some investors shift to it as a crypto alternative\n- S&P 500 futures (@ES) are down 1.31%, Dow Jones futures (@YM) are off 1.16%, Nasdaq 100 futures (@NQ) are lower by 1.41%, and Russell 2000 futures (@ER2) are weaker by 0.83%\n- Amazon (AMZN), Anthropic and Google (GOOGL) issue encryption security warnings over AI risks, while Nvidia (NVDA) CEO Jensen Huang’s Senate Banking Committee testimony on China ties and chip exports weighs on broader risk assets\n- Canadian banks Royal Bank of Canada (RY), Toronto-Dominion Bank (TD), and Canadian Imperial Bank of Commerce (CM) report before the bell alongside Kroger (KR) and Dollar General (DG), with mixed early numbers as CM and KR beat estimates while RY and TD missed\n- Overnight earnings included beats from Kroger (KR) and PVH (PVH), while Dollar General (DG) missed revenue estimates\n- Initial jobless claims are due at 8:30 AM ET and ISM Services PMI at 10:00 AM ET, offering potential intraday catalysts after mixed Asian and European trading sessions",
+  "raw_summary_md": "- **Salesforce** ([CRM](https://finviz.com/quote?t=CRM)) drops **about 10%** pre-market after issuing **weak Q4 guidance** that missed estimates despite a revenue beat\n- **Five Below** ([FIVE](https://finviz.com/quote?t=FIVE)) rises **around 6%** in pre-market trading on a **raised full-year outlook** and results that exceeded forecasts\n- **Snowflake** ([SNOW](https://finviz.com/quote?t=SNOW)) gains roughly 5% pre-market after **lifting its full-year outlook** and reporting revenue ahead of expectations\n- **Palo Alto Networks** ([PANW](https://finviz.com/quote?t=PANW)) rallies **roughly 11%**, with **CrowdStrike** ([CRWD](https://finviz.com/quote?t=CRWD)) and **Cloudflare** ([NET](https://finviz.com/quote?t=NET)) also higher, as cybersecurity and quantum names gain on **AI-encryption concerns**\n- **Bitcoin** ([@BTC](https://finviz.com/futures_charts?t=BTC)) declines and bitcoin-linked stocks **MicroStrategy** ([MSTR](https://finviz.com/quote?t=MSTR)) and **Coinbase** ([COIN](https://finviz.com/quote?t=COIN)) trade lower, while **gold** ([@GC](https://finviz.com/futures_charts?t=GC)) strengthens as some investors shift to it as a **crypto alternative**\n- **S&P 500 futures** ([@ES](https://finviz.com/futures_charts?t=ES)) are **down 1.31%**, **Dow Jones futures** ([@YM](https://finviz.com/futures_charts?t=YM)) are off 1.16%, **Nasdaq 100 futures** ([@NQ](https://finviz.com/futures_charts?t=NQ)) are lower by 1.41%, and **Russell 2000 futures** ([@ER2](https://finviz.com/futures_charts?t=ER2)) are weaker by 0.83%\n- **Amazon** ([AMZN](https://finviz.com/quote?t=AMZN)), Anthropic and **Google** ([GOOGL](https://finviz.com/quote?t=GOOGL)) issue encryption security warnings over **AI risks**, while **Nvidia** ([NVDA](https://finviz.com/quote?t=NVDA)) CEO Jensen Huang’s Senate Banking Committee testimony on China ties and **chip exports** weighs on broader risk assets\n- Canadian banks **Royal Bank of Canada** ([RY](https://finviz.com/quote?t=RY)), **Toronto-Dominion Bank** ([TD](https://finviz.com/quote?t=TD)), and **Canadian Imperial Bank of Commerce** ([CM](https://finviz.com/quote?t=CM)) report before the bell alongside **Kroger** ([KR](https://finviz.com/quote?t=KR)) and **Dollar General** ([DG](https://finviz.com/quote?t=DG)), with **mixed early numbers** as CM and KR beat estimates while RY and TD missed\n- Overnight earnings included beats from **Kroger** ([KR](https://finviz.com/quote?t=KR)) and **PVH** ([PVH](https://finviz.com/quote?t=PVH)), while **Dollar General** ([DG](https://finviz.com/quote?t=DG)) **missed revenue estimates**\n- **Initial jobless claims** are due at 8:30 AM ET and **ISM Services PMI** at 10:00 AM ET, offering potential intraday catalysts after mixed Asian and European trading sessions",
   "index_moves": [],
   "oil": null,
   "cpi": null,
   "fed_odds": null,
   "named_tickers": [
+    "CRM",
+    "FIVE",
+    "SNOW",
+    "PANW",
+    "CRWD",
+    "NET",
+    "MSTR",
+    "COIN",
+    "AMZN",
+    "GOOGL",
     "NVDA",
-    "XOM",
-    "CVX",
-    "COP",
-    "DG",
-    "KR",
-    "HRL",
     "RY",
     "TD",
     "CM",
-    "VEEV",
-    "ULTA"
+    "KR",
+    "DG",
+    "PVH"
   ],
   "named_leaders": [
+    "CRM",
+    "FIVE",
+    "SNOW",
+    "PANW",
+    "CRWD",
+    "NET",
+    "MSTR",
+    "COIN",
+    "AMZN",
+    "GOOGL",
     "NVDA",
-    "XOM",
-    "CVX",
-    "COP",
-    "DG",
-    "KR",
-    "HRL",
     "RY",
     "TD",
     "CM",
-    "VEEV",
-    "ULTA"
+    "KR",
+    "DG",
+    "PVH"
   ],
   "calendar": [],
   "prior_close": {
@@ -68,17 +78,8 @@
     "text": ""
   },
   "earnings_slate": {
-    "tickers": [
-      "DG",
-      "KR",
-      "HRL",
-      "RY",
-      "TD",
-      "CM",
-      "VEEV",
-      "ULTA"
-    ],
-    "text": "Dollar General (DG) rises about 2.8% ahead of its results, with earnings before the bell from Kroger (KR), Dollar General (DG), Hormel Foods (HRL) and Canadian banks Royal Bank of Canada (RY), TD Bank (TD) and Canadian Imperial Bank of Commerce (CM). Veeva Systems (VEEV) and Ulta Beauty (ULTA) are among companies scheduled to report earnings after the close."
+    "tickers": [],
+    "text": ""
   },
   "geo_grain": {
     "geo": false,
@@ -86,9 +87,9 @@
     "flags": [],
     "text": ""
   },
-  "finviz_id": 358569,
+  "finviz_id": 358787,
   "finviz_ticker": "$MARKET",
-  "finviz_published_at": "2026-12-03T05:06:59.123",
+  "finviz_published_at": "2026-12-03T08:07:34.043",
   "finviz_source": "market_summary",
   "finviz_sentiment": "bad"
 }

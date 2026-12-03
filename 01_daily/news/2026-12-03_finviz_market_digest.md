@@ -1,15 +1,15 @@
 # Finviz homepage market digest — 2026-12-03
 
-**Generated:** 2026-12-03T05:09:39.896836-05:00 (America/New_York)
+**Generated:** 2026-12-03T08:23:09.849333-05:00 (America/New_York)
 **Source:** `live`
-**Banner:** US futures point lower as Nvidia CEO faces Senate scrutiny and traders await jobless claims and ISM services data
+**Banner:** US equity futures point to a weaker open as AI security warnings and Nvidia’s Senate testimony pressure risk assets ahead of US data releases
 **Prior close:** SPX —  Nasdaq —  Dow —
 **SPX:** —  **Nasdaq:** —  **Dow:** —
 **Oil:** —
 **CPI/Fed:** —
-**Leaders:** NVDA, XOM, CVX, COP, DG, KR, HRL, RY, TD, CM, VEEV, ULTA
+**Leaders:** CRM, FIVE, SNOW, PANW, CRWD, NET, MSTR, COIN, AMZN, GOOGL, NVDA, RY, TD, CM, KR, DG, PVH
 **Next session:** housing no · retail no · Fed no
-**Earnings slate:** DG, KR, HRL, RY, TD, CM, VEEV, ULTA
+**Earnings slate:** —
 **Geo/grain:** —
 **Clock legal for:** 2026-12-03
 **Clock use:** `same_morning`
@@ -25,21 +25,22 @@ Homepage `$MARKET` prose — **not** `YYYY-MM-DD_finviz_digest.md` (quote-page h
 - **Prior close:** SPX — · Nasdaq — · Dow —
 - **Oil:** —
 - **CPI / Fed-odds:** —
-- **Named leaders:** NVDA, XOM, CVX, COP, DG, KR, HRL, RY, TD, CM, VEEV, ULTA
+- **Named leaders:** CRM, FIVE, SNOW, PANW, CRWD, NET, MSTR, COIN, AMZN, GOOGL, NVDA, RY, TD, CM, KR, DG, PVH
 - **Next-session calendar:** housing no · retail no · Fed no
-- **Earnings slate:** DG, KR, HRL, RY, TD, CM, VEEV, ULTA
+- **Earnings slate:** —
 - **Geo / grain:** —
 
 ## Narrative
 
-**US futures point lower as Nvidia CEO faces Senate scrutiny and traders await jobless claims and ISM services data**
+**US equity futures point to a weaker open as AI security warnings and Nvidia’s Senate testimony pressure risk assets ahead of US data releases**
 
-- S&P 500 futures (@ES) fall about 0.6%, Dow futures (@YM) lose 0.64%, Nasdaq 100 futures (@NQ) slip about 0.5% and Russell 2000 futures (@ER2) are down 0.29% as US stocks are set to open lower amid Nvidia (NVDA)’s Senate scrutiny.
-- Nvidia (NVDA) trades about 1.6% lower pre-market after reports it halted server shipments for compliance rechecks, with CEO Jensen Huang acknowledging under oath that some AI chips were diverted to China.
-- Cybersecurity stocks climb pre-market after Big Tech warnings on encryption risks, while bitcoin (@BTC) slumps according to MarketWatch reporting after 4 AM ET.
-- Exxon Mobil (XOM) slips after targeting 10% production growth and $20 billion in share buybacks, Chevron (CVX) eases after setting 2027 organic capital spending at $18.5–$19.5 billion and ConocoPhillips (COP) is little changed, even as oil (@CL) recently declined near $86 per barrel while gold (@GC) rose.
-- Dollar General (DG) rises about 2.8% ahead of its results, with earnings before the bell from Kroger (KR), Dollar General (DG), Hormel Foods (HRL) and Canadian banks Royal Bank of Canada (RY), TD Bank (TD) and Canadian Imperial Bank of Commerce (CM).
-- Veeva Systems (VEEV) and Ulta Beauty (ULTA) are among companies scheduled to report earnings after the close.
-- Initial jobless claims data are due at 8:30 AM ET, followed by the ISM Services PMI at 10:00 AM ET.
-- Asian markets were mixed overnight, while European shares edge modestly higher in early trade.
-- Investors weigh the Dow’s seventh straight gain yesterday against growing wariness around earnings strength and regulatory scrutiny.
+- Salesforce (CRM) drops about 10% pre-market after issuing weak Q4 guidance that missed estimates despite a revenue beat
+- Five Below (FIVE) rises around 6% in pre-market trading on a raised full-year outlook and results that exceeded forecasts
+- Snowflake (SNOW) gains roughly 5% pre-market after lifting its full-year outlook and reporting revenue ahead of expectations
+- Palo Alto Networks (PANW) rallies roughly 11%, with CrowdStrike (CRWD) and Cloudflare (NET) also higher, as cybersecurity and quantum names gain on AI-encryption concerns
+- Bitcoin (@BTC) declines and bitcoin-linked stocks MicroStrategy (MSTR) and Coinbase (COIN) trade lower, while gold (@GC) strengthens as some investors shift to it as a crypto alternative
+- S&P 500 futures (@ES) are down 1.31%, Dow Jones futures (@YM) are off 1.16%, Nasdaq 100 futures (@NQ) are lower by 1.41%, and Russell 2000 futures (@ER2) are weaker by 0.83%
+- Amazon (AMZN), Anthropic and Google (GOOGL) issue encryption security warnings over AI risks, while Nvidia (NVDA) CEO Jensen Huang’s Senate Banking Committee testimony on China ties and chip exports weighs on broader risk assets
+- Canadian banks Royal Bank of Canada (RY), Toronto-Dominion Bank (TD), and Canadian Imperial Bank of Commerce (CM) report before the bell alongside Kroger (KR) and Dollar General (DG), with mixed early numbers as CM and KR beat estimates while RY and TD missed
+- Overnight earnings included beats from Kroger (KR) and PVH (PVH), while Dollar General (DG) missed revenue estimates
+- Initial jobless claims are due at 8:30 AM ET and ISM Services PMI at 10:00 AM ET, offering potential intraday catalysts after mixed Asian and European trading sessions
