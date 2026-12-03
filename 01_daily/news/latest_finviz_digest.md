@@ -1,6 +1,6 @@
 # Finviz Daily Digest — 2026-12-03
 
-_Generated 2026-12-03T04:49:04.063938-05:00 · export=data/exports/finviz_2026-12-02.csv · ticker digests=1072 · high-signal=200_
+_Generated 2026-12-03T05:09:30.473233-05:00 · export=data/exports/finviz_2026-12-03.csv · ticker digests=1051 · high-signal=195_
 
 ## Major indices (live quote page)
 
@@ -18,7 +18,7 @@ _Generated 2026-12-03T04:49:04.063938-05:00 · export=data/exports/finviz_2026-1
 - **BMO** [Financial]: BMO reports fiscal Q4 2026 EPS of $2.62 (+11% YoY), beats EPS estimates, guides to high-30-basis-point fiscal 2027 credit losses
 - **BNS** [Financial]: Bank Of Nova Scotia reports fiscal Q4 2026 results with non-GAAP EPS $1.52 (+10% YoY) and revenue $7.1B (+2% YoY), beats EPS but misses revenue estimates
 - **BSX** [Healthcare]: Boston Scientific completed $3 billion in U.S. and €4.25 billion in euro senior-note offerings to help finance its Penumbra acquisition.
-- **CRM** [Technology]: Salesforce beats estimates with record Q3 FY27 and raises FY27 outlook, but Q4 revenue of $12.14 billion-$12.29 billion and adjusted EPS of $3.39-$3.41 trail estimates
+- **CRM** [Technology]: Salesforce posts record Q3 FY27, beats estimates and raises FY27 revenue outlook, while Q4 revenue and adjusted EPS guidance trails estimates
 - **ENB** [Energy]: Enbridge issued 2027 guidance of $21.2–$22.0 billion in adjusted EBITDA and $5.90–$6.30 in DCF per share, and announced a 3.1% dividend increase to $4.00 annually.
 - **GSK** [Healthcare]: GSK shares fell 3% after BofA downgraded the stock to underperform and cut its price target 20%, citing weak growth and few catalysts.
 - **MA** [Financial]: Mastercard announced a quarterly dividend and a $16 billion share repurchase program.
@@ -27,7 +27,6 @@ _Generated 2026-12-03T04:49:04.063938-05:00 · export=data/exports/finviz_2026-1
 - **PFE** [Healthcare]: Pfizer said the FDA accepted its supplemental LITFULO application for adults with nonsegmental vitiligo, setting an action date for the second half of 2027.
 - **RIO** [Basic Materials]: UBS upgraded Rio Tinto to Buy, citing attractive valuation, cut its price target to $165 from $171 and 2027 EPS forecast 17%
 - **SNOW** [Technology]: Snowflake raises fiscal 2027 product-revenue guidance to $6.232B, forecasts Q4 at $1.719B-$1.724B as Q3 adjusted EPS misses estimates
-- **SU** [Energy]: Suncor Energy announced 2027 guidance that includes $12 billion in share repurchases.
 - **TRGP** [Energy]: Targa Resources' $13.3 billion Kinetik acquisition is expected to be immediately accretive and expand Permian processing capacity about 25% to 14 Bcf/d
 - **TT** [Industrials]: Trane Technologies completed its previously announced acquisition of Cancoil Thermal Corporation, adding its Ontario and Texas operations.
 - **V** [Financial]: Visa completed its acquisition of BioCatch, adding behavioral fraud-intelligence capabilities to its risk and security portfolio.
@@ -51,12 +50,13 @@ _Generated 2026-12-03T04:49:04.063938-05:00 · export=data/exports/finviz_2026-1
 - **LOGI** [Technology]: Logitech shares fell over 3% after J.P. Morgan downgraded the stock to underweight and cut its price targets, citing slower growth and rising costs.
 - **LULU** [Consumer Cyclical]: UBS cut Lululemon’s price target 5% to $101, citing weaker sales and margin trends, while maintaining its neutral rating.
 - **MDB** [Technology]: MongoDB beats Q3 estimates and raises FY27 guidance to $3.06 billion revenue and $6.64 to $6.68 EPS as net customer additions slow
+- **NTAP** [Technology]: NetApp posts record quarter and raises FY27 revenue to $8.93B–$9.18B and EPS to $11.10–$11.40 on AI-driven storage demand
 
 ## By sector (top signal)
 
 ### Technology (n=8)
 - AAPL: Apple won a UK Supreme Court appeal overturning a $502 million patent-licensing award, with the case sent back to the High Court to reassess the payment.
-- CRM: Salesforce beats estimates with record Q3 FY27 and raises FY27 outlook, but Q4 revenue of $12.14 billion-$12.29 billion and adjusted EPS of $3.39-$3.41 trail estimates
+- CRM: Salesforce posts record Q3 FY27, beats estimates and raises FY27 revenue outlook, while Q4 revenue and adjusted EPS guidance trails estimates
 - SNOW: Snowflake raises fiscal 2027 product-revenue guidance to $6.232B, forecasts Q4 at $1.719B-$1.724B as Q3 adjusted EPS misses estimates
 - ALAB: Astera Labs falls as Credo and Marvell retreat after earnings
 - CACI: CACI extends gains after Tuesday’s management update highlighted backlog-backed growth acceleration
@@ -89,9 +89,8 @@ _Generated 2026-12-03T04:49:04.063938-05:00 · export=data/exports/finviz_2026-1
 - ACHR: Archer closes acquisition of Boeing’s Wisk, SkyGrid and Insitu, adding a profitable defense business generating over $200 million annually
 - ASR: ASUR completed its merger to internalize technical assistance and technology-transfer services, issuing 7.25 million new shares and assuming control of the business.
 
-### Energy (n=5)
+### Energy (n=4)
 - ENB: Enbridge issued 2027 guidance of $21.2–$22.0 billion in adjusted EBITDA and $5.90–$6.30 in DCF per share, and announced a 3.1% dividend increase to $4.00 annually.
-- SU: Suncor Energy announced 2027 guidance that includes $12 billion in share repurchases.
 - TRGP: Targa Resources' $13.3 billion Kinetik acquisition is expected to be immediately accretive and expand Permian processing capacity about 25% to 14 Bcf/d
 - WMB: Williams says 2.5-GW Project Argo has a 20-year agreement with an investment-grade hyperscaler, beginning after final-phase completion in 2030
 - RIG: Transocean closes Valaris acquisition, creating a 68-unit fleet with about $12.7 billion in backlog and expected annual cost synergies exceeding $200 million
@@ -100,8 +99,9 @@ _Generated 2026-12-03T04:49:04.063938-05:00 · export=data/exports/finviz_2026-1
 - RIO: UBS upgraded Rio Tinto to Buy, citing attractive valuation, cut its price target to $165 from $171 and 2027 EPS forecast 17%
 - BCPC: Balchem signs definitive Everwell Health deal valued up to $810 million and completes $200 million Innophos Nutraceutical Ingredients acquisition
 
-### Real Estate (n=1)
+### Real Estate (n=2)
 - DOC: Healthpeak's acquired life science properties reach 85% leased or committed, up from 33% occupied at acquisition
+- BRX: Brixmor’s joint-venture acquisition of Slate Grocery REIT received final court approval, with Investment Canada Act approval still pending.
 
 ### Consumer Defensive (n=1)
 - SJM: J.M. Smucker commenced cash tender offers to repurchase up to $350 million of its senior notes.
