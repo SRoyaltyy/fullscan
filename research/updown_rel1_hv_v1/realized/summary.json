@@ -1,8 +1,8 @@
 {
  "strategy": "updown_rel1_hv_v1",
  "label": "paper only \u2014 failed multiple-testing haircut (t 2.02 vs 3.37)",
- "days_locked": 40,
- "days_realized": 39,
+ "days_locked": 41,
+ "days_realized": 40,
  "days_missed": 0,
  "missed_dates": [],
  "rule": {
@@ -11,44 +11,44 @@
   "missed": "Missed days (not frozen before 09:25 ET) are recorded in MISSED.jsonl, never back-filled, and earn nothing."
  },
  "gross": {
-  "cum": 0.0954629807,
-  "mean_bp": 28.957554187,
-  "t_nw": 0.6898140655
+  "cum": 0.0636061902,
+  "mean_bp": 20.9650877204,
+  "t_nw": 0.5070806734
  },
  "net5": {
-  "cum": 0.0386842937,
-  "mean_bp": 15.316528546,
-  "t_nw": 0.3636484414
+  "cum": 0.0073362342,
+  "mean_bp": 7.3900877204,
+  "t_nw": 0.1780696994
  },
  "net10": {
-  "cum": -0.0152258393,
-  "mean_bp": 1.6755029049,
-  "t_nw": 0.0396449772
+  "cum": -0.0460299972,
+  "mean_bp": -6.1849122796,
+  "t_nw": -0.1484609381
  },
  "net15": {
-  "cum": -0.0664085836,
-  "mean_bp": -11.9655227361,
-  "t_nw": -0.2821417243
+  "cum": -0.0966385636,
+  "mean_bp": -19.7599122796,
+  "t_nw": -0.4724769768
  },
  "hedged_net10": {
-  "cum": -0.0987626122,
-  "mean_bp": -22.3127250118,
-  "t_nw": -0.5343126914
+  "cum": -0.1282535213,
+  "mean_bp": -29.9341020558,
+  "t_nw": -0.7441623328
  },
  "iwm_oo1": {
-  "cum": -0.0103504219,
-  "mean_bp": -1.762430362,
-  "t_nw": -0.0980931305
+  "cum": -0.0123989657,
+  "mean_bp": -2.2358618265,
+  "t_nw": -0.1285173409
  },
  "rand_med_net10": {
-  "cum": -0.1288927319,
-  "mean_bp": -35.3187259544,
-  "t_nw": -79.6468328708
+  "cum": -0.131816173,
+  "mean_bp": -35.2747530808,
+  "t_nw": -82.1496488193
  },
- "best_stock": "TTMI",
- "best_stock_contrib": 0.0189531572,
- "net10_ex_best_cum": -0.0330338975,
- "mean_turnover": 2.7282051282,
- "status": "collecting (39 realized days; kill check from day 20/60, promotion review not before day 120)",
+ "best_stock": "OMH",
+ "best_stock_contrib": 0.0260968996,
+ "net10_ex_best_cum": -0.0711538635,
+ "mean_turnover": 2.715,
+ "status": "collecting (40 realized days; kill check from day 20/60, promotion review not before day 120)",
  "killed": false
 }
