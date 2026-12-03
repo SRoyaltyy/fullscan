@@ -1,6 +1,6 @@
 {
- "date": "2026-12-02",
- "generated_at": "2026-12-02T09:11:23.826018-05:00",
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T04:49:13.472223-05:00",
  "stance_vocabulary": [
   "favorable",
   "neutral",
@@ -8,109 +8,109 @@
   "unknown"
  ],
  "signals": {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "risk": "unknown",
   "yields_score": null,
   "fed_score": null,
   "dollar_oil_score": null,
   "futures_score": null,
-  "yields": "flat",
+  "yields": "rising",
   "yields_source": "fred_dgs10",
-  "dgs10_delta_1d": -0.01,
-  "dgs10_current": 4.93,
-  "dollar": "flat",
+  "dgs10_delta_1d": 0.13,
+  "dgs10_current": 5.06,
+  "dollar": "strong",
   "dollar_source": "dxy",
-  "dxy_pct_1d": 0.13,
-  "vix_ratio": 0.918,
-  "vix_spot": 19.08,
-  "vix_delta_1d": -0.18,
+  "dxy_pct_1d": 0.15,
+  "vix_ratio": 0.946,
+  "vix_spot": 19.15,
+  "vix_delta_1d": 0.77,
   "vix_ratio_source": "vix/vix3m",
   "vix": "calm",
-  "oil_pct_1d": 0.59,
-  "oil": "flat",
+  "oil_pct_1d": -1.06,
+  "oil": "falling",
   "fear_greed": null,
   "fear_greed_label": null,
-  "regime_corr": 0.738,
+  "regime_corr": 0.705,
   "sectors": {
    "Basic Materials": {
-    "score": 5.96,
+    "score": 8.28,
     "dir": "up",
     "conf": 0.4,
     "source": "finviz_week"
    },
    "Communication Services": {
-    "score": 3.665,
+    "score": 4.26,
     "dir": "up",
     "conf": 0.4,
     "source": "finviz_week"
    },
    "Consumer Cyclical": {
-    "score": 2.23,
-    "dir": "up",
+    "score": 0.84,
+    "dir": "flat",
     "conf": 0.4,
     "source": "finviz_week"
    },
    "Consumer Defensive": {
-    "score": 1.4,
+    "score": 1.315,
     "dir": "flat",
     "conf": 0.4,
     "source": "finviz_week"
    },
    "Energy": {
-    "score": 7.745,
+    "score": 6.67,
     "dir": "up",
     "conf": 0.4,
     "source": "finviz_week"
    },
    "Financial": {
-    "score": 1.63,
+    "score": 2.01,
     "dir": "up",
     "conf": 0.4,
     "source": "finviz_week"
    },
    "Healthcare": {
-    "score": 6.725,
+    "score": 4.335,
     "dir": "up",
     "conf": 0.4,
     "source": "finviz_week"
    },
    "Industrials": {
-    "score": 4.38,
+    "score": 5.715,
     "dir": "up",
     "conf": 0.4,
     "source": "finviz_week"
    },
    "Real Estate": {
-    "score": 1.045,
+    "score": -0.345,
     "dir": "flat",
     "conf": 0.4,
     "source": "finviz_week"
    },
    "Technology": {
-    "score": 4.32,
+    "score": 7.415,
     "dir": "up",
     "conf": 0.4,
     "source": "finviz_week"
    },
    "Utilities": {
-    "score": 0.96,
-    "dir": "flat",
+    "score": 1.89,
+    "dir": "up",
     "conf": 0.4,
     "source": "finviz_week"
    }
   },
   "sector_tape": {
-   "Basic Materials": 5.96,
-   "Communication Services": 3.665,
-   "Consumer Cyclical": 2.23,
-   "Consumer Defensive": 1.4,
-   "Energy": 7.745,
-   "Financial": 1.63,
-   "Healthcare": 6.725,
-   "Industrials": 4.38,
-   "Real Estate": 1.045,
-   "Technology": 4.32,
-   "Utilities": 0.96
+   "Basic Materials": 8.28,
+   "Communication Services": 4.26,
+   "Consumer Cyclical": 0.84,
+   "Consumer Defensive": 1.315,
+   "Energy": 6.67,
+   "Financial": 2.01,
+   "Healthcare": 4.335,
+   "Industrials": 5.715,
+   "Real Estate": -0.345,
+   "Technology": 7.415,
+   "Utilities": 1.89
   },
   "events_bull": 0,
   "events_bear": 0,
@@ -121,37 +121,37 @@
    "Basic Materials": {
     "stance": "favorable",
     "confidence": "medium",
-    "why": "finviz sector median week +5.96% [tape]"
+    "why": "finviz sector median week +8.28% [tape]"
    },
    "Communication Services": {
     "stance": "favorable",
     "confidence": "medium",
-    "why": "finviz sector median week +3.67% [tape]"
+    "why": "finviz sector median week +4.26% [tape]"
    },
    "Consumer Cyclical": {
-    "stance": "favorable",
+    "stance": "neutral",
     "confidence": "medium",
-    "why": "finviz sector median week +2.23% [tape]"
+    "why": "finviz sector median week +0.84% [tape]"
    },
    "Consumer Defensive": {
     "stance": "neutral",
     "confidence": "medium",
-    "why": "finviz sector median week +1.40% [tape]"
+    "why": "finviz sector median week +1.31% [tape]"
    },
    "Energy": {
     "stance": "favorable",
     "confidence": "medium",
-    "why": "finviz sector median week +7.75% [tape]"
+    "why": "finviz sector median week +6.67% [tape]"
    },
    "Financial": {
     "stance": "favorable",
     "confidence": "medium",
-    "why": "finviz sector median week +1.63% [tape]"
+    "why": "finviz sector median week +2.01% [tape]"
    },
    "Healthcare": {
     "stance": "favorable",
     "confidence": "medium",
-    "why": "finviz sector median week +6.72% [tape]"
+    "why": "finviz sector median week +4.33% [tape]"
    },
    "Industrials": {
     "stance": "hostile",
@@ -161,17 +161,17 @@
    "Real Estate": {
     "stance": "neutral",
     "confidence": "medium",
-    "why": "finviz sector median week +1.04% [tape]"
+    "why": "finviz sector median week -0.34% [tape]"
    },
    "Technology": {
     "stance": "favorable",
     "confidence": "medium",
-    "why": "finviz sector median week +4.32% [tape]"
+    "why": "finviz sector median week +7.42% [tape]"
    },
    "Utilities": {
-    "stance": "neutral",
+    "stance": "favorable",
     "confidence": "medium",
-    "why": "finviz sector median week +0.96% [tape]"
+    "why": "finviz sector median week +1.89% [tape]"
    }
   },
   "size": {
@@ -315,14 +315,14 @@
   },
   "lev": {
    "high": {
-    "stance": "neutral",
-    "confidence": "low",
-    "why": "—"
+    "stance": "hostile",
+    "confidence": "medium",
+    "why": "yields rising — leverage amplifies the downside [factors + general]"
    },
    "low": {
-    "stance": "neutral",
+    "stance": "favorable",
     "confidence": "low",
-    "why": "—"
+    "why": "balance-sheet strength preferred in stress"
    },
    "mid": {
     "stance": "neutral",
@@ -337,14 +337,14 @@
   },
   "style": {
    "growth": {
-    "stance": "neutral",
-    "confidence": "low",
-    "why": "yields flat/unknown"
+    "stance": "hostile",
+    "confidence": "medium",
+    "why": "yields rising — long-duration growth de-rates [factor: Bond yields]"
    },
    "value": {
-    "stance": "neutral",
-    "confidence": "low",
-    "why": "yields flat/unknown"
+    "stance": "favorable",
+    "confidence": "medium",
+    "why": "rising yields/reflation favors value & cyclicals [factor: Bond yields]"
    },
    "blend": {
     "stance": "neutral",
