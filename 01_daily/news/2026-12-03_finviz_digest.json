@@ -1,9 +1,9 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T04:49:04.063938-05:00",
-  "export_used": "data/exports/finviz_2026-12-02.csv",
-  "ticker_digest_count": 1072,
-  "signal_count": 200,
+  "generated_at": "2026-12-03T05:09:30.473233-05:00",
+  "export_used": "data/exports/finviz_2026-12-03.csv",
+  "ticker_digest_count": 1051,
+  "signal_count": 195,
   "index_digests": [
     {
       "ticker": "SPY",
@@ -44,7 +44,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "ABBV",
@@ -55,7 +56,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "ABT",
@@ -66,7 +68,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "AMZN",
@@ -77,7 +80,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "BMO",
@@ -88,7 +92,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "BNS",
@@ -99,7 +104,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "BSX",
@@ -110,18 +116,20 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "CRM",
-      "digest": "Salesforce beats estimates with record Q3 FY27 and raises FY27 outlook, but Q4 revenue of $12.14 billion-$12.29 billion and adjusted EPS of $3.39-$3.41 trail estimates",
-      "news_title": "Salesforce Earnings Beat. Guidance Light Amid Worries Over Organic Growth.",
+      "digest": "Salesforce posts record Q3 FY27, beats estimates and raises FY27 revenue outlook, while Q4 revenue and adjusted EPS guidance trails estimates",
+      "news_title": "Salesforce and Snowflake earnings: AI metrics and guidance in focus",
       "sector": "Technology",
       "industry": "Software - Application",
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "ENB",
@@ -132,7 +140,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "GSK",
@@ -143,7 +152,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "MA",
@@ -154,7 +164,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "MDT",
@@ -165,7 +176,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "NVO",
@@ -176,7 +188,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "PFE",
@@ -187,7 +200,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "RIO",
@@ -198,29 +212,20 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "SNOW",
       "digest": "Snowflake raises fiscal 2027 product-revenue guidance to $6.232B, forecasts Q4 at $1.719B-$1.724B as Q3 adjusted EPS misses estimates",
-      "news_title": "Snowflake Stock Surges After a Revenue Beat. Its Microsoft Deal Just Got Bigger.",
+      "news_title": "Salesforce and Snowflake earnings: AI metrics and guidance in focus",
       "sector": "Technology",
       "industry": "Software - Application",
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
-    },
-    {
-      "ticker": "SU",
-      "digest": "Suncor Energy announced 2027 guidance that includes $12 billion in share repurchases.",
-      "news_title": "Suncor Energy announces 2027 guidance including $12 billion of share repurchases",
-      "sector": "Energy",
-      "industry": "Oil & Gas Integrated",
-      "is_dividend": false,
-      "has_signal": true,
-      "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "TRGP",
@@ -231,7 +236,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "TT",
@@ -242,7 +248,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "V",
@@ -253,7 +260,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "WMB",
@@ -264,7 +272,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "ALAB",
@@ -275,7 +284,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "CACI",
@@ -286,7 +296,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "CPRT",
@@ -297,7 +308,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "CRCL",
@@ -308,7 +320,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "CRDO",
@@ -319,7 +332,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "CTSH",
@@ -330,7 +344,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "DCI",
@@ -341,7 +356,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "DOC",
@@ -352,7 +368,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "EVR",
@@ -363,18 +380,20 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "F",
       "digest": "Ford recalls nearly 800,000 vehicles globally after two carbon monoxide deaths, reopening exhaust-leak investigation closed in 2023",
-      "news_title": "Ford Motor Co. stock underperforms Wednesday when compared to competitors",
+      "news_title": "How Ford's investigation into SUV exhaust defects unfolded",
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "FISV",
@@ -385,7 +404,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "FIVE",
@@ -396,7 +416,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "FSLR",
@@ -407,18 +428,20 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "HAS",
       "digest": "Jefferies initiated coverage of Hasbro at Buy with a $140 price target.",
-      "news_title": "Hasbro vs. Mattel: value and momentum compared heading into the holidays",
+      "news_title": "Shoppers Splurged Over the Holiday Weekend. Wall Street Isn't Buying It.",
       "sector": "Consumer Cyclical",
       "industry": "Leisure",
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "ILMN",
@@ -429,7 +452,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "LDOS",
@@ -440,7 +464,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "LOGI",
@@ -451,7 +476,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "LULU",
@@ -462,7 +488,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "MDB",
@@ -473,7 +500,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "NTAP",
@@ -484,18 +512,20 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "NTSK",
       "digest": "Netskope beats fiscal Q3 2027 estimates with non-GAAP EPS $-0.01 (+90% YoY), revenue $233.3M (+27% YoY), forecasts Q4 revenue of $244 million to $246 million",
-      "news_title": "Netskope stock climbs on earnings beat and strong guidance",
+      "news_title": "Netskope: Fiscal Q3 Earnings Snapshot",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "OKTA",
@@ -506,7 +536,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "PYPL",
@@ -517,7 +548,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "RBRK",
@@ -528,7 +560,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "RIG",
@@ -539,7 +572,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "SJM",
@@ -550,18 +584,20 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "TCOM",
       "digest": "Trip.com Group Ltd ADR reports fiscal Q3 2026 results with non-GAAP EPS $1.33 (-66% YoY) and revenue $2.9B (+12% YoY), beats estimates",
-      "news_title": "Kaplan Fox Encourages Trip.com Group Limited (TCOM) Investors with Significant Losses to Contact the Firm Before January 25, 2027",
+      "news_title": "Trip.com: Q3 Earnings Snapshot",
       "sector": "Consumer Cyclical",
       "industry": "Travel Services",
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "TEM",
@@ -572,7 +608,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "TIGO",
@@ -583,7 +620,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "VRSN",
@@ -594,7 +632,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "ACHR",
@@ -605,18 +644,20 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "AEO",
       "digest": "American Eagle raises its full-year operating income outlook to $550 million–$555 million, up from $540 million–$550 million.",
-      "news_title": "Here's the Latest Worry Dragging American Eagle's Stock Lower",
+      "news_title": "American Eagle: Fiscal Q3 Earnings Snapshot",
       "sector": "Consumer Cyclical",
       "industry": "Apparel Retail",
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "ASAN",
@@ -627,7 +668,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "ASR",
@@ -638,7 +680,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "AVAV",
@@ -649,7 +692,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "AYI",
@@ -660,7 +704,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "BCPC",
@@ -671,7 +716,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "BHF",
@@ -682,7 +728,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "BLKB",
@@ -693,7 +740,20 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+    },
+    {
+      "ticker": "BRX",
+      "digest": "Brixmor’s joint-venture acquisition of Slate Grocery REIT received final court approval, with Investment Canada Act approval still pending.",
+      "news_title": "Slate Grocery REIT Receives Final Court Approval for Acquisition by Brixmor and Everview",
+      "sector": "Real Estate",
+      "industry": "REIT - Retail",
+      "is_dividend": false,
+      "has_signal": true,
+      "rank": 2.15,
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     }
   ],
   "by_sector": {
@@ -707,29 +767,32 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.8,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "CRM",
-        "digest": "Salesforce beats estimates with record Q3 FY27 and raises FY27 outlook, but Q4 revenue of $12.14 billion-$12.29 billion and adjusted EPS of $3.39-$3.41 trail estimates",
-        "news_title": "Salesforce Earnings Beat. Guidance Light Amid Worries Over Organic Growth.",
+        "digest": "Salesforce posts record Q3 FY27, beats estimates and raises FY27 revenue outlook, while Q4 revenue and adjusted EPS guidance trails estimates",
+        "news_title": "Salesforce and Snowflake earnings: AI metrics and guidance in focus",
         "sector": "Technology",
         "industry": "Software - Application",
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.8,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "SNOW",
         "digest": "Snowflake raises fiscal 2027 product-revenue guidance to $6.232B, forecasts Q4 at $1.719B-$1.724B as Q3 adjusted EPS misses estimates",
-        "news_title": "Snowflake Stock Surges After a Revenue Beat. Its Microsoft Deal Just Got Bigger.",
+        "news_title": "Salesforce and Snowflake earnings: AI metrics and guidance in focus",
         "sector": "Technology",
         "industry": "Software - Application",
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.8,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "ALAB",
@@ -740,7 +803,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.4,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "CACI",
@@ -751,7 +815,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.4,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "CRDO",
@@ -762,7 +827,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.4,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "CTSH",
@@ -773,7 +839,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.4,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "FISV",
@@ -784,7 +851,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.4,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       }
     ],
     "Healthcare": [
@@ -797,7 +865,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.8,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "ABT",
@@ -808,7 +877,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.8,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "BSX",
@@ -819,7 +889,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.8,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "GSK",
@@ -830,7 +901,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.8,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "MDT",
@@ -841,7 +913,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.8,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "NVO",
@@ -852,7 +925,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.8,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "PFE",
@@ -863,7 +937,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.8,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "ILMN",
@@ -874,7 +949,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.4,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       }
     ],
     "Financial": [
@@ -887,7 +963,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.8,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "BNS",
@@ -898,7 +975,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.8,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "MA",
@@ -909,7 +987,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.8,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "V",
@@ -920,7 +999,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.8,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "CRCL",
@@ -931,7 +1011,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.4,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "EVR",
@@ -942,7 +1023,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.4,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "PYPL",
@@ -953,7 +1035,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.4,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "BHF",
@@ -964,7 +1047,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.15,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       }
     ],
     "Consumer Cyclical": [
@@ -977,18 +1061,20 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.8,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "F",
         "digest": "Ford recalls nearly 800,000 vehicles globally after two carbon monoxide deaths, reopening exhaust-leak investigation closed in 2023",
-        "news_title": "Ford Motor Co. stock underperforms Wednesday when compared to competitors",
+        "news_title": "How Ford's investigation into SUV exhaust defects unfolded",
         "sector": "Consumer Cyclical",
         "industry": "Auto Manufacturers",
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.4,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "FIVE",
@@ -999,18 +1085,20 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.4,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "HAS",
         "digest": "Jefferies initiated coverage of Hasbro at Buy with a $140 price target.",
-        "news_title": "Hasbro vs. Mattel: value and momentum compared heading into the holidays",
+        "news_title": "Shoppers Splurged Over the Holiday Weekend. Wall Street Isn't Buying It.",
         "sector": "Consumer Cyclical",
         "industry": "Leisure",
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.4,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "LULU",
@@ -1021,29 +1109,32 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.4,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "TCOM",
         "digest": "Trip.com Group Ltd ADR reports fiscal Q3 2026 results with non-GAAP EPS $1.33 (-66% YoY) and revenue $2.9B (+12% YoY), beats estimates",
-        "news_title": "Kaplan Fox Encourages Trip.com Group Limited (TCOM) Investors with Significant Losses to Contact the Firm Before January 25, 2027",
+        "news_title": "Trip.com: Q3 Earnings Snapshot",
         "sector": "Consumer Cyclical",
         "industry": "Travel Services",
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.4,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "AEO",
         "digest": "American Eagle raises its full-year operating income outlook to $550 million–$555 million, up from $540 million–$550 million.",
-        "news_title": "Here's the Latest Worry Dragging American Eagle's Stock Lower",
+        "news_title": "American Eagle: Fiscal Q3 Earnings Snapshot",
         "sector": "Consumer Cyclical",
         "industry": "Apparel Retail",
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.15,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       }
     ],
     "Industrials": [
@@ -1056,7 +1147,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.8,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "CPRT",
@@ -1067,7 +1159,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.4,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "DCI",
@@ -1078,7 +1171,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.4,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "ACHR",
@@ -1089,7 +1183,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.15,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "ASR",
@@ -1100,7 +1195,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.15,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "AVAV",
@@ -1111,7 +1207,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.15,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "AYI",
@@ -1122,7 +1219,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.15,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       }
     ],
     "Energy": [
@@ -1135,18 +1233,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.8,
-        "source": "finviz_export"
-      },
-      {
-        "ticker": "SU",
-        "digest": "Suncor Energy announced 2027 guidance that includes $12 billion in share repurchases.",
-        "news_title": "Suncor Energy announces 2027 guidance including $12 billion of share repurchases",
-        "sector": "Energy",
-        "industry": "Oil & Gas Integrated",
-        "is_dividend": false,
-        "has_signal": true,
-        "rank": 2.8,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "TRGP",
@@ -1157,7 +1245,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.8,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "WMB",
@@ -1168,7 +1257,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.8,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "RIG",
@@ -1179,7 +1269,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.4,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       }
     ],
     "Basic Materials": [
@@ -1192,7 +1283,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.8,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       },
       {
         "ticker": "BCPC",
@@ -1203,7 +1295,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.15,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       }
     ],
     "Real Estate": [
@@ -1216,7 +1309,20 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.4,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+      },
+      {
+        "ticker": "BRX",
+        "digest": "Brixmor’s joint-venture acquisition of Slate Grocery REIT received final court approval, with Investment Canada Act approval still pending.",
+        "news_title": "Slate Grocery REIT Receives Final Court Approval for Acquisition by Brixmor and Everview",
+        "sector": "Real Estate",
+        "industry": "REIT - Retail",
+        "is_dividend": false,
+        "has_signal": true,
+        "rank": 2.15,
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       }
     ],
     "Consumer Defensive": [
@@ -1229,7 +1335,8 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.4,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       }
     ],
     "Communication Services": [
@@ -1242,10 +1349,12 @@
         "is_dividend": false,
         "has_signal": true,
         "rank": 2.4,
-        "source": "finviz_export"
+        "source": "finviz_export",
+        "scraped_at": "2026-12-03T05:09:11.736811-05:00"
       }
     ]
   },
+  "scraped_at": "2026-12-03T05:09:11.736811-05:00",
   "all_ticker_digests_sample": [
     {
       "ticker": "AAPL",
@@ -1256,7 +1365,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "ABBV",
@@ -1267,7 +1377,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "ABT",
@@ -1278,7 +1389,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "AMZN",
@@ -1289,7 +1401,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "BMO",
@@ -1300,7 +1413,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "BNS",
@@ -1311,7 +1425,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "BSX",
@@ -1322,18 +1437,20 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "CRM",
-      "digest": "Salesforce beats estimates with record Q3 FY27 and raises FY27 outlook, but Q4 revenue of $12.14 billion-$12.29 billion and adjusted EPS of $3.39-$3.41 trail estimates",
-      "news_title": "Salesforce Earnings Beat. Guidance Light Amid Worries Over Organic Growth.",
+      "digest": "Salesforce posts record Q3 FY27, beats estimates and raises FY27 revenue outlook, while Q4 revenue and adjusted EPS guidance trails estimates",
+      "news_title": "Salesforce and Snowflake earnings: AI metrics and guidance in focus",
       "sector": "Technology",
       "industry": "Software - Application",
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "ENB",
@@ -1344,7 +1461,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "GSK",
@@ -1355,7 +1473,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "MA",
@@ -1366,7 +1485,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "MDT",
@@ -1377,7 +1497,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "NVO",
@@ -1388,7 +1509,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "PFE",
@@ -1399,7 +1521,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "RIO",
@@ -1410,29 +1533,20 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "SNOW",
       "digest": "Snowflake raises fiscal 2027 product-revenue guidance to $6.232B, forecasts Q4 at $1.719B-$1.724B as Q3 adjusted EPS misses estimates",
-      "news_title": "Snowflake Stock Surges After a Revenue Beat. Its Microsoft Deal Just Got Bigger.",
+      "news_title": "Salesforce and Snowflake earnings: AI metrics and guidance in focus",
       "sector": "Technology",
       "industry": "Software - Application",
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
-    },
-    {
-      "ticker": "SU",
-      "digest": "Suncor Energy announced 2027 guidance that includes $12 billion in share repurchases.",
-      "news_title": "Suncor Energy announces 2027 guidance including $12 billion of share repurchases",
-      "sector": "Energy",
-      "industry": "Oil & Gas Integrated",
-      "is_dividend": false,
-      "has_signal": true,
-      "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "TRGP",
@@ -1443,7 +1557,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "TT",
@@ -1454,7 +1569,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "V",
@@ -1465,7 +1581,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "WMB",
@@ -1476,7 +1593,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.8,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "ALAB",
@@ -1487,7 +1605,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "CACI",
@@ -1498,7 +1617,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "CPRT",
@@ -1509,7 +1629,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "CRCL",
@@ -1520,7 +1641,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "CRDO",
@@ -1531,7 +1653,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "CTSH",
@@ -1542,7 +1665,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "DCI",
@@ -1553,7 +1677,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "DOC",
@@ -1564,7 +1689,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "EVR",
@@ -1575,18 +1701,20 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "F",
       "digest": "Ford recalls nearly 800,000 vehicles globally after two carbon monoxide deaths, reopening exhaust-leak investigation closed in 2023",
-      "news_title": "Ford Motor Co. stock underperforms Wednesday when compared to competitors",
+      "news_title": "How Ford's investigation into SUV exhaust defects unfolded",
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "FISV",
@@ -1597,7 +1725,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "FIVE",
@@ -1608,7 +1737,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "FSLR",
@@ -1619,18 +1749,20 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "HAS",
       "digest": "Jefferies initiated coverage of Hasbro at Buy with a $140 price target.",
-      "news_title": "Hasbro vs. Mattel: value and momentum compared heading into the holidays",
+      "news_title": "Shoppers Splurged Over the Holiday Weekend. Wall Street Isn't Buying It.",
       "sector": "Consumer Cyclical",
       "industry": "Leisure",
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "ILMN",
@@ -1641,7 +1773,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "LDOS",
@@ -1652,7 +1785,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "LOGI",
@@ -1663,7 +1797,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "LULU",
@@ -1674,7 +1809,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "MDB",
@@ -1685,7 +1821,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "NTAP",
@@ -1696,18 +1833,20 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "NTSK",
       "digest": "Netskope beats fiscal Q3 2027 estimates with non-GAAP EPS $-0.01 (+90% YoY), revenue $233.3M (+27% YoY), forecasts Q4 revenue of $244 million to $246 million",
-      "news_title": "Netskope stock climbs on earnings beat and strong guidance",
+      "news_title": "Netskope: Fiscal Q3 Earnings Snapshot",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "OKTA",
@@ -1718,7 +1857,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "PYPL",
@@ -1729,7 +1869,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "RBRK",
@@ -1740,7 +1881,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "RIG",
@@ -1751,7 +1893,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "SJM",
@@ -1762,18 +1905,20 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "TCOM",
       "digest": "Trip.com Group Ltd ADR reports fiscal Q3 2026 results with non-GAAP EPS $1.33 (-66% YoY) and revenue $2.9B (+12% YoY), beats estimates",
-      "news_title": "Kaplan Fox Encourages Trip.com Group Limited (TCOM) Investors with Significant Losses to Contact the Firm Before January 25, 2027",
+      "news_title": "Trip.com: Q3 Earnings Snapshot",
       "sector": "Consumer Cyclical",
       "industry": "Travel Services",
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "TEM",
@@ -1784,7 +1929,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "TIGO",
@@ -1795,7 +1941,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "VRSN",
@@ -1806,7 +1953,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.4,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "ACHR",
@@ -1817,18 +1965,20 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "AEO",
       "digest": "American Eagle raises its full-year operating income outlook to $550 million–$555 million, up from $540 million–$550 million.",
-      "news_title": "Here's the Latest Worry Dragging American Eagle's Stock Lower",
+      "news_title": "American Eagle: Fiscal Q3 Earnings Snapshot",
       "sector": "Consumer Cyclical",
       "industry": "Apparel Retail",
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "ASAN",
@@ -1839,7 +1989,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "ASR",
@@ -1850,7 +2001,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "AVAV",
@@ -1861,7 +2013,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "AYI",
@@ -1872,7 +2025,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "BCPC",
@@ -1883,7 +2037,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "BHF",
@@ -1894,7 +2049,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "BLKB",
@@ -1905,7 +2061,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "BRX",
@@ -1916,7 +2073,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "CGNX",
@@ -1927,7 +2085,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "CHA",
@@ -1938,7 +2097,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "CHRD",
@@ -1949,7 +2109,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "DIOD",
@@ -1960,7 +2121,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "DNTH",
@@ -1971,7 +2133,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "DRS",
@@ -1982,18 +2145,20 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "DSGX",
-      "digest": "Descartes reports fiscal Q3 revenue of $218.3 million, up 16% year over year, and diluted GAAP EPS of $0.58",
-      "news_title": "Descartes Systems: Fiscal Q3 Earnings Snapshot",
+      "digest": "Descartes Systems Group Inc is scheduled to announce earnings today after market close",
+      "news_title": "WiseTech Global Denies Sale Report: Not in Discussions with Any Party",
       "sector": "Technology",
       "industry": "Software - Application",
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "DV",
@@ -2004,7 +2169,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "EEFT",
@@ -2015,7 +2181,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "GRFS",
@@ -2026,7 +2193,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "GTLB",
@@ -2037,7 +2205,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "HCM",
@@ -2048,7 +2217,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "HQY",
@@ -2059,7 +2229,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "IBRX",
@@ -2070,7 +2241,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "IDYA",
@@ -2081,7 +2253,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "KNF",
@@ -2092,7 +2265,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "LIVN",
@@ -2103,7 +2277,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "M",
@@ -2114,7 +2289,20 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
+    },
+    {
+      "ticker": "MAAS",
+      "digest": "No clear catalyst identified for Maase’s intraday rally despite Tuesday’s contract news",
+      "news_title": "Maase Inc. Announces Entry into RMB 4.5 Million Technical Services Contract to Develop FORMIA Home Brain Project",
+      "sector": "Technology",
+      "industry": "Information Technology Services",
+      "is_dividend": false,
+      "has_signal": true,
+      "rank": 2.15,
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     },
     {
       "ticker": "MNDY",
@@ -2125,7 +2313,8 @@
       "is_dividend": false,
       "has_signal": true,
       "rank": 2.15,
-      "source": "finviz_export"
+      "source": "finviz_export",
+      "scraped_at": "2026-12-03T05:09:11.736811-05:00"
     }
   ]
 }
