@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T16:10:49.555505-05:00",
+  "updated_at": "2026-12-03T16:13:31.491331-05:00",
   "grading_rule": {
     "entry": "open of first trading day at/after generated_at (same day if signal < 09:30 ET, else next day)",
     "window_trading_days": 14,
