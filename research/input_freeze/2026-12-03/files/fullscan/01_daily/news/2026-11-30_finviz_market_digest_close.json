@@ -1,0 +1,109 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T20:02:36.838318-05:00",
+  "timezone": "America/New_York",
+  "source": "live",
+  "source_url": "https://elite.finviz.com/",
+  "archive_snapshot_ts": null,
+  "archive_snapshot_at": null,
+  "archive_url": null,
+  "clock_legal": true,
+  "clock_same_morning": false,
+  "clock_use": "next_open",
+  "clock_legal_for": "2026-12-01",
+  "capture_slot": "close",
+  "clock_rule": "Live post-close answer-key (~16:05 ET). Always next_open for the NEXT session (2026-12-01) — never same_morning. Writes *_finviz_market_digest_close.* only. Capture only — not tape_anchor / predict / #210.",
+  "kind": "finviz_homepage_market_digest_close",
+  "represents": "Finviz homepage post-close answer-key. clock_use is always next_open; clock_legal_for is the next NYSE session. Lives at *_finviz_market_digest_close.*. Does not replace the same_morning warm-up file. Not quote-page ticker blurbs.",
+  "error": null,
+  "headline": "US stocks closed higher to end a weak November as AI rebound lifted tech and Chicago PMI beat ahead of ISM and JOLTS data",
+  "raw_text": "- The Nasdaq Composite ($COMP) rose 1.45% to 24,479.21, the S&P 500 ($SPX) gained 0.65% to 7,344.73, and the Dow Jones Industrial Average ($DJI) added 0.10% to 50,823.73 on Monday.\n- For November, the S&P 500 ($SPX) fell 3.1% and the Nasdaq lost 3.8%, marking their worst November performance since 2008 despite record holiday retail spending.\n- Communication Services led S&P 500 ($SPX) sectors with a 4.09% gain, driven by Alphabet (GOOGL) rising 7.35% after Morgan Stanley added the stock to its Fresh Money Buy List, while Consumer Staples lagged with about a 1.6% decline and only five of 11 sectors finished higher.\n- Cybersecurity and storage stocks advanced, with Palo Alto Networks (PANW), Cloudflare (NET), Seagate Technology (STX), and Western Digital (WDC) each up roughly 10–12%, including NET +11.8% and STX and WDC about 10%, as cybersecurity names rallied on AI encryption-threat reports and storage peers extended a chip-sector rebound.\n- Summit Therapeutics (SMMT) jumped 92% after its NSCLC therapy ivonescimab outperformed Merck (MRK)’s Keytruda in a Phase 3 lung cancer trial.\n- Bloom Energy (BE) gained 18% after Bloomberg reported its fuel cells feature in SpaceX's $24 billion Texas data-center plan.\n- On the macro front, the Chicago PMI came in stronger than expected at 57.4 versus 55.0 consensus.\n- Nvidia (NVDA) said partners will deploy more than 200,000 Blackwell and Rubin GPUs across AI factories in Israel through 2030, while expanding safeguards on chip exports to countries of concern.\n- After hours, Rubrik (RBRK) fell about 15% even as it reported EPS of $0.27 and revenue of $461.5 million, beating estimates and raising its FY2027 outlook.\n- Investors looked ahead to Tuesday’s ISM Manufacturing PMI and JOLTS labor openings data as the next key economic catalysts.",
+  "raw_summary_md": "- The **Nasdaq Composite** ([$COMP](https://finviz.com/index/COMP?p=d)) **rose 1.45%** to 24,479.21, the **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) gained 0.65% to 7,344.73, and the **Dow Jones Industrial Average** ([$DJI](https://finviz.com/index/DJI?p=d)) added 0.10% to 50,823.73 on Monday.\n- For November, the **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) fell 3.1% and the Nasdaq lost 3.8%, marking their **worst November** performance since 2008 despite record holiday retail spending.\n- Communication Services led **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) sectors with a **4.09% gain**, driven by **Alphabet** ([GOOGL](https://finviz.com/quote?t=GOOGL)) rising 7.35% after Morgan Stanley added the stock to its **Fresh Money Buy List**, while Consumer Staples lagged with about a 1.6% decline and only five of 11 sectors finished higher.\n- Cybersecurity and storage stocks advanced, with **Palo Alto Networks** ([PANW](https://finviz.com/quote?t=PANW)), **Cloudflare** ([NET](https://finviz.com/quote?t=NET)), **Seagate Technology** ([STX](https://finviz.com/quote?t=STX)), and **Western Digital** ([WDC](https://finviz.com/quote?t=WDC)) each up roughly **10–12%**, including NET +11.8% and STX and WDC about 10%, as cybersecurity names rallied on AI encryption-threat reports and storage peers extended a chip-sector rebound.\n- **Summit Therapeutics** ([SMMT](https://finviz.com/quote?t=SMMT)) **jumped 92%** after its NSCLC therapy ivonescimab outperformed **Merck** ([MRK](https://finviz.com/quote?t=MRK))’s Keytruda in a Phase 3 lung cancer trial.\n- **Bloom Energy** ([BE](https://finviz.com/quote?t=BE)) **gained 18%** after Bloomberg reported its fuel cells feature in SpaceX's **$24 billion** Texas data-center plan.\n- On the macro front, the Chicago PMI came in stronger than expected at **57.4** versus 55.0 consensus.\n- **Nvidia** ([NVDA](https://finviz.com/quote?t=NVDA)) said partners will deploy **more than 200,000** Blackwell and Rubin GPUs across AI factories in Israel through 2030, while expanding safeguards on chip exports to countries of concern.\n- After hours, **Rubrik** ([RBRK](https://finviz.com/quote?t=RBRK)) **fell about 15%** even as it reported EPS of $0.27 and revenue of $461.5 million, beating estimates and **raising its FY2027 outlook**.\n- Investors looked ahead to Tuesday’s **ISM Manufacturing PMI** and JOLTS labor openings data as the next key economic catalysts.",
+  "index_moves": [
+    {
+      "name": "Nasdaq Composite",
+      "code": "COMP",
+      "change_pct": 1.45,
+      "verb": "rose"
+    },
+    {
+      "name": "S&P 500",
+      "code": "SPX",
+      "change_pct": 0.65,
+      "verb": "gained"
+    },
+    {
+      "name": "Dow Jones Industrial Average",
+      "code": "DJI",
+      "change_pct": 0.1,
+      "verb": "added"
+    }
+  ],
+  "oil": null,
+  "cpi": null,
+  "fed_odds": null,
+  "named_tickers": [
+    "GOOGL",
+    "PANW",
+    "NET",
+    "STX",
+    "WDC",
+    "SMMT",
+    "MRK",
+    "BE",
+    "NVDA",
+    "RBRK"
+  ],
+  "named_leaders": [
+    "GOOGL",
+    "PANW",
+    "NET",
+    "STX",
+    "WDC",
+    "SMMT",
+    "MRK",
+    "BE",
+    "NVDA",
+    "RBRK"
+  ],
+  "calendar": [
+    "The Nasdaq Composite ($COMP) rose 1.45% to 24,479.21, the S&P 500 ($SPX) gained 0.65% to 7,344.73, and the Dow Jones Industrial Average ($DJI) added 0.10% to 50,823.73 on Monday.",
+    "Investors looked ahead to Tuesday’s ISM Manufacturing PMI and JOLTS labor openings data as the next key economic catalysts."
+  ],
+  "prior_close": {
+    "spx": 0.65,
+    "nasdaq": 1.45,
+    "dow": 0.1
+  },
+  "cpi_fed": {
+    "cpi": null,
+    "fed_odds": null
+  },
+  "next_session_calendar": {
+    "housing": false,
+    "retail": false,
+    "fed": false,
+    "bullets": [
+      "The Nasdaq Composite ($COMP) rose 1.45% to 24,479.21, the S&P 500 ($SPX) gained 0.65% to 7,344.73, and the Dow Jones Industrial Average ($DJI) added 0.10% to 50,823.73 on Monday.",
+      "Investors looked ahead to Tuesday’s ISM Manufacturing PMI and JOLTS labor openings data as the next key economic catalysts."
+    ],
+    "text": "The Nasdaq Composite ($COMP) rose 1.45% to 24,479.21, the S&P 500 ($SPX) gained 0.65% to 7,344.73, and the Dow Jones Industrial Average ($DJI) added 0.10% to 50,823.73 on Monday. Investors looked ahead to Tuesday’s ISM Manufacturing PMI and JOLTS labor openings data as the next key economic catalysts."
+  },
+  "earnings_slate": {
+    "tickers": [],
+    "text": ""
+  },
+  "geo_grain": {
+    "geo": true,
+    "grain": false,
+    "flags": [
+      "geo"
+    ],
+    "text": "Nvidia (NVDA) said partners will deploy more than 200,000 Blackwell and Rubin GPUs across AI factories in Israel through 2030, while expanding safeguards on chip exports to countries of concern."
+  },
+  "finviz_id": 356063,
+  "finviz_ticker": "$MARKET",
+  "finviz_published_at": "2026-11-30T19:37:32.563",
+  "finviz_source": "market_summary",
+  "finviz_sentiment": "neutral"
+}
