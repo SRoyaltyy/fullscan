@@ -2901,7 +2901,7 @@
   },
   "per_sleeve": {
     "tag": "RESEARCH",
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "live_sit": true,
     "keep_bar_unchanged": true,
     "n_sit": 1,
@@ -2925,11 +2925,83 @@
         "short_only": [],
         "dip_scoop": [
           {
+            "ticker": "ASPI",
+            "side": "long",
+            "open": null,
+            "px": 2.43,
+            "px_src": "session_export",
+            "low": null,
+            "scoops": {
+              "0.5": {
+                "kind": "no_open",
+                "x": 0.5,
+                "fill": null
+              },
+              "1.0": {
+                "kind": "no_open",
+                "x": 1.0,
+                "fill": null
+              },
+              "1.5": {
+                "kind": "no_open",
+                "x": 1.5,
+                "fill": null
+              },
+              "2.0": {
+                "kind": "no_open",
+                "x": 2.0,
+                "fill": null
+              },
+              "3.0": {
+                "kind": "no_open",
+                "x": 3.0,
+                "fill": null
+              }
+            },
+            "tag": "RESEARCH"
+          },
+          {
+            "ticker": "LAES",
+            "side": "long",
+            "open": null,
+            "px": 3.01,
+            "px_src": "session_export",
+            "low": null,
+            "scoops": {
+              "0.5": {
+                "kind": "no_open",
+                "x": 0.5,
+                "fill": null
+              },
+              "1.0": {
+                "kind": "no_open",
+                "x": 1.0,
+                "fill": null
+              },
+              "1.5": {
+                "kind": "no_open",
+                "x": 1.5,
+                "fill": null
+              },
+              "2.0": {
+                "kind": "no_open",
+                "x": 2.0,
+                "fill": null
+              },
+              "3.0": {
+                "kind": "no_open",
+                "x": 3.0,
+                "fill": null
+              }
+            },
+            "tag": "RESEARCH"
+          },
+          {
             "ticker": "GLAS",
             "side": "long",
             "open": null,
-            "px": 2.12,
-            "px_src": "preopen_export",
+            "px": 2.25,
+            "px_src": "session_export",
             "low": null,
             "scoops": {
               "0.5": {
@@ -2964,8 +3036,8 @@
             "ticker": "ABTC",
             "side": "long",
             "open": null,
-            "px": 6.11,
-            "px_src": "preopen_export",
+            "px": 5.93,
+            "px_src": "session_export",
             "low": null,
             "scoops": {
               "0.5": {
@@ -2997,11 +3069,11 @@
             "tag": "RESEARCH"
           },
           {
-            "ticker": "AEHL",
+            "ticker": "SU",
             "side": "long",
             "open": null,
-            "px": 11.65,
-            "px_src": "preopen_export",
+            "px": 68.08,
+            "px_src": "session_export",
             "low": null,
             "scoops": {
               "0.5": {
@@ -3033,11 +3105,11 @@
             "tag": "RESEARCH"
           },
           {
-            "ticker": "ECX",
+            "ticker": "KNTK",
             "side": "long",
             "open": null,
-            "px": 0.87,
-            "px_src": "preopen_export",
+            "px": 59.89,
+            "px_src": "session_export",
             "low": null,
             "scoops": {
               "0.5": {
@@ -3069,155 +3141,11 @@
             "tag": "RESEARCH"
           },
           {
-            "ticker": "ALNY",
+            "ticker": "VOR",
             "side": "long",
             "open": null,
-            "px": 162.6,
-            "px_src": "preopen_export",
-            "low": null,
-            "scoops": {
-              "0.5": {
-                "kind": "no_open",
-                "x": 0.5,
-                "fill": null
-              },
-              "1.0": {
-                "kind": "no_open",
-                "x": 1.0,
-                "fill": null
-              },
-              "1.5": {
-                "kind": "no_open",
-                "x": 1.5,
-                "fill": null
-              },
-              "2.0": {
-                "kind": "no_open",
-                "x": 2.0,
-                "fill": null
-              },
-              "3.0": {
-                "kind": "no_open",
-                "x": 3.0,
-                "fill": null
-              }
-            },
-            "tag": "RESEARCH"
-          },
-          {
-            "ticker": "ARDT",
-            "side": "long",
-            "open": null,
-            "px": 15.66,
-            "px_src": "preopen_export",
-            "low": null,
-            "scoops": {
-              "0.5": {
-                "kind": "no_open",
-                "x": 0.5,
-                "fill": null
-              },
-              "1.0": {
-                "kind": "no_open",
-                "x": 1.0,
-                "fill": null
-              },
-              "1.5": {
-                "kind": "no_open",
-                "x": 1.5,
-                "fill": null
-              },
-              "2.0": {
-                "kind": "no_open",
-                "x": 2.0,
-                "fill": null
-              },
-              "3.0": {
-                "kind": "no_open",
-                "x": 3.0,
-                "fill": null
-              }
-            },
-            "tag": "RESEARCH"
-          },
-          {
-            "ticker": "LFST",
-            "side": "long",
-            "open": null,
-            "px": 13.91,
-            "px_src": "preopen_export",
-            "low": null,
-            "scoops": {
-              "0.5": {
-                "kind": "no_open",
-                "x": 0.5,
-                "fill": null
-              },
-              "1.0": {
-                "kind": "no_open",
-                "x": 1.0,
-                "fill": null
-              },
-              "1.5": {
-                "kind": "no_open",
-                "x": 1.5,
-                "fill": null
-              },
-              "2.0": {
-                "kind": "no_open",
-                "x": 2.0,
-                "fill": null
-              },
-              "3.0": {
-                "kind": "no_open",
-                "x": 3.0,
-                "fill": null
-              }
-            },
-            "tag": "RESEARCH"
-          },
-          {
-            "ticker": "EWTX",
-            "side": "long",
-            "open": null,
-            "px": 47.86,
-            "px_src": "preopen_export",
-            "low": null,
-            "scoops": {
-              "0.5": {
-                "kind": "no_open",
-                "x": 0.5,
-                "fill": null
-              },
-              "1.0": {
-                "kind": "no_open",
-                "x": 1.0,
-                "fill": null
-              },
-              "1.5": {
-                "kind": "no_open",
-                "x": 1.5,
-                "fill": null
-              },
-              "2.0": {
-                "kind": "no_open",
-                "x": 2.0,
-                "fill": null
-              },
-              "3.0": {
-                "kind": "no_open",
-                "x": 3.0,
-                "fill": null
-              }
-            },
-            "tag": "RESEARCH"
-          },
-          {
-            "ticker": "IRWD",
-            "side": "long",
-            "open": null,
-            "px": 5.39,
-            "px_src": "preopen_export",
+            "px": 21.07,
+            "px_src": "session_export",
             "low": null,
             "scoops": {
               "0.5": {

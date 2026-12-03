@@ -17076,3 +17076,6 @@
 {"date":"2026-12-01","kind":"day","name":"union_hot_n4_holdup_preopen","record":"factor_mine","sha256":"da0a68ecb607f0b80d5889940f01f7e747fd0e3b84f68727362c296f87ea5451"}
 {"date":"2026-12-02","kind":"day","name":"union_hot_n4_h1_preopen","record":"factor_mine","sha256":"0cb0ff31619d501bd38451c9a85fd2c7a4003264487fb52b0a0e1ba0d2a1217f"}
 {"date":"2026-12-02","kind":"day","name":"union_hot_n4_holdup_preopen","record":"factor_mine","sha256":"b7c74bbb8f571255c4460b02e502cbe9b25284a3c0f36113122f0636ad2b43af"}
+{"date":"2026-12-01","kind":"day","name":"","record":"paper_equity","sha256":"2717f3666404c39db814c672b4fb662961116c3a5c3b2cd542d43456a1b07d4d"}
+{"date":"2026-12-01","kind":"day","name":"","record":"paper_trades","sha256":"7f5dda08f5a4c6a8a3473085cef12f4eb664a2140a8fb1309b06455a85589804"}
+{"date":"2026-12-02","kind":"day","name":"","record":"flatten_robust","sealed_at":"2026-12-03T13:34:14Z","sha256":"b863a025d9b7bd112234ceae9059113d3e57a4b7fea76a03687a07b858ab88a3"}
