@@ -1,15 +1,15 @@
 # Finviz homepage market digest — 2026-12-03
 
-**Generated:** 2026-12-03T04:49:14.221780-05:00 (America/New_York)
+**Generated:** 2026-12-03T05:09:39.896836-05:00 (America/New_York)
 **Source:** `live`
-**Banner:** US stocks set for a lower open as Nvidia faces chip-diversion scrutiny and US data loom amid a busy bank and retail earnings slate
+**Banner:** US futures point lower as Nvidia CEO faces Senate scrutiny and traders await jobless claims and ISM services data
 **Prior close:** SPX —  Nasdaq —  Dow —
 **SPX:** —  **Nasdaq:** —  **Dow:** —
-**Oil:** crude $86.0
+**Oil:** —
 **CPI/Fed:** —
-**Leaders:** NVDA, DG, BMBL, PATH, XOM, CVX, COP, RY, TD, CM, KR, HRL, VEEV, ULTA
+**Leaders:** NVDA, XOM, CVX, COP, DG, KR, HRL, RY, TD, CM, VEEV, ULTA
 **Next session:** housing no · retail no · Fed no
-**Earnings slate:** DG, PATH, RY, TD, CM, KR, HRL, VEEV, ULTA
+**Earnings slate:** DG, KR, HRL, RY, TD, CM, VEEV, ULTA
 **Geo/grain:** —
 **Clock legal for:** 2026-12-03
 **Clock use:** `same_morning`
@@ -23,24 +23,23 @@ Homepage `$MARKET` prose — **not** `YYYY-MM-DD_finviz_digest.md` (quote-page h
 ## Theme Radar
 
 - **Prior close:** SPX — · Nasdaq — · Dow —
-- **Oil:** crude $86.0
+- **Oil:** —
 - **CPI / Fed-odds:** —
-- **Named leaders:** NVDA, DG, BMBL, PATH, XOM, CVX, COP, RY, TD, CM, KR, HRL, VEEV, ULTA
+- **Named leaders:** NVDA, XOM, CVX, COP, DG, KR, HRL, RY, TD, CM, VEEV, ULTA
 - **Next-session calendar:** housing no · retail no · Fed no
-- **Earnings slate:** DG, PATH, RY, TD, CM, KR, HRL, VEEV, ULTA
+- **Earnings slate:** DG, KR, HRL, RY, TD, CM, VEEV, ULTA
 - **Geo / grain:** —
 
 ## Narrative
 
-**US stocks set for a lower open as Nvidia faces chip-diversion scrutiny and US data loom amid a busy bank and retail earnings slate**
+**US futures point lower as Nvidia CEO faces Senate scrutiny and traders await jobless claims and ISM services data**
 
-- S&P 500 futures (@ES) are down roughly 0.4%, Dow Jones futures (@YM) are off about 0.6%, Nasdaq 100 futures (@NQ) are down about 0.2%, and Russell 2000 futures (@ER2) are lower by roughly 0.3% as Wall Street digests the Dow ($DJI)’s seventh straight gain
-- Nvidia (NVDA) slips about 0.8% pre-market after reports it halted server shipments for compliance rechecks, leaving buyers facing delays of more than eight weeks, as CEO Jensen Huang acknowledged under oath that some AI chips were diverted to China
-- Dollar General (DG) gains about 1.6% in pre-market trade ahead of earnings due before the bell
-- Bumble (BMBL) trades roughly flat after delivering better-than-expected core earnings in its latest report
-- UiPath (PATH) declines in early trading ahead of earnings due after the close
-- Exxon Mobil (XOM) and Chevron (CVX) tick modestly lower after Exxon targeted 10% production growth and $20 billion in share buybacks and Chevron (CVX) set 2027 organic capital spending at $18.5–$19.5 billion, while ConocoPhillips (COP) is little changed as crude (@CL) holds near $86 per barrel and gold (@GC) sees limited moves
-- Royal Bank of Canada (RY), TD Bank (TD), Canadian Imperial Bank of Commerce (CM), Kroger (KR), Dollar General (DG), and Hormel Foods (HRL) are scheduled to report earnings before the opening bell
-- Veeva Systems (VEEV) and Ulta Beauty (ULTA) are among the companies set to report earnings after the close
-- Initial jobless claims data are due at 8:30 AM ET, followed by the ISM services PMI at 10:00 AM ET
-- Asian markets traded mixed overnight while European shares opened modestly higher, setting a cautious global backdrop for US trading
+- S&P 500 futures (@ES) fall about 0.6%, Dow futures (@YM) lose 0.64%, Nasdaq 100 futures (@NQ) slip about 0.5% and Russell 2000 futures (@ER2) are down 0.29% as US stocks are set to open lower amid Nvidia (NVDA)’s Senate scrutiny.
+- Nvidia (NVDA) trades about 1.6% lower pre-market after reports it halted server shipments for compliance rechecks, with CEO Jensen Huang acknowledging under oath that some AI chips were diverted to China.
+- Cybersecurity stocks climb pre-market after Big Tech warnings on encryption risks, while bitcoin (@BTC) slumps according to MarketWatch reporting after 4 AM ET.
+- Exxon Mobil (XOM) slips after targeting 10% production growth and $20 billion in share buybacks, Chevron (CVX) eases after setting 2027 organic capital spending at $18.5–$19.5 billion and ConocoPhillips (COP) is little changed, even as oil (@CL) recently declined near $86 per barrel while gold (@GC) rose.
+- Dollar General (DG) rises about 2.8% ahead of its results, with earnings before the bell from Kroger (KR), Dollar General (DG), Hormel Foods (HRL) and Canadian banks Royal Bank of Canada (RY), TD Bank (TD) and Canadian Imperial Bank of Commerce (CM).
+- Veeva Systems (VEEV) and Ulta Beauty (ULTA) are among companies scheduled to report earnings after the close.
+- Initial jobless claims data are due at 8:30 AM ET, followed by the ISM Services PMI at 10:00 AM ET.
+- Asian markets were mixed overnight, while European shares edge modestly higher in early trade.
+- Investors weigh the Dow’s seventh straight gain yesterday against growing wariness around earnings strength and regulatory scrutiny.

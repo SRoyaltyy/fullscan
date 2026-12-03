@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T04:49:14.221780-05:00",
+  "generated_at": "2026-12-03T05:09:39.896836-05:00",
   "timezone": "America/New_York",
   "source": "live",
   "source_url": "https://elite.finviz.com/",
@@ -15,47 +15,38 @@
   "kind": "finviz_homepage_market_digest",
   "represents": "Finviz homepage market-day prose. Same-morning Pre-Open when Generated is before 09:30 ET; afternoon Wayback is a prior-day close recap legal for the next session only. Not quote-page ticker blurbs.",
   "error": null,
-  "headline": "US stocks set for a lower open as Nvidia faces chip-diversion scrutiny and US data loom amid a busy bank and retail earnings slate",
-  "raw_text": "- S&P 500 futures (@ES) are down roughly 0.4%, Dow Jones futures (@YM) are off about 0.6%, Nasdaq 100 futures (@NQ) are down about 0.2%, and Russell 2000 futures (@ER2) are lower by roughly 0.3% as Wall Street digests the Dow ($DJI)’s seventh straight gain\n- Nvidia (NVDA) slips about 0.8% pre-market after reports it halted server shipments for compliance rechecks, leaving buyers facing delays of more than eight weeks, as CEO Jensen Huang acknowledged under oath that some AI chips were diverted to China\n- Dollar General (DG) gains about 1.6% in pre-market trade ahead of earnings due before the bell\n- Bumble (BMBL) trades roughly flat after delivering better-than-expected core earnings in its latest report\n- UiPath (PATH) declines in early trading ahead of earnings due after the close\n- Exxon Mobil (XOM) and Chevron (CVX) tick modestly lower after Exxon targeted 10% production growth and $20 billion in share buybacks and Chevron (CVX) set 2027 organic capital spending at $18.5–$19.5 billion, while ConocoPhillips (COP) is little changed as crude (@CL) holds near $86 per barrel and gold (@GC) sees limited moves\n- Royal Bank of Canada (RY), TD Bank (TD), Canadian Imperial Bank of Commerce (CM), Kroger (KR), Dollar General (DG), and Hormel Foods (HRL) are scheduled to report earnings before the opening bell\n- Veeva Systems (VEEV) and Ulta Beauty (ULTA) are among the companies set to report earnings after the close\n- Initial jobless claims data are due at 8:30 AM ET, followed by the ISM services PMI at 10:00 AM ET\n- Asian markets traded mixed overnight while European shares opened modestly higher, setting a cautious global backdrop for US trading",
-  "raw_summary_md": "- **S&P 500 futures** ([@ES](https://finviz.com/futures_charts?t=ES)) are down roughly 0.4%, **Dow Jones futures** ([@YM](https://finviz.com/futures_charts?t=YM)) are **off about 0.6%**, **Nasdaq 100 futures** ([@NQ](https://finviz.com/futures_charts?t=NQ)) are down about 0.2%, and **Russell 2000 futures** ([@ER2](https://finviz.com/futures_charts?t=ER2)) are lower by roughly 0.3% as Wall Street digests the **Dow** ([$DJI](https://finviz.com/index/DJI?p=d))’s **seventh straight gain**\n- **Nvidia** ([NVDA](https://finviz.com/quote?t=NVDA)) slips about 0.8% pre-market after reports it **halted server shipments** for compliance rechecks, leaving buyers facing delays of **more than eight weeks**, as CEO Jensen Huang acknowledged under oath that some AI chips were diverted to China\n- **Dollar General** ([DG](https://finviz.com/quote?t=DG)) **gains about 1.6%** in pre-market trade ahead of earnings due before the bell\n- **Bumble** ([BMBL](https://finviz.com/quote?t=BMBL)) trades roughly flat after delivering **better-than-expected core earnings** in its latest report\n- **UiPath** ([PATH](https://finviz.com/quote?t=PATH)) **declines** in early trading ahead of earnings due **after the close**\n- **Exxon Mobil** ([XOM](https://finviz.com/quote?t=XOM)) and **Chevron** ([CVX](https://finviz.com/quote?t=CVX)) **tick modestly lower** after Exxon targeted 10% production growth and $20 billion in share buybacks and **Chevron** ([CVX](https://finviz.com/quote?t=CVX)) set 2027 organic capital spending at $18.5–$19.5 billion, while **ConocoPhillips** ([COP](https://finviz.com/quote?t=COP)) is little changed as **crude** ([@CL](https://finviz.com/futures_charts?t=CL)) holds near $86 per barrel and **gold** ([@GC](https://finviz.com/futures_charts?t=GC)) sees limited moves\n- **Royal Bank of Canada** ([RY](https://finviz.com/quote?t=RY)), **TD Bank** ([TD](https://finviz.com/quote?t=TD)), **Canadian Imperial Bank of Commerce** ([CM](https://finviz.com/quote?t=CM)), **Kroger** ([KR](https://finviz.com/quote?t=KR)), **Dollar General** ([DG](https://finviz.com/quote?t=DG)), and **Hormel Foods** ([HRL](https://finviz.com/quote?t=HRL)) are scheduled to **report earnings** before the opening bell\n- **Veeva Systems** ([VEEV](https://finviz.com/quote?t=VEEV)) and **Ulta Beauty** ([ULTA](https://finviz.com/quote?t=ULTA)) are among the companies set to report earnings **after the close**\n- **Initial jobless claims** data are due at 8:30 AM ET, followed by the **ISM services PMI** at 10:00 AM ET\n- Asian markets traded mixed overnight while European shares opened modestly higher, setting a **cautious global backdrop** for US trading",
+  "headline": "US futures point lower as Nvidia CEO faces Senate scrutiny and traders await jobless claims and ISM services data",
+  "raw_text": "- S&P 500 futures (@ES) fall about 0.6%, Dow futures (@YM) lose 0.64%, Nasdaq 100 futures (@NQ) slip about 0.5% and Russell 2000 futures (@ER2) are down 0.29% as US stocks are set to open lower amid Nvidia (NVDA)’s Senate scrutiny.\n- Nvidia (NVDA) trades about 1.6% lower pre-market after reports it halted server shipments for compliance rechecks, with CEO Jensen Huang acknowledging under oath that some AI chips were diverted to China.\n- Cybersecurity stocks climb pre-market after Big Tech warnings on encryption risks, while bitcoin (@BTC) slumps according to MarketWatch reporting after 4 AM ET.\n- Exxon Mobil (XOM) slips after targeting 10% production growth and $20 billion in share buybacks, Chevron (CVX) eases after setting 2027 organic capital spending at $18.5–$19.5 billion and ConocoPhillips (COP) is little changed, even as oil (@CL) recently declined near $86 per barrel while gold (@GC) rose.\n- Dollar General (DG) rises about 2.8% ahead of its results, with earnings before the bell from Kroger (KR), Dollar General (DG), Hormel Foods (HRL) and Canadian banks Royal Bank of Canada (RY), TD Bank (TD) and Canadian Imperial Bank of Commerce (CM).\n- Veeva Systems (VEEV) and Ulta Beauty (ULTA) are among companies scheduled to report earnings after the close.\n- Initial jobless claims data are due at 8:30 AM ET, followed by the ISM Services PMI at 10:00 AM ET.\n- Asian markets were mixed overnight, while European shares edge modestly higher in early trade.\n- Investors weigh the Dow’s seventh straight gain yesterday against growing wariness around earnings strength and regulatory scrutiny.",
+  "raw_summary_md": "- **S&P 500 futures** ([@ES](https://finviz.com/futures_charts?t=ES)) fall about 0.6%, **Dow futures** ([@YM](https://finviz.com/futures_charts?t=YM)) lose 0.64%, **Nasdaq 100 futures** ([@NQ](https://finviz.com/futures_charts?t=NQ)) slip about 0.5% and **Russell 2000 futures** ([@ER2](https://finviz.com/futures_charts?t=ER2)) are down 0.29% as US stocks are set to **open lower** amid **Nvidia** ([NVDA](https://finviz.com/quote?t=NVDA))’s **Senate scrutiny**.\n- **Nvidia** ([NVDA](https://finviz.com/quote?t=NVDA)) trades about **1.6% lower** pre-market after reports it **halted server shipments** for compliance rechecks, with CEO Jensen Huang acknowledging under oath that some AI chips were diverted to China.\n- Cybersecurity stocks **climb pre-market** after Big Tech warnings on encryption risks, while **bitcoin** ([@BTC](https://finviz.com/futures_charts?t=BTC)) **slumps** according to MarketWatch reporting after 4 AM ET.\n- **Exxon Mobil** ([XOM](https://finviz.com/quote?t=XOM)) slips after targeting 10% production growth and $20 billion in share buybacks, **Chevron** ([CVX](https://finviz.com/quote?t=CVX)) eases after setting 2027 organic capital spending at $18.5–$19.5 billion and **ConocoPhillips** ([COP](https://finviz.com/quote?t=COP)) is little changed, even as **oil** ([@CL](https://finviz.com/futures_charts?t=CL)) recently declined **near $86 per barrel** while **gold** ([@GC](https://finviz.com/futures_charts?t=GC)) rose.\n- **Dollar General** ([DG](https://finviz.com/quote?t=DG)) rises about **2.8%** ahead of its results, with earnings before the bell from **Kroger** ([KR](https://finviz.com/quote?t=KR)), **Dollar General** ([DG](https://finviz.com/quote?t=DG)), **Hormel Foods** ([HRL](https://finviz.com/quote?t=HRL)) and Canadian banks **Royal Bank of Canada** ([RY](https://finviz.com/quote?t=RY)), **TD Bank** ([TD](https://finviz.com/quote?t=TD)) and **Canadian Imperial Bank of Commerce** ([CM](https://finviz.com/quote?t=CM)).\n- **Veeva Systems** ([VEEV](https://finviz.com/quote?t=VEEV)) and **Ulta Beauty** ([ULTA](https://finviz.com/quote?t=ULTA)) are among companies scheduled to report earnings **after the close**.\n- **Initial jobless claims** data are due at 8:30 AM ET, followed by the **ISM Services PMI** at 10:00 AM ET.\n- Asian markets were **mixed overnight**, while European shares **edge modestly higher** in early trade.\n- Investors weigh the Dow’s **seventh straight gain** yesterday against **growing wariness** around earnings strength and regulatory scrutiny.",
   "index_moves": [],
-  "oil": {
-    "name": "crude",
-    "price": 86.0,
-    "verb": null,
-    "direction": null
-  },
+  "oil": null,
   "cpi": null,
   "fed_odds": null,
   "named_tickers": [
     "NVDA",
-    "DG",
-    "BMBL",
-    "PATH",
     "XOM",
     "CVX",
     "COP",
+    "DG",
+    "KR",
+    "HRL",
     "RY",
     "TD",
     "CM",
-    "KR",
-    "HRL",
     "VEEV",
     "ULTA"
   ],
   "named_leaders": [
     "NVDA",
-    "DG",
-    "BMBL",
-    "PATH",
     "XOM",
     "CVX",
     "COP",
+    "DG",
+    "KR",
+    "HRL",
     "RY",
     "TD",
     "CM",
-    "KR",
-    "HRL",
     "VEEV",
     "ULTA"
   ],
@@ -79,16 +70,15 @@
   "earnings_slate": {
     "tickers": [
       "DG",
-      "PATH",
+      "KR",
+      "HRL",
       "RY",
       "TD",
       "CM",
-      "KR",
-      "HRL",
       "VEEV",
       "ULTA"
     ],
-    "text": "Dollar General (DG) gains about 1.6% in pre-market trade ahead of earnings due before the bell UiPath (PATH) declines in early trading ahead of earnings due after the close Royal Bank of Canada (RY), TD Bank (TD), Canadian Imperial Bank of Commerce (CM), Kroger (KR), Dollar General (DG), and Hormel Foods (HRL) are scheduled to report earnings before the opening bell Veeva Systems (VEEV) and Ulta Beauty (ULTA) are among the companies set to report earnings after the close"
+    "text": "Dollar General (DG) rises about 2.8% ahead of its results, with earnings before the bell from Kroger (KR), Dollar General (DG), Hormel Foods (HRL) and Canadian banks Royal Bank of Canada (RY), TD Bank (TD) and Canadian Imperial Bank of Commerce (CM). Veeva Systems (VEEV) and Ulta Beauty (ULTA) are among companies scheduled to report earnings after the close."
   },
   "geo_grain": {
     "geo": false,
@@ -96,9 +86,9 @@
     "flags": [],
     "text": ""
   },
-  "finviz_id": 358548,
+  "finviz_id": 358569,
   "finviz_ticker": "$MARKET",
-  "finviz_published_at": "2026-12-03T04:37:24.427",
+  "finviz_published_at": "2026-12-03T05:06:59.123",
   "finviz_source": "market_summary",
   "finviz_sentiment": "bad"
 }
