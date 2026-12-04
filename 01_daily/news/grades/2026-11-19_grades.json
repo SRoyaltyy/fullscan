@@ -724,7 +724,7 @@
         "3d": -5.42,
         "5d": -3.91
       },
-      "mfe_pct": 7.25,
+      "mfe_pct": 7.27,
       "mfe_day": "2026-12-03",
       "ever_profitable": true,
       "first_profitable_day": "2026-11-19"
@@ -828,7 +828,7 @@
         "3d": -0.2,
         "5d": 0.07
       },
-      "mfe_pct": 0.59,
+      "mfe_pct": 0.61,
       "mfe_day": "2026-12-03",
       "ever_profitable": true,
       "first_profitable_day": "2026-11-19"
@@ -1192,7 +1192,7 @@
         "3d": -6.24,
         "5d": -3.12
       },
-      "mfe_pct": 5.42,
+      "mfe_pct": 5.61,
       "mfe_day": "2026-12-03",
       "ever_profitable": true,
       "first_profitable_day": "2026-11-19"
@@ -1556,7 +1556,7 @@
         "3d": -0.06,
         "5d": 1.56
       },
-      "mfe_pct": 7.58,
+      "mfe_pct": 7.6,
       "mfe_day": "2026-12-03",
       "ever_profitable": true,
       "first_profitable_day": "2026-11-25"
@@ -1582,7 +1582,7 @@
         "3d": -1.81,
         "5d": 1.23
       },
-      "mfe_pct": 8.4,
+      "mfe_pct": 8.41,
       "mfe_day": "2026-12-03",
       "ever_profitable": true,
       "first_profitable_day": "2026-11-19"
@@ -1790,7 +1790,7 @@
         "3d": -19.86,
         "5d": -9.75
       },
-      "mfe_pct": 6.49,
+      "mfe_pct": 6.5,
       "mfe_day": "2026-12-03",
       "ever_profitable": true,
       "first_profitable_day": "2026-11-19"
@@ -1842,7 +1842,7 @@
         "3d": -10.54,
         "5d": -8.24
       },
-      "mfe_pct": 8.65,
+      "mfe_pct": 8.75,
       "mfe_day": "2026-12-03",
       "ever_profitable": true,
       "first_profitable_day": "2026-11-19"
@@ -2182,7 +2182,7 @@
         "3d": -0.81,
         "5d": -1.94
       },
-      "mfe_pct": 8.35,
+      "mfe_pct": 8.4,
       "mfe_day": "2026-12-03",
       "ever_profitable": true,
       "first_profitable_day": "2026-11-19"
@@ -2425,7 +2425,7 @@
         "3d": -2.79,
         "5d": 0.56
       },
-      "mfe_pct": 2.51,
+      "mfe_pct": 6.09,
       "mfe_day": "2026-12-03",
       "ever_profitable": true,
       "first_profitable_day": "2026-11-19"
@@ -2814,7 +2814,7 @@
         "n": 67,
         "wins": 67,
         "win_rate": 100.0,
-        "avg": 5.45
+        "avg": 5.51
       },
       "close_5d": {
         "n": 67,

@@ -568,7 +568,7 @@
         "3d": -1.83,
         "5d": 0.57
       },
-      "mfe_pct": 8.47,
+      "mfe_pct": 8.52,
       "mfe_day": "2026-12-03",
       "ever_profitable": true,
       "first_profitable_day": "2026-11-23"
@@ -750,7 +750,7 @@
         "3d": -6.72,
         "5d": -0.71
       },
-      "mfe_pct": 5.52,
+      "mfe_pct": 5.54,
       "mfe_day": "2026-12-03",
       "ever_profitable": true,
       "first_profitable_day": "2026-11-23"
@@ -776,7 +776,7 @@
         "3d": -0.72,
         "5d": 6.05
       },
-      "mfe_pct": 10.81,
+      "mfe_pct": 10.83,
       "mfe_day": "2026-12-03",
       "ever_profitable": true,
       "first_profitable_day": "2026-11-23"
@@ -880,7 +880,7 @@
         "3d": 0.1,
         "5d": 0.2
       },
-      "mfe_pct": 0.63,
+      "mfe_pct": 0.64,
       "mfe_day": "2026-12-03",
       "ever_profitable": true,
       "first_profitable_day": "2026-11-23"
@@ -1036,7 +1036,7 @@
         "3d": -6.83,
         "5d": 2.97
       },
-      "mfe_pct": 9.93,
+      "mfe_pct": 9.94,
       "mfe_day": "2026-12-03",
       "ever_profitable": true,
       "first_profitable_day": "2026-11-23"
@@ -1114,7 +1114,7 @@
         "3d": -6.61,
         "5d": 0.21
       },
-      "mfe_pct": 10.57,
+      "mfe_pct": 10.68,
       "mfe_day": "2026-12-03",
       "ever_profitable": true,
       "first_profitable_day": "2026-11-23"
@@ -1140,7 +1140,7 @@
         "3d": -10.98,
         "5d": -2.77
       },
-      "mfe_pct": 3.3,
+      "mfe_pct": 3.32,
       "mfe_day": "2026-12-03",
       "ever_profitable": true,
       "first_profitable_day": "2026-11-23"
@@ -1400,7 +1400,7 @@
         "3d": -2.82,
         "5d": 0.46
       },
-      "mfe_pct": 2.16,
+      "mfe_pct": 2.17,
       "mfe_day": "2026-12-03",
       "ever_profitable": true,
       "first_profitable_day": "2026-11-23"
@@ -1439,7 +1439,7 @@
         "n": 37,
         "wins": 37,
         "win_rate": 100.0,
-        "avg": 7.35
+        "avg": 7.36
       },
       "close_5d": {
         "n": 37,
@@ -1454,7 +1454,7 @@
         "n": 17,
         "wins": 17,
         "win_rate": 100.0,
-        "avg": 4.68
+        "avg": 4.69
       },
       "close_5d": {
         "n": 17,
