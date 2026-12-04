@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T05:01:47.724202-05:00",
+  "generated_at": "2026-12-04T05:02:12.120514-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
@@ -181,7 +181,7 @@
       "yaml": "preopen_all.yml",
       "status": "PARTIAL",
       "inputs_ready": true,
-      "n_req_ok": 1,
+      "n_req_ok": 2,
       "n_req": 9,
       "n_opt_ok": 1,
       "n_opt": 14,
@@ -239,10 +239,10 @@
           "name": "News parse JSON",
           "path": "01_daily/news/2026-12-04_parsed.json",
           "role": "required",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
+          "status": "OK",
+          "reason": "",
+          "size": 3770596,
+          "said": "3770596B on disk",
           "bullets": []
         },
         {
@@ -329,13 +329,13 @@
           "role": "required",
           "status": "OK",
           "reason": "all_ok=False",
-          "size": 7575,
-          "said": "all_ok=False \u00b7 sectors 0/11 \u00b7 18 fail",
+          "size": 7574,
+          "said": "all_ok=False \u00b7 sectors 0/11 \u00b7 17 fail",
           "bullets": [
             "general_predict:missing",
             "events:missing",
             "news_judge:missing",
-            "news_parse:missing"
+            "news_actions:missing"
           ]
         },
         {
@@ -1183,6 +1183,31 @@
         }
       ],
       "preview": "2630 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 SLDE, CBRL, CL, AES, POWW \u00b7 2630 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 POWW, CBRL, SWBI, CL, TRP"
+    },
+    {
+      "key": "news_parse",
+      "title": "News parse",
+      "date": "2026-12-04",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-04T05:02:11.544076-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-12-04_parsed.json",
+          "ok": true,
+          "reason": "",
+          "size": 3770596,
+          "preview": "raw=5266 usable=451 single=396 \u00b7 Canadian dollar weakens as investors weigh prospects of a hawkish Fed - Reuters | Kalshi Delays CPI Futures Launch as It Seeks More Institutions - Bloomberg.com | US labor market resilient as weekly jobless claims drop to 57-1/2-year low - Reu | Nvidia Fallout Hastens Global Investor Exodus From TSMC Shares - Bloomberg.com | US Treasury Yields Stay Elevated as Markets Reprice the Federal Reserve Path - k"
+        },
+        {
+          "path": "01_daily/news/2026-12-04_parsed.md",
+          "ok": true,
+          "reason": "",
+          "size": 11334,
+          "preview": "# News Parse v2 \u2014 2026-12-04T05:02:11.345796-05:00\nWindow\u224848h | news_mode=on | raw=5266 | usable=451 | single_name=396 | noise_dropped=4311\nusable polarity={'+': 16, '-': 94, 'mixed': 3, 'neutral': 338}"
+        }
+      ],
+      "preview": "raw=5266 usable=451 single=396 \u00b7 Canadian dollar weakens as investors weigh prospects of a hawkish Fed - Reuters | Kalshi Delays CPI Futures Launch as It Seeks More Institutions - Bloomberg.com | US labor market resilient as weekly jobless claims drop to 57-1/2-year low - Reu | Nvidia Fallout Hastens Global Investor Exodus From TSMC Shares - Bloomberg.com | US Treasury Yields Stay Elevated as Markets Reprice the Federal Reserve Path - k \u00b7 # News Parse v2 \u2014 2026-12-04T05:02:11.345796-05:00\nWindow\u224848h | news_mode=on | raw=5266 | usable=451 | single_name=396 | noise_dropped=4311\nusable polarity={'+': 16, '-': 94, 'mixed': 3, 'neutral': 338}"
     }
   ],
   "href": {
