@@ -1,12 +1,12 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T05:02:18.056967-05:00",
+  "generated_at": "2026-12-04T05:02:32.286043-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
     "ok": 4,
-    "partial": 3,
-    "fail": 1,
+    "partial": 4,
+    "fail": 0,
     "n": 8
   },
   "buy_1d": [],
@@ -15,31 +15,6 @@
   "general": {},
   "sectors": {},
   "lands": [
-    {
-      "key": "finviz_digest",
-      "title": "Finviz digest",
-      "date": "2026-12-04",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-12-04T05:00:38.932554-05:00",
-      "files": [
-        {
-          "path": "01_daily/news/2026-12-04_finviz_digest.json",
-          "ok": true,
-          "reason": "",
-          "size": 98854,
-          "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample"
-        },
-        {
-          "path": "01_daily/news/2026-12-04_finviz_digest.md",
-          "ok": true,
-          "reason": "",
-          "size": 11909,
-          "preview": "# Finviz Daily Digest \u2014 2026-12-04\n_Generated 2026-12-04T04:50:07.628127-05:00 \u00b7 export=data/exports/finviz_2026-12-03.csv \u00b7 ticker digests=1051 \u00b7 high-signal=195_"
-        }
-      ],
-      "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample \u00b7 # Finviz Daily Digest \u2014 2026-12-04\n_Generated 2026-12-04T04:50:07.628127-05:00 \u00b7 export=data/exports/finviz_2026-12-03.csv \u00b7 ticker digests=1051 \u00b7 high-signal=195_"
-    },
     {
       "key": "map_heat",
       "title": "Map heat tables",
@@ -200,6 +175,31 @@
         }
       ],
       "preview": "raw=5266 usable=451 single=396 \u00b7 Canadian dollar weakens as investors weigh prospects of a hawkish Fed - Reuters | Kalshi Delays CPI Futures Launch as It Seeks More Institutions - Bloomberg.com | US labor market resilient as weekly jobless claims drop to 57-1/2-year low - Reu | Nvidia Fallout Hastens Global Investor Exodus From TSMC Shares - Bloomberg.com | US Treasury Yields Stay Elevated as Markets Reprice the Federal Reserve Path - k \u00b7 # News Parse v2 \u2014 2026-12-04T05:02:11.345796-05:00\nWindow\u224848h | news_mode=on | raw=5266 | usable=451 | single_name=396 | noise_dropped=4311\nusable polarity={'+': 16, '-': 94, 'mixed': 3, 'neutral': 338}"
+    },
+    {
+      "key": "news_actions",
+      "title": "News actions",
+      "date": "2026-12-04",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-04T05:02:31.747101-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-12-04_actions.json",
+          "ok": true,
+          "reason": "",
+          "size": 76294,
+          "preview": "keys: generated_at, hours, raw_headlines, news_source, news_mode, unique_events, universe_rows, interactions, reasoned_events, edge_actions, ticker_actions, judge_tickers"
+        },
+        {
+          "path": "01_daily/news/2026-12-04_actions.md",
+          "ok": true,
+          "reason": "",
+          "size": 14292,
+          "preview": "# News \u2192 Actions v4 (full framework) \u2014 2026-12-04T05:02:31.736573-05:00\nraw=5266 unique_events=6 tickers=113"
+        }
+      ],
+      "preview": "keys: generated_at, hours, raw_headlines, news_source, news_mode, unique_events, universe_rows, interactions, reasoned_events, edge_actions, ticker_actions, judge_tickers \u00b7 # News \u2192 Actions v4 (full framework) \u2014 2026-12-04T05:02:31.736573-05:00\nraw=5266 unique_events=6 tickers=113"
     }
   ],
   "day_board": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"
