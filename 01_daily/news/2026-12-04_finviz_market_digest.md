@@ -1,6 +1,6 @@
 # Finviz homepage market digest — 2026-12-04
 
-**Generated:** 2026-12-04T04:50:18.356096-05:00 (America/New_York)
+**Generated:** 2026-12-04T05:06:32.625396-05:00 (America/New_York)
 **Source:** `live`
 **Banner:** US stock futures point to a gap-down open as tech and AI names weaken on OpenAI revenue report ahead of key November jobs data
 **Prior close:** SPX —  Nasdaq —  Dow —
