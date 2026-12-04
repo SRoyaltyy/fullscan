@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T05:01:26.071858-05:00",
+  "generated_at": "2026-12-04T05:01:31.011582-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
@@ -11,8 +11,8 @@
   ],
   "counts": {
     "ok": 3,
-    "partial": 2,
-    "fail": 3,
+    "partial": 3,
+    "fail": 2,
     "n": 8
   },
   "processes": [
@@ -624,9 +624,9 @@
       "key": "stock_book",
       "name": "Stock Book ALL",
       "yaml": "stock_book_all.yml",
-      "status": "FAIL",
+      "status": "PARTIAL",
       "inputs_ready": false,
-      "n_req_ok": 0,
+      "n_req_ok": 1,
       "n_req": 4,
       "n_opt_ok": 1,
       "n_opt": 4,
@@ -719,11 +719,13 @@
           "name": "Join ranked CSV",
           "path": "data/join/2026-12-04_ranked.csv",
           "role": "required",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "OK",
+          "reason": "rows=5882",
+          "size": 2241746,
+          "said": "206 rows",
+          "bullets": [
+            "ONC, LLY, SUPN, REGN, MEOH, DHT, ASND, NBIX"
+          ]
         },
         {
           "key": "peers",
@@ -795,8 +797,10 @@
           "bullets": []
         }
       ],
-      "said": "",
-      "bullets": []
+      "said": "206 rows",
+      "bullets": [
+        "ONC, LLY, SUPN, REGN, MEOH"
+      ]
     },
     {
       "key": "publish",
@@ -1127,6 +1131,24 @@
         }
       ],
       "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 6.89, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 1.885, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -0.28, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.76, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 3.51, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 1.37, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 3.775, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 5.785, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'} \u00b7 # Weather report \u2014 2026-12-04\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
+    },
+    {
+      "key": "join",
+      "title": "Join / match rank",
+      "date": "2026-12-04",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-04T05:01:30.793015-05:00",
+      "files": [
+        {
+          "path": "data/join/2026-12-04_ranked.csv",
+          "ok": true,
+          "reason": "",
+          "size": 2241746,
+          "preview": "5882 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 ONC, LLY, SUPN, REGN, MEOH"
+        }
+      ],
+      "preview": "5882 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 ONC, LLY, SUPN, REGN, MEOH"
     }
   ],
   "href": {
