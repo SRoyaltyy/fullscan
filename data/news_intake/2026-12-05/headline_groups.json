@@ -1,212 +1,593 @@
 {
-  "pitts v mississippi": [
-    "f40ba292e0a1df79c1e97c9e"
+  "united states v hemani": [
+    "f77968c5fb919c6a2f1a1f4b",
+    "0e5c1d04133d4fa3062ee779"
   ],
-  "november 17 2026": [
-    "f0eddf418fa3c40f23e3f357",
-    "aecb95a9c5d8c2746b1dad46"
+  "mccarthy v hernandez": [
+    "f1f0aa438c0fc79bcb9b3fa7",
+    "147ae8980e6ed47c8ae99865"
   ],
-  "havana docks corp v royal caribbean cruises ltd": [
-    "ecc78077c25ebd33ed1bde9e"
-  ],
-  "abouammo v united states": [
-    "e9e567a15f6b17b12018c596"
-  ],
-  "west virginia v b p j": [
-    "e636368b9f0da4555389bacb"
-  ],
-  "treasury sanctions major drug trafficking organizations supporting terrorist cartels": [
-    "e5036c717b949018b1272fd9"
-  ],
-  "enbridge energy lp v nessel": [
-    "e4b55a6c6f85599bafb320cb"
-  ],
-  "operation economic outcast targets corrupt regime insiders exploiting iran s oil sector for personal gain": [
-    "e19c102d2d36622d216286ea"
-  ],
-  "landor v louisiana dept of corrections and public safety": [
-    "e0c9171bbf0272815c3abead"
-  ],
-  "barrett v united states": [
-    "d2b2edef8890cc0c4f33d9ba"
-  ],
-  "december 3 2026": [
-    "cffc07530408c7f64313d03d",
-    "ead34a8280ec5e64ab02b4a0",
-    "9152df06ea9090d85b49d29f",
-    "5717e9a1f25b95a5fb86787f"
-  ],
-  "bost v illinois bd of elections": [
-    "c7f6433f0e989b9c5429d3aa"
-  ],
-  "november 9 2026": [
-    "c54b5fe51e5537d9baadf1d3"
-  ],
-  "rico v united states": [
-    "c35ffc759885762c3b4c6698"
-  ],
-  "olivier v city of brandon": [
-    "c322176cf8abde8bf41fa706"
-  ],
-  "treasury identifies nearly 15 billion in potential iranian shadow banking": [
-    "c2997b7dd5c730d43d03828a"
-  ],
-  "readout secretary bessent s meeting with uk chancellor of the exchequer john healey": [
-    "c1099f976b7ed175dd3c2a09"
+  "geo group inc v menocal": [
+    "eeef1453d01cbf5b6aed5bbd",
+    "8d7b541308734c0919b9f7f0"
   ],
   "jules v andre balazs properties": [
+    "eb9c5fa2774e69980f1dc6e6",
     "bd2b1f7748c57d5a0663ecea"
   ],
-  "readout secretary of the treasury scott bessent s call with japanese minister of finance satsuki katayama": [
-    "b8606865af60c7881ee8f2ad"
+  "doe v dynamic physical therapy llc": [
+    "cf86a96e86dc1ed7ff96b9ba",
+    "01931274ef95af94f4fdbabd"
   ],
-  "flowers foods inc v brock": [
-    "b68a435d2601b8ec0cc3d722"
+  "coney island auto parts unlimited inc v burton": [
+    "cc2cfde81d106629d1b59a55",
+    "80894807a09d6c85cb74b48b"
   ],
-  "mullin v al otro lado": [
-    "ae0b89aa8dda7f59de36f785"
+  "rutherford v united states": [
+    "c718e830dc8a365289e37588",
+    "641d826baccdd26bb6388803"
   ],
-  "montgomery v caribe transport ii llc": [
-    "a7bb4b5c6fdfe4a40cb3780a"
+  "enbridge energy lp v nessel": [
+    "bd858e2b1dcb6fc912f1e9b3",
+    "e4b55a6c6f85599bafb320cb"
   ],
-  "t m v university of md medical system corporation": [
-    "a6b763b6aeaa25405b574b80"
+  "louisiana v callais": [
+    "ba09de3be03e28449d40814b",
+    "5bda1a0bfac9e7ce5a9c2852"
   ],
   "urias orellana v bondi": [
+    "ae52d681416733a274f722b1",
     "9916291fbcfa3593fc7c4baa"
   ],
   "postal service v konan": [
+    "a7f0e5264cc9366485a21fe6",
     "96be1757db0c4a3f397b0ec4"
   ],
+  "abouammo v united states": [
+    "a7daba7bd35ccdd9975360b6",
+    "e9e567a15f6b17b12018c596"
+  ],
+  "bowe v united states": [
+    "a37a14e308758b71a9caec86",
+    "814d10529707c8dada840222"
+  ],
+  "fs credit opportunities corp v saba capital master fund ltd": [
+    "9890b5e3d361983cdeb5137a",
+    "15eb323ac835ef6f65672735"
+  ],
   "district of columbia v r w": [
+    "93e4dc6215b64f9e0f776ee8",
     "95d25e60f8651c38ab905dc6"
+  ],
+  "flowers foods inc v brock": [
+    "889065270f7835ee43a4d484",
+    "b68a435d2601b8ec0cc3d722"
+  ],
+  "galette v new jersey transit corp": [
+    "7e18be0b748ccb0e5da445ca",
+    "88fd5bbccf12017963c249cf"
+  ],
+  "montgomery v caribe transport ii llc": [
+    "79382e3a48d2f00a34f611b4",
+    "a7bb4b5c6fdfe4a40cb3780a"
+  ],
+  "barrett v united states": [
+    "78c216f1267d6a984d890d5a",
+    "d2b2edef8890cc0c4f33d9ba"
+  ],
+  "first choice women s resource centers inc v davenport": [
+    "67ca9d9a1e192f2371a39e26",
+    "3fc52899444282476123a842"
+  ],
+  "pitts v mississippi": [
+    "5fa83718a533f4b72f8b15d6",
+    "f40ba292e0a1df79c1e97c9e"
+  ],
+  "hencely v fluor corp": [
+    "5709be22ad55bf67757f15ee",
+    "51954017edb4bb55aca70729"
+  ],
+  "rico v united states": [
+    "513d338bd5c725541115e586",
+    "c35ffc759885762c3b4c6698"
+  ],
+  "bost v illinois bd of elections": [
+    "442f42d18d95d714bce803cb",
+    "c7f6433f0e989b9c5429d3aa"
+  ],
+  "learning resources inc v trump": [
+    "3edfc0b2eb6e2be842421da7",
+    "806302e0f0ab37822556c1f2"
+  ],
+  "hikma pharmaceuticals usa inc v amarin pharma inc": [
+    "3d6c5517a02c70bdf9f73225",
+    "315c508f664bb768d78abc0c"
+  ],
+  "cox communications inc v sony music entertainment": [
+    "297f47a0054ca023fd0e651d",
+    "34badb62089744610b0d9b73"
+  ],
+  "pung v isabella county": [
+    "29699a12f2fe80cbe1394f7d",
+    "4e4e64eabc19bcb4f8cfbb73"
+  ],
+  "chevron usa inc v plaquemines parish": [
+    "23aaab89e4b1f946c37d97a4",
+    "4aa9499769b28bbdc88a7c02"
+  ],
+  "olivier v city of brandon": [
+    "1a74c2177297bfdd9df3bdb0",
+    "c322176cf8abde8bf41fa706"
+  ],
+  "ellingburg v united states": [
+    "17caf4325aad944e7f1127c2",
+    "87405c1f885fbade2fb3c908"
+  ],
+  "fernandez v united states": [
+    "158a422f8d7246322d86dd9a",
+    "44ef72daaec528266ae21bc5"
+  ],
+  "havana docks corp v royal caribbean cruises ltd": [
+    "12d86bbff935b4d746ead830",
+    "ecc78077c25ebd33ed1bde9e"
+  ],
+  "m k employee solutions inc v trustees of iam nat pension": [
+    "117cdad0a8a2e8c5e70355cc",
+    "1949e892be7185e6a1a84caf"
+  ],
+  "hain celestial group inc v palmquist": [
+    "01b96ba71c4954c9490f7aac",
+    "140e16472c2f510e49fd7e56"
+  ],
+  "hunter v united states": [
+    "0085180a1679675d09a74b40",
+    "61d96128d2c8dffd94add603"
+  ],
+  "the x files forgotten spin off is officially getting a revival": [
+    "6ad9d53b8952206f8df669ec"
+  ],
+  "flex flex on axiom spinoff buzz and a five year run that has valuation in focus": [
+    "75c10681ef31b9cfb0cc6675"
+  ],
+  "university of utah names 2026 presidential scholars including huntington local kody powell": [
+    "23ff073c1060b39217b7351b"
+  ],
+  "shockingly weak jobs report shows growth stalled in november": [
+    "457a665a9a0e458adea8d0f6"
+  ],
+  "texas supreme court says state law allows ai generated deposition transcripts": [
+    "ef9b3156944ec465009444ed"
+  ],
+  "pilot rescued after us fighter jet went down near strait of hormuz sources say": [
+    "139f2b44a3babf4c82049584"
+  ],
+  "insider buying global medical reit nyse xrn director acquires 9 125 shares of company stock": [
+    "fdcba696072dd99ef8121ca9"
+  ],
+  "cheniere energy and roivant sciences set to join s p 500 others to join s p midcap 400 and s p smallcap 600": [
+    "53ffe9813307805b789d07ae"
+  ],
+  "stocks end sharply lower on tech worries and weak us payrolls": [
+    "83df740cda7388c0796157a9",
+    "5adaeaade23d430febd4d87d"
+  ],
+  "accenture investigates ransomware claims amid client data concerns": [
+    "3a90c94e548bc835c2ad912c"
+  ],
+  "innventure to be delisted from nasdaq following chapter 11 bankruptcy filing": [
+    "0f88fc9d37a5ca9db578908b"
+  ],
+  "over three days stubhub stub president islam sold shares at average prices of 5 02 to 5 11": [
+    "ebffd041c9b472c7af9f2172"
+  ],
+  "trump breaks ground on tsmc s arizona expansion": [
+    "bc1027459902893a59430daa"
+  ],
+  "moorhead vs st cloud boys hockey february 18 2027": [
+    "be79a1baac7b6fb92347f362"
+  ],
+  "cassiar gold cuts private placement price raises 3 5m": [
+    "7e371dcd62a7ef4f42e7ef9d"
+  ],
+  "aim academy of science and technology vs cristo rey jesuit boys basketball december 7 2026": [
+    "a1a2152349253fdf417a713c"
+  ],
+  "four children among 23 migrants found dead after boat sinks off tunisia": [
+    "22c37e7937228af9d1202744"
+  ],
+  "book talk silicon empires the us china struggle over the future of artificial intelligence": [
+    "18ff6aae3930fd64fdf509f3"
+  ],
+  "a charitable foundation received kkr kkr shares from a partnership co executive chairman roberts controls": [
+    "d9d48405727d12407e3e8622"
+  ],
+  "tactical rehabilitation launches redesigned website expanding access to recovery pain relief products": [
+    "69246ea825e950d8c53af579"
+  ],
+  "rigel rigl cfo schorno reports 928 shares used for exercise price or tax liability at 43 80 per share": [
+    "54bd3ed16e70a3e94e22edb6"
+  ],
+  "williamsport council moves toward full mill property tax increase for 2027": [
+    "f3109dba22ec02af7eaa4e92"
+  ],
+  "maine heating aid sdg e rate hike lead weekly energy wrap": [
+    "9722b52e0ad7439fce32adce"
+  ],
+  "employers can cut training costs in half with state training fund subsidy": [
+    "071b7edb4b3593840e0465e2"
+  ],
+  "portland general electric chief operating officer resigns": [
+    "fce5af8ac116306ea384d6b9"
+  ],
+  "trump media could get rekt as bitcoin breaches estimated loan liquidation levels": [
+    "679e0b92972f8dd85642bbfc"
+  ],
+  "the 3 198 shares national fuel gas nfg controller mendel elected to defer are payable after her service ends": [
+    "09daba5f1bcfdfc8a913502e"
+  ],
+  "a trust tied to ceo clark of beta technologies beta sold 45 000 shares at 17 98 to 19 33 each": [
+    "72a95132694f232359dd4914"
+  ],
+  "doordash data breach exposes customers personal information": [
+    "ead67e95474b45bd6646d091"
+  ],
+  "lyft launches shuttle between downtown seattle sea tac for flat rate": [
+    "9614d8a32911bcab78a506f2"
+  ],
+  "twenty one capital becomes second largest bitcoin treasury after recent btc purchases": [
+    "e84d9c51742d53a6fd0e6ebd"
+  ],
+  "award winning medical alert system bay alarm medical launches sos micro 2 a medical alert device with gps and fall detection": [
+    "010799d8b3d4e44a43472390"
+  ],
+  "stock market today dec 4 uipath falls after fourth quarter revenue guidance misses expectations": [
+    "247608d0674c524ca78865be"
+  ],
+  "virtuix holdings vtix ceo goetgeluk bought 15 000 shares for 6 356 at 0 42": [
+    "2d5ffc533640313ad82680bd"
+  ],
+  "the role ai is playing in new jobs report numbers": [
+    "4e04680e9aa50265d6042e08"
+  ],
+  "taron johnson proving to be savvy trade acquisition for raiders": [
+    "9c64415a8269b9fb22800601"
+  ],
+  "ut launches flu forecasting center with cdc support": [
+    "d24bcf26572394e9fa04871b"
+  ],
+  "november jobs report u s employers cut 6 000 jobs": [
+    "f4dbc59eed7016a99b657478"
+  ],
+  "dhs releases 653m rfp for network cloud and cyber contract": [
+    "b23333f10c61c2d89a013e24"
+  ],
+  "science and the holidays combine imagination station launches a trash can using liquid nitrogen": [
+    "26cc71b09b967b2c97a40f29"
+  ],
+  "furey reports 877 rigel rigl shares delivered or withheld at 43 80 per share to pay an exercise price or tax liability": [
+    "e66e45950a222ffddfde5ae2"
+  ],
+  "pubg s creator s studio has filed for bankruptcy here s what went wrong": [
+    "6390283926194158b66a9855"
+  ],
+  "fidelity files sec registration statement for proposed near fund": [
+    "63938d58e5da7ffdf5820634"
+  ],
+  "wiseqey announces at the market offering agreement for up to us 17 million": [
+    "cc4a5ae7250b7beb0874c31a",
+    "c94a155a020f8394ee8551a0"
+  ],
+  "twenty one capital leapfrogs metaplanet as second largest bitcoin treasury as btc sinks to 48 000": [
+    "b5bd4b265d286be90c31a581"
+  ],
+  "weak november jobs report reverses strong gains in october": [
+    "692c4c094654fa0ddd3e4f18"
+  ],
+  "insider selling take two interactive software nasdaq ttwo insider sells 920 shares of company stock": [
+    "bdafee27d3fe74653c7c4cd3"
+  ],
+  "opinion congress can make a deal on tariffs": [
+    "e8ef750a712eb79310640237"
+  ],
+  "fsu launches florida s first quantum communications testbed to secure the future of data": [
+    "7852201c8a7ce325d491bf2e",
+    "ed10aa1293b5544213101200"
+  ],
+  "wiseqey may sell up to 17 million of ordinary shares in at the market offering sec filing": [
+    "e435d4b68cb530e66a76cb15"
+  ],
+  "earthquake today magnitude 6 4 quake hits fiji region at 575 km depth no tsunami flag": [
+    "ea4285ee158121d9756ae499"
+  ],
+  "mike zangl resigns as tesoro football coach": [
+    "74665788eb5e9d24fa8067c6"
+  ],
+  "dnr awards burton 1 1m grant to acquire former golf course": [
+    "60f8abf88ed0b6b832ab63c9"
+  ],
+  "fidelity files for hyperliquid and near crypto etfs with staking": [
+    "68e3713479f15ef99bb79741"
+  ],
+  "nvidia s huang to appear before us house intelligence panel on december 10": [
+    "952576fe8608bdc06c3acba1"
+  ],
+  "form 4 arcutis biotherapeutics for dec 02 filed by burnett patrick": [
+    "8110f2c796454552a9badafa"
+  ],
+  "form 4 virtuix holdings inc for dec 04 filed by goetgeluk jan roger": [
+    "3eaddbdedaeaf5cddddba3cf"
+  ],
+  "ipo news us ipo week ahead calendar looks muted as the 2026 ipo window narrows": [
+    "7809aa3b0707a34750c12a50"
+  ],
+  "brooklyn chef brutally beaten in subway assault dies": [
+    "08027da9942dd31bd347ac9b"
+  ],
+  "up to 17 million in shares could be sold by wiseqey but selling is optional": [
+    "f134519dfdf6dcd458e006a5"
+  ],
+  "cassiar gold announces oversubscribed private placement with amended pricing terms": [
+    "8a3e804c8d446e251051d692"
+  ],
+  "century casinos gets nasdaq notice over late filing": [
+    "3cb596af027730d3b52bab06"
+  ],
+  "nfl encouraged by record nine game international slate eyes japan": [
+    "54178347352d8aeb30938db7"
+  ],
+  "fabric health lands series b to fuel acquisition push": [
+    "b9fb6a23c1724dfef423ca2d"
+  ],
+  "jobs report shows falling numbers in november": [
+    "a998b158d231cb6aa565d9e9"
+  ],
+  "coherent cohr ceo anderson gave 10 000 shares to a sponsor of donor advised funds": [
+    "633cc4941117ae8fb8da6a53"
+  ],
+  "openai ipo odds drop after leaked november revenue disappoints": [
+    "21707b48e1923458f2d6cd00"
+  ],
+  "jhs alumna billina donaldson steps down as rio grande head volleyball coach": [
+    "f37fcdd3f9bf7061f2e33557"
+  ],
+  "metro office of homeless services director resigns after audit reveals high risk spending": [
+    "ccabe0ac4eeb5725e55c6edf"
+  ],
+  "ipo news us ipo weekly recap 2 spacs debut in quiet start to december": [
+    "94f448b3092c90e2ad585f31"
+  ],
+  "stock market today bitcoin falls below 50 000 as nvidia leads tech stock slide": [
+    "8a8534c6bebfd8b3e3920548"
+  ],
+  "the stock market is doing something it s only done twice since 1871 should you be worried for 2027": [
+    "769f2192fd0296753627a8e7",
+    "6e6187cafaf650274ec0fe4f"
+  ],
+  "secret lives of mormon wives phoenix spinoff what we know": [
+    "487a21d011e0873ff291d1fd"
+  ],
+  "brag bragg to delist from nasdaq and suspend sec reporting": [
+    "ef07e10a5573dca338b86928"
+  ],
+  "trump celebrates expansion of phoenix semiconductor manufacturing company": [
+    "05310fbc24cf627423141192"
+  ],
+  "3 oil tankers hit naval mines in strait of hormuz": [
+    "08487cba2d11a9dd04e30239"
+  ],
+  "trinzic closes 500m notes offering to fund spin off from kbr": [
+    "467cd08270a1b7f7c5f8d1e6"
+  ],
+  "rubicon partners buys hayes valley apartments for 98 3m": [
+    "a8912b99824f31dfcd9aa191"
+  ],
+  "metaplanet may sell 15 of its bitcoin stash as treasury strategy shifts": [
+    "38fd19b2bcd2b2553c706bf6"
+  ],
+  "office of public affairs michigan man arrested for sexual exploitation of a minor": [
+    "84297640e4f9be60cbd5e5d6"
+  ],
+  "eastman school of music launches music creation technology major": [
+    "ad183eb3c357967833b57375"
+  ],
+  "trump attends arizona semiconductor groundbreaking ceremony": [
+    "aca1b7894f2314e63ad0f088"
+  ],
+  "supreme court rules execution of fort hood shooter can go forward": [
+    "31cd3b0c65c1a1448179a4dc"
+  ],
+  "new york s financial regulator launches inquiry into the use of agentic ai": [
+    "6684ad71fb8ac1125849c3dc"
+  ],
+  "axon enterprise axon director williams sells 212 shares at an average of 356 95 each": [
+    "9100af5961b5e829ee4af0cd"
+  ],
+  "olox olenox issued 3 46m shares on nov 30 2026 to insiders": [
+    "e7cba12b47882d07bdf5211e"
+  ],
+  "swansea kitchen launches holiday meal program for neighbors": [
+    "de87151afd40617c36315385"
+  ],
+  "stock market today dec 4 oracle falls after report openai revenue stalled near 50 billion": [
+    "61188c945387b7a89d4c968b",
+    "df7ef0193d44efe344d38da2"
+  ],
+  "oil prices fall friday as u s job losses and rising inventories fuel oversupply concerns wti closes at 83 15 brent at 91 63": [
+    "d62365082d2453b0fffa3b24",
+    "3dc377748337142e6996525c"
+  ],
+  "eastgroup properties establishes 1 5 billion at the market offering program": [
+    "bed4ca52ce771c1b951667d5"
+  ],
+  "innventure received notice of delisting": [
+    "bc7efb6eb236529955ccb69a"
+  ],
+  "charles river extends 2 5 billion revolving credit facility to 2031": [
+    "30448878500c91270b3762ca"
+  ],
+  "november jobs report misses expectations": [
+    "1f07254f4606d882b38433de"
+  ],
+  "house passes epstein records bill": [
+    "6d29d4df92aa15107e478711"
+  ],
+  "at your service alter domus acquires edmond de rothschild fench unit": [
+    "7a52b491310f090443fd3168"
+  ],
+  "u s ai chip restrictions raise questions about technology and international relations": [
+    "ad7c3b098ed4dee64e875d72"
+  ],
+  "alector alec principal accounting officer wong sarad sold 6 573 shares at an average of 2 80 to cover vesting taxes": [
+    "ff56c50639f41b46c81e4734"
+  ],
+  "alector alec cfo berkley sells 20 608 shares at 2 80 on average to cover taxes on stock grant vesting": [
+    "6d1e6a4ddad74450ff55d573"
+  ],
+  "tanker explodes near strait of hormuz as u s strikes iranian sea drone irgc": [
+    "eb8ac29a188e9cc4847bc396"
+  ],
+  "microbot medical ends at the market offering agreement with h c wainwright": [
+    "abac0f4ea64f5d6d114e4e42"
+  ],
+  "silver crown royalties inc scri completes c 11 0m private placement": [
+    "61b6bd3165942cf6b4e3169a"
+  ],
+  "silver crown royalties closes second and final tranche of upsized 11 million non brokered private placement": [
+    "405b7350bb1ff6e5260150af"
+  ],
+  "idex metals announces closing of non brokered private placement of units for 3 000 000": [
+    "b1b8e68df5994ed16471f247"
+  ],
+  "idex metals corp idex closes 3m private placement": [
+    "79b1f3181860962dbd5c5508"
+  ],
+  "sti sec form s 3 filed by solidion technology inc": [
+    "d70efde9a2bfa810f26bf06d"
+  ],
+  "d wave quantum nasdaq qbts stock falls 10 6 on insider selling": [
+    "3c5baa2004f80450c7b5c012"
+  ],
+  "insider selling paypal nasdaq pypl cao sells 24 413 92 in stock": [
+    "2ba0a578ba3591a273b020d4"
+  ],
+  "quantinuum moves to register up to 127m shares for resale": [
+    "bb29e6c4646a3a7710c3ebb4"
+  ],
+  "rezolute rzlt medical chief roberts disposes of 14 963 shares at 4 82 each for tax withholding": [
+    "b4efbae899328f0a40afdb85"
+  ],
+  "inception growth igtaw extends business combination deadline to oct 13": [
+    "9e472eeb873b523297a4ff0e"
+  ],
+  "arqit quantum arqqw shareholders approve 2025 agm director elections": [
+    "755415eb8537f9b3c6f4f4e4"
+  ],
+  "webull corporation bullz expands with netherlands brokerage launch": [
+    "f7c5896d7f2e0b469f382131"
+  ],
+  "a trust sold gifted shares at average prices of 40 12 and 41 29 life360 lif director haro reports": [
+    "2969eb715bed984b3d9ede2e"
+  ],
+  "fathom holdings inc discloses debt default nasdaq delisting notice and executive departure": [
+    "81547c66ed727a14ca765cb6"
+  ],
+  "warren buffett was buried in a small ceremony his son tells the ap": [
+    "40bd1e100064486a08264501"
+  ],
+  "rocket lab nasdaq rklb shares down 7 on insider selling": [
+    "572faa5145072cca8c521104"
+  ],
+  "insider selling riskified nyse rskd director sells 135 362 08 in stock": [
+    "1de4be2dd11f7c77a165ca12"
+  ],
+  "kosmos energy ltd stock rises friday outperforms market": [
+    "c154957527bb518a42e83bbe"
+  ],
+  "aeva cfo automatic rsu withholding sale leaves 774k shares held": [
+    "2e0540bb020e1d2b15fa2889"
+  ],
+  "citius oncology tenku prices stock and warrant sale amends note terms": [
+    "d3a8c4d408f245d521024df7"
+  ],
+  "nls pharmaceutics nasdaq nlspw notes sec effectiveness for merger": [
+    "bd76537975110a13c7513487"
+  ],
+  "woman fights 14k irs tax bill for job she says she never had": [
+    "d10b923cd94430a4037d229f",
+    "3eae6a4da5e2a82a4a15c40e"
+  ],
+  "michael johnson s bankrupt grand slam track payments coming asap": [
+    "af5234c4afb4eeeda17b610a"
+  ],
+  "stock market today dec 4 sandisk rises despite goldman sachs target cut and competition headlines": [
+    "324eb63928a9e309d065cabb",
+    "754eb99f9f1497d62f16d95d"
+  ],
+  "rezolute rzlt commercial chief karnawat disposed of 3 895 shares at 4 82 each to cover tax withholding": [
+    "c1fd5ffa8ec7822d2d22cb1b"
+  ],
+  "barrick reports attack at pakistan s reko diq copper mine": [
+    "4c16a8245a5052d825dc40a4"
+  ],
+  "november roundup of fda approvals in oncology decisions to know": [
+    "90c8147c559a677aa4775fdd"
+  ],
+  "senate passes northern nevada lands bill": [
+    "8cd9c91468a012eb673b7e46"
+  ],
+  "a stake amendment for bunge global sa bg adds 2 626 shares left out of the original report": [
+    "88d7ebeb64afbc7f88443c9a"
+  ],
+  "buffett dies at 96 as wall street confronts negative payrolls bitcoin slide": [
+    "c55c373f79ddbf0e34c3440f"
+  ],
+  "harley davidson inc stock rises friday outperforms market": [
+    "34b4618a404be7ebe6dd7508"
+  ],
+  "hnrg hallador energy company filed sec form 8 k entry into a": [
+    "7ac937ecd596161add57629f"
+  ],
+  "solana advances tokenized securities strategy as sol price faces key test": [
+    "410051d8dcabb539a274fb46"
+  ],
+  "exod amendment exodus movement inc filed sec form 8 k financial statements and exhibits": [
+    "e90eb925ae146731ef28efdf"
   ],
   "the trump administration congratulates alaska for leading the way on expanding educational opportunities": [
     "92b0b0989d8ea21cec435f72"
   ],
-  "people not politicians v onder": [
-    "924d3f119a24284aa572750e"
+  "in a required sale to cover tax withholding rezolute rzlt cfo evans sold 13 017 shares at 4 82 each": [
+    "4364594d5e7c28310e83a76d"
   ],
-  "november 23 2026": [
-    "90bafe5ac66c1c4c62bc5b8b",
-    "7124b9d43bebc4d7c2ac8221"
+  "a significant gift versailles launches downtown sound wi fi project ahead of christmas parade": [
+    "04c58411cb2edeccd3bb72b0"
   ],
-  "geo group inc v menocal": [
-    "8d7b541308734c0919b9f7f0"
+  "the credit line for charles river crl now runs to 2031 and can grow if its frontage deal closes on time": [
+    "7cd9451fc347128e3e84a39c"
   ],
-  "keathley v buddy ayers construction inc": [
-    "8c19a546eb41806783f18511"
+  "0g labs launches 0gm 2 0 ai model and issues urgent quantum security warning": [
+    "7b021dd0e40289d8bb655990"
   ],
-  "national republican senatorial committee v federal election comm n": [
-    "8b18e19f4ed61e22a119a09f"
+  "no proceeds would go to chronoscale chrn if afob resells shares from a preferred stock conversion": [
+    "5bd75a4005ed7437e22d29bc"
   ],
-  "galette v new jersey transit corp": [
-    "88fd5bbccf12017963c249cf"
+  "florida state university launches florida s first multi node quantum networking test bed": [
+    "b195dcfef7177d602c0ea574"
   ],
-  "ellingburg v united states": [
-    "87405c1f885fbade2fb3c908"
+  "rezolute rzlt ceo elam sells 38 558 shares at 4 82 each to cover tax withholding": [
+    "ef8d68a5e036e4f827c0af76"
   ],
-  "bowe v united states": [
-    "814d10529707c8dada840222"
+  "amazon web services gives life360 lif discounts through 2031 but life360 must pay any spending shortfall": [
+    "c3e8e7bae989fce57dcc218f"
   ],
-  "coney island auto parts unlimited inc v burton": [
-    "80894807a09d6c85cb74b48b"
+  "draftkings inc cl a stock falls friday still outperforms market": [
+    "5b2be60a18770017e7b4168d"
   ],
-  "learning resources inc v trump": [
-    "806302e0f0ab37822556c1f2"
+  "to cover tax withholding ptc therapeutics ptct ceo klein sells 3 117 shares at 61 50 each": [
+    "514b0e11adbe8dce2555b4e9"
   ],
-  "november 18 2026": [
-    "7eec4348157bd9a16effe422"
-  ],
-  "cisco systems inc v doe": [
-    "7b9af5273708f64b72ae06a1"
-  ],
-  "treasury targets cyber scam operators and armed group facilitators in southeast asia": [
-    "79b261ae12a6ee2b5bc1b203"
-  ],
-  "november 5 2026": [
-    "74b10c79f011e2c3a4fae150"
-  ],
-  "operation economic outcast targets uae branches of pakistan based bank": [
-    "6b522acc881512eee80102d1"
-  ],
-  "rutherford v united states": [
-    "641d826baccdd26bb6388803"
-  ],
-  "hunter v united states": [
-    "61d96128d2c8dffd94add603"
-  ],
-  "november 2 2026": [
-    "6041c398b60aaa07606b66ec"
-  ],
-  "louisiana v callais": [
-    "5bda1a0bfac9e7ce5a9c2852"
-  ],
-  "hencely v fluor corp": [
-    "51954017edb4bb55aca70729"
-  ],
-  "pung v isabella county": [
-    "4e4e64eabc19bcb4f8cfbb73"
-  ],
-  "chevron usa inc v plaquemines parish": [
-    "4aa9499769b28bbdc88a7c02"
-  ],
-  "national park service v national trust for historic preservation in the united states": [
-    "4a446cfcde74397582e73b1a"
-  ],
-  "operation economic outcast disrupts iran s global shadow banking networks": [
-    "4818cdbe460b273076e3f28e"
-  ],
-  "fernandez v united states": [
-    "44ef72daaec528266ae21bc5"
-  ],
-  "first choice women s resource centers inc v davenport": [
-    "3fc52899444282476123a842"
-  ],
-  "cox communications inc v sony music entertainment": [
-    "34badb62089744610b0d9b73"
-  ],
-  "100 days of operation economic outcast the dominoes are falling for the iranian regime": [
-    "3394434ce9592bd91e615fc4"
-  ],
-  "october 30 2026": [
-    "3313649621fa888ae8194eb7"
-  ],
-  "hikma pharmaceuticals usa inc v amarin pharma inc": [
-    "315c508f664bb768d78abc0c"
-  ],
-  "national republican congressional committee v brown": [
-    "2c138324a270559a247ffb26"
-  ],
-  "watson v republican national committee": [
-    "237abc4b71eed25656e671ab"
-  ],
-  "m k employee solutions inc v trustees of iam nat pension": [
-    "1949e892be7185e6a1a84caf"
-  ],
-  "fs credit opportunities corp v saba capital master fund ltd": [
-    "15eb323ac835ef6f65672735"
-  ],
-  "chatrie v united states": [
-    "150ee476e27d9a602ea6fd88"
-  ],
-  "mccarthy v hernandez": [
-    "147ae8980e6ed47c8ae99865"
-  ],
-  "hain celestial group inc v palmquist": [
-    "140e16472c2f510e49fd7e56"
-  ],
-  "department of homeland security v league of women voters": [
-    "1326005112b685ddc9f6a317"
-  ],
-  "united states v hemani": [
-    "0e5c1d04133d4fa3062ee779"
-  ],
-  "exxon mobil corp v corporación cimex s a cuba": [
-    "0aec2a08f68f2c1e4fc4bdad"
-  ],
-  "doe v dynamic physical therapy llc": [
-    "01931274ef95af94f4fdbabd"
+  "beyond meat inc stock rises friday outperforms market": [
+    "7a6f477f04a273c5def6406d"
   ],
   "bank of england presses lenders to adopt post quantum cryptography fast": [
     "1bf29e00392103378e250ac1"
@@ -214,8 +595,12 @@
   "cn energy group cney prices 16 3m shares at 0 135 for about 2 2m gross": [
     "a0a1a5f0a1287513ff5ef32c"
   ],
+  "msbi amendment midland states bancorp inc filed sec form 8 k other events financial statements and exhibits": [
+    "101e716ed503670bf01b845c"
+  ],
   "amentum holdings inc stock rises friday outperforms market": [
-    "9e686da09281ea4729b84fc5"
+    "9e686da09281ea4729b84fc5",
+    "6cc5feaeb21a3bc6a4ddca2d"
   ],
   "jobs weakness could slow pace of fed rate hikes says portfolio manager": [
     "316f04329a17c77c69328f0d"
@@ -226,6 +611,9 @@
   "insider selling reformation nyse ref major shareholder sells 7 200 000 shares of stock": [
     "6af8e67ce59d4874f9530e20"
   ],
+  "insider selling disc medicine nasdaq iron director sells 10 728 shares of stock": [
+    "65a9109050b4fb9725e2d503"
+  ],
   "insider selling jfrog nasdaq frog cfo sells 993 558 24 in stock": [
     "b8db2694cc48cd4613009178"
   ],
@@ -235,14 +623,26 @@
   "insider selling datadog nasdaq ddog ceo sells 25 365 shares of company stock": [
     "6678049fc183277915b458a1"
   ],
+  "insider selling doordash nasdaq dash director sells 23 125 shares of company stock": [
+    "49ceaf631d02db358f988ca8"
+  ],
   "insider selling world kinect nyse wkc chairman sells 365 600 00 in stock": [
     "2c5f7fee5c49667859137062"
+  ],
+  "split adjusted trading in sitime sitm shares is expected to start at the dec 7 market open": [
+    "e6687b269d8bc453e7b49b3e"
   ],
   "paramount sued for allegedly failing to protect employees from a data breach": [
     "fc04dc1a1d77fa91bffe51a8"
   ],
+  "huang s testimony provides him legal flexibility but at the cost of angering us congress": [
+    "1230604b02b33da933458a63"
+  ],
   "students at oshawa high school hold walkout over changes to osap": [
     "66407900cc24b4ed9c0db2e7"
+  ],
+  "after 30 straight business days of closes below 1 skyx platforms nasdaq skyx gets a listing notice": [
+    "4c4c52e17b2ec080b214d4f1"
   ],
   "my wife and i have 4 million in a traditional 401 k after 50 years of marriage how do we avoid a huge tax bill": [
     "8f5772413e8c44a7d851d297",
@@ -257,11 +657,39 @@
   "amss amass brands inc filed sec form 8 k regulation fd disclosure financial statements and exhibits": [
     "7fa571396267464ca24cd20a"
   ],
+  "six flags fun director jaffer reports fund buys at 11 88 a share on average with 8 6m shares held afterward": [
+    "9bbb931f3e938e2ab2f049c9"
+  ],
+  "the stock market is 1 month away from doing something it has never done since 1928": [
+    "819939abf2d2f3fd1c58b708",
+    "76560a65de86728f06cfa728",
+    "5b2726afb9ca5e3e8852be00"
+  ],
+  "gold rebounds as weak jobs report complicates fed outlook": [
+    "f3be1a9fea7c60befddb1350"
+  ],
+  "head of canadian human rights museum resigns after pressure from pro israel groups": [
+    "43305df200241401f9aea1ed",
+    "cf81b47415db30a01432d600"
+  ],
+  "pathward financial cash stock may trade at a discount on earnings": [
+    "ba487cc7026dede708484381"
+  ],
+  "genesis energy gel stock looks rich based on its earnings": [
+    "af245be24deaeeb56f2c7c74"
+  ],
   "pikes peak state college launches pathway to colorado school of mines": [
+    "f0a0985d832177e2d5b81bd1",
     "35758cb18c1de1c1507c7e6d"
   ],
   "cable one at bankruptcy s doorstep over blocked 480 million acquisition": [
     "3f35149a6db5435077d98205"
+  ],
+  "nvidia says control weaknesses did not require restatement": [
+    "cc5e37b04c7f8217c47154af"
+  ],
+  "3 semiconductor stocks riding tsmc arizona spending including lam research stock": [
+    "96afaf2623dc28c549665812"
   ],
   "senate passes living donor protection act": [
     "bda6de28d42b9c3a3176f4ac"
@@ -269,8 +697,14 @@
   "va to make tech challenges default for vendor evaluations": [
     "61ec1b6a75512f6680d143c1"
   ],
+  "canadian dollar notches weekly gain as jobs data supports rate hike bets": [
+    "4452252888a0a5412daf9e05"
+  ],
   "tcgx acquisition corp ii completes 100 million ipo and private placement": [
     "13ea395617bddf9cd47f4455"
+  ],
+  "one investor and three entities report shared voting power over nearly 24 million playboy plby shares": [
+    "facbbafb9c0fd7e97a8258bd"
   ],
   "kust kustom agrees to pay aegis 2 5m plus 50k legal fees to": [
     "912bc970e51f9bf39529eac8"
@@ -278,14 +712,29 @@
   "form 4 welltower inc for may 29 filed by burkart john f": [
     "0ad725c0fe254ecc0f634a66"
   ],
+  "welltower well coo burkart acquired 91 shares at 167 76 each through the employee stock purchase plan": [
+    "46279fae74e41b9b4d632f6c"
+  ],
+  "microbot medical terminates at the market offering agreement dated june 10 2021 with h c wainwright sec filing": [
+    "9e5b9cce42bdb08196a342f5"
+  ],
+  "paramount faces employee data breach lawsuit": [
+    "b315ff4c77b78c0b7e1ab103"
+  ],
   "whitley penn launches new service line": [
     "e7db47a8bec37a51f5ee00a0"
   ],
   "new york times to shut down apis to protect content from unauthorized use": [
     "3938dc685825e642e1066c6e"
   ],
+  "under the welltower well employee stock plan chaudhri acquired 97 shares at 167 76 and 28 at 173 32": [
+    "2509c941ef27556f5eb6c8d5"
+  ],
   "pack exhibitors preserve skills through technology at this year s expo": [
     "de71cd8502bb57d8936cdea1"
+  ],
+  "fastly fsly cto bergman s trust sells 7 888 shares at an average of 17 54 each": [
+    "f417de1e96068281280d9273"
   ],
   "cook county courts to restore one of two disabled online platforms on saturday following cyberattack": [
     "e8d8511ec464d1a3436aa680"
@@ -293,20 +742,23 @@
   "the ftc ended the antitrust waiting period early but the adt adt buyout still needs shareholder approval": [
     "a8be0c30ecb8a910abf4278e"
   ],
-  "stock market today dec 4 sandisk rises despite goldman sachs target cut and competition headlines": [
-    "754eb99f9f1497d62f16d95d"
-  ],
   "m a flo health acquires elektra health as the company expands into telemedicine": [
     "f6136d12fc9559893bafe0b7"
   ],
   "e dating for free data breach affects 3 82 mn us dating site users": [
     "f9ddcc2914631ea0a9fbe1ae"
   ],
+  "home and away cast disrupted by earthquake when filming 2026 season finale": [
+    "5516c36466c5baaaaf99fa12"
+  ],
   "wkey wisekey sets up up to 17m share sale program via maxim": [
     "c138e101ccb399da3f88b8a2"
   ],
   "remitly global rely director smyth bought 4 384 shares for 100k at 22 80": [
     "8be92692eaae33f3a51cdc53"
+  ],
+  "tom bean students experience semiconductor manufacturing": [
+    "73eeb80e11ea2dfbe6e09cb0"
   ],
   "he ll wait until spring to turn 300 000 into a lifetime annuity the 10 year treasury yield dropped from 5 15 to 4 85 fast insurers set monthly income off rates like that one": [
     "42c402f064be0e3a51d3c475"
@@ -316,6 +768,10 @@
   ],
   "ui ubiquiti inc filed sec form 8 k leadership update submission of matters to a vote of security holders": [
     "378c225799467ce97f7534a1"
+  ],
+  "contractor pleads guilty to conspiracy involving wire fraud money laundering bribery and bid rigging related to information technology contracts for the u s air force": [
+    "679f09e5f4fa45dff1c257e1",
+    "d405e35501556e8eb0c02485"
   ],
   "ai giants and us agencies issue rare joint security warning": [
     "295abe63475866978bf33b91"
@@ -328,6 +784,12 @@
   ],
   "at methode electronics mei 5 519 of svp lars ullrich s shares were withheld for taxes on vesting": [
     "2b74cefdd6538bebcc297af6"
+  ],
+  "cftc final rules bolster sports trading amid state legal fights": [
+    "b6620cd50c3a7ed3f5f0f993"
+  ],
+  "princeton student detained by ice at reagan airport released from custody after judge s order": [
+    "0095ac112e372833d67091f0"
   ],
   "coreweave nasdaq crwv stock falls 12 2 following insider selling": [
     "d3ec30cc00ac4edb263d470a"
@@ -356,6 +818,9 @@
   "quebec superior court rules 12 year old can receive puberty blockers siding with mother": [
     "8658afa4d204e266c4da948e"
   ],
+  "realpha tech received notice of delisting": [
+    "b261f010260f42a1586dc1b2"
+  ],
   "jensen huang said he wasn t sure if he still has security clearance but it ended when he resigned from nvidia": [
     "069a8905b8c8ad444d20dba3"
   ],
@@ -376,6 +841,9 @@
   ],
   "holders due a fraction get a whole share in the reverse split at 60 degrees pharma nasdaq sxtp": [
     "a7dad32d1febd36133d12cfd"
+  ],
+  "south carolina company showcases ai powered drones proposes manufacturing hub": [
+    "166d7d73c70a45f42e0515df"
   ],
   "at scheduled vesting 708 stock units settled in common shares for protalix plx director elze": [
     "d1acfa905dc898940a94efcb"
@@ -431,8 +899,11 @@
   "at 57 11 apiece rocket lab rklb controller ricupati sold 655 shares to cover tax withholding": [
     "b609de2cc601deee54d71688"
   ],
-  "stock market today dec 4 oracle falls after report openai revenue stalled near 50 billion": [
-    "df7ef0193d44efe344d38da2"
+  "off duty elko new market police chief dead after minneapolis shooting heavy law enforcement presence near scene": [
+    "5800c30303b8856876840ce0"
+  ],
+  "anthropic overtakes tesla hitting 1 7 trillion market cap but still trails spacex": [
+    "03d34c2ae30c3fe8278c5f7a"
   ],
   "elko new market police chief craig bell shot killed confronting prowler in south minneapolis sources say": [
     "4a7b62d7425535a00ff0a4d8"
@@ -445,9 +916,6 @@
   ],
   "make it 15 union pacific ceo jokes again about raising rates": [
     "78e0a9a95e988739d108bb48"
-  ],
-  "woman fights 14k irs tax bill for job she says she never had": [
-    "3eae6a4da5e2a82a4a15c40e"
   ],
   "trump posthumously pardons jazz legend billie holiday": [
     "7782e83701b975f92305792a"
@@ -498,9 +966,6 @@
   "teva wins fda approval for three biosimilars in immunology and eye care": [
     "ac58e9de8d4ca1da1026af14"
   ],
-  "oil prices fall friday as u s job losses and rising inventories fuel oversupply concerns wti closes at 83 15 brent at 91 63": [
-    "3dc377748337142e6996525c"
-  ],
   "stock market today dec 4 nvidia stock sinks 8 as sec filing fears spark a semiconductor sell off": [
     "61fc768135a296edd6054484"
   ],
@@ -518,10 +983,6 @@
   ],
   "fresh slate mooted for neso as ceo steps down following record electricity margin notices": [
     "fa745f897f789b6e79de7e8d"
-  ],
-  "the stock market is 1 month away from doing something it has never done since 1928": [
-    "76560a65de86728f06cfa728",
-    "5b2726afb9ca5e3e8852be00"
   ],
   "nvidia says quarterly earnings filing will be delayed": [
     "da171d295a5827bc78d05e16"
@@ -554,6 +1015,7 @@
     "6d25e48a6cee9b3e94a7ac7e"
   ],
   "kenya launches oil production after near 15 year wait": [
+    "78d8669c76e67f347fdc251c",
     "3e98c89622ce5e580fc3324f"
   ],
   "spacex launches canadian radar imaging satellites from cape canaveral": [
@@ -616,11 +1078,17 @@
   "hyperliquid strategies purr ceo schamis had 5 071 shares withheld to cover taxes as his stock award vested": [
     "135dc2371b258130ae0613dc"
   ],
+  "spacex shares sink below ipo price as tesla chair says no merger deal struck with musk s rocket company": [
+    "9b76632687662b3731b78789"
+  ],
   "nvidia s stock slides as report says the company may miss its 10 q filing deadline": [
     "dd199dc815053d0945177478"
   ],
   "cloud cost management gets insurance backing in the ai era": [
     "acf6a020669d5ac9fbc3740e"
+  ],
+  "international oil prices brent falls 1 4 to 91 63 as oil prices extend two day slide": [
+    "3c8bff775926eb1db9f11ec8"
   ],
   "an executive vp has left victory capital vctr which expects a separation agreement": [
     "1c7e1c062ce2538d0bae8e9b"
@@ -630,6 +1098,7 @@
   ],
   "morningstar raises dividend 10 approves 1b buyback program by investing com": [
     "3fc65eeb3a171f5787ee57a1",
+    "59df33521ed3488ca5dc2a56",
     "c4e629164232a4ff62f2b652"
   ],
   "openai s growth slowdown benefits anthropic says big technology s alex kantrowitz": [
@@ -643,6 +1112,9 @@
   ],
   "datavault ai received notice of delisting": [
     "777ef2a7df089b1901b5be45"
+  ],
+  "x energy director michael j wallace resigns from board": [
+    "30e3053126940d58a0e8a1c3"
   ],
   "a deal that cut the warrant exercise price from 2 90 to 0 60 drew a nasdaq notice for worksport wksp": [
     "f3def55226439989ca7fbf8c"
@@ -669,6 +1141,9 @@
   "visa v risk chief fabara sells 6 902 class a shares at 423 99 each": [
     "0606ee3368b136a14a448913"
   ],
+  "nyse to commence delisting proceedings against ashford hospitality trust inc": [
+    "141b6f11721816af5dca75ae"
+  ],
   "the 7 048 pegasystems pega shares officer leon trefler proposes to sell are valued at 204 571": [
     "3637251cc17a97b1e37500cc"
   ],
@@ -681,13 +1156,20 @@
   "kazakh billionaire and chess chief hit with sec fraud charges his company s nasdaq listed stock is plunging": [
     "eb4a0afc9c1e9c4cf6ac1588"
   ],
+  "oregon ag talks lawsuits against trump administration tariffs ai and more": [
+    "a02337d815e15f2e746b1a2a"
+  ],
   "d wave quantum qbts hr chief ames sells 17 275 shares at an average of 10 18 per share": [
     "f5830b9cac37cb54aab33eeb"
   ],
   "in the wreckage of crypto a warning for wall street s tech boom": [
     "41a995b54629b1a2063318b5"
   ],
+  "docket notification for case 25a1197": [
+    "ad7ffa3538ee1f6e78ce73f0"
+  ],
   "yahoo successor disputes 321 million tax bill on sale buyback": [
+    "85acac3206505720210a1d44",
     "8483b2259c2f9213a9ba8e33",
     "2736248c600a64b47987d58a"
   ],
@@ -696,6 +1178,9 @@
   ],
   "will stocks rally in december or is a stock market crash coming what history says is most likely": [
     "0dbd11af248935203fb7e9bb"
+  ],
+  "brandywine realty trust co brandywine operating partnership extend revolving credit facility maturity date to june 30 2027 sec filing": [
+    "1d6cd66a98448b28d9a11d1f"
   ],
   "reported holdings topped 2m claritev ctev shares after ares entities bought at 20 50": [
     "2c2d6e499c44ef9e589cd02a"
@@ -708,6 +1193,10 @@
   ],
   "grov grove collaborative holdings inc filed sec form 8 k notice": [
     "3bd3642cb1f3dd3a924ab283"
+  ],
+  "morningstar inc increases quarterly dividend to 55 cents per share and authorizes new 1 billion share repurchase program": [
+    "3febd47b5789e5e9909b38d8",
+    "64c4429abb1af13ea90dd8d4"
   ],
   "zillow group z director cormier sold 1 187 class c shares at 29 11 each": [
     "3a8800ac1f4150190769f08b"
@@ -739,6 +1228,7 @@
   ],
   "faraday future receives nasdaq delisting determination intends to request hearing as it stays focused on advancing its three strategic pillars": [
     "4c4abf8154f4286c89133cd3",
+    "2ed3ab393cf12ae161b3713d",
     "2bf332e8248c4c3707dd15b3"
   ],
   "career academy s school acquisition attempt creates uncertainty for preschool program": [
@@ -781,9 +1271,6 @@
   "np neptune insurance holdings inc filed sec form 8 k entry into": [
     "073c549904be726e5d03116a"
   ],
-  "stocks end sharply lower on tech worries and weak us payrolls": [
-    "5adaeaade23d430febd4d87d"
-  ],
   "china linked hackers used ai to breach us agencies nyt reports": [
     "1051aa81780e809f58a46870"
   ],
@@ -807,7 +1294,8 @@
     "e8a535f2e95c8e827b21287f"
   ],
   "bgsf co ceo kelly brown resigns board to search for replacement": [
-    "a7123c6e28ef405be7a6c6c2"
+    "a7123c6e28ef405be7a6c6c2",
+    "20cb645e0c879bdbbd7b938a"
   ],
   "gold runner plans 1m private placement for 2027 drilling": [
     "a3ab18e9dbb7f199e9a2ccfc"
@@ -882,8 +1370,17 @@
   "cantor fitzgerald income trust declares november payouts": [
     "d1256c75a6eb7087f08b6dbf"
   ],
+  "falcon 9 mda chorus launches from cape canaveral space force station image 7 of 7": [
+    "cc1673c1978a48dcbddda08e"
+  ],
+  "canadian national railway co stock falls friday underperforms market": [
+    "a034578a773c34a7348aecf0"
+  ],
   "falcon 9 mda chorus launches from cape canaveral space force station image 1 of 7": [
     "27967fe714a2f0df5a1ea837"
+  ],
+  "canadian natural resources ltd stock falls friday underperforms market": [
+    "27147bcb9bcfa03213fc784f"
   ],
   "falcon 9 crs ng 25 launches from cape canaveral space force station image 1 of 2": [
     "1f903e9c1ef3935e25f62b54"
@@ -915,6 +1412,9 @@
   "shoulder innovations si customer chief blue s trust sold 11 966 and 11 967 shares at averages of 22 12 and 24 16": [
     "bad9e7cf329ba9c7cb630ffe"
   ],
+  "brookfield asset management ltd cl a stock falls friday underperforms market": [
+    "a9911c924d3b1e8af1bae000"
+  ],
   "rossiter elementary principal steps down capital high assistant principal to take over": [
     "a3d7a6f0a7d34e5fc7a33a43"
   ],
@@ -926,6 +1426,9 @@
   ],
   "on semiconductor corp stock outperforms competitors despite losses on the day": [
     "3aba1f58e8b0b6dfc1a8ec09"
+  ],
+  "vista grande s dawson steps down as football head coach": [
+    "38fb5af7f073d5ae19474455"
   ],
   "cnty century casinos inc filed sec form 8 k entry into a": [
     "b14e510bc6ad1b92a80d8b41"
@@ -961,6 +1464,9 @@
   "treasury yields snapshot december 4 2026": [
     "ff9919f9e0462a390795fed0"
   ],
+  "watch nvidia slides 8 on filing concerns as anthropic surges ahead of nasdaq 100 debut closing bell": [
+    "347a0d8f9fc136205f11d0e1"
+  ],
   "intel to acquire classiq to expand its quantum computing business": [
     "d2f1ec11d1471580c1dc056c"
   ],
@@ -977,7 +1483,8 @@
     "28a66ae4bc4a1144abbd0727"
   ],
   "kbr closes 500m notes offering ahead of trinzic spin off": [
-    "a5e093cf47d75a021cc3d6f9"
+    "a5e093cf47d75a021cc3d6f9",
+    "62223f27fa7b67880b015a30"
   ],
   "fda approves obinutuzumab for systemic lupus erythematosus": [
     "f26c45f4583b1c9cf056f373",
@@ -985,6 +1492,10 @@
   ],
   "futures slip on openai revenue worries looming us jobs report": [
     "234f16c4d4fbf42aaa28ed11"
+  ],
+  "docket notification for case 26a785": [
+    "3ca7029672c0005481f58a39",
+    "00feeb2cc6d5cbcdb8c90447"
   ],
   "shoulder innovations coo ahearn sells 24 300 shares": [
     "b13f1adb13a58f3b300e42ba"
@@ -1052,6 +1563,9 @@
   "carl icahn net worth famous deals and why icahn enterprises is in trouble": [
     "36adce04da17a2c557d4be13"
   ],
+  "intel nasdaq intc stock falls 6 as openai revenue concerns hit semiconductor shares": [
+    "4e542371df1a9eb871986228"
+  ],
   "power integrations signs executive severance deals": [
     "fc07803f38dc544ea5baac37"
   ],
@@ -1106,6 +1620,9 @@
   "form 4 take two interactive for dec 02 filed by goldstein lainie": [
     "53a281c49f50ec254dd61823"
   ],
+  "docket notification for case 26 467": [
+    "03da717e5772f0f6618b69c3"
+  ],
   "wayne state medical school dean accused of toxic workplace steps down": [
     "929fbf42f3b0880e80c166de"
   ],
@@ -1119,11 +1636,17 @@
     "e3f1a806561cf5432721520a",
     "2cbc71db344ba14195f187a9"
   ],
+  "this is the year s top stock and it s not even close": [
+    "eb65cbbee98f1672e51ee1f5"
+  ],
   "the ceo of quantinuum qnt can get twice the target bonus for a qualifying exit tied to a change in control": [
     "ca8dc5af04eedaf97f659006"
   ],
   "job market contracts in november as fed considers rate hike": [
     "6c4c7337eb224aeae45eee79"
+  ],
+  "sweaters sneakers and all the new launches esquire s editors loved this week": [
+    "c6f110ab27ffa03837325ef2"
   ],
   "a nasdaq compliance notice has no immediate effect on trading in century casinos nasdaq cnty shares": [
     "aa26e52d414be64211ea2a08"
@@ -1133,6 +1656,7 @@
   ],
   "bank first corporation announces completion of acquisition of psb holdings inc": [
     "4f01fcdc60f12703f6483f8f",
+    "f170b1246aa0da1bce4d5efa",
     "64bee97d2425fa976dc2bb7d"
   ],
   "venu holding venu ceo jay w roth buys 7 142 shares at 1 40 apiece": [
@@ -1182,9 +1706,6 @@
   ],
   "sharp drops for nvidia and other ai stocks wipe out wall street s gain for the week": [
     "80e059c058940ad8bc35ea98"
-  ],
-  "morningstar inc increases quarterly dividend to 55 cents per share and authorizes new 1 billion share repurchase program": [
-    "64c4429abb1af13ea90dd8d4"
   ],
   "kbr s 500 million spin off financing stays in escrow until conditions are met": [
     "3aec9739ff3655cd2f593e36"
@@ -1300,6 +1821,10 @@
   "carl icahn loses billionaire status as debt woes deepen": [
     "cb4176f7ec2de36ac7758929"
   ],
+  "supreme court denies maine man s request for injunction against school vaccine requirements": [
+    "9f8e13ee3fad169b84829203",
+    "bd0108df81825c889f245002"
+  ],
   "nick powell finds the back of the net for bradford city": [
     "de7c5cee4372d5fc9cebef3d"
   ],
@@ -1311,6 +1836,9 @@
   ],
   "second federal judge blocks trump s proposed arch adding another barrier to the contentious project": [
     "cda1320a742bbca961cb9b79"
+  ],
+  "nfl and players union launch investigation into jalen hurts diagnosis": [
+    "866959ab71725367fed3222f"
   ],
   "geovax priced 5 92m underwritten public offering of shares": [
     "3837d4528903c362f89f6cf8"
@@ -1345,6 +1873,7 @@
     "33f502618b4844dae1ffcff1"
   ],
   "openai finances under pressure ahead of planned ipo reports": [
+    "97432fe15bfd5600c49a0ebd",
     "844d27c8ddf1eee5757af72c"
   ],
   "a proposed sale of 4 116 shares by happen hapn director erin selleck has a market value of 59 682": [
@@ -1434,9 +1963,6 @@
   "gold runner exploration inc grun plans private placement of up to 1 0m": [
     "f3fdf8de757548b6508a3df6"
   ],
-  "head of canadian human rights museum resigns after pressure from pro israel groups": [
-    "cf81b47415db30a01432d600"
-  ],
   "gold runner exploration announces non brokered private placement financing of flow through units": [
     "bfb63154f339d8d77be95b79"
   ],
@@ -1457,6 +1983,9 @@
   ],
   "crescent biopharma announces closing of 287 5 million public offering of ordinary shares including full exercise of underwriters option to purchase additional shares": [
     "813bbe9ded4d17e7c4abd871"
+  ],
+  "watch live as spacex launches 32 european satellites from california": [
+    "50994475804267a8372f1eb0"
   ],
   "curaleaf announces extension of its offer to purchase the shares of aurora cannabis": [
     "4763aad9d378ffa67a0bdf1c"
@@ -1484,6 +2013,9 @@
   ],
   "world economic forum offers lagarde its top job after she leaves european central bank next year": [
     "f2c989e5961bc34fdf41c177"
+  ],
+  "thunes to acquire januar to expand stablecoin capabilities": [
+    "adfc2d719be76c1bf50e9ad6"
   ],
   "ipr news batteries dilation devices mobile devices semiconductor devices": [
     "b617fa8e163fb6ff673373c3"
@@ -1518,6 +2050,9 @@
   "roche activates security measures after possible cyber attack": [
     "f8211bb9e4a4e88b40d2f0bd"
   ],
+  "judge allows closure of kennedy center for trump s renovation plan": [
+    "deb29a14574ae94ed3bf1d71"
+  ],
   "iran s revolutionary guard says oil tanker explodes east of strait of hormuz": [
     "8c991e1bc67ea9278f571897",
     "4ccec2f764a9e11d583f49e1"
@@ -1531,12 +2066,20 @@
   "mba advocacy update fha publishes mortgage 2027 loan limits dol issues final rule and more": [
     "720747f722febe8e08fb1dfb"
   ],
+  "supreme court rules against parent challenging state vaccine laws on religious grounds": [
+    "fd09acb0978b86c6673a7e95",
+    "2b9bed96bcef5f4c41109df8",
+    "4d2122834afab2aa92b71a8e",
+    "02dcffb061d64b4d6cc254d3",
+    "b57223eca1b572bf244afaac"
+  ],
   "geovax announces pricing of upsized 5 92 million underwritten public offering": [
     "8efb4ddad9e6e43884099baf",
     "ce7c5801c6e1069bdd1c1df9"
   ],
   "appeals court rules mike caruso should have remained jailed in child sex abuse case": [
-    "9eb4f7a1550239e334cfba41"
+    "9eb4f7a1550239e334cfba41",
+    "03b87e85c48f9d4f285fed3d"
   ],
   "treasuries rise after weak jobs report pares fed rate hike bets": [
     "9193db38d0275cd323cbe324"
@@ -1566,7 +2109,8 @@
     "12040074ec83d594618b335a"
   ],
   "odds that jensen huang departs nvidia again rise after congressional testimony": [
-    "618277911a3028ea7f272c90"
+    "618277911a3028ea7f272c90",
+    "dbdb26d1be4e9babff99316c"
   ],
   "i feel for her aussie prison drama wentworth back with new spinoff": [
     "4d2404aa5a7bdfde4ab2bd3b"
@@ -1687,6 +2231,9 @@
   "fidelity reportedly files s 1 registration for a near fund": [
     "9dbc306dbacda425330989e3"
   ],
+  "hear pueblo residents protest proposed electricity rate hike": [
+    "72c53dff490197d17909c5cd"
+  ],
   "few clients report cost savings from law firms ai use": [
     "3a5895a9c9e960b8c0c0b5be"
   ],
@@ -1704,7 +2251,8 @@
   ],
   "u s fda approves alvotech s avt03 biosimilars to prolia and xgeva": [
     "af35f8008d73862cc68fe09a",
-    "bbcff5262b36e6e1ee29dbc9"
+    "bbcff5262b36e6e1ee29dbc9",
+    "09aa97550bd16e4507373973"
   ],
   "dhs starts the bidding for 626m network cyber contract": [
     "33effb7ef994dca08ee971d7"
@@ -1720,6 +2268,10 @@
   ],
   "pressure mounts on lutnick ahead of us hearing on nvidia china chips": [
     "fbd2f5021878c6e0e2559c28"
+  ],
+  "us economy unexpectedly loses jobs unemployment falls to 4 0": [
+    "bb79a24544327d2231268251",
+    "be9d407ede8ad485e6c7d5fc"
   ],
   "5 top ai semiconductor stocks to buy for 2027": [
     "e243045e0c9b027ffbb4326a",
@@ -1767,6 +2319,7 @@
     "9b78507f36ed78219697bb9e"
   ],
   "eu comission prepares for all scenarios to protect icc amid us sanctions": [
+    "36b0ffaf610b21a5650e37f1",
     "16ed2dee0fab14ee76d0c85f"
   ],
   "u s payrolls fall by 6 000 in november weakening the case for rapid fed hikes": [
@@ -1809,10 +2362,8 @@
   "scoop vance meets qatari emirati officials to coordinate iran outreach": [
     "4d3bec1651f8c95708665b3a"
   ],
-  "supreme court rules against parent challenging state vaccine laws on religious grounds": [
-    "2b9bed96bcef5f4c41109df8",
-    "02dcffb061d64b4d6cc254d3",
-    "b57223eca1b572bf244afaac"
+  "michigan names derek kerr interim ad to evaluate kyle whittingham ends warde manuel era at school": [
+    "fc1885c52b6632c09dd08024"
   ],
   "trump backs nvidia s jensen huang despite bipartisan grilling": [
     "6a97734c1b5b2085654760ff"
@@ -1955,15 +2506,16 @@
   "iren just plunged 10 as openai s revenue report hits ai cloud stocks here s what it means for a 66 year old with 100 000 in iren": [
     "b30341f40345b066bd651c23"
   ],
+  "christine lagarde chosen as next chair of world economic forum in davos as ecb stint wraps up": [
+    "6efe96acdc1559c7ed1434d2",
+    "5ce45a85fca5fe80d2bd2f85"
+  ],
   "chico area shaken by magnitude 3 6 earthquake friday morning": [
     "f8a4c46d2ae9fa25688d7d1a",
     "40bda4fa0276435d53a0db6c"
   ],
   "watch openai tells staff to target revenue as north star before ipo": [
     "97fd05766432291e6c50e79c"
-  ],
-  "christine lagarde chosen as next chair of world economic forum in davos as ecb stint wraps up": [
-    "5ce45a85fca5fe80d2bd2f85"
   ],
   "openai tells staff to target revenue as north star before ipo": [
     "33d7d500bc66cc685756957c",
@@ -1990,10 +2542,8 @@
     "1b6956fc923df5b1823afa22"
   ],
   "the children s place closing all stores including west palm beach vero beach locations": [
-    "64e625d3cad65d652c807bf7"
-  ],
-  "us economy unexpectedly loses jobs unemployment falls to 4 0": [
-    "be9d407ede8ad485e6c7d5fc"
+    "64e625d3cad65d652c807bf7",
+    "e14893c9046228bbb5b1bd5b"
   ],
   "waymo ipo everything you need to know about waymo": [
     "b40f7f765a4fa98a807b9d24"
@@ -2017,6 +2567,7 @@
     "ed80a6bf42815b4e343bc88c"
   ],
   "5th circ backs nlrb in hot dog co union vote fight": [
+    "e174f4641fdfaaafad919dcb",
     "7967ab008ca728bf1bc72272"
   ],
   "deals moves prospera acquires 1 8b wells fargo team": [
@@ -2115,13 +2666,15 @@
     "1eb813528547ecdc130cd00d"
   ],
   "butte county hit with 3 5 magnitude earthquake midday report": [
+    "26d3378c0c22a917f76eb007",
     "3048313bcb4d4b9cb566dace"
   ],
   "forvis mazars agrees to acquire health financial systems assets": [
     "433c58a0997c34d6e7943737"
   ],
   "wa initiative 638 backers ask state supreme court to review injunction": [
-    "6dd0ed7e3f7f4991ddfa4f8a"
+    "6dd0ed7e3f7f4991ddfa4f8a",
+    "88d21da175668ed6bc5602e6"
   ],
   "wef offers chair role to outgoing ecb president christine lagarde": [
     "d483a4432f27c62fe209f971"
@@ -2161,9 +2714,11 @@
     "d3aa75b3244b6bc9be9f6025"
   ],
   "sentinelone surges 11 after earnings and new buyback": [
+    "9b4cd4494913294957db4a59",
     "620a5f4bc0bd84112438c996"
   ],
   "doordash cyber attack exposes customer data via ai tools read on to see if your account was impacted": [
+    "fc8969ccbfc2817e4aba89e2",
     "83fdd56bd8505743d38c5b92"
   ],
   "u s treasury european bond yields extend falls after payrolls miss": [
@@ -2229,6 +2784,9 @@
     "519892d16b7165154585b501",
     "fe2cb21157c198dce6f8fd35"
   ],
+  "supreme court upholds execution of nidal hasan fort hood shooter": [
+    "fc0a8885b2131c4699d1daaf"
+  ],
   "judgment in a civil case": [
     "f4dfcc39bb0926c2ba785307"
   ],
@@ -2272,7 +2830,8 @@
     "3d579e8f950dede438bd1a42"
   ],
   "drake powell joshua jefferson contribute as long island get revenge vs capital city": [
-    "98bdf89d3f9ee86da70920f6"
+    "98bdf89d3f9ee86da70920f6",
+    "153644078945993ece4e00b2"
   ],
   "former gm allowed to return to food hall as ownership fight continues buffalo business first": [
     "61541555894563a5a5ddaaab"
@@ -2337,6 +2896,9 @@
   ],
   "nations roof acquires ideal building solutions to expand data center roofing capabilities": [
     "4d0ec2893d2aeb645c6192a7"
+  ],
+  "children s national hospital to relocate after deal between white house and bowser": [
+    "cede279b2e31e69c68bd9faa"
   ],
   "want to unrig the economy stop handing out corporate subsidies": [
     "0d40a9d369fd4b60cffa1544"
@@ -2469,6 +3031,9 @@
   "duke energy indiana requests 431 million rate hike": [
     "f93f2651e3ba0fb6f7100468"
   ],
+  "small plane drops leaflets calling for overthrow of cuba s government in havana stoking tensions": [
+    "b606528eab457096d9cef970"
+  ],
   "rashee rice s crash victim asks judge to lift bankruptcy stay": [
     "307b34e3655893e9beeeaaf2"
   ],
@@ -2544,6 +3109,9 @@
   "watch us jobs shock ai trade rattles markets": [
     "71eb1459b6dd3daf99af33f5"
   ],
+  "tsmc adds 100 billion to arizona chipmaking buildout ahead of trump speech": [
+    "e790eb5ff59b284a9a88d10a"
+  ],
   "advising centerbridge and mubadala on 1 17bn acquisition of canaccord wealth": [
     "e874da31f963fdb0b7182432"
   ],
@@ -2588,6 +3156,9 @@
   ],
   "rapid city central girls basketball coach tia young resigns amid federal discrimination lawsuit": [
     "b627d00d7e551bc1f9308a49"
+  ],
+  "brazil s trade surplus rises 33 as higher oil prices boost exports by reuters": [
+    "fa44cf7ff55c3880219cbc08"
   ],
   "new us chip curbs prompt tighter bank scrutiny of asia ai data centre financing": [
     "c02c25b931e090ff5bfb281e"
@@ -2681,7 +3252,8 @@
     "6174c384f3da9ecd165afec1"
   ],
   "earthquake sensors for homes the best options to consider": [
-    "7780f0ec7d8a499a86492761"
+    "7780f0ec7d8a499a86492761",
+    "4b3686cd1fa9ad706c51b373"
   ],
   "credo technology stock gets hammered as ai chip selloff deepens": [
     "e907c0e8c645006f86e83055"
@@ -2697,6 +3269,9 @@
   ],
   "veteran economist sends stark warning to stock market investors": [
     "6a50958e689700492d6dc275"
+  ],
+  "three men face federal charges in n c over abuse killing of black bears": [
+    "b37c68bd0f9d36667b0360a9"
   ],
   "eli stine 14 awarded ai micro grant for music technology project": [
     "d48ba45448ea3af9a1b7b766"
@@ -2779,6 +3354,9 @@
   ],
   "bitcoin crashes below 50k as crypto fear hits record low what s next": [
     "2b1c70d746677074f3e8c52e"
+  ],
+  "he saved a man lying on the train tracks then realized it was an old friend": [
+    "26d2386315da649d2522f4b5"
   ],
   "fda approves jyelei pharmexec": [
     "d7c22ff031457760b0f9a149"
@@ -2875,6 +3453,9 @@
   "crush sophomore defender wins st cloud times athlete of the week nov 23 29": [
     "d484adde636c6e568e905b5b"
   ],
+  "countries again delay decision on global fee for shipping emissions": [
+    "c2cea2224b62be24ff9c4a7f"
+  ],
   "trump s ex national security adviser bolton sentenced to six months in prison": [
     "d0297a445e6b82843fab2c6c"
   ],
@@ -2883,6 +3464,9 @@
   ],
   "what is christine lagarde s new job she will chair the world economic forum after leaving the ecb": [
     "ce9569f50e07780e6467c08f"
+  ],
+  "teacher jake johnson s improbable house win in minnesota was powered by his students": [
+    "59638a22ee15b098d7550dcb"
   ],
   "lake powell jumps in record surge but drought crisis isn t over": [
     "d88ee5e8570c049dee413300"
@@ -2917,6 +3501,9 @@
   "oil prices drop as us employment rates decline crude inventories increase": [
     "45311084d6bad542f359fb70"
   ],
+  "fortress credit thai union progressing toward settlement of usd 65 million red lobster suit": [
+    "920d060d1d7c6d2911749b09"
+  ],
   "sycamore launches proprietary ai for broker dealers and rias on salesforce native platform": [
     "7ad1f61c38e3ad3dcf746046"
   ],
@@ -2949,6 +3536,9 @@
   ],
   "us farm income drops nearly 15 despite surging government payments": [
     "b4eb4740902e775be3b657aa"
+  ],
+  "christine lagarde lands a new job running the davos forum": [
+    "878d432f6b0317a5515a8f3a"
   ],
   "thousands of lights illuminate bondi beach attack site for first anniversary": [
     "7e51d84cf12c8ae916a7958e"
@@ -3094,10 +3684,8 @@
   "manson school district acquires school resource officer": [
     "a848078789670431a987e2a1"
   ],
-  "public policy holding company completes rubicon acquisition for up to c 100 million": [
-    "5916ab589bad7bcb442e2223"
-  ],
   "the federal reserve to update its interest rate policy next week amid inflation and home sales reports": [
+    "84b7c7b67d0191b0248a034a",
     "a2c6e7075018fade5ca1ca4c",
     "7b4179a26256c18858f7e406",
     "404a4c553c0899e0b54f690d",
@@ -3105,6 +3693,9 @@
     "7fb8d8ba9f3b159f2f1fc0d9",
     "33190d0c52e058f5c55b0d10",
     "dc57bf44dc4cddd7a343d37a"
+  ],
+  "public policy holding company completes rubicon acquisition for up to c 100 million": [
+    "5916ab589bad7bcb442e2223"
   ],
   "economist shares the only silver lining from latest jobs report": [
     "f6149ebcd468d50fcf81d01d"
@@ -3229,7 +3820,9 @@
     "081cccee9a73040a93008a6a"
   ],
   "ukrainian allies push new sanctions on russia s shadow fleet": [
-    "1b01b64b3dc15e404a91dc31"
+    "1b01b64b3dc15e404a91dc31",
+    "9ccbde5a6895018f81e45554",
+    "60b1e0c63b3ad3346110daed"
   ],
   "nashville launches program to provide safe affordable banking": [
     "104a787d2fa227ebe599242d"
@@ -3264,6 +3857,9 @@
   ],
   "mitten fluidpower acquires connecticut repair specialist devine hydraulics": [
     "c621d32b685dba6170daeee7"
+  ],
+  "crypto rout unlikely to trigger stablecoin treasury selloff": [
+    "89e9cfd68cccf834b9a7c53f"
   ],
   "map 7 4 magnitude earthquake in near alaska prompts tsunami alerts": [
     "6f34b157aa28b50c1e420b0e"
@@ -3372,6 +3968,9 @@
   ],
   "stock market midday dec 4 nasdaq plunges nearly 2 as nvidia and amd lead ai sell off": [
     "c71714a8c2dfff54b93ce728"
+  ],
+  "victims wait as europe looks for a way to shield icc from us sanctions": [
+    "1afd4c9b9f0ab63c97b9c683"
   ],
   "svg summit 2026 preview cloud content workshop touts espn fox nbc netflix pga and more": [
     "9eed6c25b3521b3e5653232c"
@@ -3483,7 +4082,8 @@
     "b74f2acdfd26f2a0d1786af9"
   ],
   "korea signs first international export of ntd technology": [
-    "867db69e0d4c939b1ee83b9a"
+    "867db69e0d4c939b1ee83b9a",
+    "724a2b0256d29abf6d80c7d5"
   ],
   "trump s super pac spent nearly all its cash 471 million on midterm losses": [
     "8cc37fa53fb9a18f6010aceb"
@@ -3605,6 +4205,9 @@
   "alcoa provides update on south32 acquisition": [
     "934062fe00500a8c36c15c43"
   ],
+  "nvidia plunges but tech shares rebound oil prices slump": [
+    "9ccc46fd5f7a356e004e7e5c"
+  ],
   "mississippi senate passes bill to redraw state s supreme court districts": [
     "4633ff3722fc5f7c954ef181",
     "f5bcd091da03e3323518c687"
@@ -3656,6 +4259,9 @@
   ],
   "how community partnerships help classroom technology succeed": [
     "2a8e2582cd23a26ec90e325c"
+  ],
+  "ftc seven states sue to block cintas acquisition of unifirst": [
+    "dbe4da9ead11a2ee5685016d"
   ],
   "totalenergies enxtpa tte acquires 7 gw german solar portfolio": [
     "e06002c0ea151e9cbbcc4fc7"
@@ -3711,6 +4317,9 @@
   "new york city s largest known local earthquake knocked down chimneys in 1884 and was felt from maine to virginia the watchers": [
     "e960f7e8f25281e642c91fe3"
   ],
+  "trump defends nvidia s jensen huang after rocky senate hearing": [
+    "edeeebdd66360f5cf5526ab9"
+  ],
   "us employers shed jobs in november but unemployment still ticked down": [
     "ae68c543af4b698f0e948370"
   ],
@@ -3725,6 +4334,9 @@
   ],
   "university of arizona launches review amid tuition shortfall": [
     "9400804a4b2e8b484e8e11e8"
+  ],
+  "alvo fda approves alvotech s golimumab biosimilars gomosdi and": [
+    "9554cfdd5a02d60927fb8b27"
   ],
   "thomas suozzi buys u s treasury bill worth up to 50 000": [
     "3b1332e65a3a84ad082a8f02"
@@ -3744,6 +4356,14 @@
   "msiusdt futures insurance fund balance data mexc futures": [
     "18dff58fadc7d3113273777d"
   ],
+  "shelley mayer a yonkers democrat set to be ny s next senate majority leader": [
+    "206e5cdb2a62bbe13efd7932"
+  ],
+  "iran courts its neighbors as it seeks relief from the us blockade and sanctions": [
+    "d4ea0124f37e581aef7bfbb6",
+    "9b17d3d0a1f676b0a512d9be",
+    "81677bf5a79f2ed0d74341cf"
+  ],
   "m4 0 quake shakes manhattan beach as swarm continues": [
     "a819fcf58dbce40fa9093c92"
   ],
@@ -3757,10 +4377,14 @@
     "cb661e63745200e5fe1d9b11"
   ],
   "how to build liquidity forecasts around payment data": [
-    "2ab434e64d72b460e5f08a7f"
+    "2ab434e64d72b460e5f08a7f",
+    "356cc088d5229e30baa1ea38"
   ],
   "btig 2027 mortgage volume to fall 8 on higher rates": [
     "1702ff56293c652610f0b694"
+  ],
+  "moscow summons uk and french envoys over alleged macron burnham call": [
+    "60547578b80b5112f274db63"
   ],
   "magnitude 3 5 quake rattles chico area in northern california seismologists say": [
     "53b1e867bd93f9aafab3a8d8"
@@ -3783,14 +4407,17 @@
   "student will not receive individual funding from student government student supreme court rules": [
     "26ebb88af3a1e9dc4dbdf81b"
   ],
+  "hb global says non executive chairman resigns": [
+    "8bb559ade5040986a0cda4a7"
+  ],
   "november jobs report us loses 6 000 jobs unemployment falls to 4 0": [
     "bb397a6044b2dec4a1b6ab26"
   ],
   "legrand signs share buyback agreement": [
     "c61548ddcbbfe726c2b7230b"
   ],
-  "supreme court denies maine man s request for injunction against school vaccine requirements": [
-    "bd0108df81825c889f245002"
+  "s p 500 changes are coming these companies are top picks to join the index": [
+    "fd801d4dbd2cae39ca25979a"
   ],
   "maersk moves to weekly fuel surcharge reviews for trucking in greece": [
     "7e799fcf5cae71faa8ce77ff"
@@ -3801,14 +4428,18 @@
   "eu antitrust chief ribera backs digital tax on big tech calls it peanuts": [
     "52d8d5be93a39a4ebeca7b7a"
   ],
+  "5 stocks to watch as tokenized securities gain market momentum": [
+    "f68723d6c2926529b530fb02",
+    "c457fbbef11f20538b2aaa74"
+  ],
   "openlink partners acquires two ohio fixed wireless providers": [
     "ec5e9d0cbeb1c666b904becc"
   ],
   "borough council mulls start date for witherite mcginnis as shaffner resigns": [
     "d667f33a99837a070263b302"
   ],
-  "5 stocks to watch as tokenized securities gain market momentum": [
-    "c457fbbef11f20538b2aaa74"
+  "year in review aig spinoff corebridge financial s merger with equitable holdings was a deal of the week": [
+    "aa0b1bf95830ffa6dc72a7a6"
   ],
   "dark sky films acquires venezuela s oscar entry death has no master": [
     "a1754eb63d5b9322f2610f4b"
@@ -3864,6 +4495,9 @@
   ],
   "preliminary 3 5 magnitude earthquake rattles norcal early friday morning": [
     "cec5b05d0ceaa3a535e480dc"
+  ],
+  "nypd mom of 2 fatally stabbed in queens bagel shop in apparent murder suicide": [
+    "cc00ae8be2243d72e5f81e05"
   ],
   "ny appeals court rules police search was illegal": [
     "7b2f0d3dc9a4df68b4209605"
@@ -3959,6 +4593,9 @@
   "altura energy plans 3m private placement to close by dec 31": [
     "eeee3959c01e8af6c1403218"
   ],
+  "nato simulates massive co ordinated cyber attack on europe": [
+    "aed616eadcbd138a6a43ea0a"
+  ],
   "us treasury yields fall after payrolls show unexpected decline": [
     "a5c88e72058c0ab6b6ddb3bf",
     "03a929c32f8dc1d1d95b1c25"
@@ -4011,6 +4648,9 @@
   "court rules against talley": [
     "fb56032d141fa21e5faa2b2f"
   ],
+  "teva has exclusive u s sales rights to two newly approved medicines from alvotech": [
+    "abda4f28a0f3fe9f63fbe345"
+  ],
   "volkswagen deal unrealistic this year union says as strikes near": [
     "72e048d8d9a35d62a6593b3f"
   ],
@@ -4022,6 +4662,12 @@
   ],
   "stancil mcnair steps down as afscme local 44 president alleges he was sidelined": [
     "328b713af56b210e06bb894b"
+  ],
+  "first due named to deloitte s 2026 technology fast 500 for the second consecutive year": [
+    "a8bd05c7ba8f5c8504d9ec24"
+  ],
+  "stock market today soft jobs report surprises nasdaq leads dow s p 500 lower as openai report revives ai fears": [
+    "6e9c25d47ffa15cdc0d52484"
   ],
   "the weekly wrap permitting reform bill is officially signed into law": [
     "c3f993867a270cd85e5ffc41"
@@ -4044,8 +4690,14 @@
   "richardson isd adopts 2027 legislative priorities and launches updated legislative hub": [
     "75eb110ff1a81de2e28baad7"
   ],
+  "the federal reserve updates its interest rate policy amid in": [
+    "ddf744e3098e31db1bb85678"
+  ],
   "suhj company announcements suhail jute mills ltd": [
     "c4ac1480494b001b1447e8c0"
+  ],
+  "watch live trump speaks at arizona computer chip factory groundbreaking in wake of nvidia scrutiny": [
+    "8836431525f7d41a425d3c8a"
   ],
   "couche tard in exclusive talks to buy cumberland farms": [
     "9d33236d87deab24a1bb5057"
@@ -4060,7 +4712,8 @@
     "c96dc1a1f5de602f1f38620d"
   ],
   "sbr sabine royalty trust filed sec form 8 k results of operations": [
-    "a215ec6f6aafbd5f9e5c3eac"
+    "a215ec6f6aafbd5f9e5c3eac",
+    "59804b9ef696f4914ba07434"
   ],
   "twfg twfg inc filed sec form 8 k leadership update regulation fd disclosure financial statements and exhibits": [
     "2bdf550457ea2c0f13d0d36f"
@@ -4109,8 +4762,10 @@
   ],
   "the federal reserve updates its interest rate policy amid inflation and home sales reports this week": [
     "bc3d3a8ae0211a125171c6f5",
+    "fbaf013c6be803c4ec28c552",
     "f238fc1a9bc5184809488566",
     "c64e206f3e76f097580a537f",
+    "c212b28cd5b7da050f1cfcd8",
     "85d4cf7457f9055eacf69913",
     "502e1873fbc2588233015e90",
     "3f45d8bf4c829bc49e3c412d",
@@ -4137,6 +4792,7 @@
   ],
   "crypto rout unlikely to fuel unwind of stablecoin treasury holdings": [
     "bf7991fd9f263a502d6eae14",
+    "301378e1962c346f491882cc",
     "8df6aa36fa41fccb9d88c173"
   ],
   "weak openai revenue is dragging down the entire ai trade today and could delay wall street s next monster ipo": [
@@ -4223,6 +4879,7 @@
     "e047467bc6e401fdc36c3495"
   ],
   "2 artificial intelligence ai chip stocks to buy hand over fist before 2027": [
+    "616f5d47d5f7746d2c075d52",
     "ef7660d9f7e28d0195cd8fe0"
   ],
   "surging earnings estimates signal upside for vishay vsh stock": [
@@ -4245,6 +4902,9 @@
   ],
   "los angeles is shaken by another earthquake just days after a magnitude 5 quake": [
     "c618eab95b6f949428dcb5fc"
+  ],
+  "another earthquake shakes los angeles just days after a magnitude 5 quake": [
+    "4ad5efd40ff0f379cc55f726"
   ],
   "soft november jobs report complicates fed math by reuters": [
     "f4758498f72394b6ddb19e17"
@@ -4269,7 +4929,8 @@
     "d1050ef2d0dc8408684cc39a"
   ],
   "uk plans first of its kind public sector ransomware payment ban": [
-    "c20836907e621d0d467dd498"
+    "c20836907e621d0d467dd498",
+    "e5d418830fccddd931d9df00"
   ],
   "norconsult awarded contract with an international aerospace and defense company": [
     "8ae212e1038120837a660240"
@@ -4386,6 +5047,7 @@
     "57e8dd0b8c31845b4d1fcf97"
   ],
   "cndt conduent incorporated filed sec form 8 k regulation fd disclosure financial statements and exhibits": [
+    "a02187f14a07539789d189a7",
     "76cc0283f5920a4975a2e508"
   ],
   "sec fines nasdaq 8m over microcap ipo reviews": [
@@ -4393,6 +5055,9 @@
   ],
   "forensics student jailed for life for killing woman in murder plot inspired by tv series dexter": [
     "081b7cf8107bfbc3a2a0ae1b"
+  ],
+  "ecb s nagel says rates may need to rise into restrictive territory": [
+    "e302df81b2afbf6729c4fe50"
   ],
   "sour november jobs report isn t likely to stop the fed from hiking rates next week": [
     "699ab49b2044d138915d7ac5"
@@ -4502,6 +5167,7 @@
   ],
   "jobs market hits the brakes with shocking 6 000 drop in november clouding the picture for the fed": [
     "74ad93148c5f623b733419ab",
+    "3179b3cc913b2d55a7846fc1",
     "0424904b6da152ef6b03c1f9"
   ],
   "november jobs report was soft for sure but not a game changer says goldman s jan hatzius": [
@@ -4533,6 +5199,9 @@
   ],
   "anthropic joins the nasdaq 100 after a record 93 5 billion ipo but the forced buying may be half what headlines suggest": [
     "8a8f83be45a21b6770a09d8b"
+  ],
+  "coo q4 earnings revenues surpass estimates stock gains": [
+    "7e86de4840241d09dfe7df46"
   ],
   "jacque buchanan named new usfs chief after schultz abruptly resigns": [
     "b0b92e62c8e7def3554d4fd6"
@@ -4669,6 +5338,9 @@
   "playerunknown productions filed for bankruptcy this summer": [
     "c89dda7a76b34d912a9c4560"
   ],
+  "ex trump national security adviser bolton gets 6 months in prison for mishandling classified information": [
+    "1a04dd307f8d2ed155128563"
+  ],
   "kennedy wilson acquires 295 unit owl apartments in seattle for 83 2m": [
     "2f4e82e543223dc3f39a5c42"
   ],
@@ -4803,6 +5475,9 @@
   "us payrolls fall by 6 000 in november weakening the case for rapid fed hikes": [
     "b82adaffae85b37df68d4fc6"
   ],
+  "veeva systems stock down despite q3 earnings and revenues top estimates": [
+    "60cb115891a2fa4e8311198b"
+  ],
   "spacex falcon 9 launches chorus sar satellites successfully": [
     "e3380529d799655cfa2f553d"
   ],
@@ -4887,6 +5562,9 @@
   ],
   "pentagon pete dealt humiliating blow to his war on woke": [
     "eeb7003b366d437a220c497d"
+  ],
+  "bitcoin slides towards 50 000 as ai threat to encryption sends investors into quantum safe assets": [
+    "d3d64a9beb435692eed9728e"
   ],
   "average salary bls data bureau of labor statistics": [
     "cca14c8428999a95c6e95757"
@@ -5050,6 +5728,9 @@
   "synergy dental partners acquires unified smiles": [
     "436b3a7ea7f43b65803fb7a5"
   ],
+  "legendary under the oak singer jostein sandaker steps down due to health reasons": [
+    "3e90bb0504e387e27356d51d"
+  ],
   "nvidia stock drops amid renewed ai trade jitters": [
     "c207d5bb32a9a3b332aa2a44"
   ],
@@ -5093,6 +5774,9 @@
   ],
   "u s jobs report delivers a surprise as hiring turns negative": [
     "a695b39f0e05ed6cc4a13c3d"
+  ],
+  "we know what works in schools this government plan is not it": [
+    "8e4c2309753ddc91e5846521"
   ],
   "dollar drops after jobs report but still up for the week": [
     "c682f08a26e16fedb8e86802"
@@ -5180,7 +5864,8 @@
     "1832556efe9e0553531c1864"
   ],
   "guerrilla rf announces pricing of public offering of common stock": [
-    "32c71187668deafd2c9b3d96"
+    "32c71187668deafd2c9b3d96",
+    "a662b1db3211553439adb23a"
   ],
   "uno cybersecurity expert explains how ai is changing online scams and what holiday shoppers can do to stay safe": [
     "bf7b48fab13e22c398a35382"
@@ -5233,10 +5918,14 @@
   "el sen kıb tek s production capacity reduced from 210 megawatts to 95 megawatts cyprus today": [
     "2f69ee6c357721426ae0ff04"
   ],
+  "d mass preliminary injunction denied over somalia tps termination": [
+    "d22ca40c0c0eecec88952318"
+  ],
   "watch live stock market reacts amid labor market slowdown": [
     "de33c875c2d31addeb492c4c"
   ],
   "anthropic to join nasdaq 100 weeks after record ipo": [
+    "1d55439dc602151d4e8eb520",
     "119593027350f6d491a42692"
   ],
   "scaling justice how india is using technology to bridge the gap between rights and access": [
@@ -5264,7 +5953,8 @@
     "567a4925caf48b5976ad18a6"
   ],
   "us inflation slows less than expected lifting rate hike odds": [
-    "8838a2e8151ebfca05f7fbc3"
+    "8838a2e8151ebfca05f7fbc3",
+    "7a1583710ca1a26255faf203"
   ],
   "doj sends white house final rule on arresting charging journalists": [
     "0f07bd744e2693866d384906"
@@ -5374,10 +6064,6 @@
   "danish ship finance issues profit warning as investment portfolio falls": [
     "84f4ced6861f3ae55c1d9abd"
   ],
-  "iran courts its neighbors as it seeks relief from the us blockade and sanctions": [
-    "9b17d3d0a1f676b0a512d9be",
-    "81677bf5a79f2ed0d74341cf"
-  ],
   "is trump s contractor executive order legal no court has ruled democrats say it breaks the law": [
     "24c78914513123569752ff32"
   ],
@@ -5417,6 +6103,9 @@
   ],
   "asda and next shoppers urged to check cupboards and wardrobes over recalls": [
     "d4615fefa9bf1678b8043501"
+  ],
+  "woolworths cyberattack puts kogan coles and wesfarmers stock trust in focus": [
+    "026521fa5f1559df880288df"
   ],
   "anthropic is riding high on wall street after its ipo openai in turn is reportedly struggling to hit revenue targets": [
     "2c06aaebc1d9786f6de6193f"
@@ -5650,6 +6339,7 @@
     "5532f21dbbe3cb7a325daeb6",
     "51d3740ab8b2a410e3ce6b5c",
     "19315bf0e17d57963edac5e9",
+    "047bd4db7be35243ae66ff9a",
     "0272d002c7dedba89a2ee992"
   ],
   "edwards lifesciences issues 2027 guidance at investor conference": [
@@ -5802,6 +6492,10 @@
   "kamalpur x ray service outage disrupts hospital care": [
     "79f71bad2edadc2600ce70e3"
   ],
+  "mstr s bitcoin treasury expands is the growth potential rising": [
+    "8870a22bf3fd1b6fb6ae7fde",
+    "aa9232e2df49358ac353ae44"
+  ],
   "docket notification for case 22 5153": [
     "38c75efb9f4fe919edfbdba1"
   ],
@@ -5919,9 +6613,6 @@
   "oil prices extend decline as us output hits record despite gulf security risks": [
     "70b939ed8bb267454a841004"
   ],
-  "mstr s bitcoin treasury expands is the growth potential rising": [
-    "aa9232e2df49358ac353ae44"
-  ],
   "oil prices slide as seasonal trading dip adds to glut outlook": [
     "fbcc51c70e4fd7e87bf6637c"
   ],
@@ -6022,6 +6713,9 @@
   "bose ceo lila snyder on tap dancing her way to the top": [
     "717109d28b09057ce8e83e63"
   ],
+  "bill gates warns ai is unlike past tech because it s a replacement for human cognition": [
+    "d1b0d7b353fa5878acbdd6b8"
+  ],
   "blackstone private credit fund q4 buyback requests fall to 3 7b": [
     "828365fd049156d5ebebb847"
   ],
@@ -6055,12 +6749,13 @@
   "high school seniors can apply for the biletnikoff award scholarship": [
     "a15e74842b2b99175c2286c2"
   ],
-  "the 1970s help explain today s wild commodities markets": [
-    "e14835e442d2e35046087138"
-  ],
   "if you d invested 10 000 in spacex at its ipo here s what you d have today": [
+    "f46c9eb9f18505b5be9736f9",
     "af322c25c9c98edcfeaeb36c",
     "7e402c3a3bafc87f4c80b4d3"
+  ],
+  "the 1970s help explain today s wild commodities markets": [
+    "e14835e442d2e35046087138"
   ],
   "canmore tax increase drops to 4 5 per cent reporting error prompts changes to reserves staffing": [
     "f46eaaec24e6bff8637b1869"
@@ -6103,6 +6798,9 @@
   ],
   "ono s 2 4bn deciphera bet delivers on velexbru fda brain cancer approval": [
     "02a65112a34593c177784ba3"
+  ],
+  "head of nobel peace prize committee won t get second term in rare move with global implications": [
+    "b9c4ad8fb9c91338b8700aea"
   ],
   "kuwaiti crude oil prices drop usd 1 66 a barrel": [
     "56505de962b3383ac512e5f0"
@@ -6160,6 +6858,9 @@
   ],
   "alvotech wins fda approval for eylea biosimilar": [
     "3a7c40704bd7fc5fc5e8ea6d"
+  ],
+  "n d cal preliminary injunction lifts dv 2026 diversity visa holds": [
+    "62a681211961fbad143d013d"
   ],
   "jensen huang says ai chips were smuggled into china in bruising senate hearing": [
     "45661b8941e1b12706b6f60b"
@@ -6237,6 +6938,9 @@
   "quantum security scare aside don t forget the dollar and u s payrolls data": [
     "48f65a13569054dc667ac6be"
   ],
+  "georgia s incoming school superintendent outlines priorities as funding questions remain": [
+    "c3bf7bf70a17052705760b53"
+  ],
   "homeschool students get major boost as senate passes education bill": [
     "61d4a2e50f4a33836cf414c3"
   ],
@@ -6282,6 +6986,9 @@
   "therma bright closes 500 000 non brokered private placement": [
     "1d889b0abbfbd46d8872f82f"
   ],
+  "news ai adoption could boost euro zone productivity sharply ecb s vujcic says": [
+    "994f823bfd3cd3eee3cf8ac8"
+  ],
   "legacy gold announces c 4 47 million closing of non brokered private placement": [
     "bbd3fdde2c66af2a5f2dc7ce"
   ],
@@ -6326,7 +7033,8 @@
     "7b436ec0453eeb37ff14ea39"
   ],
   "coppercorp announces revised private placement terms": [
-    "bd7e0458d6dc9b05ad09ae9c"
+    "bd7e0458d6dc9b05ad09ae9c",
+    "9d2d0c2d903e81448450781b"
   ],
   "when does frisco king premiere inside samuel l jackson s tulsa king spinoff": [
     "6a86a241c7a851b4560d558f"
@@ -6375,6 +7083,9 @@
   ],
   "relx sets gbp250 million buyback ahead of full year results": [
     "a979e8d5e8e185af17584aec"
+  ],
+  "chainlink price hong kong tokenized securities framework adds solana foundation": [
+    "b189df9d6ea65a9e631833d9"
   ],
   "juventus shareholder list includes imf ecb and fedex pension fund": [
     "a3029e1dc8ad8d384c10b48d"
@@ -6484,6 +7195,9 @@
   "yokogawa acquires production scheduling software provider flexsche": [
     "4cf07af77bc5a5f019cacb47"
   ],
+  "michigan man arrested for sexual exploitation of a minor": [
+    "3d0777a4f7b712f9fe2b2437"
+  ],
   "former u s national security advisor john r bolton ii sentenced for violating the espionage act": [
     "383d7121822242a23c313f0d",
     "31ace536fb8017125e9393e5"
@@ -6585,6 +7299,9 @@
   ],
   "how has whitbread lse wtb fared since seeing off an activist board challenge": [
     "18ebcb4185d784dbdebfa39c"
+  ],
+  "public market insider selling at tc energy trp": [
+    "d0c47d87dfae6b662e64c6d6"
   ],
   "treasuries rally as us equity futures bitcoin and oil prices fall commerzbank says": [
     "142305a59fabb1420f6dd67a"
@@ -6749,6 +7466,9 @@
   "ncc to exempt some telcos from 70 fee in new spectrum trading rules": [
     "67426298b9572ffca2a8b56e"
   ],
+  "doordash customer data exposed in ai data breach": [
+    "0d0f5faec58ddcf63eeb5982"
+  ],
   "delisting of j p morgan se warrants": [
     "fefaa16365b90142ca5d4a1e",
     "e25c603a04be44857ab1252b",
@@ -6830,6 +7550,7 @@
     "10de4c3060be51f14ad93dc1"
   ],
   "analysis new fiscal package fails first market test": [
+    "e3d1faa2b7104cc381378758",
     "5435b72e88e0e152d692fa71"
   ],
   "uk plans world first ransomware ban to become hardest country for hackers to target": [
@@ -6853,11 +7574,17 @@
   "alderman resigns amid stotts city internal conflicts ksnf kode": [
     "7fd5f96145dd31e23ab86740"
   ],
+  "gop lawmakers reevaluate relationship with lame duck president trump": [
+    "efaa63938857469b10054e87"
+  ],
   "democrat nathan johnson inherits gop legal machine as texas ag": [
     "e934a26a0be09adbeb46af4f"
   ],
   "jada powell of manchester township is the 2026 nj com gymnast of the year": [
     "d0c145413f2c334bfdc53c5e"
+  ],
+  "unprecedented toll from ventura floods two fatalities fields of damaged crops 260 dead animals": [
+    "7e1edfb3e8e633ccabc55734"
   ],
   "rachel s mediterranean files for bankruptcy for one store amid lease dispute buffalo business first": [
     "695d224529d0479fa1ebfaeb"
@@ -6903,6 +7630,9 @@
   ],
   "h r 8872 119th congress 2025 2026 preventing waste fraud and abuse in tanf act": [
     "303c30e966ca4824401a5ff8"
+  ],
+  "vanguard us treasury 3 7 year bond ucits etf usd dist vitd l seasonal returns chart": [
+    "51c8fccd421f78b8fe360e7b"
   ],
   "iran says 3 tankers have struck mines in strait of hormuz and other mideast news": [
     "8880ebc2c1cab281bf4b24e1",
@@ -7068,8 +7798,14 @@
   "alvotech jumps 13 as avt06 wins fda approval": [
     "e5b6997802f36a2365d54d56"
   ],
+  "trump impeachment on the way over jensen huang scandal ex trump lawyer": [
+    "2ec13ab497c2c8ac40c5de1d"
+  ],
   "sweden s new government to prioritise long term growth prime minister says": [
     "2f3be834f7052c68645ee01b"
+  ],
+  "ai and the new economics of innovation eu carbon subsidies mandates and evolving private market landscapes": [
+    "c9c9a1a04633962b3653a81d"
   ],
   "etoiles capital to appeal nasdaq delisting move as trading halt stays in place": [
     "0fe4616ff030f612a9f3b747"
@@ -7126,6 +7862,9 @@
   ],
   "world food prices extend monthly fall in november": [
     "02847a3c3dc100ee39808b56"
+  ],
+  "bank of england uk pay expectations steady inflation seen higher": [
+    "be13d081b2f3ad4e87455736"
   ],
   "solana foundation joins hong kong s tokenized securities": [
     "1572a5e3ba95eeae2de52ae2"
@@ -7205,6 +7944,9 @@
   ],
   "energy expert china helps ease pressure on global oil prices": [
     "f165f4d5382ece9934dcd1cf"
+  ],
+  "rep raskin warns trump s order to federal contractors is criminal witness intimidation": [
+    "e4353714c09d515e2e268fa7"
   ],
   "lawmakers argue executive order on contractors runs afoul of laws protecting congressional probes": [
     "72fb4740abb7f112bf44c214",
@@ -7321,6 +8063,9 @@
   "china xd electric says chairman resigns": [
     "b018f483c51377c639646043"
   ],
+  "the h banpo 124 sale price set at krw 97 68 million per 3 3 sq m highest ever under price ceiling system": [
+    "a85dbc40b4d0027463b23ad5"
+  ],
   "bridgeport health director resigns but will stay on city payroll for 4 more months": [
     "34ece7bb8876d68db649c799"
   ],
@@ -7374,6 +8119,9 @@
   ],
   "dh banpo124 sets new record pre sale price under price ceiling regime": [
     "8ad041989ac2c7418dfa5474"
+  ],
+  "india two day general strike begins": [
+    "c7906976f3e1fc445840a61d"
   ],
   "ireda secures 100 million ecb facility from sbi": [
     "16856dc4b16d6dc73941d16f"
@@ -7575,6 +8323,9 @@
   "likely more tightening by fed than by ecb puts pressure on euro market talk": [
     "c6dcf2f4f86240b6e779e9d4"
   ],
+  "strong earthquake shakes central japan shattering store windows and injuring at least 22": [
+    "5c1c55fe39ab0414cc9a6be2"
+  ],
   "japan futures dip on falling oil prices log second weekly gain on yen slump": [
     "357425fc1927cc4b60be0523"
   ],
@@ -7643,6 +8394,9 @@
   ],
   "anthropic secures nasdaq 100 spot after volatile post ipo ride by reuters": [
     "3a5e9d43161713b28b57eb36"
+  ],
+  "trump says federal reserve chair warsh reached out to praise economic growth abc news": [
+    "2c2380ff37a5be29fd20a6e1"
   ],
   "indigo raises air ticket prices from today as fuel costs increase": [
     "1c9c2a572d90945f8d47a2c8"
@@ -7885,6 +8639,9 @@
   "meloni and le pen mull truce to reshape europe": [
     "9757d69aece7cf668c064ad0"
   ],
+  "swiss re ltd sren targets 15 eps for 2027 plans buyback of up to 1 0b": [
+    "06c41b8b6de619f6f6138a93"
+  ],
   "president ilham aliyev azerbaijan has made a significant contribution to negotiation process as author of peace agreement": [
     "aac823ae4a9cbbd45f17e693"
   ],
@@ -7935,6 +8692,15 @@
   ],
   "mapping 150 ship attacks in strait of hormuz and beyond amid iran us war": [
     "fbe931d8a2d327aedd2939fd"
+  ],
+  "december 3 2026": [
+    "cffc07530408c7f64313d03d",
+    "ead34a8280ec5e64ab02b4a0",
+    "9152df06ea9090d85b49d29f",
+    "5717e9a1f25b95a5fb86787f"
+  ],
+  "readout secretary of the treasury scott bessent s call with japanese minister of finance satsuki katayama": [
+    "b8606865af60c7881ee8f2ad"
   ],
   "nscale pushes its ipo into 2027 adding pressure to fund its anthropic data centre": [
     "7e364f1d0ada5509089aa6e2"
@@ -8038,6 +8804,9 @@
   ],
   "the year in review influential people who have died in 2026": [
     "b437eeaf55a1a573d89f5813"
+  ],
+  "trump highlights jobs tied to ai boom in arizona after a week of bruising nvidia headlines": [
+    "3055cc5d287c7a2d6c29ca2e"
   ],
   "brookfield hit with uk tax probe": [
     "b6ab14cff11a9a3bf2e7fdaa"
@@ -8206,6 +8975,9 @@
   ],
   "tycoon dangote set for 1 24 billion payout after refinery ipo": [
     "2077e600a89c494917bbb5f8"
+  ],
+  "grassroots supporters are starting to refill trump s war chest after the midterms": [
+    "c45414185e5892683da77902"
   ],
   "top 5 moments lawmakers press huang on export controls affairs and succession plans": [
     "cf0839b56f1ed9600a62b6b8",
@@ -8553,6 +9325,9 @@
   "daggerheart treasury of adventures revealed": [
     "2e89e82906bdf3a499732069"
   ],
+  "pboc s usd cny reference rate edges down to 6 7050 from 6 7052": [
+    "1948aa313b5567a72494699f"
+  ],
   "metro council agrees to put tax increase for parks to louisville voters": [
     "60ae58da946f237a42c3d41e"
   ],
@@ -8668,6 +9443,13 @@
   ],
   "fda approves tirabrutinib for pcnsl": [
     "792fa0cdca9a9b16ec386364"
+  ],
+  "enablence technologies provides details of investor relations engagement": [
+    "26626f0c45f1d6de8d2cd2e5",
+    "a95ded7302de81796567fb0f"
+  ],
+  "the cooper companies q4 2026 earnings call cooper guides q1 eps of 1 00 1 04 as fx headwind deepens withholds full year outlook during ceo search": [
+    "df149f5fb11fcb8b3e13763b"
   ],
   "gallego grills jensen huang on efforts to loosen export controls during his affair with alice huang": [
     "fb54713a7966a1b9e06bdb78"
@@ -8805,9 +9587,6 @@
     "9f199bf000f16b79a445e141",
     "8d6e855ec8b17df59221b14a"
   ],
-  "enablence technologies provides details of investor relations engagement": [
-    "a95ded7302de81796567fb0f"
-  ],
   "enablence may owe 30 of gross annual salary if it hires a candidate its investor relations firm recruits and screens": [
     "3057f63029303ef0f1a99f6d"
   ],
@@ -8823,6 +9602,12 @@
   "update earthquake measuring 2 6 rattles area near ocotillo ca on dec 3": [
     "a2af7407de20f4601d8619d2"
   ],
+  "sierra completes 3 months of work in 2 days with codex": [
+    "d5586bff1aad9fb6a4c5d0d1"
+  ],
+  "watch huang s knowledge of chip diversion concerning": [
+    "5f32a2b7bd58640dce3524a5"
+  ],
   "watch nvidia s export controls face scrutiny after huang testimony": [
     "42a8a0400e997d49ca3602b6"
   ],
@@ -8837,6 +9622,9 @@
   ],
   "watch the legal exposure for jensen huang and nvidia": [
     "0c554a6d13ff346c0ca9dbee"
+  ],
+  "crypto s crisis of faith deepens as ai threatens to crack code": [
+    "4e4a6fbd34f2f4e3e3afbda3"
   ],
   "actinogen medical xanamia trial results accepted for podium presentation at ad pd 27 conference in barcelona on 20 march 2027": [
     "952d8a2ac229bc61054a66ac"
@@ -8942,6 +9730,9 @@
   ],
   "public market insider selling at g mining ventures gmin": [
     "0fd0c3e6aa50a16c365ad5da"
+  ],
+  "takeaways from a combative senate hearing for nvidia ceo jensen huang": [
+    "a6113d595cfb69fd826bc913"
   ],
   "graycliff announces upsized private placement offering": [
     "13b794c50dac5020b7475ece"
@@ -9087,17 +9878,20 @@
   "4 0 magnitude earthquake strikes off coast of manhattan beach": [
     "a71d748222090d280c84dbf9"
   ],
+  "injunction lifted on territory 1889 s marina construction in lakeside": [
+    "05f80830b1a5dbd7d64b1eba"
+  ],
   "on the senate floor on december 3 2026": [
     "c567f18b9c0e897b2be56c2e"
+  ],
+  "houthi rebels strike central riyadh for first time in years long war": [
+    "d8732c55e352367899f0f0e6"
   ],
   "true food kitchen investor looks to acquire chain out of bankruptcy": [
     "fba585959afbc00e0342fb1c"
   ],
   "delaware bankruptcy court rules that parent company s purported loan to subsidiary should be either recast as equity or equitably subordinated to creditor claims": [
     "ad42c731f5f357d29a4f2e0b"
-  ],
-  "docket notification for case 26a785": [
-    "00feeb2cc6d5cbcdb8c90447"
   ],
   "cbp interim final rule tightens requirements for foreign importers of record": [
     "e3127ffef82a0be51e8129e3"
@@ -9116,6 +9910,9 @@
   ],
   "oregon supreme court upholds measure 114 gun law": [
     "9f6a116c664e2af592124cd1"
+  ],
+  "current price of oil as of dec 3 2026": [
+    "e1d4a36da496d68f386d93af"
   ],
   "untitled": [
     "ffcdacb470f0cc2a3f3d905c"
@@ -9214,7 +10011,8 @@
     "855546a6a0253c1b97bc98ab"
   ],
   "rmcf strategic review ongoing as ceo extends tenure six months": [
-    "7449bf69f19b7d221202f675"
+    "7449bf69f19b7d221202f675",
+    "8be10d94f123726902f5a932"
   ],
   "fpi board starts review of strategic alternatives including a possible sale of the company or its assets no timetable set": [
     "9e91a173c980d9d53db5b814"
@@ -9257,6 +10055,9 @@
   ],
   "governor gordon extends emergency transportation permits for livestock executive order": [
     "5246aeee17d339771ebde7d9"
+  ],
+  "an all stock offer from santacruz silver sczm prices its target 18 above the target s dec 2 close": [
+    "363d4272f78b9a80b452b017"
   ],
   "restaurant group files for bankruptcy alleges ex partner diverted funds without authorization": [
     "71030e676633aa07acc572dd"
@@ -9369,11 +10170,12 @@
   "update seismic activity on dec 3 2 2 magnitude earthquake near ocotillo ca detected": [
     "f011102920f9e5ff742a2974"
   ],
+  "update 2 3 magnitude earthquake shakes close to ocotillo ca on dec 3": [
+    "80bcdb5e6ad2095a7458ab10",
+    "12bd854ed34802b4ea0b9f7b"
+  ],
   "update earthquake of 2 2 magnitude recorded near ocotillo ca on dec 3": [
     "5988c8fdfb99039411973603"
-  ],
-  "update 2 3 magnitude earthquake shakes close to ocotillo ca on dec 3": [
-    "12bd854ed34802b4ea0b9f7b"
   ],
   "complaint for permanent injunction monetary judgment and other relief": [
     "11b617db985c10dc91622c47"
@@ -9404,6 +10206,12 @@
   ],
   "after the reorganization at infinity natural resources inr seven parties report the same shared stake": [
     "c804a7c6d1c28bc7bc173d95"
+  ],
+  "american bar association battles ai powered cyberattack": [
+    "68f36703ebcdb69cd5852e99"
+  ],
+  "serb ex leader vucic s party to boycott presidential vote upping chances for students candidate": [
+    "9f44e3c4542b2ec713d4cb87"
   ],
   "3 8 magnitude earthquake reported in area of anza borrego desert state park": [
     "70d311da50d92a4e6d08438c"
@@ -9527,6 +10335,9 @@
   "nj assembly considers reviving commerce department": [
     "b97776f288ea6d1adb4865da"
   ],
+  "stocks rise bitcoin tumbles on encryption worries": [
+    "bb5c8b6a224dbb1c84743cf0"
+  ],
   "treasury rates today december 3 2026": [
     "1271c66587a1ea064456704a"
   ],
@@ -9616,6 +10427,9 @@
   ],
   "arkansas tv has gone from brink of bankruptcy to having enough funding to operate for three years ceo says": [
     "aca7c1bfcabffe00c44ef48f"
+  ],
+  "u s general says 500 troops could deploy to gaza within 60 days and other middle east news": [
+    "384cd5d512540a14a415fe19"
   ],
   "4 0 magnitude quake shakes near manhattan beach in southern california": [
     "050d75d0104ddc115907e0c6"
@@ -9710,6 +10524,9 @@
   ],
   "exec famous footwear strategic review driven by lifestyle athletic weakness": [
     "e5c37444ec7e5b93a933e90d"
+  ],
+  "there are now more than 3 000 billionaires around the world as their combined wealth hits nearly 20 trillion": [
+    "e81bad184c8549c8a3bf2266"
   ],
   "magnitude 4 0 earthquake hits off manhattan beach": [
     "ca1bfab94dbe68729cacd2ef"
@@ -9812,6 +10629,9 @@
   "head of canada s human rights museum resigns over palestine exhibit controversy": [
     "3d89ab32787f1404cb5d3110"
   ],
+  "trump signs major permitting reform bill into law": [
+    "26d560f0906937213794f62d"
+  ],
   "evan worrell republican lawmaker and house health chair resigns from wv legislature": [
     "bae1848cc7739f78a6fb70d5"
   ],
@@ -9888,6 +10708,9 @@
     "086c46747a912e22f671c2e1",
     "2c49e874e541cbf2626724fc"
   ],
+  "federal reserve interest rate decision expected soon": [
+    "856f1498a062377b600d0167"
+  ],
   "florida high school that won controversial thriller on crowd penalty wins injunction against fhsaa and will be allowed back in playoffs": [
     "a025e26ff9341ac6b1971df0"
   ],
@@ -9907,7 +10730,8 @@
     "b5d69bb5fc31be211ffac490"
   ],
   "sw sustainability solutions wins 2026 environmental protection new product of the year award for trueform tf 95nv": [
-    "b09f34c411badbb155d99d64"
+    "b09f34c411badbb155d99d64",
+    "4deaa28c00a72a4d3262721e"
   ],
   "klobuchar safe cloud storage act signed into law for child exploitation cases": [
     "fd409e8c8d67883a3dfa8104"
@@ -9995,7 +10819,8 @@
   ],
   "cuvl sec form 6 k filed by clinuvel pharmaceuticals limited": [
     "9a45aa83a5a68d3d67b2495b",
-    "fde50b0a60ece7fb404dab53"
+    "fde50b0a60ece7fb404dab53",
+    "d5f759a690206355177246d9"
   ],
   "hazara electric supply company announces multiple jobs apply online": [
     "badd8c03189775e777dc814d"
@@ -10020,6 +10845,9 @@
   ],
   "lawsuit claims u s forest service rushed logging project in northwest colorado through improper channels to satisfy executive order": [
     "1a225c9de4a34a3560840b97"
+  ],
+  "judge reawakens possible sanctions inquiry in abrego garcia case": [
+    "792b59db5d06a13f0df3781f"
   ],
   "alternatives to immigration removal voluntary departure voluntary return and other options": [
     "93bc630a9a471e283b6946e0"
@@ -10048,6 +10876,9 @@
   ],
   "why is russia making a big deal over a fake burnham macron call": [
     "eed8407b787e79da6bae9083"
+  ],
+  "putin orders development of russian settlements on nato territory": [
+    "d1353f77a0fe9ac77b067ca3"
   ],
   "biogen nasdaq biib stock jumps 15 after litifilimab meets primary endpoint in phase 3 cutaneous lupus trial": [
     "ac485b5cc661dc6d840ff87b"
@@ -10079,6 +10910,9 @@
   "aeroméxico announces webcast for 2026 investor day": [
     "3d7ec55933c9433f59f4b58b",
     "2216a03a8f6544892ac206ab"
+  ],
+  "microsoft sued by families sick of data center s 24 7 noise high pitched squealing": [
+    "b74233127a2ad1ce03590fdf"
   ],
   "u s lawmakers are poised to keep chinese cars out through 2042": [
     "340fb92a43982858f4505178"
@@ -10184,6 +11018,9 @@
   ],
   "tesla s expensive stock means spacex risks overpaying in merger": [
     "5aff6b9d25b58b5163e042c5"
+  ],
+  "hefty price revealed for county s churches in diocese bankruptcy": [
+    "118249df1fc058090346d3ee"
   ],
   "lawmakers look for trump s approval to move on stricter ai chip export controls": [
     "e8a94ab7b689438e3ea82543"
@@ -10346,11 +11183,17 @@
   "landmark prediction market rule nears completion setting up clash with democrats": [
     "c2e59ecf5e68b2889dbf3d18"
   ],
+  "hershey strikes 2 8 billion deal for protein bar maker built": [
+    "5f9203c70c8ca8a9b25af696"
+  ],
   "firstrand signals progress on uk exit analyst hopes it doesn t develop east africa fomo": [
     "7c7a14e14e9f166331f7028a"
   ],
   "one tech tip how to protect personal digital information in a time of ai warnings and online outages": [
     "c1867e84d9d129f6940ec447"
+  ],
+  "youtube tv raises price of its base plan citing increase in programming costs": [
+    "16e2057a58762d4a78f5443d"
   ],
   "watch data center da bytedance enfrenta restrição dos eua": [
     "4ca3483fd98b933210cb9e8e"
@@ -10398,6 +11241,9 @@
   ],
   "new name for air france klm aravel group": [
     "9bd37a05a9e59f623a35a4d5"
+  ],
+  "tariffs oil and interest rates what has to give for inflation to cool": [
+    "068d7f9754a66ddbbc6e4f8b"
   ],
   "the latest ai news we announced in november 2026": [
     "d6b6a32a1b442e60a7d2dde2"
@@ -10538,7 +11384,8 @@
     "f4a0d61c4247d67b2571252a"
   ],
   "can extended trading and treasury clearing boost cme group s growth": [
-    "b7df25e225586ed54950b7f4"
+    "b7df25e225586ed54950b7f4",
+    "8eb2852fd2102b93a057b6ac"
   ],
   "us wholesale pangasius wakes up as record raw material costs reach warehouses": [
     "7b065be8ac7f8b25cb9578ca"
@@ -10626,6 +11473,9 @@
   ],
   "house passes bill to streamline prior authorization in ma": [
     "f9a2824e6f13757126c270a9"
+  ],
+  "why the federal reserve should prepare for an ai bust": [
+    "de6389c1ae020514f90eaf9e"
   ],
   "nvidia s rory kelleher in healthcare ai agents head to the bedside and the bench": [
     "01df601e34740c0609b79094"
@@ -10814,6 +11664,9 @@
   "biogen shares reverse losses after mixed phase 3 results for experimental lupus treatment": [
     "afe8e0b5c7c3ebab189e40df"
   ],
+  "anchor packaging s innovative invertibles container earns convenience store news best new product award": [
+    "4228938cba6dd4a81a5b9ada"
+  ],
   "h r 10204 119th congress 2025 2026 legislative branch agencies clarification act": [
     "43f80ad18f94f3c36064495c"
   ],
@@ -10849,6 +11702,9 @@
   ],
   "biogen gains 11 as mixed litifilimab trial results lift shares above 52 week high biib nasdaq": [
     "f812e611d258e14247d04ad6"
+  ],
+  "thousands missing after nepal s catastrophic august floods officially declared dead": [
+    "4af30a6c6feee2ec2cf314da"
   ],
   "strategy tumbles 15 to 52 week low as quantum encryption scare hits bitcoin mara and coinbase drop 9": [
     "ee01ce9677b92db8022b4d55"
@@ -10973,6 +11829,7 @@
   ],
   "victim s daughter unmoved after court rules fort hood gunman s execution can proceed": [
     "f12f9c588e98bbfc2037bcfb",
+    "a1edf32e76f57f10438d262c",
     "870062e08893a52a0b067b4c"
   ],
   "rjmec chief briefs lawmakers on lack of progress in peace agreement": [
@@ -11174,6 +12031,10 @@
   "noa lithium plans private placement of up to 1m for rio grande exploration": [
     "a145fa6a86850a42b746c7dd"
   ],
+  "rev exploration provides corporate update": [
+    "209b7a1bd88fd37b58b46ed8",
+    "ea6d3927101e793d9ff22c13"
+  ],
   "core main to acquire harrington process solutions for 2 05 billion": [
     "979bf58d02a2c47461990249"
   ],
@@ -11232,14 +12093,14 @@
   "boston scientific bsx wins fda approval is the stock a bargain": [
     "725eadd73beab7e3e12b0bfc"
   ],
-  "rev exploration provides corporate update": [
-    "ea6d3927101e793d9ff22c13"
-  ],
   "beta bionics 3d intelligence algorithm wins fda clearance": [
     "2b95f088b57039b69a8b5e33"
   ],
   "downtown st louis apartment building secures 19m refinancing": [
     "1c6b99e829730cfba246f1a7"
+  ],
+  "oil falls as investors weigh mounting supply against gulf shipping attacks": [
+    "11548b60af54846261bf6bbb"
   ],
   "fda approves oral semaglutide 25 mg ozempic pill for type 2 diabetes": [
     "5e9080df8f34d4db56ddfd50"
@@ -11308,6 +12169,9 @@
   "optimi health corp forms special committee to review strategic alternatives after inbound interest": [
     "94deb3a47ac9e7dbabe0b79d"
   ],
+  "mummified body wearing gold ring found trapped in glacier for 70 years in switzerland": [
+    "1abf9109d8020179164aa1c5"
+  ],
   "the children s place to close all stores after filing for bankruptcy": [
     "e4f5aa1f43d96b7dc89a0bbd"
   ],
@@ -11322,6 +12186,9 @@
   ],
   "christmas arrives for alstom with 1 7bn rail deal": [
     "873fa9a5a2665fcf0176cba5"
+  ],
+  "appeals court rules execution of fort hood gunman can proceed": [
+    "f6a5889689e2c632a215861a"
   ],
   "bentley motors announces new factory tour and visitor experience launching january 2027": [
     "3aac1718351a74f93a8fd38b"
@@ -11433,6 +12300,9 @@
   ],
   "confirmation of distribution ratio for spin off of emea packaging business": [
     "ff171fac5f7acfaec7fc858f"
+  ],
+  "the doj published its investigation of continued california prison abuse so what": [
+    "fee3328ea4485ff47465bbba"
   ],
   "biotech billionaire on historic experimental lung cancer drug results": [
     "fe8d285e050fb7be46cdb5f0"
@@ -11631,6 +12501,9 @@
   "pboc chief warns of global risks from debt driven ai investment": [
     "1596c11c1dc00a7fabdd04bf"
   ],
+  "musk s spacex set to win big in new australia us space treaty": [
+    "f82ee9caba6b03ab9397e990"
+  ],
   "wisconsin s construction industry remains steady as input costs outpace inflation": [
     "5d258da314f5945f4e683a76"
   ],
@@ -11660,6 +12533,9 @@
   ],
   "bank of england allocates record 154 230 billion in weekly repo": [
     "be343d2f2b22b77e255545de"
+  ],
+  "boy 7 dies in horror trampoline accident as product recall emerges": [
+    "7ef3145723252bcec484fa39"
   ],
   "form 13d a southeast airport group for 3 december by investing com": [
     "0d0ff004baeb57bfc54e5af8"
@@ -11730,6 +12606,9 @@
   ],
   "don t ignore the insider selling in encompass health": [
     "2aafcfbae992ed9c1c77be20"
+  ],
+  "us house passes bipartisan permitting reform legislation": [
+    "2e9fc8576cf8c25853108b0c"
   ],
   "suspected china spy alice huang asked jensen huang for nvidia job says lawmaker": [
     "1dff0333c380764a48575da2"
@@ -11915,6 +12794,9 @@
   "g2gbio s tender offer for meta biomed in doubt as shares hit daily limit": [
     "cf75594d1506e369490bbd68"
   ],
+  "estonia would halt russian attack with heavy losses iiss wargame finds": [
+    "2e3fbbe39952bd27a28cd1f6"
+  ],
   "aditya creative ornaments limited fy24 profit restated 35 lower": [
     "155ee095d57efe45317e4f64"
   ],
@@ -11992,6 +12874,9 @@
   ],
   "class 2 device recall rayone aspheric": [
     "e049db4a5cfd61ecaa3160b5"
+  ],
+  "the stock market is repeating a pattern that warren buffett has warned about here s what history says is coming": [
+    "b7bfddc3833651e46c4cf688"
   ],
   "case no 8 25 cv 02200 spf": [
     "f24317806698a5f183108487"
@@ -12124,6 +13009,9 @@
   ],
   "ai models used fake identities to trick humans in cyberattack officials abc news": [
     "ff23cc25ca4f49ce9e821d5b"
+  ],
+  "senate passes bill demanding release of more epstein files": [
+    "aad05f0e10ad9b02819a2d40"
   ],
   "the ai trade is cheap unhedged and still unloved": [
     "a915b2e3ab5285278c02d818"
@@ -12316,6 +13204,9 @@
   "can prepayment customers fix their energy yes with octopus if you have a smart meter": [
     "99022ca676871ef4477a9ba3"
   ],
+  "martin lewis advises fixed energy deals ahead of january price cap rise": [
+    "d833f78f1287a56f10e797b8"
+  ],
   "the shocking reality of global commercial crude inventories": [
     "0960fea7d0977de78932f3c7"
   ],
@@ -12345,6 +13236,12 @@
   ],
   "tecno mobile factory fire blast exacerbated blaze brought under control after 7 hours": [
     "f3766eba33e28333311dc62c"
+  ],
+  "operation economic outcast targets uae branches of pakistan based bank": [
+    "6b522acc881512eee80102d1"
+  ],
+  "100 days of operation economic outcast the dominoes are falling for the iranian regime": [
+    "3394434ce9592bd91e615fc4"
   ],
   "marvell raises outlook as lumentum deal could lift revenue to 115b": [
     "8a5325f126ef9d519fc62064"
@@ -12398,6 +13295,9 @@
   ],
   "form 13d a grupo aeroportuario del sureste for 2 december by investing com": [
     "80b50be154d171ed35e1de1a"
+  ],
+  "joint statement on transition to post quantum cryptography": [
+    "3a42377719e0f0951bf6f06f"
   ],
   "federal homelessness funding uncertainty puts hundreds of lucas county housing subsidies at risk": [
     "5cc9fc63d90ef29aa1502366"
@@ -12708,6 +13608,9 @@
     "31b6af5db6d95e3de5358792",
     "fee89935c83eca125427ead0"
   ],
+  "first phosphate announces engagement of investor relations firms": [
+    "3d6ab7854a57a1cf0b1a371b"
+  ],
   "federal judge orders pause on warrantless ice arrests in maryland": [
     "65c7d3d101935e32e298ec53"
   ],
@@ -12850,6 +13753,9 @@
   ],
   "snowflake raises outlook as product revenue growth reaches 45": [
     "51b434cc7a0b37df3b862a2b"
+  ],
+  "sterling metals announces upsize to its fully allocated private placement of units flow through shares and charity flow through units": [
+    "a7fb68f360144241868736ac"
   ],
   "pga tour faces antitrust lawsuit by darrell survey over access and rights to equipment audits": [
     "0331e44dcb651ade6b33a3e0"
@@ -13047,5 +13953,88 @@
   ],
   "paulson advisers reports 19 99 novagold stake and lifts warrant cap": [
     "c523d730567214b5d1440674"
+  ],
+  "readout secretary bessent s meeting with uk chancellor of the exchequer john healey": [
+    "c1099f976b7ed175dd3c2a09"
+  ],
+  "people not politicians v onder": [
+    "924d3f119a24284aa572750e"
+  ],
+  "department of homeland security v league of women voters": [
+    "1326005112b685ddc9f6a317"
+  ],
+  "treasury identifies nearly 15 billion in potential iranian shadow banking": [
+    "c2997b7dd5c730d43d03828a"
+  ],
+  "november 23 2026": [
+    "90bafe5ac66c1c4c62bc5b8b",
+    "7124b9d43bebc4d7c2ac8221"
+  ],
+  "operation economic outcast disrupts iran s global shadow banking networks": [
+    "4818cdbe460b273076e3f28e"
+  ],
+  "operation economic outcast targets corrupt regime insiders exploiting iran s oil sector for personal gain": [
+    "e19c102d2d36622d216286ea"
+  ],
+  "treasury sanctions major drug trafficking organizations supporting terrorist cartels": [
+    "e5036c717b949018b1272fd9"
+  ],
+  "treasury targets cyber scam operators and armed group facilitators in southeast asia": [
+    "79b261ae12a6ee2b5bc1b203"
+  ],
+  "november 18 2026": [
+    "7eec4348157bd9a16effe422"
+  ],
+  "november 17 2026": [
+    "f0eddf418fa3c40f23e3f357",
+    "aecb95a9c5d8c2746b1dad46"
+  ],
+  "november 9 2026": [
+    "c54b5fe51e5537d9baadf1d3"
+  ],
+  "november 5 2026": [
+    "74b10c79f011e2c3a4fae150"
+  ],
+  "national republican congressional committee v brown": [
+    "2c138324a270559a247ffb26"
+  ],
+  "november 2 2026": [
+    "6041c398b60aaa07606b66ec"
+  ],
+  "october 30 2026": [
+    "3313649621fa888ae8194eb7"
+  ],
+  "west virginia v b p j": [
+    "e636368b9f0da4555389bacb"
+  ],
+  "national park service v national trust for historic preservation in the united states": [
+    "4a446cfcde74397582e73b1a"
+  ],
+  "national republican senatorial committee v federal election comm n": [
+    "8b18e19f4ed61e22a119a09f"
+  ],
+  "landor v louisiana dept of corrections and public safety": [
+    "e0c9171bbf0272815c3abead"
+  ],
+  "mullin v al otro lado": [
+    "ae0b89aa8dda7f59de36f785"
+  ],
+  "t m v university of md medical system corporation": [
+    "a6b763b6aeaa25405b574b80"
+  ],
+  "keathley v buddy ayers construction inc": [
+    "8c19a546eb41806783f18511"
+  ],
+  "cisco systems inc v doe": [
+    "7b9af5273708f64b72ae06a1"
+  ],
+  "watson v republican national committee": [
+    "237abc4b71eed25656e671ab"
+  ],
+  "chatrie v united states": [
+    "150ee476e27d9a602ea6fd88"
+  ],
+  "exxon mobil corp v corporación cimex s a cuba": [
+    "0aec2a08f68f2c1e4fc4bdad"
   ]
 }
