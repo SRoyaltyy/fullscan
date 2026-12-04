@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T13:49:07.376848-05:00",
+  "generated_at": "2026-12-04T13:49:18.329869-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
@@ -1967,6 +1967,31 @@
         }
       ],
       "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 6.89, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 1.885, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -0.28, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.76, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 3.51, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 1.37, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 3.775, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 5.785, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'} \u00b7 # Weather report \u2014 2026-12-04\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade. \u00b7 weather sectors 11 \u00b7 Basic Materials={'score': 6.89, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 1.885, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -0.28, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.76, 'dir': 'flat', 'co"
+    },
+    {
+      "key": "join",
+      "title": "Join / match rank",
+      "date": "2026-12-04",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-04T13:49:17.412307-05:00",
+      "files": [
+        {
+          "path": "data/join/2026-12-04_ranked.csv",
+          "ok": true,
+          "reason": "",
+          "size": 2190545,
+          "preview": "5882 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 ONC, CDNA, ETON, BLLN, SUPN"
+        },
+        {
+          "path": "data/join/2026-12-04_ranked.after-freeze-1.csv",
+          "ok": true,
+          "reason": "",
+          "size": 2190545,
+          "preview": "5882 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 ONC, CDNA, ETON, BLLN, LLY"
+        }
+      ],
+      "preview": "5882 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 ONC, CDNA, ETON, BLLN, SUPN \u00b7 5882 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 ONC, CDNA, ETON, BLLN, LLY"
     }
   ],
   "href": {
@@ -2020,6 +2045,14 @@
       "path": "data/day_board/2026-12-04.json",
       "at": "2026-12-04T13:49:07-05:00",
       "commit_msg": "auto: land weather [2026-12-04]",
+      "workflow": "Pre-Open ALL (predictive one-shot)",
+      "run_id": "47397791764",
+      "manifest": "research/input_freeze/2026-12-04/manifest.json"
+    },
+    {
+      "path": "data/day_board/2026-12-04.json",
+      "at": "2026-12-04T13:49:19-05:00",
+      "commit_msg": "auto: land join [2026-12-04]",
       "workflow": "Pre-Open ALL (predictive one-shot)",
       "run_id": "47397791764",
       "manifest": "research/input_freeze/2026-12-04/manifest.json"
