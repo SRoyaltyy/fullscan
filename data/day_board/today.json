@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T17:11:52.470874-05:00",
+  "generated_at": "2026-12-04T17:12:00.016044-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
@@ -76,31 +76,6 @@
   "general": {},
   "sectors": {},
   "lands": [
-    {
-      "key": "finviz_market_digest",
-      "title": "Finviz homepage market digest",
-      "date": "2026-12-04",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-12-04T05:06:32.643529-05:00",
-      "files": [
-        {
-          "path": "01_daily/news/2026-12-04_finviz_market_digest.json",
-          "ok": true,
-          "reason": "",
-          "size": 5859,
-          "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for"
-        },
-        {
-          "path": "01_daily/news/2026-12-04_finviz_market_digest.md",
-          "ok": true,
-          "reason": "",
-          "size": 2954,
-          "preview": "# Finviz homepage market digest \u2014 2026-12-04\n**Generated:** 2026-12-04T05:06:32.625396-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US stock futures point to a gap-down open as tech and AI names weaken on OpenAI revenue report ahead of key November jobs data\n**Prior close:** SPX \u2014  Nasdaq \u2014  Dow \u2014\n**SPX:** \u2014  **Nasdaq:** \u2014  **Dow:** \u2014\n**Oil:** \u2014\n**CPI/Fed:** \u2014\n**Leaders:** QXL, RACC, AIFC, KNOP, TORO\n**Next session:** housing no \u00b7 retail no \u00b7 Fed no\n**Earnings slate:** \u2014\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-12-04\n**Clock use:** `same_morning`"
-        }
-      ],
-      "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for \u00b7 # Finviz homepage market digest \u2014 2026-12-04\n**Generated:** 2026-12-04T05:06:32.625396-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US stock futures point to a gap-down open as tech and AI names weaken on OpenAI revenue report ahead of key November jobs data\n**Prior close:** SPX \u2014  Nasdaq \u2014  Dow \u2014\n**SPX:** \u2014  **Nasdaq:** \u2014  **Dow:** \u2014\n**Oil:** \u2014\n**CPI/Fed:** \u2014\n**Leaders:** QXL, RACC, AIFC, KNOP, TORO\n**Next session:** housing no \u00b7 retail no \u00b7 Fed no\n**Earnings slate:** \u2014\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-12-04\n**Clock use:** `same_morning`"
-    },
     {
       "key": "map_heat",
       "title": "Map heat morning overlay",
@@ -380,6 +355,52 @@
         }
       ],
       "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 6.89, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 1.885, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -0.28, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.76, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 3.51, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 1.37, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 3.775, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 5.785, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'} \u00b7 # Weather report \u2014 2026-12-04\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade. \u00b7 weather sectors 11 \u00b7 Basic Materials={'score': 6.89, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 1.885, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -0.28, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.76, 'dir': 'flat', 'co"
+    },
+    {
+      "key": "join",
+      "title": "Join / match rank",
+      "date": "2026-12-04",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-04T17:11:59.323214-05:00",
+      "files": [
+        {
+          "path": "data/join/2026-12-04_ranked.csv",
+          "ok": true,
+          "reason": "",
+          "size": 2190545,
+          "preview": "5882 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 ONC, CDNA, ETON, BLLN, SUPN"
+        },
+        {
+          "path": "data/join/2026-12-04_ranked.after-freeze-1.csv",
+          "ok": true,
+          "reason": "",
+          "size": 2190545,
+          "preview": "5882 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 ONC, CDNA, ETON, BLLN, LLY"
+        },
+        {
+          "path": "data/join/2026-12-04_ranked.after-freeze-2.csv",
+          "ok": true,
+          "reason": "",
+          "size": 2190545,
+          "preview": "5882 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 ONC, CDNA, ETON, BLLN, LLY"
+        },
+        {
+          "path": "data/join/2026-12-04_ranked.after-freeze-3.csv",
+          "ok": true,
+          "reason": "",
+          "size": 2190545,
+          "preview": "5882 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 ONC, CDNA, ETON, BLLN, LLY"
+        },
+        {
+          "path": "data/join/2026-12-04_ranked.after-freeze-4.csv",
+          "ok": true,
+          "reason": "",
+          "size": 2190545,
+          "preview": "5882 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 ONC, CDNA, ETON, BLLN, LLY"
+        }
+      ],
+      "preview": "5882 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 ONC, CDNA, ETON, BLLN, SUPN \u00b7 5882 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 ONC, CDNA, ETON, BLLN, LLY \u00b7 5882 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 ONC, CDNA, ETON, BLLN, LLY \u00b7 5882 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 ONC, CDNA, ETON, BLLN, LLY \u00b7 5882 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 ONC, CDNA, ETON, BLLN, LLY"
     }
   ],
   "day_board": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"
