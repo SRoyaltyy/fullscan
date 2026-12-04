@@ -2068,6 +2068,14 @@
       "manifest": "research/input_freeze/2026-12-04/manifest.json"
     },
     {
+      "path": "01_daily/2026-12-04_preopen_qc.json",
+      "at": "2026-12-04T13:49:11-05:00",
+      "commit_msg": "auto: pre-open leftover sweep [2026-12-04_1849]",
+      "workflow": "Pre-Open ALL (predictive one-shot)",
+      "run_id": "47397791764",
+      "manifest": "research/input_freeze/2026-12-04/manifest.json"
+    },
+    {
       "path": "data/day_board/2026-12-04.json",
       "at": "2026-12-04T13:49:19-05:00",
       "commit_msg": "auto: land join [2026-12-04]",
