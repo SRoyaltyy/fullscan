@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T05:12:00.157013-05:00",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T04:52:19.428386-05:00",
   "phase": "morning_overlay",
   "export": "finviz_2026-12-03.csv",
   "n_tickers": 11786,
@@ -8876,211 +8876,219 @@
   ],
   "ticker_news": [
     {
-      "time": "1 min",
-      "title": "Elon Musk just perfectly explained why bitcoin prices have plunged",
-      "url": "https://finance.yahoo.com/markets/crypto/article/elon-musk-just-perfectly-explained-why-bitcoin-prices-have-plunged-101006041.html",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "TSLA"
-      ]
-    },
-    {
-      "time": "4 min",
-      "title": "Centrica and X-energy First to be Accepted into United Kingdom's Advanced Nuclear Pipeline",
-      "url": "/news/429506/centrica-and-x-energy-first-to-be-accepted-into-united-kingdoms-advanced-nuclear-pipeline",
-      "source": "GlobeNewswire",
-      "tickers": [
-        "XE"
-      ]
-    },
-    {
-      "time": "9 min",
-      "title": "Anthropic stock eyes an all-time high",
-      "url": "https://finance.yahoo.com/markets/stocks/article/anthropic-stock-eyes-an-all-time-high-100233168.html",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "ANT"
-      ]
-    },
-    {
-      "time": "11 min",
-      "title": "Stock market today: Dow futures, S&P 500 and Nasdaq futures fall ahead of Nvidia CEO hearing",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html",
-      "source": "Yahoo Finance",
+      "time": "2 min",
+      "title": "Nvidia Stock Drops. It's More Than Just Huang's Bruising Trip to Congress.",
+      "url": "https://www.barrons.com/articles/nvidia-stock-price-jensen-huang-8c94c0fb?mod=bar_FV",
+      "source": "Barrons.com",
       "tickers": [
         "NVDA"
       ]
     },
     {
-      "time": "12 min",
-      "title": "Dollar General leads eclectic batch of earnings",
-      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-nasdaq-s-p-500-cybersecruity-encryption-warning-jensen-huang-public-hearing/card/dollar-general-leads-eclectic-batch-of-earnings-OsuRIZL8C1gAHwU8GOEu?mod=mw_FV",
-      "source": "MarketWatch",
+      "time": "7 min",
+      "title": "Tesla leaves shareholders in the dark on potential SpaceX merger",
+      "url": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html",
+      "source": "Yahoo Finance",
       "tickers": [
-        "S",
-        "DG",
-        "DOCU",
-        "PATH",
-        "VEEV"
+        "SPCX",
+        "TSLA"
+      ]
+    },
+    {
+      "time": "9 min",
+      "title": "US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&P, Nasdaq, Wall Street",
+      "url": "/news/430107/us-stock-futures-fall-as-openai-revenue-concerns-and-bitcoin-sell-off-weigh-on-markets-ahead-of-jobs-report-dow-jones-sp-nasdaq-wall-street",
+      "source": "InvestorsHub",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "time": "10 min",
+      "title": "Jensen Huangs Grilling By Congress, AI Encryption Warning And Salesforce Results Kept Investors Busy",
+      "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-grilling-congress-ai-094208155.html",
+      "source": "Stocktwits",
+      "tickers": [
+        "CRM"
       ]
     },
     {
       "time": "12 min",
-      "title": "Stock Futures Mixed as Investors Await Huang Testimony",
-      "url": "https://www.wsj.com/finance/stocks/stock-futures-mixed-as-investors-await-huang-testimony-86de63a3?mod=wsj_FV",
-      "source": "The Wall Street Journal",
+      "title": "Kaplan Fox Encourages Millrose Properties, Inc. (MRP) Investors to Contact the Firm About Their Legal Rights Before December 8, 2026",
+      "url": "https://www.newsfilecorp.com/release/327170/Kaplan-Fox-Encourages-Millrose-Properties-Inc.-MRP-Investors-to-Contact-the-Firm-About-Their-Legal-Rights-Before-December-8-2026",
+      "source": "Newsfile",
+      "tickers": [
+        "MRP"
+      ]
+    },
+    {
+      "time": "18 min",
+      "title": "Number of billionaires surges past 3,000 as their wealth hits nearly $20 trillion",
+      "url": "https://finance.yahoo.com/economy/articles/number-billionaires-surges-past-3-093406740.html",
+      "source": "NY Post",
+      "tickers": [
+        "SPCX"
+      ]
+    },
+    {
+      "time": "27 min",
+      "title": "Walmart-owned Flipkart names Rohit Bhagat as CEO",
+      "url": "https://finance.yahoo.com/news/walmart-owned-flipkart-names-rohit-092437026.html",
+      "source": "Retail Insight Network",
+      "tickers": [
+        "WMT",
+        "BLK"
+      ]
+    },
+    {
+      "time": "27 min",
+      "title": "Kroger raises 2026 adjusted earnings outlook, affirms sales target",
+      "url": "https://finance.yahoo.com/news/kroger-raises-2026-adjusted-earnings-092434714.html",
+      "source": "Retail Insight Network",
+      "tickers": [
+        "KR"
+      ]
+    },
+    {
+      "time": "28 min",
+      "title": "CapitaLand Ascott enters deal to divest Sydney Central Hotel",
+      "url": "https://finance.yahoo.com/news/capitaland-ascott-enters-deal-divest-092325694.html",
+      "source": "Hotel Management Network",
+      "tickers": [
+        "CIGI"
+      ]
+    },
+    {
+      "time": "31 min",
+      "title": "OpenAI reportedly trails internal targets; Bitcoin slumps - whats moving markets",
+      "url": "https://finance.yahoo.com/markets/articles/openai-reportedly-trails-internal-targets-092014650.html",
+      "source": "Investing.com",
       "tickers": [
         "NVDA"
       ]
     },
     {
       "time": "34 min",
-      "title": "Elon Musk Jokes Bitcoin Is Safe For Now as NSAs Post-Quantum Guidelines Trigger Industry Unease",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/elon-musk-jokes-bitcoin-safe-093722039.html",
-      "source": "Benzinga Prediction Markets",
+      "title": "National Grid secures $1.55bn to strengthen UK electricity network",
+      "url": "https://finance.yahoo.com/news/national-grid-secures-1-55bn-091756161.html",
+      "source": "Power Technology",
       "tickers": [
-        "NET",
+        "NGG"
+      ]
+    },
+    {
+      "time": "47 min",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears, with jobs report on deck",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "AMD",
+        "MU",
+        "NVDA",
         "ANT",
-        "AMZN",
-        "AAPL"
-      ]
-    },
-    {
-      "time": "36 min",
-      "title": "Huang to make public testimony; Salesforce shares slide - whats moving markets",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/huang-public-testimony-salesforce-shares-093519233.html",
-      "source": "Investing.com",
-      "tickers": [
-        "CRM",
-        "NVDA"
-      ]
-    },
-    {
-      "time": "37 min",
-      "title": "'Do not ignore this'  Big Tech warns world to adopt advanced encryption as AI advances",
-      "url": "https://ca.finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html",
-      "source": "Reuters",
-      "tickers": [
-        "ANT"
-      ]
-    },
-    {
-      "time": "37 min",
-      "title": "'Do not ignore this'  Big Tech warns world to adopt advanced encryption as AI advances",
-      "url": "https://finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html",
-      "source": "Reuters",
-      "tickers": [
-        "NET",
         "MSFT"
       ]
     },
     {
-      "time": "40 min",
-      "title": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger",
-      "url": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_FV",
-      "source": "MarketWatch",
-      "tickers": [
-        "BMNR"
-      ]
-    },
-    {
-      "time": "50 min",
-      "title": "IHG partners with Adilla to open voco Madinah East",
-      "url": "https://finance.yahoo.com/news/ihg-partners-adilla-open-voco-092127431.html",
-      "source": "Hotel Management Network",
-      "tickers": [
-        "IHG"
-      ]
-    },
-    {
-      "time": "56 min",
-      "title": "Indias Chalet Hotels plans 50% workforce growth by 2030  report",
-      "url": "https://finance.yahoo.com/real-estate/articles/india-chalet-hotels-plans-50-091458921.html",
-      "source": "Hotel Management Network",
-      "tickers": [
-        "MAR"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "Biohaven and SK Biopharmaceuticals Close Strategic Global Licensing Agreement for Kv7 Ion Channel Platform and Opakalim, Biohaven's Lead Candidate for Epilepsy",
-      "url": "/news/429503/biohaven-and-sk-biopharmaceuticals-close-strategic-global-licensing-agreement-for-kv7-ion-channel-platform-and-opakalim-biohavens-lead-candidate-for-epilepsy",
+      "time": "51 min",
+      "title": "KGC Shareholders Have Rights - If You Lost Money Investing in Kinross Gold Corporation Contact Robbins LLP for Information About Recovering Your Losses",
+      "url": "/news/430104/kgc-shareholders-have-rights-if-you-lost-money-investing-in-kinross-gold-corporation-contact-robbins-llp-for-information-about-recovering-your-losses",
       "source": "PR Newswire",
       "tickers": [
-        "BHVN"
+        "KGC"
       ]
     },
     {
-      "time": "1 hour",
-      "title": "After Marvells $80B Lumentum Bet, STMicroelectronics Snaps Up Photonics Startup: AAOI, COHR, LITE Gain Overnight",
-      "url": "https://finance.yahoo.com/technology/articles/marvell-80b-lumentum-bet-stmicroelectronics-090439685.html",
-      "source": "Stocktwits",
-      "tickers": [
-        "STM",
-        "LITE",
-        "AAOI",
-        "MRVL"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "FTSE 100 today: Stocks up after record close above Feb peak, miners lead",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/ftse-100-today-stocks-record-085208180.html",
-      "source": "Investing.com",
-      "tickers": [
-        "RIO"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "EBAY Stock Heads For 4th Year Of Gains: Morningstar Says eBays Capital Light Model, Advertising Boom Could Fuel More Upside",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ebay-stock-heads-4th-gains-085149137.html",
-      "source": "Stocktwits",
-      "tickers": [
-        "EBAY"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "707 Cayman Holdings (Nasdaq: JEM) and Lingcrest Ltd. Sign Non-Binding Memorandum of Understanding to Explore Establishing International Garment Supply Chain Investment Fund",
-      "url": "/news/429501/707-cayman-holdings-nasdaq-jem-and-lingcrest-ltd-sign-non-binding-memorandum-of-understanding-to-explore-establishing-international-garment-supply-chain-investment-fund",
-      "source": "GlobeNewswire",
-      "tickers": [
-        "JEM"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "Deutsche Bank initiates Buy on Admiral, Hold on Sabre amid UK motor market outlook",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-initiates-buy-admiral-084331801.html",
-      "source": "Investing.com",
-      "tickers": [
-        "DB",
-        "SABR"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "Stock Market Today: Nasdaq to climb as cybersecurity stocks jump after encryption warning; Dow and S&P 500 set to slip; Jensen Huang faces grilling in public hearing: live updates",
-      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-nasdaq-s-p-500-cybersecruity-encryption-warning-jensen-huang-public-hearing?mod=mw_FV",
+      "time": "51 min",
+      "title": "OpenAI is missing internal revenue targets, and its futures price is falling as a result",
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-nasdaq-leads-dow-sp500-lower-ai-jitters-nvidia-slide-haung-testimony-jobs-data/card/openai-is-missing-internal-revenue-targets-and-its-futures-price-is-falling-as-a-result-99fH7c5FqVz95hCxBTA1?mod=mw_FV",
       "source": "MarketWatch",
       "tickers": [
+        "NVDA",
+        "ANT"
+      ]
+    },
+    {
+      "time": "52 min",
+      "title": "CoStar Data Shows Midlands Accounting for Two Thirds of UK Big-Box Take-Up in 2026",
+      "url": "/news/430105/costar-data-shows-midlands-accounting-for-two-thirds-of-uk-big-box-take-up-in-2026",
+      "source": "Business Wire",
+      "tickers": [
+        "CSGP"
+      ]
+    },
+    {
+      "time": "52 min",
+      "title": "Navan Becomes First TMC to Offer British Airways' Latest NDC Connection",
+      "url": "/news/430106/navan-becomes-first-tmc-to-offer-british-airways-latest-ndc-connection",
+      "source": "Business Wire",
+      "tickers": [
+        "NAVN"
+      ]
+    },
+    {
+      "time": "52 min",
+      "title": "Aegis Advances Work with Quantum eMotion on Post-Quantum Security for Battery Storage Communications as NSA Urges Immediate Post-Quantum Migration",
+      "url": "https://www.newsfilecorp.com/release/327244/Aegis-Advances-Work-with-Quantum-eMotion-on-PostQuantum-Security-for-Battery-Storage-Communications-as-NSA-Urges-Immediate-PostQuantum-Migration",
+      "source": "Newsfile",
+      "tickers": [
+        "QNC"
+      ]
+    },
+    {
+      "time": "55 min",
+      "title": "M, KR, DG Stocks Head For Red Week: Turnaround Playbooks Put To Test As Store Closures, Rural Expansion Take Center Stage Entering 2027",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/m-kr-dg-stocks-head-085625316.html",
+      "source": "Stocktwits",
+      "tickers": [
+        "DG",
+        "M",
+        "KR"
+      ]
+    },
+    {
+      "time": "57 min",
+      "title": "Morgan Stanley starts Nexi at Underweight, warns bank ties are curbing growth",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-starts-nexi-underweight-085434838.html",
+      "source": "Investing.com",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "Neocloud Stocks Emerge From Bloodbath In December  Have AI Cloud Fears Eased?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/neocloud-stocks-emerge-bloodbath-december-084859825.html",
+      "source": "Stocktwits",
+      "tickers": [
+        "CRWV",
+        "NVDA",
         "ANT"
       ]
     },
     {
       "time": "1 hour",
-      "title": "Nasdaq poised for gains after tech companies urge for advanced encryption",
-      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-nasdaq-s-p-500-cybersecruity-encryption-warning-jensen-huang-public-hearing/card/nasdaq-poised-for-gains-after-tech-companies-urge-for-advanced-encryption-s98DaNfvevov7yQQXhov?mod=mw_FV",
-      "source": "MarketWatch",
+      "title": "Shell takes FID on Teja-Pepulut and Temu-Inai gas fields in Malaysia",
+      "url": "https://finance.yahoo.com/news/shell-takes-fid-teja-pepulut-084119087.html",
+      "source": "Offshore Technology",
       "tickers": [
-        "ANT"
+        "SHEL"
       ]
     },
     {
       "time": "1 hour",
-      "title": "European shares pause after five-day streak on tech fatigue",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-pause-five-day-083723842.html",
+      "title": "Berenberg downgrades Sanofi to Hold as Insmed deal poses near-term execution risks",
+      "url": "https://finance.yahoo.com/healthcare/articles/berenberg-downgrades-sanofi-hold-insmed-084056899.html",
+      "source": "Investing.com",
+      "tickers": [
+        "SNY",
+        "INSM"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "European shares slip as AI doubts and Nvidia grilling snap six-day streak",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-slip-ai-doubts-084044560.html",
       "source": "Investing.com",
       "tickers": [
         "NVDA"
@@ -9088,21 +9096,19 @@
     },
     {
       "time": "1 hour",
-      "title": "Tech Majors Commit To New Encryption Standard After Govt Push  Musk Calls It Very Important, Cloudflare CEO Says Do Not Ignore",
-      "url": "https://finance.yahoo.com/technology/ai/articles/tech-majors-commit-encryption-standard-083216516.html",
-      "source": "Stocktwits",
+      "title": "FTSE 100 today: Stocks edge up on defensives as U.S. payrolls loom",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ftse-100-today-stocks-edge-084042172.html",
+      "source": "Investing.com",
       "tickers": [
-        "NET",
-        "ANT",
-        "MSFT",
-        "AMZN",
-        "AAPL"
+        "AZN",
+        "SNN",
+        "HLN"
       ]
     },
     {
       "time": "1 hour",
-      "title": "Asian tech firms lead markets higher as traders brush off Wall St swoon",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-tech-firms-lead-markets-024110827.html",
+      "title": "Asian tech sinks as ChatGPT report sparks fresh AI panic",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/most-asian-stocks-build-gains-024809051.html",
       "source": "AFP",
       "tickers": [
         "NVDA"
@@ -9110,205 +9116,110 @@
     },
     {
       "time": "1 hour",
-      "title": "HPE Accelerates Secure, Self-Driving Networking With New Agentic AI and Security Innovations",
-      "url": "/news/429505/hpe-accelerates-secure-self-driving-networking-with-new-agentic-ai-and-security-innovations",
-      "source": "Business Wire",
+      "title": "Alvotech Receives U.S. FDA Approval for AVT06, its Biosimilar to Eylea",
+      "url": "/news/430103/alvotech-receives-us-fda-approval-for-avt06-its-biosimilar-to-eylea",
+      "source": "GlobeNewswire",
       "tickers": [
-        "HPE"
+        "ALVO"
       ]
     },
     {
       "time": "1 hour",
-      "title": "Marvell pivots scale-up strategy to Ethernet, sidelining UALink",
-      "url": "https://www.digitimes.com/news/a20261203PD232/ethernet-marvell-2027-earnings-broadcom.html",
-      "source": "DigiTimes",
+      "title": "Lifezone and KoBold agree to explore Musongati project in Burundi",
+      "url": "https://finance.yahoo.com/news/lifezone-kobold-agree-explore-musongati-081825613.html",
+      "source": "Mining Technology",
       "tickers": [
-        "MRVL"
+        "LZM"
       ]
     },
     {
       "time": "1 hour",
-      "title": "European shares gain on industrials, tech boost ahead of Huang testimony, economic data",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-gain-industrials-tech-082811434.html",
+      "title": "Zelestra secures $754m financing for three Texas solar projects",
+      "url": "https://finance.yahoo.com/news/zelestra-secures-754m-financing-three-081522516.html",
+      "source": "Power Technology",
+      "tickers": [
+        "META"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "STMicroelectronics to buy Portugals PICadvanced in photonics deal",
+      "url": "https://finance.yahoo.com/news/stmicroelectronics-buy-portugal-picadvanced-photonics-081245337.html",
+      "source": "Verdict",
+      "tickers": [
+        "STM"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "European shares slip on tech weakness, but set for weekly gain",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slip-tech-weakness-081030034.html",
       "source": "Reuters",
       "tickers": [
-        "NVDA"
+        "ASML"
       ]
     },
     {
       "time": "1 hour",
-      "title": "Nvidia CEO Jensen Huang to testify publicly as US chip inquiry widens",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-ceo-jensen-huang-testify-074548903.html",
+      "title": "Bill Gates warns Congress AI will soon beat people at most tasks and erase many jobs for good",
+      "url": "https://finance.yahoo.com/technology/article/bill-gates-warns-congress-ai-will-soon-beat-people-at-most-tasks-and-erase-many-jobs-for-good-080200172.html",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "MSFT"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "Self-Driving Tracked Vehicle Tested in Northern Sweden",
+      "url": "/news/430101/self-driving-tracked-vehicle-tested-in-northern-sweden",
+      "source": "GlobeNewswire",
+      "tickers": [
+        "ENRD"
+      ]
+    },
+    {
+      "time": "2 hours",
+      "title": "Whats next for Nvidia after Jensen Huangs Senate grilling?",
+      "url": "https://finance.yahoo.com/technology/articles/next-nvidia-jensen-huang-senate-074115168.html",
       "source": "Euronews",
       "tickers": [
         "NVDA"
       ]
     },
     {
-      "time": "1 hour",
-      "title": "Ayar Labs, MediaTek tape out multiple optical engines on TSMC's COUPE platform",
-      "url": "https://www.digitimes.com/news/a20261203PD216/mediatek-tsmc-design-optics-taiwan.html",
-      "source": "DigiTimes",
+      "time": "2 hours",
+      "title": "TD Cowen names under-the-radar biotech a top pick for 2027 on obesity drug",
+      "url": "https://finance.yahoo.com/healthcare/articles/td-cowen-names-under-radar-073428205.html",
+      "source": "Investing.com",
       "tickers": [
-        "TSM"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "FireBird Energy III and Talon Royalties II secure over $1bn in funding",
-      "url": "https://finance.yahoo.com/news/firebird-energy-iii-talon-royalties-082306625.html",
-      "source": "Offshore Technology",
-      "tickers": [
-        "FANG"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "Gas turbine delays boost SOFC advantage toward GW-scale deployment",
-      "url": "https://www.digitimes.com/news/a20261203PD223/data-center-component-fuel-capacity-infrastructure.html",
-      "source": "DigiTimes",
-      "tickers": [
-        "BE",
-        "TSLA",
-        "SPCX"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "American Bitcoin to receive up to $460M from Hut 8 in site-exit deal",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/american-bitcoin-receive-460m-hut-081210627.html",
-      "source": "Cryptonews",
-      "tickers": [
-        "HUT"
+        "RYM",
+        "RYTM"
       ]
     },
     {
       "time": "2 hours",
-      "title": "Philip Morris International Receives CDP 'Triple A' Rating for the 5th Time, Aligned with Its Efforts to Strengthen Business Resilience",
-      "url": "/news/429504/philip-morris-international-receives-cdp-triple-a-rating-for-the-5th-time-aligned-with-its-efforts-to-strengthen-business-resilience",
-      "source": "Business Wire",
-      "tickers": [
-        "PM"
-      ]
-    },
-    {
-      "time": "2 hours",
-      "title": "Think Academy Has Served More Than 30,000 Students Across 10 Countries and Regions",
-      "url": "/news/429500/think-academy-has-served-more-than-30000-students-across-10-countries-and-regions",
-      "source": "PR Newswire",
-      "tickers": [
-        "TAL"
-      ]
-    },
-    {
-      "time": "2 hours",
-      "title": "Jio and Accenture form US$480 million venture to sell Reliance-tested AI to US and European firms",
-      "url": "https://www.digitimes.com/news/a20261203VL202/reliance-meta-telecom-ceo-google.html",
-      "source": "DigiTimes",
-      "tickers": [
-        "ACN"
-      ]
-    },
-    {
-      "time": "2 hours",
-      "title": "SNOW Stock Heads For Second Green Week: Snowflakes AI Business Takes Off, But Analyst Flags Valuation Concerns",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/snow-stock-heads-second-green-080446355.html",
+      "title": "Amazon Reportedly Eyes Samsung And SKHY For Trainium4  Analyst Sees TSMC Moment In Memorys Next Downturn",
+      "url": "https://finance.yahoo.com/technology/ai/articles/amazon-reportedly-eyes-samsung-skhy-073142598.html",
       "source": "Stocktwits",
       "tickers": [
-        "SNOW"
+        "SKHY",
+        "TSM",
+        "AMZN"
       ]
     },
     {
       "time": "2 hours",
-      "title": "Commentary: What Buffett's 17-year bet on BYD teaches Asian manufacturing",
-      "url": "https://www.digitimes.com/news/a20261203VL224/byd-investment-manufacturing-business-asia.html",
+      "title": "Acer Medical, AItewan team up on Taiwan's first cloud-based medical imaging AI subscription platform on Microsoft Azure",
+      "url": "https://www.digitimes.com/news/a20261204PD211/acer-medical-medical-launch-taiwan-healthcare.html",
       "source": "DigiTimes",
       "tickers": [
-        "BRK-B",
-        "BRK-A"
+        "MSFT"
       ]
     },
     {
       "time": "2 hours",
-      "title": "Cathie Woods ARK Invest Sells Fintech Stock That Is Up 21% This Quarter, Trims NVDA, CRWD, PLTR Stakes",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-sells-080113502.html",
-      "source": "Stocktwits",
-      "tickers": [
-        "CRWD",
-        "NVDA",
-        "PLTR",
-        "TOST",
-        "CRSP"
-      ]
-    },
-    {
-      "time": "2 hours",
-      "title": "From Celebrating 'Micro-Occasions' to Becoming a Regular: OpenTable Reveals Brits Are Finding New Reasons to Dine Out in 2027",
-      "url": "/news/429498/from-celebrating-micro-occasions-to-becoming-a-regular-opentable-reveals-brits-are-finding-new-reasons-to-dine-out-in-2027",
-      "source": "PR Newswire",
-      "tickers": [
-        "BKNG"
-      ]
-    },
-    {
-      "time": "2 hours",
-      "title": "DSC Reports Third Quarter 2026 Unaudited Financial Results",
-      "url": "/news/429499/dsc-reports-third-quarter-2026-unaudited-financial-results",
-      "source": "GlobeNewswire",
-      "tickers": [
-        "DSC"
-      ]
-    },
-    {
-      "time": "2 hours",
-      "title": "Omdia: Global wearable band shipments rebound in 3Q26 as ASPs hit record highs",
-      "url": "/news/429502/omdia-global-wearable-band-shipments-rebound-in-3q26-as-asps-hit-record-highs",
-      "source": "Business Wire",
-      "tickers": [
-        "TTGT"
-      ]
-    },
-    {
-      "time": "2 hours",
-      "title": "Meta reportedly eyes TPU lease worth billions of dollars from Crux AI",
-      "url": "https://www.digitimes.com/news/a20261203PD226/meta-google-tpu-capacity.html",
-      "source": "DigiTimes",
-      "tickers": [
-        "GOOG",
-        "GOOGL"
-      ]
-    },
-    {
-      "time": "2 hours",
-      "title": "Commerce Secretary Lutnick to face Congress over Nvidia chip export controls",
-      "url": "https://www.digitimes.com/news/a20261203PD227/nvidia-donald-trump-bloomberg.html",
-      "source": "DigiTimes",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "time": "2 hours",
-      "title": "BHP and Lundin Greenlight $8.7 Billion Argentine Copper Mine",
-      "url": "https://finance.yahoo.com/energy/articles/bhp-lundin-greenlight-8-7-075000407.html",
-      "source": "Oilprice.com",
-      "tickers": [
-        "BHP"
-      ]
-    },
-    {
-      "time": "2 hours",
-      "title": "Nvidia server buyers reportedly face eight-week-plus delays as shipments halt for compliance rechecks",
-      "url": "https://www.digitimes.com/news/a20261203VL222/nvidia-jensen-huang-shipments-chips-nikkei.html",
-      "source": "DigiTimes",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "time": "2 hours",
-      "title": "Sandisk sees data centers taking 60% of NAND market",
-      "url": "https://www.digitimes.com/news/a20261203VL214/nand-market-nand-flash-demand-2027.html",
+      "title": "Sandisk CEO says shift to SLC could slow NAND supply growth",
+      "url": "https://www.digitimes.com/news/a20261204VL230/sandisk-nand-cloud-capacity-growth.html",
       "source": "DigiTimes",
       "tickers": [
         "SNDK"
@@ -9316,44 +9227,18 @@
     },
     {
       "time": "2 hours",
-      "title": "Chip Maker STMicroelectronics to Buy Photonics Specialist PICadvanced",
-      "url": "https://www.wsj.com/tech/chip-maker-stmicroelectronics-to-buy-photonics-specialist-picadvanced-2378843f?mod=wsj_FV",
-      "source": "The Wall Street Journal",
+      "title": "Stock Market Today: Nasdaq set to lead Dow and S&P 500 lower as AI jitters return after OpenAI report; Nvidia slides after Huang grilling; November jobs report on tap: live updates",
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-nasdaq-leads-dow-sp500-lower-ai-jitters-nvidia-slide-haung-testimony-jobs-data?mod=mw_FV",
+      "source": "MarketWatch",
       "tickers": [
-        "STM"
+        "NVDA",
+        "ANT"
       ]
     },
     {
       "time": "2 hours",
-      "title": "Beijing threatens to punish firms for playing by US rules",
-      "url": "https://finance.yahoo.com/economy/policy/articles/beijing-threatens-punish-firms-playing-073626596.html",
-      "source": "IntelliNews",
-      "tickers": [
-        "JD"
-      ]
-    },
-    {
-      "time": "2 hours",
-      "title": "UBS downgrades Aumovio to Neutral, cuts price target on 2027 earnings risks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ubs-downgrades-aumovio-neutral-cuts-073134662.html",
-      "source": "Investing.com",
-      "tickers": [
-        "UBS"
-      ]
-    },
-    {
-      "time": "2 hours",
-      "title": "Tesla reportedly scraps AI4.5 vehicle chip, leaving gap in self-driving hardware roadmap",
-      "url": "https://www.digitimes.com/news/a20261203VL223/tesla-hardware-vehicle-chips-switch.html",
-      "source": "DigiTimes",
-      "tickers": [
-        "TSLA"
-      ]
-    },
-    {
-      "time": "2 hours",
-      "title": "Jensen Huang, Nvidia General Counsel Testimonies Show Alarming Cluelessness Over China Threats; Cathie Wood Trims NVDA Stake",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-nvidia-general-counsel-071946151.html",
+      "title": "NVDA Stock Tumbles Overnight: Morningstar Says Nvidias November Selloff Sent Shockwaves Through ETFs",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-stock-tumbles-overnight-morningstar-072003967.html",
       "source": "Stocktwits",
       "tickers": [
         "NVDA"
@@ -9361,368 +9246,491 @@
     },
     {
       "time": "2 hours",
-      "title": "AEO Stock Slumps 9% Overnight After Q3 Miss: American Eagle Bets On Aerie And Offline To Drive Holiday Sales",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/aeo-stock-slumps-9-overnight-071312882.html",
-      "source": "Stocktwits",
+      "title": "Millions Manage Diabetes With DexComWhy Is Wall Street Ignoring It?",
+      "url": "https://finance.yahoo.com/healthcare/articles/millions-manage-diabetes-dexcom-why-071547091.html",
+      "source": "Investing.com",
       "tickers": [
-        "AEO"
+        "DXCM"
       ]
     },
     {
-      "time": "3 hours",
-      "title": "Just - Evotec Biologics to Develop J.CHO High Expression System for Development of Novel Oncology Biologic",
-      "url": "/news/429492/just-evotec-biologics-to-develop-jcho-high-expression-system-for-development-of-novel-oncology-biologic",
-      "source": "PR Newswire",
+      "time": "2 hours",
+      "title": "Zero Debt at 15x Earnings: Inside the Payroll Stock Wall Street Missed",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/zero-debt-15x-earnings-inside-071453805.html",
+      "source": "Investing.com",
       "tickers": [
-        "EVO"
+        "NOW",
+        "PAYC"
       ]
     },
     {
-      "time": "3 hours",
-      "title": "IQM Quantum Computers Plc's new shares subscribed for under ESOP 1, ESOP 2, and ESOP 3 have been registered with the Finnish Trade Register",
-      "url": "/news/429490/iqm-quantum-computers-plcs-new-shares-subscribed-for-under-esop-1-esop-2-and-esop-3-have-been-registered-with-the-finnish-trade-register",
-      "source": "GlobeNewswire",
-      "tickers": [
-        "IQMX"
-      ]
-    },
-    {
-      "time": "3 hours",
-      "title": "STMicroelectronics to expand silicon-photonics design and development capabilities with the acquisition of PICadvanced",
-      "url": "/news/429491/stmicroelectronics-to-expand-silicon-photonics-design-and-development-capabilities-with-the-acquisition-of-picadvanced",
-      "source": "GlobeNewswire",
-      "tickers": [
-        "STM"
-      ]
-    },
-    {
-      "time": "3 hours",
-      "title": "Stagwell (STGW) to Acquire Future B2B, the Business-to-Business Media and Marketing Division of Future PLC",
-      "url": "/news/429493/stagwell-stgw-to-acquire-future-b2b-the-business-to-business-media-and-marketing-division-of-future-plc",
-      "source": "ACCESSWIRE",
-      "tickers": [
-        "STGW"
-      ]
-    },
-    {
-      "time": "3 hours",
-      "title": "InterContinental Hotels Group PLC Announces Transaction in Own Shares - December 03",
-      "url": "/news/429494/intercontinental-hotels-group-plc-announces-transaction-in-own-shares-december-03",
+      "time": "2 hours",
+      "title": "InterContinental Hotels Group PLC Announces Transaction in Own Shares - December 04",
+      "url": "/news/430100/intercontinental-hotels-group-plc-announces-transaction-in-own-shares-december-04",
       "source": "ACCESSWIRE",
       "tickers": [
         "IHG"
       ]
     },
     {
-      "time": "3 hours",
-      "title": "BB Stock Eyes Best Year Since 2003: Traders See A BlackBerry Payday In Trumps Push To Guard US Secrets",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/bb-stock-eyes-best-since-065423306.html",
+      "time": "2 hours",
+      "title": "Passport Portfolio: Wall Street Weathers Nvidia Fallout This Week As Korean Stocks Lead Asian Peers Amid AI Frenzy",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/passport-portfolio-wall-street-weathers-065401303.html",
       "source": "Stocktwits",
       "tickers": [
-        "BB",
-        "MSFT",
-        "AMZN",
-        "AAPL"
-      ]
-    },
-    {
-      "time": "3 hours",
-      "title": "OpenAI reverses course, keeps GPT-6 models on SpaceX's Grok Build",
-      "url": "https://www.digitimes.com/news/a20261203PD230/openai-spacex-elon-musk.html",
-      "source": "DigiTimes",
-      "tickers": [
-        "TSLA",
-        "SPCX"
-      ]
-    },
-    {
-      "time": "3 hours",
-      "title": "J.P. Morgan turns cautious on European Pharma, names top picks for 2027",
-      "url": "https://finance.yahoo.com/healthcare/articles/j-p-morgan-says-eu-064938029.html",
-      "source": "Investing.com",
-      "tickers": [
-        "AZN",
-        "NVS"
-      ]
-    },
-    {
-      "time": "3 hours",
-      "title": "Malaysia: TotalEnergies Approves Teja and Pepulut Gas Development to Supply Malaysia LNG",
-      "url": "/news/429496/malaysia-totalenergies-approves-teja-and-pepulut-gas-development-to-supply-malaysia-lng",
-      "source": "Business Wire",
-      "tickers": [
-        "TTE"
-      ]
-    },
-    {
-      "time": "3 hours",
-      "title": "TotalEnergies SE UK Regulatory Announcement: Malaysia: TotalEnergies Approves Teja and Pepulut Gas Development to Supply Malaysia LNG",
-      "url": "/news/429497/totalenergies-se-uk-regulatory-announcement-malaysia-totalenergies-approves-teja-and-pepulut-gas-development-to-supply-malaysia-lng",
-      "source": "Business Wire",
-      "tickers": [
-        "TTE"
-      ]
-    },
-    {
-      "time": "3 hours",
-      "title": "Taiwan motorcycle sales cool in November as Gogoro gains ground",
-      "url": "https://www.digitimes.com/news/a20261203PD218/gogoro-electric-two-wheelers-motorcycle-sales-taiwan-market.html",
-      "source": "DigiTimes",
-      "tickers": [
-        "GGR"
-      ]
-    },
-    {
-      "time": "3 hours",
-      "title": "Nayax Accelerates Amusement Growth in Japan Through Partnership with Digital Garage Group and Wide Leisure",
-      "url": "/news/429489/nayax-accelerates-amusement-growth-in-japan-through-partnership-with-digital-garage-group-and-wide-leisure",
-      "source": "GlobeNewswire",
-      "tickers": [
-        "NYAX"
-      ]
-    },
-    {
-      "time": "3 hours",
-      "title": "IFF Opens Mumbai Scent Creative Center to Accelerate Fragrance Innovation for India's Fast-Growing Market",
-      "url": "/news/429495/iff-opens-mumbai-scent-creative-center-to-accelerate-fragrance-innovation-for-indias-fast-growing-market",
-      "source": "Business Wire",
-      "tickers": [
-        "IFF"
-      ]
-    },
-    {
-      "time": "3 hours",
-      "title": "Stocks up for sixth day, but Nvidia and Fed concerns temper mood",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-market-rebound-battles-sixth-014751368.html",
-      "source": "Reuters",
-      "tickers": [
+        "EWY",
         "NVDA"
       ]
     },
     {
       "time": "3 hours",
-      "title": "BitGo Appoints Former Uphold CFO Lee Hansen as New Finance Chief",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/bitgo-appoints-former-uphold-cfo-062233568.html",
-      "source": "CoinGape",
+      "title": "Metaplanet May Sell 6,600 Bitcoin: Is It Following Strategy's Playbook or Panicking?",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/metaplanet-may-sell-6-600-064246904.html",
+      "source": "BeInCrypto",
       "tickers": [
-        "BTGO"
+        "MSTR",
+        "STRC"
       ]
     },
     {
       "time": "3 hours",
-      "title": "CoreWeave And Nebius Have Struck Gold While Other Neoclouds Have Already Failed, Says Dylan Patel",
-      "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-nebius-struck-gold-while-061758252.html",
+      "title": "Citi Names Top Picks as European Utilities Enter a Year of Relative Winners",
+      "url": "https://finance.yahoo.com/energy/articles/citi-names-top-picks-european-063405456.html",
+      "source": "Investing.com",
+      "tickers": [
+        "C",
+        "FER"
+      ]
+    },
+    {
+      "time": "3 hours",
+      "title": "SEALSQ Provides Update regarding its LOI to Acquire QuintessenceLabs",
+      "url": "/news/430099/sealsq-provides-update-regarding-its-loi-to-acquire-quintessencelabs",
+      "source": "GlobeNewswire",
+      "tickers": [
+        "LAES"
+      ]
+    },
+    {
+      "time": "3 hours",
+      "title": "UMC Reports Sales for November 2026",
+      "url": "https://www.businesswire.com/news/home/20261203841058/en/",
+      "source": "Business Wire",
+      "tickers": [
+        "UMC"
+      ]
+    },
+    {
+      "time": "3 hours",
+      "title": "DOCU Stock Rises Overnight: CEO Touts DocuSign As The Agreement Infrastructure For Enterprise AI Agents",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/docu-stock-rises-overnight-ceo-061820488.html",
       "source": "Stocktwits",
       "tickers": [
-        "NBIS",
-        "CRWV"
+        "DOCU"
+      ]
+    },
+    {
+      "time": "3 hours",
+      "title": "Bitcoin price outlook: How will quantum cryptography concerns play out?",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-price-outlook-quantum-cryptography-061020920.html",
+      "source": "Investing.com",
+      "tickers": [
+        "ANT"
+      ]
+    },
+    {
+      "time": "3 hours",
+      "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-crwv-orcl-amd-avgo-061013471.html",
+      "source": "Stocktwits",
+      "tickers": [
+        "CRWV",
+        "AMD",
+        "ORCL",
+        "AVGO",
+        "NVDA"
+      ]
+    },
+    {
+      "time": "3 hours",
+      "title": "WULF Stock Slumps 4% Overnight: Anthropic Partner TeraWulf Reportedly Looks To Raise $5B In Bonds",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wulf-stock-slumps-4-overnight-060948730.html",
+      "source": "Stocktwits",
+      "tickers": [
+        "WULF",
+        "ANT"
+      ]
+    },
+    {
+      "time": "3 hours",
+      "title": "Toyota hesitation reportedly sets back MediaTek-Denso auto chip project",
+      "url": "https://www.digitimes.com/news/a20261204VL228/toyota-denso-automotive-chips-market.html",
+      "source": "DigiTimes",
+      "tickers": [
+        "TSLA",
+        "TM"
+      ]
+    },
+    {
+      "time": "3 hours",
+      "title": "Anthropic Wins Nasdaq-100 Spot: So Why Is ANT Stock Falling on Overnight Markets?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-wins-nasdaq-100-spot-060402283.html",
+      "source": "BeInCrypto",
+      "tickers": [
+        "ANT",
+        "SPCX",
+        "JPM"
+      ]
+    },
+    {
+      "time": "3 hours",
+      "title": "Molecular Partners Presents Encouraging Initial Data from ongoing Phase 1/2a Trial of DLL3 Radio-DARPin MP0712 at NACLC 2026, Supporting Continued Dose Escalation",
+      "url": "/news/430098/molecular-partners-presents-encouraging-initial-data-from-ongoing-phase-12a-trial-of-dll3-radio-darpin-mp0712-at-naclc-2026-supporting-continued-dose-escalation",
+      "source": "GlobeNewswire",
+      "tickers": [
+        "MOLN"
+      ]
+    },
+    {
+      "time": "3 hours",
+      "title": "What 188 answers reveal about Jensen Huang's Senate testimony",
+      "url": "https://www.digitimes.com/news/a20261204VL227/nvidia-jensen-huang-donald-trump-recall-security.html",
+      "source": "DigiTimes",
+      "tickers": [
+        "NVDA"
       ]
     },
     {
       "time": "3 hours",
       "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-061428524.html",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-055839508.html",
       "source": "Benzinga Prediction Markets",
       "tickers": [
+        "NVDA",
         "SPY"
       ]
     },
     {
-      "time": "4 hours",
-      "title": "Nvidia agreed to keep key tech outside US to secure China's approval of Mellanox deal, lawmaker says",
-      "url": "https://finance.yahoo.com/technology/articles/nvidia-agreed-keep-key-tech-060811995.html",
-      "source": "Reuters",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "time": "4 hours",
-      "title": "BW LPG Limited Ex-dividend Q3 2026",
-      "url": "https://www.businesswire.com/news/home/20261202370401/en/",
-      "source": "Business Wire",
-      "tickers": [
-        "BWLP"
-      ]
-    },
-    {
-      "time": "4 hours",
-      "title": "Lockheed Martin Introduces JASSM ACE GL - A More Affordable, Adaptable, High-Performance Cruise Missile",
-      "url": "/news/429488/lockheed-martin-introduces-jassm-ace-gl-a-more-affordable-adaptable-high-performance-cruise-missile",
-      "source": "PR Newswire",
-      "tickers": [
-        "LMT"
-      ]
-    },
-    {
-      "time": "4 hours",
-      "title": "Why Is Samsung's NAND Revenue Surging? AI Servers Explain It",
-      "url": "https://finance.yahoo.com/technology/ai/articles/why-samsungs-nand-revenue-surging-055829180.html",
+      "time": "3 hours",
+      "title": "S&P 500 Inclusion Could Force $11.7 Billion Into Cheniere Stock",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-inclusion-could-force-055248882.html",
       "source": "BeInCrypto",
       "tickers": [
-        "SKHY"
+        "ALAB",
+        "LNG"
       ]
     },
     {
       "time": "4 hours",
-      "title": "Apple plans OLED iPad Air expansion for 2027, but demand outlook is more cautious",
-      "url": "https://www.digitimes.com/news/a20261203PD219/apple-tablet-ipad-air-ipad-pro-expansion-2027.html",
-      "source": "DigiTimes",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "time": "4 hours",
-      "title": "Fundstrat's Tom Lee Sees Small Caps Leading In 2027 Even As Tech Comes 'Roaring Back'",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/fundstrats-tom-lee-sees-small-055346858.html",
-      "source": "Stocktwits",
-      "tickers": [
-        "BMNR"
-      ]
-    },
-    {
-      "time": "4 hours",
-      "title": "Jefferson Capital Announces Pricing of Secondary Public Offering and Concurrent Share Repurchase",
-      "url": "/news/429487/jefferson-capital-announces-pricing-of-secondary-public-offering-and-concurrent-share-repurchase",
-      "source": "GlobeNewswire",
-      "tickers": [
-        "JCAP"
-      ]
-    },
-    {
-      "time": "4 hours",
-      "title": "Morning Bid: Nvidia slides as Jensen twists and Teter totters",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/morning-bid-nvidia-slides-jensen-053529762.html",
-      "source": "Reuters",
+      "title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles to a 2-year low",
+      "url": "https://finance.yahoo.com/markets/articles/asian-shares-fall-us-stocks-053600516.html",
+      "source": "Associated Press",
       "tickers": [
         "NVDA"
       ]
     },
     {
       "time": "4 hours",
-      "title": "US tech companies tell organizations to migrate to advanced encryption 'as soon as possible'",
-      "url": "https://finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html",
+      "title": "Cathie Wood's ARK Invest Buys Stake In CRCL, COIN Stocks Amid Crypto Selloff, Offloads Technology Stocks For A Second Day",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-woods-ark-invest-buys-053301570.html",
+      "source": "Stocktwits",
+      "tickers": [
+        "NET",
+        "CRCL",
+        "PLTR",
+        "ARKB",
+        "ARKK"
+      ]
+    },
+    {
+      "time": "4 hours",
+      "title": "JPMorgan Sees Near-Term Bitcoin and Gold Recovery as Momentum Traders Cover Shorts",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/jpmorgan-sees-near-term-bitcoin-052600259.html",
+      "source": "CryptoProwl",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "time": "4 hours",
+      "title": "SpaceXs Week Brings An Nvidia Orbital Computer And Tesla Merger Talks  But RKLB, FLY And ASTS Leave It In The Dust",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-week-brings-nvidia-orbital-052320911.html",
+      "source": "Stocktwits",
+      "tickers": [
+        "FLY",
+        "ASTS",
+        "RKLB",
+        "NVDA",
+        "SPCX"
+      ]
+    },
+    {
+      "time": "4 hours",
+      "title": "Metaplanet Opens Door to $400 Million Bitcoin Sale, Drops 100,000 BTC Target",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/metaplanet-opens-door-400-million-051900725.html",
+      "source": "CryptoProwl",
+      "tickers": [
+        "SUPA"
+      ]
+    },
+    {
+      "time": "4 hours",
+      "title": "India raises policy rate by a surprise 50 bps as inflation risks grow",
+      "url": "https://finance.yahoo.com/economy/policy/articles/india-raises-policy-rate-surprise-044638277.html",
       "source": "Reuters",
       "tickers": [
+        "HDB"
+      ]
+    },
+    {
+      "time": "4 hours",
+      "title": "OpenAI CFO Dismisses Concerns Post Anthropic IPO, Backs Investors Amid $45 Billion Cash Burn",
+      "url": "https://finance.yahoo.com/technology/ai/articles/openai-cfo-dismisses-concerns-post-050450218.html",
+      "source": "Benzinga Private Markets",
+      "tickers": [
+        "ANT"
+      ]
+    },
+    {
+      "time": "4 hours",
+      "title": "Anthropic To Join Nasdaq-100  Heres How It Stacks Up Against Market Giants",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-stacks-050130428.html",
+      "source": "Stocktwits",
+      "tickers": [
+        "ANT"
+      ]
+    },
+    {
+      "time": "4 hours",
+      "title": "8x8 Urges New Congress to Act on USF Contribution Reform as Proposed Factor Hits Record 48.3%",
+      "url": "https://www.businesswire.com/news/home/20261203988101/en/",
+      "source": "Business Wire",
+      "tickers": [
+        "EGHT"
+      ]
+    },
+    {
+      "time": "4 hours",
+      "title": "Cheetah Mobile Announces Third Quarter 2026 Unaudited Consolidated Financial Results",
+      "url": "/news/430096/cheetah-mobile-announces-third-quarter-2026-unaudited-consolidated-financial-results",
+      "source": "PR Newswire",
+      "tickers": [
+        "CMCM"
+      ]
+    },
+    {
+      "time": "4 hours",
+      "title": "AP Top Extended Financial Headlines at 12:36 a.m. EST",
+      "url": "https://finance.yahoo.com/economy/articles/ap-top-extended-financial-headlines-050000928.html",
+      "source": "Associated Press",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "time": "4 hours",
+      "title": "AP Top Financial News at 12:36 a.m. EST",
+      "url": "https://finance.yahoo.com/economy/articles/ap-top-financial-news-12-050000189.html",
+      "source": "Associated Press",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "time": "Dec-03",
+      "title": "SLS Stock Slips Overnight As 3 Directors Disclose Planned Share Sales  Bulls Bet A Second AML Drug Can Steal The Show At ASH",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sls-stock-slips-overnight-3-045903196.html",
+      "source": "Stocktwits",
+      "tickers": [
+        "SLS"
+      ]
+    },
+    {
+      "time": "Dec-03",
+      "title": "01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades",
+      "url": "https://finance.yahoo.com/technology/ai/articles/01-quantum-says-quantum-safe-045800244.html",
+      "source": "CryptoProwl",
+      "tickers": [
+        "NET",
         "ANT",
-        "AAPL",
         "ORCL"
       ]
     },
     {
-      "time": "4 hours",
-      "title": "Salesforce Stopped Sharing Agentforce Revenue  Heres Why",
-      "url": "https://finance.yahoo.com/technology/ai/articles/salesforce-stopped-sharing-agentforce-revenue-052903903.html",
+      "time": "Dec-03",
+      "title": "ARIDGE Makes Southeast Asian First Flight in Bali, Signs Strategic Partnership with Garuda Indonesia",
+      "url": "/news/430095/aridge-makes-southeast-asian-first-flight-in-bali-signs-strategic-partnership-with-garuda-indonesia",
+      "source": "GlobeNewswire",
+      "tickers": [
+        "XPEV"
+      ]
+    },
+    {
+      "time": "Dec-03",
+      "title": "Maybe Wed Like to See These Guys Broken Up: Elizabeth Warren Targets Nvidia as Polymarket Bettors Have Eyes on Jensen Huang",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/maybe-d-see-guys-broken-044453137.html",
+      "source": "Benzinga Prediction Markets",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "time": "Dec-03",
+      "title": "DASH Stock On Track For First Annual Loss In 3 Years: Hackers Use AI Tools To Steal DoorDash Customer Data",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/dash-stock-track-first-annual-044226845.html",
       "source": "Stocktwits",
       "tickers": [
-        "CRM"
+        "DASH",
+        "CART"
       ]
     },
     {
-      "time": "4 hours",
-      "title": "World stocks are mostly higher as the Nvidia inquiry widens in the US",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-nvidia-inquiry-052536701.html",
-      "source": "Associated Press",
+      "time": "Dec-03",
+      "title": "Philippine CPI eases more than expected in Nov, at lower end of c.bank range",
+      "url": "https://finance.yahoo.com/economy/articles/philippine-cpi-eases-more-expected-042324478.html",
+      "source": "Investing.com",
       "tickers": [
-        "SKHY",
-        "NVDA",
-        "TSM"
+        "PSI"
       ]
     },
     {
-      "time": "4 hours",
-      "title": "DayOne Data Centers moves to cut ties with Megaspeed unit after U.S. blacklist",
-      "url": "https://finance.yahoo.com/technology/ai/articles/dayone-data-centers-moves-cut-051621038.html",
+      "time": "Dec-03",
+      "title": "Mark Cuban and Dan Held Clash Over Bitcoin Miners' Breaking Point",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/mark-cuban-dan-held-clash-040300241.html",
+      "source": "BeInCrypto",
+      "tickers": [
+        "SPCX",
+        "TSLA"
+      ]
+    },
+    {
+      "time": "Dec-03",
+      "title": "Chinas MiniMax surges after release of new M4 AI model",
+      "url": "https://finance.yahoo.com/technology/ai/articles/china-minimax-surges-release-m4-040149086.html",
       "source": "Investing.com",
       "tickers": [
         "NVDA"
       ]
     },
     {
-      "time": "4 hours",
-      "title": "Jim Cramer Picks Micron Over SK Hynix  Analyst Sees NVDA And GOOG Driving 75% Of AI Memory Demand Next Year",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-picks-micron-over-051450509.html",
-      "source": "Stocktwits",
-      "tickers": [
-        "SKHY",
-        "MU",
-        "NVDA"
-      ]
-    },
-    {
-      "time": "5 hours",
-      "title": "Dollar hits 20-mth high on rate hike bets; yen on intervention watch",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-hits-20-mth-high-050423920.html",
-      "source": "Investing.com",
-      "tickers": [
-        "NVDA",
-        "DX"
-      ]
-    },
-    {
-      "time": "Dec-02",
-      "title": "Copper rebound faces ceiling as supply growth threatens to cap gains, ANZ says",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/copper-rebound-faces-ceiling-supply-045928825.html",
-      "source": "Investing.com",
-      "tickers": [
-        "HG"
-      ]
-    },
-    {
-      "time": "Dec-02",
-      "title": "South Korean chip rebound: key risks and what could derail the rally",
-      "url": "https://finance.yahoo.com/technology/articles/south-korean-chip-rebound-key-045852687.html",
-      "source": "Investing.com",
-      "tickers": [
-        "SKHY"
-      ]
-    },
-    {
-      "time": "Dec-02",
-      "title": "Reformation Announces Pricing of Upsized Secondary Offering of Shares of Common Stock",
-      "url": "/news/429486/reformation-announces-pricing-of-upsized-secondary-offering-of-shares-of-common-stock",
-      "source": "PR Newswire",
-      "tickers": [
-        "REF"
-      ]
-    },
-    {
-      "time": "Dec-02",
-      "title": "Economist Steve Hanke Warns Fed Tightening Could Burst AI Bubble And Slow Economy, CIBCs Chris Harvey Sees Less Hawkish Tone",
-      "url": "https://finance.yahoo.com/economy/policy/articles/economist-steve-hanke-warns-fed-043505106.html",
-      "source": "Stocktwits",
-      "tickers": [
-        "CM"
-      ]
-    },
-    {
-      "time": "Dec-02",
-      "title": "Asian stocks rise as Korea, Taiwan rally; Nvidia probe clouds AI trade",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rise-korea-taiwan-043244348.html",
-      "source": "Investing.com",
-      "tickers": [
-        "CRM",
-        "NVDA"
-      ]
-    },
-    {
-      "time": "Dec-02",
-      "title": "GME, EBAY Stocks In Focus: GameStops Game Informer Vault Auction Bid Reaches $100M On eBay",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/gme-ebay-stocks-focus-gamestop-042042185.html",
-      "source": "Stocktwits",
-      "tickers": [
-        "GME",
-        "EBAY"
-      ]
-    },
-    {
-      "time": "Dec-02",
-      "title": "Apple reportedly faces repair-parts shortages for iPhone Duo amid display complaints",
-      "url": "https://www.digitimes.com/news/a20261203VL212/apple-iphone-duo-retail-display-iphone.html",
+      "time": "Dec-03",
+      "title": "Tesla pivots to robots as Musk cuts car lineup",
+      "url": "https://www.digitimes.com/news/a20261204VL224/tesla-2026-robot-optimus-texas.html",
       "source": "DigiTimes",
       "tickers": [
-        "AAPL"
+        "TSLA"
+      ]
+    },
+    {
+      "time": "Dec-03",
+      "title": "AWS in talks with Samsung, SK Hynix for next-gen HBM",
+      "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html",
+      "source": "DigiTimes",
+      "tickers": [
+        "SKHY",
+        "AMZN"
+      ]
+    },
+    {
+      "time": "Dec-03",
+      "title": "Receipt of Nasdaq Notification Regarding Minimum Bid Price Deficiency",
+      "url": "/news/430094/receipt-of-nasdaq-notification-regarding-minimum-bid-price-deficiency",
+      "source": "PR Newswire",
+      "tickers": [
+        "GLXG"
+      ]
+    },
+    {
+      "time": "Dec-03",
+      "title": "Nvidia's Rubin ramp fuels MLCC supply crunch",
+      "url": "https://www.digitimes.com/news/a20261204VL218/nvidia-rubin-mlcc-production-expansion.html",
+      "source": "DigiTimes",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "time": "Dec-03",
+      "title": "Data analysis: What 23 senators actually asked Jensen Huang",
+      "url": "https://www.digitimes.com/news/a20261204VL220/nvidia-jensen-huang-chips-regulation-usa.html",
+      "source": "DigiTimes",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "time": "Dec-03",
+      "title": "Chip industry races to adopt agentic AI; Taiwan ranks second globally in adoption speed",
+      "url": "https://www.digitimes.com/news/a20261204PD212/funding-taiwan-adoption-design-mediatek.html",
+      "source": "DigiTimes",
+      "tickers": [
+        "MU"
+      ]
+    },
+    {
+      "time": "Dec-03",
+      "title": "Elon Musk Needles MKBHD on Head-Shaving Bet, Says Tesla Will Sell a Few Cybercabs in December: Crypto Punters Arent Convinced",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-needles-mkbhd-head-033055044.html",
+      "source": "Benzinga Prediction Markets",
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "time": "Dec-03",
+      "title": "GameStops Ryan Cohen Slams eBay For Halting Game Archive Auction At $100M: We Find It Neither Credible Nor Attractive",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/gamestop-ryan-cohen-slams-ebay-032418005.html",
+      "source": "Stocktwits",
+      "tickers": [
+        "EBAY",
+        "GME"
+      ]
+    },
+    {
+      "time": "Dec-03",
+      "title": "Xpeng bets its US$45,000 humanoid robots will out-earn its cars",
+      "url": "https://www.digitimes.com/news/a20261204VL221/robot-commercial-business-growth-ceo.html",
+      "source": "DigiTimes",
+      "tickers": [
+        "XPEV"
+      ]
+    },
+    {
+      "time": "Dec-03",
+      "title": "IBM Shares Rip As Tech Giants Back Post-Quantum Security Acceleration: Analyst Calls It A Real Moment For IBM",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ibm-shares-rip-tech-giants-032121295.html",
+      "source": "Stocktwits",
+      "tickers": [
+        "IBM",
+        "ANT",
+        "AMZN"
+      ]
+    },
+    {
+      "time": "Dec-03",
+      "title": "REX American Posts Record Third Quarter, But 45Z Credits Drive The Headline While The One Earth Expansion And Carbon Capture Timelines Slip",
+      "url": "/news/430089/rex-american-posts-record-third-quarter-but-45z-credits-drive-the-headline-while-the-one-earth-expansion-and-carbon-capture-timelines-slip",
+      "source": "Earnings Whispers",
+      "tickers": [
+        "REX"
+      ]
+    },
+    {
+      "time": "Dec-03",
+      "title": "Hovnanian's Margin Recovery Breaks Down: Gross Margin Misses Guidance, October Orders Fall 27%, And A Q1 Loss Is Now Expected",
+      "url": "/news/430090/hovnanians-margin-recovery-breaks-down-gross-margin-misses-guidance-october-orders-fall-27-and-a-q1-loss-is-now-expected",
+      "source": "Earnings Whispers",
+      "tickers": [
+        "HOV"
+      ]
+    },
+    {
+      "time": "Dec-03",
+      "title": "Destination XL's Recovery Stalls As October Slump, Cash Drain And FullBeauty Fight Overshadow September's Bright Spot",
+      "url": "/news/430091/destination-xls-recovery-stalls-as-october-slump-cash-drain-and-fullbeauty-fight-overshadow-septembers-bright-spot",
+      "source": "Earnings Whispers",
+      "tickers": [
+        "DXLG"
       ]
     }
   ],
@@ -9731,110 +9739,77 @@
     {
       "ticker": "AVGO",
       "expiry": "2026-12-04",
-      "spot": 340.36,
-      "atm_iv": 0.002,
-      "implied_move_pct": 0.01,
+      "spot": 344.08,
+      "atm_iv": 0.0078,
+      "implied_move_pct": 0.04,
       "put_call_oi": null,
       "meaning": "event volatility only; not direction"
     },
     {
       "ticker": "MU",
       "expiry": "2026-12-04",
-      "spot": 719.51,
-      "atm_iv": 0.002,
-      "implied_move_pct": 0.01,
+      "spot": 761.1,
+      "atm_iv": 0.0039,
+      "implied_move_pct": 0.02,
       "put_call_oi": null,
       "meaning": "event volatility only; not direction"
     },
     {
       "ticker": "COST",
       "expiry": "2026-12-04",
-      "spot": 1090.29,
-      "atm_iv": 0.0005,
-      "implied_move_pct": 0.0,
+      "spot": 1095.26,
+      "atm_iv": 0.001,
+      "implied_move_pct": 0.01,
       "put_call_oi": null,
       "meaning": "event volatility only; not direction"
     },
     {
       "ticker": "ORCL",
       "expiry": "2026-12-04",
-      "spot": 107.19,
-      "atm_iv": 0.0039,
-      "implied_move_pct": 0.02,
-      "put_call_oi": null,
-      "meaning": "event volatility only; not direction"
-    },
-    {
-      "ticker": "RY",
-      "expiry": "2026-12-18",
-      "spot": 188.4,
+      "spot": 107.69,
       "atm_iv": 0.0078,
-      "implied_move_pct": 0.16,
-      "put_call_oi": null,
-      "meaning": "event volatility only; not direction"
-    },
-    {
-      "ticker": "TD",
-      "expiry": "2026-12-18",
-      "spot": 117.31,
-      "atm_iv": 0.0156,
-      "implied_move_pct": 0.32,
+      "implied_move_pct": 0.04,
       "put_call_oi": null,
       "meaning": "event volatility only; not direction"
     },
     {
       "ticker": "ACN",
       "expiry": "2026-12-04",
-      "spot": 235.43,
+      "spot": 249.7,
       "atm_iv": 0.0039,
       "implied_move_pct": 0.02,
       "put_call_oi": null,
       "meaning": "event volatility only; not direction"
     },
     {
-      "ticker": "CM",
-      "expiry": "2026-12-18",
-      "spot": 105.29,
-      "atm_iv": 0.002,
+      "ticker": "CTAS",
+      "expiry": "2026-12-04",
+      "spot": 218.39,
+      "atm_iv": 0.0313,
+      "implied_move_pct": 0.16,
+      "put_call_oi": null,
+      "meaning": "event volatility only; not direction"
+    },
+    {
+      "ticker": "ADBE",
+      "expiry": "2026-12-04",
+      "spot": 217.81,
+      "atm_iv": 0.0039,
+      "implied_move_pct": 0.02,
+      "put_call_oi": null,
+      "meaning": "event volatility only; not direction"
+    },
+    {
+      "ticker": "SNPS",
+      "expiry": "2026-12-04",
+      "spot": 425.95,
+      "atm_iv": 0.0078,
       "implied_move_pct": 0.04,
       "put_call_oi": null,
       "meaning": "event volatility only; not direction"
     }
   ],
   "econ": [
-    {
-      "event": "Initial Jobless Claims",
-      "datetime": "2026-12-03T08:30:00",
-      "actual": null,
-      "previous": "189K",
-      "forecast": "195K",
-      "surprise": null,
-      "importance": 2,
-      "category": "",
-      "ticker": ""
-    },
-    {
-      "event": "ISM Services PMI",
-      "datetime": "2026-12-03T10:00:00",
-      "actual": null,
-      "previous": "54.5",
-      "forecast": "54.5",
-      "surprise": null,
-      "importance": 3,
-      "category": "",
-      "ticker": ""
-    },
-    {
-      "event": "Factory Orders MoM",
-      "datetime": "2026-12-03T10:00:00",
-      "actual": null,
-      "previous": "1.8%",
-      "forecast": "0.4%",
-      "surprise": null,
-      "importance": 2,
-      "category": "",
-      "ticker": ""
-    },
     {
       "event": "Non Farm Payrolls",
       "datetime": "2026-12-04T08:30:00",
@@ -10015,7 +9990,7 @@
       "event": "EIA Crude Oil Stocks Change",
       "datetime": "2026-12-09T10:30:00",
       "actual": null,
-      "previous": null,
+      "previous": "3.288M",
       "forecast": null,
       "surprise": null,
       "importance": 2,
@@ -10026,7 +10001,7 @@
       "event": "EIA Gasoline Stocks Change",
       "datetime": "2026-12-09T10:30:00",
       "actual": null,
-      "previous": null,
+      "previous": "1.138M",
       "forecast": null,
       "surprise": null,
       "importance": 2,
@@ -10241,6 +10216,39 @@
       "importance": 2,
       "category": "",
       "ticker": ""
+    },
+    {
+      "event": "NY Empire State Manufacturing Index",
+      "datetime": "2026-12-15T08:30:00",
+      "actual": null,
+      "previous": "7.80",
+      "forecast": null,
+      "surprise": null,
+      "importance": 2,
+      "category": "",
+      "ticker": ""
+    },
+    {
+      "event": "Net Long-term TIC Flows",
+      "datetime": "2026-12-15T16:00:00",
+      "actual": null,
+      "previous": "$155.3B",
+      "forecast": null,
+      "surprise": null,
+      "importance": 2,
+      "category": "",
+      "ticker": ""
+    },
+    {
+      "event": "API Crude Oil Stock Change",
+      "datetime": "2026-12-15T16:30:00",
+      "actual": null,
+      "previous": null,
+      "forecast": null,
+      "surprise": null,
+      "importance": 2,
+      "category": "",
+      "ticker": ""
     }
   ],
   "earnings": [
@@ -10249,71 +10257,55 @@
       "company": "Broadcom Inc",
       "datetime": "2026-12-09T16:30:00",
       "session": "AMC",
-      "mcap": 1618675.8658791836,
-      "eps_est": 3.8304
+      "mcap": 1570619.655443223,
+      "eps_est": 3.8281
     },
     {
       "ticker": "MU",
       "company": "Micron Technology Inc",
       "datetime": "2026-12-17T16:30:00",
       "session": "AMC",
-      "mcap": 942753.5917753306,
-      "eps_est": 38.255
+      "mcap": 930573.1400815694,
+      "eps_est": 38.2084
     },
     {
       "ticker": "COST",
       "company": "Costco Wholesale Corp",
       "datetime": "2026-12-10T16:30:00",
       "session": "AMC",
-      "mcap": 482490.2765772663,
-      "eps_est": 4.9275
+      "mcap": 490176.3961930683,
+      "eps_est": 4.9329
     },
     {
       "ticker": "ORCL",
       "company": "Oracle Corp",
       "datetime": "2026-12-14T16:30:00",
       "session": "AMC",
-      "mcap": 332140.9177947954,
+      "mcap": 317430.9244685311,
       "eps_est": 1.8894
-    },
-    {
-      "ticker": "RY",
-      "company": "Royal Bank Of Canada",
-      "datetime": "2026-12-03T08:30:00",
-      "session": "BMO",
-      "mcap": 260680.8,
-      "eps_est": 2.9017
-    },
-    {
-      "ticker": "TD",
-      "company": "Toronto Dominion Bank",
-      "datetime": "2026-12-03T08:30:00",
-      "session": "BMO",
-      "mcap": 198195.24087524414,
-      "eps_est": 1.7451
     },
     {
       "ticker": "ACN",
       "company": "Accenture plc",
       "datetime": "2026-12-17T08:30:00",
       "session": "BMO",
-      "mcap": 138539.34141528173,
-      "eps_est": 3.9478
+      "mcap": 147512.78734356273,
+      "eps_est": 3.9488
     },
     {
-      "ticker": "CM",
-      "company": "Canadian Imperial Bank Of Commerce",
-      "datetime": "2026-12-03T08:30:00",
+      "ticker": "CTAS",
+      "company": "Cintas Corp",
+      "datetime": "2026-12-17T08:30:00",
       "session": "BMO",
-      "mcap": 95599.1092312622,
-      "eps_est": 1.7646
+      "mcap": 86717.23,
+      "eps_est": 1.3658
     },
     {
       "ticker": "ADBE",
       "company": "Adobe Inc",
       "datetime": "2026-12-09T16:30:00",
       "session": "AMC",
-      "mcap": 85118.03778181608,
+      "mcap": 84639.98262492155,
       "eps_est": 6.3299
     },
     {
@@ -10321,7 +10313,7 @@
       "company": "Synopsys Inc",
       "datetime": "2026-12-08T16:30:00",
       "session": "AMC",
-      "mcap": 81675.53903170265,
+      "mcap": 79709.95941216031,
       "eps_est": 4.1207
     },
     {
@@ -10329,7 +10321,7 @@
       "company": "Nike Inc",
       "datetime": "2026-12-17T16:30:00",
       "session": "AMC",
-      "mcap": 52421.30399437865,
+      "mcap": 53594.10510819378,
       "eps_est": 0.3821
     },
     {
@@ -10337,23 +10329,15 @@
       "company": "Autozone Inc",
       "datetime": "2026-12-08T08:30:00",
       "session": "BMO",
-      "mcap": 51101.62,
+      "mcap": 50774.32220883214,
       "eps_est": 35.2426
-    },
-    {
-      "ticker": "VEEV",
-      "company": "Veeva Systems Inc",
-      "datetime": "2026-12-03T16:30:00",
-      "session": "AMC",
-      "mcap": 43702.43802757008,
-      "eps_est": 2.3443
     },
     {
       "ticker": "HEI",
       "company": "Heico Corp",
       "datetime": "2026-12-15T16:30:00",
       "session": "AMC",
-      "mcap": 41655.53,
+      "mcap": 43172.462135734524,
       "eps_est": 1.6461
     },
     {
@@ -10361,47 +10345,23 @@
       "company": "CIENA Corp",
       "datetime": "2026-12-10T08:30:00",
       "session": "BMO",
-      "mcap": 41295.9819717515,
+      "mcap": 39068.24829057146,
       "eps_est": 2.0771
-    },
-    {
-      "ticker": "KR",
-      "company": "Kroger Co",
-      "datetime": "2026-12-03T08:30:00",
-      "session": "BMO",
-      "mcap": 39687.559821606206,
-      "eps_est": 1.1639
     },
     {
       "ticker": "SUNB",
       "company": "Sunbelt Rentals Holdings Inc",
       "datetime": "2026-12-08T08:30:00",
       "session": "BMO",
-      "mcap": 33830.186380102525,
+      "mcap": 34018.67975350313,
       "eps_est": 1.2649
-    },
-    {
-      "ticker": "DG",
-      "company": "Dollar General Corp",
-      "datetime": "2026-12-03T08:30:00",
-      "session": "BMO",
-      "mcap": 30222.293158668734,
-      "eps_est": 1.4162
-    },
-    {
-      "ticker": "ULTA",
-      "company": "Ulta Beauty Inc",
-      "datetime": "2026-12-03T16:30:00",
-      "session": "AMC",
-      "mcap": 27757.3,
-      "eps_est": 5.6994
     },
     {
       "ticker": "DRI",
       "company": "Darden Restaurants Inc",
       "datetime": "2026-12-18T08:30:00",
       "session": "BMO",
-      "mcap": 27696.33,
+      "mcap": 27601.28584180104,
       "eps_est": 2.2584
     },
     {
@@ -10409,7 +10369,7 @@
       "company": "Jabil Inc",
       "datetime": "2026-12-16T08:30:00",
       "session": "BMO",
-      "mcap": 26412.94901384339,
+      "mcap": 26541.67,
       "eps_est": 4.0502
     },
     {
@@ -10417,23 +10377,15 @@
       "company": "Casey\\u0027s General Stores Inc",
       "datetime": "2026-12-08T16:30:00",
       "session": "AMC",
-      "mcap": 25940.86,
-      "eps_est": 5.7678
-    },
-    {
-      "ticker": "IOT",
-      "company": "Samsara Inc",
-      "datetime": "2026-12-03T16:30:00",
-      "session": "AMC",
-      "mcap": 24384.60572257487,
-      "eps_est": 0.1881
+      "mcap": 26263.529999999995,
+      "eps_est": 5.768
     },
     {
       "ticker": "LEN",
       "company": "Lennar Corp",
       "datetime": "2026-12-16T16:30:00",
       "session": "AMC",
-      "mcap": 18922.842482534485,
+      "mcap": 18922.207092711455,
       "eps_est": 1.4271
     },
     {
@@ -10441,7 +10393,7 @@
       "company": "Nordson Corp",
       "datetime": "2026-12-15T16:30:00",
       "session": "AMC",
-      "mcap": 18585.21,
+      "mcap": 18859.25,
       "eps_est": 3.455
     },
     {
@@ -10449,170 +10401,126 @@
       "company": "General Mills Inc",
       "datetime": "2026-12-17T08:30:00",
       "session": "BMO",
-      "mcap": 18045.69398934667,
-      "eps_est": 0.9399
-    },
-    {
-      "ticker": "DOCU",
-      "company": "DocuSign Inc",
-      "datetime": "2026-12-03T16:30:00",
-      "session": "AMC",
-      "mcap": 14780.247638811474,
-      "eps_est": 1.1804
+      "mcap": 18077.76953411939,
+      "eps_est": 0.9396
     },
     {
       "ticker": "SAIL",
       "company": "Sailpoint Inc",
       "datetime": "2026-12-08T08:30:00",
       "session": "BMO",
-      "mcap": 14015.88267759712,
+      "mcap": 15129.155457070485,
       "eps_est": 0.0797
-    },
-    {
-      "ticker": "BF-A",
-      "company": "Brown-Forman Corp",
-      "datetime": "2026-12-03T08:30:00",
-      "session": "BMO",
-      "mcap": 13478.84,
-      "eps_est": 0.4615
-    },
-    {
-      "ticker": "BF-B",
-      "company": "Brown-Forman Corp",
-      "datetime": "2026-12-03T08:30:00",
-      "session": "BMO",
-      "mcap": 13478.84,
-      "eps_est": 0.4627
     },
     {
       "ticker": "TOL",
       "company": "Toll Brothers Inc",
       "datetime": "2026-12-07T16:30:00",
       "session": "AMC",
-      "mcap": 13403.7,
+      "mcap": 13265.48,
       "eps_est": 4.8709
-    },
-    {
-      "ticker": "GWRE",
-      "company": "Guidewire Software Inc",
-      "datetime": "2026-12-03T16:30:00",
-      "session": "AMC",
-      "mcap": 12345.097260365204,
-      "eps_est": 0.7424
-    },
-    {
-      "ticker": "HRL",
-      "company": "Hormel Foods Corp",
-      "datetime": "2026-12-03T08:30:00",
-      "session": "BMO",
-      "mcap": 12146.24,
-      "eps_est": 0.3722
     },
     {
       "ticker": "LULU",
       "company": "Lululemon Athletica Inc",
       "datetime": "2026-12-08T16:30:00",
       "session": "AMC",
-      "mcap": 11949.778053132186,
-      "eps_est": 1.0104
+      "mcap": 11955.56629707179,
+      "eps_est": 1.0122
     },
     {
       "ticker": "FDS",
       "company": "Factset Research Systems Inc",
       "datetime": "2026-12-17T08:30:00",
       "session": "BMO",
-      "mcap": 11615.59,
+      "mcap": 11429.100000000002,
       "eps_est": 5.0046
-    },
-    {
-      "ticker": "COO",
-      "company": "Cooper Companies Inc",
-      "datetime": "2026-12-03T16:30:00",
-      "session": "AMC",
-      "mcap": 11321.85,
-      "eps_est": 1.0691
     },
     {
       "ticker": "TTC",
       "company": "Toro Co",
       "datetime": "2026-12-16T08:30:00",
       "session": "BMO",
-      "mcap": 10055.175216422675,
+      "mcap": 10092.06,
       "eps_est": 0.9767
     }
   ],
   "econ_today": [
     {
-      "event": "Initial Jobless Claims",
-      "datetime": "2026-12-03T08:30:00",
+      "event": "Non Farm Payrolls",
+      "datetime": "2026-12-04T08:30:00",
       "actual": null,
-      "previous": "189K",
-      "forecast": "195K",
-      "surprise": null,
-      "importance": 2,
-      "category": "",
-      "ticker": ""
-    },
-    {
-      "event": "ISM Services PMI",
-      "datetime": "2026-12-03T10:00:00",
-      "actual": null,
-      "previous": "54.5",
-      "forecast": "54.5",
+      "previous": "165K",
+      "forecast": "90K",
       "surprise": null,
       "importance": 3,
       "category": "",
       "ticker": ""
     },
     {
-      "event": "Factory Orders MoM",
-      "datetime": "2026-12-03T10:00:00",
+      "event": "Unemployment Rate",
+      "datetime": "2026-12-04T08:30:00",
       "actual": null,
-      "previous": "1.8%",
-      "forecast": "0.4%",
+      "previous": "4.1%",
+      "forecast": "4.1%",
+      "surprise": null,
+      "importance": 3,
+      "category": "",
+      "ticker": ""
+    },
+    {
+      "event": "Average Hourly Earnings MoM",
+      "datetime": "2026-12-04T08:30:00",
+      "actual": null,
+      "previous": "0.4%",
+      "forecast": "0.3%",
       "surprise": null,
       "importance": 2,
       "category": "",
       "ticker": ""
-    }
-  ],
-  "earnings_today": [
-    {
-      "ticker": "RY",
-      "company": "Royal Bank Of Canada",
-      "datetime": "2026-12-03T08:30:00",
-      "session": "BMO",
-      "mcap": 260680.8,
-      "eps_est": 2.9017
     },
     {
-      "ticker": "TD",
-      "company": "Toronto Dominion Bank",
-      "datetime": "2026-12-03T08:30:00",
-      "session": "BMO",
-      "mcap": 198195.24087524414,
-      "eps_est": 1.7451
+      "event": "Average Hourly Earnings YoY",
+      "datetime": "2026-12-04T08:30:00",
+      "actual": null,
+      "previous": "3.1%",
+      "forecast": "3%",
+      "surprise": null,
+      "importance": 2,
+      "category": "",
+      "ticker": ""
     },
     {
-      "ticker": "CM",
-      "company": "Canadian Imperial Bank Of Commerce",
-      "datetime": "2026-12-03T08:30:00",
-      "session": "BMO",
-      "mcap": 95599.1092312622,
-      "eps_est": 1.7646
+      "event": "Participation Rate",
+      "datetime": "2026-12-04T08:30:00",
+      "actual": null,
+      "previous": "61.9%",
+      "forecast": null,
+      "surprise": null,
+      "importance": 2,
+      "category": "",
+      "ticker": ""
+    },
+    {
+      "event": "Michigan Consumer Sentiment Prel",
+      "datetime": "2026-12-04T10:00:00",
+      "actual": null,
+      "previous": "51.5",
+      "forecast": "53",
+      "surprise": null,
+      "importance": 3,
+      "category": "",
+      "ticker": ""
     }
   ],
+  "earnings_today": [],
   "macro_gate": true,
-  "earnings_gate": true,
+  "earnings_gate": false,
   "size_gate": true,
   "calendar_entry_scale": 0.5,
-  "earnings_entry_tickers": [
-    "RY",
-    "TD",
-    "CM"
-  ],
+  "earnings_entry_tickers": [],
   "calendar_window_days": 16,
-  "econ_window_count": 202,
-  "earnings_window_count": 136,
-  "overlay_at": "2026-12-03T05:12:00.157013-05:00"
+  "econ_window_count": 181,
+  "earnings_window_count": 104,
+  "overlay_at": "2026-12-04T04:52:19.428386-05:00"
 }
