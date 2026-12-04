@@ -1,80 +1,8 @@
 [
   {
-    "title": "H.R.9496",
-    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9496",
-    "native_id": "H.R.9496",
-    "published_at": null,
-    "published_raw": "",
-    "summary": "End Tax Penalties on American Hostages Act",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congress.gov legislative status",
-      "jurisdiction": "US",
-      "family": "legislative_procedure"
-    },
-    "primary_source_id": "us-congress-76128ee9ff",
-    "n": 13754,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
-    "source_ids": [
-      "us-congress-76128ee9ff"
-    ]
-  },
-  {
-    "title": "H.R.5235",
-    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5235",
-    "native_id": "H.R.5235",
-    "published_at": null,
-    "published_raw": "",
-    "summary": "Skills-Based Federal Contracting Act of 2025",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congress.gov legislative status",
-      "jurisdiction": "US",
-      "family": "legislative_procedure"
-    },
-    "primary_source_id": "us-congress-76128ee9ff",
-    "n": 13755,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
-    "source_ids": [
-      "us-congress-76128ee9ff"
-    ]
-  },
-  {
-    "title": "H.R.1190",
-    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1190",
-    "native_id": "H.R.1190",
-    "published_at": null,
-    "published_raw": "",
-    "summary": "Expanding Access to Capital for Rural Job Creators Act",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congress.gov legislative status",
-      "jurisdiction": "US",
-      "family": "legislative_procedure"
-    },
-    "primary_source_id": "us-congress-76128ee9ff",
-    "n": 13756,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
-    "source_ids": [
-      "us-congress-76128ee9ff"
-    ]
-  },
-  {
-    "title": "USITC Makes Determinations in Five-Year (Sunset) Reviews Concerning Fluid End Blocks from China, Germany, India, and Italy",
-    "url": "https://www.usitc.gov/press_room/news_release/2026/er1202_69593.htm",
-    "native_id": "https://www.usitc.gov/press_room/news_release/2026/er1202_69593.htm",
+    "title": "USITC Votes to Continue Investigations On Railway Tank Cars and Parts Thereof from Mexico",
+    "url": "https://www.usitc.gov/press_room/news_release/2026/er1203_69601.htm",
+    "native_id": "https://www.usitc.gov/press_room/news_release/2026/er1203_69601.htm",
     "published_at": null,
     "published_raw": null,
     "summary": "",
@@ -88,65 +16,185 @@
       "family": "trade_and_judicial"
     },
     "primary_source_id": "us-itc-index",
-    "n": 13791,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "n": 14102,
+    "first_seen": "2026-12-04T13:33:50.301777+00:00",
+    "last_seen": "2026-12-04T13:33:50.301777+00:00",
     "source_ids": [
       "us-itc-index"
     ]
   },
   {
-    "title": "FCC Places RETN US LLC Communications Services on the Covered List",
-    "url": "https://www.fcc.gov/edoc/427678",
-    "native_id": "427678",
+    "title": "Teton Outfitters Recalls 509 and 509 for Polaris Youth Tactical 2.0 Helmets Due to Risk of Serious Injury from Lead Exposure; Violate Federal Lead Content Ban",
+    "url": "https://www.cpsc.gov/Recalls/2027/Teton-Outfitters-Recalls-509-and-509-for-Polaris-Youth-Tactical-2-0-Helmets-Due-to-Risk-of-Serious-Injury-from-Lead-Exposure-Violate-Federal-Lead-Content-Ban",
+    "native_id": "https://www.cpsc.gov/_99c5ca0e-b59b-4f50-a1e7-e6632a09994f",
     "published_at": null,
-    "published_raw": "",
-    "summary": "FCC places RETN US LLC Communications Services on the Covered List",
+    "published_raw": "December 03, 2026",
+    "summary": "The helmet’s eye port gasket contains levels of lead that exceed the federal lead content ban . Lead is toxic if ingested by young children and can cause adverse health issues.",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — News Releases",
+      "issuer": "Consumer Product Safety Commission",
       "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
+      "family": "product_safety"
     },
-    "primary_source_id": "us-fcc-685c5e7dd2",
-    "n": 13796,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 14119,
+    "first_seen": "2026-12-04T13:33:50.301777+00:00",
+    "last_seen": "2026-12-04T13:33:50.301777+00:00",
     "source_ids": [
-      "us-fcc-685c5e7dd2"
+      "us-cpsc-99343b5112"
     ]
   },
   {
-    "title": "Amendment of the Schedule of Application Fees Set Forth in Sections 1.1102 through 1.1109 of the Commission's Rules",
-    "url": "https://www.fcc.gov/edoc/427683",
-    "native_id": "427683",
+    "title": "Harppa Expands Recall of Convertible High Chairs Due to Risk of Serious Injury or Death from Fall and Entrapment Hazards; Violate Mandatory Standard for High Chairs",
+    "url": "https://www.cpsc.gov/Recalls/2027/Harppa-Expands-Recall-of-Convertible-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-High-Chairs",
+    "native_id": "https://www.cpsc.gov/_7eee8247-7d93-4a43-96ba-8d3fa0408cf1",
     "published_at": null,
-    "published_raw": "",
-    "summary": "By this Order, the Commission adopts rule changes to our Schedule of Application Fees set forth in section 1.1102 through section 1.1109 of our rules, to adjust our fees for processing applications and other filings.",
+    "published_raw": "December 03, 2026",
+    "summary": "The high chairs pose a risk of serious injury or death to children because they violate the mandatory standard for high chairs . Specifically, the high chairs were sold without the required attached restraint system, posing a serious risk of falls to children. In addition, a child’s head can become trapped in the opening created between the seat and the tray, posing a deadly entrapment hazard.",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Orders",
+      "issuer": "Consumer Product Safety Commission",
       "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
+      "family": "product_safety"
     },
-    "primary_source_id": "us-fcc-eeb7d739be",
-    "n": 13797,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 14120,
+    "first_seen": "2026-12-04T13:33:50.301777+00:00",
+    "last_seen": "2026-12-04T13:33:50.301777+00:00",
     "source_ids": [
-      "us-fcc-eeb7d739be"
+      "us-cpsc-99343b5112"
     ]
   },
   {
-    "title": "Streamlined Resolution of Request to Actions by the Universal Service Administrative",
-    "url": "https://www.fcc.gov/edoc/427184",
-    "native_id": "427184",
+    "title": "Yucenan Recalls Sonew Hair Dryers Due to Risk of Serious Injury or Death from Shock and Electrocution; Violate Federal Regulations for Hairdryers",
+    "url": "https://www.cpsc.gov/Recalls/2027/Yucenan-Recalls-Sonew-Hair-Dryers-Due-To-Risk-of-Serious-Injury-or-Death-from-Shock-and-Electrocution-Violate-Federal-Regulations-for-Hairdryers",
+    "native_id": "https://www.cpsc.gov/_d462e839-f3e1-4cc4-87bf-61c1200acc5f",
+    "published_at": null,
+    "published_raw": "December 03, 2026",
+    "summary": "The recalled hair dryer brushes are in violation of federal regulations for hair dryers as they lack an integrated immersion protection device, which presents a substantial product hazard to consumers and the risk of death or serious injury from electrocution or shock if the hair dryers fall into water while plugged in.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 14121,
+    "first_seen": "2026-12-04T13:33:50.301777+00:00",
+    "last_seen": "2026-12-04T13:33:50.301777+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "LeMieux Recalls Children’s Horseback Riding Stirrups Due to Risk of Serious Injury from Fall Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2027/LeMieux-Recalls-Childrens-Horseback-Riding-Stirrups-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+    "native_id": "https://www.cpsc.gov/_1e4cdbc6-22a4-4889-b010-5c8c8b990b04",
+    "published_at": null,
+    "published_raw": "December 03, 2026",
+    "summary": "The recalled junior stirrups can fail to release a rider’s foot during a fall. The upstand that supports the release arm, combined with the size of the foot opening, can stop the foot from coming free, even after the release arm opens, posing a risk of serious injury from fall hazard.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 14122,
+    "first_seen": "2026-12-04T13:33:50.301777+00:00",
+    "last_seen": "2026-12-04T13:33:50.301777+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "Fantasia Trading Recalls AnkerWork Speakers Due to Risk of Serious Injury from Overheating and Fire Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2027/Fantasia-Trading-Recalls-AnkerWork-Speakers-Due-to-Risk-of-Serious-Injury-from-Overheating-and-Fire-Hazards",
+    "native_id": "https://www.cpsc.gov/_5abafd0f-dfd0-45b9-b248-a054c7555ee6",
+    "published_at": null,
+    "published_raw": "December 03, 2026",
+    "summary": "The recalled speakers’ lithium-ion battery can overheat, posing risk of serious injury or death from fire hazard.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 14123,
+    "first_seen": "2026-12-04T13:33:50.301777+00:00",
+    "last_seen": "2026-12-04T13:33:50.301777+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "Hunt Arsenal Recalls Climbing Stick Aiders Due to Risk of Serious Injury or Death from Fall Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2027/Hunt-Arsenal-Recalls-Climbing-Stick-Aiders-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard",
+    "native_id": "https://www.cpsc.gov/_3235bd1e-8273-4dc1-8201-0bb4cde9cbfe",
+    "published_at": null,
+    "published_raw": "December 03, 2026",
+    "summary": "The recalled climbing stick aiders’ support rope can pull apart or break while in use, posing a risk of serious injury or death from a fall hazard.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 14124,
+    "first_seen": "2026-12-04T13:33:50.301777+00:00",
+    "last_seen": "2026-12-04T13:33:50.301777+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "Wrap Up the Holidays with Safety: CPSC Offers Shopping Tips for the Season",
+    "url": "https://www.cpsc.gov/Newsroom/News-Releases/2027/Wrap-Up-the-Holidays-with-Safety-CPSC-Offers-Shopping-Tips-for-the-Season",
+    "native_id": "https://www.cpsc.gov/_93429bea-6e98-4d55-bbc0-c4000f5d2701",
+    "published_at": null,
+    "published_raw": "Thu, 12/03/2026 - 12:00",
+    "summary": "WASHINGTON, D.C. – As millions of Americans prepare to celebrate the holidays, the U.S. Consumer Product Safety Commission (CPSC) is reminding families that a few simple precautions can help prevent injuries and keep the season safe.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-08fe06e2e6",
+    "n": 14125,
+    "first_seen": "2026-12-04T13:33:50.301777+00:00",
+    "last_seen": "2026-12-04T13:33:50.301777+00:00",
+    "source_ids": [
+      "us-cpsc-08fe06e2e6"
+    ]
+  },
+  {
+    "title": "Pleadings",
+    "url": "https://www.fcc.gov/edoc/427689",
+    "native_id": "427689",
     "published_at": null,
     "published_raw": "",
     "summary": ".",
@@ -160,41 +208,17 @@
       "family": "telecom_rules_and_licences"
     },
     "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 13798,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Applications",
-    "url": "https://www.fcc.gov/edoc/427645",
-    "native_id": "427645",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 13799,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "n": 14128,
+    "first_seen": "2026-12-04T13:33:50.301777+00:00",
+    "last_seen": "2026-12-04T13:33:50.301777+00:00",
     "source_ids": [
       "us-fcc-e95ecda3bb"
     ]
   },
   {
     "title": "Actions",
-    "url": "https://www.fcc.gov/edoc/427646",
-    "native_id": "427646",
+    "url": "https://www.fcc.gov/edoc/427688",
+    "native_id": "427688",
     "published_at": null,
     "published_raw": "",
     "summary": ".",
@@ -208,17 +232,17 @@
       "family": "telecom_rules_and_licences"
     },
     "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 13800,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "n": 14129,
+    "first_seen": "2026-12-04T13:33:50.301777+00:00",
+    "last_seen": "2026-12-04T13:33:50.301777+00:00",
     "source_ids": [
       "us-fcc-e95ecda3bb"
     ]
   },
   {
-    "title": "Public Safety and Homeland Security Bureau Site Based Licenses Termination Pending Public Notice",
-    "url": "https://www.fcc.gov/edoc/427641",
-    "native_id": "427641",
+    "title": "Applications",
+    "url": "https://www.fcc.gov/edoc/427687",
+    "native_id": "427687",
     "published_at": null,
     "published_raw": "",
     "summary": ".",
@@ -232,17 +256,41 @@
       "family": "telecom_rules_and_licences"
     },
     "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 13801,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "n": 14130,
+    "first_seen": "2026-12-04T13:33:50.301777+00:00",
+    "last_seen": "2026-12-04T13:33:50.301777+00:00",
     "source_ids": [
       "us-fcc-e95ecda3bb"
     ]
   },
   {
-    "title": "Public Safety and Homeland Security Bureau Site-By-Site Accepted for Filing",
-    "url": "https://www.fcc.gov/edoc/427613",
-    "native_id": "427613",
+    "title": "FCC Announces the Third Meeting of the Tenth Communications Security, Reliability, and Interoperability Council on December 18, 2026",
+    "url": "https://www.fcc.gov/edoc/427692",
+    "native_id": "427692",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "The Federal Communications Commission's tenth Communications Security, Reliability, and Interoperability Council will hold its third meeting on December 18, 2026, at 10:00 a.m. ET, at FCC Headquarters.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 14131,
+    "first_seen": "2026-12-04T13:33:50.301777+00:00",
+    "last_seen": "2026-12-04T13:33:50.301777+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Comments Invited On Section 214 Applications To Grandfather Domestic Telecommunications Services",
+    "url": "https://www.fcc.gov/edoc/427694",
+    "native_id": "427694",
     "published_at": null,
     "published_raw": "",
     "summary": ".",
@@ -256,20 +304,20 @@
       "family": "telecom_rules_and_licences"
     },
     "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 13802,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "n": 14132,
+    "first_seen": "2026-12-04T13:33:50.301777+00:00",
+    "last_seen": "2026-12-04T13:33:50.301777+00:00",
     "source_ids": [
       "us-fcc-e95ecda3bb"
     ]
   },
   {
-    "title": "Wireless Telecommunications Bureau Site-By-Site Accepted for Filing",
-    "url": "https://www.fcc.gov/edoc/427614",
-    "native_id": "427614",
+    "title": "The Wireless Telecommunications Bureau announces that the FCC Form 855 filing window for Hearing Aid Compatibility certification will open on January 25, 2027 and close on February 23, 2027",
+    "url": "https://www.fcc.gov/edoc/427696",
+    "native_id": "427696",
     "published_at": null,
     "published_raw": "",
-    "summary": ".",
+    "summary": "The Wireless Telecommunications Bureau announces the opening and closing dates for the FCC Form 855 filing window for Hearing Aid Compatibility Certification.",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -280,596 +328,20 @@
       "family": "telecom_rules_and_licences"
     },
     "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 13803,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "n": 14133,
+    "first_seen": "2026-12-04T13:33:50.301777+00:00",
+    "last_seen": "2026-12-04T13:33:50.301777+00:00",
     "source_ids": [
       "us-fcc-e95ecda3bb"
     ]
   },
   {
-    "title": "Public Safety and Homeland Security Bureau Site-By-Site Action",
-    "url": "https://www.fcc.gov/edoc/427615",
-    "native_id": "427615",
+    "title": "Globacap Limited enters liquidation",
+    "url": "https://www.fca.org.uk/news/news-stories/globacap-limited-enters-liquidation",
+    "native_id": "178461",
     "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 13804,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Wireless Telecommunications Bureau Site-By-Site Action",
-    "url": "https://www.fcc.gov/edoc/427616",
-    "native_id": "427616",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 13805,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Satellite Communications Services - SES",
-    "url": "https://www.fcc.gov/edoc/427654",
-    "native_id": "427654",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 13806,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Satellite Communications Services - SES",
-    "url": "https://www.fcc.gov/edoc/427655",
-    "native_id": "427655",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 13807,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Public Safety and Homeland Security Bureau Market-Based Applications Accepted for Filing",
-    "url": "https://www.fcc.gov/edoc/427597",
-    "native_id": "427597",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 13808,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Wireless Telecommunications Bureau Market-Based Applications Accepted for Filing",
-    "url": "https://www.fcc.gov/edoc/427598",
-    "native_id": "427598",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 13809,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Wireless Telecommunications Bureau Market Based Licenses Termination Pending Public Notice",
-    "url": "https://www.fcc.gov/edoc/427632",
-    "native_id": "427632",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 13810,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Public Safety and Homeland Security Bureau Market-Based Applications Action",
-    "url": "https://www.fcc.gov/edoc/427599",
-    "native_id": "427599",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 13811,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Public Safety and Homeland Security Bureau Assignment of License Authorization Applications, Transfer of Control of Licensee Applications, and De Facto Transfer Lease Applications, and Designated Entity Reportable Eligibility Event Applications Accepted",
-    "url": "https://www.fcc.gov/edoc/427625",
-    "native_id": "427625",
-    "published_at": null,
-    "published_raw": "",
-    "summary": "For Filing",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 13812,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Wireless Telecommunications Bureau Market-Based Applications Action",
-    "url": "https://www.fcc.gov/edoc/427600",
-    "native_id": "427600",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 13813,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Wireless Telecommunications Bureau Site Based Licenses Termination Pending Public Notice",
-    "url": "https://www.fcc.gov/edoc/427635",
-    "native_id": "427635",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 13814,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Public Safety and Homeland Security Bureau Assignment of License authorization Applications, Transfer of Control of Licensee Applications, De Facto Transfer Lease Applications and Spectrum Manager Lease Notifications, Designated Entity Reportable",
-    "url": "https://www.fcc.gov/edoc/427629",
-    "native_id": "427629",
-    "published_at": null,
-    "published_raw": "",
-    "summary": "Eligibility Event Applications, And Designated Entity Annual Reports Action",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 13815,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Wireless Telecommunications Bureau Assignment of License Authorization Applications, Transfer of Control of Licensee Applications, De Facto Transfer Lease Applications and Spectrum Manager Lease Notifications, Designated Entity Reportable Eligibility",
-    "url": "https://www.fcc.gov/edoc/427627",
-    "native_id": "427627",
-    "published_at": null,
-    "published_raw": "",
-    "summary": "Event Applications, And Designated Entity Annual Reports Action",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 13816,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Antenna Structure Registration Service Information - Environmental Action",
-    "url": "https://www.fcc.gov/edoc/427650",
-    "native_id": "427650",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 13817,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Cable Television Relay Service (CARS) Applications",
-    "url": "https://www.fcc.gov/edoc/427660",
-    "native_id": "427660",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 13818,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Wireless Telecommunications Bureau Assignment of License Authorization Applications, Transfer of Control of Licensee Applications, and De Facto Transfer Lease Applications, and Designated Entity Reportable Eligibility Event Applications Accepted for",
-    "url": "https://www.fcc.gov/edoc/427623",
-    "native_id": "427623",
-    "published_at": null,
-    "published_raw": "",
-    "summary": "Filing",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 13819,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Public Safety and Homeland Security Bureau Market Based Licenses Termination Pending Public Notice",
-    "url": "https://www.fcc.gov/edoc/427638",
-    "native_id": "427638",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 13820,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "FCC's Public Safety and Homeland Security Bureau Announces the Placement of Certain Communications Services Provided by RETN US LLC on the FCC Covered List",
-    "url": "https://www.fcc.gov/edoc/427586",
-    "native_id": "427586",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 13821,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Pleadings",
-    "url": "https://www.fcc.gov/edoc/427647",
-    "native_id": "427647",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 13822,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Wireline Competition Bureau Seeks Comment on Petition to Revise Numbering Access Requirements Related to Paging Carriers",
-    "url": "https://www.fcc.gov/edoc/427665",
-    "native_id": "427665",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 13823,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Wireless Telecommunications Bureau, Office of Engineering and Technology, and Space Bureau remind Grandfathered Fixed Satellite Service Earth Station Licensees to submit Annual Registration Updates by December 18, 2026",
-    "url": "https://www.fcc.gov/edoc/427659",
-    "native_id": "427659",
-    "published_at": null,
-    "published_raw": "",
-    "summary": "WTB, OET, and SB remind grandfathered Fixed Satellite Service earth station licensees to submit annual registration filings by December 18, 2026.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 13824,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "The Public Safety and Homeland Secruity Bureau Announces Conditional Approval and Exemption of Certain Uncrewed Aircraft Systems and Advanced Robotic Devices from FCC Covered List",
-    "url": "https://www.fcc.gov/edoc/427644",
-    "native_id": "427644",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 13825,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "In the Matter of Lazer Licenses, LLC; Apple Valley, California",
-    "url": "https://www.fcc.gov/edoc/427372",
-    "native_id": "427372",
-    "published_at": null,
-    "published_raw": "",
-    "summary": "Notice of Violation issued for violation(s) as noted in the attached.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Enforcement Bureau",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-364d1b4932",
-    "n": 13826,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
-    "source_ids": [
-      "us-fcc-364d1b4932"
-    ]
-  },
-  {
-    "title": "In the Matter of Lazer Licenses, LLC; Oxnard, California",
-    "url": "https://www.fcc.gov/edoc/427398",
-    "native_id": "427398",
-    "published_at": null,
-    "published_raw": "",
-    "summary": "Notice of Violation issued for violation(s) as noted in the attached.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Enforcement Bureau",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-364d1b4932",
-    "n": 13827,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
-    "source_ids": [
-      "us-fcc-364d1b4932"
-    ]
-  },
-  {
-    "title": "Litigation funding: access to justice does not justify breaking the law",
-    "url": "https://www.fca.org.uk/news/blogs/litigation-funding-access-justice-does-not-justify-breaking-law",
-    "native_id": "178421",
-    "published_at": null,
-    "published_raw": "Thursday, December 3, 2026 - 10:00",
-    "summary": "Yesterday, we explained that we had identified weaknesses in the claims management market.Those weaknesses are being exploited through widespread poor practice and in some instances suspected criminality.Third-party litigation funding (litigation funding) provides the financial means for claims management and law firms to bring claims on behalf of others. The UK is a major global litigation centre with a highly respected legal profession and courts system. Legal services are an important source of UK competitiveness.But some litigation funding arrangements for high-volume consumer claims have concerned us, as funding structures may incentivise poor conduct by claims firms. The level of control and influence a funder may exercise over a claims firm may be excessive or inappropriate.Funding can also rely on opaque, complex models – exposing consumers, investors and markets to financial crime and other risks.The risks we’re concerned aboutFinancial crime and conduct riskWe’ve seen multiple, complicated litigation funding chains, some of which span a large number of offshore jurisdictions, with complex corporate structures where the ultimate source of funds is unclear.In some instances",
+    "published_raw": "Friday, December 4, 2026 - 10:02",
+    "summary": "Globacap Limited (Globacap) entered Creditors’ Voluntary Liquidation on 3 December 2026. Paul Williams and James Sleight, of PKF Littlejohn Advisory, were appointed as joint liquidators following an application by its directors. Globacap (authorised by the FCA under Firm Reference Number: 811661) provided technology that allowed investors to buy and sell private market investments, including deals where existing investors sold their stakes to new buyers.In 2025, Globacap sold its business and assets, including its technology platform, to Apex Group. After the sale, Globacap stopped carrying out substantive regulated business and has since been winding down its affairs.",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -880,17 +352,17 @@
       "family": "financial_enforcement"
     },
     "primary_source_id": "uk-fca-7b9977ec8e",
-    "n": 13853,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "n": 14153,
+    "first_seen": "2026-12-04T13:33:50.301777+00:00",
+    "last_seen": "2026-12-04T13:33:50.301777+00:00",
     "source_ids": [
       "uk-fca-7b9977ec8e"
     ]
   },
   {
-    "title": "China issues guidelines to promote high-quality development of basic education",
-    "url": "https://english.www.gov.cn/policies/latestreleases/202612/03/content_WS6b10bbcfc6d00ca5f9a0ebe6.html",
-    "native_id": "https://english.www.gov.cn/policies/latestreleases/202612/03/content_WS6b10bbcfc6d00ca5f9a0ebe6.html",
+    "title": "Sixth Asia CCUS Network Forum Held",
+    "url": "https://www.meti.go.jp/english/press/2026/12/20261202001.html",
+    "native_id": "https://www.meti.go.jp/english/press/2026/12/20261202001.html",
     "published_at": null,
     "published_raw": null,
     "summary": "",
@@ -899,16 +371,136 @@
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "State Council of China policies",
-      "jurisdiction": "CN",
-      "family": "executive_instruments"
+      "issuer": "Japan Ministry of Economy Trade and Industry",
+      "jurisdiction": "JP",
+      "family": "trade_and_industry_policy"
     },
-    "primary_source_id": "cn-state-council-index",
-    "n": 13868,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-03T15:53:56.599015+00:00",
+    "primary_source_id": "jp-meti-index",
+    "n": 14171,
+    "first_seen": "2026-12-04T13:33:50.301777+00:00",
+    "last_seen": "2026-12-04T13:33:50.301777+00:00",
     "source_ids": [
-      "cn-state-council-index"
+      "jp-meti-index"
+    ]
+  },
+  {
+    "title": "Japan to Host IEC General Meeting 2029 in Yokohama",
+    "url": "https://www.meti.go.jp/english/press/2026/11/20261124004.html",
+    "native_id": "https://www.meti.go.jp/english/press/2026/11/20261124004.html",
+    "published_at": null,
+    "published_raw": null,
+    "summary": "",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Japan Ministry of Economy Trade and Industry",
+      "jurisdiction": "JP",
+      "family": "trade_and_industry_policy"
+    },
+    "primary_source_id": "jp-meti-index",
+    "n": 14172,
+    "first_seen": "2026-12-04T13:33:50.301777+00:00",
+    "last_seen": "2026-12-04T13:33:50.301777+00:00",
+    "source_ids": [
+      "jp-meti-index"
+    ]
+  },
+  {
+    "title": "Minister AKAZAWA Visits the Republic of the Philippines",
+    "url": "https://www.meti.go.jp/english/press/2026/11/20261117001.html",
+    "native_id": "https://www.meti.go.jp/english/press/2026/11/20261117001.html",
+    "published_at": null,
+    "published_raw": null,
+    "summary": "",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Japan Ministry of Economy Trade and Industry",
+      "jurisdiction": "JP",
+      "family": "trade_and_industry_policy"
+    },
+    "primary_source_id": "jp-meti-index",
+    "n": 14173,
+    "first_seen": "2026-12-04T13:33:50.301777+00:00",
+    "last_seen": "2026-12-04T13:33:50.301777+00:00",
+    "source_ids": [
+      "jp-meti-index"
+    ]
+  },
+  {
+    "title": "ASEAN-Japan Fast Track Pitch 2026 to Be Held as the Second Event of ASEAN-JAPAN Fast Track Pitch 2026",
+    "url": "https://www.meti.go.jp/english/press/2026/11/20261116001.html",
+    "native_id": "https://www.meti.go.jp/english/press/2026/11/20261116001.html",
+    "published_at": null,
+    "published_raw": null,
+    "summary": "",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Japan Ministry of Economy Trade and Industry",
+      "jurisdiction": "JP",
+      "family": "trade_and_industry_policy"
+    },
+    "primary_source_id": "jp-meti-index",
+    "n": 14174,
+    "first_seen": "2026-12-04T13:33:50.301777+00:00",
+    "last_seen": "2026-12-04T13:33:50.301777+00:00",
+    "source_ids": [
+      "jp-meti-index"
+    ]
+  },
+  {
+    "title": "Singapore-Japan Fast Track Pitch 2026 to Be Held as the First Event of ASEAN-JAPAN Fast Track Pitch 2026",
+    "url": "https://www.meti.go.jp/english/press/2026/10/20261021001.html",
+    "native_id": "https://www.meti.go.jp/english/press/2026/10/20261021001.html",
+    "published_at": null,
+    "published_raw": null,
+    "summary": "",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Japan Ministry of Economy Trade and Industry",
+      "jurisdiction": "JP",
+      "family": "trade_and_industry_policy"
+    },
+    "primary_source_id": "jp-meti-index",
+    "n": 14175,
+    "first_seen": "2026-12-04T13:33:50.301777+00:00",
+    "last_seen": "2026-12-04T13:33:50.301777+00:00",
+    "source_ids": [
+      "jp-meti-index"
+    ]
+  },
+  {
+    "title": "Miscellaneous Order",
+    "url": "https://www.supremecourt.gov/orders/courtorders/120326zr_bqm1.pdf",
+    "native_id": "https://www.supremecourt.gov/orders/courtorders/120326zr_bqm1.pdf",
+    "published_at": null,
+    "published_raw": null,
+    "summary": "",
+    "source_metadata": {
+      "document_type": "court_order",
+      "document_stage": "judicial_order_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Supreme Court orders of the Court",
+      "jurisdiction": "US",
+      "family": "judicial_decisions"
+    },
+    "primary_source_id": "us-supreme-court-orders-index",
+    "n": 14178,
+    "first_seen": "2026-12-04T13:33:50.301777+00:00",
+    "last_seen": "2026-12-04T13:33:50.301777+00:00",
+    "source_ids": [
+      "us-supreme-court-orders-index"
     ]
   }
 ]
