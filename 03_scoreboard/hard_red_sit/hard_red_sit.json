@@ -2925,11 +2925,11 @@
         "short_only": [],
         "dip_scoop": [
           {
-            "ticker": "CX",
+            "ticker": "COP",
             "side": "long",
             "open": null,
-            "px": 10.35,
-            "px_src": "session_export",
+            "px": 137.51,
+            "px_src": "session_export+elite_live_skipped",
             "low": null,
             "scoops": {
               "0.5": {
@@ -2961,11 +2961,83 @@
             "tag": "RESEARCH"
           },
           {
-            "ticker": "AMRX",
+            "ticker": "WMB",
             "side": "long",
             "open": null,
-            "px": 23.46,
-            "px_src": "session_export",
+            "px": 73.83,
+            "px_src": "session_export+elite_live_skipped",
+            "low": null,
+            "scoops": {
+              "0.5": {
+                "kind": "no_open",
+                "x": 0.5,
+                "fill": null
+              },
+              "1.0": {
+                "kind": "no_open",
+                "x": 1.0,
+                "fill": null
+              },
+              "1.5": {
+                "kind": "no_open",
+                "x": 1.5,
+                "fill": null
+              },
+              "2.0": {
+                "kind": "no_open",
+                "x": 2.0,
+                "fill": null
+              },
+              "3.0": {
+                "kind": "no_open",
+                "x": 3.0,
+                "fill": null
+              }
+            },
+            "tag": "RESEARCH"
+          },
+          {
+            "ticker": "BIIB",
+            "side": "long",
+            "open": null,
+            "px": 308.25,
+            "px_src": "session_export+elite_live_skipped",
+            "low": null,
+            "scoops": {
+              "0.5": {
+                "kind": "no_open",
+                "x": 0.5,
+                "fill": null
+              },
+              "1.0": {
+                "kind": "no_open",
+                "x": 1.0,
+                "fill": null
+              },
+              "1.5": {
+                "kind": "no_open",
+                "x": 1.5,
+                "fill": null
+              },
+              "2.0": {
+                "kind": "no_open",
+                "x": 2.0,
+                "fill": null
+              },
+              "3.0": {
+                "kind": "no_open",
+                "x": 3.0,
+                "fill": null
+              }
+            },
+            "tag": "RESEARCH"
+          },
+          {
+            "ticker": "CE",
+            "side": "long",
+            "open": null,
+            "px": 47.67,
+            "px_src": "session_export+elite_live_skipped",
             "low": null,
             "scoops": {
               "0.5": {
@@ -3001,7 +3073,7 @@
             "side": "long",
             "open": null,
             "px": 30.65,
-            "px_src": "session_export",
+            "px_src": "session_export+elite_live_skipped",
             "low": null,
             "scoops": {
               "0.5": {
@@ -3033,11 +3105,11 @@
             "tag": "RESEARCH"
           },
           {
-            "ticker": "LIVN",
+            "ticker": "AMRX",
             "side": "long",
             "open": null,
-            "px": 97.08,
-            "px_src": "session_export",
+            "px": 23.46,
+            "px_src": "session_export+elite_live_skipped",
             "low": null,
             "scoops": {
               "0.5": {
@@ -3073,7 +3145,7 @@
             "side": "long",
             "open": null,
             "px": 3.28,
-            "px_src": "session_export",
+            "px_src": "session_export+elite_live_skipped",
             "low": null,
             "scoops": {
               "0.5": {
@@ -3109,7 +3181,7 @@
             "side": "long",
             "open": null,
             "px": 6.08,
-            "px_src": "session_export",
+            "px_src": "session_export+elite_live_skipped",
             "low": null,
             "scoops": {
               "0.5": {
@@ -3141,11 +3213,11 @@
             "tag": "RESEARCH"
           },
           {
-            "ticker": "MRVI",
+            "ticker": "ETON",
             "side": "long",
             "open": null,
-            "px": 7.56,
-            "px_src": "session_export",
+            "px": 67.49,
+            "px_src": "session_export+elite_live_skipped",
             "low": null,
             "scoops": {
               "0.5": {
@@ -3177,11 +3249,11 @@
             "tag": "RESEARCH"
           },
           {
-            "ticker": "GLAS",
+            "ticker": "ASPI",
             "side": "long",
             "open": null,
-            "px": 2.03,
-            "px_src": "session_export",
+            "px": 2.43,
+            "px_src": "session_export+elite_live_skipped",
             "low": null,
             "scoops": {
               "0.5": {
@@ -3213,47 +3285,11 @@
             "tag": "RESEARCH"
           },
           {
-            "ticker": "SU",
+            "ticker": "LAES",
             "side": "long",
             "open": null,
-            "px": 67.82,
-            "px_src": "session_export",
-            "low": null,
-            "scoops": {
-              "0.5": {
-                "kind": "no_open",
-                "x": 0.5,
-                "fill": null
-              },
-              "1.0": {
-                "kind": "no_open",
-                "x": 1.0,
-                "fill": null
-              },
-              "1.5": {
-                "kind": "no_open",
-                "x": 1.5,
-                "fill": null
-              },
-              "2.0": {
-                "kind": "no_open",
-                "x": 2.0,
-                "fill": null
-              },
-              "3.0": {
-                "kind": "no_open",
-                "x": 3.0,
-                "fill": null
-              }
-            },
-            "tag": "RESEARCH"
-          },
-          {
-            "ticker": "KNTK",
-            "side": "long",
-            "open": null,
-            "px": 58.2,
-            "px_src": "session_export",
+            "px": 3.53,
+            "px_src": "session_export+elite_live_skipped",
             "low": null,
             "scoops": {
               "0.5": {

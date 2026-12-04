@@ -32,7 +32,7 @@ Per-sleeve paper counterfactuals on looked names. Live sit stays default. KEEP b
 
 | Sleeve | Side | (A) short-only @ open | (B) dip-scoop X% |
 |---|---|---|---|
-| `flatten_robust` | long | — | CX miss; AMRX miss; VCYT miss; LIVN miss; ALEC miss; IRWD miss; MRVI miss; GLAS miss; SU miss; KNTK miss |
+| `flatten_robust` | long | — | COP miss; WMB miss; BIIB miss; CE miss; VCYT miss; AMRX miss; ALEC miss; IRWD miss; ETON miss; ASPI miss; LAES miss |
 
 Scoop trigger = official open + session low (Elite live only when the low has not printed). Close / last / Theme Radar never trigger. #236 KILL of global short-only / dip-scoop stands — this table is display/paper only.
 
