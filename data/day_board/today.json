@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T09:12:55.631595-05:00",
+  "generated_at": "2026-12-04T09:13:07.526421-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
@@ -15,31 +15,6 @@
   "general": {},
   "sectors": {},
   "lands": [
-    {
-      "key": "news_parse",
-      "title": "News parse",
-      "date": "2026-12-04",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-12-04T05:02:17.517652-05:00",
-      "files": [
-        {
-          "path": "01_daily/news/2026-12-04_parsed.json",
-          "ok": true,
-          "reason": "",
-          "size": 3770596,
-          "preview": "raw=5266 usable=451 single=396 \u00b7 Canadian dollar weakens as investors weigh prospects of a hawkish Fed - Reuters | Kalshi Delays CPI Futures Launch as It Seeks More Institutions - Bloomberg.com | US labor market resilient as weekly jobless claims drop to 57-1/2-year low - Reu | Nvidia Fallout Hastens Global Investor Exodus From TSMC Shares - Bloomberg.com | US Treasury Yields Stay Elevated as Markets Reprice the Federal Reserve Path - k"
-        },
-        {
-          "path": "01_daily/news/2026-12-04_parsed.md",
-          "ok": true,
-          "reason": "",
-          "size": 11334,
-          "preview": "# News Parse v2 \u2014 2026-12-04T05:02:11.345796-05:00\nWindow\u224848h | news_mode=on | raw=5266 | usable=451 | single_name=396 | noise_dropped=4311\nusable polarity={'+': 16, '-': 94, 'mixed': 3, 'neutral': 338}"
-        }
-      ],
-      "preview": "raw=5266 usable=451 single=396 \u00b7 Canadian dollar weakens as investors weigh prospects of a hawkish Fed - Reuters | Kalshi Delays CPI Futures Launch as It Seeks More Institutions - Bloomberg.com | US labor market resilient as weekly jobless claims drop to 57-1/2-year low - Reu | Nvidia Fallout Hastens Global Investor Exodus From TSMC Shares - Bloomberg.com | US Treasury Yields Stay Elevated as Markets Reprice the Federal Reserve Path - k \u00b7 # News Parse v2 \u2014 2026-12-04T05:02:11.345796-05:00\nWindow\u224848h | news_mode=on | raw=5266 | usable=451 | single_name=396 | noise_dropped=4311\nusable polarity={'+': 16, '-': 94, 'mixed': 3, 'neutral': 338}"
-    },
     {
       "key": "news_actions",
       "title": "News actions (no LLM)",
@@ -242,6 +217,24 @@
         }
       ],
       "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 6.89, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 1.885, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -0.28, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.76, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 3.51, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 1.37, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 3.775, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 5.785, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'} \u00b7 # Weather report \u2014 2026-12-04\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
+    },
+    {
+      "key": "join",
+      "title": "Join / match rank",
+      "date": "2026-12-04",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-04T09:13:06.464600-05:00",
+      "files": [
+        {
+          "path": "data/join/2026-12-04_ranked.csv",
+          "ok": true,
+          "reason": "",
+          "size": 2190545,
+          "preview": "5882 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 ONC, CDNA, ETON, BLLN, SUPN"
+        }
+      ],
+      "preview": "5882 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 ONC, CDNA, ETON, BLLN, SUPN"
     }
   ],
   "day_board": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"

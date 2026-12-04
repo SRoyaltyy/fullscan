@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T09:12:55.631595-05:00",
+  "generated_at": "2026-12-04T09:13:07.526421-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
@@ -758,10 +758,10 @@
           "role": "required",
           "status": "OK",
           "reason": "rows=5882",
-          "size": 2241746,
-          "said": "206 rows",
+          "size": 2190545,
+          "said": "202 rows",
           "bullets": [
-            "ONC, LLY, SUPN, REGN, MEOH, DHT, ASND, NBIX"
+            "ONC, CDNA, ETON, BLLN, SUPN, LLY, GCT, SEI"
           ]
         },
         {
@@ -836,9 +836,9 @@
           "bullets": []
         }
       ],
-      "said": "206 rows",
+      "said": "202 rows",
       "bullets": [
-        "ONC, LLY, SUPN, REGN, MEOH"
+        "ONC, CDNA, ETON, BLLN, SUPN"
       ]
     },
     {
@@ -1441,6 +1441,24 @@
         }
       ],
       "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 6.89, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 1.885, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -0.28, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.76, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 3.51, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 1.37, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 3.775, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 5.785, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'} \u00b7 # Weather report \u2014 2026-12-04\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
+    },
+    {
+      "key": "join",
+      "title": "Join / match rank",
+      "date": "2026-12-04",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-04T09:13:06.464600-05:00",
+      "files": [
+        {
+          "path": "data/join/2026-12-04_ranked.csv",
+          "ok": true,
+          "reason": "",
+          "size": 2190545,
+          "preview": "5882 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 ONC, CDNA, ETON, BLLN, SUPN"
+        }
+      ],
+      "preview": "5882 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 ONC, CDNA, ETON, BLLN, SUPN"
     }
   ],
   "href": {
