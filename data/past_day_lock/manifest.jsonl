@@ -17085,3 +17085,6 @@
 {"date":"2026-11-30","kind":"day","name":"","record":"paper_skipped","sha256":"c58b82bde459fa44dd1e3b9565dd6f585c4fbb882223f1077437e5afeebef6a2"}
 {"date":"2026-12-03","kind":"day","name":"","record":"flatten_robust","sealed_at":"2026-12-04T14:27:25Z","sha256":"33e67294a02cdd9dd49ede6e8bf5579168eeb40b3b698f2a0d4f2adc3b2e223b"}
 {"date":"2026-12-04","kind":"day","name":"","record":"strategy_tickets","sha256":"9c28fbb5d1f9de5e0aeefab4e6a6222160be8355f6fb146a501d5dfcc3984247"}
+{"date":"2026-12-03","kind":"day","name":"","record":"paper_equity","sha256":"9b622747b5f90166cf2e0e25b0181faca6d204a8e22574676b43dca79112ad01"}
+{"date":"2026-12-03","kind":"day","name":"","record":"paper_trades","sha256":"55c89279564ca22981a04be39a6219867c17eb519a48b93b09cbeee7695ac085"}
+{"date":"2026-12-03","kind":"day","name":"","record":"paper_skipped","sha256":"c939f810e396f8c724ce3b85acbc01424db2553a7a86997b9779f11beda81158"}
