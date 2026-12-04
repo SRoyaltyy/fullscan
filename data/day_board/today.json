@@ -1,12 +1,12 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T04:48:38.842232-05:00",
-  "overall": "FAIL",
+  "generated_at": "2026-12-04T04:50:08.282158-05:00",
+  "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
-    "ok": 0,
-    "partial": 2,
-    "fail": 6,
+    "ok": 1,
+    "partial": 3,
+    "fail": 4,
     "n": 8
   },
   "buy_1d": [],
@@ -57,6 +57,45 @@
         }
       ],
       "preview": "5882 rows \u00b7 Ticker,sector,industry,size,index,geo,beta,short,liq,rvol,vol,profit,lev,style,mom,ext,range,earn,earnsurp,analyst,theme \u00b7 A, AA, AAC, AACG, AACI"
+    },
+    {
+      "key": "finviz_digest",
+      "title": "Finviz digest",
+      "date": "2026-12-04",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-04T04:50:07.844799-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-12-04_finviz_digest.json",
+          "ok": true,
+          "reason": "",
+          "size": 98854,
+          "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample"
+        },
+        {
+          "path": "01_daily/news/2026-12-04_finviz_digest.md",
+          "ok": true,
+          "reason": "",
+          "size": 11909,
+          "preview": "# Finviz Daily Digest \u2014 2026-12-04\n_Generated 2026-12-04T04:50:07.628127-05:00 \u00b7 export=data/exports/finviz_2026-12-03.csv \u00b7 ticker digests=1051 \u00b7 high-signal=195_"
+        },
+        {
+          "path": "data/finviz/latest.csv",
+          "ok": true,
+          "reason": "",
+          "size": 11045569,
+          "preview": "11794 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAA\", \"AAAA\", \"AAAB\""
+        },
+        {
+          "path": "01_daily/news/2026-12-04_finviz_digest_preopen.json",
+          "ok": true,
+          "reason": "",
+          "size": 98854,
+          "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample"
+        }
+      ],
+      "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample \u00b7 # Finviz Daily Digest \u2014 2026-12-04\n_Generated 2026-12-04T04:50:07.628127-05:00 \u00b7 export=data/exports/finviz_2026-12-03.csv \u00b7 ticker digests=1051 \u00b7 high-signal=195_ \u00b7 11794 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAA\", \"AAAA\", \"AAAB\" \u00b7 keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample"
     }
   ],
   "day_board": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"
