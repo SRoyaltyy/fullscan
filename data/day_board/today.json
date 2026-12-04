@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T13:49:18.329869-05:00",
+  "generated_at": "2026-12-04T13:49:28.607659-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
@@ -76,24 +76,6 @@
   "general": {},
   "sectors": {},
   "lands": [
-    {
-      "key": "join",
-      "title": "Join / match rank",
-      "date": "2026-12-04",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-12-04T09:13:06.464600-05:00",
-      "files": [
-        {
-          "path": "data/join/2026-12-04_ranked.csv",
-          "ok": true,
-          "reason": "",
-          "size": 2190545,
-          "preview": "5882 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 ONC, CDNA, ETON, BLLN, SUPN"
-        }
-      ],
-      "preview": "5882 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 ONC, CDNA, ETON, BLLN, SUPN"
-    },
     {
       "key": "peer_rs",
       "title": "Peer RS",
@@ -562,6 +544,24 @@
         }
       ],
       "preview": "5882 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 ONC, CDNA, ETON, BLLN, SUPN \u00b7 5882 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 ONC, CDNA, ETON, BLLN, LLY"
+    },
+    {
+      "key": "peer_rs",
+      "title": "Peer RS",
+      "date": "2026-12-04",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-04T13:49:27.688093-05:00",
+      "files": [
+        {
+          "path": "data/peers/2026-12-04_peer_rs.csv",
+          "ok": true,
+          "reason": "",
+          "size": 801373,
+          "preview": "4995 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
+        }
+      ],
+      "preview": "4995 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
     }
   ],
   "day_board": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"
