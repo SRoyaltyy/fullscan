@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T16:07:36.899529-05:00",
+  "timezone": "America/New_York",
+  "source": "live",
+  "source_url": "https://elite.finviz.com/",
+  "archive_snapshot_ts": null,
+  "archive_snapshot_at": null,
+  "archive_url": null,
+  "clock_legal": true,
+  "clock_same_morning": false,
+  "clock_use": "next_open",
+  "clock_legal_for": "2026-12-04",
+  "capture_slot": "close",
+  "clock_rule": "Live post-close answer-key (~16:05 ET). Always next_open for the NEXT session (2026-12-04) — never same_morning. Writes *_finviz_market_digest_close.* only. Capture only — not tape_anchor / predict / #210.",
+  "kind": "finviz_homepage_market_digest_close",
+  "represents": "Finviz homepage post-close answer-key. clock_use is always next_open; clock_legal_for is the next NYSE session. Lives at *_finviz_market_digest_close.*. Does not replace the same_morning warm-up file. Not quote-page ticker blurbs.",
+  "error": null,
+  "headline": "US stocks trade mixed as cybersecurity and quantum shares jump on AI encryption warnings while Bitcoin slides and jobless claims hit 1969 low",
+  "raw_text": "- The Nasdaq 100 ($NDX) climbs about 0.8% while the S&P 500 ($SPX) is unchanged, the Dow Jones ($DJI) falls 0.21% and the Russell 2000 (IWM) declines 0.17% as gains in cybersecurity and quantum names offset weakness in select large caps and crypto-linked stocks\n- Netskope (NTSK) surges about 30% after beating Q3 estimates and raising full-year guidance, leading cybersecurity gains\n- Cloudflare (NET) gains about 13%, CrowdStrike (CRWD) rises about 14% and Palo Alto Networks (PANW) climbs about 14% after the NSA and Big Tech urged an accelerated shift to post-quantum encryption over AI threats to current cryptography\n- IonQ (IONQ) advances about 21% on heavy volume as quantum computing names benefit from the same AI-driven encryption concerns flagged by US agencies and Big Tech\n- Bitcoin (@BTC) falls about 13% on encryption fears, dragging MicroStrategy (MSTR) down about 16%, while Coinbase (COIN) drops about 10% after CEO Brian Armstrong declared a “Code Red” to accelerate post-quantum defenses\n- Biogen (BIIB) jumps about 19% after litifilimab met all key secondary endpoints in a Phase 3 cutaneous lupus trial following primary-endpoint success, though it missed primary endpoints in both systemic lupus trials\n- F5 (FFIV) rises about 18% alongside Cloudflare and Palo Alto after urgent post-quantum encryption warnings\n- Salesforce (CRM) drops about 5% after issuing weak Q4 guidance, pressuring large-cap software\n- Victoria's Secret (VSXY) tumbles about 28% after beating Q3 sales estimates and raising full-year sales guidance but trimming its adjusted operating-income outlook, while Hormel Foods (HRL) falls about 12% after guiding FY27 adjusted EPS below consensus as investments and costs weigh\n- Nvidia (NVDA) trades about 1% lower after reportedly halting server shipments for compliance rechecks amid congressional scrutiny of chip diversions to China, while weekly jobless claims fall to their lowest level since 1969",
+  "raw_summary_md": "- The **Nasdaq 100** ([$NDX](https://finviz.com/index/NDX?p=d)) climbs about **0.8%** while the **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) is unchanged, the **Dow Jones** ([$DJI](https://finviz.com/index/DJI?p=d)) falls 0.21% and the **Russell 2000** ([IWM](https://finviz.com/quote?t=IWM)) declines 0.17% as gains in cybersecurity and quantum names offset weakness in select large caps and crypto-linked stocks\n- **Netskope** ([NTSK](https://finviz.com/quote?t=NTSK)) surges about **30%** after beating Q3 estimates and raising full-year guidance, leading cybersecurity gains\n- **Cloudflare** ([NET](https://finviz.com/quote?t=NET)) gains about 13%, **CrowdStrike** ([CRWD](https://finviz.com/quote?t=CRWD)) rises about 14% and **Palo Alto Networks** ([PANW](https://finviz.com/quote?t=PANW)) climbs about 14% after the NSA and Big Tech urged an accelerated shift to **post-quantum encryption** over AI threats to current cryptography\n- **IonQ** ([IONQ](https://finviz.com/quote?t=IONQ)) advances about **21%** on heavy volume as quantum computing names benefit from the same AI-driven encryption concerns flagged by US agencies and Big Tech\n- **Bitcoin** ([@BTC](https://finviz.com/futures_charts?t=BTC)) falls about **13%** on encryption fears, dragging **MicroStrategy** ([MSTR](https://finviz.com/quote?t=MSTR)) down about 16%, while **Coinbase** ([COIN](https://finviz.com/quote?t=COIN)) drops about 10% after CEO Brian Armstrong declared a “Code Red” to accelerate post-quantum defenses\n- **Biogen** ([BIIB](https://finviz.com/quote?t=BIIB)) jumps about **19%** after litifilimab met all key secondary endpoints in a Phase 3 cutaneous lupus trial following primary-endpoint success, though it missed primary endpoints in both systemic lupus trials\n- **F5** ([FFIV](https://finviz.com/quote?t=FFIV)) rises about **18%** alongside Cloudflare and Palo Alto after urgent post-quantum encryption warnings\n- **Salesforce** ([CRM](https://finviz.com/quote?t=CRM)) drops about 5% after issuing **weak Q4 guidance**, pressuring large-cap software\n- **Victoria's Secret** ([VSXY](https://finviz.com/quote?t=VSXY)) tumbles about **28%** after beating Q3 sales estimates and raising full-year sales guidance but **trimming its adjusted operating-income outlook**, while **Hormel Foods** ([HRL](https://finviz.com/quote?t=HRL)) falls about 12% after guiding FY27 adjusted EPS below consensus as investments and costs weigh\n- **Nvidia** ([NVDA](https://finviz.com/quote?t=NVDA)) trades about 1% lower after reportedly **halting server shipments** for compliance rechecks amid congressional scrutiny of chip diversions to China, while weekly jobless claims fall to their lowest level since 1969",
+  "index_moves": [],
+  "oil": null,
+  "cpi": null,
+  "fed_odds": null,
+  "named_tickers": [
+    "NTSK",
+    "NET",
+    "CRWD",
+    "PANW",
+    "IONQ",
+    "MSTR",
+    "COIN",
+    "BIIB",
+    "FFIV",
+    "CRM",
+    "VSXY",
+    "HRL",
+    "NVDA"
+  ],
+  "named_leaders": [
+    "NTSK",
+    "NET",
+    "CRWD",
+    "PANW",
+    "IONQ",
+    "MSTR",
+    "COIN",
+    "BIIB",
+    "FFIV",
+    "CRM",
+    "VSXY",
+    "HRL",
+    "NVDA"
+  ],
+  "calendar": [],
+  "prior_close": {
+    "spx": null,
+    "nasdaq": null,
+    "dow": null
+  },
+  "cpi_fed": {
+    "cpi": null,
+    "fed_odds": null
+  },
+  "next_session_calendar": {
+    "housing": false,
+    "retail": false,
+    "fed": false,
+    "bullets": [],
+    "text": ""
+  },
+  "earnings_slate": {
+    "tickers": [],
+    "text": ""
+  },
+  "geo_grain": {
+    "geo": false,
+    "grain": false,
+    "flags": [],
+    "text": ""
+  },
+  "finviz_id": 359438,
+  "finviz_ticker": "$MARKET",
+  "finviz_published_at": "2026-12-03T15:58:24.067",
+  "finviz_source": "market_summary",
+  "finviz_sentiment": "neutral"
+}
