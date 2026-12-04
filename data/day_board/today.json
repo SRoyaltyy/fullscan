@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T14:04:46.947635-05:00",
+  "generated_at": "2026-12-04T14:05:16.518463-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
@@ -76,31 +76,6 @@
   "general": {},
   "sectors": {},
   "lands": [
-    {
-      "key": "weather",
-      "title": "Weather / regime",
-      "date": "2026-12-04",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-12-04T09:12:54.428564-05:00",
-      "files": [
-        {
-          "path": "01_daily/weather/2026-12-04_weather.json",
-          "ok": true,
-          "reason": "",
-          "size": 9392,
-          "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 6.89, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 1.885, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -0.28, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.76, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 3.51, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 1.37, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 3.775, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 5.785, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}"
-        },
-        {
-          "path": "01_daily/weather/2026-12-04_weather.md",
-          "ok": true,
-          "reason": "",
-          "size": 5020,
-          "preview": "# Weather report \u2014 2026-12-04\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
-        }
-      ],
-      "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 6.89, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 1.885, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -0.28, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.76, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 3.51, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 1.37, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 3.775, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 5.785, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'} \u00b7 # Weather report \u2014 2026-12-04\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
-    },
     {
       "key": "join",
       "title": "Join / match rank",
@@ -366,6 +341,59 @@
         }
       ],
       "preview": "4995 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
+    },
+    {
+      "key": "stock_book",
+      "title": "Stock book + green",
+      "date": "2026-12-04",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-04T14:05:15.727212-05:00",
+      "files": [
+        {
+          "path": "data/stock_book/2026-12-04_stock_book.json",
+          "ok": true,
+          "reason": "",
+          "size": 1467587,
+          "preview": "1d BUY ACRS, CORT, ALNY, VOR, DMRA \u00b7 SELL NCMI, CSIQ, ENVX, EH, ALKT, XPEV, MSTR, EAF"
+        },
+        {
+          "path": "data/stock_book/2026-12-04_green.json",
+          "ok": true,
+          "reason": "",
+          "size": 585,
+          "preview": "green 0 \u00b7 "
+        },
+        {
+          "path": "data/stock_book/2026-12-04_input_health.json",
+          "ok": true,
+          "reason": "",
+          "size": 2616,
+          "preview": "keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst"
+        },
+        {
+          "path": "data/stock_book/2026-12-04_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 12134,
+          "preview": "2026-12-04 BUY ACRS, CORT, ALNY, VOR, DMRA \u00b7 SELL NCMI, CSIQ, ENVX, EH, ALKT, XPEV, MSTR, EAF"
+        },
+        {
+          "path": "data/stock_book/latest_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 12134,
+          "preview": "2026-12-04 BUY ACRS, CORT, ALNY, VOR, DMRA \u00b7 SELL NCMI, CSIQ, ENVX, EH, ALKT, XPEV, MSTR, EAF"
+        },
+        {
+          "path": "01_daily/2026-12-04_stock_book.md",
+          "ok": true,
+          "reason": "",
+          "size": 80214,
+          "preview": "# Stock book \u2014 2026-12-04\n_Generated 2026-12-04T14:04:54.371935-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+        }
+      ],
+      "preview": "1d BUY ACRS, CORT, ALNY, VOR, DMRA \u00b7 SELL NCMI, CSIQ, ENVX, EH, ALKT, XPEV, MSTR, EAF \u00b7 green 0 \u00b7  \u00b7 keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst \u00b7 2026-12-04 BUY ACRS, CORT, ALNY, VOR, DMRA \u00b7 SELL NCMI, CSIQ, ENVX, EH, ALKT, XPEV, MSTR, EAF \u00b7 2026-12-04 BUY ACRS, CORT, ALNY, VOR, DMRA \u00b7 SELL NCMI, CSIQ, ENVX, EH, ALKT, XPEV, MSTR, EAF \u00b7 # Stock book \u2014 2026-12-04\n_Generated 2026-12-04T14:04:54.371935-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
     }
   ],
   "day_board": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"
