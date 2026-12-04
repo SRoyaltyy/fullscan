@@ -1,12 +1,12 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T05:08:43.633887-05:00",
+  "generated_at": "2026-12-04T09:12:55.631595-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
-    "ok": 2,
-    "partial": 2,
-    "fail": 4,
+    "ok": 4,
+    "partial": 3,
+    "fail": 1,
     "n": 8
   },
   "buy_1d": [],
@@ -15,31 +15,6 @@
   "general": {},
   "sectors": {},
   "lands": [
-    {
-      "key": "ab",
-      "title": "AB checklist",
-      "date": "2026-12-04",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-12-04T05:01:47.242565-05:00",
-      "files": [
-        {
-          "path": "data/ab_checklist/2026-12-04_ab_checklist.csv",
-          "ok": true,
-          "reason": "",
-          "size": 7539655,
-          "preview": "2630 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 SLDE, CBRL, CL, AES, POWW"
-        },
-        {
-          "path": "data/ab_checklist/2026-12-04_ab_checklist_enriched.csv",
-          "ok": true,
-          "reason": "",
-          "size": 8309483,
-          "preview": "2630 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 POWW, CBRL, SWBI, CL, TRP"
-        }
-      ],
-      "preview": "2630 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 SLDE, CBRL, CL, AES, POWW \u00b7 2630 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 POWW, CBRL, SWBI, CL, TRP"
-    },
     {
       "key": "news_parse",
       "title": "News parse",
@@ -242,6 +217,31 @@
         }
       ],
       "preview": "keys: date, generated_at, phase, export, n_tickers, sectors, industries, hot, cold, overrides, themes, theme_tape \u00b7 # MAP HEAT \u2014 2026-12-04\nExport `finviz_2026-12-04.csv` \u00b7 11786 names \u00b7 generated 2026-12-04T05:08:43.131930-05:00"
+    },
+    {
+      "key": "weather",
+      "title": "Weather / regime",
+      "date": "2026-12-04",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-04T09:12:54.428564-05:00",
+      "files": [
+        {
+          "path": "01_daily/weather/2026-12-04_weather.json",
+          "ok": true,
+          "reason": "",
+          "size": 9392,
+          "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 6.89, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 1.885, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -0.28, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.76, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 3.51, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 1.37, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 3.775, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 5.785, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}"
+        },
+        {
+          "path": "01_daily/weather/2026-12-04_weather.md",
+          "ok": true,
+          "reason": "",
+          "size": 5020,
+          "preview": "# Weather report \u2014 2026-12-04\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
+        }
+      ],
+      "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 6.89, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 1.885, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -0.28, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.76, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 3.51, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 1.37, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 3.775, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 5.785, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'} \u00b7 # Weather report \u2014 2026-12-04\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
     }
   ],
   "day_board": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"

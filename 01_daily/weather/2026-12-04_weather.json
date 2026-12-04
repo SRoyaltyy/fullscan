@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T05:33:00.871792-05:00",
+ "generated_at": "2026-12-04T09:12:54.293483-05:00",
  "stance_vocabulary": [
   "favorable",
   "neutral",
@@ -18,15 +18,15 @@
   "yields_source": "fred_dgs10",
   "dgs10_delta_1d": 0.01,
   "dgs10_current": 5.07,
-  "dollar": "strong",
+  "dollar": "soft",
   "dollar_source": "dxy",
-  "dxy_pct_1d": 0.19,
-  "vix_ratio": 1.015,
-  "vix_spot": 20.62,
-  "vix_delta_1d": 2.16,
+  "dxy_pct_1d": -0.2,
+  "vix_ratio": 0.935,
+  "vix_spot": 19.0,
+  "vix_delta_1d": 0.54,
   "vix_ratio_source": "vix/vix3m",
-  "vix": "spiking",
-  "oil_pct_1d": -1.9,
+  "vix": "calm",
+  "oil_pct_1d": -2.37,
   "oil": "falling",
   "fear_greed": null,
   "fear_greed_label": null,
@@ -242,14 +242,14 @@
   },
   "beta": {
    "high": {
-    "stance": "hostile",
-    "confidence": "high",
-    "why": "VIX spiking — high beta is the exit door [channel1 + general]"
+    "stance": "neutral",
+    "confidence": "low",
+    "why": "risk-unknown, VIX calm"
    },
    "low": {
-    "stance": "favorable",
-    "confidence": "medium",
-    "why": "defensive ballast bid in stress [general + channel1]"
+    "stance": "neutral",
+    "confidence": "low",
+    "why": "risk-unknown, VIX calm"
    },
    "mid": {
     "stance": "neutral",
@@ -281,14 +281,14 @@
   },
   "vol": {
    "high": {
-    "stance": "hostile",
-    "confidence": "medium",
-    "why": "stress market — high-vol names de-rate fast [general + channel1]"
+    "stance": "neutral",
+    "confidence": "low",
+    "why": "calm tape — vol regime not decisive [general + channel1]"
    },
    "low": {
-    "stance": "favorable",
+    "stance": "neutral",
     "confidence": "low",
-    "why": "low-vol preferred in stress"
+    "why": "calm tape"
    },
    "mid": {
     "stance": "neutral",
