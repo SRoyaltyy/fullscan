@@ -3265,6 +3265,14 @@
       "workflow": "Finviz homepage market digest",
       "run_id": "47201528278",
       "manifest": "research/input_freeze/2026-12-03/manifest.json"
+    },
+    {
+      "path": "data/exports/finviz_2026-12-03.csv",
+      "at": "2026-12-03T21:03:55-05:00",
+      "commit_msg": "auto: land finviz export [2026-12-03]",
+      "workflow": "Finviz ALL (GH-hosted Elite)",
+      "run_id": "47247708712",
+      "manifest": "research/input_freeze/2026-12-03/manifest.json"
     }
   ]
 }
