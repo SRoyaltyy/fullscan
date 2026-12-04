@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T05:01:20.805621-05:00",
+  "generated_at": "2026-12-04T05:01:26.071858-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
@@ -199,11 +199,11 @@
     },
     {
       "key": "weather",
-      "title": "Weather / regime",
+      "title": "Weather / regime (offline retry)",
       "date": "2026-12-04",
       "ok": true,
       "pushed": true,
-      "at": "2026-12-04T05:01:20.603568-05:00",
+      "at": "2026-12-04T05:01:25.869169-05:00",
       "files": [
         {
           "path": "01_daily/weather/2026-12-04_weather.json",
