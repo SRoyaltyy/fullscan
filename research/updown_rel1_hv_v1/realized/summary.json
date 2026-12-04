@@ -1,8 +1,8 @@
 {
  "strategy": "updown_rel1_hv_v1",
  "label": "paper only \u2014 failed multiple-testing haircut (t 2.02 vs 3.37)",
- "days_locked": 41,
- "days_realized": 40,
+ "days_locked": 42,
+ "days_realized": 41,
  "days_missed": 0,
  "missed_dates": [],
  "rule": {
@@ -11,44 +11,44 @@
   "missed": "Missed days (not frozen before 09:25 ET) are recorded in MISSED.jsonl, never back-filled, and earn nothing."
  },
  "gross": {
-  "cum": 0.0636061902,
-  "mean_bp": 20.9650877204,
-  "t_nw": 0.5070806734
+  "cum": 0.0932214936,
+  "mean_bp": 27.2476885972,
+  "t_nw": 0.6737603875
  },
  "net5": {
-  "cum": 0.0073362342,
-  "mean_bp": 7.3900877204,
-  "t_nw": 0.1780696994
+  "cum": 0.0344162265,
+  "mean_bp": 13.7696398167,
+  "t_nw": 0.339210108
  },
  "net10": {
-  "cum": -0.0460299972,
-  "mean_bp": -6.1849122796,
-  "t_nw": -0.1484609381
+  "cum": -0.02130185,
+  "mean_bp": 0.2915910362,
+  "t_nw": 0.0071559792
  },
  "net15": {
-  "cum": -0.0966385636,
-  "mean_bp": -19.7599122796,
-  "t_nw": -0.4724769768
+  "cum": -0.0740908155,
+  "mean_bp": -13.1864577443,
+  "t_nw": -0.3223670337
  },
  "hedged_net10": {
-  "cum": -0.1282535213,
-  "mean_bp": -29.9341020558,
-  "t_nw": -0.7441623328
+  "cum": -0.0926038481,
+  "mean_bp": -19.208253506,
+  "t_nw": -0.4731360124
  },
  "iwm_oo1": {
-  "cum": -0.0123989657,
-  "mean_bp": -2.2358618265,
-  "t_nw": -0.1285173409
+  "cum": -0.004456389,
+  "mean_bp": -0.2197937736,
+  "t_nw": -0.0126588494
  },
  "rand_med_net10": {
-  "cum": -0.131816173,
-  "mean_bp": -35.2747530808,
-  "t_nw": -82.1496488193
+  "cum": -0.1353575083,
+  "mean_bp": -35.4093454288,
+  "t_nw": -82.2548839176
  },
  "best_stock": "OMH",
  "best_stock_contrib": 0.0260968996,
- "net10_ex_best_cum": -0.0711538635,
- "mean_turnover": 2.715,
- "status": "collecting (40 realized days; kill check from day 20/60, promotion review not before day 120)",
+ "net10_ex_best_cum": -0.0470722531,
+ "mean_turnover": 2.6956097561,
+ "status": "collecting (41 realized days; kill check from day 20/60, promotion review not before day 120)",
  "killed": false
 }
