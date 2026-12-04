@@ -5,8 +5,8 @@
   "run_id": "47308254356",
   "model": "glm-5.3-flash",
   "started_at": "2026-12-04T05:00:37-05:00",
-  "updated_at": "2026-12-04T05:02:22-05:00",
-  "heartbeat_at": "2026-12-04T05:02:22-05:00",
+  "updated_at": "2026-12-04T05:02:41-05:00",
+  "heartbeat_at": "2026-12-04T05:02:41-05:00",
   "stages": [
     {
       "name": "prep",
@@ -21,11 +21,11 @@
     },
     {
       "name": "news",
-      "state": "running",
+      "state": "ok",
       "started_at": "2026-12-04T05:01:59-05:00",
-      "ended_at": "",
-      "heartbeat_at": "2026-12-04T05:02:22-05:00",
-      "done": 1,
+      "ended_at": "2026-12-04T05:02:41-05:00",
+      "heartbeat_at": "2026-12-04T05:02:41-05:00",
+      "done": 4,
       "total": 4,
       "model": "glm-5.3-flash",
       "error": ""
