@@ -16,8 +16,8 @@
    "SIT": 0
   },
   "flatten_robust": {
-   "MISSING": 1,
-   "OK": 0,
+   "MISSING": 0,
+   "OK": 1,
    "SIT": 0
   },
   "h1": {
@@ -31,8 +31,13 @@
    "SIT": 0
   },
   "paper": {
-   "MISSING": 1,
-   "OK": 0,
+   "MISSING": 0,
+   "OK": 5,
+   "SIT": 0
+  },
+  "stock_book": {
+   "MISSING": 0,
+   "OK": 5,
    "SIT": 0
   },
   "theme_radar": {
@@ -47,904 +52,1857 @@
   }
  },
  "date": "2026-12-04",
- "generated_at": "2026-12-04T09:01:57-05:00",
+ "generated_at": "2026-12-04T09:26:04-05:00",
  "strategies": [
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "ALEC",
+    "UNFI",
+    "ARMK",
+    "TMDX",
+    "RYTM"
+   ],
    "family": "factor_mine",
    "name": "coil_h3_exit_alarm",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "COO",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_e1er_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "COO",
+    "VEEV",
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK"
+   ],
    "family": "factor_mine",
    "name": "combo_e1s_7030_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "COO",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_ee1_3070_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "COO",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_ee1_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "COO",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_ee1_7030_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "COO",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_eer_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "COO",
+    "VEEV",
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN"
+   ],
    "family": "factor_mine",
    "name": "combo_ef_3070_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "COO",
+    "VEEV",
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN"
+   ],
    "family": "factor_mine",
    "name": "combo_ef_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "COO",
+    "VEEV",
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN"
+   ],
    "family": "factor_mine",
    "name": "combo_ef_7030_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "COO",
+    "VEEV",
+    "NYT",
+    "VCYT"
+   ],
    "family": "factor_mine",
    "name": "combo_eh_3070_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "COO",
+    "VEEV",
+    "NYT",
+    "VCYT"
+   ],
    "family": "factor_mine",
    "name": "combo_eh_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "COO",
+    "VEEV",
+    "NYT",
+    "VCYT"
+   ],
    "family": "factor_mine",
    "name": "combo_eh_7030_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "COO",
+    "VEEV",
+    "NYT",
+    "VCYT",
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK"
+   ],
    "family": "factor_mine",
    "name": "combo_ehs_601525_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "COO",
+    "VEEV",
+    "NYT",
+    "VCYT",
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK"
+   ],
    "family": "factor_mine",
    "name": "combo_ehs_702010_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "COO",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_ej_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "COO",
+    "VEEV",
+    "MRVI",
+    "UNFI",
+    "URGN"
+   ],
    "family": "factor_mine",
    "name": "combo_en_3070_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "COO",
+    "VEEV",
+    "MRVI",
+    "UNFI",
+    "URGN"
+   ],
    "family": "factor_mine",
    "name": "combo_en_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "COO",
+    "VEEV",
+    "MRVI",
+    "UNFI",
+    "URGN"
+   ],
    "family": "factor_mine",
    "name": "combo_en_7030_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "COO",
+    "VEEV",
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK"
+   ],
    "family": "factor_mine",
    "name": "combo_ers_7030_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "COO",
+    "VEEV",
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK"
+   ],
    "family": "factor_mine",
    "name": "combo_es_8020_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "COO",
+    "VEEV",
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK"
+   ],
    "family": "factor_mine",
    "name": "combo_es_9010_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN",
+    "SWBI",
+    "COO",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_fe1_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN",
+    "SWBI",
+    "COO",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_fe_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN",
+    "SWBI",
+    "COO",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_fer_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN",
+    "SWBI",
+    "COO",
+    "VEEV",
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK"
+   ],
    "family": "factor_mine",
    "name": "combo_fes_403030_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN",
+    "SWBI",
+    "NYT",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_fh_7030_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN",
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "SWBI",
+    "COO",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_fse_333_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "NYT",
+    "VCYT",
+    "VEEV",
+    "COO"
+   ],
    "family": "factor_mine",
    "name": "combo_he1_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "NYT",
+    "VCYT",
+    "VEEV",
+    "COO"
+   ],
    "family": "factor_mine",
    "name": "combo_her_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "NYT",
+    "VCYT",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN"
+   ],
    "family": "factor_mine",
    "name": "combo_hf_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "NYT",
+    "VCYT",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_hj_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "NYT",
+    "VCYT",
+    "VEEV",
+    "MRVI",
+    "UNFI",
+    "URGN"
+   ],
    "family": "factor_mine",
    "name": "combo_hn_3070_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "NYT",
+    "VCYT",
+    "VEEV",
+    "MRVI",
+    "UNFI",
+    "URGN"
+   ],
    "family": "factor_mine",
    "name": "combo_hn_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "NYT",
+    "VCYT",
+    "VEEV",
+    "MRVI",
+    "UNFI",
+    "URGN"
+   ],
    "family": "factor_mine",
    "name": "combo_hn_7030_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "COO",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_je1_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "COO",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_jer_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN"
+   ],
    "family": "factor_mine",
    "name": "combo_jf_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "SWBI",
+    "COO",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_jse_333_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "MRVI",
+    "UNFI",
+    "URGN",
+    "SWBI",
+    "COO",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_ne1_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "MRVI",
+    "UNFI",
+    "URGN",
+    "SWBI",
+    "COO",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_ner_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "MRVI",
+    "UNFI",
+    "URGN",
+    "VCYT",
+    "ALEC",
+    "CX",
+    "AMRX",
+    "LIVN"
+   ],
    "family": "factor_mine",
    "name": "combo_nf_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "MRVI",
+    "UNFI",
+    "URGN"
+   ],
    "family": "factor_mine",
    "name": "combo_nj_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "MRVI",
+    "UNFI",
+    "URGN",
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "SWBI",
+    "COO",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_nse_333_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "NYT",
+    "VCYT",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_oh_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK"
+   ],
    "family": "factor_mine",
    "name": "combo_p2s_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK"
+   ],
    "family": "factor_mine",
    "name": "combo_ps_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK"
+   ],
    "family": "factor_mine",
    "name": "combo_ps_7030_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "SWBI",
+    "COO",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_se1_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "SWBI",
+    "COO",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_se_3070_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "SWBI",
+    "COO",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_se_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "SWBI",
+    "COO",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_se_5050_skip",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "SWBI",
+    "COO",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_se_5050_split",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "SWBI",
+    "COO",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_se_5050_weather",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "SWBI",
+    "COO",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_se_7030_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "SWBI",
+    "COO",
+    "VEEV",
+    "NYT",
+    "VCYT"
+   ],
    "family": "factor_mine",
    "name": "combo_seh_333_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "SWBI",
+    "COO",
+    "VEEV",
+    "NYT",
+    "VCYT"
+   ],
    "family": "factor_mine",
    "name": "combo_seh_333_skip",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "SWBI",
+    "COO",
+    "VEEV",
+    "NYT",
+    "VCYT"
+   ],
    "family": "factor_mine",
    "name": "combo_seh_333_split",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "SWBI",
+    "COO",
+    "VEEV",
+    "NYT",
+    "VCYT"
+   ],
    "family": "factor_mine",
    "name": "combo_seh_333_weather",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "SWBI",
+    "COO",
+    "VEEV",
+    "NYT",
+    "VCYT"
+   ],
    "family": "factor_mine",
    "name": "combo_seh_403525_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "SWBI",
+    "COO",
+    "VEEV",
+    "NYT",
+    "VCYT"
+   ],
    "family": "factor_mine",
    "name": "combo_seh_404020_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "SWBI",
+    "COO",
+    "VEEV",
+    "NYT",
+    "VCYT"
+   ],
    "family": "factor_mine",
    "name": "combo_seh_451540_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "SWBI",
+    "COO",
+    "VEEV",
+    "NYT",
+    "VCYT"
+   ],
    "family": "factor_mine",
    "name": "combo_seh_502525_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "SWBI",
+    "COO",
+    "VEEV",
+    "NYT",
+    "VCYT"
+   ],
    "family": "factor_mine",
    "name": "combo_seh_502525_split",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "SWBI",
+    "COO",
+    "VEEV",
+    "NYT",
+    "VCYT"
+   ],
    "family": "factor_mine",
    "name": "combo_seh_601525_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "SWBI",
+    "COO",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_ser_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN"
+   ],
    "family": "factor_mine",
    "name": "combo_sf_3070_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN"
+   ],
    "family": "factor_mine",
    "name": "combo_sf_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN"
+   ],
    "family": "factor_mine",
    "name": "combo_sf_7030_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "SWBI",
+    "NYT",
+    "VCYT",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_sh_3070_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "SWBI",
+    "NYT",
+    "VCYT",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_sh_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "SWBI",
+    "NYT",
+    "VCYT",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_sh_7030_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "ZIM",
+    "SKYX",
+    "SWBI",
+    "NYT",
+    "VCYT",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "combo_sh_macd_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK"
+   ],
    "family": "factor_mine",
    "name": "combo_sj_3070_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK"
+   ],
    "family": "factor_mine",
    "name": "combo_sj_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK"
+   ],
    "family": "factor_mine",
    "name": "combo_sj_7030_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "MRVI",
+    "UNFI",
+    "URGN"
+   ],
    "family": "factor_mine",
    "name": "combo_sn_3070_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "MRVI",
+    "UNFI",
+    "URGN"
+   ],
    "family": "factor_mine",
    "name": "combo_sn_5050_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "MRVI",
+    "UNFI",
+    "URGN"
+   ],
    "family": "factor_mine",
    "name": "combo_sn_7030_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "MRVI",
+    "UNFI",
+    "URGN"
+   ],
    "family": "factor_mine",
    "name": "combo_snj_333_shared",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; combo shopping list = member 09:30 lists (union); fills still need the cash-book roll \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN"
+   ],
    "family": "factor_mine",
    "name": "flatten_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN"
+   ],
    "family": "factor_mine",
    "name": "flatten_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN"
+   ],
    "family": "factor_mine",
    "name": "flatten_h3_cut",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN"
+   ],
    "family": "factor_mine",
    "name": "flatten_h3_half",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN"
+   ],
    "family": "factor_mine",
    "name": "flatten_h3_rankw",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN"
+   ],
    "family": "factor_mine",
    "name": "flatten_h3_sboost",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN"
+   ],
    "family": "factor_mine",
    "name": "flatten_h3_sizeup",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN"
+   ],
    "family": "factor_mine",
    "name": "flatten_h3_time",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN"
+   ],
    "family": "factor_mine",
    "name": "flatten_h3_topheavy",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN"
+   ],
    "family": "factor_mine",
    "name": "flatten_h3_trail",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN"
+   ],
    "family": "factor_mine",
    "name": "flatten_h5",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN"
+   ],
    "family": "factor_mine",
    "name": "flatten_h5_cut",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN"
+   ],
    "family": "factor_mine",
    "name": "flatten_h5_half",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN"
+   ],
    "family": "factor_mine",
    "name": "flatten_h5_rankw",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN"
+   ],
    "family": "factor_mine",
    "name": "flatten_h5_s8",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN"
+   ],
    "family": "factor_mine",
    "name": "flatten_h5_sboost",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN"
+   ],
    "family": "factor_mine",
    "name": "flatten_h5_sizeup",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN"
+   ],
    "family": "factor_mine",
    "name": "flatten_h5_time",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN"
+   ],
    "family": "factor_mine",
    "name": "flatten_h5_topheavy",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "VCYT",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "AMRX",
+    "LIVN"
+   ],
    "family": "factor_mine",
    "name": "flatten_h5_trail",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -953,7 +1911,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "flatten_live_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -962,7 +1920,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "flatten_live_h1_cut",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -971,7 +1929,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "flatten_live_h1_half",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -980,7 +1938,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "flatten_live_h1_rankw",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -989,7 +1947,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "flatten_live_h1_sboost",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -998,7 +1956,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "flatten_live_h1_sizeup",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1007,7 +1965,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "flatten_live_h1_time",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1016,7 +1974,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "flatten_live_h1_topheavy",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1025,7 +1983,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "flatten_live_h1_trail",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1034,7 +1992,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "flatten_live_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1043,16 +2001,18 @@
    "buys": [],
    "family": "factor_mine",
    "name": "flatten_live_h5",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "CX"
+   ],
    "family": "factor_mine",
    "name": "flatten_vol_g_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1061,43 +2021,79 @@
    "buys": [],
    "family": "factor_mine",
    "name": "flatten_white_yday_h5",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "NYT",
+    "UNFI",
+    "ARMK",
+    "TMDX",
+    "RYTM",
+    "APP",
+    "FUN",
+    "BIP"
+   ],
    "family": "factor_mine",
    "name": "ohlc_hot_coil_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "NYT",
+    "MNSO",
+    "UNFI",
+    "ARMK",
+    "ZIM",
+    "TMDX",
+    "RYTM",
+    "POWW"
+   ],
    "family": "factor_mine",
    "name": "ohlc_hot_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "NYT",
+    "MNSO",
+    "UNFI",
+    "ARMK",
+    "ZIM",
+    "TMDX",
+    "RYTM",
+    "POWW"
+   ],
    "family": "factor_mine",
    "name": "ohlc_hot_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "NYT",
+    "MNSO",
+    "UNFI",
+    "ARMK",
+    "ZIM",
+    "TMDX",
+    "RYTM",
+    "POWW"
+   ],
    "family": "factor_mine",
    "name": "ohlc_hot_h5",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1106,7 +2102,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "oppset_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1115,7 +2111,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "overnight_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1124,7 +2120,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "overnight_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1133,7 +2129,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "overnight_h5",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1142,7 +2138,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "overnight_mega_green_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1151,7 +2147,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "overnight_mega_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1160,79 +2156,136 @@
    "buys": [],
    "family": "factor_mine",
    "name": "overnight_mega_h2",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "ASPI",
+    "LAES",
+    "BTQ",
+    "QNC",
+    "SKYA",
+    "SLNH",
+    "LUCD",
+    "RC"
+   ],
    "family": "factor_mine",
    "name": "probable_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "ASPI",
+    "LAES",
+    "BTQ",
+    "QNC",
+    "SKYA",
+    "SLNH",
+    "LUCD",
+    "RC"
+   ],
    "family": "factor_mine",
    "name": "probable_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "ASPI",
+    "LAES",
+    "BTQ",
+    "QNC",
+    "SKYA",
+    "SLNH",
+    "LUCD",
+    "RC"
+   ],
    "family": "factor_mine",
    "name": "probable_h5",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "RC"
+   ],
    "family": "factor_mine",
    "name": "probable_probable_ok_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "RC"
+   ],
    "family": "factor_mine",
    "name": "probable_probable_ok_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "MVST",
+    "UMAC",
+    "METC",
+    "INFQ",
+    "MDB",
+    "ZIM",
+    "CHPT",
+    "DOCU"
+   ],
    "family": "factor_mine",
    "name": "short_alarm_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "MVST",
+    "UMAC",
+    "METC",
+    "INFQ",
+    "MDB",
+    "ZIM",
+    "CHPT",
+    "DOCU"
+   ],
    "family": "factor_mine",
    "name": "short_alarm_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "IRWD",
+    "BRBR",
+    "XERS",
+    "WEN",
+    "TFX",
+    "CGON",
+    "GEVO"
+   ],
    "family": "factor_mine",
    "name": "short_clk_ext_veto_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1241,16 +2294,21 @@
    "buys": [],
    "family": "factor_mine",
    "name": "short_clk_ext_veto_opp_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG"
+   ],
    "family": "factor_mine",
    "name": "short_clk_neg_weak_fail_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1259,115 +2317,207 @@
    "buys": [],
    "family": "factor_mine",
    "name": "short_clk_neg_weak_fail_opp_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "GEVO",
+    "OFRM",
+    "URGN",
+    "AVEX"
+   ],
    "family": "factor_mine",
    "name": "short_extended_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "GEVO",
+    "OFRM",
+    "URGN",
+    "AVEX"
+   ],
    "family": "factor_mine",
    "name": "short_extended_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "short_last_red_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "short_last_red_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "VCYT",
+    "COO",
+    "VEEV",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "short_macd_dn_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "VCYT",
+    "COO",
+    "VEEV",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "short_macd_dn_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK"
+   ],
    "family": "factor_mine",
    "name": "short_news_head_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK"
+   ],
    "family": "factor_mine",
    "name": "short_news_or_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "ZIM"
+   ],
    "family": "factor_mine",
    "name": "short_news_pack_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK"
+   ],
    "family": "factor_mine",
    "name": "short_news_r_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "LCTX",
+    "MVST",
+    "AIRJ",
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK"
+   ],
    "family": "factor_mine",
    "name": "short_news_r_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "PEPG",
+    "MNSO",
+    "WEN",
+    "TFX",
+    "ARMK",
+    "ZIM",
+    "SKYX"
+   ],
    "family": "factor_mine",
    "name": "short_news_r_macd_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1376,7 +2526,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "short_r_down_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1385,151 +2535,281 @@
    "buys": [],
    "family": "factor_mine",
    "name": "short_r_down_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "IRWD",
+    "BRBR",
+    "XERS",
+    "WEN",
+    "TFX",
+    "CGON",
+    "LAES",
+    "BTQ"
+   ],
    "family": "factor_mine",
    "name": "short_rsi_ob_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "IRWD",
+    "BRBR",
+    "XERS",
+    "WEN",
+    "TFX",
+    "CGON",
+    "LAES",
+    "BTQ"
+   ],
    "family": "factor_mine",
    "name": "short_rsi_ob_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "MNSO",
+    "UNFI"
+   ],
    "family": "factor_mine",
    "name": "union_ab_g_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "MNSO",
+    "UNFI"
+   ],
    "family": "factor_mine",
    "name": "union_ab_g_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UNFI",
+    "TMDX"
+   ],
    "family": "factor_mine",
    "name": "union_blue_coil_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UNFI",
+    "TMDX"
+   ],
    "family": "factor_mine",
    "name": "union_blue_coil_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UNFI",
+    "ARMK"
+   ],
    "family": "factor_mine",
    "name": "union_blue_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UNFI",
+    "ARMK"
+   ],
    "family": "factor_mine",
    "name": "union_blue_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "CX",
+    "SLNH",
+    "NWL",
+    "SIGA"
+   ],
    "family": "factor_mine",
    "name": "union_blue_vol_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "CX",
+    "SLNH",
+    "NWL",
+    "SIGA"
+   ],
    "family": "factor_mine",
    "name": "union_blue_vol_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "NYT",
+    "MNSO",
+    "UNFI",
+    "ARMK",
+    "BIP"
+   ],
    "family": "factor_mine",
    "name": "union_break10_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "NYT",
+    "MNSO",
+    "UNFI",
+    "ARMK",
+    "BIP"
+   ],
    "family": "factor_mine",
    "name": "union_break10_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "MNSO",
+    "ARMK",
+    "TMDX",
+    "RYTM",
+    "AMRX"
+   ],
    "family": "factor_mine",
    "name": "union_candle_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "MNSO",
+    "ARMK",
+    "TMDX",
+    "RYTM",
+    "AMRX"
+   ],
    "family": "factor_mine",
    "name": "union_candle_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "NYT",
+    "VCYT",
+    "COO",
+    "VEEV",
+    "TMDX",
+    "ARMK",
+    "MNSO"
+   ],
    "family": "factor_mine",
    "name": "union_candle_score_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "NYT",
+    "VCYT",
+    "COO",
+    "VEEV",
+    "TMDX",
+    "ARMK",
+    "MNSO"
+   ],
    "family": "factor_mine",
    "name": "union_candle_score_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1538,7 +2818,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_catal_present_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1547,7 +2827,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_catal_present_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1556,7 +2836,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_clk_earn_guide_react_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1565,16 +2845,22 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_clk_flow_coil_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VEEV",
+    "COO",
+    "MRVI",
+    "UNFI"
+   ],
    "family": "factor_mine",
    "name": "union_clk_fresh_cat_coil_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1583,7 +2869,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_clk_fresh_cat_coil_opp_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1592,7 +2878,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_clk_hold_vs_sector_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1601,7 +2887,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_clk_hold_vs_sector_opp_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1610,16 +2896,24 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_clk_insider_cash_stab_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "NYT",
+    "VCYT",
+    "MNSO",
+    "ARMK",
+    "TMDX",
+    "RYTM"
+   ],
    "family": "factor_mine",
    "name": "union_clk_mom_break_peer_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1628,16 +2922,20 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_clk_mom_break_peer_opp_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "NYT",
+    "VCYT",
+    "ALEC"
+   ],
    "family": "factor_mine",
    "name": "union_clk_nr7_mom_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1646,7 +2944,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_clk_nr7_mom_opp_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1655,133 +2953,217 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_clk_r_up_coil_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "UNFI",
+    "TMDX",
+    "RYTM",
+    "BIP"
+   ],
    "family": "factor_mine",
    "name": "union_coil_green_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "UNFI",
+    "TMDX",
+    "RYTM",
+    "BIP"
+   ],
    "family": "factor_mine",
    "name": "union_coil_green_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "UNFI",
+    "ARMK",
+    "TMDX",
+    "RYTM",
+    "LIVN",
+    "APP"
+   ],
    "family": "factor_mine",
    "name": "union_coil_off_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "UNFI",
+    "ARMK",
+    "TMDX",
+    "RYTM",
+    "LIVN",
+    "APP"
+   ],
    "family": "factor_mine",
    "name": "union_coil_off_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "UNFI",
+    "ARMK",
+    "TMDX",
+    "RYTM",
+    "LIVN",
+    "APP"
+   ],
    "family": "factor_mine",
    "name": "union_coil_off_h5",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "NYT",
+    "VCYT",
+    "VEEV",
+    "COO",
+    "ALEC",
+    "MRVI",
+    "TMDX"
+   ],
    "family": "factor_mine",
    "name": "union_cond_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "NYT",
+    "VCYT",
+    "VEEV",
+    "COO",
+    "ALEC",
+    "MRVI",
+    "TMDX"
+   ],
    "family": "factor_mine",
    "name": "union_cond_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "NYT",
+    "VCYT",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "union_cond_n4_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "COO",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "union_e_fresh_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "COO",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "union_e_fresh_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI"
+   ],
    "family": "factor_mine",
    "name": "union_e_green_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI"
+   ],
    "family": "factor_mine",
    "name": "union_e_green_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "COO",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "union_earn_react_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "COO",
+    "VEEV"
+   ],
    "family": "factor_mine",
    "name": "union_earn_react_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1790,7 +3172,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_flow_in_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1799,7 +3181,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_flow_in_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1808,7 +3190,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_flow_in_h5",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1817,7 +3199,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_flow_in_white_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -1826,385 +3208,764 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_flow_in_white_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "union_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "union_h1_cut",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "union_h1_half",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "union_h1_rankw",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "union_h1_sboost",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "union_h1_sizeup",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "union_h1_time",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "union_h1_topheavy",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "union_h1_trail",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "union_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "union_h3_cut",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "MNSO"
+   ],
    "family": "factor_mine",
    "name": "union_h3_exit_alarm",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UNFI"
+   ],
    "family": "factor_mine",
    "name": "union_h3_exit_news_r",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "MNSO",
+    "UNFI",
+    "ARMK",
+    "TMDX",
+    "RYTM"
+   ],
    "family": "factor_mine",
    "name": "union_h3_exit_red",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "union_h3_half",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "union_h3_rankw",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "union_h3_sboost",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "union_h3_sizeup",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "union_h3_time",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "union_h3_topheavy",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "union_h3_trail",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "union_h5",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "union_h5_cut",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "MNSO"
+   ],
    "family": "factor_mine",
    "name": "union_h5_exit_alarm",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "union_h5_half",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "union_h5_rankw",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "union_h5_sboost",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "union_h5_sizeup",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "union_h5_time",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "union_h5_topheavy",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "union_h5_trail",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "NYT",
+    "VCYT",
+    "VEEV",
+    "COO",
+    "MNSO",
+    "UNFI",
+    "ARMK",
+    "TMDX",
+    "RYTM",
+    "ALEC",
+    "MRVI"
+   ],
    "family": "factor_mine",
    "name": "union_hot_n12_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "MNSO",
+    "UNFI",
+    "BRBR",
+    "XERS"
+   ],
    "family": "factor_mine",
    "name": "union_hot_n4_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
-   "sells": [],
+   "note": "missing 01_daily/general/2026-12-04_predict.md; factor-mine cash-start recipe (pick_day on the session panel); sells are the continuous $10k book list-drop after min-hold; Clock-B/oppset do not widen ",
+   "sells": [
+    "LFTO",
+    "CURI",
+    "HAWK",
+    "FUN"
+   ],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "union_hot_n4_h1_preopen",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "MNSO",
+    "UNFI",
+    "BRBR",
+    "XERS"
+   ],
    "family": "factor_mine",
    "name": "union_hot_n4_holdup",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "UMAC"
+   ],
    "family": "factor_mine",
    "name": "union_hot_n4_holdup_preopen",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "NYT",
+    "VCYT",
+    "VEEV",
+    "COO",
+    "MNSO",
+    "UNFI",
+    "ARMK"
+   ],
    "family": "factor_mine",
    "name": "union_hot_score_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "NYT",
+    "VCYT",
+    "VEEV",
+    "COO",
+    "MNSO",
+    "UNFI",
+    "ARMK"
+   ],
    "family": "factor_mine",
    "name": "union_hot_score_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "TMDX",
+    "RYTM"
+   ],
    "family": "factor_mine",
    "name": "union_join_g_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "TMDX",
+    "RYTM"
+   ],
    "family": "factor_mine",
    "name": "union_join_g_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "MNSO"
+   ],
    "family": "factor_mine",
    "name": "union_join_present_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "MNSO"
+   ],
    "family": "factor_mine",
    "name": "union_join_present_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2213,7 +3974,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_join_vol_green_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2222,106 +3983,193 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_join_vol_green_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "MNSO",
+    "UNFI",
+    "ARMK",
+    "TMDX",
+    "RYTM"
+   ],
    "family": "factor_mine",
    "name": "union_last_green_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "MNSO",
+    "UNFI",
+    "ARMK",
+    "TMDX",
+    "RYTM"
+   ],
    "family": "factor_mine",
    "name": "union_last_green_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "MNSO",
+    "UNFI",
+    "ARMK",
+    "TMDX",
+    "RYTM"
+   ],
    "family": "factor_mine",
    "name": "union_last_green_h5",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "LIVN",
+    "LAES",
+    "SLNH"
+   ],
    "family": "factor_mine",
    "name": "union_last_red_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "CX",
+    "LIVN",
+    "LAES",
+    "SLNH"
+   ],
    "family": "factor_mine",
    "name": "union_last_red_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "NYT",
+    "COO",
+    "VCYT",
+    "VEEV",
+    "TMDX",
+    "RYTM",
+    "UNFI"
+   ],
    "family": "factor_mine",
    "name": "union_macd_hist_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "NYT",
+    "COO",
+    "VCYT",
+    "VEEV",
+    "TMDX",
+    "RYTM",
+    "UNFI"
+   ],
    "family": "factor_mine",
    "name": "union_macd_hist_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "NYT",
+    "ALEC",
+    "MNSO",
+    "UNFI",
+    "ARMK",
+    "TMDX",
+    "RYTM"
+   ],
    "family": "factor_mine",
    "name": "union_macd_up_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "NYT",
+    "ALEC",
+    "MNSO",
+    "UNFI",
+    "ARMK",
+    "TMDX",
+    "RYTM"
+   ],
    "family": "factor_mine",
    "name": "union_macd_up_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "OFRM",
+    "URGN"
+   ],
    "family": "factor_mine",
    "name": "union_macd_xup_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "OFRM",
+    "URGN"
+   ],
    "family": "factor_mine",
    "name": "union_macd_xup_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2330,7 +4178,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_news_both_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2339,7 +4187,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_news_both_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2348,7 +4196,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_news_g_cam61_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2357,7 +4205,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_news_g_cam61_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2366,7 +4214,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_news_g_cam71_conv_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2375,7 +4223,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_news_g_cam71_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2384,7 +4232,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_news_g_cam71_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2393,7 +4241,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_news_g_cam71_n2_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2402,88 +4250,124 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_news_g_cam91_n1_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "MRVI",
+    "UNFI",
+    "URGN"
+   ],
    "family": "factor_mine",
    "name": "union_news_g_cond_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "MRVI",
+    "UNFI",
+    "URGN"
+   ],
    "family": "factor_mine",
    "name": "union_news_g_cond_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "MRVI",
+    "UNFI",
+    "URGN"
+   ],
    "family": "factor_mine",
    "name": "union_news_g_conv_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "MRVI",
+    "UNFI",
+    "URGN"
+   ],
    "family": "factor_mine",
    "name": "union_news_g_conv_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "MRVI",
+    "UNFI",
+    "URGN"
+   ],
    "family": "factor_mine",
    "name": "union_news_g_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "MRVI",
+    "UNFI",
+    "URGN"
+   ],
    "family": "factor_mine",
    "name": "union_news_g_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "MRVI",
+    "UNFI",
+    "URGN"
+   ],
    "family": "factor_mine",
    "name": "union_news_g_h5",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "MRVI",
+    "UNFI",
+    "URGN"
+   ],
    "family": "factor_mine",
    "name": "union_news_head_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "MRVI",
+    "UNFI",
+    "URGN"
+   ],
    "family": "factor_mine",
    "name": "union_news_head_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2492,7 +4376,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_news_missing_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2501,61 +4385,77 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_news_missing_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "MRVI",
+    "UNFI",
+    "URGN"
+   ],
    "family": "factor_mine",
    "name": "union_news_or_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "MRVI",
+    "UNFI",
+    "URGN"
+   ],
    "family": "factor_mine",
    "name": "union_news_or_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "MRVI"
+   ],
    "family": "factor_mine",
    "name": "union_news_or_net2_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "MRVI"
+   ],
    "family": "factor_mine",
    "name": "union_news_or_net2_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "MRVI"
+   ],
    "family": "factor_mine",
    "name": "union_news_or_net3_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "MRVI"
+   ],
    "family": "factor_mine",
    "name": "union_news_or_net3_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2564,7 +4464,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_news_or_net4_conv_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2573,7 +4473,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_news_or_net4_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2582,7 +4482,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_news_or_net4_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2591,7 +4491,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_news_or_net4_rw_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2600,7 +4500,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_news_or_net5_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2609,7 +4509,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_news_or_net5_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2618,7 +4518,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_news_pack_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2627,7 +4527,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_news_pack_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2636,7 +4536,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_news_pack_net2_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2645,7 +4545,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_news_pack_net2_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2654,7 +4554,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_news_pack_net3_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2663,25 +4563,43 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_news_pack_net3_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "MNSO"
+   ],
    "family": "factor_mine",
    "name": "union_news_present_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VCYT",
+    "NYT",
+    "COO",
+    "VEEV",
+    "ALEC",
+    "MRVI",
+    "MNSO"
+   ],
    "family": "factor_mine",
    "name": "union_news_present_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2690,7 +4608,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_news_vol_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2699,7 +4617,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_news_vol_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2708,7 +4626,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_oppset_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2717,7 +4635,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_overnight_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2726,7 +4644,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_overnight_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2735,7 +4653,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_r_up_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2744,151 +4662,240 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_r_up_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "NYT",
+    "VCYT",
+    "COO",
+    "VEEV",
+    "UNFI",
+    "MNSO",
+    "ARMK"
+   ],
    "family": "factor_mine",
    "name": "union_ret_5_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "NYT",
+    "VCYT",
+    "COO",
+    "VEEV",
+    "UNFI",
+    "MNSO",
+    "ARMK"
+   ],
    "family": "factor_mine",
    "name": "union_ret_5_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VEEV",
+    "COO",
+    "VCYT",
+    "NYT",
+    "MNSO",
+    "UNFI",
+    "MRVI"
+   ],
    "family": "factor_mine",
    "name": "union_rsi_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "VEEV",
+    "COO",
+    "VCYT",
+    "NYT",
+    "MNSO",
+    "UNFI",
+    "MRVI"
+   ],
    "family": "factor_mine",
    "name": "union_rsi_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "NAK"
+   ],
    "family": "factor_mine",
    "name": "union_rsi_os_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "NAK"
+   ],
    "family": "factor_mine",
    "name": "union_rsi_os_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "NAK"
+   ],
    "family": "factor_mine",
    "name": "union_rsi_os_h5",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "NAK"
+   ],
    "family": "factor_mine",
    "name": "union_rsi_os_macd_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "NAK"
+   ],
    "family": "factor_mine",
    "name": "union_rsi_os_macd_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "CX",
+    "NWL",
+    "SIGA",
+    "RBBN"
+   ],
    "family": "factor_mine",
    "name": "union_vol_ab_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "CX",
+    "NWL",
+    "SIGA",
+    "RBBN"
+   ],
    "family": "factor_mine",
    "name": "union_vol_ab_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "CX",
+    "LAES",
+    "QNC",
+    "SLNH",
+    "LCTX",
+    "SMMT",
+    "NWL",
+    "SIGA"
+   ],
    "family": "factor_mine",
    "name": "union_vol_g_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "CX",
+    "LAES",
+    "QNC",
+    "SLNH",
+    "LCTX",
+    "SMMT",
+    "NWL",
+    "SIGA"
+   ],
    "family": "factor_mine",
    "name": "union_vol_g_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "CX",
+    "LAES",
+    "QNC",
+    "SLNH",
+    "LCTX",
+    "SMMT",
+    "NWL",
+    "SIGA"
+   ],
    "family": "factor_mine",
    "name": "union_vol_g_h5",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SUPX",
+    "NAK"
+   ],
    "family": "factor_mine",
    "name": "union_vol_green_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SUPX",
+    "NAK"
+   ],
    "family": "factor_mine",
    "name": "union_vol_green_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2897,7 +4904,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_vol_missing_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2906,79 +4913,123 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_vol_missing_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "NYT",
+    "VCYT",
+    "COO",
+    "VEEV",
+    "MNSO",
+    "TMDX",
+    "ARMK"
+   ],
    "family": "factor_mine",
    "name": "union_w_hot_candle_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "NYT",
+    "VCYT",
+    "COO",
+    "VEEV",
+    "MNSO",
+    "TMDX",
+    "ARMK"
+   ],
    "family": "factor_mine",
    "name": "union_w_hot_candle_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "NYT",
+    "VCYT",
+    "VEEV",
+    "COO",
+    "MNSO",
+    "ALEC",
+    "TMDX"
+   ],
    "family": "factor_mine",
    "name": "union_w_hot_cond_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "SWBI",
+    "NYT",
+    "VCYT",
+    "VEEV",
+    "COO",
+    "MNSO",
+    "ALEC",
+    "TMDX"
+   ],
    "family": "factor_mine",
    "name": "union_w_hot_cond_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "COO"
+   ],
    "family": "factor_mine",
    "name": "union_white_any_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "COO"
+   ],
    "family": "factor_mine",
    "name": "union_white_any_h2",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "COO"
+   ],
    "family": "factor_mine",
    "name": "union_white_any_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "COO"
+   ],
    "family": "factor_mine",
    "name": "union_white_any_h5",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2987,7 +5038,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_white_both_n4_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -2996,7 +5047,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_white_both_n4_h2",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -3005,7 +5056,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_white_both_n4_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -3014,7 +5065,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_white_both_n4_h5",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -3023,52 +5074,67 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_white_both_n4_h5_s12",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "COO",
+    "CX"
+   ],
    "family": "factor_mine",
    "name": "union_white_coil_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "COO",
+    "CX"
+   ],
    "family": "factor_mine",
    "name": "union_white_coil_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "COO",
+    "CX"
+   ],
    "family": "factor_mine",
    "name": "union_white_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "COO",
+    "CX"
+   ],
    "family": "factor_mine",
    "name": "union_white_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "COO",
+    "CX"
+   ],
    "family": "factor_mine",
    "name": "union_white_h5",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -3077,7 +5143,7 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_white_yday_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
@@ -3086,55 +5152,461 @@
    "buys": [],
    "family": "factor_mine",
    "name": "union_white_yday_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "UMAC",
+    "METC",
+    "INFQ",
+    "ASPI",
+    "LAES",
+    "BTQ",
+    "QNC",
+    "SKYA"
+   ],
    "family": "factor_mine",
    "name": "yday_gainer_h1",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "UMAC",
+    "METC",
+    "INFQ",
+    "ASPI",
+    "LAES",
+    "BTQ",
+    "QNC",
+    "SKYA"
+   ],
    "family": "factor_mine",
    "name": "yday_gainer_h3",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "UMAC",
+    "METC",
+    "INFQ",
+    "ASPI",
+    "LAES",
+    "BTQ",
+    "QNC",
+    "SKYA"
+   ],
    "family": "factor_mine",
    "name": "yday_gainer_h5",
-   "note": "missing 01_daily/general/2026-12-04_predict.md; no sealed ticket",
+   "note": "missing 01_daily/general/2026-12-04_predict.md; would-buy at 09:30; sells need cash-book lots \u00b7 look look",
    "sells": [],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
    "status": "MISSING"
   },
   {
-   "buys": [],
+   "buys": [
+    "ACRS",
+    "CORT",
+    "ALNY",
+    "VOR",
+    "DMRA"
+   ],
+   "family": "stock_book",
+   "name": "stock_book_1d",
+   "note": "weighted ranker horizon",
+   "sells": [
+    "NCMI",
+    "CSIQ",
+    "ENVX",
+    "EH",
+    "ALKT",
+    "XPEV",
+    "MSTR",
+    "EAF"
+   ],
+   "source": "data/day_board/2026-12-04_strategy_tickets.json",
+   "status": "OK"
+  },
+  {
+   "buys": [
+    "ACRS",
+    "CORT",
+    "ALNY",
+    "VOR",
+    "DMRA"
+   ],
+   "family": "paper",
+   "name": "1d_top",
+   "note": "paper sleeve = same ranker list",
+   "sells": [
+    "NCMI",
+    "CSIQ",
+    "ENVX",
+    "EH",
+    "ALKT",
+    "XPEV",
+    "MSTR",
+    "EAF"
+   ],
+   "source": "data/day_board/2026-12-04_strategy_tickets.json",
+   "status": "OK"
+  },
+  {
+   "buys": [
+    "ALEC",
+    "CE",
+    "VCYT",
+    "AMRX",
+    "ARDT",
+    "ELF",
+    "CELH",
+    "PRCH",
+    "IRDM",
+    "CROX",
+    "IMAX",
+    "PTON",
+    "WEN",
+    "KNTK",
+    "ANF"
+   ],
+   "family": "stock_book",
+   "name": "stock_book_3d",
+   "note": "weighted ranker horizon",
+   "sells": [
+    "DAL",
+    "ARE",
+    "ABR",
+    "EH",
+    "NUS",
+    "GT",
+    "XPEV",
+    "LINE",
+    "HPP",
+    "AIRJ",
+    "NCMI",
+    "RWT",
+    "WHR",
+    "APG",
+    "LDI"
+   ],
+   "source": "data/day_board/2026-12-04_strategy_tickets.json",
+   "status": "OK"
+  },
+  {
+   "buys": [
+    "ALEC",
+    "CE",
+    "VCYT",
+    "AMRX",
+    "ARDT",
+    "ELF",
+    "CELH",
+    "PRCH",
+    "IRDM",
+    "CROX",
+    "IMAX",
+    "PTON",
+    "WEN",
+    "KNTK",
+    "ANF"
+   ],
+   "family": "paper",
+   "name": "3d_top",
+   "note": "paper sleeve = same ranker list",
+   "sells": [
+    "DAL",
+    "ARE",
+    "ABR",
+    "EH",
+    "NUS",
+    "GT",
+    "XPEV",
+    "LINE",
+    "HPP",
+    "AIRJ",
+    "NCMI",
+    "RWT",
+    "WHR",
+    "APG",
+    "LDI"
+   ],
+   "source": "data/day_board/2026-12-04_strategy_tickets.json",
+   "status": "OK"
+  },
+  {
+   "buys": [
+    "ALEC",
+    "VCYT",
+    "AMRX",
+    "CE",
+    "IRWD",
+    "CELH",
+    "ELF",
+    "PRCH",
+    "IRDM",
+    "CROX",
+    "IMAX",
+    "PTON",
+    "KNTK",
+    "WEN",
+    "MTDR"
+   ],
+   "family": "stock_book",
+   "name": "stock_book_1w",
+   "note": "weighted ranker horizon",
+   "sells": [
+    "ABR",
+    "DAL",
+    "ARE",
+    "EH",
+    "NUS",
+    "GT",
+    "LINE",
+    "HPP",
+    "XPEV",
+    "WHR",
+    "AIRJ",
+    "RWT",
+    "NCMI",
+    "LDI",
+    "OXM"
+   ],
+   "source": "data/day_board/2026-12-04_strategy_tickets.json",
+   "status": "OK"
+  },
+  {
+   "buys": [
+    "ALEC",
+    "VCYT",
+    "AMRX",
+    "CE",
+    "IRWD",
+    "CELH",
+    "ELF",
+    "PRCH",
+    "IRDM",
+    "CROX",
+    "IMAX",
+    "PTON",
+    "KNTK",
+    "WEN",
+    "MTDR"
+   ],
+   "family": "paper",
+   "name": "1w_top",
+   "note": "paper sleeve = same ranker list",
+   "sells": [
+    "ABR",
+    "DAL",
+    "ARE",
+    "EH",
+    "NUS",
+    "GT",
+    "LINE",
+    "HPP",
+    "XPEV",
+    "WHR",
+    "AIRJ",
+    "RWT",
+    "NCMI",
+    "LDI",
+    "OXM"
+   ],
+   "source": "data/day_board/2026-12-04_strategy_tickets.json",
+   "status": "OK"
+  },
+  {
+   "buys": [
+    "ALEC",
+    "VCYT",
+    "AMRX",
+    "IRWD",
+    "CE",
+    "CELH",
+    "ELF",
+    "PRCH",
+    "IRDM",
+    "IMAX",
+    "CROX",
+    "PTON",
+    "KNTK",
+    "WMB",
+    "MTDR"
+   ],
+   "family": "stock_book",
+   "name": "stock_book_2w",
+   "note": "weighted ranker horizon",
+   "sells": [
+    "ABR",
+    "EH",
+    "ARE",
+    "DAL",
+    "NUS",
+    "GT",
+    "LINE",
+    "XPEV",
+    "HPP",
+    "WHR",
+    "AIRJ",
+    "LDI",
+    "RWT",
+    "OXM",
+    "NCMI"
+   ],
+   "source": "data/day_board/2026-12-04_strategy_tickets.json",
+   "status": "OK"
+  },
+  {
+   "buys": [
+    "ALEC",
+    "VCYT",
+    "AMRX",
+    "IRWD",
+    "CE",
+    "CELH",
+    "ELF",
+    "PRCH",
+    "IRDM",
+    "IMAX",
+    "CROX",
+    "PTON",
+    "KNTK",
+    "WMB",
+    "MTDR"
+   ],
+   "family": "paper",
+   "name": "2w_top",
+   "note": "paper sleeve = same ranker list",
+   "sells": [
+    "ABR",
+    "EH",
+    "ARE",
+    "DAL",
+    "NUS",
+    "GT",
+    "LINE",
+    "XPEV",
+    "HPP",
+    "WHR",
+    "AIRJ",
+    "LDI",
+    "RWT",
+    "OXM",
+    "NCMI"
+   ],
+   "source": "data/day_board/2026-12-04_strategy_tickets.json",
+   "status": "OK"
+  },
+  {
+   "buys": [
+    "ALEC",
+    "VCYT",
+    "AMRX",
+    "IRWD",
+    "CELH",
+    "CE",
+    "ELF",
+    "PRCH",
+    "IRDM",
+    "IMAX",
+    "CROX",
+    "KNTK",
+    "WMB",
+    "PTON",
+    "MTDR"
+   ],
+   "family": "stock_book",
+   "name": "stock_book_1m",
+   "note": "weighted ranker horizon",
+   "sells": [
+    "ABR",
+    "EH",
+    "NUS",
+    "GT",
+    "ARE",
+    "LINE",
+    "HPP",
+    "XPEV",
+    "WHR",
+    "AIRJ",
+    "LDI",
+    "DAL",
+    "OXM",
+    "RWT",
+    "DAN"
+   ],
+   "source": "data/day_board/2026-12-04_strategy_tickets.json",
+   "status": "OK"
+  },
+  {
+   "buys": [
+    "ALEC",
+    "VCYT",
+    "AMRX",
+    "IRWD",
+    "CELH",
+    "CE",
+    "ELF",
+    "PRCH",
+    "IRDM",
+    "IMAX",
+    "CROX",
+    "KNTK",
+    "WMB",
+    "PTON",
+    "MTDR"
+   ],
+   "family": "paper",
+   "name": "1m_top",
+   "note": "paper sleeve = same ranker list",
+   "sells": [
+    "ABR",
+    "EH",
+    "NUS",
+    "GT",
+    "ARE",
+    "LINE",
+    "HPP",
+    "XPEV",
+    "WHR",
+    "AIRJ",
+    "LDI",
+    "DAL",
+    "OXM",
+    "RWT",
+    "DAN"
+   ],
+   "source": "data/day_board/2026-12-04_strategy_tickets.json",
+   "status": "OK"
+  },
+  {
+   "buys": [
+    "CX",
+    "AMRX",
+    "VCYT",
+    "LIVN",
+    "ALEC",
+    "IRWD",
+    "MRVI"
+   ],
    "family": "flatten_robust",
    "name": "flatten_robust",
-   "note": "no sealed ticket",
-   "sells": [],
+   "note": "live flatten_robust card",
+   "sells": [
+    "GLAS",
+    "SU",
+    "KNTK"
+   ],
    "source": "data/day_board/2026-12-04_strategy_tickets.json",
-   "status": "MISSING"
-  },
-  {
-   "buys": [],
-   "family": "paper",
-   "name": "paper",
-   "note": "no sealed ticket",
-   "sells": [],
-   "source": "data/day_board/2026-12-04_strategy_tickets.json",
-   "status": "MISSING"
+   "status": "OK"
   },
   {
    "buys": [
