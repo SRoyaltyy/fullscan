@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T09:13:15.455130-05:00",
+  "generated_at": "2026-12-04T09:21:11.631714-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
@@ -8,8 +8,8 @@
     "MISSING News judge MD `01_daily/news/2026-12-04_judge.md` \u2014 missing"
   ],
   "counts": {
-    "ok": 4,
-    "partial": 3,
+    "ok": 6,
+    "partial": 1,
     "fail": 1,
     "n": 8
   },
@@ -654,11 +654,11 @@
       "key": "stock_book",
       "name": "Stock Book ALL",
       "yaml": "stock_book_all.yml",
-      "status": "PARTIAL",
+      "status": "OK",
       "inputs_ready": false,
-      "n_req_ok": 2,
+      "n_req_ok": 4,
       "n_req": 4,
-      "n_opt_ok": 1,
+      "n_opt_ok": 3,
       "n_opt": 4,
       "files": [
         {
@@ -782,10 +782,10 @@
           "name": "Stock book JSON",
           "path": "data/stock_book/2026-12-04_stock_book.json",
           "role": "required",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
+          "status": "OK",
+          "reason": "horizons=5 names=213",
+          "size": 1467587,
+          "said": "1d BUY ACRS, CORT, ALNY, VOR, DMRA \u00b7 SELL NCMI, CSIQ, ENVX, EH, ALKT, XPEV",
           "bullets": []
         },
         {
@@ -793,21 +793,24 @@
           "name": "Stock book MD",
           "path": "01_daily/2026-12-04_stock_book.md",
           "role": "required",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "OK",
+          "reason": "",
+          "size": 79111,
+          "said": "Stock book \u2014 2026-12-04",
+          "bullets": [
+            "_Generated 2026-12-04T09:13:26.260052-05:00_",
+            "This file is the **human read** of one run. CSV/JSON next to it are the machine files."
+          ]
         },
         {
           "key": "green",
           "name": "Green-pile JSON",
           "path": "data/stock_book/2026-12-04_green.json",
           "role": "optional",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
+          "status": "OK",
+          "reason": "",
+          "size": 585,
+          "said": "0 green \u00b7",
           "bullets": []
         },
         {
@@ -829,10 +832,10 @@
           "name": "Dashboard HTML",
           "path": "dashboard/index.html",
           "role": "optional",
-          "status": "FAIL",
-          "reason": "session 2026-12-04 not in dashboard dates (last=2026-12-02)",
-          "size": 18121462,
-          "said": "session 2026-12-04 not in dashboard dates (last=2026-12-02)",
+          "status": "OK",
+          "reason": "live-book poller + today.json (2026-12-04)",
+          "size": 18121478,
+          "said": "live-book poller + today.json (2026-12-04)",
           "bullets": []
         }
       ],
@@ -845,9 +848,9 @@
       "key": "publish",
       "name": "Dashboard / .io",
       "yaml": "deploy-dashboard.yml",
-      "status": "PARTIAL",
-      "inputs_ready": false,
-      "n_req_ok": 1,
+      "status": "OK",
+      "inputs_ready": true,
+      "n_req_ok": 2,
       "n_req": 2,
       "n_opt_ok": 0,
       "n_opt": 1,
@@ -857,10 +860,10 @@
           "name": "Stock book JSON",
           "path": "data/stock_book/2026-12-04_stock_book.json",
           "role": "input",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
+          "status": "OK",
+          "reason": "horizons=5 names=213",
+          "size": 1467587,
+          "said": "1d BUY ACRS, CORT, ALNY, VOR, DMRA \u00b7 SELL NCMI, CSIQ, ENVX, EH, ALKT, XPEV",
           "bullets": []
         },
         {
@@ -868,10 +871,10 @@
           "name": "Dashboard HTML (repo)",
           "path": "dashboard/index.html",
           "role": "required",
-          "status": "FAIL",
-          "reason": "session 2026-12-04 not in dashboard dates (last=2026-12-02)",
-          "size": 18121462,
-          "said": "session 2026-12-04 not in dashboard dates (last=2026-12-02)",
+          "status": "OK",
+          "reason": "live-book poller + today.json (2026-12-04)",
+          "size": 18121478,
+          "said": "live-book poller + today.json (2026-12-04)",
           "bullets": []
         },
         {
@@ -907,8 +910,62 @@
   "news_mode": "on",
   "news_mode_reason": "",
   "selections": {
-    "buy_1d": [],
-    "sell_1d": [],
+    "buy_1d": [
+      {
+        "ticker": "ACRS",
+        "score": 0.7285790895911961
+      },
+      {
+        "ticker": "CORT",
+        "score": 0.7386455414266158
+      },
+      {
+        "ticker": "ALNY",
+        "score": 0.5249734823104725
+      },
+      {
+        "ticker": "VOR",
+        "score": 0.6186182746987894
+      },
+      {
+        "ticker": "DMRA",
+        "score": 0.46175021843478825
+      }
+    ],
+    "sell_1d": [
+      {
+        "ticker": "NCMI",
+        "score": -0.38967808244891966
+      },
+      {
+        "ticker": "CSIQ",
+        "score": -0.1931460028223162
+      },
+      {
+        "ticker": "ENVX",
+        "score": -0.2178135859914561
+      },
+      {
+        "ticker": "EH",
+        "score": -0.43161448305499617
+      },
+      {
+        "ticker": "ALKT",
+        "score": -0.19471459793806084
+      },
+      {
+        "ticker": "XPEV",
+        "score": -0.37708570901538024
+      },
+      {
+        "ticker": "MSTR",
+        "score": -0.14201822560325905
+      },
+      {
+        "ticker": "EAF",
+        "score": -0.20454777831403995
+      }
+    ],
     "flatten": {},
     "general": {},
     "sectors": {},
@@ -1477,6 +1534,59 @@
         }
       ],
       "preview": "4995 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
+    },
+    {
+      "key": "stock_book",
+      "title": "Stock book + green",
+      "date": "2026-12-04",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-04T09:21:10.014400-05:00",
+      "files": [
+        {
+          "path": "data/stock_book/2026-12-04_stock_book.json",
+          "ok": true,
+          "reason": "",
+          "size": 1467587,
+          "preview": "1d BUY ACRS, CORT, ALNY, VOR, DMRA \u00b7 SELL NCMI, CSIQ, ENVX, EH, ALKT, XPEV, MSTR, EAF"
+        },
+        {
+          "path": "data/stock_book/2026-12-04_green.json",
+          "ok": true,
+          "reason": "",
+          "size": 585,
+          "preview": "green 0 \u00b7 "
+        },
+        {
+          "path": "data/stock_book/2026-12-04_input_health.json",
+          "ok": true,
+          "reason": "",
+          "size": 2616,
+          "preview": "keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst"
+        },
+        {
+          "path": "data/stock_book/2026-12-04_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 12134,
+          "preview": "2026-12-04 BUY ACRS, CORT, ALNY, VOR, DMRA \u00b7 SELL NCMI, CSIQ, ENVX, EH, ALKT, XPEV, MSTR, EAF"
+        },
+        {
+          "path": "data/stock_book/latest_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 12134,
+          "preview": "2026-12-04 BUY ACRS, CORT, ALNY, VOR, DMRA \u00b7 SELL NCMI, CSIQ, ENVX, EH, ALKT, XPEV, MSTR, EAF"
+        },
+        {
+          "path": "01_daily/2026-12-04_stock_book.md",
+          "ok": true,
+          "reason": "",
+          "size": 80214,
+          "preview": "# Stock book \u2014 2026-12-04\n_Generated 2026-12-04T09:13:26.260052-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+        }
+      ],
+      "preview": "1d BUY ACRS, CORT, ALNY, VOR, DMRA \u00b7 SELL NCMI, CSIQ, ENVX, EH, ALKT, XPEV, MSTR, EAF \u00b7 green 0 \u00b7  \u00b7 keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst \u00b7 2026-12-04 BUY ACRS, CORT, ALNY, VOR, DMRA \u00b7 SELL NCMI, CSIQ, ENVX, EH, ALKT, XPEV, MSTR, EAF \u00b7 2026-12-04 BUY ACRS, CORT, ALNY, VOR, DMRA \u00b7 SELL NCMI, CSIQ, ENVX, EH, ALKT, XPEV, MSTR, EAF \u00b7 # Stock book \u2014 2026-12-04\n_Generated 2026-12-04T09:13:26.260052-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
     }
   ],
   "href": {
@@ -1484,5 +1594,15 @@
     "readiness_action": "https://github.com/SRoyaltyy/fullscan/actions/workflows/stock_book_diag.yml",
     "factor_mine": "https://sroyaltyy.github.io/fullscan/dashboard/factor-mine/",
     "paper": "https://sroyaltyy.github.io/fullscan/dashboard/"
-  }
+  },
+  "frozen_write_skips": [
+    {
+      "path": "data/day_board/2026-12-04.json",
+      "at": "2026-12-04T09:21:13-05:00",
+      "commit_msg": "auto: land stock_book [2026-12-04]",
+      "workflow": "Stock Book ALL (one-shot)",
+      "run_id": "47349576066",
+      "manifest": "research/input_freeze/2026-12-04/manifest.json"
+    }
+  ]
 }
