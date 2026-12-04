@@ -1,54 +1,8 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "policy": "flatten_robust",
-  "generated": "2026-12-03T14:30:15",
-  "cash": 81559.18,
-  "io": [
-    {
-      "ticker": "SU",
-      "sleeve": "io_core",
-      "shares": 24,
-      "entry_px": 65.74,
-      "entry_date": "2026-11-30",
-      "last_px": 68.08,
-      "yday_px": 68.08,
-      "open_px": 66.925,
-      "overnight": -27.72,
-      "pct": -1.697,
-      "mv": 1606.2,
-      "exit_date": "2026-12-03",
-      "reason": ""
-    },
-    {
-      "ticker": "KNTK",
-      "sleeve": "io_core",
-      "shares": 28,
-      "entry_px": 56.38,
-      "entry_date": "2026-11-30",
-      "last_px": 59.89,
-      "yday_px": 59.89,
-      "open_px": 58.97,
-      "overnight": -25.76,
-      "pct": -1.536,
-      "mv": 1651.16,
-      "exit_date": "2026-12-03",
-      "reason": ""
-    },
-    {
-      "ticker": "VOR",
-      "sleeve": "io_core",
-      "shares": 74,
-      "entry_px": 21.34,
-      "entry_date": "2026-11-30",
-      "last_px": 21.07,
-      "yday_px": 21.07,
-      "open_px": 21.07,
-      "overnight": 0.0,
-      "pct": 0.0,
-      "mv": 1559.18,
-      "exit_date": "2026-12-03",
-      "reason": ""
-    }
-  ],
+  "generated": "2026-12-04T14:27:24",
+  "cash": 84729.53,
+  "io": [],
   "mover": []
 }

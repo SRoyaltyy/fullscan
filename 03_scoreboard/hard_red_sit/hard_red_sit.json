@@ -2901,7 +2901,7 @@
   },
   "per_sleeve": {
     "tag": "RESEARCH",
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "live_sit": true,
     "keep_bar_unchanged": true,
     "n_sit": 1,
@@ -2928,8 +2928,8 @@
             "ticker": "CX",
             "side": "long",
             "open": null,
-            "px": 10.36,
-            "px_src": "session_export+elite_live_skipped",
+            "px": 10.35,
+            "px_src": "session_export",
             "low": null,
             "scoops": {
               "0.5": {
@@ -2964,8 +2964,8 @@
             "ticker": "AMRX",
             "side": "long",
             "open": null,
-            "px": 23.18,
-            "px_src": "session_export+elite_live_skipped",
+            "px": 23.46,
+            "px_src": "session_export",
             "low": null,
             "scoops": {
               "0.5": {
@@ -3000,8 +3000,8 @@
             "ticker": "VCYT",
             "side": "long",
             "open": null,
-            "px": 30.73,
-            "px_src": "session_export+elite_live_skipped",
+            "px": 30.65,
+            "px_src": "session_export",
             "low": null,
             "scoops": {
               "0.5": {
@@ -3036,8 +3036,8 @@
             "ticker": "LIVN",
             "side": "long",
             "open": null,
-            "px": 97.19,
-            "px_src": "session_export+elite_live_skipped",
+            "px": 97.08,
+            "px_src": "session_export",
             "low": null,
             "scoops": {
               "0.5": {
@@ -3072,8 +3072,8 @@
             "ticker": "ALEC",
             "side": "long",
             "open": null,
-            "px": 2.93,
-            "px_src": "session_export+elite_live_skipped",
+            "px": 3.28,
+            "px_src": "session_export",
             "low": null,
             "scoops": {
               "0.5": {
@@ -3108,8 +3108,8 @@
             "ticker": "IRWD",
             "side": "long",
             "open": null,
-            "px": 6.15,
-            "px_src": "session_export+elite_live_skipped",
+            "px": 6.08,
+            "px_src": "session_export",
             "low": null,
             "scoops": {
               "0.5": {
@@ -3145,7 +3145,7 @@
             "side": "long",
             "open": null,
             "px": 7.56,
-            "px_src": "session_export+elite_live_skipped",
+            "px_src": "session_export",
             "low": null,
             "scoops": {
               "0.5": {
@@ -3180,8 +3180,8 @@
             "ticker": "GLAS",
             "side": "long",
             "open": null,
-            "px": 2.25,
-            "px_src": "session_export+elite_live_skipped",
+            "px": 2.03,
+            "px_src": "session_export",
             "low": null,
             "scoops": {
               "0.5": {
@@ -3216,8 +3216,8 @@
             "ticker": "SU",
             "side": "long",
             "open": null,
-            "px": 68.08,
-            "px_src": "session_export+elite_live_skipped",
+            "px": 67.82,
+            "px_src": "session_export",
             "low": null,
             "scoops": {
               "0.5": {
@@ -3252,8 +3252,8 @@
             "ticker": "KNTK",
             "side": "long",
             "open": null,
-            "px": 59.89,
-            "px_src": "session_export+elite_live_skipped",
+            "px": 58.2,
+            "px_src": "session_export",
             "low": null,
             "scoops": {
               "0.5": {
