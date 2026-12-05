@@ -42,14 +42,14 @@
     "transitioning": 1
   },
   "candidate_channels": 365,
-  "enabled_channels": 119,
+  "enabled_channels": 114,
   "channel_statuses": {
-    "ok": 302,
-    "valid_empty": 11,
-    "invalid_feed_or_network_error": 43,
-    "blocked": 5,
-    "selector_empty": 3,
-    "fetch_failed": 1
+    "ok": 289,
+    "valid_empty": 10,
+    "invalid_feed_or_network_error": 41,
+    "blocked": 20,
+    "fetch_failed": 2,
+    "selector_empty": 3
   },
   "directory_gaps": [
     {

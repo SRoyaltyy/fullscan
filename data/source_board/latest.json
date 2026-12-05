@@ -1,28 +1,28 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T09:08:06.704581+00:00",
+ "generated_at": "2026-12-05T21:20:23.953253+00:00",
  "catalog": {
-  "generated_at": "2026-11-28T20:56:46.102906+00:00",
+  "generated_at": "2026-12-05T21:18:27.108065+00:00",
   "channels": 365,
-  "enabled": 119,
-  "verified_ok": 113,
+  "enabled": 114,
+  "verified_ok": 107,
   "by_adapter": {
    "federal_register": 1,
    "hkma_press": 1,
    "govuk_search": 9,
-   "rss": 95,
+   "rss": 90,
    "html_index": 11,
    "google_news_rss": 2
   },
   "by_jurisdiction": {
-   "US": 67,
+   "US": 61,
    "UK": 11,
    "CA": 11,
    "EU": 7,
    "DE": 4,
+   "INT": 4,
    "AU": 3,
    "JP": 3,
-   "INT": 3,
    "IN": 2,
    "CH": 2,
    "HK": 1,
@@ -34,68 +34,46 @@
   }
  },
  "collect": {
-  "generated_at": "2026-12-05T09:07:46.580421+00:00",
-  "enabled_sources": 119,
-  "sources_ok": 117,
-  "sources_failed": 2,
+  "generated_at": "2026-12-05T21:20:11.587208+00:00",
+  "enabled_sources": 114,
+  "sources_ok": 114,
+  "sources_failed": 0,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 2094,
-   "old": 1183,
-   "future": 10,
-   "undated": 327,
-   "new": 125,
-   "duplicates": 776
+   "observed": 1912,
+   "old": 1139,
+   "future": 2,
+   "undated": 321,
+   "new": 26,
+   "duplicates": 745
   },
-  "current_dated_documents": 683
+  "current_dated_documents": 628
  },
  "new_today": {
-  "count": 125,
+  "count": 26,
   "by_source": {
-   "us-govinfo-bills": 25,
-   "us-ftc-df73e297e1": 20,
-   "us-doj-b3d27e1dc3": 17,
-   "us-fcc-e95ecda3bb": 10,
-   "us-doj-e05071794d": 7,
-   "eu-council-9d9e9444da": 6,
-   "uk-govuk-decision": 4,
-   "us-govinfo-dcpd": 4,
-   "us-sec-2476f14c28": 4,
-   "in-rbi-cc71120b98": 4,
-   "eu-commission-07d4f58ccf": 3,
-   "us-white-house-0691096d16": 2,
-   "us-fda-2cdcdcca63": 2,
-   "us-fda-5696b24295": 2,
-   "us-hhs-6f995a5754": 2,
-   "us-supreme-court-orders-index": 2,
-   "us-congress-76128ee9ff": 1,
-   "us-sec-8940dd7737": 1,
-   "us-fed-97656cefc7": 1,
-   "us-fdic-index": 1,
-   "us-occ-6f63126133": 1,
-   "us-cftc-fda5c3631d": 1,
-   "us-fcc-685c5e7dd2": 1,
-   "us-fcc-3f3ed2ec7c": 1,
-   "us-fcc-eeb7d739be": 1,
-   "us-dol-99f477805a": 1,
-   "eu-eba-60bdc59843": 1
+   "us-ftc-df73e297e1": 12,
+   "us-doj-b3d27e1dc3": 7,
+   "us-govinfo-crpt": 3,
+   "us-congress-76128ee9ff": 2,
+   "us-fda-2cdcdcca63": 1,
+   "us-supreme-court-orders-index": 1
   },
   "by_class": {
-   "routine": 48,
-   "high": 15,
-   "watch": 53,
-   "docket": 8,
-   "noise": 1
+   "routine": 6,
+   "watch": 14,
+   "docket": 5,
+   "high": 1
   }
  },
  "parsed_today": {
-  "count": 24,
+  "count": 27,
   "by_class": {
    "high": 2,
-   "routine": 22
+   "routine": 25
   }
  },
- "n_failures": 2,
+ "n_failures": 0,
  "dates": [
   "2026-12-05"
  ],

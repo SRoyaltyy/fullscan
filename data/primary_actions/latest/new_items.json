@@ -1,871 +1,83 @@
 [
   {
-    "title": "CAC Outcome: Unite the Union & Jet2.com Ltd",
-    "url": "https://www.gov.uk/government/publications/cac-outcome-unite-the-union-jet2com-ltd",
-    "native_id": "/government/publications/cac-outcome-unite-the-union-jet2com-ltd",
-    "published_at": "2026-12-04T17:19:33+00:00",
-    "published_raw": "2026-12-04T17:19:33Z",
-    "document_type": "decision",
-    "issuer": "Central Arbitration Committee",
-    "issuer_ids": [
-      "uk-gov:central-arbitration-committee"
-    ],
-    "summary": "Outcome(s) by the Central Arbitration Committee on an application from Unite the Union.",
+    "title": "H. Rept. 119-894",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt894",
+    "native_id": "CRPT-119hrpt894",
+    "published_at": "2026-12-05T12:51:00+00:00",
+    "published_raw": "Sat, 05 Dec 2026 12:51:00 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
     "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Central Arbitration Committee",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 14179,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "CAC Outcome: Unite the Union & Amnesty International Limited (International Secretariat)",
-    "url": "https://www.gov.uk/government/publications/cac-outcome-unite-the-union-amnesty-international-limited-international-secretariat",
-    "native_id": "/government/publications/cac-outcome-unite-the-union-amnesty-international-limited-international-secretariat",
-    "published_at": "2026-12-04T16:15:38+00:00",
-    "published_raw": "2026-12-04T16:15:38Z",
-    "document_type": "decision",
-    "issuer": "Central Arbitration Committee",
-    "issuer_ids": [
-      "uk-gov:central-arbitration-committee"
-    ],
-    "summary": "Outcome(s) by the Central Arbitration Committee on an application from Unite the Union.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Central Arbitration Committee",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 14180,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Marlin Development",
-    "url": "https://www.gov.uk/government/publications/marlin-development",
-    "native_id": "/government/publications/marlin-development",
-    "published_at": "2026-12-04T16:11:48+00:00",
-    "published_raw": "2026-12-04T16:11:48Z",
-    "document_type": "decision",
-    "issuer": "Offshore Petroleum Regulator for Environment and Decommissioning",
-    "issuer_ids": [
-      "uk-gov:offshore-petroleum-regulator-for-environment-and-decommissioning"
-    ],
-    "summary": "Project Summary",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Offshore Petroleum Regulator for Environment and Decommissioning",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 14181,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Data Centre Campus, Longmarsh Green Energy, Norfolk: Section 35 Direction, Planning Act 2008",
-    "url": "https://www.gov.uk/government/publications/data-centre-campus-longmarsh-green-energy-norfolk-section-35-direction-planning-act-2008",
-    "native_id": "/government/publications/data-centre-campus-longmarsh-green-energy-norfolk-section-35-direction-planning-act-2008",
-    "published_at": "2026-12-04T15:00:03+00:00",
-    "published_raw": "2026-12-04T15:00:03Z",
-    "document_type": "decision",
-    "issuer": "Ministry of Housing, Communities and Local Government",
-    "issuer_ids": [
-      "uk-gov:ministry-of-housing-communities-local-government"
-    ],
-    "summary": "Direction by the Secretary of State relating to a proposed business or commercial project: application by EPL Norfolk Ltd.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Ministry of Housing, Communities and Local Government",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 14182,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "H.R. 11195 (IH) - Natural Colors Research Coordination Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11195ih",
-    "native_id": "BILLS-119hr11195ih",
-    "published_at": "2026-12-05T06:13:00+00:00",
-    "published_raw": "Sat, 05 Dec 2026 06:13:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 14183,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11205 (IH) - Small Defense Contractor Cost Relief Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11205ih",
-    "native_id": "BILLS-119hr11205ih",
-    "published_at": "2026-12-05T06:13:00+00:00",
-    "published_raw": "Sat, 05 Dec 2026 06:13:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 14184,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11227 (IH) - Community Health Center Clinical Trial Grant Program Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11227ih",
-    "native_id": "BILLS-119hr11227ih",
-    "published_at": "2026-12-05T06:15:00+00:00",
-    "published_raw": "Sat, 05 Dec 2026 06:15:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 14185,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11223 (IH) - Financial Services Innovation Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11223ih",
-    "native_id": "BILLS-119hr11223ih",
-    "published_at": "2026-12-05T06:15:00+00:00",
-    "published_raw": "Sat, 05 Dec 2026 06:15:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 14186,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11226 (IH) - Kidney, Nephrology, and Dialysis Care at VA Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11226ih",
-    "native_id": "BILLS-119hr11226ih",
-    "published_at": "2026-12-05T06:15:00+00:00",
-    "published_raw": "Sat, 05 Dec 2026 06:15:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 14187,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11230 (IH) - Brain Health for Troops Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11230ih",
-    "native_id": "BILLS-119hr11230ih",
-    "published_at": "2026-12-05T06:15:00+00:00",
-    "published_raw": "Sat, 05 Dec 2026 06:15:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 14188,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11228 (IH) - Aviation Readiness for Troops Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11228ih",
-    "native_id": "BILLS-119hr11228ih",
-    "published_at": "2026-12-05T06:15:00+00:00",
-    "published_raw": "Sat, 05 Dec 2026 06:15:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 14189,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11166 (IH) - Prohibiting Representatives and Officials from Trading Event Contracts Threatening our Democracy Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11166ih",
-    "native_id": "BILLS-119hr11166ih",
-    "published_at": "2026-12-05T06:15:00+00:00",
-    "published_raw": "Sat, 05 Dec 2026 06:15:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 14190,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11229 (IH) - Innovative Cancer Care for Troops Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11229ih",
-    "native_id": "BILLS-119hr11229ih",
-    "published_at": "2026-12-05T06:15:00+00:00",
-    "published_raw": "Sat, 05 Dec 2026 06:15:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 14191,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11222 (IH) - Bluegrass National Heritage Area Feasibility Study Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11222ih",
-    "native_id": "BILLS-119hr11222ih",
-    "published_at": "2026-12-05T06:15:00+00:00",
-    "published_raw": "Sat, 05 Dec 2026 06:15:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 14192,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11238 (IH) - To amend the Internal Revenue Code of 1986 to allow taxpayer’s to elect to capitalize certain expenses.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11238ih",
-    "native_id": "BILLS-119hr11238ih",
-    "published_at": "2026-12-05T06:16:00+00:00",
-    "published_raw": "Sat, 05 Dec 2026 06:16:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 14193,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 7257 (RS) - Securing Community Upgrades for a Resilient Grid Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr7257rs",
-    "native_id": "BILLS-119hr7257rs",
-    "published_at": "2026-12-05T06:16:00+00:00",
-    "published_raw": "Sat, 05 Dec 2026 06:16:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 14194,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11235 (IH) - Stop Insider Trading Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11235ih",
-    "native_id": "BILLS-119hr11235ih",
-    "published_at": "2026-12-05T06:16:00+00:00",
-    "published_raw": "Sat, 05 Dec 2026 06:16:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 14195,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11236 (IH) - Banning Congressional, Presidential and Judicial Stock Trading Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11236ih",
-    "native_id": "BILLS-119hr11236ih",
-    "published_at": "2026-12-05T06:16:00+00:00",
-    "published_raw": "Sat, 05 Dec 2026 06:16:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 14196,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11187 (IH) - Supporting American Generic Drug Manufacturing Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11187ih",
-    "native_id": "BILLS-119hr11187ih",
-    "published_at": "2026-12-05T06:16:00+00:00",
-    "published_raw": "Sat, 05 Dec 2026 06:16:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 14197,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 900 (RS) - Sinkhole Mapping Act of 2025",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr900rs",
-    "native_id": "BILLS-119hr900rs",
-    "published_at": "2026-12-05T06:16:00+00:00",
-    "published_raw": "Sat, 05 Dec 2026 06:16:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 14198,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11204 (IH) - Promoting a Strong Child Welfare Workforce Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11204ih",
-    "native_id": "BILLS-119hr11204ih",
-    "published_at": "2026-12-05T06:17:00+00:00",
-    "published_raw": "Sat, 05 Dec 2026 06:17:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 14199,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11219 (IH) - Strengthening the Rule of Law in the Brazilian Amazon Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11219ih",
-    "native_id": "BILLS-119hr11219ih",
-    "published_at": "2026-12-05T06:17:00+00:00",
-    "published_raw": "Sat, 05 Dec 2026 06:17:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 14200,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 1682 (RS) - Benefits that Endure for Lifetimes Of Service Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr1682rs",
-    "native_id": "BILLS-119hr1682rs",
-    "published_at": "2026-12-05T06:17:00+00:00",
-    "published_raw": "Sat, 05 Dec 2026 06:17:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 14201,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11234 (IH) - State Department IT Workforce Planning Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11234ih",
-    "native_id": "BILLS-119hr11234ih",
-    "published_at": "2026-12-05T06:17:00+00:00",
-    "published_raw": "Sat, 05 Dec 2026 06:17:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 14202,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 2709 (RS) - Save Our Sequoias Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr2709rs",
-    "native_id": "BILLS-119hr2709rs",
-    "published_at": "2026-12-05T06:17:00+00:00",
-    "published_raw": "Sat, 05 Dec 2026 06:17:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 14203,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11233 (IH) - OIB for Legacy Aircraft Readiness Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11233ih",
-    "native_id": "BILLS-119hr11233ih",
-    "published_at": "2026-12-05T06:17:00+00:00",
-    "published_raw": "Sat, 05 Dec 2026 06:17:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 14204,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11239 (IH) - Agricultural Research Partnership Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11239ih",
-    "native_id": "BILLS-119hr11239ih",
-    "published_at": "2026-12-05T06:17:00+00:00",
-    "published_raw": "Sat, 05 Dec 2026 06:17:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 14205,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11241 (IH) - Water Cyber Shield Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11241ih",
-    "native_id": "BILLS-119hr11241ih",
-    "published_at": "2026-12-05T06:17:00+00:00",
-    "published_raw": "Sat, 05 Dec 2026 06:17:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 14206,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11232 (IH) - Helping Families Access Pediatric Care Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11232ih",
-    "native_id": "BILLS-119hr11232ih",
-    "published_at": "2026-12-05T06:17:00+00:00",
-    "published_raw": "Sat, 05 Dec 2026 06:17:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 14207,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "DCPD-202600729 - Remarks at a Campaign Rally for Kansas Republican Candidates in Park City, Kansas",
-    "url": "https://www.govinfo.gov/app/details/DCPD-202600729",
-    "native_id": "DCPD-202600729",
-    "published_at": "2026-12-04T22:23:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 22:23:00 +0000",
-    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "presidential_document",
-      "document_stage": "presidential_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Compilation of Presidential Documents",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-dcpd",
-    "n": 14208,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-govinfo-dcpd"
-    ]
-  },
-  {
-    "title": "DCPD-202600728 - Message on National Forest Products Week",
-    "url": "https://www.govinfo.gov/app/details/DCPD-202600728",
-    "native_id": "DCPD-202600728",
-    "published_at": "2026-12-04T22:23:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 22:23:00 +0000",
-    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "presidential_document",
-      "document_stage": "presidential_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Compilation of Presidential Documents",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-dcpd",
-    "n": 14209,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-govinfo-dcpd"
-    ]
-  },
-  {
-    "title": "DCPD-202600727 - Remarks and an Exchange With Reporters Prior to Departure for Park City, Kansas",
-    "url": "https://www.govinfo.gov/app/details/DCPD-202600727",
-    "native_id": "DCPD-202600727",
-    "published_at": "2026-12-04T22:23:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 22:23:00 +0000",
-    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "presidential_document",
-      "document_stage": "presidential_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Compilation of Presidential Documents",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-dcpd",
-    "n": 14210,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-govinfo-dcpd"
-    ]
-  },
-  {
-    "title": "DCPD-202600720 - Remarks at a Republican National Committee Reception in Palm Beach, Florida",
-    "url": "https://www.govinfo.gov/app/details/DCPD-202600720",
-    "native_id": "DCPD-202600720",
-    "published_at": "2026-12-04T22:23:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 22:23:00 +0000",
-    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "presidential_document",
-      "document_stage": "presidential_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Compilation of Presidential Documents",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-dcpd",
-    "n": 14211,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-govinfo-dcpd"
-    ]
-  },
-  {
-    "title": "NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026",
-    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/",
-    "native_id": "https://www.whitehouse.gov/?p=55760",
-    "published_at": "2026-12-05T02:12:58+00:00",
-    "published_raw": "Sat, 05 Dec 2026 02:12:58 +0000",
-    "summary": "Eighty-five years ago, a peaceful Sunday morning on the Hawaiian island of Oahu was shattered when Imperial Japanese air and naval forces launched an unprovoked surprise attack on the United States Pacific Fleet at Pearl Harbor. That fateful day tragically claimed the lives of more than 2,400 souls and wounded more than 1,100 service members […] The post NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026 appeared first on The White House .",
-    "source_metadata": {
-      "document_type": "official_announcement",
+      "document_type": "committee_report",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "White House presidential actions",
+      "issuer": "Congressional Reports",
       "jurisdiction": "US",
-      "family": "executive_instruments"
+      "family": "legislative_and_presidential_documents"
     },
-    "primary_source_id": "us-white-house-0691096d16",
-    "n": 14212,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 14304,
+    "first_seen": "2026-12-05T21:20:11.587208+00:00",
+    "last_seen": "2026-12-05T21:20:11.587208+00:00",
     "source_ids": [
-      "us-white-house-0691096d16"
+      "us-govinfo-crpt"
     ]
   },
   {
-    "title": "RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON JOHN WAYNE",
-    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c/",
-    "native_id": "https://www.whitehouse.gov/?p=55757",
-    "published_at": "2026-12-05T01:40:31+00:00",
-    "published_raw": "Sat, 05 Dec 2026 01:40:31 +0000",
-    "summary": "By the authority vested in me as President by the Constitution and the laws of the United States of America, including 16 U.S.C. 473, it is hereby ordered: Section 1. Honoring John Wayne. (a) The San Bernardino National Forest in the State of California is hereby renamed “John Wayne National Forest.” (b) The Secretary of […] The post RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON JOHN WAYNE appeared first on The White House .",
+    "title": "H. Rept. 119-897",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt897",
+    "native_id": "CRPT-119hrpt897",
+    "published_at": "2026-12-05T13:06:00+00:00",
+    "published_raw": "Sat, 05 Dec 2026 13:06:00 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
     "source_metadata": {
-      "document_type": "official_announcement",
+      "document_type": "committee_report",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "White House presidential actions",
+      "issuer": "Congressional Reports",
       "jurisdiction": "US",
-      "family": "executive_instruments"
+      "family": "legislative_and_presidential_documents"
     },
-    "primary_source_id": "us-white-house-0691096d16",
-    "n": 14213,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 14305,
+    "first_seen": "2026-12-05T21:20:11.587208+00:00",
+    "last_seen": "2026-12-05T21:20:11.587208+00:00",
     "source_ids": [
-      "us-white-house-0691096d16"
+      "us-govinfo-crpt"
     ]
   },
   {
-    "title": "H.R.4624",
-    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4624",
-    "native_id": "H.R.4624",
+    "title": "S. Rept. 119-177",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119srpt177",
+    "native_id": "CRPT-119srpt177",
+    "published_at": "2026-12-05T13:39:00+00:00",
+    "published_raw": "Sat, 05 Dec 2026 13:39:00 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 14306,
+    "first_seen": "2026-12-05T21:20:11.587208+00:00",
+    "last_seen": "2026-12-05T21:20:11.587208+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "H.R.1155",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1155",
+    "native_id": "H.R.1155",
     "published_at": null,
     "published_raw": "",
-    "summary": "Muhammad Ali American Boxing Revival Act of 2026",
+    "summary": "Recovery of Stolen Checks Act",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -876,188 +88,44 @@
       "family": "legislative_procedure"
     },
     "primary_source_id": "us-congress-76128ee9ff",
-    "n": 14214,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
+    "n": 14307,
+    "first_seen": "2026-12-05T21:20:11.587208+00:00",
+    "last_seen": "2026-12-05T21:20:11.587208+00:00",
     "source_ids": [
       "us-congress-76128ee9ff"
     ]
   },
   {
-    "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
-    "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
-    "native_id": "e09e6854-984e-4e50-80c9-19bc7775864e",
-    "published_at": "2026-12-04T13:55:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 08:55:00 -0500",
-    "summary": "The Securities and Exchange Commission today announced that The Nasdaq Stock Market LLC, a national securities exchange, will pay an $8 million civil penalty to settle the SEC’s charge that it failed to comply with a Nasdaq listing rule when reviewing…",
+    "title": "H.R.185",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/185",
+    "native_id": "H.R.185",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "Epstein Files Transparency Act II",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Securities and Exchange Commission",
+      "issuer": "Congress.gov legislative status",
       "jurisdiction": "US",
-      "family": "enforcement_and_market_rules"
+      "family": "legislative_procedure"
     },
-    "primary_source_id": "us-sec-8940dd7737",
-    "n": 14215,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
+    "primary_source_id": "us-congress-76128ee9ff",
+    "n": 14308,
+    "first_seen": "2026-12-05T21:20:11.587208+00:00",
+    "last_seen": "2026-12-05T21:20:11.587208+00:00",
     "source_ids": [
-      "us-sec-8940dd7737"
+      "us-congress-76128ee9ff"
     ]
   },
   {
-    "title": "Nathan Fuller",
-    "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26702",
-    "native_id": "ffe827d4-48a6-4ce7-8ce1-8e23b59f5ce2",
-    "published_at": "2026-12-04T20:04:11+00:00",
-    "published_raw": "Fri, 04 Dec 2026 15:04:11 -0500",
-    "summary": "Nathan Fuller",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Securities and Exchange Commission",
-      "jurisdiction": "US",
-      "family": "enforcement_and_market_rules"
-    },
-    "primary_source_id": "us-sec-2476f14c28",
-    "n": 14216,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-sec-2476f14c28"
-    ]
-  },
-  {
-    "title": "Ronald Cordas; Christophe Dong; Dev Durai; and Samy Khouadja",
-    "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26701",
-    "native_id": "9f8bde48-d5ba-4179-899c-ec988c823001",
-    "published_at": "2026-12-04T19:41:44+00:00",
-    "published_raw": "Fri, 04 Dec 2026 14:41:44 -0500",
-    "summary": "Ronald Cordas; Christophe Dong; Dev Durai; and Samy Khouadja",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Securities and Exchange Commission",
-      "jurisdiction": "US",
-      "family": "enforcement_and_market_rules"
-    },
-    "primary_source_id": "us-sec-2476f14c28",
-    "n": 14217,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-sec-2476f14c28"
-    ]
-  },
-  {
-    "title": "Alexander Mashinsky",
-    "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26700",
-    "native_id": "121a96d3-4bfa-49bb-942d-a38fae27b179",
-    "published_at": "2026-12-04T18:21:24+00:00",
-    "published_raw": "Fri, 04 Dec 2026 13:21:24 -0500",
-    "summary": "Alexander Mashinsky",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Securities and Exchange Commission",
-      "jurisdiction": "US",
-      "family": "enforcement_and_market_rules"
-    },
-    "primary_source_id": "us-sec-2476f14c28",
-    "n": 14218,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-sec-2476f14c28"
-    ]
-  },
-  {
-    "title": "Freedom Holding Corp. and Timur Turlov",
-    "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26699",
-    "native_id": "df2a68f7-beb2-4bcc-8e35-67a451fcbf7a",
-    "published_at": "2026-12-04T13:30:34+00:00",
-    "published_raw": "Fri, 04 Dec 2026 08:30:34 -0500",
-    "summary": "Freedom Holding Corp. and Timur Turlov",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Securities and Exchange Commission",
-      "jurisdiction": "US",
-      "family": "enforcement_and_market_rules"
-    },
-    "primary_source_id": "us-sec-2476f14c28",
-    "n": 14219,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-sec-2476f14c28"
-    ]
-  },
-  {
-    "title": "20270276: Enel S.p.A.; energyRe Holdings, LLC",
-    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270276",
-    "native_id": "339821 at https://www.ftc.gov",
-    "published_at": "2026-12-04T18:33:37+00:00",
-    "published_raw": "Fri, 04 Dec 2026 18:33:37 +0000",
-    "summary": "20270276: Enel S.p.A.; energyRe Holdings, LLC Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270276 Acquiring Party Enel S.p.A. Acquired Party energyRe Holdings, LLC Granting Status Granted Acquired Entities Trident Class B Member, LLC Juniper Solar, LLC Wallace Solar I, LLC B&K Solar, LLC",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Trade Commission — HSR Early Termination Notices",
-      "jurisdiction": "US",
-      "family": "competition_and_enforcement"
-    },
-    "primary_source_id": "us-ftc-df73e297e1",
-    "n": 14220,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-ftc-df73e297e1"
-    ]
-  },
-  {
-    "title": "20270371: LS Power Equity Partners VI, L.P.; NRG Energy, Inc.",
-    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270371",
-    "native_id": "339853 at https://www.ftc.gov",
-    "published_at": "2026-12-04T18:33:55+00:00",
-    "published_raw": "Fri, 04 Dec 2026 18:33:55 +0000",
-    "summary": "20270371: LS Power Equity Partners VI, L.P.; NRG Energy, Inc. Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270371 Acquiring Party LS Power Equity Partners VI, L.P. Acquired Party NRG Energy, Inc. Granting Status Granted Acquired Entities Jack County Power Development, LLC Linebacker Power Funding, LLC Ravenswood Operations, LLC Ravenswood Services, LLC Ravenswood Holdings, LLC Ravenswood Unit 40, LLC Ocean State Power, LLC Wallingford Energy, LLC Rise Development, LLC",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Trade Commission — HSR Early Termination Notices",
-      "jurisdiction": "US",
-      "family": "competition_and_enforcement"
-    },
-    "primary_source_id": "us-ftc-df73e297e1",
-    "n": 14221,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-ftc-df73e297e1"
-    ]
-  },
-  {
-    "title": "20270283: Accel-KKR Capital Partners V CV Feeder, LP; Accel-KKR Capital Partners V, LP",
-    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270283",
-    "native_id": "339824 at https://www.ftc.gov",
+    "title": "20270280: Ares Capital Corporation; MidCap Financial Investment Corporation",
+    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270280",
+    "native_id": "339823 at https://www.ftc.gov",
     "published_at": "2026-12-04T18:33:39+00:00",
     "published_raw": "Fri, 04 Dec 2026 18:33:39 +0000",
-    "summary": "20270283: Accel-KKR Capital Partners V CV Feeder, LP; Accel-KKR Capital Partners V, LP Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270283 Acquiring Party Accel-KKR Capital Partners V CV Feeder, LP Acquired Party Accel-KKR Capital Partners V, LP Granting Status Granted Acquired Entities Accel-KKR Capital Partners V, LP",
+    "summary": "20270280: Ares Capital Corporation; MidCap Financial Investment Corporation Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270280 Acquiring Party Ares Capital Corporation Acquired Party MidCap Financial Investment Corporation Granting Status Granted Acquired Entities MidCap Financial Investment Corporation",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -1068,20 +136,44 @@
       "family": "competition_and_enforcement"
     },
     "primary_source_id": "us-ftc-df73e297e1",
-    "n": 14222,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
+    "n": 14309,
+    "first_seen": "2026-12-05T21:20:11.587208+00:00",
+    "last_seen": "2026-12-05T21:20:11.587208+00:00",
     "source_ids": [
       "us-ftc-df73e297e1"
     ]
   },
   {
-    "title": "20270287: Societe Internationale de Telecommunications Aeronautiques; CAE Inc.",
-    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270287",
-    "native_id": "339827 at https://www.ftc.gov",
+    "title": "20270390: WindRose Health Investors VII-A, L.P.; Quad-C Partners IX, L.P.",
+    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270390",
+    "native_id": "339855 at https://www.ftc.gov",
+    "published_at": "2026-12-04T18:33:57+00:00",
+    "published_raw": "Fri, 04 Dec 2026 18:33:57 +0000",
+    "summary": "20270390: WindRose Health Investors VII-A, L.P.; Quad-C Partners IX, L.P. Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270390 Acquiring Party WindRose Health Investors VII-A, L.P. Acquired Party Quad-C Partners IX, L.P. Granting Status Granted Acquired Entities Quad-C Astrix Holdings LLC Quad-C IX Astrix Blocker, Inc.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Trade Commission — HSR Early Termination Notices",
+      "jurisdiction": "US",
+      "family": "competition_and_enforcement"
+    },
+    "primary_source_id": "us-ftc-df73e297e1",
+    "n": 14310,
+    "first_seen": "2026-12-05T21:20:11.587208+00:00",
+    "last_seen": "2026-12-05T21:20:11.587208+00:00",
+    "source_ids": [
+      "us-ftc-df73e297e1"
+    ]
+  },
+  {
+    "title": "20270286: Sita Group Foundation; CAE Inc.",
+    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270286",
+    "native_id": "339826 at https://www.ftc.gov",
     "published_at": "2026-12-04T18:33:41+00:00",
     "published_raw": "Fri, 04 Dec 2026 18:33:41 +0000",
-    "summary": "20270287: Societe Internationale de Telecommunications Aeronautiques; CAE Inc. Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270287 Acquiring Party Societe Internationale de Telecommunications Aeronautiques Acquired Party CAE Inc. Granting Status Granted Acquired Entities CAE Flight Services Poland Sp. z o.o. Flightscape India Private Limited Merlot Aero International Limited CAE Flight Services Austria GmbH CAE Flight Services Uruguay S.A. Flightscape Inc. CAE Flight Services Sweden AB",
+    "summary": "20270286: Sita Group Foundation; CAE Inc. Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270286 Acquiring Party Sita Group Foundation Acquired Party CAE Inc. Granting Status Granted Acquired Entities Flightscape India Private Limited CAE Flight Services Austria GmbH CAE Flight Services Poland Sp. Z.o.o. CAE Flight Services Sweden AB CAE Flight Services Uruguay, S.A. Flightscape Inc. Merlot Aero International Limited",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -1092,20 +184,44 @@
       "family": "competition_and_enforcement"
     },
     "primary_source_id": "us-ftc-df73e297e1",
-    "n": 14223,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
+    "n": 14311,
+    "first_seen": "2026-12-05T21:20:11.587208+00:00",
+    "last_seen": "2026-12-05T21:20:11.587208+00:00",
     "source_ids": [
       "us-ftc-df73e297e1"
     ]
   },
   {
-    "title": "20270298: CVC Capital Partners VIII (A) L.P.; LDI, Ltd.",
-    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270298",
-    "native_id": "339830 at https://www.ftc.gov",
+    "title": "20270295: Arcline Double Eagle Master Fund LP; JLL Partners Fund VIII, L.P.",
+    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270295",
+    "native_id": "339829 at https://www.ftc.gov",
+    "published_at": "2026-12-04T18:33:41+00:00",
+    "published_raw": "Fri, 04 Dec 2026 18:33:41 +0000",
+    "summary": "20270295: Arcline Double Eagle Master Fund LP; JLL Partners Fund VIII, L.P. Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270295 Acquiring Party Arcline Double Eagle Master Fund LP Acquired Party JLL Partners Fund VIII, L.P. Granting Status Granted Acquired Entities JLL HUT Acquisition, Inc.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Trade Commission — HSR Early Termination Notices",
+      "jurisdiction": "US",
+      "family": "competition_and_enforcement"
+    },
+    "primary_source_id": "us-ftc-df73e297e1",
+    "n": 14312,
+    "first_seen": "2026-12-05T21:20:11.587208+00:00",
+    "last_seen": "2026-12-05T21:20:11.587208+00:00",
+    "source_ids": [
+      "us-ftc-df73e297e1"
+    ]
+  },
+  {
+    "title": "20270304: KKR Global Impact Fund II SCSp; Hoerbiger Stiftung",
+    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270304",
+    "native_id": "339832 at https://www.ftc.gov",
     "published_at": "2026-12-04T18:33:43+00:00",
     "published_raw": "Fri, 04 Dec 2026 18:33:43 +0000",
-    "summary": "%AutoEntityLabel: 9ac8ad37-5825-4c76-82c0-e0a9d85d8250% Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270298 Acquiring Party CVC Capital Partners VIII (A) L.P. Acquired Party LDI, Ltd. Granting Status Granted Acquired Entities LDI Logistics, Inc.",
+    "summary": "20270304: KKR Global Impact Fund II SCSp; Hoerbiger Stiftung Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270304 Acquiring Party KKR Global Impact Fund II SCSp Acquired Party Hoerbiger Stiftung Granting Status Granted Acquired Entities Newson Gale Ltd. IEP Technologies Muhendislik Danismanlik IEP Technologies Austria GmbH IEP Technologies (Changzhou) Co., Ltd. IEP Technologies LLC Atexon Oy IEP Technologies Ltd. IEP Technologies GmbH (Germany) IEP Technologies GmbH (Switzerland)",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -1116,20 +232,20 @@
       "family": "competition_and_enforcement"
     },
     "primary_source_id": "us-ftc-df73e297e1",
-    "n": 14224,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
+    "n": 14313,
+    "first_seen": "2026-12-05T21:20:11.587208+00:00",
+    "last_seen": "2026-12-05T21:20:11.587208+00:00",
     "source_ids": [
       "us-ftc-df73e297e1"
     ]
   },
   {
-    "title": "20270307: FLB Partners T, L.P.; ADT Inc.",
-    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270307",
-    "native_id": "339833 at https://www.ftc.gov",
+    "title": "20270311: QR Digital Infrastructure Fund LP; QR Digital Infrastructure US Partnership (Rowan) LP",
+    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270311",
+    "native_id": "339835 at https://www.ftc.gov",
     "published_at": "2026-12-04T18:33:45+00:00",
     "published_raw": "Fri, 04 Dec 2026 18:33:45 +0000",
-    "summary": "%AutoEntityLabel: dbfb1809-e612-4285-a185-cc38a63678e4% Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270307 Acquiring Party FLB Partners T, L.P. Acquired Party ADT Inc. Granting Status Granted Acquired Entities ADT Inc.",
+    "summary": "20270311: QR Digital Infrastructure Fund LP; QR Digital Infrastructure US Partnership (Rowan) LP Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270311 Acquiring Party QR Digital Infrastructure Fund LP Acquired Party QR Digital Infrastructure US Partnership (Rowan) LP Granting Status Granted Acquired Entities QIP Rowan Series A LLC",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -1140,20 +256,20 @@
       "family": "competition_and_enforcement"
     },
     "primary_source_id": "us-ftc-df73e297e1",
-    "n": 14225,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
+    "n": 14314,
+    "first_seen": "2026-12-05T21:20:11.587208+00:00",
+    "last_seen": "2026-12-05T21:20:11.587208+00:00",
     "source_ids": [
       "us-ftc-df73e297e1"
     ]
   },
   {
-    "title": "20270314: AbbVie Inc.; Nxera Pharma Co., Ltd.",
-    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270314",
-    "native_id": "339836 at https://www.ftc.gov",
+    "title": "20270327: MidOcean Partners VI, L.P.; Highland Collaborative, Inc.",
+    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270327",
+    "native_id": "339838 at https://www.ftc.gov",
     "published_at": "2026-12-04T18:33:47+00:00",
     "published_raw": "Fri, 04 Dec 2026 18:33:47 +0000",
-    "summary": "%AutoEntityLabel: 265fc541-9b88-4ab7-a098-014cf823ded7% Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270314 Acquiring Party AbbVie Inc. Acquired Party Nxera Pharma Co., Ltd. Granting Status Granted Acquired Entities Nxera Pharma UK Limited",
+    "summary": "20270327: MidOcean Partners VI, L.P.; Highland Collaborative, Inc. Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270327 Acquiring Party MidOcean Partners VI, L.P. Acquired Party Highland Collaborative, Inc. Granting Status Granted Acquired Entities Highland Collaborative, Inc.",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -1164,44 +280,20 @@
       "family": "competition_and_enforcement"
     },
     "primary_source_id": "us-ftc-df73e297e1",
-    "n": 14226,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
+    "n": 14315,
+    "first_seen": "2026-12-05T21:20:11.587208+00:00",
+    "last_seen": "2026-12-05T21:20:11.587208+00:00",
     "source_ids": [
       "us-ftc-df73e297e1"
     ]
   },
   {
-    "title": "20270333: Anuj Khanna Sohum; Perion Network Ltd.",
-    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270333",
-    "native_id": "339839 at https://www.ftc.gov",
-    "published_at": "2026-12-04T18:33:47+00:00",
-    "published_raw": "Fri, 04 Dec 2026 18:33:47 +0000",
-    "summary": "20270333: Anuj Khanna Sohum; Perion Network Ltd. Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270333 Acquiring Party Anuj Khanna Sohum Acquired Party Perion Network Ltd. Granting Status Granted Acquired Entities Perion Network Ltd.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Trade Commission — HSR Early Termination Notices",
-      "jurisdiction": "US",
-      "family": "competition_and_enforcement"
-    },
-    "primary_source_id": "us-ftc-df73e297e1",
-    "n": 14227,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-ftc-df73e297e1"
-    ]
-  },
-  {
-    "title": "20270338: EnCap Energy Capital Fund XI, L.P.; Diamondback Energy, Inc.",
-    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270338",
-    "native_id": "339842 at https://www.ftc.gov",
+    "title": "20270337: Diamondback Energy, Inc.; Double Eagle Energy Holdings IV, LLC",
+    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270337",
+    "native_id": "339841 at https://www.ftc.gov",
     "published_at": "2026-12-04T18:33:49+00:00",
     "published_raw": "Fri, 04 Dec 2026 18:33:49 +0000",
-    "summary": "%AutoEntityLabel: bda83655-99e1-416d-9e59-f205ef2bda63% Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270338 Acquiring Party EnCap Energy Capital Fund XI, L.P. Acquired Party Diamondback Energy, Inc. Granting Status Granted Acquired Entities Diamondback Energy, Inc.",
+    "summary": "20270337: Diamondback Energy, Inc.; Double Eagle Energy Holdings IV, LLC Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270337 Acquiring Party Diamondback Energy, Inc. Acquired Party Double Eagle Energy Holdings IV, LLC Granting Status Granted Acquired Entities Spanish Peak Energy, LLC",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -1212,20 +304,20 @@
       "family": "competition_and_enforcement"
     },
     "primary_source_id": "us-ftc-df73e297e1",
-    "n": 14228,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
+    "n": 14316,
+    "first_seen": "2026-12-05T21:20:11.587208+00:00",
+    "last_seen": "2026-12-05T21:20:11.587208+00:00",
     "source_ids": [
       "us-ftc-df73e297e1"
     ]
   },
   {
-    "title": "20270341: Mr. John Sellers; Diamondback Energy, Inc.",
-    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270341",
-    "native_id": "339845 at https://www.ftc.gov",
+    "title": "20270340: Mr. Cody Campbell; Diamondback Energy, Inc.",
+    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270340",
+    "native_id": "339844 at https://www.ftc.gov",
     "published_at": "2026-12-04T18:33:51+00:00",
     "published_raw": "Fri, 04 Dec 2026 18:33:51 +0000",
-    "summary": "20270341: Mr. John Sellers; Diamondback Energy, Inc. Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270341 Acquiring Party Mr. John Sellers Acquired Party Diamondback Energy, Inc. Granting Status Granted Acquired Entities Diamondback Energy, Inc.",
+    "summary": "20270340: Mr. Cody Campbell; Diamondback Energy, Inc. Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270340 Acquiring Party Mr. Cody Campbell Acquired Party Diamondback Energy, Inc. Granting Status Granted Acquired Entities Diamondback Energy, Inc.",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -1236,44 +328,20 @@
       "family": "competition_and_enforcement"
     },
     "primary_source_id": "us-ftc-df73e297e1",
-    "n": 14229,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
+    "n": 14317,
+    "first_seen": "2026-12-05T21:20:11.587208+00:00",
+    "last_seen": "2026-12-05T21:20:11.587208+00:00",
     "source_ids": [
       "us-ftc-df73e297e1"
     ]
   },
   {
-    "title": "20270239: Hess Midstream LP; Chevron Corporation",
-    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270239",
-    "native_id": "339816 at https://www.ftc.gov",
-    "published_at": "2026-12-04T18:33:30+00:00",
-    "published_raw": "Fri, 04 Dec 2026 18:33:30 +0000",
-    "summary": "20270239: Hess Midstream LP; Chevron Corporation Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270239 Acquiring Party Hess Midstream LP Acquired Party Chevron Corporation Granting Status Granted Acquired Entities Chevron Midstream Holdings, LLC",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Trade Commission — HSR Early Termination Notices",
-      "jurisdiction": "US",
-      "family": "competition_and_enforcement"
-    },
-    "primary_source_id": "us-ftc-df73e297e1",
-    "n": 14230,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-ftc-df73e297e1"
-    ]
-  },
-  {
-    "title": "20270347: Cidron Ocala 3 SARL; DrFirst Holdings, Inc.",
-    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270347",
-    "native_id": "339848 at https://www.ftc.gov",
+    "title": "20270344: BC Flex Holdings, LP; Muriel K. Holland",
+    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270344",
+    "native_id": "339847 at https://www.ftc.gov",
     "published_at": "2026-12-04T18:33:53+00:00",
     "published_raw": "Fri, 04 Dec 2026 18:33:53 +0000",
-    "summary": "%AutoEntityLabel: 68913f0b-1710-4ced-beb2-49a34a34b4d3% Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270347 Acquiring Party Cidron Ocala 3 SARL Acquired Party DrFirst Holdings, Inc. Granting Status Granted Acquired Entities DrFirst Holdings, Inc.",
+    "summary": "20270344: BC Flex Holdings, LP; Muriel K. Holland Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270344 Acquiring Party BC Flex Holdings, LP Acquired Party Muriel K. Holland Granting Status Granted Acquired Entities Sheltair Aviation Services, LLLP Gerald M. Holland Trustee Trust for the benefit of Holl Asso Liberty Air Ventures, LLC Savannah Jet Center, LLC",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -1284,20 +352,20 @@
       "family": "competition_and_enforcement"
     },
     "primary_source_id": "us-ftc-df73e297e1",
-    "n": 14231,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
+    "n": 14318,
+    "first_seen": "2026-12-05T21:20:11.587208+00:00",
+    "last_seen": "2026-12-05T21:20:11.587208+00:00",
     "source_ids": [
       "us-ftc-df73e297e1"
     ]
   },
   {
-    "title": "20270270: Enel S.p.A.; Canadian Solar Inc.",
-    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270270",
-    "native_id": "339819 at https://www.ftc.gov",
+    "title": "20270260: Princeton Equity Partners II, LP; Philip Yocom and Kiran Yocom",
+    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270260",
+    "native_id": "339818 at https://www.ftc.gov",
     "published_at": "2026-12-04T18:33:35+00:00",
     "published_raw": "Fri, 04 Dec 2026 18:33:35 +0000",
-    "summary": "20270270: Enel S.p.A.; Canadian Solar Inc. Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270270 Acquiring Party Enel S.p.A. Acquired Party Canadian Solar Inc. Granting Status Granted Acquired Entities North Fork Tax Holdings Inc. North Fork PTC Seller LLC Sun Dog Pledgor LLC Bayou Galion Pledgor LLC Liberty Pledgor LLC",
+    "summary": "20270260: Princeton Equity Partners II, LP; Philip Yocom and Kiran Yocom Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270260 Acquiring Party Princeton Equity Partners II, LP Acquired Party Philip Yocom and Kiran Yocom Granting Status Granted Acquired Entities Seniors Helping Seniors, LLC",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -1308,20 +376,20 @@
       "family": "competition_and_enforcement"
     },
     "primary_source_id": "us-ftc-df73e297e1",
-    "n": 14232,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
+    "n": 14319,
+    "first_seen": "2026-12-05T21:20:11.587208+00:00",
+    "last_seen": "2026-12-05T21:20:11.587208+00:00",
     "source_ids": [
       "us-ftc-df73e297e1"
     ]
   },
   {
-    "title": "20270366: The Andersons, Inc.; ECP V-D, LP",
-    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270366",
-    "native_id": "339851 at https://www.ftc.gov",
-    "published_at": "2026-12-04T18:33:55+00:00",
-    "published_raw": "Fri, 04 Dec 2026 18:33:55 +0000",
-    "summary": "20270366: The Andersons, Inc.; ECP V-D, LP Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270366 Acquiring Party The Andersons, Inc. Acquired Party ECP V-D, LP Granting Status Granted Acquired Entities Harvestone Low Carbon Partners, LP",
+    "title": "20270362: Pool Corporation; Team Horner Group, Inc.",
+    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270362",
+    "native_id": "339850 at https://www.ftc.gov",
+    "published_at": "2026-12-04T18:33:53+00:00",
+    "published_raw": "Fri, 04 Dec 2026 18:33:53 +0000",
+    "summary": "20270362: Pool Corporation; Team Horner Group, Inc. Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270362 Acquiring Party Pool Corporation Acquired Party Team Horner Group, Inc. Granting Status Granted Acquired Entities Team Horner Group, Inc.",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -1332,161 +400,17 @@
       "family": "competition_and_enforcement"
     },
     "primary_source_id": "us-ftc-df73e297e1",
-    "n": 14233,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
+    "n": 14320,
+    "first_seen": "2026-12-05T21:20:11.587208+00:00",
+    "last_seen": "2026-12-05T21:20:11.587208+00:00",
     "source_ids": [
       "us-ftc-df73e297e1"
     ]
   },
   {
-    "title": "20270278: Credence Health; Blue Cross and Blue Shield of Alabama",
-    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270278",
-    "native_id": "339822 at https://www.ftc.gov",
-    "published_at": "2026-12-04T18:33:37+00:00",
-    "published_raw": "Fri, 04 Dec 2026 18:33:37 +0000",
-    "summary": "20270278: Credence Health; Blue Cross and Blue Shield of Alabama Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270278 Acquiring Party Credence Health Acquired Party Blue Cross and Blue Shield of Alabama Granting Status Granted Acquired Entities Blue Cross and Blue Shield of Alabama",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Trade Commission — HSR Early Termination Notices",
-      "jurisdiction": "US",
-      "family": "competition_and_enforcement"
-    },
-    "primary_source_id": "us-ftc-df73e297e1",
-    "n": 14234,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-ftc-df73e297e1"
-    ]
-  },
-  {
-    "title": "20270373: Array Technologies, Inc.; Shoals Technologies Group, Inc.",
-    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270373",
-    "native_id": "339854 at https://www.ftc.gov",
-    "published_at": "2026-12-04T18:33:55+00:00",
-    "published_raw": "Fri, 04 Dec 2026 18:33:55 +0000",
-    "summary": "20270373: Array Technologies, Inc.; Shoals Technologies Group, Inc. Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270373 Acquiring Party Array Technologies, Inc. Acquired Party Shoals Technologies Group, Inc. Granting Status Granted Acquired Entities Shoals Technologies Group, Inc.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Trade Commission — HSR Early Termination Notices",
-      "jurisdiction": "US",
-      "family": "competition_and_enforcement"
-    },
-    "primary_source_id": "us-ftc-df73e297e1",
-    "n": 14235,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-ftc-df73e297e1"
-    ]
-  },
-  {
-    "title": "20270285: KKR Management LLP; TotalEnergies SE",
-    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270285",
-    "native_id": "339825 at https://www.ftc.gov",
-    "published_at": "2026-12-04T18:33:39+00:00",
-    "published_raw": "Fri, 04 Dec 2026 18:33:39 +0000",
-    "summary": "20270285: KKR Management LLP; TotalEnergies SE Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270285 Acquiring Party KKR Management LLP Acquired Party TotalEnergies SE Granting Status Granted Acquired Entities Viper Equity Holdings, LLC Springwater Solar, LLC Tymochtee Solar, LLC",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Trade Commission — HSR Early Termination Notices",
-      "jurisdiction": "US",
-      "family": "competition_and_enforcement"
-    },
-    "primary_source_id": "us-ftc-df73e297e1",
-    "n": 14236,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-ftc-df73e297e1"
-    ]
-  },
-  {
-    "title": "20270292: Oura, Inc.; Counsel Inc.",
-    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270292",
-    "native_id": "339828 at https://www.ftc.gov",
-    "published_at": "2026-12-04T18:33:41+00:00",
-    "published_raw": "Fri, 04 Dec 2026 18:33:41 +0000",
-    "summary": "20270292: Oura, Inc.; Counsel Inc. Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270292 Acquiring Party Oura, Inc. Acquired Party Counsel Inc. Granting Status Granted Acquired Entities Counsel Inc.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Trade Commission — HSR Early Termination Notices",
-      "jurisdiction": "US",
-      "family": "competition_and_enforcement"
-    },
-    "primary_source_id": "us-ftc-df73e297e1",
-    "n": 14237,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-ftc-df73e297e1"
-    ]
-  },
-  {
-    "title": "20270300: Archrock, Inc.; HiVolt Energy Holdings, LLC",
-    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270300",
-    "native_id": "339831 at https://www.ftc.gov",
-    "published_at": "2026-12-04T18:33:43+00:00",
-    "published_raw": "Fri, 04 Dec 2026 18:33:43 +0000",
-    "summary": "%AutoEntityLabel: c179fbd6-6ba0-4899-bd91-84b6fd9399f7% Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270300 Acquiring Party Archrock, Inc. Acquired Party HiVolt Energy Holdings, LLC Granting Status Granted Acquired Entities HiVolt Energy Holdings, LLC",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Trade Commission — HSR Early Termination Notices",
-      "jurisdiction": "US",
-      "family": "competition_and_enforcement"
-    },
-    "primary_source_id": "us-ftc-df73e297e1",
-    "n": 14238,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-ftc-df73e297e1"
-    ]
-  },
-  {
-    "title": "20270309: The Goldman Sachs Group, Inc.; Evelyn D. Strange",
-    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270309",
-    "native_id": "339834 at https://www.ftc.gov",
-    "published_at": "2026-12-04T18:33:45+00:00",
-    "published_raw": "Fri, 04 Dec 2026 18:33:45 +0000",
-    "summary": "%AutoEntityLabel: db93d947-175b-4e4c-9c74-fe167c369298% Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270309 Acquiring Party The Goldman Sachs Group, Inc. Acquired Party Evelyn D. Strange Granting Status Granted Acquired Entities Advanced Electrical Systems, Inc.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Trade Commission — HSR Early Termination Notices",
-      "jurisdiction": "US",
-      "family": "competition_and_enforcement"
-    },
-    "primary_source_id": "us-ftc-df73e297e1",
-    "n": 14239,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-ftc-df73e297e1"
-    ]
-  },
-  {
-    "title": "DOJ, HHS Announce Temporary Schedule I Controls for Enhanced 7-OH and Related Opioids",
-    "url": "https://www.justice.gov/opa/pr/doj-hhs-announce-temporary-schedule-i-controls-enhanced-7-oh-and-related-opioids",
-    "native_id": "https://www.justice.gov/opa/pr/doj-hhs-announce-temporary-schedule-i-controls-enhanced-7-oh-and-related-opioids",
+    "title": "Illegal Alien from Guatemala Sentenced to Prison for Illegally Reentering the United States After Being Deported",
+    "url": "https://www.justice.gov/usao-ndia/pr/illegal-alien-guatemala-sentenced-prison-illegally-reentering-united-states-after",
+    "native_id": "https://www.justice.gov/usao-ndia/pr/illegal-alien-guatemala-sentenced-prison-illegally-reentering-united-states-after",
     "published_at": "2026-12-04T12:00:00+00:00",
     "published_raw": "Fri, 04 Dec 2026 12:00:00 +0000",
     "summary": "",
@@ -1500,356 +424,17 @@
       "family": "judicial_and_enforcement"
     },
     "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 14240,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3",
-      "us-doj-e05071794d"
-    ]
-  },
-  {
-    "title": "Palmdale Woman Arrested on Federal Complaint Charging Her with Threatening to Murder U.S. District Judge in Washington, D.C.",
-    "url": "https://www.justice.gov/usao-cdca/pr/palmdale-woman-arrested-federal-complaint-charging-her-threatening-murder-us-district",
-    "native_id": "https://www.justice.gov/usao-cdca/pr/palmdale-woman-arrested-federal-complaint-charging-her-threatening-murder-us-district",
-    "published_at": "2026-12-04T12:00:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 12:00:00 +0000",
-    "summary": "An Antelope Valley woman was arrested today on a federal criminal complaint alleging she repeatedly left voicemails in which she threatened to kill or inflict serious bodily harm on a federal judge and his family and also left voicemails threatening similar harm to the FBI director, the governor of California, and the then-Acting Attorney General of the United States.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 14241,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
+    "n": 14321,
+    "first_seen": "2026-12-05T21:20:11.587208+00:00",
+    "last_seen": "2026-12-05T21:20:11.587208+00:00",
     "source_ids": [
       "us-doj-b3d27e1dc3"
     ]
   },
   {
-    "title": "Illegal alien charged with illegal reentry following a felony conviction",
-    "url": "https://www.justice.gov/usao-wdny/pr/illegal-alien-charged-illegal-reentry-following-felony-conviction",
-    "native_id": "https://www.justice.gov/usao-wdny/pr/illegal-alien-charged-illegal-reentry-following-felony-conviction",
-    "published_at": "2026-12-04T12:00:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 12:00:00 +0000",
-    "summary": "U.S. Attorney Michael DiGiacomo announced today that Admer Diaz-Rodriguez, 43, a citizen and national of Guatemala, was arrested and charged by criminal complaint with illegal reentry after removal subsequent to a felony conviction, which carries a maximum penalty of 10 years in prison and a $250,000 fine.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 14242,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Felon Indicted for Possession of a Stolen Firearm",
-    "url": "https://www.justice.gov/usao-nv/pr/felon-indicted-possession-stolen-firearm",
-    "native_id": "https://www.justice.gov/usao-nv/pr/felon-indicted-possession-stolen-firearm",
-    "published_at": "2026-12-04T12:00:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 12:00:00 +0000",
-    "summary": "LAS VEGAS – A prohibited person made his initial appearance in court Wednesday for allegedly possessing a stolen firearm.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 14243,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Ecuadorian National Sentenced to Prison for Biting a Border Patrol Agent",
-    "url": "https://www.justice.gov/usao-az/pr/ecuadorian-national-sentenced-prison-biting-border-patrol-agent",
-    "native_id": "https://www.justice.gov/usao-az/pr/ecuadorian-national-sentenced-prison-biting-border-patrol-agent",
-    "published_at": "2026-12-04T12:00:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 12:00:00 +0000",
-    "summary": "TUCSON, Ariz. – Darwin Moises Guaquipana-Rochina, 22, of Guaranda, Ecuador, was sentenced yesterday by United States District Judge Scott H. Rash to thirteen months and one day in prison. Guaquipana-Rochina previously pleaded guilty to a felony count of Assault on a Federal Officer.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 14244,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "California man sentenced to 10 years in prison for trafficking drugs into Montana",
-    "url": "https://www.justice.gov/usao-mt/pr/california-man-sentenced-10-years-prison-trafficking-drugs-montana",
-    "native_id": "https://www.justice.gov/usao-mt/pr/california-man-sentenced-10-years-prison-trafficking-drugs-montana",
-    "published_at": "2026-12-04T12:00:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 12:00:00 +0000",
-    "summary": "A California man who was driving illicit drugs into Montana was sentenced today to 10 years in prison, followed by five years of supervised release.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 14245,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Federal Jury Finds Mississippi Man Guilty of Threatening President Donald Trump, Secretary of War Pete Hegseth, and Federal Bureau of Investigation Director Kash Patel",
-    "url": "https://www.justice.gov/usao-edar/pr/federal-jury-finds-mississippi-man-guilty-threatening-president-donald-trump-secretary",
-    "native_id": "https://www.justice.gov/usao-edar/pr/federal-jury-finds-mississippi-man-guilty-threatening-president-donald-trump-secretary",
-    "published_at": "2026-12-04T12:00:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 12:00:00 +0000",
-    "summary": "A federal jury has found Robert Andrew Walker guilty of threatening communications to the President, Secretary of War Pete Hegseth, and Federal Bureau of Investigation (FBI) Director Kash Patel, and former Deputy Director Dan Bongino, at the conclusion of a week-long jury trial.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 14246,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Serial St. Louis Area Fraudsters Admit Multi-Million-Dollar Land Fraud",
-    "url": "https://www.justice.gov/usao-edmo/pr/serial-st-louis-area-fraudsters-admit-multi-million-dollar-land-fraud",
-    "native_id": "https://www.justice.gov/usao-edmo/pr/serial-st-louis-area-fraudsters-admit-multi-million-dollar-land-fraud",
-    "published_at": "2026-12-04T12:00:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 12:00:00 +0000",
-    "summary": "Ronald L. Roberts pleaded guilty Friday and Kenneth Senior Powell pleaded guilty in April.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 14247,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "California repeat felon sentenced to federal prison after Cheyenne hotel bust nets stolen gun, fentanyl",
-    "url": "https://www.justice.gov/usao-wy/pr/california-repeat-felon-sentenced-federal-prison-after-cheyenne-hotel-bust-nets-stolen",
-    "native_id": "https://www.justice.gov/usao-wy/pr/california-repeat-felon-sentenced-federal-prison-after-cheyenne-hotel-bust-nets-stolen",
-    "published_at": "2026-12-04T12:00:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 12:00:00 +0000",
-    "summary": "CHEYENNE, Wyo. — Joe Lee Pilgrim , 48, of San Bernardino, California, has been sentenced to 57 months in federal prison, followed by three years of supervised release, for being a felon in possession of a firearm. Chief U.S. District Court Judge Kelly H. Rankin imposed the sentence.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 14248,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Twice Convicted Carjacker Sentenced for Firearms Offense After Appearing with Micro Dracos in Hip Hop Video",
-    "url": "https://www.justice.gov/usao-dc/pr/twice-convicted-carjacker-sentenced-firearms-offense-after-appearing-micro-dracos-hip",
-    "native_id": "https://www.justice.gov/usao-dc/pr/twice-convicted-carjacker-sentenced-firearms-offense-after-appearing-micro-dracos-hip",
-    "published_at": "2026-12-04T12:00:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 12:00:00 +0000",
-    "summary": "Marquell Jones, 26, a twice convicted violent carjacker who resides in the District, was sentenced today in U.S. District Court to 20 months in federal prison in connection with his illegal possession of loaded firearms that came to light after investigators identified him through social media posts and rap videos depicting dozens of weapons, announced U.S. Attorney Jeanine Ferris Pirro.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 14249,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Michigan Man Arrested for Sexual Exploitation of a Minor",
-    "url": "https://www.justice.gov/opa/pr/michigan-man-arrested-sexual-exploitation-minor",
-    "native_id": "https://www.justice.gov/opa/pr/michigan-man-arrested-sexual-exploitation-minor",
-    "published_at": "2026-12-04T12:00:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 12:00:00 +0000",
-    "summary": "Christian Thomas Rowe, 27, of Michigan, a former Army Satellite Communication Systems Specialist,was arrested after a federal grand jury in the Middle District of North Carolina returned an indictment charging him with sexual exploitation of a minor.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 14250,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3",
-      "us-doj-e05071794d"
-    ]
-  },
-  {
-    "title": "Piscataway Man Charged with Placing Pipe Bomb under Interstate 287 Overpass",
-    "url": "https://www.justice.gov/usao-nj/pr/piscataway-man-charged-placing-pipe-bomb-under-interstate-287-overpass",
-    "native_id": "https://www.justice.gov/usao-nj/pr/piscataway-man-charged-placing-pipe-bomb-under-interstate-287-overpass",
-    "published_at": "2026-12-04T12:00:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 12:00:00 +0000",
-    "summary": "A Middlesex County man was charged with attempting to detonate an improvised explosive device under an Interstate 287 overpass in Piscataway, New Jersey.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 14251,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Contractor Pleads Guilty to Conspiracy Involving Wire Fraud, Money Laundering, Bribery, and Bid Rigging Related to Information Technology Contracts for the U.S. Air Force",
-    "url": "https://www.justice.gov/opa/pr/contractor-pleads-guilty-conspiracy-involving-wire-fraud-money-laundering-bribery-and-bid",
-    "native_id": "https://www.justice.gov/opa/pr/contractor-pleads-guilty-conspiracy-involving-wire-fraud-money-laundering-bribery-and-bid",
-    "published_at": "2026-12-04T12:00:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 12:00:00 +0000",
-    "summary": "A government contractor from Texas pleaded guilty today to fraudulently inflating the cost of information technology (IT) contracts for the U.S. Pacific Air Force (PACAF), enriching himself and bribing government employees with government funds, rigging government bids, and laundering proceeds from the fraudulent conduct.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 14252,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3",
-      "us-doj-e05071794d"
-    ]
-  },
-  {
-    "title": "Essex County Chemical Company Settles Matter Alleging Receipt of Improper Cares Act Loans for Over $2.9M",
-    "url": "https://www.justice.gov/usao-nj/pr/essex-county-chemical-company-settles-matter-alleging-receipt-improper-cares-act-loans",
-    "native_id": "https://www.justice.gov/usao-nj/pr/essex-county-chemical-company-settles-matter-alleging-receipt-improper-cares-act-loans",
-    "published_at": "2026-12-04T12:00:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 12:00:00 +0000",
-    "summary": "A specialty chemical company based in Jersey City, New Jersey, entered into a settlement agreement with the United States resolving allegations that the company violated the False Claims Act by taking a Paycheck Protection Program (PPP) loan to which it was not entitled.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 14253,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Fort Worth woman charged in federal methamphetamine trafficking conspiracy",
-    "url": "https://www.justice.gov/usao-ndtx/pr/fort-worth-woman-charged-federal-methamphetamine-trafficking-conspiracy",
-    "native_id": "https://www.justice.gov/usao-ndtx/pr/fort-worth-woman-charged-federal-methamphetamine-trafficking-conspiracy",
-    "published_at": "2026-12-04T12:00:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 12:00:00 +0000",
-    "summary": "United States Attorney Ryan Raybould announced today that a Fort Worth woman has been indicted for her participation in a methamphetamine trafficking conspiracy.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 14254,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Illegal Alien Sentenced to Prison for Illegally Reentering the United States After Being Deported Three Times",
-    "url": "https://www.justice.gov/usao-ndia/pr/illegal-alien-sentenced-prison-illegally-reentering-united-states-after-being-deported",
-    "native_id": "https://www.justice.gov/usao-ndia/pr/illegal-alien-sentenced-prison-illegally-reentering-united-states-after-being-deported",
+    "title": "Biloxi Man Pleads Guilty to Attempted Enticement of a Person Under 18 Years of Age for Sexual Activity",
+    "url": "https://www.justice.gov/usao-sdms/pr/biloxi-man-pleads-guilty-attempted-enticement-person-under-18-years-age-sexual",
+    "native_id": "https://www.justice.gov/usao-sdms/pr/biloxi-man-pleads-guilty-attempted-enticement-person-under-18-years-age-sexual",
     "published_at": "2026-12-04T12:00:00+00:00",
     "published_raw": "Fri, 04 Dec 2026 12:00:00 +0000",
     "summary": "",
@@ -1863,17 +448,41 @@
       "family": "judicial_and_enforcement"
     },
     "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 14255,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
+    "n": 14322,
+    "first_seen": "2026-12-05T21:20:11.587208+00:00",
+    "last_seen": "2026-12-05T21:20:11.587208+00:00",
     "source_ids": [
       "us-doj-b3d27e1dc3"
     ]
   },
   {
-    "title": "Cedar Rapids Felon Found Guilty of Drug Trafficking Crimes and Possessing Ammunition",
-    "url": "https://www.justice.gov/usao-ndia/pr/cedar-rapids-felon-found-guilty-drug-trafficking-crimes-and-possessing-ammunition",
-    "native_id": "https://www.justice.gov/usao-ndia/pr/cedar-rapids-felon-found-guilty-drug-trafficking-crimes-and-possessing-ammunition",
+    "title": "Las Vegas Man Charged for Disposing of Cremated Human Remains on Public Lands",
+    "url": "https://www.justice.gov/usao-nv/pr/las-vegas-man-charged-disposing-cremated-human-remains-public-lands",
+    "native_id": "https://www.justice.gov/usao-nv/pr/las-vegas-man-charged-disposing-cremated-human-remains-public-lands",
+    "published_at": "2026-12-04T12:00:00+00:00",
+    "published_raw": "Fri, 04 Dec 2026 12:00:00 +0000",
+    "summary": "LAS VEGAS – A Las Vegas man made his initial appearance Thursday for allegedly disposing of cremated human remains on public lands in southern Nevada.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Department of Justice",
+      "jurisdiction": "US",
+      "family": "judicial_and_enforcement"
+    },
+    "primary_source_id": "us-doj-b3d27e1dc3",
+    "n": 14323,
+    "first_seen": "2026-12-05T21:20:11.587208+00:00",
+    "last_seen": "2026-12-05T21:20:11.587208+00:00",
+    "source_ids": [
+      "us-doj-b3d27e1dc3"
+    ]
+  },
+  {
+    "title": "Yazoo City Cocaine Distribution Ring Dismantled",
+    "url": "https://www.justice.gov/usao-sdms/pr/yazoo-city-cocaine-distribution-ring-dismantled",
+    "native_id": "https://www.justice.gov/usao-sdms/pr/yazoo-city-cocaine-distribution-ring-dismantled",
     "published_at": "2026-12-04T12:00:00+00:00",
     "published_raw": "Fri, 04 Dec 2026 12:00:00 +0000",
     "summary": "",
@@ -1887,282 +496,89 @@
       "family": "judicial_and_enforcement"
     },
     "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 14256,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
+    "n": 14324,
+    "first_seen": "2026-12-05T21:20:11.587208+00:00",
+    "last_seen": "2026-12-05T21:20:11.587208+00:00",
     "source_ids": [
       "us-doj-b3d27e1dc3"
     ]
   },
   {
-    "title": "DOJ Fraud Division, FBI Efforts Lead to Arrests in Kenya of Fraudsters Tied to “Ghost Student” Fraud Scheme",
-    "url": "https://www.justice.gov/opa/pr/doj-fraud-division-fbi-efforts-lead-arrests-kenya-fraudsters-tied-ghost-student-fraud-scheme",
-    "native_id": "https://www.justice.gov/opa/pr/doj-fraud-division-fbi-efforts-lead-arrests-kenya-fraudsters-tied-ghost-student-fraud-scheme",
+    "title": "District of Arizona Charges 430 Individuals for Immigration-Related Criminal Conduct this Week",
+    "url": "https://www.justice.gov/usao-az/pr/district-arizona-charges-430-individuals-immigration-related-criminal-conduct-week",
+    "native_id": "https://www.justice.gov/usao-az/pr/district-arizona-charges-430-individuals-immigration-related-criminal-conduct-week",
     "published_at": "2026-12-04T12:00:00+00:00",
     "published_raw": "Fri, 04 Dec 2026 12:00:00 +0000",
-    "summary": "The Justice Department’s Fraud Division, working with the White House Task Force to Eliminate Fraud, the FBI, U.S. Attorney’s Offices, and Kenyan partners, announced coordinated enforcement actions in Kenya targeting transnational fraud networks that allegedly stole $1.8 million U.S. taxpayer funds and exploited federal student aid programs.",
+    "summary": "PHOENIX, Ariz. – During the week of enforcement operations from Nov. 28 through Dec. 4, 2026, the U.S. Attorney’s Office for the District of Arizona brought immigration-related criminal charges against 430 individuals.",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice — RSS Feed",
+      "issuer": "Department of Justice",
       "jurisdiction": "US",
       "family": "judicial_and_enforcement"
     },
-    "primary_source_id": "us-doj-e05071794d",
-    "n": 14257,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
+    "primary_source_id": "us-doj-b3d27e1dc3",
+    "n": 14325,
+    "first_seen": "2026-12-05T21:20:11.587208+00:00",
+    "last_seen": "2026-12-05T21:20:11.587208+00:00",
     "source_ids": [
-      "us-doj-e05071794d"
+      "us-doj-b3d27e1dc3"
     ]
   },
   {
-    "title": "South Florida Resident Sentenced for Smuggling Firearms from Florida to Haiti as Part of Homeland Security Task Force Initiative",
-    "url": "https://www.justice.gov/opa/pr/south-florida-resident-sentenced-smuggling-firearms-florida-haiti-part-homeland-security",
-    "native_id": "https://www.justice.gov/opa/pr/south-florida-resident-sentenced-smuggling-firearms-florida-haiti-part-homeland-security",
+    "title": "Former Haitian Police Officer Sentenced in D.C. to Four Years for Trafficking Firearms from U.S. to Haiti",
+    "url": "https://www.justice.gov/usao-dc/pr/former-haitian-police-officer-sentenced-dc-four-years-trafficking-firearms-us-haiti",
+    "native_id": "https://www.justice.gov/usao-dc/pr/former-haitian-police-officer-sentenced-dc-four-years-trafficking-firearms-us-haiti",
     "published_at": "2026-12-04T12:00:00+00:00",
     "published_raw": "Fri, 04 Dec 2026 12:00:00 +0000",
-    "summary": "Jean Robert Casimir, 53, a naturalized U.S. citizen of Lauderhill, Florida, was sentenced today to four years in prison and three years of supervised release for conspiracy, smuggling, and violations of U.S. export control law for his role supervising an extensive firearms trafficking operation through which he illegally exported at least 140 firearms to Haiti since 2020.",
+    "summary": "Jean Robert Casimir, 53, a naturalized U.S. citizen residing in Lauderhill, Florida, was sentenced today to four years in prison and three years of supervised release for conspiracy, smuggling, and violations of U.S. export control law for his role supervising an extensive firearms trafficking operation through which he illegally exported at least 140 firearms to Haiti since 2020.",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice — RSS Feed",
+      "issuer": "Department of Justice",
       "jurisdiction": "US",
       "family": "judicial_and_enforcement"
     },
-    "primary_source_id": "us-doj-e05071794d",
-    "n": 14258,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
+    "primary_source_id": "us-doj-b3d27e1dc3",
+    "n": 14326,
+    "first_seen": "2026-12-05T21:20:11.587208+00:00",
+    "last_seen": "2026-12-05T21:20:11.587208+00:00",
     "source_ids": [
-      "us-doj-e05071794d"
+      "us-doj-b3d27e1dc3"
     ]
   },
   {
-    "title": "Former U.S. National Security Advisor John R. Bolton II Sentenced for Violating the Espionage Act",
-    "url": "https://www.justice.gov/opa/pr/former-us-national-security-advisor-john-r-bolton-ii-sentenced-violating-espionage-act",
-    "native_id": "https://www.justice.gov/opa/pr/former-us-national-security-advisor-john-r-bolton-ii-sentenced-violating-espionage-act",
+    "title": "Houston man gets 54 years for three gunpoint gas station robberies",
+    "url": "https://www.justice.gov/usao-sdtx/pr/houston-man-gets-54-years-three-gunpoint-gas-station-robberies",
+    "native_id": "https://www.justice.gov/usao-sdtx/pr/houston-man-gets-54-years-three-gunpoint-gas-station-robberies",
     "published_at": "2026-12-04T12:00:00+00:00",
     "published_raw": "Fri, 04 Dec 2026 12:00:00 +0000",
-    "summary": "John Robert Bolton II, 78, of Maryland, was sentenced today to six months in prison and to pay a $2.25 million fine for the transmission and retention of national defense information. Bolton served as National Security Advisor between April 2018 and September 2019.",
+    "summary": "A 41-year-old man has been sentenced for committing multiple armed robberies of gas stations in the Houston area",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice — RSS Feed",
+      "issuer": "Department of Justice",
       "jurisdiction": "US",
       "family": "judicial_and_enforcement"
     },
-    "primary_source_id": "us-doj-e05071794d",
-    "n": 14259,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
+    "primary_source_id": "us-doj-b3d27e1dc3",
+    "n": 14327,
+    "first_seen": "2026-12-05T21:20:11.587208+00:00",
+    "last_seen": "2026-12-05T21:20:11.587208+00:00",
     "source_ids": [
-      "us-doj-e05071794d"
+      "us-doj-b3d27e1dc3"
     ]
   },
   {
-    "title": "California Man and Company Plead Guilty to Trafficking Turtles",
-    "url": "https://www.justice.gov/opa/pr/california-man-and-company-plead-guilty-trafficking-turtles",
-    "native_id": "https://www.justice.gov/opa/pr/california-man-and-company-plead-guilty-trafficking-turtles",
-    "published_at": "2026-12-04T12:00:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 12:00:00 +0000",
-    "summary": "Thomas Hunter, of Richmond, California, and his company, Wonderful World Pet Suppliers Inc. (Wonderful World), pleaded guilty today in federal court in San Francisco to shipping turtles to Taiwan that had been illegally collected from the wild. Hunter and Wonderful World admitted they violated the Lacey Act by submitting false information in order to obtain wildlife export permits. Sentencing is scheduled for March 12, 2027.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice — RSS Feed",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-e05071794d",
-    "n": 14260,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-doj-e05071794d"
-    ]
-  },
-  {
-    "title": "Los Angeles-Area Doctor Pleads Guilty to $10M Hospice Fraud Scheme Targeting Medicare",
-    "url": "https://www.justice.gov/opa/pr/los-angeles-area-doctor-pleads-guilty-10m-hospice-fraud-scheme-targeting-medicare",
-    "native_id": "https://www.justice.gov/opa/pr/los-angeles-area-doctor-pleads-guilty-10m-hospice-fraud-scheme-targeting-medicare",
-    "published_at": "2026-12-04T12:00:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 12:00:00 +0000",
-    "summary": "A Los Angeles-area doctor pleaded guilty yesterday to participating in a hospice fraud scheme that resulted in more than $10 million in losses to Medicare.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice — RSS Feed",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-e05071794d",
-    "n": 14261,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-doj-e05071794d"
-    ]
-  },
-  {
-    "title": "Ivorian and Nigerian Men Arrested and Prosecuted for International Financially Motivated “Sextortion” and Money Laundering Schemes Resulting in Deaths of American Children",
-    "url": "https://www.justice.gov/opa/pr/ivorian-and-nigerian-men-arrested-and-prosecuted-international-financially-motivated",
-    "native_id": "https://www.justice.gov/opa/pr/ivorian-and-nigerian-men-arrested-and-prosecuted-international-financially-motivated",
-    "published_at": "2026-12-04T12:00:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 12:00:00 +0000",
-    "summary": "In the continued effort to protect American children and implementation of the President’s Executive Order targeting international sextortion, dozens of men in Côte d’Ivoire and Nigeria have been sentenced or arrested on criminal charges relating to their role in international “sextortion” schemes that targeted thousands of victims, including minors, throughout the United States, Canada, United Kingdom, France, Spain, and Italy.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice — RSS Feed",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-e05071794d",
-    "n": 14262,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-doj-e05071794d"
-    ]
-  },
-  {
-    "title": "FBI “Most Wanted Fraudster” Returned to Houston to Face Charges in $142M Medicare Fraud Scheme",
-    "url": "https://www.justice.gov/opa/pr/fbi-most-wanted-fraudster-returned-houston-face-charges-142m-medicare-fraud-scheme",
-    "native_id": "https://www.justice.gov/opa/pr/fbi-most-wanted-fraudster-returned-houston-face-charges-142m-medicare-fraud-scheme",
-    "published_at": "2026-12-04T12:00:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 12:00:00 +0000",
-    "summary": "Emylee Thai, 42, a former Houston-area laboratory owner and fugitive on the FBI’s Most Wanted Fraudsters List, has been returned to the Southern District of Texas to face federal charges. The charges include health care fraud conspiracy and kickback offenses tied to a $142 million Medicare fraud scheme involving genetic testing, as well as obstruction of justice.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice — RSS Feed",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-e05071794d",
-    "n": 14263,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-doj-e05071794d"
-    ]
-  },
-  {
-    "title": "Federal Reserve Board announces approval of application by First Bancorp",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-    "native_id": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-    "published_at": "2026-12-04T21:30:00+00:00",
-    "published_raw": "Fri, 4 Dec 2026 21:30:00 GMT",
-    "summary": "Federal Reserve Board announces approval of application by First Bancorp",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Reserve Board — All Press Releases",
-      "jurisdiction": "US",
-      "family": "monetary_operations"
-    },
-    "primary_source_id": "us-fed-97656cefc7",
-    "n": 14264,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-fed-1401ff4ff2",
-      "us-fed-97656cefc7"
-    ]
-  },
-  {
-    "title": "FDIC Issues List of Banks Examined for CRA Compliance",
-    "url": "https://www.fdic.gov/news/press-releases/2026/fdic-issues-list-banks-examined-cra-compliance-10",
-    "native_id": "https://www.fdic.gov/news/press-releases/2026/fdic-issues-list-banks-examined-cra-compliance-10",
-    "published_at": "2026-12-04T00:00:00+00:00",
-    "published_raw": "2026-12-04",
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Deposit Insurance Corporation",
-      "jurisdiction": "US",
-      "family": "financial_enforcement"
-    },
-    "primary_source_id": "us-fdic-index",
-    "n": 14265,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-fdic-index"
-    ]
-  },
-  {
-    "title": "Comptroller Statement on FFIEC Final Recommendation to Make Changes to the Uniform Financial Institutions Rating System",
-    "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-111.html",
-    "native_id": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-111.html",
-    "published_at": "2026-12-04T20:30:00+00:00",
-    "published_raw": "4 Dec 2026 15:30:00 -0500",
-    "summary": "Comptroller of the Currency Jonathan V. Gould issued the following statement today about the Federal Financial Institutions Examination Council's (FFIEC) recommendation to make changes to the Uniform Financial Institutions Rating System, commonly known as the CAMELS rating system.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Office of the Comptroller of the Currency",
-      "jurisdiction": "US",
-      "family": "financial_enforcement"
-    },
-    "primary_source_id": "us-occ-6f63126133",
-    "n": 14266,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-occ-6f63126133"
-    ]
-  },
-  {
-    "title": "CFTC Approves Final Rule Concerning Event Contracts Involving Enumerated Activities",
-    "url": "https://www.cftc.gov/PressRoom/PressReleases/9334-26",
-    "native_id": "https://www.cftc.gov/PressRoom/PressReleases/9334-26",
-    "published_at": "2026-12-04T15:07:03+00:00",
-    "published_raw": "Fri, 04 Dec 2026 15:07:03 +0000",
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Commodity Futures Trading Commission",
-      "jurisdiction": "US",
-      "family": "financial_enforcement"
-    },
-    "primary_source_id": "us-cftc-fda5c3631d",
-    "n": 14267,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-cftc-fda5c3631d"
-    ]
-  },
-  {
-    "title": "BLUE CHIP GROUP ISSUES ALLERGY ALERT ON UNDECLARED WHEAT IN AF VEGETABLE MEDLEY",
-    "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-af-vegetable-medley",
-    "native_id": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-af-vegetable-medley",
+    "title": "BLUE CHIP GROUP ISSUES ALLERGY ALERT ON UNDECLARED WHEAT IN AUGASON FARMS VEGETABLE MEDLEY",
+    "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
+    "native_id": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
     "published_at": "2026-12-04T05:00:00+00:00",
     "published_raw": "Fri, 04 Dec 2026 00:00:00 EST",
     "summary": "Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume these products.",
@@ -2176,810 +592,17 @@
       "family": "product_permissions_and_safety"
     },
     "primary_source_id": "us-fda-2cdcdcca63",
-    "n": 14268,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
+    "n": 14328,
+    "first_seen": "2026-12-05T21:20:11.587208+00:00",
+    "last_seen": "2026-12-05T21:20:11.587208+00:00",
     "source_ids": [
       "us-fda-2cdcdcca63"
-    ]
-  },
-  {
-    "title": "NOVACAB S.A.P.I. de C.V. RECALLS MULTIPLE CAKE PRODUCTS BECAUSE OF POSSIBLE HEALTH RISK",
-    "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
-    "native_id": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
-    "published_at": "2026-12-03T05:00:00+00:00",
-    "published_raw": "Thu, 03 Dec 2026 00:00:00 EST",
-    "summary": "Novacab S.A.P.I. de C.V. of Nogales, Sonora, Mexico is issuing a recall regarding multiple cake products because the product has the potential to be contaminated with Listeria monocytogenes, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — Food Safety Recalls",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-2cdcdcca63",
-    "n": 14269,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-fda-2cdcdcca63"
-    ]
-  },
-  {
-    "title": "CDERLearn",
-    "url": "http://www.fda.gov/training-and-continuing-education/cderlearn",
-    "native_id": "http://www.fda.gov/training-and-continuing-education/cderlearn",
-    "published_at": "2026-12-04T14:58:46+00:00",
-    "published_raw": "Fri, 04 Dec 2026 09:58:46 EST",
-    "summary": "Training and Education for healthcare professionals, academia, and consumers from FDA’s Center for Drug Evaluation and Research",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 14270,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "Providing Submissions in Electronic Format — Postmarketing Safety Reports",
-    "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports",
-    "native_id": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports",
-    "published_at": "2026-12-04T13:48:04+00:00",
-    "published_raw": "Fri, 04 Dec 2026 08:48:04 EST",
-    "summary": "Providing Submissions in Electronic Format — Postmarketing Safety Reports",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 14271,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "HHS Awards $30 Million to 47 Teams to Bring More Real Food to School Meals",
-    "url": "https://www.hhs.gov/press-room/hhs-awards-30-million-depend-real-food-school-meals.html",
-    "native_id": "https://www.hhs.gov/press-room/hhs-awards-30-million-depend-real-food-school-meals.html",
-    "published_at": "2026-12-04T21:00:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 16:00:00 -0500",
-    "summary": "HHS announced 47 award winners through its $32.5 million Defining Evidence for Programs",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Health and Human Services",
-      "jurisdiction": "US",
-      "family": "health_administration"
-    },
-    "primary_source_id": "us-hhs-6f995a5754",
-    "n": 14272,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-hhs-6f995a5754"
-    ]
-  },
-  {
-    "title": "New HHS Data Show Record-Breaking 91.8% Viral Suppression Rate Among Ryan White HIV/AIDS Program Clients",
-    "url": "https://www.hhs.gov/press-room/hhs-reports-record-viral-suppression-ryan-white-hiv-aids-program-2025.html",
-    "native_id": "https://www.hhs.gov/press-room/hhs-reports-record-viral-suppression-ryan-white-hiv-aids-program-2025.html",
-    "published_at": "2026-12-04T14:00:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 09:00:00 -0500",
-    "summary": "HHS, released new data today showing that a record 91.8% of people with HIV were virally suppressed in 2025.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Health and Human Services",
-      "jurisdiction": "US",
-      "family": "health_administration"
-    },
-    "primary_source_id": "us-hhs-6f995a5754",
-    "n": 14273,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-hhs-6f995a5754"
-    ]
-  },
-  {
-    "title": "FCC Proposes $5.47 Million Fine for Lifeline Program Fraud",
-    "url": "https://www.fcc.gov/edoc/427711",
-    "native_id": "427711",
-    "published_at": null,
-    "published_raw": "",
-    "summary": "FCC proposes $5.47 million fine for Lifeline Program fraud: AmeriMex apparently claimed deceased individuals as Lifeline subscribers",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — News Releases",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-685c5e7dd2",
-    "n": 14274,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-fcc-685c5e7dd2"
-    ]
-  },
-  {
-    "title": "In the Matter of AmeriMex Communications Corporation",
-    "url": "https://www.fcc.gov/edoc/427643",
-    "native_id": "427643",
-    "published_at": null,
-    "published_raw": "",
-    "summary": "FCC proposes over $5 million penalty against AmeriMex Communications Corporation for apparent enrollment of deceased subscribers and wire fraud.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Notices of Apparent Liability",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-3f3ed2ec7c",
-    "n": 14275,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-fcc-364d1b4932",
-      "us-fcc-3f3ed2ec7c"
-    ]
-  },
-  {
-    "title": "In the Matter of Reach Ltd.; Reach Services (USA) Inc.; Reach Global Networks Limited",
-    "url": "https://www.fcc.gov/edoc/427682",
-    "native_id": "427682",
-    "published_at": null,
-    "published_raw": "",
-    "summary": "OIA, WCB, and EB direct Reach Ltd. to show cause why the Commission should not initiate a proceeding to revoke Reach's domestic 214 authority and revoke and/or terminate its international 214 authority.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Orders",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-eeb7d739be",
-    "n": 14276,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-fcc-eeb7d739be"
-    ]
-  },
-  {
-    "title": "Non-Streamlined Submarine Cable Landing License Applications - SCL",
-    "url": "https://www.fcc.gov/edoc/427726",
-    "native_id": "427726",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14277,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Streamlined International Applications Accepted For Filing - ITC",
-    "url": "https://www.fcc.gov/edoc/427728",
-    "native_id": "427728",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14278,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Section 310(b) Petitions for Declaratory Ruling - ISP",
-    "url": "https://www.fcc.gov/edoc/427731",
-    "native_id": "427731",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14279,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Applications",
-    "url": "https://www.fcc.gov/edoc/427703",
-    "native_id": "427703",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14280,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Wireless Telecommunications Bureau Approves the Performance Plans of Seven Mobile Providers that Elected to Participate in the Alaska Connect Fund and Publishes Eligible-Areas Map v.2.0",
-    "url": "https://www.fcc.gov/edoc/427719",
-    "native_id": "427719",
-    "published_at": null,
-    "published_raw": "",
-    "summary": "Public Notice approving performance plans of seven of the eight mobile providers in remote Alaska that elected to receive high-cost support by opting into the Alaska Connect Fund",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14281,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Non Streamlined International Applications/Petitions Accepted For Filing - ITC",
-    "url": "https://www.fcc.gov/edoc/427740",
-    "native_id": "427740",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14282,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Satellite Licensing Division and Satellite Programs and Policy Division Information - SAT - Actions Taken",
-    "url": "https://www.fcc.gov/edoc/427707",
-    "native_id": "427707",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14283,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Pleadings",
-    "url": "https://www.fcc.gov/edoc/427701",
-    "native_id": "427701",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14284,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Actions",
-    "url": "https://www.fcc.gov/edoc/427702",
-    "native_id": "427702",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14285,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Satellite Licensing Division and Satellite Programs and Policy Division Information - SAT - Accepted for Filing",
-    "url": "https://www.fcc.gov/edoc/427706",
-    "native_id": "427706",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14286,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Secretary Sonderling statement on November jobs report",
-    "url": "http://www.dol.gov/newsroom/releases/osec/osec20261204",
-    "native_id": "http://www.dol.gov/newsroom/releases/osec/osec20261204",
-    "published_at": "2026-12-04T12:00:00+00:00",
-    "published_raw": "Fri, 04 Dec 26 12:00:00 +0000",
-    "summary": "WASHINGTON – Secretary of Labor Keith Sonderling issued the following statement regarding the November 2026 Employment Situation Report:“November marked the eleventh straight month of manufacturing expansion along with six straight months of manufacturing employment growth. Additionally, we’ve added more than 100,000 construction jobs this year. Having created nearly 1.2 million private sector jobs during this administration, we are seeing one of the largest workforces in our nation’s history, with more people working than ever before.”",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Labor",
-      "jurisdiction": "US",
-      "family": "labour_enforcement"
-    },
-    "primary_source_id": "us-dol-99f477805a",
-    "n": 14287,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-dol-99f477805a"
-    ]
-  },
-  {
-    "title": "Remarks by Commissioner Kubilius at the press conference after the Competitiveness Council (space)",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2708",
-    "native_id": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2708",
-    "published_at": "2026-12-04T20:00:16+00:00",
-    "published_raw": "Fri, 04 Dec 2026 20:00:16 GMT",
-    "summary": "European Commission Speech Brussels, 04 Dec 2026 Dear Minister Dillon, dear Alan, Dear members of the press, Ladies and Gentlemen, We had a very productive Competitiveness Council. I thank the Irish Presiden...",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "European Commission press and decisions",
-      "jurisdiction": "EU",
-      "family": "executive_and_regulatory"
-    },
-    "primary_source_id": "eu-commission-07d4f58ccf",
-    "n": 14288,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "eu-commission-07d4f58ccf"
-    ]
-  },
-  {
-    "title": "Statement by the EU, E5, NATO and Ukraine on today's Ukraine Peace and Security Consultation",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2707",
-    "native_id": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2707",
-    "published_at": "2026-12-04T19:50:40+00:00",
-    "published_raw": "Fri, 04 Dec 2026 19:50:40 GMT",
-    "summary": "European Commission Statement Brussels, 04 Dec 2026 Today, we joined a virtual meeting as part of ongoing efforts to end the war in Ukraine. Senior representatives of the European Union, National Security Adviso...",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "European Commission press and decisions",
-      "jurisdiction": "EU",
-      "family": "executive_and_regulatory"
-    },
-    "primary_source_id": "eu-commission-07d4f58ccf",
-    "n": 14289,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "eu-commission-07d4f58ccf"
-    ]
-  },
-  {
-    "title": "Statement by Commissioner Andrius Kubilius in the COMPET Council (Space) in the policy debate “From Innovation to Market: Enabling Growth and Scale Up in Europe's Space Ecosystem”",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2706",
-    "native_id": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2706",
-    "published_at": "2026-12-04T17:16:17+00:00",
-    "published_raw": "Fri, 04 Dec 2026 17:16:17 GMT",
-    "summary": "European Commission Speech Brussels, 04 Dec 2026 Dear Chair, dear Alan, Ministers, Excellencies, Ladies and Gentlemen, This debate comes at the right moment. Our space sector is being reshaped. Fast. Space d...",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "European Commission press and decisions",
-      "jurisdiction": "EU",
-      "family": "executive_and_regulatory"
-    },
-    "primary_source_id": "eu-commission-07d4f58ccf",
-    "n": 14290,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "eu-commission-07d4f58ccf"
-    ]
-  },
-  {
-    "title": "Statement by the EU, E5, NATO and Ukraine on today's Ukraine Peace and Security Consultation",
-    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/",
-    "native_id": "153234",
-    "published_at": "2026-12-04T22:05:00+00:00",
-    "published_raw": "2026-12-04T23:05:00+01:00",
-    "summary": "Statement by the EU, E5, NATO and Ukraine on today's Ukraine Peace and Security Consultation.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Council of the European Union",
-      "jurisdiction": "EU",
-      "family": "sanctions_and_legislation"
-    },
-    "primary_source_id": "eu-council-9d9e9444da",
-    "n": 14291,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "eu-council-9d9e9444da"
-    ]
-  },
-  {
-    "title": "Ukraine: Statement by the High Representative on behalf of the EU on Russia's continued attacks against civilians and civilian infrastructure in Ukraine",
-    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/ukraine-statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-continued-attacks-against-civilians-and-civilian-infrastructure-in-ukraine/",
-    "native_id": "153235",
-    "published_at": "2026-12-04T21:20:00+00:00",
-    "published_raw": "2026-12-04T22:20:00+01:00",
-    "summary": "The High Representative issued a statement on behalf of the EU on Russia's continued attacks against civilians and civilian infrastructure in Ukraine.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Council of the European Union",
-      "jurisdiction": "EU",
-      "family": "sanctions_and_legislation"
-    },
-    "primary_source_id": "eu-council-9d9e9444da",
-    "n": 14292,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "eu-council-9d9e9444da"
-    ]
-  },
-  {
-    "title": "Media advisory - Employment and Social Policy Council of 7 December 2026",
-    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/media-advisory-employment-and-social-policy-council-of-7-december-2026/",
-    "native_id": "153204",
-    "published_at": "2026-12-04T15:50:00+00:00",
-    "published_raw": "2026-12-04T16:50:00+01:00",
-    "summary": "Main agenda items, approximate timing, public sessions and press opportunities.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Council of the European Union",
-      "jurisdiction": "EU",
-      "family": "sanctions_and_legislation"
-    },
-    "primary_source_id": "eu-council-9d9e9444da",
-    "n": 14293,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "eu-council-9d9e9444da"
-    ]
-  },
-  {
-    "title": "Weekly schedule of President António Costa",
-    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/weekly-schedule-of-president-antonio-costa/",
-    "native_id": "153212",
-    "published_at": "2026-12-04T15:00:00+00:00",
-    "published_raw": "2026-12-04T16:00:00+01:00",
-    "summary": "Weekly schedule of President António Costa, 7-13 December 2026.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Council of the European Union",
-      "jurisdiction": "EU",
-      "family": "sanctions_and_legislation"
-    },
-    "primary_source_id": "eu-council-9d9e9444da",
-    "n": 14294,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "eu-council-9d9e9444da"
-    ]
-  },
-  {
-    "title": "Space: Council agrees to strengthen the EU’s space programme agency",
-    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/space-council-agrees-to-strengthen-the-eu-s-space-programme-agency/",
-    "native_id": "153182",
-    "published_at": "2026-12-04T13:53:00+00:00",
-    "published_raw": "2026-12-04T14:53:00+01:00",
-    "summary": "Council adopts its negotiating position on the proposed regulation on the European Union Space Services Agency (EUSPA).",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Council of the European Union",
-      "jurisdiction": "EU",
-      "family": "sanctions_and_legislation"
-    },
-    "primary_source_id": "eu-council-9d9e9444da",
-    "n": 14295,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "eu-council-9d9e9444da"
-    ]
-  },
-  {
-    "title": "Press briefings - Eurogroup meeting of 10 December and Economic and Financial Affairs Council of 11 December 2026",
-    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/press-briefings-eurogroup-meeting-of-10-december-and-economic-and-financial-affairs-council-of-11-december-2026/",
-    "native_id": "153177",
-    "published_at": "2026-12-04T13:35:00+00:00",
-    "published_raw": "2026-12-04T14:35:00+01:00",
-    "summary": "Press briefings ahead of the upcoming Eurogroup meeting of 10 December and Economic and Financial Affairs Council of 11 December 2026 will take place on Tuesday 8 December starting at 11.00 and 13.30.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Council of the European Union",
-      "jurisdiction": "EU",
-      "family": "sanctions_and_legislation"
-    },
-    "primary_source_id": "eu-council-9d9e9444da",
-    "n": 14296,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "eu-council-9d9e9444da"
-    ]
-  },
-  {
-    "title": "The EBA publishes its 2027 calendar for key EBA statistical products",
-    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-its-2027-calendar-key-eba-statistical-products",
-    "native_id": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-its-2027-calendar-key-eba-statistical-products",
-    "published_at": "2026-12-04T14:25:05+00:00",
-    "published_raw": "Fri, 04 Dec 2026 15:25:05 +0100",
-    "summary": "The European Banking Authority (EBA) today published its 2027 Publication Calendar for key statistical products. The calendar supports the objectives of the EBA's Data Strategy 2026-2028, in particular Priority 3, \"Fast Track All Data Sharing - EBA as Leading Data Hub”, and provides stakeholders with greater visibility on upcoming data releases throughout the year.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "European Banking Authority",
-      "jurisdiction": "EU",
-      "family": "financial_supervision"
-    },
-    "primary_source_id": "eu-eba-60bdc59843",
-    "n": 14297,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "eu-eba-60bdc59843"
-    ]
-  },
-  {
-    "title": "RBI invites public comments on the draft Framework for Issuance of Bonds by banks",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64132",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64132",
-    "published_at": "2026-12-04T19:20:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 19:20:00",
-    "summary": "The extant regulatory framework for banks covers the issuance of debt capital instruments for regulatory capital purposes and Long Term Bonds (LTBs) for financing Infrastructure and Affordable Housing. On a review, and with the objective of facilitating issuance of general purpose bonds by banks, it has been decided to put in place a comprehensive framework for issuance of bonds, subject to necessary guardrails. The instructions on issuance of LTBs have also been fine-tuned, and brought under the ambit of this omnibus framework, which will be applicable to Commercial Banks and Small Finance Banks. The framework excludes the issuance of debt capital instruments, which are governed under separate instructions. 2. The main features of the framework for issuance of bonds are as under: A framework for issuance of general purpose bonds in Indian Rupees, in India, with an original maturity of more than 1 year. Overall limit of bonds that can be issued under this framework shall be 25 per cent of Tier 1 capital as of March 31st of the previous year. LTBs shall be outside this limit. The bonds shall be fully paid, unsecured, without deposit insurance coverage, and rank pari-passu with other",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 14298,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "Auction of State Government Securities",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64131",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64131",
-    "published_at": "2026-12-04T19:15:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 19:15:00",
-    "summary": "The following State Governments have offered to sell stock by way of auction, for an aggregate amount of ₹31,960 Crore (Face Value). Sr No State/UT Amount to be raised (₹ Crore) Tenor (Year) Type of Auction 1. Assam 1000 Re-issue of 8.10% Assam SGS 2037, issued on October 14, 2026 Price 2. Bihar 2000 Re-issue of 8.10% Bihar SGS 2044, issued on November 11, 2026 Price 2000 Re-issue of 7.76% Bihar SGS 2051, issued on September 02, 2026 Price 3. Chhattisgarh 1000 Re-issue of 7.68% Chhattisgarh SGS 2036, issued on April 29, 2026 Price 800 Re-issue of 7.64% Chhattisgarh SGS 2042, issued on July 08, 2026 Price 4. Haryana 500 Re-issue of 7.61% Haryana SGS 2030, issued on November 11, 2026 Price 1000 15 Yield 1500 21 Yield 5. Jammu and Kashmir 1000 25 Yield 6. Karnataka 2000 11 Yield 7. Keralam 1000 Re-issue of 7.92% Kerala SGS 2032, issued on October 14, 2026 Price 8. Mizoram 120 15 Yield 9. Nagaland 640 20 Yield 10. Odisha 200 Re-issue of 7.16% Odisha SGS 2032, issued on August 19, 2026 Price 500 Re-issue of 7.70% Odisha SGS 2044, issued on July 22, 2026 Price 11. Tamil Nadu 2500 Re-issue of 7.93% Tamil Nadu SGS 2036, issued on November 25, 2026 Price 2500 Re-issue of 8.00% Tamil Nadu SG",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 14299,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "Directions under Section 35 A read with Section 56 of the Banking Regulation Act, 1949 – Nagar Sahakari Bank Ltd., Maharajganj, U.P.",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64130",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64130",
-    "published_at": "2026-12-04T19:10:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 19:10:00",
-    "summary": "It is hereby notified for information of the public that in exercise of powers vested in it under sub section (1) of Section 35 A read with Section 56 of the Banking Regulation Act, 1949, the Reserve Bank of India (RBI) vide Directive Ref. No. LKO.DOS.SED.No.S390/10-12-988/2026-2027 dated December 03, 2026, has issued certain Directions to Nagar Sahakari Bank Ltd., Maharajganj, U.P. (“the bank”), whereby, as from the close of business on December 04, 2026, the bank shall not, without prior approval of RBI in writing, grant or renew any loans and advances, make any investment, incur any liability including borrowal of funds and acceptance of fresh deposits, disburse or agree to disburse any payment whether in discharge of its liabilities and obligations or otherwise, enter into any compromise or arrangement and sell, transfer or otherwise dispose of any of its properties or assets except as notified in the RBI Direction dated December 03, 2026, a copy of which has been directed to be displayed on the bank's website / premises for perusal by interested members of the public. Considering the bank's present liquidity position, the bank has been directed not to allow withdrawal of any a",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 14300,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 07, 2026",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64129",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64129",
-    "published_at": "2026-12-04T19:05:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 19:05:00",
-    "summary": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Monday, December 07, 2026, as under: Sl. No. Notified Amount (₹ crore) Tenor (day) Window Timing Date of Reversal 1 75,000 1 09:30 AM to 10:00 AM December 08, 2026 (Tuesday) 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 . Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1651",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 14301,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
     ]
   },
   {
     "title": "Miscellaneous Order",
-    "url": "https://www.supremecourt.gov/orders/courtorders/120426zr1_2dp3.pdf",
-    "native_id": "https://www.supremecourt.gov/orders/courtorders/120426zr1_2dp3.pdf",
+    "url": "https://www.supremecourt.gov/orders/courtorders/120526zr_5h26.pdf",
+    "native_id": "https://www.supremecourt.gov/orders/courtorders/120526zr_5h26.pdf",
     "published_at": null,
     "published_raw": null,
     "summary": "",
@@ -2993,33 +616,9 @@
       "family": "judicial_decisions"
     },
     "primary_source_id": "us-supreme-court-orders-index",
-    "n": 14302,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-supreme-court-orders-index"
-    ]
-  },
-  {
-    "title": "Miscellaneous Order",
-    "url": "https://www.supremecourt.gov/orders/courtorders/120426zr_c18e.pdf",
-    "native_id": "https://www.supremecourt.gov/orders/courtorders/120426zr_c18e.pdf",
-    "published_at": null,
-    "published_raw": null,
-    "summary": "",
-    "source_metadata": {
-      "document_type": "court_order",
-      "document_stage": "judicial_order_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Supreme Court orders of the Court",
-      "jurisdiction": "US",
-      "family": "judicial_decisions"
-    },
-    "primary_source_id": "us-supreme-court-orders-index",
-    "n": 14303,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
+    "n": 14329,
+    "first_seen": "2026-12-05T21:20:11.587208+00:00",
+    "last_seen": "2026-12-05T21:20:11.587208+00:00",
     "source_ids": [
       "us-supreme-court-orders-index"
     ]

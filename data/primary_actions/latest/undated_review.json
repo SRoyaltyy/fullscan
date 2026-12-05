@@ -1,11 +1,11 @@
 [
   {
-    "title": "H.R.4624",
-    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4624",
-    "native_id": "H.R.4624",
+    "title": "H.R.1155",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1155",
+    "native_id": "H.R.1155",
     "published_at": null,
     "published_raw": "",
-    "summary": "Muhammad Ali American Boxing Revival Act of 2026",
+    "summary": "Recovery of Stolen Checks Act",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -16,330 +16,41 @@
       "family": "legislative_procedure"
     },
     "primary_source_id": "us-congress-76128ee9ff",
-    "n": 14214,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
+    "n": 14307,
+    "first_seen": "2026-12-05T21:20:11.587208+00:00",
+    "last_seen": "2026-12-05T21:20:11.587208+00:00",
     "source_ids": [
       "us-congress-76128ee9ff"
     ]
   },
   {
-    "title": "FCC Proposes $5.47 Million Fine for Lifeline Program Fraud",
-    "url": "https://www.fcc.gov/edoc/427711",
-    "native_id": "427711",
+    "title": "H.R.185",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/185",
+    "native_id": "H.R.185",
     "published_at": null,
     "published_raw": "",
-    "summary": "FCC proposes $5.47 million fine for Lifeline Program fraud: AmeriMex apparently claimed deceased individuals as Lifeline subscribers",
+    "summary": "Epstein Files Transparency Act II",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — News Releases",
+      "issuer": "Congress.gov legislative status",
       "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
+      "family": "legislative_procedure"
     },
-    "primary_source_id": "us-fcc-685c5e7dd2",
-    "n": 14274,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
+    "primary_source_id": "us-congress-76128ee9ff",
+    "n": 14308,
+    "first_seen": "2026-12-05T21:20:11.587208+00:00",
+    "last_seen": "2026-12-05T21:20:11.587208+00:00",
     "source_ids": [
-      "us-fcc-685c5e7dd2"
-    ]
-  },
-  {
-    "title": "In the Matter of AmeriMex Communications Corporation",
-    "url": "https://www.fcc.gov/edoc/427643",
-    "native_id": "427643",
-    "published_at": null,
-    "published_raw": "",
-    "summary": "FCC proposes over $5 million penalty against AmeriMex Communications Corporation for apparent enrollment of deceased subscribers and wire fraud.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Notices of Apparent Liability",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-3f3ed2ec7c",
-    "n": 14275,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-fcc-364d1b4932",
-      "us-fcc-3f3ed2ec7c"
-    ]
-  },
-  {
-    "title": "In the Matter of Reach Ltd.; Reach Services (USA) Inc.; Reach Global Networks Limited",
-    "url": "https://www.fcc.gov/edoc/427682",
-    "native_id": "427682",
-    "published_at": null,
-    "published_raw": "",
-    "summary": "OIA, WCB, and EB direct Reach Ltd. to show cause why the Commission should not initiate a proceeding to revoke Reach's domestic 214 authority and revoke and/or terminate its international 214 authority.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Orders",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-eeb7d739be",
-    "n": 14276,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-fcc-eeb7d739be"
-    ]
-  },
-  {
-    "title": "Non-Streamlined Submarine Cable Landing License Applications - SCL",
-    "url": "https://www.fcc.gov/edoc/427726",
-    "native_id": "427726",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14277,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Streamlined International Applications Accepted For Filing - ITC",
-    "url": "https://www.fcc.gov/edoc/427728",
-    "native_id": "427728",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14278,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Section 310(b) Petitions for Declaratory Ruling - ISP",
-    "url": "https://www.fcc.gov/edoc/427731",
-    "native_id": "427731",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14279,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Applications",
-    "url": "https://www.fcc.gov/edoc/427703",
-    "native_id": "427703",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14280,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Wireless Telecommunications Bureau Approves the Performance Plans of Seven Mobile Providers that Elected to Participate in the Alaska Connect Fund and Publishes Eligible-Areas Map v.2.0",
-    "url": "https://www.fcc.gov/edoc/427719",
-    "native_id": "427719",
-    "published_at": null,
-    "published_raw": "",
-    "summary": "Public Notice approving performance plans of seven of the eight mobile providers in remote Alaska that elected to receive high-cost support by opting into the Alaska Connect Fund",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14281,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Non Streamlined International Applications/Petitions Accepted For Filing - ITC",
-    "url": "https://www.fcc.gov/edoc/427740",
-    "native_id": "427740",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14282,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Satellite Licensing Division and Satellite Programs and Policy Division Information - SAT - Actions Taken",
-    "url": "https://www.fcc.gov/edoc/427707",
-    "native_id": "427707",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14283,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Pleadings",
-    "url": "https://www.fcc.gov/edoc/427701",
-    "native_id": "427701",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14284,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Actions",
-    "url": "https://www.fcc.gov/edoc/427702",
-    "native_id": "427702",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14285,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Satellite Licensing Division and Satellite Programs and Policy Division Information - SAT - Accepted for Filing",
-    "url": "https://www.fcc.gov/edoc/427706",
-    "native_id": "427706",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14286,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
+      "us-congress-76128ee9ff"
     ]
   },
   {
     "title": "Miscellaneous Order",
-    "url": "https://www.supremecourt.gov/orders/courtorders/120426zr1_2dp3.pdf",
-    "native_id": "https://www.supremecourt.gov/orders/courtorders/120426zr1_2dp3.pdf",
+    "url": "https://www.supremecourt.gov/orders/courtorders/120526zr_5h26.pdf",
+    "native_id": "https://www.supremecourt.gov/orders/courtorders/120526zr_5h26.pdf",
     "published_at": null,
     "published_raw": null,
     "summary": "",
@@ -353,33 +64,9 @@
       "family": "judicial_decisions"
     },
     "primary_source_id": "us-supreme-court-orders-index",
-    "n": 14302,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
-    "source_ids": [
-      "us-supreme-court-orders-index"
-    ]
-  },
-  {
-    "title": "Miscellaneous Order",
-    "url": "https://www.supremecourt.gov/orders/courtorders/120426zr_c18e.pdf",
-    "native_id": "https://www.supremecourt.gov/orders/courtorders/120426zr_c18e.pdf",
-    "published_at": null,
-    "published_raw": null,
-    "summary": "",
-    "source_metadata": {
-      "document_type": "court_order",
-      "document_stage": "judicial_order_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Supreme Court orders of the Court",
-      "jurisdiction": "US",
-      "family": "judicial_decisions"
-    },
-    "primary_source_id": "us-supreme-court-orders-index",
-    "n": 14303,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-05T09:07:46.580421+00:00",
+    "n": 14329,
+    "first_seen": "2026-12-05T21:20:11.587208+00:00",
+    "last_seen": "2026-12-05T21:20:11.587208+00:00",
     "source_ids": [
       "us-supreme-court-orders-index"
     ]
