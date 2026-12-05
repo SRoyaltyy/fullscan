@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T22:01:05.179095-05:00",
+  "timezone": "America/New_York",
+  "source": "live",
+  "source_url": "https://elite.finviz.com/",
+  "archive_snapshot_ts": null,
+  "archive_snapshot_at": null,
+  "archive_url": null,
+  "clock_legal": true,
+  "clock_same_morning": false,
+  "clock_use": "next_open",
+  "clock_legal_for": "2026-12-07",
+  "capture_slot": "close",
+  "clock_rule": "Live post-close answer-key (~16:05 ET). Always next_open for the NEXT session (2026-12-07) — never same_morning. Writes *_finviz_market_digest_close.* only. Capture only — not tape_anchor / predict / #210.",
+  "kind": "finviz_homepage_market_digest_close",
+  "represents": "Finviz homepage post-close answer-key. clock_use is always next_open; clock_legal_for is the next NYSE session. Lives at *_finviz_market_digest_close.*. Does not replace the same_morning warm-up file. Not quote-page ticker blurbs.",
+  "error": null,
+  "headline": "US stocks closed lower as weak jobs report and AI-related worries pressured tech while 10-year yield eased ahead of December FOMC meeting",
+  "raw_text": "- The S&P 500 ($SPX) fell about 1.5% to 7,297.07, the Dow Jones Industrial Average ($DJI) lost roughly 0.8% to 50,760.79, and the Nasdaq Composite ($COMP) dropped about 2.4% to 24,186.78 after the November jobs report showed a loss of 6,000 nonfarm payrolls versus expectations for a 90,000 gain and a 4.0% unemployment rate.\n- Technology stocks declined 3.22% to lead sector laggards, while communication services gained 2.71% and health care rose 1.7%, as overall breadth was negative with 1,593 decliners versus 1,264 advancers even though eight of 16 sectors finished higher.\n- Nvidia (NVDA) fell roughly 8% after citing internal-control failures that delayed its 10-Q filing, with CEO Jensen Huang’s testimony spotlighting the company’s China exposure.\n- DocuSign (DOCU) jumped roughly 15% after reporting Q3 non-GAAP EPS of $1.25 on revenue of $897 million (up 9.6% year over year), both ahead of guidance, and the company raised full-year revenue, ARR, and margin guidance.\n- SentinelOne (S) climbed about 20% after beating Q3 targets with EPS of $0.11 on $315 million in revenue and raising its FY27 outlook as net new ARR reaccelerated.\n- Polestar Automotive (PSNY) climbed nearly 30% in one of the session’s strongest individual stock moves.\n- Freedom Holding (FRHC) fell sharply, standing out on the downside among notable individual movers.\n- The 10-year Treasury yield (@10Y) fell 5 basis points to 5.02%, offering some support to rate-sensitive assets despite the equity selloff.\n- After-hours, ESS Tech moved more than 2% following earnings, while Driven Brands (DRVN) was little changed and equity futures extended the regular-session losses without materially affecting index levels.\n- Looking ahead, traders are focused on next week’s Toll Brothers (TOL) earnings, additional economic data, potential follow-through from this week’s congressional hearings, and the upcoming December FOMC meeting.",
+  "raw_summary_md": "- The **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) fell about 1.5% to 7,297.07, the **Dow Jones Industrial Average** ([$DJI](https://finviz.com/index/DJI?p=d)) lost roughly 0.8% to 50,760.79, and the **Nasdaq Composite** ([$COMP](https://finviz.com/index/COMP?p=d)) dropped about 2.4% to 24,186.78 after the November jobs report showed a **loss of 6,000 nonfarm payrolls** versus expectations for a 90,000 gain and a 4.0% unemployment rate.\n- Technology stocks declined **3.22%** to lead sector laggards, while communication services gained 2.71% and health care rose 1.7%, as overall breadth was negative with 1,593 decliners versus 1,264 advancers even though eight of 16 sectors finished higher.\n- **Nvidia** ([NVDA](https://finviz.com/quote?t=NVDA)) **fell roughly 8%** after citing **internal-control failures** that delayed its 10-Q filing, with CEO Jensen Huang’s testimony spotlighting the company’s China exposure.\n- **DocuSign** ([DOCU](https://finviz.com/quote?t=DOCU)) jumped roughly **15%** after reporting Q3 non-GAAP EPS of $1.25 on revenue of $897 million (up 9.6% year over year), **both ahead of guidance**, and the company raised full-year revenue, ARR, and margin guidance.\n- **SentinelOne** ([S](https://finviz.com/quote?t=S)) climbed about **20%** after beating Q3 targets with EPS of $0.11 on $315 million in revenue and **raising its FY27 outlook** as net new ARR reaccelerated.\n- **Polestar Automotive** ([PSNY](https://finviz.com/quote?t=PSNY)) climbed **nearly 30%** in one of the session’s strongest individual stock moves.\n- **Freedom Holding** ([FRHC](https://finviz.com/quote?t=FRHC)) **fell sharply**, standing out on the downside among notable individual movers.\n- The **10-year Treasury yield** ([@10Y](https://finviz.com/futures_charts?t=10Y)) **fell 5 basis points** to 5.02%, offering some support to rate-sensitive assets despite the equity selloff.\n- After-hours, ESS Tech moved **more than 2%** following earnings, while **Driven Brands** ([DRVN](https://finviz.com/quote?t=DRVN)) was little changed and equity futures extended the regular-session losses without materially affecting index levels.\n- Looking ahead, traders are focused on next week’s **Toll Brothers** ([TOL](https://finviz.com/quote?t=TOL)) earnings, additional economic data, potential follow-through from this week’s congressional hearings, and the upcoming **December FOMC meeting**.",
+  "index_moves": [
+    {
+      "name": "S&P 500",
+      "code": "SPX",
+      "change_pct": -1.5,
+      "verb": "fell"
+    },
+    {
+      "name": "Dow Jones Industrial Average",
+      "code": "DJI",
+      "change_pct": -0.8,
+      "verb": "lost"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "code": "COMP",
+      "change_pct": -2.4,
+      "verb": "dropped"
+    }
+  ],
+  "oil": null,
+  "cpi": null,
+  "fed_odds": null,
+  "named_tickers": [
+    "NVDA",
+    "DOCU",
+    "S",
+    "PSNY",
+    "FRHC",
+    "DRVN",
+    "TOL"
+  ],
+  "named_leaders": [
+    "NVDA",
+    "DOCU",
+    "S",
+    "PSNY",
+    "FRHC",
+    "DRVN",
+    "TOL"
+  ],
+  "calendar": [
+    "Looking ahead, traders are focused on next week’s Toll Brothers (TOL) earnings, additional economic data, potential follow-through from this week’s congressional hearings, and the upcoming December FOMC meeting."
+  ],
+  "prior_close": {
+    "spx": -1.5,
+    "nasdaq": -2.4,
+    "dow": -0.8
+  },
+  "cpi_fed": {
+    "cpi": null,
+    "fed_odds": null
+  },
+  "next_session_calendar": {
+    "housing": false,
+    "retail": false,
+    "fed": true,
+    "bullets": [
+      "Looking ahead, traders are focused on next week’s Toll Brothers (TOL) earnings, additional economic data, potential follow-through from this week’s congressional hearings, and the upcoming December FOMC meeting."
+    ],
+    "text": "Looking ahead, traders are focused on next week’s Toll Brothers (TOL) earnings, additional economic data, potential follow-through from this week’s congressional hearings, and the upcoming December FOMC meeting."
+  },
+  "earnings_slate": {
+    "tickers": [],
+    "text": ""
+  },
+  "geo_grain": {
+    "geo": false,
+    "grain": false,
+    "flags": [],
+    "text": ""
+  },
+  "finviz_id": 360717,
+  "finviz_ticker": "$MARKET",
+  "finviz_published_at": "2026-12-04T20:37:36.65",
+  "finviz_source": "market_summary",
+  "finviz_sentiment": "bad"
+}
