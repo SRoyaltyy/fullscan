@@ -16,17 +16,17 @@ Rubric hit rates count a call only when q5=impulse, direction in {up, down}, tra
 
 | step | n |
 | --- | ---: |
-| Elite raw titles | 769953 |
-| unique (ticker + title, earliest News Time) | 81502 |
-| non-weather | 34842 |
-| reaction-in-title (killed by the router) | 1440 |
-| impulse + up/down + listed | 18165 |
-| graded articles 0-1d | 2124 |
-| graded articles 2d | 2089 |
-| graded articles 3d | 2079 |
-| graded articles 4d | 2072 |
-| graded articles 5d | 2059 |
-| graded articles 1-4w | 11060 |
+| Elite raw titles | 779493 |
+| unique (ticker + title, earliest News Time) | 82231 |
+| non-weather | 35053 |
+| reaction-in-title (killed by the router) | 1462 |
+| impulse + up/down + listed | 18254 |
+| graded articles 0-1d | 2145 |
+| graded articles 2d | 2101 |
+| graded articles 3d | 2091 |
+| graded articles 4d | 2080 |
+| graded articles 5d | 2071 |
+| graded articles 1-4w | 11510 |
 
 ## Hit rates
 
@@ -34,12 +34,12 @@ Rubric column skips long-horizon classes on 0-1d and 2-5d. Broad column keeps th
 
 | horizon | rubric hits | rubric n | rubric rate | broad hits | broad n | broad rate |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 0-1d | 1893 | 3859 | 1893/3859 = 49.1% | 9687 | 19808 | 9687/19808 = 48.9% |
-| 2d | 1827 | 3815 | 1827/3815 = 47.9% | 9812 | 19701 | 9812/19701 = 49.8% |
-| 3d | 1751 | 3805 | 1751/3805 = 46.0% | 9751 | 19677 | 9751/19677 = 49.6% |
-| 4d | 1782 | 3797 | 1782/3797 = 46.9% | 9771 | 19656 | 9771/19656 = 49.7% |
-| 5d | 1797 | 3780 | 1797/3780 = 47.5% | 9677 | 19593 | 9677/19593 = 49.4% |
-| 1-4w | 7642 | 16550 | 7642/16550 = 46.2% | — | — | — |
+| 0-1d | 1908 | 3881 | 1908/3881 = 49.2% | 9728 | 19881 | 9728/19881 = 48.9% |
+| 2d | 1833 | 3828 | 1833/3828 = 47.9% | 9835 | 19737 | 9835/19737 = 49.8% |
+| 3d | 1758 | 3817 | 1758/3817 = 46.1% | 9764 | 19702 | 9764/19702 = 49.6% |
+| 4d | 1784 | 3806 | 1784/3806 = 46.9% | 9778 | 19677 | 9778/19677 = 49.7% |
+| 5d | 1806 | 3794 | 1806/3794 = 47.6% | 9709 | 19648 | 9709/19648 = 49.4% |
+| 1-4w | 7894 | 17034 | 7894/17034 = 46.3% | — | — | — |
 
 ## Convergence / clash ledger
 
@@ -47,20 +47,20 @@ One entity per session. n_bull / n_bear count impulse up/down stories after titl
 
 Direct = the article names the ticker. Indirect = substitute / stays_out / arms_dealer / peer / sector basket from the family template. Theme groups are router factor/macro keys only. They are not a second trade. The Elite Sector column is not a key.
 
-Router theme keys (not traded): **17**. Name groups: **13452**.
+Router theme keys (not traded): **18**. Name groups: **13510**.
 
 | bucket | groups |
 | --- | ---: |
-| singleton | 12215 |
-| converge | 1048 (up 703, down 345) |
-| clash | 189 |
+| singleton | 12269 |
+| converge | 1051 (up 705, down 346) |
+| clash | 190 |
 
 Hit rates grade the entity once per session. Converge uses that side. Clash uses the net side (net 0 is ungraded). Long-horizon classes are out of these denominators.
 
 | bucket | 0-1d | 2d | 3d | 4d | 5d |
 | --- | --- | --- | --- | --- | --- |
-| singleton | 956/2015 = 47.4% | 975/1984 = 49.1% | 945/1974 = 47.9% | 956/1966 = 48.6% | 970/1960 = 49.5% |
-| converge | 107/208 = 51.4% | 88/205 = 42.9% | 93/205 = 45.4% | 91/205 = 44.4% | 93/205 = 45.4% |
+| singleton | 967/2033 = 47.6% | 981/1997 = 49.1% | 952/1986 = 47.9% | 958/1975 = 48.5% | 975/1965 = 49.6% |
+| converge | 108/209 = 51.7% | 88/205 = 42.9% | 93/205 = 45.4% | 91/205 = 44.4% | 93/205 = 45.4% |
 | clash | 6/17 = 35.3% | 8/17 = 47.1% | 11/17 = 64.7% | 6/17 = 35.3% | 6/17 = 35.3% |
 
 ### Top converge names
@@ -99,8 +99,8 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 
 ### 0-1d
 
-- ≥5% and <10%: **1055**
-- ≥10%: **582**
+- ≥5% and <10%: **1059**
+- ≥10%: **584**
 
 | threshold | ticker | date | ret | class | title |
 | --- | --- | --- | ---: | --- | --- |
@@ -129,12 +129,12 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | ≥10% | MDXH | 2026-08-14 | +32.89% | print_vs_priced | MDxHealth S.A. Q2 2026 Earnings Call Summary |
 | ≥10% | ALGS | 2026-08-06 | +31.82% | print_vs_priced | Aligos Therapeutics Reports Recent Business Progress and Second Quarter 2026 Financial Results |
 | ≥10% | BDSX | 2026-11-06 | -31.32% | print_vs_priced | Biodesix Announces Third Quarter 2026 Results and Highlights |
-| … | | | | | 1612 more in the JSON |
+| … | | | | | 1618 more in the JSON |
 
 ### 2d
 
-- ≥5% and <10%: **1924**
-- ≥10%: **1257**
+- ≥5% and <10%: **1930**
+- ≥10%: **1259**
 
 | threshold | ticker | date | ret | class | title |
 | --- | --- | --- | ---: | --- | --- |
@@ -163,12 +163,12 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | ≥10% | ABCL | 2026-08-06 | +61.31% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | ABCL | 2026-08-06 | +61.31% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | PMI | 2026-08-20 | +60.31% | print_vs_priced | Picard Medical Reports Second Quarter 2026 Financial Results |
-| … | | | | | 3156 more in the JSON |
+| … | | | | | 3164 more in the JSON |
 
 ### 3d
 
-- ≥5% and <10%: **2074**
-- ≥10%: **1513**
+- ≥5% and <10%: **2077**
+- ≥10%: **1516**
 
 | threshold | ticker | date | ret | class | title |
 | --- | --- | --- | ---: | --- | --- |
@@ -197,12 +197,12 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | ≥10% | ABCL | 2026-08-06 | +68.57% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | ABCL | 2026-08-06 | +68.57% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | ABCL | 2026-08-06 | +68.57% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
-| … | | | | | 3562 more in the JSON |
+| … | | | | | 3568 more in the JSON |
 
 ### 4d
 
-- ≥5% and <10%: **2199**
-- ≥10%: **1761**
+- ≥5% and <10%: **2202**
+- ≥10%: **1763**
 
 | threshold | ticker | date | ret | class | title |
 | --- | --- | --- | ---: | --- | --- |
@@ -231,12 +231,12 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | ≥10% | ABCL | 2026-08-06 | +78.84% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | ABCL | 2026-08-06 | +78.84% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | SECZ | 2026-09-18 | +77.36% | market_structure | Robinhood Rises as the SEC Clears Tokenized Stocks |
-| … | | | | | 3935 more in the JSON |
+| … | | | | | 3940 more in the JSON |
 
 ### 5d
 
-- ≥5% and <10%: **2320**
-- ≥10%: **1940**
+- ≥5% and <10%: **2333**
+- ≥10%: **1943**
 
 | threshold | ticker | date | ret | class | title |
 | --- | --- | --- | ---: | --- | --- |
@@ -265,7 +265,7 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | ≥10% | SSG | 2026-09-01 | +82.03% | print_vs_priced | Shaver Shop Group Ltd (ASX:SSG) (FY 2026) Earnings Call Highlights: Record Sales and Margins ... |
 | ≥10% | ZJYL | 2026-11-03 | +80.69% | peer_spill | Jin Medical Supports the 12th Jiangsu Provincial Games for Persons with Disabilities with Professional Wheelch |
 | ≥10% | PARA | 2026-11-04 | -77.50% | dilution | Parabolic Technologies, Inc. Announces Pricing of $13.5 Million Underwritten Public Offering |
-| … | | | | | 4235 more in the JSON |
+| … | | | | | 4251 more in the JSON |
 
 ## AMRX
 
@@ -285,7 +285,7 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | 4d | +4.27% agree=True |
 | 5d | +8.12% agree=True |
 | 1-4w | +2.11% agree=True |
-| note | window open (1-6m not elapsed; through 2026-12-03) |
+| note | window open (1-6m not elapsed; through 2026-12-04) |
 
 Friday 2026-09-18 16:01 is after the cash close. Entry is Monday 2026-09-21 open→close for 0-1d, never Friday cash. Published at/after 09:30 ET (09:30+30m included) waits for the next RTH.
 
@@ -306,17 +306,17 @@ Elite is in the book. `unused_readonly` applies only when no snapshot file is on
 
 | source | raw titles | unique |
 | --- | ---: | ---: |
-| theme_radar_elite | 769953 | 81502 |
+| theme_radar_elite | 779493 | 82231 |
 
-theme_radar_elite unique n = **81502**.
+theme_radar_elite unique n = **82231**.
 
 ## Hopper watermark (lane::model::source)
 
-- `deterministic::news_impact_v2::theme_radar_elite`: 81502
+- `deterministic::news_impact_v2::theme_radar_elite`: 82231
 
 ## FOMC / macro collapse
 
-- stories=20 reprints_collapsed=18
+- stories=22 reprints_collapsed=18
 - headline basket 0-1d: n/a
 
 Reprints of the same factor/session/sign are one story. They are not in the hit rates above.
