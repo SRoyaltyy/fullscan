@@ -1,200 +1,105 @@
 [
   {
-    "title": "USITC Votes to Continue Investigations On Railway Tank Cars and Parts Thereof from Mexico",
-    "url": "https://www.usitc.gov/press_room/news_release/2026/er1203_69601.htm",
-    "native_id": "https://www.usitc.gov/press_room/news_release/2026/er1203_69601.htm",
+    "title": "H.R.4624",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4624",
+    "native_id": "H.R.4624",
     "published_at": null,
-    "published_raw": null,
-    "summary": "",
+    "published_raw": "",
+    "summary": "Muhammad Ali American Boxing Revival Act of 2026",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "United States International Trade Commission",
+      "issuer": "Congress.gov legislative status",
       "jurisdiction": "US",
-      "family": "trade_and_judicial"
+      "family": "legislative_procedure"
     },
-    "primary_source_id": "us-itc-index",
-    "n": 14102,
-    "first_seen": "2026-12-04T13:33:50.301777+00:00",
-    "last_seen": "2026-12-04T13:33:50.301777+00:00",
+    "primary_source_id": "us-congress-76128ee9ff",
+    "n": 14214,
+    "first_seen": "2026-12-05T09:07:46.580421+00:00",
+    "last_seen": "2026-12-05T09:07:46.580421+00:00",
     "source_ids": [
-      "us-itc-index"
+      "us-congress-76128ee9ff"
     ]
   },
   {
-    "title": "Teton Outfitters Recalls 509 and 509 for Polaris Youth Tactical 2.0 Helmets Due to Risk of Serious Injury from Lead Exposure; Violate Federal Lead Content Ban",
-    "url": "https://www.cpsc.gov/Recalls/2027/Teton-Outfitters-Recalls-509-and-509-for-Polaris-Youth-Tactical-2-0-Helmets-Due-to-Risk-of-Serious-Injury-from-Lead-Exposure-Violate-Federal-Lead-Content-Ban",
-    "native_id": "https://www.cpsc.gov/_99c5ca0e-b59b-4f50-a1e7-e6632a09994f",
+    "title": "FCC Proposes $5.47 Million Fine for Lifeline Program Fraud",
+    "url": "https://www.fcc.gov/edoc/427711",
+    "native_id": "427711",
     "published_at": null,
-    "published_raw": "December 03, 2026",
-    "summary": "The helmet’s eye port gasket contains levels of lead that exceed the federal lead content ban . Lead is toxic if ingested by young children and can cause adverse health issues.",
+    "published_raw": "",
+    "summary": "FCC proposes $5.47 million fine for Lifeline Program fraud: AmeriMex apparently claimed deceased individuals as Lifeline subscribers",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Consumer Product Safety Commission",
+      "issuer": "Federal Communications Commission — News Releases",
       "jurisdiction": "US",
-      "family": "product_safety"
+      "family": "telecom_rules_and_licences"
     },
-    "primary_source_id": "us-cpsc-99343b5112",
-    "n": 14119,
-    "first_seen": "2026-12-04T13:33:50.301777+00:00",
-    "last_seen": "2026-12-04T13:33:50.301777+00:00",
+    "primary_source_id": "us-fcc-685c5e7dd2",
+    "n": 14274,
+    "first_seen": "2026-12-05T09:07:46.580421+00:00",
+    "last_seen": "2026-12-05T09:07:46.580421+00:00",
     "source_ids": [
-      "us-cpsc-99343b5112"
+      "us-fcc-685c5e7dd2"
     ]
   },
   {
-    "title": "Harppa Expands Recall of Convertible High Chairs Due to Risk of Serious Injury or Death from Fall and Entrapment Hazards; Violate Mandatory Standard for High Chairs",
-    "url": "https://www.cpsc.gov/Recalls/2027/Harppa-Expands-Recall-of-Convertible-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-High-Chairs",
-    "native_id": "https://www.cpsc.gov/_7eee8247-7d93-4a43-96ba-8d3fa0408cf1",
+    "title": "In the Matter of AmeriMex Communications Corporation",
+    "url": "https://www.fcc.gov/edoc/427643",
+    "native_id": "427643",
     "published_at": null,
-    "published_raw": "December 03, 2026",
-    "summary": "The high chairs pose a risk of serious injury or death to children because they violate the mandatory standard for high chairs . Specifically, the high chairs were sold without the required attached restraint system, posing a serious risk of falls to children. In addition, a child’s head can become trapped in the opening created between the seat and the tray, posing a deadly entrapment hazard.",
+    "published_raw": "",
+    "summary": "FCC proposes over $5 million penalty against AmeriMex Communications Corporation for apparent enrollment of deceased subscribers and wire fraud.",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Consumer Product Safety Commission",
+      "issuer": "Federal Communications Commission — Notices of Apparent Liability",
       "jurisdiction": "US",
-      "family": "product_safety"
+      "family": "telecom_rules_and_licences"
     },
-    "primary_source_id": "us-cpsc-99343b5112",
-    "n": 14120,
-    "first_seen": "2026-12-04T13:33:50.301777+00:00",
-    "last_seen": "2026-12-04T13:33:50.301777+00:00",
+    "primary_source_id": "us-fcc-3f3ed2ec7c",
+    "n": 14275,
+    "first_seen": "2026-12-05T09:07:46.580421+00:00",
+    "last_seen": "2026-12-05T09:07:46.580421+00:00",
     "source_ids": [
-      "us-cpsc-99343b5112"
+      "us-fcc-364d1b4932",
+      "us-fcc-3f3ed2ec7c"
     ]
   },
   {
-    "title": "Yucenan Recalls Sonew Hair Dryers Due to Risk of Serious Injury or Death from Shock and Electrocution; Violate Federal Regulations for Hairdryers",
-    "url": "https://www.cpsc.gov/Recalls/2027/Yucenan-Recalls-Sonew-Hair-Dryers-Due-To-Risk-of-Serious-Injury-or-Death-from-Shock-and-Electrocution-Violate-Federal-Regulations-for-Hairdryers",
-    "native_id": "https://www.cpsc.gov/_d462e839-f3e1-4cc4-87bf-61c1200acc5f",
+    "title": "In the Matter of Reach Ltd.; Reach Services (USA) Inc.; Reach Global Networks Limited",
+    "url": "https://www.fcc.gov/edoc/427682",
+    "native_id": "427682",
     "published_at": null,
-    "published_raw": "December 03, 2026",
-    "summary": "The recalled hair dryer brushes are in violation of federal regulations for hair dryers as they lack an integrated immersion protection device, which presents a substantial product hazard to consumers and the risk of death or serious injury from electrocution or shock if the hair dryers fall into water while plugged in.",
+    "published_raw": "",
+    "summary": "OIA, WCB, and EB direct Reach Ltd. to show cause why the Commission should not initiate a proceeding to revoke Reach's domestic 214 authority and revoke and/or terminate its international 214 authority.",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Consumer Product Safety Commission",
+      "issuer": "Federal Communications Commission — Orders",
       "jurisdiction": "US",
-      "family": "product_safety"
+      "family": "telecom_rules_and_licences"
     },
-    "primary_source_id": "us-cpsc-99343b5112",
-    "n": 14121,
-    "first_seen": "2026-12-04T13:33:50.301777+00:00",
-    "last_seen": "2026-12-04T13:33:50.301777+00:00",
+    "primary_source_id": "us-fcc-eeb7d739be",
+    "n": 14276,
+    "first_seen": "2026-12-05T09:07:46.580421+00:00",
+    "last_seen": "2026-12-05T09:07:46.580421+00:00",
     "source_ids": [
-      "us-cpsc-99343b5112"
+      "us-fcc-eeb7d739be"
     ]
   },
   {
-    "title": "LeMieux Recalls Children’s Horseback Riding Stirrups Due to Risk of Serious Injury from Fall Hazard",
-    "url": "https://www.cpsc.gov/Recalls/2027/LeMieux-Recalls-Childrens-Horseback-Riding-Stirrups-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
-    "native_id": "https://www.cpsc.gov/_1e4cdbc6-22a4-4889-b010-5c8c8b990b04",
-    "published_at": null,
-    "published_raw": "December 03, 2026",
-    "summary": "The recalled junior stirrups can fail to release a rider’s foot during a fall. The upstand that supports the release arm, combined with the size of the foot opening, can stop the foot from coming free, even after the release arm opens, posing a risk of serious injury from fall hazard.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Consumer Product Safety Commission",
-      "jurisdiction": "US",
-      "family": "product_safety"
-    },
-    "primary_source_id": "us-cpsc-99343b5112",
-    "n": 14122,
-    "first_seen": "2026-12-04T13:33:50.301777+00:00",
-    "last_seen": "2026-12-04T13:33:50.301777+00:00",
-    "source_ids": [
-      "us-cpsc-99343b5112"
-    ]
-  },
-  {
-    "title": "Fantasia Trading Recalls AnkerWork Speakers Due to Risk of Serious Injury from Overheating and Fire Hazards",
-    "url": "https://www.cpsc.gov/Recalls/2027/Fantasia-Trading-Recalls-AnkerWork-Speakers-Due-to-Risk-of-Serious-Injury-from-Overheating-and-Fire-Hazards",
-    "native_id": "https://www.cpsc.gov/_5abafd0f-dfd0-45b9-b248-a054c7555ee6",
-    "published_at": null,
-    "published_raw": "December 03, 2026",
-    "summary": "The recalled speakers’ lithium-ion battery can overheat, posing risk of serious injury or death from fire hazard.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Consumer Product Safety Commission",
-      "jurisdiction": "US",
-      "family": "product_safety"
-    },
-    "primary_source_id": "us-cpsc-99343b5112",
-    "n": 14123,
-    "first_seen": "2026-12-04T13:33:50.301777+00:00",
-    "last_seen": "2026-12-04T13:33:50.301777+00:00",
-    "source_ids": [
-      "us-cpsc-99343b5112"
-    ]
-  },
-  {
-    "title": "Hunt Arsenal Recalls Climbing Stick Aiders Due to Risk of Serious Injury or Death from Fall Hazard",
-    "url": "https://www.cpsc.gov/Recalls/2027/Hunt-Arsenal-Recalls-Climbing-Stick-Aiders-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard",
-    "native_id": "https://www.cpsc.gov/_3235bd1e-8273-4dc1-8201-0bb4cde9cbfe",
-    "published_at": null,
-    "published_raw": "December 03, 2026",
-    "summary": "The recalled climbing stick aiders’ support rope can pull apart or break while in use, posing a risk of serious injury or death from a fall hazard.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Consumer Product Safety Commission",
-      "jurisdiction": "US",
-      "family": "product_safety"
-    },
-    "primary_source_id": "us-cpsc-99343b5112",
-    "n": 14124,
-    "first_seen": "2026-12-04T13:33:50.301777+00:00",
-    "last_seen": "2026-12-04T13:33:50.301777+00:00",
-    "source_ids": [
-      "us-cpsc-99343b5112"
-    ]
-  },
-  {
-    "title": "Wrap Up the Holidays with Safety: CPSC Offers Shopping Tips for the Season",
-    "url": "https://www.cpsc.gov/Newsroom/News-Releases/2027/Wrap-Up-the-Holidays-with-Safety-CPSC-Offers-Shopping-Tips-for-the-Season",
-    "native_id": "https://www.cpsc.gov/_93429bea-6e98-4d55-bbc0-c4000f5d2701",
-    "published_at": null,
-    "published_raw": "Thu, 12/03/2026 - 12:00",
-    "summary": "WASHINGTON, D.C. – As millions of Americans prepare to celebrate the holidays, the U.S. Consumer Product Safety Commission (CPSC) is reminding families that a few simple precautions can help prevent injuries and keep the season safe.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Consumer Product Safety Commission",
-      "jurisdiction": "US",
-      "family": "product_safety"
-    },
-    "primary_source_id": "us-cpsc-08fe06e2e6",
-    "n": 14125,
-    "first_seen": "2026-12-04T13:33:50.301777+00:00",
-    "last_seen": "2026-12-04T13:33:50.301777+00:00",
-    "source_ids": [
-      "us-cpsc-08fe06e2e6"
-    ]
-  },
-  {
-    "title": "Pleadings",
-    "url": "https://www.fcc.gov/edoc/427689",
-    "native_id": "427689",
+    "title": "Non-Streamlined Submarine Cable Landing License Applications - SCL",
+    "url": "https://www.fcc.gov/edoc/427726",
+    "native_id": "427726",
     "published_at": null,
     "published_raw": "",
     "summary": ".",
@@ -208,17 +113,17 @@
       "family": "telecom_rules_and_licences"
     },
     "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14128,
-    "first_seen": "2026-12-04T13:33:50.301777+00:00",
-    "last_seen": "2026-12-04T13:33:50.301777+00:00",
+    "n": 14277,
+    "first_seen": "2026-12-05T09:07:46.580421+00:00",
+    "last_seen": "2026-12-05T09:07:46.580421+00:00",
     "source_ids": [
       "us-fcc-e95ecda3bb"
     ]
   },
   {
-    "title": "Actions",
-    "url": "https://www.fcc.gov/edoc/427688",
-    "native_id": "427688",
+    "title": "Streamlined International Applications Accepted For Filing - ITC",
+    "url": "https://www.fcc.gov/edoc/427728",
+    "native_id": "427728",
     "published_at": null,
     "published_raw": "",
     "summary": ".",
@@ -232,17 +137,41 @@
       "family": "telecom_rules_and_licences"
     },
     "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14129,
-    "first_seen": "2026-12-04T13:33:50.301777+00:00",
-    "last_seen": "2026-12-04T13:33:50.301777+00:00",
+    "n": 14278,
+    "first_seen": "2026-12-05T09:07:46.580421+00:00",
+    "last_seen": "2026-12-05T09:07:46.580421+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Section 310(b) Petitions for Declaratory Ruling - ISP",
+    "url": "https://www.fcc.gov/edoc/427731",
+    "native_id": "427731",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 14279,
+    "first_seen": "2026-12-05T09:07:46.580421+00:00",
+    "last_seen": "2026-12-05T09:07:46.580421+00:00",
     "source_ids": [
       "us-fcc-e95ecda3bb"
     ]
   },
   {
     "title": "Applications",
-    "url": "https://www.fcc.gov/edoc/427687",
-    "native_id": "427687",
+    "url": "https://www.fcc.gov/edoc/427703",
+    "native_id": "427703",
     "published_at": null,
     "published_raw": "",
     "summary": ".",
@@ -256,20 +185,20 @@
       "family": "telecom_rules_and_licences"
     },
     "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14130,
-    "first_seen": "2026-12-04T13:33:50.301777+00:00",
-    "last_seen": "2026-12-04T13:33:50.301777+00:00",
+    "n": 14280,
+    "first_seen": "2026-12-05T09:07:46.580421+00:00",
+    "last_seen": "2026-12-05T09:07:46.580421+00:00",
     "source_ids": [
       "us-fcc-e95ecda3bb"
     ]
   },
   {
-    "title": "FCC Announces the Third Meeting of the Tenth Communications Security, Reliability, and Interoperability Council on December 18, 2026",
-    "url": "https://www.fcc.gov/edoc/427692",
-    "native_id": "427692",
+    "title": "Wireless Telecommunications Bureau Approves the Performance Plans of Seven Mobile Providers that Elected to Participate in the Alaska Connect Fund and Publishes Eligible-Areas Map v.2.0",
+    "url": "https://www.fcc.gov/edoc/427719",
+    "native_id": "427719",
     "published_at": null,
     "published_raw": "",
-    "summary": "The Federal Communications Commission's tenth Communications Security, Reliability, and Interoperability Council will hold its third meeting on December 18, 2026, at 10:00 a.m. ET, at FCC Headquarters.",
+    "summary": "Public Notice approving performance plans of seven of the eight mobile providers in remote Alaska that elected to receive high-cost support by opting into the Alaska Connect Fund",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -280,17 +209,17 @@
       "family": "telecom_rules_and_licences"
     },
     "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14131,
-    "first_seen": "2026-12-04T13:33:50.301777+00:00",
-    "last_seen": "2026-12-04T13:33:50.301777+00:00",
+    "n": 14281,
+    "first_seen": "2026-12-05T09:07:46.580421+00:00",
+    "last_seen": "2026-12-05T09:07:46.580421+00:00",
     "source_ids": [
       "us-fcc-e95ecda3bb"
     ]
   },
   {
-    "title": "Comments Invited On Section 214 Applications To Grandfather Domestic Telecommunications Services",
-    "url": "https://www.fcc.gov/edoc/427694",
-    "native_id": "427694",
+    "title": "Non Streamlined International Applications/Petitions Accepted For Filing - ITC",
+    "url": "https://www.fcc.gov/edoc/427740",
+    "native_id": "427740",
     "published_at": null,
     "published_raw": "",
     "summary": ".",
@@ -304,20 +233,20 @@
       "family": "telecom_rules_and_licences"
     },
     "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14132,
-    "first_seen": "2026-12-04T13:33:50.301777+00:00",
-    "last_seen": "2026-12-04T13:33:50.301777+00:00",
+    "n": 14282,
+    "first_seen": "2026-12-05T09:07:46.580421+00:00",
+    "last_seen": "2026-12-05T09:07:46.580421+00:00",
     "source_ids": [
       "us-fcc-e95ecda3bb"
     ]
   },
   {
-    "title": "The Wireless Telecommunications Bureau announces that the FCC Form 855 filing window for Hearing Aid Compatibility certification will open on January 25, 2027 and close on February 23, 2027",
-    "url": "https://www.fcc.gov/edoc/427696",
-    "native_id": "427696",
+    "title": "Satellite Licensing Division and Satellite Programs and Policy Division Information - SAT - Actions Taken",
+    "url": "https://www.fcc.gov/edoc/427707",
+    "native_id": "427707",
     "published_at": null,
     "published_raw": "",
-    "summary": "The Wireless Telecommunications Bureau announces the opening and closing dates for the FCC Form 855 filing window for Hearing Aid Compatibility Certification.",
+    "summary": ".",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -328,161 +257,89 @@
       "family": "telecom_rules_and_licences"
     },
     "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14133,
-    "first_seen": "2026-12-04T13:33:50.301777+00:00",
-    "last_seen": "2026-12-04T13:33:50.301777+00:00",
+    "n": 14283,
+    "first_seen": "2026-12-05T09:07:46.580421+00:00",
+    "last_seen": "2026-12-05T09:07:46.580421+00:00",
     "source_ids": [
       "us-fcc-e95ecda3bb"
     ]
   },
   {
-    "title": "Globacap Limited enters liquidation",
-    "url": "https://www.fca.org.uk/news/news-stories/globacap-limited-enters-liquidation",
-    "native_id": "178461",
+    "title": "Pleadings",
+    "url": "https://www.fcc.gov/edoc/427701",
+    "native_id": "427701",
     "published_at": null,
-    "published_raw": "Friday, December 4, 2026 - 10:02",
-    "summary": "Globacap Limited (Globacap) entered Creditors’ Voluntary Liquidation on 3 December 2026. Paul Williams and James Sleight, of PKF Littlejohn Advisory, were appointed as joint liquidators following an application by its directors. Globacap (authorised by the FCA under Firm Reference Number: 811661) provided technology that allowed investors to buy and sell private market investments, including deals where existing investors sold their stakes to new buyers.In 2025, Globacap sold its business and assets, including its technology platform, to Apex Group. After the sale, Globacap stopped carrying out substantive regulated business and has since been winding down its affairs.",
+    "published_raw": "",
+    "summary": ".",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Financial Conduct Authority",
-      "jurisdiction": "UK",
-      "family": "financial_enforcement"
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
     },
-    "primary_source_id": "uk-fca-7b9977ec8e",
-    "n": 14153,
-    "first_seen": "2026-12-04T13:33:50.301777+00:00",
-    "last_seen": "2026-12-04T13:33:50.301777+00:00",
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 14284,
+    "first_seen": "2026-12-05T09:07:46.580421+00:00",
+    "last_seen": "2026-12-05T09:07:46.580421+00:00",
     "source_ids": [
-      "uk-fca-7b9977ec8e"
+      "us-fcc-e95ecda3bb"
     ]
   },
   {
-    "title": "Sixth Asia CCUS Network Forum Held",
-    "url": "https://www.meti.go.jp/english/press/2026/12/20261202001.html",
-    "native_id": "https://www.meti.go.jp/english/press/2026/12/20261202001.html",
+    "title": "Actions",
+    "url": "https://www.fcc.gov/edoc/427702",
+    "native_id": "427702",
     "published_at": null,
-    "published_raw": null,
-    "summary": "",
+    "published_raw": "",
+    "summary": ".",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Japan Ministry of Economy Trade and Industry",
-      "jurisdiction": "JP",
-      "family": "trade_and_industry_policy"
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
     },
-    "primary_source_id": "jp-meti-index",
-    "n": 14171,
-    "first_seen": "2026-12-04T13:33:50.301777+00:00",
-    "last_seen": "2026-12-04T13:33:50.301777+00:00",
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 14285,
+    "first_seen": "2026-12-05T09:07:46.580421+00:00",
+    "last_seen": "2026-12-05T09:07:46.580421+00:00",
     "source_ids": [
-      "jp-meti-index"
+      "us-fcc-e95ecda3bb"
     ]
   },
   {
-    "title": "Japan to Host IEC General Meeting 2029 in Yokohama",
-    "url": "https://www.meti.go.jp/english/press/2026/11/20261124004.html",
-    "native_id": "https://www.meti.go.jp/english/press/2026/11/20261124004.html",
+    "title": "Satellite Licensing Division and Satellite Programs and Policy Division Information - SAT - Accepted for Filing",
+    "url": "https://www.fcc.gov/edoc/427706",
+    "native_id": "427706",
     "published_at": null,
-    "published_raw": null,
-    "summary": "",
+    "published_raw": "",
+    "summary": ".",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Japan Ministry of Economy Trade and Industry",
-      "jurisdiction": "JP",
-      "family": "trade_and_industry_policy"
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
     },
-    "primary_source_id": "jp-meti-index",
-    "n": 14172,
-    "first_seen": "2026-12-04T13:33:50.301777+00:00",
-    "last_seen": "2026-12-04T13:33:50.301777+00:00",
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 14286,
+    "first_seen": "2026-12-05T09:07:46.580421+00:00",
+    "last_seen": "2026-12-05T09:07:46.580421+00:00",
     "source_ids": [
-      "jp-meti-index"
-    ]
-  },
-  {
-    "title": "Minister AKAZAWA Visits the Republic of the Philippines",
-    "url": "https://www.meti.go.jp/english/press/2026/11/20261117001.html",
-    "native_id": "https://www.meti.go.jp/english/press/2026/11/20261117001.html",
-    "published_at": null,
-    "published_raw": null,
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Japan Ministry of Economy Trade and Industry",
-      "jurisdiction": "JP",
-      "family": "trade_and_industry_policy"
-    },
-    "primary_source_id": "jp-meti-index",
-    "n": 14173,
-    "first_seen": "2026-12-04T13:33:50.301777+00:00",
-    "last_seen": "2026-12-04T13:33:50.301777+00:00",
-    "source_ids": [
-      "jp-meti-index"
-    ]
-  },
-  {
-    "title": "ASEAN-Japan Fast Track Pitch 2026 to Be Held as the Second Event of ASEAN-JAPAN Fast Track Pitch 2026",
-    "url": "https://www.meti.go.jp/english/press/2026/11/20261116001.html",
-    "native_id": "https://www.meti.go.jp/english/press/2026/11/20261116001.html",
-    "published_at": null,
-    "published_raw": null,
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Japan Ministry of Economy Trade and Industry",
-      "jurisdiction": "JP",
-      "family": "trade_and_industry_policy"
-    },
-    "primary_source_id": "jp-meti-index",
-    "n": 14174,
-    "first_seen": "2026-12-04T13:33:50.301777+00:00",
-    "last_seen": "2026-12-04T13:33:50.301777+00:00",
-    "source_ids": [
-      "jp-meti-index"
-    ]
-  },
-  {
-    "title": "Singapore-Japan Fast Track Pitch 2026 to Be Held as the First Event of ASEAN-JAPAN Fast Track Pitch 2026",
-    "url": "https://www.meti.go.jp/english/press/2026/10/20261021001.html",
-    "native_id": "https://www.meti.go.jp/english/press/2026/10/20261021001.html",
-    "published_at": null,
-    "published_raw": null,
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Japan Ministry of Economy Trade and Industry",
-      "jurisdiction": "JP",
-      "family": "trade_and_industry_policy"
-    },
-    "primary_source_id": "jp-meti-index",
-    "n": 14175,
-    "first_seen": "2026-12-04T13:33:50.301777+00:00",
-    "last_seen": "2026-12-04T13:33:50.301777+00:00",
-    "source_ids": [
-      "jp-meti-index"
+      "us-fcc-e95ecda3bb"
     ]
   },
   {
     "title": "Miscellaneous Order",
-    "url": "https://www.supremecourt.gov/orders/courtorders/120326zr_bqm1.pdf",
-    "native_id": "https://www.supremecourt.gov/orders/courtorders/120326zr_bqm1.pdf",
+    "url": "https://www.supremecourt.gov/orders/courtorders/120426zr1_2dp3.pdf",
+    "native_id": "https://www.supremecourt.gov/orders/courtorders/120426zr1_2dp3.pdf",
     "published_at": null,
     "published_raw": null,
     "summary": "",
@@ -496,9 +353,33 @@
       "family": "judicial_decisions"
     },
     "primary_source_id": "us-supreme-court-orders-index",
-    "n": 14178,
-    "first_seen": "2026-12-04T13:33:50.301777+00:00",
-    "last_seen": "2026-12-04T13:33:50.301777+00:00",
+    "n": 14302,
+    "first_seen": "2026-12-05T09:07:46.580421+00:00",
+    "last_seen": "2026-12-05T09:07:46.580421+00:00",
+    "source_ids": [
+      "us-supreme-court-orders-index"
+    ]
+  },
+  {
+    "title": "Miscellaneous Order",
+    "url": "https://www.supremecourt.gov/orders/courtorders/120426zr_c18e.pdf",
+    "native_id": "https://www.supremecourt.gov/orders/courtorders/120426zr_c18e.pdf",
+    "published_at": null,
+    "published_raw": null,
+    "summary": "",
+    "source_metadata": {
+      "document_type": "court_order",
+      "document_stage": "judicial_order_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Supreme Court orders of the Court",
+      "jurisdiction": "US",
+      "family": "judicial_decisions"
+    },
+    "primary_source_id": "us-supreme-court-orders-index",
+    "n": 14303,
+    "first_seen": "2026-12-05T09:07:46.580421+00:00",
+    "last_seen": "2026-12-05T09:07:46.580421+00:00",
     "source_ids": [
       "us-supreme-court-orders-index"
     ]
