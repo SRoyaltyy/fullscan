@@ -668,7 +668,7 @@
         "10d": 0.02,
         "14d": 2.89
       },
-      "mfe_pct": 4.19,
+      "mfe_pct": 4.24,
       "mfe_day": "2026-12-04",
       "ever_profitable": true,
       "first_profitable_day": "2026-11-13"
@@ -696,7 +696,7 @@
         "10d": 2.09,
         "14d": 3.62
       },
-      "mfe_pct": 4.91,
+      "mfe_pct": 4.92,
       "mfe_day": "2026-12-04",
       "ever_profitable": true,
       "first_profitable_day": "2026-11-13"
