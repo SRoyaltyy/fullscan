@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "generated_at": "2026-12-06T08:54:58.925642+00:00",
+ "generated_at": "2026-12-06T21:19:10.695593+00:00",
  "catalog": {
   "generated_at": "2026-12-05T21:18:27.108065+00:00",
   "channels": 365,
@@ -34,29 +34,37 @@
   }
  },
  "collect": {
-  "generated_at": "2026-12-06T08:54:42.437620+00:00",
+  "generated_at": "2026-12-06T21:19:00.789717+00:00",
   "enabled_sources": 114,
   "sources_ok": 114,
   "sources_failed": 0,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 1747,
-   "old": 1096,
+   "observed": 2182,
+   "old": 1575,
    "future": 2,
-   "undated": 361,
-   "new": 0,
-   "duplicates": 649
+   "undated": 297,
+   "new": 8,
+   "duplicates": 597
   },
-  "current_dated_documents": 468
+  "current_dated_documents": 380
  },
  "new_today": {
-  "count": 0,
-  "by_source": {},
-  "by_class": {}
+  "count": 8,
+  "by_source": {
+   "us-ftc-df73e297e1": 7,
+   "us-fda-5696b24295": 1
+  },
+  "by_class": {
+   "watch": 7,
+   "high": 1
+  }
  },
  "parsed_today": {
-  "count": 0,
-  "by_class": {}
+  "count": 1,
+  "by_class": {
+   "watch": 1
+  }
  },
  "n_failures": 0,
  "dates": [

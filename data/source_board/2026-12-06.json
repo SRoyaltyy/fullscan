@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "generated_at": "2026-12-06T08:54:58.925642+00:00",
+ "generated_at": "2026-12-06T21:19:10.695593+00:00",
  "catalog": {
   "generated_at": "2026-12-05T21:18:27.108065+00:00",
   "channels": 365,
@@ -34,20 +34,20 @@
   }
  },
  "collect": {
-  "generated_at": "2026-12-06T08:54:42.437620+00:00",
+  "generated_at": "2026-12-06T21:19:00.789717+00:00",
   "enabled_sources": 114,
   "sources_ok": 114,
   "sources_failed": 0,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 1747,
-   "old": 1096,
+   "observed": 2182,
+   "old": 1575,
    "future": 2,
-   "undated": 361,
-   "new": 0,
-   "duplicates": 649
+   "undated": 297,
+   "new": 8,
+   "duplicates": 597
   },
-  "current_dated_documents": 468
+  "current_dated_documents": 380
  },
  "failures": [],
  "channels": [
@@ -402,7 +402,7 @@
    "checked_at": "2026-12-05T21:18:27.108065+00:00",
    "parsed": {
     "today": 0,
-    "window": 33,
+    "window": 27,
     "by_class": {},
     "items": [
      {
@@ -647,33 +647,6 @@
       "stage": "decision_published",
       "new": false,
       "cls": "routine"
-     },
-     {
-      "title": "CAC Outcome: Equity & Enchanted Entertainment Ltd",
-      "url": "https://www.gov.uk/government/publications/cac-outcome-equity-enchanted-entertainment-ltd",
-      "published_at": "2026-12-03T17:06:00+00:00",
-      "document_type": "decision",
-      "stage": "decision_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "UK-Andean countries committee documents",
-      "url": "https://www.gov.uk/government/publications/uk-andean-countries-committee-documents",
-      "published_at": "2026-12-03T15:41:52+00:00",
-      "document_type": "decision",
-      "stage": "decision_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Lime Tree Primary School: 3 December 2026",
-      "url": "https://www.gov.uk/government/publications/lime-tree-primary-school-3-december-2026",
-      "published_at": "2026-12-03T14:46:01+00:00",
-      "document_type": "decision",
-      "stage": "decision_published",
-      "new": false,
-      "cls": "routine"
      }
     ]
    }
@@ -809,31 +782,13 @@
    "checked_at": "2026-12-05T21:18:27.108065+00:00",
    "parsed": {
     "today": 0,
-    "window": 3,
+    "window": 1,
     "by_class": {},
     "items": [
      {
       "title": "Make Work Pay: modernising the Agency Work Regulatory Framework",
       "url": "https://www.gov.uk/government/consultations/make-work-pay-modernising-the-agency-work-regulatory-framework",
       "published_at": "2026-12-04T09:30:01+00:00",
-      "document_type": "consultation_outcome",
-      "stage": "consultation_response_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "MHRA consultation on statutory fees (2026)",
-      "url": "https://www.gov.uk/government/consultations/mhra-consultation-on-statutory-fees-2026",
-      "published_at": "2026-12-03T12:00:06+00:00",
-      "document_type": "consultation_outcome",
-      "stage": "consultation_response_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Large Load Controllers: Tier 1 Cyber Assessment Framework and associated guidance",
-      "url": "https://www.gov.uk/government/consultations/large-load-controllers-tier-1-cyber-assessment-framework-and-associated-guidance",
-      "published_at": "2026-12-03T09:00:03+00:00",
       "document_type": "consultation_outcome",
       "stage": "consultation_response_published",
       "new": false,
@@ -883,19 +838,9 @@
    "checked_at": "2026-12-05T21:18:27.108065+00:00",
    "parsed": {
     "today": 0,
-    "window": 1,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "Steriflush prefilled syringes supplied in Procedure Packs: stop using affected products and quarantine all remaining stock DSI/2026/015",
-      "url": "https://www.gov.uk/drug-device-alerts/steriflush-prefilled-syringes-supplied-in-procedure-packs-stop-using-affected-products-and-quarantine-all-remaining-stock",
-      "published_at": "2026-12-03T14:00:17+00:00",
-      "document_type": "medical_safety_alert",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -940,22 +885,13 @@
    "checked_at": "2026-12-05T21:18:27.108065+00:00",
    "parsed": {
     "today": 0,
-    "window": 7,
+    "window": 6,
     "by_class": {},
     "items": [
      {
       "title": "Product Recall: Compo Closet Ltd S1 Dry Flush Sealing Toilet and S1 Adapter Kit (2611-0193)",
       "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-compo-closet-ltd-s1-dry-flush-sealing-toilet-and-s1-adapter-kit-2611-0193",
       "published_at": "2026-12-04T12:08:13+00:00",
-      "document_type": "product_safety_alert_report_recall",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "Product Recall: Magnecron MAGLEV Fidget Magnetic Bracelets and Necklaces sold via Kickstarter (2609-0072)",
-      "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-magnecron-maglev-fidget-magnetic-bracelets-and-necklaces-sold-via-kickstarter-2609-0072",
-      "published_at": "2026-12-03T09:36:24+00:00",
       "document_type": "product_safety_alert_report_recall",
       "stage": "requires_semantic_review",
       "new": false,
@@ -1053,7 +989,7 @@
    "checked_at": "2026-12-05T21:18:27.108065+00:00",
    "parsed": {
     "today": 0,
-    "window": 71,
+    "window": 70,
     "by_class": {},
     "items": [
      {
@@ -1393,46 +1329,9 @@
    "checked_at": "2026-12-05T21:18:27.108065+00:00",
    "parsed": {
     "today": 0,
-    "window": 4,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "Public Law 119 - 10 - Joint resolution disapproving the rule submitted by the Bureau of Consumer Financial Protection relating to \"Overdraft Lending: Very Large Financial Institutions\".",
-      "url": "https://www.govinfo.gov/app/details/PLAW-119publ10",
-      "published_at": "2026-12-03T15:59:00+00:00",
-      "document_type": "public_law",
-      "stage": "law_published",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "Public Law 119 - 148 - An act to expand the sharing of information with respect to suspected violations of intellectual property rights in trade.",
-      "url": "https://www.govinfo.gov/app/details/PLAW-119publ148",
-      "published_at": "2026-12-03T14:34:00+00:00",
-      "document_type": "public_law",
-      "stage": "law_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Public Law 119 - 149 - Veterans' Compensation Cost-of-Living Adjustment Act of 2026",
-      "url": "https://www.govinfo.gov/app/details/PLAW-119publ149",
-      "published_at": "2026-12-03T14:34:00+00:00",
-      "document_type": "public_law",
-      "stage": "law_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Public Law 119 - 147 - Strengthening America's Turning Point Act",
-      "url": "https://www.govinfo.gov/app/details/PLAW-119publ147",
-      "published_at": "2026-12-03T14:34:00+00:00",
-      "document_type": "public_law",
-      "stage": "law_published",
-      "new": false,
-      "cls": "routine"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -1455,7 +1354,7 @@
    "checked_at": "2026-12-05T21:18:27.108065+00:00",
    "parsed": {
     "today": 0,
-    "window": 6,
+    "window": 4,
     "by_class": {},
     "items": [
      {
@@ -1489,24 +1388,6 @@
       "title": "DCPD-202600729 - Remarks at a Campaign Rally for Kansas Republican Candidates in Park City, Kansas",
       "url": "https://www.govinfo.gov/app/details/DCPD-202600729",
       "published_at": "2026-12-04T22:23:00+00:00",
-      "document_type": "presidential_document",
-      "stage": "presidential_document_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "DCPD-202600725 - Remarks on Signing an Executive Order on Advancing Women's Health",
-      "url": "https://www.govinfo.gov/app/details/DCPD-202600725",
-      "published_at": "2026-12-03T17:56:00+00:00",
-      "document_type": "presidential_document",
-      "stage": "presidential_document_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "DCPD-202600723 - Remarks During a Telerally for Texas Republican Candidates",
-      "url": "https://www.govinfo.gov/app/details/DCPD-202600723",
-      "published_at": "2026-12-03T17:56:00+00:00",
       "document_type": "presidential_document",
       "stage": "presidential_document_published",
       "new": false,
@@ -1649,7 +1530,7 @@
    "checked_at": "2026-12-05T21:18:27.108065+00:00",
    "parsed": {
     "today": 0,
-    "window": 3,
+    "window": 2,
     "by_class": {},
     "items": [
      {
@@ -1665,15 +1546,6 @@
       "title": "RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON JOHN WAYNE",
       "url": "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c/",
       "published_at": "2026-12-05T01:40:31+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Nominations Sent to the Senate",
-      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/nominations-sent-to-the-senate-d0e6/",
-      "published_at": "2026-12-03T20:24:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -1904,46 +1776,9 @@
    "checked_at": "2026-12-05T21:18:27.108065+00:00",
    "parsed": {
     "today": 0,
-    "window": 4,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "FTC, States Move to Block Cintas’s Acquisition of Rival UniFirst",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-move-block-cintass-acquisition-rival-unifirst",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "Spray Foam Genie Settles FTC Charges the Franchisor Violated the Franchise Rule",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/spray-foam-genie-settles-ftc-charges-franchisor-violated-franchise-rule",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "FTC Urges Court to Reject the District of Columbia’s Attempt to Twist Deception Law to Impose Liability for Failure to Disclose Alleged Climate Impacts of Gasoline",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-urges-court-reject-district-columbias-attempt-twist-deception-law-impose-liability-failure",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "FTC Sends Payments to Consumers Harmed by Leader Automotive Group’s Deceptive Pricing Practices",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-sends-payments-consumers-harmed-leader-automotive-groups-deceptive-pricing-practices",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -1966,19 +1801,9 @@
    "checked_at": "2026-12-05T21:18:27.108065+00:00",
    "parsed": {
     "today": 0,
-    "window": 1,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "FTC, States Move to Block Cintas’s Acquisition of Rival UniFirst",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-move-block-cintass-acquisition-rival-unifirst",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -2001,37 +1826,9 @@
    "checked_at": "2026-12-05T21:18:27.108065+00:00",
    "parsed": {
     "today": 0,
-    "window": 3,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "Spray Foam Genie Settles FTC Charges the Franchisor Violated the Franchise Rule",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/spray-foam-genie-settles-ftc-charges-franchisor-violated-franchise-rule",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "FTC Urges Court to Reject the District of Columbia’s Attempt to Twist Deception Law to Impose Liability for Failure to Disclose Alleged Climate Impacts of Gasoline",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-urges-court-reject-district-columbias-attempt-twist-deception-law-impose-liability-failure",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "FTC Sends Payments to Consumers Harmed by Leader Automotive Group’s Deceptive Pricing Practices",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-sends-payments-consumers-harmed-leader-automotive-groups-deceptive-pricing-practices",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -2054,9 +1851,18 @@
    "checked_at": "2026-12-05T21:18:27.108065+00:00",
    "parsed": {
     "today": 0,
-    "window": 32,
+    "window": 39,
     "by_class": {},
     "items": [
+     {
+      "title": "20270248: Bold Eagle Acquisition Corp.; REDL Ultimate Holdings, LP",
+      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270248",
+      "published_at": "2026-12-04T18:33:35+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
      {
       "title": "20270390: WindRose Health Investors VII-A, L.P.; Quad-C Partners IX, L.P.",
       "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270390",
@@ -2094,6 +1900,15 @@
       "cls": "watch"
      },
      {
+      "title": "20270350: Ares Core Infrastructure Fund; KKR Management LLP",
+      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270350",
+      "published_at": "2026-12-04T18:33:53+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
       "title": "20270362: Pool Corporation; Team Horner Group, Inc.",
       "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270362",
       "published_at": "2026-12-04T18:33:53+00:00",
@@ -2121,6 +1936,15 @@
       "cls": "watch"
      },
      {
+      "title": "20270342: BioNTech SE; Scholar Rock Holding Corporation",
+      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270342",
+      "published_at": "2026-12-04T18:33:51+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
       "title": "20270340: Mr. Cody Campbell; Diamondback Energy, Inc.",
       "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270340",
       "published_at": "2026-12-04T18:33:51+00:00",
@@ -2139,6 +1963,24 @@
       "cls": "watch"
      },
      {
+      "title": "20270339: EnCap Energy Capital Fund XII, L.P.; Diamondback Energy, Inc.",
+      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270339",
+      "published_at": "2026-12-04T18:33:49+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "20270336: Diamondback Energy, Inc.; Double Eagle Energy Holdings V, LLC",
+      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270336",
+      "published_at": "2026-12-04T18:33:49+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
       "title": "20270337: Diamondback Energy, Inc.; Double Eagle Energy Holdings IV, LLC",
       "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270337",
       "published_at": "2026-12-04T18:33:49+00:00",
@@ -2154,6 +1996,15 @@
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
+      "cls": "watch"
+     },
+     {
+      "title": "20270316: EQT AB; Terrence and Catherine Fancher",
+      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270316",
+      "published_at": "2026-12-04T18:33:47+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
       "cls": "watch"
      },
      {
@@ -2268,60 +2119,6 @@
       "title": "20270287: Societe Internationale de Telecommunications Aeronautiques; CAE Inc.",
       "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270287",
       "published_at": "2026-12-04T18:33:41+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "20270280: Ares Capital Corporation; MidCap Financial Investment Corporation",
-      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270280",
-      "published_at": "2026-12-04T18:33:39+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "20270285: KKR Management LLP; TotalEnergies SE",
-      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270285",
-      "published_at": "2026-12-04T18:33:39+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "20270283: Accel-KKR Capital Partners V CV Feeder, LP; Accel-KKR Capital Partners V, LP",
-      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270283",
-      "published_at": "2026-12-04T18:33:39+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "20270278: Credence Health; Blue Cross and Blue Shield of Alabama",
-      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270278",
-      "published_at": "2026-12-04T18:33:37+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "20270276: Enel S.p.A.; energyRe Holdings, LLC",
-      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270276",
-      "published_at": "2026-12-04T18:33:37+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "20270260: Princeton Equity Partners II, LP; Philip Yocom and Kiran Yocom",
-      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270260",
-      "published_at": "2026-12-04T18:33:35+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -2473,7 +2270,7 @@
    "checked_at": "2026-12-05T21:18:27.108065+00:00",
    "parsed": {
     "today": 0,
-    "window": 50,
+    "window": 25,
     "by_class": {},
     "items": [
      {
@@ -2525,87 +2322,6 @@
       "title": "Federal Jury Finds Mississippi Man Guilty of Threatening President Donald Trump, Secretary of War Pete Hegseth, and Federal Bureau of Investigation Director Kash Patel",
       "url": "https://www.justice.gov/usao-edar/pr/federal-jury-finds-mississippi-man-guilty-threatening-president-donald-trump-secretary",
       "published_at": "2026-12-04T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "Texas Based Company Pays $2 Million to Settle Allegations of Submitting a False Claim to Obtain a COVID Funded Paycheck Protection Program Loan",
-      "url": "https://www.justice.gov/usao-wdok/pr/texas-based-company-pays-2-million-settle-allegations-submitting-false-claim-obtain",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "Wyoming man sentenced to 5 years after mailing death threats and animal waste to judge, cop and prosecutor",
-      "url": "https://www.justice.gov/usao-wy/pr/wyoming-man-sentenced-5-years-after-mailing-death-threats-and-animal-waste-judge-cop-and",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "Muskogee Resident Pleads Guilty To Stealing Veteran Administration Funds",
-      "url": "https://www.justice.gov/usao-edok/pr/muskogee-resident-pleads-guilty-stealing-veteran-administration-funds",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "U.S. Attorney’s Office and Law Enforcement Officials Announce Results of Operation Desert Strike",
-      "url": "https://www.justice.gov/usao-nv/pr/us-attorneys-office-and-law-enforcement-officials-announce-results-operation-desert",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "Canadian and Bangladeshi Nationals Charged with Voter Fraud",
-      "url": "https://www.justice.gov/usao-ndny/pr/canadian-and-bangladeshi-nationals-charged-voter-fraud",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "Estonian National Pleads Guilty to Laundering Health Care Fraud Proceeds",
-      "url": "https://www.justice.gov/opa/pr/estonian-foreign-national-pleads-guilty-laundering-health-care-fraud-proceeds",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "ScriptSourcing and CEO Plead Guilty, Others Indicted Related to Conspiracies to Violate Federal Drug Laws",
-      "url": "https://www.justice.gov/usao-wdva/pr/scriptsourcing-and-ceo-plead-guilty-others-indicted-related-conspiracies-violate",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "Operation Just a Gigolo: Three Indicted in Albany, New York for Nationwide Multi-Million Dollar Bank Fraud Conspiracy Using Hundreds of Stolen Identities",
-      "url": "https://www.justice.gov/usao-ndny/pr/operation-just-gigolo-three-indicted-albany-new-york-nationwide-multi-million-dollar",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "CONVICTED FELON SENTENCED TO 35 YEARS IN FEDERAL PRISON FOR SEXUALLY EXPLOITING THREE MINORS",
-      "url": "https://www.justice.gov/usao-mdtn/pr/convicted-felon-sentenced-35-years-federal-prison-sexually-exploiting-three-minors",
-      "published_at": "2026-12-03T12:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -2666,51 +2382,6 @@
       "cls": "watch"
      },
      {
-      "title": "New Britain, Connecticut Man Sentenced to 16 Years for 2023 Drug Conspiracy and Fatal Shooting in Rutland, Vermont",
-      "url": "https://www.justice.gov/usao-vt/pr/new-britain-connecticut-man-sentenced-16-years-2023-drug-conspiracy-and-fatal-shooting",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Utah truck driver sentenced to federal prison after Rock Springs traffic stop",
-      "url": "https://www.justice.gov/usao-wy/pr/utah-truck-driver-sentenced-federal-prison-after-rock-springs-traffic-stop",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Texas man sentenced to over four years in prison for months-long campaign of threats and cyberstalking",
-      "url": "https://www.justice.gov/usao-edva/pr/texas-man-sentenced-over-four-years-prison-months-long-campaign-threats-and",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Former NASA contractor admits to stealing lunar rover wheel",
-      "url": "https://www.justice.gov/usao-sdtx/pr/former-nasa-contractor-admits-stealing-lunar-rover-wheel",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "White Swan Man Sentenced to 25 Years for Sexual Abuse of Minor and Abusive Sexual Contact",
-      "url": "https://www.justice.gov/usao-edwa/pr/white-swan-man-sentenced-25-years-sexual-abuse-minor-and-abusive-sexual-contact",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
       "title": "Houston man gets 54 years for three gunpoint gas station robberies",
       "url": "https://www.justice.gov/usao-sdtx/pr/houston-man-gets-54-years-three-gunpoint-gas-station-robberies",
       "published_at": "2026-12-04T12:00:00+00:00",
@@ -2745,6 +2416,87 @@
       "stage": "requires_semantic_review",
       "new": false,
       "cls": "docket"
+     },
+     {
+      "title": "Illegal Alien from Guatemala Sentenced to Prison for Illegally Reentering the United States After Being Deported",
+      "url": "https://www.justice.gov/usao-ndia/pr/illegal-alien-guatemala-sentenced-prison-illegally-reentering-united-states-after",
+      "published_at": "2026-12-04T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": false,
+      "cls": "docket"
+     },
+     {
+      "title": "Cedar Rapids Felon Found Guilty of Drug Trafficking Crimes and Possessing Ammunition",
+      "url": "https://www.justice.gov/usao-ndia/pr/cedar-rapids-felon-found-guilty-drug-trafficking-crimes-and-possessing-ammunition",
+      "published_at": "2026-12-04T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": false,
+      "cls": "docket"
+     },
+     {
+      "title": "Illegal Alien Sentenced to Prison for Illegally Reentering the United States After Being Deported Three Times",
+      "url": "https://www.justice.gov/usao-ndia/pr/illegal-alien-sentenced-prison-illegally-reentering-united-states-after-being-deported",
+      "published_at": "2026-12-04T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": false,
+      "cls": "docket"
+     },
+     {
+      "title": "Fort Worth woman charged in federal methamphetamine trafficking conspiracy",
+      "url": "https://www.justice.gov/usao-ndtx/pr/fort-worth-woman-charged-federal-methamphetamine-trafficking-conspiracy",
+      "published_at": "2026-12-04T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": false,
+      "cls": "docket"
+     },
+     {
+      "title": "Twice Convicted Carjacker Sentenced for Firearms Offense After Appearing with Micro Dracos in Hip Hop Video",
+      "url": "https://www.justice.gov/usao-dc/pr/twice-convicted-carjacker-sentenced-firearms-offense-after-appearing-micro-dracos-hip",
+      "published_at": "2026-12-04T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": false,
+      "cls": "docket"
+     },
+     {
+      "title": "California repeat felon sentenced to federal prison after Cheyenne hotel bust nets stolen gun, fentanyl",
+      "url": "https://www.justice.gov/usao-wy/pr/california-repeat-felon-sentenced-federal-prison-after-cheyenne-hotel-bust-nets-stolen",
+      "published_at": "2026-12-04T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": false,
+      "cls": "docket"
+     },
+     {
+      "title": "Felon Indicted for Possession of a Stolen Firearm",
+      "url": "https://www.justice.gov/usao-nv/pr/felon-indicted-possession-stolen-firearm",
+      "published_at": "2026-12-04T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": false,
+      "cls": "docket"
+     },
+     {
+      "title": "Illegal alien charged with illegal reentry following a felony conviction",
+      "url": "https://www.justice.gov/usao-wdny/pr/illegal-alien-charged-illegal-reentry-following-felony-conviction",
+      "published_at": "2026-12-04T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": false,
+      "cls": "docket"
+     },
+     {
+      "title": "Palmdale Woman Arrested on Federal Complaint Charging Her with Threatening to Murder U.S. District Judge in Washington, D.C.",
+      "url": "https://www.justice.gov/usao-cdca/pr/palmdale-woman-arrested-federal-complaint-charging-her-threatening-murder-us-district",
+      "published_at": "2026-12-04T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": false,
+      "cls": "docket"
      }
     ]
    }
@@ -2769,7 +2521,7 @@
    "checked_at": "2026-12-05T21:18:27.108065+00:00",
    "parsed": {
     "today": 0,
-    "window": 16,
+    "window": 10,
     "by_class": {},
     "items": [
      {
@@ -2827,15 +2579,6 @@
       "cls": "high"
      },
      {
-      "title": "Estonian National Pleads Guilty to Laundering Health Care Fraud Proceeds",
-      "url": "https://www.justice.gov/opa/pr/estonian-foreign-national-pleads-guilty-laundering-health-care-fraud-proceeds",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
       "title": "Former U.S. National Security Advisor John R. Bolton II Sentenced for Violating the Espionage Act",
       "url": "https://www.justice.gov/opa/pr/former-us-national-security-advisor-john-r-bolton-ii-sentenced-violating-espionage-act",
       "published_at": "2026-12-04T12:00:00+00:00",
@@ -2866,51 +2609,6 @@
       "title": "DOJ, HHS Announce Temporary Schedule I Controls for Enhanced 7-OH and Related Opioids",
       "url": "https://www.justice.gov/opa/pr/doj-hhs-announce-temporary-schedule-i-controls-enhanced-7-oh-and-related-opioids",
       "published_at": "2026-12-04T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "13 Indianapolis Defendants Tied to “Father Killers” Gang Charged with RICO Conspiracy, Drug Trafficking Conspiracy, and Multiple Murders Following Homeland Security Task Force Investigation",
-      "url": "https://www.justice.gov/opa/pr/13-indianapolis-defendants-tied-father-killers-gang-charged-rico-conspiracy-drug-trafficking",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Alien from Bosnia Charged with False Claim of U.S. Citizenship and Unlawful Voting in 2024 Election",
-      "url": "https://www.justice.gov/opa/pr/alien-bosnia-charged-false-claim-us-citizenship-and-unlawful-voting-2024-election",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Alien from India Charged with False Claim of U.S. Citizenship and Unlawful Voting in 2024 Election",
-      "url": "https://www.justice.gov/opa/pr/alien-india-charged-false-claim-us-citizenship-and-unlawful-voting-2024-election",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "The Department of Justice Files Complaint Against the State of Illinois for a Second Time to Challenge Its Renewed Attempt to Provide In-State Tuition to Illegal Aliens",
-      "url": "https://www.justice.gov/opa/pr/department-justice-files-complaint-against-state-illinois-second-time-challenge-its-renewed",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Department of Justice Super Intelligence Task Force Issues Guidance for Corporate Compliance",
-      "url": "https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance",
-      "published_at": "2026-12-03T12:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -4423,7 +4121,7 @@
    "checked_at": "2026-12-05T21:18:27.108065+00:00",
    "parsed": {
     "today": 0,
-    "window": 2,
+    "window": 1,
     "by_class": {},
     "items": [
      {
@@ -4434,15 +4132,6 @@
       "stage": "requires_semantic_review",
       "new": false,
       "cls": "high"
-     },
-     {
-      "title": "CFTC Seeks Public Comment on Notice of Proposed Rulemaking Designed to Better Protect Retail Market Participants",
-      "url": "https://www.cftc.gov/PressRoom/PressReleases/9333-26",
-      "published_at": "2026-12-03T13:57:18+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
      }
     ]
    }
@@ -4649,7 +4338,7 @@
    "checked_at": "2026-12-05T21:18:27.108065+00:00",
    "parsed": {
     "today": 0,
-    "window": 3,
+    "window": 2,
     "by_class": {},
     "items": [
      {
@@ -4665,15 +4354,6 @@
       "title": "BLUE CHIP GROUP ISSUES ALLERGY ALERT ON UNDECLARED WHEAT IN AF VEGETABLE MEDLEY",
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-af-vegetable-medley",
       "published_at": "2026-12-04T05:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
-      "published_at": "2026-12-03T21:04:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -4754,19 +4434,9 @@
    "checked_at": "2026-12-05T21:18:27.108065+00:00",
    "parsed": {
     "today": 0,
-    "window": 1,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
-      "url": "http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
-      "published_at": "2026-12-03T16:11:03+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -4842,45 +4512,20 @@
    "exception": "",
    "checked_at": "2026-12-05T21:18:27.108065+00:00",
    "parsed": {
-    "today": 0,
-    "window": 24,
-    "by_class": {},
+    "today": 1,
+    "window": 10,
+    "by_class": {
+     "watch": 1
+    },
     "items": [
      {
-      "title": "Ongoing | Cancer Accelerated Approvals",
-      "url": "http://www.fda.gov/drugs/cancer-approvals/ongoing-cancer-accelerated-approvals",
-      "published_at": "2026-12-03T16:49:05+00:00",
+      "title": "CDER SBIA Chronicles (Podcast)",
+      "url": "http://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/cder-sbia-chronicles-podcast",
+      "published_at": "2026-12-06T14:36:40+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "Oncology (Cancer)/Hematologic Malignancies Approval Notifications",
-      "url": "http://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications",
-      "published_at": "2026-12-03T16:12:33+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "FDA grants accelerated approval to tirabrutinib for primary central nervous system lymphoma",
-      "url": "http://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tirabrutinib-primary-central-nervous-system-lymphoma",
-      "published_at": "2026-12-03T16:11:49+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
-      "url": "http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
-      "published_at": "2026-12-03T16:11:03+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
+      "new": true,
+      "cls": "watch"
      },
      {
       "title": "PDUFA and BsUFA Quarterly Hiring Updates",
@@ -4962,105 +4607,6 @@
       "stage": "requires_semantic_review",
       "new": false,
       "cls": "watch"
-     },
-     {
-      "title": "Non-Compliance Letters under 505B(d)(1) of the Federal Food, Drug, and Cosmetic Act",
-      "url": "http://www.fda.gov/drugs/guidance-compliance-regulatory-information/non-compliance-letters-under-505bd1-federal-food-drug-and-cosmetic-act",
-      "published_at": "2026-12-03T21:01:30+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Generic Drug Facilities, Sites and Organization Lists",
-      "url": "http://www.fda.gov/industry/generic-drug-user-fee-amendments/generic-drug-facilities-sites-and-organization-lists",
-      "published_at": "2026-12-03T19:34:07+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "E6(R3) Good Clinical Practice (GCP)",
-      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-gcp",
-      "published_at": "2026-12-03T19:23:28+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Biosimilar Product Information",
-      "url": "http://www.fda.gov/drugs/biosimilars/biosimilar-product-information",
-      "published_at": "2026-12-03T18:12:25+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Aspen Pharmacare Holdings, Ltd. - 701671 - 11/24/2026",
-      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/aspen-pharmacare-holdings-ltd-701671-11242026",
-      "published_at": "2026-12-03T17:58:36+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Aspen Pharmacare Holdings Limited - 701671 - 02/24/2025",
-      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/aspen-pharmacare-holdings-limited-701671-02242025",
-      "published_at": "2026-12-03T17:57:30+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Outin Futures Corp - 684688 - 11/18/2026",
-      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/outin-futures-corp-684688-11182026",
-      "published_at": "2026-12-03T17:42:37+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Outin Futures Corp. - 684688 - 09/25/2024",
-      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/outin-futures-corp-684688-09252024",
-      "published_at": "2026-12-03T17:42:02+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Rare Disease Framework",
-      "url": "http://www.fda.gov/industry/fda-rare-disease-innovation-hub/rare-disease-framework",
-      "published_at": "2026-12-03T17:22:08+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "FDA Rare Disease Framework Initiative Public Meeting - 10/28/2026",
-      "url": "http://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/fda-rare-disease-framework-initiative-public-meeting-10282026",
-      "published_at": "2026-12-03T17:21:54+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Model-Informed Drug Development Paired Meeting Program",
-      "url": "http://www.fda.gov/drugs/development-resources/model-informed-drug-development-paired-meeting-program",
-      "published_at": "2026-12-03T13:24:54+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
      }
     ]
    }
@@ -5085,49 +4631,13 @@
    "checked_at": "2026-12-05T21:18:27.108065+00:00",
    "parsed": {
     "today": 0,
-    "window": 5,
+    "window": 1,
     "by_class": {},
     "items": [
      {
       "title": "Drugs@FDA Data Files",
       "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
       "published_at": "2026-12-04T12:55:31+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Biosimilar Product Information",
-      "url": "http://www.fda.gov/drugs/biosimilars/biosimilar-product-information",
-      "published_at": "2026-12-03T18:12:25+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "What’s New for Biologics",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
-      "published_at": "2026-12-03T18:10:21+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Biologics Procedures (SOPPs)",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/guidance-compliance-regulatory-information-biologics/biologics-procedures-sopps",
-      "published_at": "2026-12-03T17:58:02+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Rare Disease Framework",
-      "url": "http://www.fda.gov/industry/fda-rare-disease-innovation-hub/rare-disease-framework",
-      "published_at": "2026-12-03T17:22:08+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -6541,31 +6051,13 @@
    "checked_at": "2026-12-05T21:18:27.108065+00:00",
    "parsed": {
     "today": 0,
-    "window": 3,
+    "window": 1,
     "by_class": {},
     "items": [
      {
       "title": "Secretary Sonderling statement on November jobs report",
       "url": "http://www.dol.gov/newsroom/releases/osec/osec20261204",
       "published_at": "2026-12-04T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Unemployment Insurance Weekly Claims Report",
-      "url": "http://www.dol.gov/newsroom/releases/eta/eta20261203",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "US Department of Labor, Trade Representative request review of alleged worker rights violations at Mexican plastics facility",
-      "url": "http://www.dol.gov/newsroom/releases/ilab/ilab20261203",
-      "published_at": "2026-12-03T12:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -7141,7 +6633,7 @@
    "checked_at": "2026-12-05T21:18:27.108065+00:00",
    "parsed": {
     "today": 0,
-    "window": 23,
+    "window": 13,
     "by_class": {},
     "items": [
      {
@@ -7260,96 +6752,6 @@
       "stage": "requires_semantic_review",
       "new": false,
       "cls": "routine"
-     },
-     {
-      "title": "Speech by Commissioner Lahbib at the UNRWA Advisory Commission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2685",
-      "published_at": "2026-12-03T12:10:36+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Speech by Commissioner Serafin during the Warsaw European Conversation 2026 - Brussels Edition",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2684",
-      "published_at": "2026-12-03T11:35:51+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Video message by President von der Leyen at the Adopt AI Summit 2026",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2683",
-      "published_at": "2026-12-03T11:35:22+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Keynote speech by Commissioner Albuquerque at the Digital Finance Summit 2026",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2682",
-      "published_at": "2026-12-03T10:59:18+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Daily News 03 / 12 / 2026",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2681",
-      "published_at": "2026-12-03T10:50:14+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Keynote speech by Commissioner Hansen at the Rural Youth Europe Forward project closing event",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2680",
-      "published_at": "2026-12-03T10:47:49+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Valencia and Regensburg win European Capital of Innovation Awards 2027",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2679",
-      "published_at": "2026-12-03T10:36:11+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "EU commits €175 million in humanitarian aid for Syria in 2027",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2678",
-      "published_at": "2026-12-03T09:27:15+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Speech by Commissioner Lahbib at the humanitarian Senior Officials Meeting on Syria",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2676",
-      "published_at": "2026-12-03T09:19:41+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Speech by President von der Leyen at the Choose Europe Conference",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2677",
-      "published_at": "2026-12-03T09:19:21+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
      }
     ]
    }
@@ -7374,7 +6776,7 @@
    "checked_at": "2026-12-05T21:18:27.108065+00:00",
    "parsed": {
     "today": 0,
-    "window": 13,
+    "window": 10,
     "by_class": {},
     "items": [
      {
@@ -7453,33 +6855,6 @@
       "title": "Combating firearms trafficking: Council ready to start talks with European Parliament",
       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/combating-firearms-trafficking-council-ready-to-start-talks-with-european-parliament/",
       "published_at": "2026-12-04T08:25:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Press briefing - Employment, Social Policy, Health and Consumer Affairs Council of 7 and 8 December 2026",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/03/press-briefing-employment-social-policy-health-and-consumer-affairs-council-of-7-and-8-december-2026/",
-      "published_at": "2026-12-03T17:05:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Europol: Council appoints Jürgen Ebner as new executive director",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/03/europol-council-appoints-jurgen-ebner-as-new-executive-director/",
-      "published_at": "2026-12-03T14:25:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Pact on migration and asylum: Council agrees on solidarity contributions for 2027",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/03/pact-on-migration-and-asylum-council-agrees-on-solidarity-contributions-for-2027/",
-      "published_at": "2026-12-03T11:24:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -9210,22 +8585,13 @@
    "checked_at": "2026-12-05T21:18:27.108065+00:00",
    "parsed": {
     "today": 0,
-    "window": 2,
+    "window": 1,
     "by_class": {},
     "items": [
      {
       "title": "The EBA publishes its 2027 calendar for key EBA statistical products",
       "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-its-2027-calendar-key-eba-statistical-products",
       "published_at": "2026-12-04T14:25:05+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "​Nearly all EU banks use AI, tokenisation is gaining momentum and preparations for quantum-related security risks should begin now, the EBA Innovation Trends Factsheet shows",
-      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security",
-      "published_at": "2026-12-03T09:44:01+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -10932,7 +10298,7 @@
    "checked_at": "2026-12-05T21:18:27.108065+00:00",
    "parsed": {
     "today": 0,
-    "window": 21,
+    "window": 14,
     "by_class": {},
     "items": [
      {
@@ -11060,69 +10426,6 @@
       "stage": "requires_semantic_review",
       "new": false,
       "cls": "watch"
-     },
-     {
-      "title": "RBI to conduct 3-day Variable Rate Repo (VRR) auction under LAF on December 04, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64114",
-      "published_at": "2026-12-03T19:05:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "RBI issues ‘Guidance on Regulatory Principles for Model Risk Management, 2026’",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64113",
-      "published_at": "2026-12-03T18:55:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "RBI issues Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026 on Voluntary transition of Small Finance Banks to Universal Banks",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64112",
-      "published_at": "2026-12-03T18:35:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Transparency in Cross-border and FX Transactions: Disclosure by ADs",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64111",
-      "published_at": "2026-12-03T12:15:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Underwriting Auction for sale of Government Securities for ₹36,000 crore on December 04, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64110",
-      "published_at": "2026-12-03T11:35:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 03, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64109",
-      "published_at": "2026-12-03T10:20:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Money Market Operations as on December 02, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64108",
-      "published_at": "2026-12-03T09:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
      }
     ]
    }
@@ -11147,7 +10450,7 @@
    "checked_at": "2026-12-05T21:18:27.108065+00:00",
    "parsed": {
     "today": 0,
-    "window": 7,
+    "window": 5,
     "by_class": {},
     "items": [
      {
@@ -11190,24 +10493,6 @@
       "title": "Liquidity Adjustment Facility- Change in rates",
       "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13775&Mode=0",
       "published_at": "2026-12-04T11:05:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment",
-      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13773&Mode=0",
-      "published_at": "2026-12-03T18:35:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026",
-      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13774&Mode=0",
-      "published_at": "2026-12-03T18:35:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -12232,16 +11517,102 @@
   }
  ],
  "parsed_today": {
-  "count": 0,
-  "by_source": {},
-  "by_class": {},
-  "items": []
+  "count": 1,
+  "by_source": {
+   "us-fda-5696b24295": 1
+  },
+  "by_class": {
+   "watch": 1
+  },
+  "items": [
+   {
+    "title": "CDER SBIA Chronicles (Podcast)",
+    "url": "http://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/cder-sbia-chronicles-podcast",
+    "published_at": "2026-12-06T14:36:40+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-fda-5696b24295"
+   }
+  ]
  },
  "new_today": {
-  "count": 0,
-  "by_source": {},
-  "by_class": {},
-  "headlines": []
+  "count": 8,
+  "by_source": {
+   "us-ftc-df73e297e1": 7,
+   "us-fda-5696b24295": 1
+  },
+  "by_class": {
+   "watch": 7,
+   "high": 1
+  },
+  "headlines": [
+   {
+    "title": "20270248: Bold Eagle Acquisition Corp.; REDL Ultimate Holdings, LP",
+    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270248",
+    "published_at": "2026-12-04T18:33:35+00:00",
+    "source": "us-ftc-df73e297e1",
+    "issuer": "Federal Trade Commission — HSR Early Termination Notices",
+    "cls": "high"
+   },
+   {
+    "title": "CDER SBIA Chronicles (Podcast)",
+    "url": "http://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/cder-sbia-chronicles-podcast",
+    "published_at": "2026-12-06T14:36:40+00:00",
+    "source": "us-fda-5696b24295",
+    "issuer": "Food and Drug Administration — What's New: Drugs",
+    "cls": "watch"
+   },
+   {
+    "title": "20270350: Ares Core Infrastructure Fund; KKR Management LLP",
+    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270350",
+    "published_at": "2026-12-04T18:33:53+00:00",
+    "source": "us-ftc-df73e297e1",
+    "issuer": "Federal Trade Commission — HSR Early Termination Notices",
+    "cls": "watch"
+   },
+   {
+    "title": "20270342: BioNTech SE; Scholar Rock Holding Corporation",
+    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270342",
+    "published_at": "2026-12-04T18:33:51+00:00",
+    "source": "us-ftc-df73e297e1",
+    "issuer": "Federal Trade Commission — HSR Early Termination Notices",
+    "cls": "watch"
+   },
+   {
+    "title": "20270336: Diamondback Energy, Inc.; Double Eagle Energy Holdings V, LLC",
+    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270336",
+    "published_at": "2026-12-04T18:33:49+00:00",
+    "source": "us-ftc-df73e297e1",
+    "issuer": "Federal Trade Commission — HSR Early Termination Notices",
+    "cls": "watch"
+   },
+   {
+    "title": "20270339: EnCap Energy Capital Fund XII, L.P.; Diamondback Energy, Inc.",
+    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270339",
+    "published_at": "2026-12-04T18:33:49+00:00",
+    "source": "us-ftc-df73e297e1",
+    "issuer": "Federal Trade Commission — HSR Early Termination Notices",
+    "cls": "watch"
+   },
+   {
+    "title": "20270316: EQT AB; Terrence and Catherine Fancher",
+    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270316",
+    "published_at": "2026-12-04T18:33:47+00:00",
+    "source": "us-ftc-df73e297e1",
+    "issuer": "Federal Trade Commission — HSR Early Termination Notices",
+    "cls": "watch"
+   },
+   {
+    "title": "20270274: Axcelis Technologies, Inc.; Veeco Instruments Inc.",
+    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270274",
+    "published_at": "2026-12-04T18:33:37+00:00",
+    "source": "us-ftc-df73e297e1",
+    "issuer": "Federal Trade Commission — HSR Early Termination Notices",
+    "cls": "watch"
+   }
+  ]
  },
  "href": {
   "pages": "https://sroyaltyy.github.io/fullscan/dashboard/source-board/",

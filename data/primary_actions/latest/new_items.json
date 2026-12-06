@@ -1,1 +1,194 @@
-[]
+[
+  {
+    "title": "20270316: EQT AB; Terrence and Catherine Fancher",
+    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270316",
+    "native_id": "339837 at https://www.ftc.gov",
+    "published_at": "2026-12-04T18:33:47+00:00",
+    "published_raw": "Fri, 04 Dec 2026 18:33:47 +0000",
+    "summary": "%AutoEntityLabel: f64ed2d5-f703-4736-9d44-cd4c8808b570% Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270316 Acquiring Party EQT AB Acquired Party Terrence and Catherine Fancher Granting Status Granted Acquired Entities Stockbridge Capital Group, LLC",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Trade Commission — HSR Early Termination Notices",
+      "jurisdiction": "US",
+      "family": "competition_and_enforcement"
+    },
+    "primary_source_id": "us-ftc-df73e297e1",
+    "n": 14330,
+    "first_seen": "2026-12-06T21:19:00.789717+00:00",
+    "last_seen": "2026-12-06T21:19:00.789717+00:00",
+    "source_ids": [
+      "us-ftc-df73e297e1"
+    ]
+  },
+  {
+    "title": "20270336: Diamondback Energy, Inc.; Double Eagle Energy Holdings V, LLC",
+    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270336",
+    "native_id": "339840 at https://www.ftc.gov",
+    "published_at": "2026-12-04T18:33:49+00:00",
+    "published_raw": "Fri, 04 Dec 2026 18:33:49 +0000",
+    "summary": "20270336: Diamondback Energy, Inc.; Double Eagle Energy Holdings V, LLC Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270336 Acquiring Party Diamondback Energy, Inc. Acquired Party Double Eagle Energy Holdings V, LLC Granting Status Granted Acquired Entities Lone Peak Energy, LLC DE West Texas, LLC",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Trade Commission — HSR Early Termination Notices",
+      "jurisdiction": "US",
+      "family": "competition_and_enforcement"
+    },
+    "primary_source_id": "us-ftc-df73e297e1",
+    "n": 14331,
+    "first_seen": "2026-12-06T21:19:00.789717+00:00",
+    "last_seen": "2026-12-06T21:19:00.789717+00:00",
+    "source_ids": [
+      "us-ftc-df73e297e1"
+    ]
+  },
+  {
+    "title": "20270339: EnCap Energy Capital Fund XII, L.P.; Diamondback Energy, Inc.",
+    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270339",
+    "native_id": "339843 at https://www.ftc.gov",
+    "published_at": "2026-12-04T18:33:49+00:00",
+    "published_raw": "Fri, 04 Dec 2026 18:33:49 +0000",
+    "summary": "%AutoEntityLabel: f99f6aa6-697c-4255-af61-4287bdd73195% Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270339 Acquiring Party EnCap Energy Capital Fund XII, L.P. Acquired Party Diamondback Energy, Inc. Granting Status Granted Acquired Entities Diamondback Energy, Inc.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Trade Commission — HSR Early Termination Notices",
+      "jurisdiction": "US",
+      "family": "competition_and_enforcement"
+    },
+    "primary_source_id": "us-ftc-df73e297e1",
+    "n": 14332,
+    "first_seen": "2026-12-06T21:19:00.789717+00:00",
+    "last_seen": "2026-12-06T21:19:00.789717+00:00",
+    "source_ids": [
+      "us-ftc-df73e297e1"
+    ]
+  },
+  {
+    "title": "20270342: BioNTech SE; Scholar Rock Holding Corporation",
+    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270342",
+    "native_id": "339846 at https://www.ftc.gov",
+    "published_at": "2026-12-04T18:33:51+00:00",
+    "published_raw": "Fri, 04 Dec 2026 18:33:51 +0000",
+    "summary": "20270342: BioNTech SE; Scholar Rock Holding Corporation Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270342 Acquiring Party BioNTech SE Acquired Party Scholar Rock Holding Corporation Granting Status Granted Acquired Entities Scholar Rock, Inc.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Trade Commission — HSR Early Termination Notices",
+      "jurisdiction": "US",
+      "family": "competition_and_enforcement"
+    },
+    "primary_source_id": "us-ftc-df73e297e1",
+    "n": 14333,
+    "first_seen": "2026-12-06T21:19:00.789717+00:00",
+    "last_seen": "2026-12-06T21:19:00.789717+00:00",
+    "source_ids": [
+      "us-ftc-df73e297e1"
+    ]
+  },
+  {
+    "title": "20270248: Bold Eagle Acquisition Corp.; REDL Ultimate Holdings, LP",
+    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270248",
+    "native_id": "339817 at https://www.ftc.gov",
+    "published_at": "2026-12-04T18:33:35+00:00",
+    "published_raw": "Fri, 04 Dec 2026 18:33:35 +0000",
+    "summary": "%AutoEntityLabel: c51ba09e-92b8-48d7-a3d1-945d6598d54b% Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270248 Acquiring Party Bold Eagle Acquisition Corp. Acquired Party REDL Ultimate Holdings, LP Granting Status Granted Acquired Entities REDL Intermediate Holdings, LLC",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Trade Commission — HSR Early Termination Notices",
+      "jurisdiction": "US",
+      "family": "competition_and_enforcement"
+    },
+    "primary_source_id": "us-ftc-df73e297e1",
+    "n": 14334,
+    "first_seen": "2026-12-06T21:19:00.789717+00:00",
+    "last_seen": "2026-12-06T21:19:00.789717+00:00",
+    "source_ids": [
+      "us-ftc-df73e297e1"
+    ]
+  },
+  {
+    "title": "20270350: Ares Core Infrastructure Fund; KKR Management LLP",
+    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270350",
+    "native_id": "339849 at https://www.ftc.gov",
+    "published_at": "2026-12-04T18:33:53+00:00",
+    "published_raw": "Fri, 04 Dec 2026 18:33:53 +0000",
+    "summary": "20270350: Ares Core Infrastructure Fund; KKR Management LLP Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270350 Acquiring Party Ares Core Infrastructure Fund Acquired Party KKR Management LLP Granting Status Granted Acquired Entities Meridian Lower HoldCo LLC",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Trade Commission — HSR Early Termination Notices",
+      "jurisdiction": "US",
+      "family": "competition_and_enforcement"
+    },
+    "primary_source_id": "us-ftc-df73e297e1",
+    "n": 14335,
+    "first_seen": "2026-12-06T21:19:00.789717+00:00",
+    "last_seen": "2026-12-06T21:19:00.789717+00:00",
+    "source_ids": [
+      "us-ftc-df73e297e1"
+    ]
+  },
+  {
+    "title": "20270274: Axcelis Technologies, Inc.; Veeco Instruments Inc.",
+    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270274",
+    "native_id": "339820 at https://www.ftc.gov",
+    "published_at": "2026-12-04T18:33:37+00:00",
+    "published_raw": "Fri, 04 Dec 2026 18:33:37 +0000",
+    "summary": "20270274: Axcelis Technologies, Inc.; Veeco Instruments Inc. Date December 3, 2026 hbarber December 4, 2026 | 1:33PM Transaction Number 20270274 Acquiring Party Axcelis Technologies, Inc. Acquired Party Veeco Instruments Inc. Granting Status Granted Acquired Entities Veeco Instruments Inc.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Trade Commission — HSR Early Termination Notices",
+      "jurisdiction": "US",
+      "family": "competition_and_enforcement"
+    },
+    "primary_source_id": "us-ftc-df73e297e1",
+    "n": 14336,
+    "first_seen": "2026-12-06T21:19:00.789717+00:00",
+    "last_seen": "2026-12-06T21:19:00.789717+00:00",
+    "source_ids": [
+      "us-ftc-df73e297e1"
+    ]
+  },
+  {
+    "title": "CDER SBIA Chronicles (Podcast)",
+    "url": "http://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/cder-sbia-chronicles-podcast",
+    "native_id": "http://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/cder-sbia-chronicles-podcast",
+    "published_at": "2026-12-06T14:36:40+00:00",
+    "published_raw": "Sun, 06 Dec 2026 09:36:40 EST",
+    "summary": "FDA/CDER SBIA Chronicles, the bi-monthly newsletter of the CDER Small Business and Industry Assistance team, provides industry with useful information to assist in all aspects of drug marketing and regulation",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Food and Drug Administration — What's New: Drugs",
+      "jurisdiction": "US",
+      "family": "product_permissions_and_safety"
+    },
+    "primary_source_id": "us-fda-5696b24295",
+    "n": 14337,
+    "first_seen": "2026-12-06T21:19:00.789717+00:00",
+    "last_seen": "2026-12-06T21:19:00.789717+00:00",
+    "source_ids": [
+      "us-fda-5696b24295"
+    ]
+  }
+]
