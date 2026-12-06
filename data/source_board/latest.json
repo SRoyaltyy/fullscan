@@ -1,6 +1,6 @@
 {
- "date": "2026-12-05",
- "generated_at": "2026-12-05T21:20:23.953253+00:00",
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T08:54:58.925642+00:00",
  "catalog": {
   "generated_at": "2026-12-05T21:18:27.108065+00:00",
   "channels": 365,
@@ -34,49 +34,34 @@
   }
  },
  "collect": {
-  "generated_at": "2026-12-05T21:20:11.587208+00:00",
+  "generated_at": "2026-12-06T08:54:42.437620+00:00",
   "enabled_sources": 114,
   "sources_ok": 114,
   "sources_failed": 0,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 1912,
-   "old": 1139,
+   "observed": 1747,
+   "old": 1096,
    "future": 2,
-   "undated": 321,
-   "new": 26,
-   "duplicates": 745
+   "undated": 361,
+   "new": 0,
+   "duplicates": 649
   },
-  "current_dated_documents": 628
+  "current_dated_documents": 468
  },
  "new_today": {
-  "count": 26,
-  "by_source": {
-   "us-ftc-df73e297e1": 12,
-   "us-doj-b3d27e1dc3": 7,
-   "us-govinfo-crpt": 3,
-   "us-congress-76128ee9ff": 2,
-   "us-fda-2cdcdcca63": 1,
-   "us-supreme-court-orders-index": 1
-  },
-  "by_class": {
-   "routine": 6,
-   "watch": 14,
-   "docket": 5,
-   "high": 1
-  }
+  "count": 0,
+  "by_source": {},
+  "by_class": {}
  },
  "parsed_today": {
-  "count": 27,
-  "by_class": {
-   "high": 2,
-   "routine": 25
-  }
+  "count": 0,
+  "by_class": {}
  },
  "n_failures": 0,
  "dates": [
-  "2026-12-05"
+  "2026-12-06"
  ],
- "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2026-12-05.json",
+ "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2026-12-06.json",
  "pages": "https://sroyaltyy.github.io/fullscan/dashboard/source-board/"
 }

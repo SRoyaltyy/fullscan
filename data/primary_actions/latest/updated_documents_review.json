@@ -18,33 +18,9 @@
     "primary_source_id": "us-cpsc-08fe06e2e6",
     "n": 3537,
     "first_seen": "2026-10-16T10:36:18.842579+00:00",
-    "last_seen": "2026-12-05T21:20:11.587208+00:00",
+    "last_seen": "2026-12-06T08:54:42.437620+00:00",
     "source_ids": [
       "us-cpsc-08fe06e2e6"
-    ]
-  },
-  {
-    "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
-    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
-    "native_id": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
-    "published_at": "2026-12-04T17:40:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 17:40:00",
-    "summary": "RBI/FMRD/2026-27/481 FMRD.FMD.07/14.01.006/2026-27 December 04, 2026 Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 Table of Contents Introduction Chapter-I: Preliminary A. Short title and Commencement B. Applicability C. Definitions Chapter-II: Investment Channels A. Investment Channels B. General Route for investment in Government Securities C. Fully Accessible Route (FAR) for Government Securities D. Investment in Sovereign Green Bonds by eligible foreign investors in IFSC E. Single Access Route for Corporate Debt Securities F. Special Rupee Vostro Account (SRVA) Route G. Investments in debt instruments by individual PROIs including NRIs and OCIs Chapter-III: Other Directions Chapter-IV: Disclosures, Violation of Directions, and Repeal Provisions A. Obligation to provide information sought by the Reserve Bank B. Dissemination of data C. Violation of Directions D. Repeal and saving Annex I Annex II Annex III Annex IV Introduction In exercise of the powers conferred under section 6, read with section 47 of the Foreign Exchange Management Act (FEMA), 1999, the Reserve Bank has issued the following regulations to, inter-alia, regulate non-reside",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-738b09bded",
-    "n": 14165,
-    "first_seen": "2026-12-04T13:33:50.301777+00:00",
-    "last_seen": "2026-12-05T21:20:11.587208+00:00",
-    "source_ids": [
-      "in-rbi-738b09bded"
     ]
   }
 ]
