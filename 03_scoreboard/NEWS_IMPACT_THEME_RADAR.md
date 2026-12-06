@@ -22,11 +22,11 @@ Rubric hit rates count a call only when q5=impulse, direction in {up, down}, tra
 | reaction-in-title (killed by the router) | 1462 |
 | impulse + up/down + listed | 18254 |
 | graded articles 0-1d | 2145 |
-| graded articles 2d | 2101 |
-| graded articles 3d | 2091 |
-| graded articles 4d | 2080 |
-| graded articles 5d | 2071 |
-| graded articles 1-4w | 11510 |
+| graded articles 2d | 2100 |
+| graded articles 3d | 2090 |
+| graded articles 4d | 2079 |
+| graded articles 5d | 2070 |
+| graded articles 1-4w | 11507 |
 
 ## Hit rates
 
@@ -35,11 +35,11 @@ Rubric column skips long-horizon classes on 0-1d and 2-5d. Broad column keeps th
 | horizon | rubric hits | rubric n | rubric rate | broad hits | broad n | broad rate |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 0-1d | 1908 | 3881 | 1908/3881 = 49.2% | 9728 | 19881 | 9728/19881 = 48.9% |
-| 2d | 1833 | 3828 | 1833/3828 = 47.9% | 9835 | 19737 | 9835/19737 = 49.8% |
-| 3d | 1758 | 3817 | 1758/3817 = 46.1% | 9764 | 19702 | 9764/19702 = 49.6% |
-| 4d | 1784 | 3806 | 1784/3806 = 46.9% | 9778 | 19677 | 9778/19677 = 49.7% |
-| 5d | 1806 | 3794 | 1806/3794 = 47.6% | 9709 | 19648 | 9709/19648 = 49.4% |
-| 1-4w | 7894 | 17034 | 7894/17034 = 46.3% | — | — | — |
+| 2d | 1833 | 3827 | 1833/3827 = 47.9% | 9835 | 19736 | 9835/19736 = 49.8% |
+| 3d | 1758 | 3816 | 1758/3816 = 46.1% | 9764 | 19701 | 9764/19701 = 49.6% |
+| 4d | 1784 | 3805 | 1784/3805 = 46.9% | 9778 | 19676 | 9778/19676 = 49.7% |
+| 5d | 1806 | 3793 | 1806/3793 = 47.6% | 9709 | 19647 | 9709/19647 = 49.4% |
+| 1-4w | 7891 | 17031 | 7891/17031 = 46.3% | — | — | — |
 
 ## Convergence / clash ledger
 
@@ -59,7 +59,7 @@ Hit rates grade the entity once per session. Converge uses that side. Clash uses
 
 | bucket | 0-1d | 2d | 3d | 4d | 5d |
 | --- | --- | --- | --- | --- | --- |
-| singleton | 967/2033 = 47.6% | 981/1997 = 49.1% | 952/1986 = 47.9% | 958/1975 = 48.5% | 975/1965 = 49.6% |
+| singleton | 967/2032 = 47.6% | 981/1996 = 49.1% | 952/1985 = 48.0% | 958/1974 = 48.5% | 975/1964 = 49.6% |
 | converge | 108/209 = 51.7% | 88/205 = 42.9% | 93/205 = 45.4% | 91/205 = 44.4% | 93/205 = 45.4% |
 | clash | 6/17 = 35.3% | 8/17 = 47.1% | 11/17 = 64.7% | 6/17 = 35.3% | 6/17 = 35.3% |
 
