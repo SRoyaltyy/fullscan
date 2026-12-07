@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T18:48:09.260129-05:00",
+  "generated_at": "2026-12-07T18:55:39.819856-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
@@ -8,8 +8,8 @@
     "MISSING News judge MD `01_daily/news/2026-12-07_judge.md` \u2014 missing"
   ],
   "counts": {
-    "ok": 4,
-    "partial": 3,
+    "ok": 6,
+    "partial": 1,
     "fail": 1,
     "n": 8
   },
@@ -666,11 +666,11 @@
       "key": "stock_book",
       "name": "Stock Book ALL",
       "yaml": "stock_book_all.yml",
-      "status": "PARTIAL",
+      "status": "OK",
       "inputs_ready": false,
-      "n_req_ok": 2,
+      "n_req_ok": 4,
       "n_req": 4,
-      "n_opt_ok": 1,
+      "n_opt_ok": 3,
       "n_opt": 3,
       "files": [
         {
@@ -799,10 +799,10 @@
           "name": "Stock book JSON",
           "path": "data/stock_book/2026-12-07_stock_book.json",
           "role": "required",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
+          "status": "OK",
+          "reason": "horizons=5 names=213",
+          "size": 1458624,
+          "said": "1d BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX",
           "bullets": []
         },
         {
@@ -810,21 +810,24 @@
           "name": "Stock book MD",
           "path": "01_daily/2026-12-07_stock_book.md",
           "role": "required",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "OK",
+          "reason": "",
+          "size": 79678,
+          "said": "Stock book \u2014 2026-12-07",
+          "bullets": [
+            "_Generated 2026-12-07T18:48:19.261819-05:00_",
+            "This file is the **human read** of one run. CSV/JSON next to it are the machine files."
+          ]
         },
         {
           "key": "green",
           "name": "Green-pile JSON",
           "path": "data/stock_book/2026-12-07_green.json",
           "role": "optional",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
+          "status": "OK",
+          "reason": "",
+          "size": 585,
+          "said": "0 green \u00b7",
           "bullets": []
         },
         {
@@ -846,10 +849,10 @@
           "name": "Dashboard HTML",
           "path": "dashboard/index.html",
           "role": "optional",
-          "status": "FAIL",
-          "reason": "session 2026-12-07 not in dashboard dates (last=2026-12-04)",
-          "size": 18442250,
-          "said": "session 2026-12-07 not in dashboard dates (last=2026-12-04)",
+          "status": "OK",
+          "reason": "live-book poller + today.json (2026-12-07)",
+          "size": 18442266,
+          "said": "live-book poller + today.json (2026-12-07)",
           "bullets": []
         }
       ],
@@ -862,9 +865,9 @@
       "key": "publish",
       "name": "Dashboard / .io",
       "yaml": "deploy-dashboard.yml",
-      "status": "PARTIAL",
-      "inputs_ready": false,
-      "n_req_ok": 1,
+      "status": "OK",
+      "inputs_ready": true,
+      "n_req_ok": 2,
       "n_req": 2,
       "n_opt_ok": 0,
       "n_opt": 1,
@@ -874,10 +877,10 @@
           "name": "Stock book JSON",
           "path": "data/stock_book/2026-12-07_stock_book.json",
           "role": "input",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
+          "status": "OK",
+          "reason": "horizons=5 names=213",
+          "size": 1458624,
+          "said": "1d BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX",
           "bullets": []
         },
         {
@@ -885,10 +888,10 @@
           "name": "Dashboard HTML (repo)",
           "path": "dashboard/index.html",
           "role": "required",
-          "status": "FAIL",
-          "reason": "session 2026-12-07 not in dashboard dates (last=2026-12-04)",
-          "size": 18442250,
-          "said": "session 2026-12-07 not in dashboard dates (last=2026-12-04)",
+          "status": "OK",
+          "reason": "live-book poller + today.json (2026-12-07)",
+          "size": 18442266,
+          "said": "live-book poller + today.json (2026-12-07)",
           "bullets": []
         },
         {
@@ -924,8 +927,62 @@
   "news_mode": "on",
   "news_mode_reason": "",
   "selections": {
-    "buy_1d": [],
-    "sell_1d": [],
+    "buy_1d": [
+      {
+        "ticker": "PRAX",
+        "score": 0.3803444617746073
+      },
+      {
+        "ticker": "AGEN",
+        "score": 0.7562117750764936
+      },
+      {
+        "ticker": "ICLR",
+        "score": 0.3584292527783715
+      },
+      {
+        "ticker": "PTGX",
+        "score": 0.6839793813293651
+      },
+      {
+        "ticker": "TMO",
+        "score": 0.16040851156341174
+      }
+    ],
+    "sell_1d": [
+      {
+        "ticker": "NCMI",
+        "score": -0.46449729437331644
+      },
+      {
+        "ticker": "DQ",
+        "score": -0.2789785815164578
+      },
+      {
+        "ticker": "CSIQ",
+        "score": -0.25789333295580696
+      },
+      {
+        "ticker": "LODE",
+        "score": -0.3125039142767084
+      },
+      {
+        "ticker": "MSTR",
+        "score": -0.1971980357602814
+      },
+      {
+        "ticker": "ENVX",
+        "score": -0.21807862208769954
+      },
+      {
+        "ticker": "NNE",
+        "score": -0.341417980770152
+      },
+      {
+        "ticker": "JKS",
+        "score": -0.2526558062211691
+      }
+    ],
     "flatten": {},
     "general": {},
     "sectors": {
@@ -1534,6 +1591,59 @@
         }
       ],
       "preview": "4994 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
+    },
+    {
+      "key": "stock_book",
+      "title": "Stock book + green",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T18:55:37.421496-05:00",
+      "files": [
+        {
+          "path": "data/stock_book/2026-12-07_stock_book.json",
+          "ok": true,
+          "reason": "",
+          "size": 1458624,
+          "preview": "1d BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS"
+        },
+        {
+          "path": "data/stock_book/2026-12-07_green.json",
+          "ok": true,
+          "reason": "",
+          "size": 585,
+          "preview": "green 0 \u00b7 "
+        },
+        {
+          "path": "data/stock_book/2026-12-07_input_health.json",
+          "ok": true,
+          "reason": "",
+          "size": 2616,
+          "preview": "keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst"
+        },
+        {
+          "path": "data/stock_book/2026-12-07_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 12096,
+          "preview": "2026-12-07 BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS"
+        },
+        {
+          "path": "data/stock_book/latest_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 12096,
+          "preview": "2026-12-07 BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS"
+        },
+        {
+          "path": "01_daily/2026-12-07_stock_book.md",
+          "ok": true,
+          "reason": "",
+          "size": 80799,
+          "preview": "# Stock book \u2014 2026-12-07\n_Generated 2026-12-07T18:48:19.261819-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+        }
+      ],
+      "preview": "1d BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS \u00b7 green 0 \u00b7  \u00b7 keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst \u00b7 2026-12-07 BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS \u00b7 2026-12-07 BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS \u00b7 # Stock book \u2014 2026-12-07\n_Generated 2026-12-07T18:48:19.261819-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
     }
   ],
   "href": {
@@ -1571,6 +1681,14 @@
       "path": "data/day_board/2026-12-07.json",
       "at": "2026-12-07T18:48:09-05:00",
       "commit_msg": "auto: land peer_rs [2026-12-07]",
+      "workflow": "Pre-Open ALL (predictive one-shot)",
+      "run_id": "47943826749",
+      "manifest": "research/input_freeze/2026-12-07/manifest.json"
+    },
+    {
+      "path": "data/day_board/2026-12-07.json",
+      "at": "2026-12-07T18:55:42-05:00",
+      "commit_msg": "auto: land stock_book [2026-12-07]",
       "workflow": "Pre-Open ALL (predictive one-shot)",
       "run_id": "47943826749",
       "manifest": "research/input_freeze/2026-12-07/manifest.json"

@@ -1,16 +1,70 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T18:48:09.260129-05:00",
+  "generated_at": "2026-12-07T18:55:39.819856-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
-    "ok": 4,
-    "partial": 3,
+    "ok": 6,
+    "partial": 1,
     "fail": 1,
     "n": 8
   },
-  "buy_1d": [],
-  "sell_1d": [],
+  "buy_1d": [
+    {
+      "ticker": "PRAX",
+      "score": 0.3803444617746073
+    },
+    {
+      "ticker": "AGEN",
+      "score": 0.7562117750764936
+    },
+    {
+      "ticker": "ICLR",
+      "score": 0.3584292527783715
+    },
+    {
+      "ticker": "PTGX",
+      "score": 0.6839793813293651
+    },
+    {
+      "ticker": "TMO",
+      "score": 0.16040851156341174
+    }
+  ],
+  "sell_1d": [
+    {
+      "ticker": "NCMI",
+      "score": -0.46449729437331644
+    },
+    {
+      "ticker": "DQ",
+      "score": -0.2789785815164578
+    },
+    {
+      "ticker": "CSIQ",
+      "score": -0.25789333295580696
+    },
+    {
+      "ticker": "LODE",
+      "score": -0.3125039142767084
+    },
+    {
+      "ticker": "MSTR",
+      "score": -0.1971980357602814
+    },
+    {
+      "ticker": "ENVX",
+      "score": -0.21807862208769954
+    },
+    {
+      "ticker": "NNE",
+      "score": -0.341417980770152
+    },
+    {
+      "ticker": "JKS",
+      "score": -0.2526558062211691
+    }
+  ],
   "flatten": {},
   "general": {},
   "sectors": {
@@ -30,31 +84,6 @@
     ]
   },
   "lands": [
-    {
-      "key": "finviz_market_digest",
-      "title": "Finviz homepage market digest",
-      "date": "2026-12-07",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-12-07T05:10:08.098211-05:00",
-      "files": [
-        {
-          "path": "01_daily/news/2026-12-07_finviz_market_digest.json",
-          "ok": true,
-          "reason": "",
-          "size": 5706,
-          "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for"
-        },
-        {
-          "path": "01_daily/news/2026-12-07_finviz_market_digest.md",
-          "ok": true,
-          "reason": "",
-          "size": 2882,
-          "preview": "# Finviz homepage market digest \u2014 2026-12-07\n**Generated:** 2026-12-07T05:10:08.083729-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US futures set for a mixed, flat open as Nvidia faces renewed scrutiny and M&A chatter lifts Modexus ahead of a light data calendar before this week\u2019s FOMC decision\n**Prior close:** SPX \u2014  Nasdaq \u2014  Dow \u2014\n**SPX:** \u2014  **Nasdaq:** \u2014  **Dow:** \u2014\n**Oil:** \u2014\n**CPI/Fed:** \u2014\n**Leaders:** MOD, NVDA, C, MOMO, TOL\n**Next session:** housing no \u00b7 retail no \u00b7 Fed yes\n**Earnings slate:** \u2014\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-12-07\n**Clock use:** `same_morning`"
-        }
-      ],
-      "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for \u00b7 # Finviz homepage market digest \u2014 2026-12-07\n**Generated:** 2026-12-07T05:10:08.083729-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US futures set for a mixed, flat open as Nvidia faces renewed scrutiny and M&A chatter lifts Modexus ahead of a light data calendar before this week\u2019s FOMC decision\n**Prior close:** SPX \u2014  Nasdaq \u2014  Dow \u2014\n**SPX:** \u2014  **Nasdaq:** \u2014  **Dow:** \u2014\n**Oil:** \u2014\n**CPI/Fed:** \u2014\n**Leaders:** MOD, NVDA, C, MOMO, TOL\n**Next session:** housing no \u00b7 retail no \u00b7 Fed yes\n**Earnings slate:** \u2014\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-12-07\n**Clock use:** `same_morning`"
-    },
     {
       "key": "map_heat",
       "title": "Map heat morning overlay",
@@ -208,6 +237,59 @@
         }
       ],
       "preview": "4994 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
+    },
+    {
+      "key": "stock_book",
+      "title": "Stock book + green",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T18:55:37.421496-05:00",
+      "files": [
+        {
+          "path": "data/stock_book/2026-12-07_stock_book.json",
+          "ok": true,
+          "reason": "",
+          "size": 1458624,
+          "preview": "1d BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS"
+        },
+        {
+          "path": "data/stock_book/2026-12-07_green.json",
+          "ok": true,
+          "reason": "",
+          "size": 585,
+          "preview": "green 0 \u00b7 "
+        },
+        {
+          "path": "data/stock_book/2026-12-07_input_health.json",
+          "ok": true,
+          "reason": "",
+          "size": 2616,
+          "preview": "keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst"
+        },
+        {
+          "path": "data/stock_book/2026-12-07_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 12096,
+          "preview": "2026-12-07 BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS"
+        },
+        {
+          "path": "data/stock_book/latest_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 12096,
+          "preview": "2026-12-07 BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS"
+        },
+        {
+          "path": "01_daily/2026-12-07_stock_book.md",
+          "ok": true,
+          "reason": "",
+          "size": 80799,
+          "preview": "# Stock book \u2014 2026-12-07\n_Generated 2026-12-07T18:48:19.261819-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+        }
+      ],
+      "preview": "1d BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS \u00b7 green 0 \u00b7  \u00b7 keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst \u00b7 2026-12-07 BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS \u00b7 2026-12-07 BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS \u00b7 # Stock book \u2014 2026-12-07\n_Generated 2026-12-07T18:48:19.261819-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
     }
   ],
   "day_board": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"

@@ -1,0 +1,671 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T18:48:22.159089-05:00",
+  "overall": "PARTIAL",
+  "ranker_ready": false,
+  "counts": {
+    "ok": 6,
+    "partial": 1,
+    "fail": 1,
+    "n": 8
+  },
+  "buy_1d": [
+    {
+      "ticker": "PRAX",
+      "score": 0.3803444617746073
+    },
+    {
+      "ticker": "AGEN",
+      "score": 0.7562117750764936
+    },
+    {
+      "ticker": "ICLR",
+      "score": 0.3584292527783715
+    },
+    {
+      "ticker": "PTGX",
+      "score": 0.6839793813293651
+    },
+    {
+      "ticker": "TMO",
+      "score": 0.16040851156341174
+    }
+  ],
+  "sell_1d": [
+    {
+      "ticker": "NCMI",
+      "score": -0.46449729437331644
+    },
+    {
+      "ticker": "DQ",
+      "score": -0.2789785815164578
+    },
+    {
+      "ticker": "CSIQ",
+      "score": -0.25789333295580696
+    },
+    {
+      "ticker": "LODE",
+      "score": -0.3125039142767084
+    },
+    {
+      "ticker": "MSTR",
+      "score": -0.1971980357602814
+    },
+    {
+      "ticker": "ENVX",
+      "score": -0.21807862208769954
+    },
+    {
+      "ticker": "NNE",
+      "score": -0.341417980770152
+    },
+    {
+      "ticker": "JKS",
+      "score": -0.2526558062211691
+    }
+  ],
+  "flatten": {},
+  "general": {},
+  "sectors": {
+    "said": "0 up / 0 down / 0 flat",
+    "bullets": [
+      "XLB missing",
+      "XLC missing",
+      "XLY missing",
+      "XLP missing",
+      "XLE missing",
+      "XLF missing",
+      "XLV missing",
+      "XLI missing",
+      "XLRE missing",
+      "XLK missing",
+      "XLU missing"
+    ]
+  },
+  "lands": [
+    {
+      "key": "finviz_digest",
+      "title": "Finviz digest",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T04:50:25.027368-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-12-07_finviz_digest.json",
+          "ok": true,
+          "reason": "",
+          "size": 98571,
+          "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample"
+        },
+        {
+          "path": "01_daily/news/2026-12-07_finviz_digest.md",
+          "ok": true,
+          "reason": "",
+          "size": 11929,
+          "preview": "# Finviz Daily Digest \u2014 2026-12-07\n_Generated 2026-12-07T04:50:24.801986-05:00 \u00b7 export=data/exports/finviz_2026-12-04.csv \u00b7 ticker digests=1097 \u00b7 high-signal=230_"
+        },
+        {
+          "path": "data/finviz/latest.csv",
+          "ok": true,
+          "reason": "",
+          "size": 11046459,
+          "preview": "11799 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAA\", \"AAAA\", \"AAAB\""
+        },
+        {
+          "path": "01_daily/news/2026-12-07_finviz_digest_preopen.json",
+          "ok": true,
+          "reason": "",
+          "size": 98571,
+          "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample"
+        }
+      ],
+      "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample \u00b7 # Finviz Daily Digest \u2014 2026-12-07\n_Generated 2026-12-07T04:50:24.801986-05:00 \u00b7 export=data/exports/finviz_2026-12-04.csv \u00b7 ticker digests=1097 \u00b7 high-signal=230_ \u00b7 11799 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAA\", \"AAAA\", \"AAAB\" \u00b7 keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample"
+    },
+    {
+      "key": "finviz_market_digest",
+      "title": "Finviz homepage market digest",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T04:50:34.400279-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-12-07_finviz_market_digest.json",
+          "ok": true,
+          "reason": "",
+          "size": 5738,
+          "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for"
+        },
+        {
+          "path": "01_daily/news/2026-12-07_finviz_market_digest.md",
+          "ok": true,
+          "reason": "",
+          "size": 2788,
+          "preview": "# Finviz homepage market digest \u2014 2026-12-07\n**Generated:** 2026-12-07T04:50:34.384691-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US futures point to a mildly higher open in a quiet session as traders look ahead to Fed decision and CPI amid ongoing AI-related caution overseas\n**Prior close:** SPX \u2014  Nasdaq \u2014  Dow \u2014\n**SPX:** \u2014  **Nasdaq:** \u2014  **Dow:** \u2014\n**Oil:** \u2014\n**CPI/Fed:** and CPI release\n**Leaders:** MOD, MOMO, TOL, NVDA\n**Next session:** housing no \u00b7 retail no \u00b7 Fed yes\n**Earnings slate:** TOL\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-12-07\n**Clock use:** `same_morning`"
+        }
+      ],
+      "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for \u00b7 # Finviz homepage market digest \u2014 2026-12-07\n**Generated:** 2026-12-07T04:50:34.384691-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US futures point to a mildly higher open in a quiet session as traders look ahead to Fed decision and CPI amid ongoing AI-related caution overseas\n**Prior close:** SPX \u2014  Nasdaq \u2014  Dow \u2014\n**SPX:** \u2014  **Nasdaq:** \u2014  **Dow:** \u2014\n**Oil:** \u2014\n**CPI/Fed:** and CPI release\n**Leaders:** MOD, MOMO, TOL, NVDA\n**Next session:** housing no \u00b7 retail no \u00b7 Fed yes\n**Earnings slate:** TOL\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-12-07\n**Clock use:** `same_morning`"
+    },
+    {
+      "key": "map_heat",
+      "title": "Map heat morning overlay",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T04:52:44.114669-05:00",
+      "files": [
+        {
+          "path": "01_daily/map_heat/2026-12-07_map_heat.json",
+          "ok": true,
+          "reason": "",
+          "size": 269336,
+          "preview": "keys: date, generated_at, phase, export, n_tickers, sectors, industries, hot, cold, overrides, themes, theme_tape"
+        },
+        {
+          "path": "01_daily/map_heat/2026-12-07_map_heat.md",
+          "ok": true,
+          "reason": "",
+          "size": 17660,
+          "preview": "# MAP HEAT \u2014 2026-12-07\nExport `finviz_2026-12-04.csv` \u00b7 11786 names \u00b7 generated 2026-12-07T04:52:44.042840-05:00"
+        }
+      ],
+      "preview": "keys: date, generated_at, phase, export, n_tickers, sectors, industries, hot, cold, overrides, themes, theme_tape \u00b7 # MAP HEAT \u2014 2026-12-07\nExport `finviz_2026-12-04.csv` \u00b7 11786 names \u00b7 generated 2026-12-07T04:52:44.042840-05:00"
+    },
+    {
+      "key": "finviz_digest",
+      "title": "Finviz digest",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T05:04:21.583968-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-12-07_finviz_digest.json",
+          "ok": true,
+          "reason": "",
+          "size": 98571,
+          "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample"
+        },
+        {
+          "path": "01_daily/news/2026-12-07_finviz_digest.md",
+          "ok": true,
+          "reason": "",
+          "size": 11929,
+          "preview": "# Finviz Daily Digest \u2014 2026-12-07\n_Generated 2026-12-07T04:50:24.801986-05:00 \u00b7 export=data/exports/finviz_2026-12-04.csv \u00b7 ticker digests=1097 \u00b7 high-signal=230_"
+        }
+      ],
+      "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample \u00b7 # Finviz Daily Digest \u2014 2026-12-07\n_Generated 2026-12-07T04:50:24.801986-05:00 \u00b7 export=data/exports/finviz_2026-12-04.csv \u00b7 ticker digests=1097 \u00b7 high-signal=230_"
+    },
+    {
+      "key": "map_heat",
+      "title": "Map heat tables",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T05:04:29.313025-05:00",
+      "files": [
+        {
+          "path": "01_daily/map_heat/2026-12-07_map_heat.json",
+          "ok": true,
+          "reason": "",
+          "size": 269336,
+          "preview": "keys: date, generated_at, phase, export, n_tickers, sectors, industries, hot, cold, overrides, themes, theme_tape"
+        },
+        {
+          "path": "01_daily/map_heat/2026-12-07_map_heat.md",
+          "ok": true,
+          "reason": "",
+          "size": 17660,
+          "preview": "# MAP HEAT \u2014 2026-12-07\nExport `finviz_2026-12-04.csv` \u00b7 11786 names \u00b7 generated 2026-12-07T04:52:44.042840-05:00"
+        }
+      ],
+      "preview": "keys: date, generated_at, phase, export, n_tickers, sectors, industries, hot, cold, overrides, themes, theme_tape \u00b7 # MAP HEAT \u2014 2026-12-07\nExport `finviz_2026-12-04.csv` \u00b7 11786 names \u00b7 generated 2026-12-07T04:52:44.042840-05:00"
+    },
+    {
+      "key": "map_heat_baseline",
+      "title": "Map heat night baseline",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T05:04:36.157856-05:00",
+      "files": [
+        {
+          "path": "01_daily/map_heat/2026-12-07_research_baseline.json",
+          "ok": true,
+          "reason": "",
+          "size": 187997,
+          "preview": "keys: date, source_heat_date, phase, generated_at, n_targets, n_cards, coverage, validation_errors, source_calendar_results, source_market_reaction_pct, cards, size_gate"
+        },
+        {
+          "path": "01_daily/map_heat/2026-12-07_research_baseline.md",
+          "ok": true,
+          "reason": "",
+          "size": 25682,
+          "preview": "# MAP HEAT RESEARCH \u2014 2026-12-07\n141 captain cards \u00b7 size_gate=False set by pre-open refresh"
+        }
+      ],
+      "preview": "keys: date, source_heat_date, phase, generated_at, n_targets, n_cards, coverage, validation_errors, source_calendar_results, source_market_reaction_pct, cards, size_gate \u00b7 # MAP HEAT RESEARCH \u2014 2026-12-07\n141 captain cards \u00b7 size_gate=False set by pre-open refresh"
+    },
+    {
+      "key": "universe",
+      "title": "Universe labels",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T05:04:51.261099-05:00",
+      "files": [
+        {
+          "path": "data/universe/2026-12-07_membership.csv",
+          "ok": true,
+          "reason": "",
+          "size": 1122691,
+          "preview": "5889 rows \u00b7 Ticker,sector,industry,size,index,geo,beta,short,liq,rvol,vol,profit,lev,style,mom,ext,range,earn,earnsurp,analyst,theme \u00b7 A, AA, AAC, AACG, AACI"
+        }
+      ],
+      "preview": "5889 rows \u00b7 Ticker,sector,industry,size,index,geo,beta,short,liq,rvol,vol,profit,lev,style,mom,ext,range,earn,earnsurp,analyst,theme \u00b7 A, AA, AAC, AACG, AACI"
+    },
+    {
+      "key": "weather",
+      "title": "Weather / regime (offline retry)",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T05:05:15.183441-05:00",
+      "files": [
+        {
+          "path": "01_daily/weather/2026-12-07_weather.json",
+          "ok": true,
+          "reason": "",
+          "size": 9466,
+          "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 2.21, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 0.56, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -1.03, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.425, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 1.375, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 0.12, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 2.0300000000000002, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 2.68, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}"
+        },
+        {
+          "path": "01_daily/weather/2026-12-07_weather.md",
+          "ok": true,
+          "reason": "",
+          "size": 5006,
+          "preview": "# Weather report \u2014 2026-12-07\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
+        }
+      ],
+      "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 2.21, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 0.56, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -1.03, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.425, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 1.375, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 0.12, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 2.0300000000000002, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 2.68, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'} \u00b7 # Weather report \u2014 2026-12-07\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
+    },
+    {
+      "key": "join",
+      "title": "Join / match rank",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T05:05:22.491620-05:00",
+      "files": [
+        {
+          "path": "data/join/2026-12-07_ranked.csv",
+          "ok": true,
+          "reason": "",
+          "size": 2191298,
+          "preview": "5889 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 GCT, REGN, ONC, LLY, CDNA"
+        }
+      ],
+      "preview": "5889 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 GCT, REGN, ONC, LLY, CDNA"
+    },
+    {
+      "key": "ab",
+      "title": "AB checklist",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T05:05:46.221591-05:00",
+      "files": [
+        {
+          "path": "data/ab_checklist/2026-12-07_ab_checklist.csv",
+          "ok": true,
+          "reason": "",
+          "size": 7552438,
+          "preview": "2634 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 CBRL, CL, SLDE, AES, POWW"
+        },
+        {
+          "path": "data/ab_checklist/2026-12-07_ab_checklist_enriched.csv",
+          "ok": true,
+          "reason": "",
+          "size": 8339467,
+          "preview": "2634 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 CL, CBRL, DRH, TRP, AES"
+        }
+      ],
+      "preview": "2634 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 CBRL, CL, SLDE, AES, POWW \u00b7 2634 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 CL, CBRL, DRH, TRP, AES"
+    },
+    {
+      "key": "news_parse",
+      "title": "News parse",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T05:06:26.500328-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-12-07_parsed.json",
+          "ok": true,
+          "reason": "",
+          "size": 3236787,
+          "preview": "raw=4431 usable=491 single=186 \u00b7 2007 - 2027 FOMC / NFP / CPI / PPI / OPEX / News Highlighter \u2014 Indicator by Stok | Reuters reports China attempted to intercept a missile from space - \u0412\u043e\u0435\u043d\u043d\u043e\u0435 \u0434\u0435\u043b\u043e | China Space Technology | Satellite Missile Test | Shiyan-33 | Reuters - Aaj News | China Space Technology | Satellite Missile Test | Shiyan-33 | Reuters - Aaj News | Trump calls for \u2018giant\u2019 rate cut ahead of Federal Reserve meeting"
+        },
+        {
+          "path": "01_daily/news/2026-12-07_parsed.md",
+          "ok": true,
+          "reason": "",
+          "size": 10448,
+          "preview": "# News Parse v2 \u2014 2026-12-07T05:06:17.733075-05:00\nWindow\u224848h | news_mode=on | raw=4431 | usable=491 | single_name=186 | noise_dropped=3663\nusable polarity={'+': 60, '-': 91, 'mixed': 0, 'neutral': 340}"
+        }
+      ],
+      "preview": "raw=4431 usable=491 single=186 \u00b7 2007 - 2027 FOMC / NFP / CPI / PPI / OPEX / News Highlighter \u2014 Indicator by Stok | Reuters reports China attempted to intercept a missile from space - \u0412\u043e\u0435\u043d\u043d\u043e\u0435 \u0434\u0435\u043b\u043e | China Space Technology | Satellite Missile Test | Shiyan-33 | Reuters - Aaj News | China Space Technology | Satellite Missile Test | Shiyan-33 | Reuters - Aaj News | Trump calls for \u2018giant\u2019 rate cut ahead of Federal Reserve meeting \u00b7 # News Parse v2 \u2014 2026-12-07T05:06:17.733075-05:00\nWindow\u224848h | news_mode=on | raw=4431 | usable=491 | single_name=186 | noise_dropped=3663\nusable polarity={'+': 60, '-': 91, 'mixed': 0, 'neutral': 340}"
+    },
+    {
+      "key": "news_actions",
+      "title": "News actions (no LLM)",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T05:06:52.552434-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-12-07_actions.json",
+          "ok": true,
+          "reason": "",
+          "size": 80393,
+          "preview": "keys: generated_at, hours, raw_headlines, news_source, news_mode, unique_events, universe_rows, interactions, reasoned_events, edge_actions, ticker_actions, judge_tickers"
+        },
+        {
+          "path": "01_daily/news/2026-12-07_actions.md",
+          "ok": true,
+          "reason": "",
+          "size": 17313,
+          "preview": "# News \u2192 Actions v4 (full framework) \u2014 2026-12-07T05:06:44.999162-05:00\nraw=4430 unique_events=8 tickers=114"
+        }
+      ],
+      "preview": "keys: generated_at, hours, raw_headlines, news_source, news_mode, unique_events, universe_rows, interactions, reasoned_events, edge_actions, ticker_actions, judge_tickers \u00b7 # News \u2192 Actions v4 (full framework) \u2014 2026-12-07T05:06:44.999162-05:00\nraw=4430 unique_events=8 tickers=114"
+    },
+    {
+      "key": "paper",
+      "title": "Paper dashboard",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T05:08:08.290110-05:00",
+      "files": [
+        {
+          "path": "03_scoreboard/PAPER_TRADING.md",
+          "ok": true,
+          "reason": "",
+          "size": 1829,
+          "preview": "# Paper trading \u2014 Futubull-fee simulation\nAs of **2026-12-04** \u00b7 $10,000 starting capital per sleeve \u00b7 fees per `00_grounding/futubull_fees.json`\nLatest book **2026-12-04** ranker: **weighted** (green pile liquid=0, need 8).\nSleeves: `{horizon}_top` = top-N overall buys, `{horizon}_size` = top 3 per size bucket. Fill at signal-day close. Sell only after min-hold (1d=1, 3d=3, 1w=5, 2w=10, 1m=21 **trading sessions** \u2014 weekends and NYSE holidays do not count) AND the name has left the book.\n| Sleeve | Equity | Return | Cash | Open pos | Trades | Fees paid | Realized P/L | Unrealized P/L | Closed win | Open win |\n|--------|--------|--------|------|----------|--------|-----------|--------------|----------------|------------|----------|\n| 1d_top | $8,381.62 | -16.18% | $156.29 | 5 | 727 | $1,579.30 | $-1,604.41 | $-13.97 | 36.0% | 0.0% |\n| 1d_size | $8,835.06 | -11.65% | $71.81 | 5 | 653 | $1,"
+        },
+        {
+          "path": "dashboard/index.html",
+          "ok": true,
+          "reason": "",
+          "size": 18442480,
+          "preview": "<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">\n<meta name=\"data-asof\" content=\"2026-12-04\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Paper Trading \u2014 Stock Book Simulation</title>\n<style>\n:root{\n--bg:#0f1420; --card:#171e2e; --line:#262f45; --line2:#232c42;\n--fg:#dfe6f2; --mut:#8b96ab; --dim:#66708a; --pos:#4ade80; --neg:#f87171;\n--chip:#2a3450; --day:#121826; --gold:#fbbf24;\n}\n*{box-sizing:border-box}\nhtml,body{overflow-x:hidden}\nbody{margin:0;background:var(--bg);color:var(--fg);font:14px/1.5 -apple-system,Segoe UI,Roboto,sans-serif}\n.wrap{max-width:1180px;margin:0 auto;padding:16px 16px 48px;width:100%}\nh1{font-size:20px;margin:0 0 4px}\n.sub{color:var(--mut);font-size:12px;margin:0 0 12px}\n.merge-hero{display:block;margin:0 0 14px;padding:14px 16px;border-radius:12px;\nbackground:linear-gradient(180deg,#1a2744,#171e2e);border:1px solid #3b"
+        }
+      ],
+      "preview": "# Paper trading \u2014 Futubull-fee simulation\nAs of **2026-12-04** \u00b7 $10,000 starting capital per sleeve \u00b7 fees per `00_grounding/futubull_fees.json`\nLatest book **2026-12-04** ranker: **weighted** (green pile liquid=0, need 8).\nSleeves: `{horizon}_top` = top-N overall buys, `{horizon}_size` = top 3 per size bucket. Fill at signal-day close. Sell only after min-hold (1d=1, 3d=3, 1w=5, 2w=10, 1m=21 **trading sessions** \u2014 weekends and NYSE holidays do not count) AND the name has left the book.\n| Sleeve | Equity | Return | Cash | Open pos | Trades | Fees paid | Realized P/L | Unrealized P/L | Closed win | Open win |\n|--------|--------|--------|------|----------|--------|-----------|--------------|----------------|------------|----------|\n| 1d_top | $8,381.62 | -16.18% | $156.29 | 5 | 727 | $1,579.30 | $-1,604.41 | $-13.97 | 36.0% | 0.0% |\n| 1d_size | $8,835.06 | -11.65% | $71.81 | 5 | 653 | $1, \u00b7 <!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">\n<meta name=\"data-asof\" content=\"2026-12-04\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Paper Trading \u2014 Stock Book Simulation</title>\n<style>\n:root{\n--bg:#0f1420; --card:#171e2e; --line:#262f45; --line2:#"
+    },
+    {
+      "key": "status",
+      "title": "Pre-open status packet",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T05:08:39.142265-05:00",
+      "files": [
+        {
+          "path": "01_daily/2026-12-07_preopen_qc.json",
+          "ok": true,
+          "reason": "",
+          "size": 7571,
+          "preview": "keys: date, generated_at, items, sectors, sector_n_ok, sector_n_total, sectors_required, all_ok"
+        },
+        {
+          "path": "01_daily/2026-12-07_preopen_status.json",
+          "ok": true,
+          "reason": "",
+          "size": 6637,
+          "preview": "keys: date, generated_at, run_id, runner, all_ok, qc_all_ok, book_ok, grok_ok, grok_fails, missing_required, attempts, github_runs"
+        },
+        {
+          "path": "01_daily/2026-12-07_preopen_status.md",
+          "ok": true,
+          "reason": "",
+          "size": 392,
+          "preview": "# Pre-open ALL status \u2014 2026-12-07\nall_ok=False  qc_all_ok=False  book_ok=False  grok_ok=False  news_mode=on  missing=['events', 'news_judge', 'map_heat_research', 'general_predict']\nPredictive modules + stock book (must land before 09:30 ET).\nOutcome / learn / tonight's captain research = Post-Close ALL.\n- Weather / regime: exit 0\n- News parse: exit 0\n- News actions (no LLM): exit 0"
+        }
+      ],
+      "preview": "keys: date, generated_at, items, sectors, sector_n_ok, sector_n_total, sectors_required, all_ok \u00b7 keys: date, generated_at, run_id, runner, all_ok, qc_all_ok, book_ok, grok_ok, grok_fails, missing_required, attempts, github_runs \u00b7 # Pre-open ALL status \u2014 2026-12-07\nall_ok=False  qc_all_ok=False  book_ok=False  grok_ok=False  news_mode=on  missing=['events', 'news_judge', 'map_heat_research', 'general_predict']\nPredictive modules + stock book (must land before 09:30 ET).\nOutcome / learn / tonight's captain research = Post-Close ALL.\n- Weather / regime: exit 0\n- News parse: exit 0\n- News actions (no LLM): exit 0"
+    },
+    {
+      "key": "finviz_digest",
+      "title": "Finviz digest",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T05:09:49.274123-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-12-07_finviz_digest.json",
+          "ok": true,
+          "reason": "",
+          "size": 98248,
+          "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample"
+        },
+        {
+          "path": "01_daily/news/2026-12-07_finviz_digest.md",
+          "ok": true,
+          "reason": "",
+          "size": 11610,
+          "preview": "# Finviz Daily Digest \u2014 2026-12-07\n_Generated 2026-12-07T05:09:49.101079-05:00 \u00b7 export=data/exports/finviz_2026-12-07.csv \u00b7 ticker digests=740 \u00b7 high-signal=147_"
+        },
+        {
+          "path": "data/exports/finviz_2026-12-07.csv",
+          "ok": true,
+          "reason": "",
+          "size": 12274849,
+          "preview": "11799 rows \u00b7 Ticker,Company,Industry,Market Cap,Forward P/E,P/S,P/B,P/Cash,P/Free Cash Flow,EPS (ttm),Sales Year Over Year TTM,EPS Su \u00b7 A, AA, AAA, AAAA, AAAB"
+        },
+        {
+          "path": "data/finviz/latest.csv",
+          "ok": true,
+          "reason": "",
+          "size": 11046459,
+          "preview": "11799 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAA\", \"AAAA\", \"AAAB\""
+        },
+        {
+          "path": "01_daily/news/2026-12-07_finviz_digest_preopen.json",
+          "ok": true,
+          "reason": "",
+          "size": 98248,
+          "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample"
+        }
+      ],
+      "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample \u00b7 # Finviz Daily Digest \u2014 2026-12-07\n_Generated 2026-12-07T05:09:49.101079-05:00 \u00b7 export=data/exports/finviz_2026-12-07.csv \u00b7 ticker digests=740 \u00b7 high-signal=147_ \u00b7 11799 rows \u00b7 Ticker,Company,Industry,Market Cap,Forward P/E,P/S,P/B,P/Cash,P/Free Cash Flow,EPS (ttm),Sales Year Over Year TTM,EPS Su \u00b7 A, AA, AAA, AAAA, AAAB \u00b7 11799 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAA\", \"AAAA\", \"AAAB\" \u00b7 keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample"
+    },
+    {
+      "key": "finviz_market_digest",
+      "title": "Finviz homepage market digest",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T05:10:08.098211-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-12-07_finviz_market_digest.json",
+          "ok": true,
+          "reason": "",
+          "size": 5706,
+          "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for"
+        },
+        {
+          "path": "01_daily/news/2026-12-07_finviz_market_digest.md",
+          "ok": true,
+          "reason": "",
+          "size": 2882,
+          "preview": "# Finviz homepage market digest \u2014 2026-12-07\n**Generated:** 2026-12-07T05:10:08.083729-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US futures set for a mixed, flat open as Nvidia faces renewed scrutiny and M&A chatter lifts Modexus ahead of a light data calendar before this week\u2019s FOMC decision\n**Prior close:** SPX \u2014  Nasdaq \u2014  Dow \u2014\n**SPX:** \u2014  **Nasdaq:** \u2014  **Dow:** \u2014\n**Oil:** \u2014\n**CPI/Fed:** \u2014\n**Leaders:** MOD, NVDA, C, MOMO, TOL\n**Next session:** housing no \u00b7 retail no \u00b7 Fed yes\n**Earnings slate:** \u2014\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-12-07\n**Clock use:** `same_morning`"
+        }
+      ],
+      "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for \u00b7 # Finviz homepage market digest \u2014 2026-12-07\n**Generated:** 2026-12-07T05:10:08.083729-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US futures set for a mixed, flat open as Nvidia faces renewed scrutiny and M&A chatter lifts Modexus ahead of a light data calendar before this week\u2019s FOMC decision\n**Prior close:** SPX \u2014  Nasdaq \u2014  Dow \u2014\n**SPX:** \u2014  **Nasdaq:** \u2014  **Dow:** \u2014\n**Oil:** \u2014\n**CPI/Fed:** \u2014\n**Leaders:** MOD, NVDA, C, MOMO, TOL\n**Next session:** housing no \u00b7 retail no \u00b7 Fed yes\n**Earnings slate:** \u2014\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-12-07\n**Clock use:** `same_morning`"
+    },
+    {
+      "key": "map_heat",
+      "title": "Map heat morning overlay",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T05:12:34.956788-05:00",
+      "files": [
+        {
+          "path": "01_daily/map_heat/2026-12-07_map_heat.json",
+          "ok": true,
+          "reason": "",
+          "size": 269579,
+          "preview": "keys: date, generated_at, phase, export, n_tickers, sectors, industries, hot, cold, overrides, themes, theme_tape"
+        },
+        {
+          "path": "01_daily/map_heat/2026-12-07_map_heat.md",
+          "ok": true,
+          "reason": "",
+          "size": 17641,
+          "preview": "# MAP HEAT \u2014 2026-12-07\nExport `finviz_2026-12-07.csv` \u00b7 11786 names \u00b7 generated 2026-12-07T05:12:34.874010-05:00"
+        }
+      ],
+      "preview": "keys: date, generated_at, phase, export, n_tickers, sectors, industries, hot, cold, overrides, themes, theme_tape \u00b7 # MAP HEAT \u2014 2026-12-07\nExport `finviz_2026-12-07.csv` \u00b7 11786 names \u00b7 generated 2026-12-07T05:12:34.874010-05:00"
+    },
+    {
+      "key": "weather",
+      "title": "Weather / regime",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T09:10:49.810144-05:00",
+      "files": [
+        {
+          "path": "01_daily/weather/2026-12-07_weather.json",
+          "ok": true,
+          "reason": "",
+          "size": 9465,
+          "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 2.21, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 0.56, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -1.03, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.425, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 1.375, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 0.12, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 2.0300000000000002, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 2.68, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}"
+        },
+        {
+          "path": "01_daily/weather/2026-12-07_weather.md",
+          "ok": true,
+          "reason": "",
+          "size": 5006,
+          "preview": "# Weather report \u2014 2026-12-07\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
+        }
+      ],
+      "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 2.21, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 0.56, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -1.03, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.425, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 1.375, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 0.12, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 2.0300000000000002, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 2.68, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'} \u00b7 # Weather report \u2014 2026-12-07\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
+    },
+    {
+      "key": "join",
+      "title": "Join / match rank",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T09:10:57.154219-05:00",
+      "files": [
+        {
+          "path": "data/join/2026-12-07_ranked.csv",
+          "ok": true,
+          "reason": "",
+          "size": 2191298,
+          "preview": "5889 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 GCT, REGN, ONC, LLY, CDNA"
+        }
+      ],
+      "preview": "5889 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 GCT, REGN, ONC, LLY, CDNA"
+    },
+    {
+      "key": "peer_rs",
+      "title": "Peer RS",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T09:11:09.599404-05:00",
+      "files": [
+        {
+          "path": "data/peers/2026-12-07_peer_rs.csv",
+          "ok": true,
+          "reason": "",
+          "size": 804808,
+          "preview": "4994 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
+        }
+      ],
+      "preview": "4994 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
+    },
+    {
+      "key": "weather",
+      "title": "Weather / regime",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T18:47:49.278624-05:00",
+      "files": [
+        {
+          "path": "01_daily/weather/2026-12-07_weather.json",
+          "ok": true,
+          "reason": "",
+          "size": 9465,
+          "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 2.21, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 0.56, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -1.03, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.425, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 1.375, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 0.12, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 2.0300000000000002, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 2.68, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}"
+        },
+        {
+          "path": "01_daily/weather/2026-12-07_weather.md",
+          "ok": true,
+          "reason": "",
+          "size": 5163,
+          "preview": "# Weather report \u2014 2026-12-07\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
+        },
+        {
+          "path": "01_daily/weather/2026-12-07_weather.after-freeze-1.json",
+          "ok": true,
+          "reason": "",
+          "size": 9644,
+          "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 2.21, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 0.56, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -1.03, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.425, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 1.375, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 0.12, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 2.0300000000000002, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 2.68, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}"
+        }
+      ],
+      "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 2.21, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 0.56, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -1.03, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.425, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 1.375, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 0.12, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 2.0300000000000002, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 2.68, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'} \u00b7 # Weather report \u2014 2026-12-07\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade. \u00b7 weather sectors 11 \u00b7 Basic Materials={'score': 2.21, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 0.56, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -1.03, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.425,"
+    },
+    {
+      "key": "join",
+      "title": "Join / match rank",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T18:48:00.861686-05:00",
+      "files": [
+        {
+          "path": "data/join/2026-12-07_ranked.csv",
+          "ok": true,
+          "reason": "",
+          "size": 2191298,
+          "preview": "5889 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 GCT, REGN, ONC, LLY, CDNA"
+        }
+      ],
+      "preview": "5889 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 GCT, REGN, ONC, LLY, CDNA"
+    },
+    {
+      "key": "peer_rs",
+      "title": "Peer RS",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T18:48:08.321806-05:00",
+      "files": [
+        {
+          "path": "data/peers/2026-12-07_peer_rs.csv",
+          "ok": true,
+          "reason": "",
+          "size": 804808,
+          "preview": "4994 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
+        }
+      ],
+      "preview": "4994 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
+    }
+  ],
+  "source": "publish_live_boards"
+}
