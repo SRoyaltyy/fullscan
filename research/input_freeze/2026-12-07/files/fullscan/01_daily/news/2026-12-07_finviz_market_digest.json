@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T05:10:08.083729-05:00",
+  "timezone": "America/New_York",
+  "source": "live",
+  "source_url": "https://elite.finviz.com/",
+  "archive_snapshot_ts": null,
+  "archive_snapshot_at": null,
+  "archive_url": null,
+  "clock_legal": true,
+  "clock_same_morning": true,
+  "clock_use": "same_morning",
+  "clock_legal_for": "2026-12-07",
+  "clock_rule": "Live: Generated must be before 09:30 ET on this date or leave missing. Wayback: capture before 09:30 ET that day is legal for that morning's Pre-Open. Afternoon Wayback is legal for the NEXT session open only (prior-day close recap), marked by clock_legal_for. Gaps stay gaps. Capture only — not tape_anchor / predict / #210.",
+  "kind": "finviz_homepage_market_digest",
+  "represents": "Finviz homepage market-day prose. Same-morning Pre-Open when Generated is before 09:30 ET; afternoon Wayback is a prior-day close recap legal for the next session only. Not quote-page ticker blurbs.",
+  "error": null,
+  "headline": "US futures set for a mixed, flat open as Nvidia faces renewed scrutiny and M&A chatter lifts Modexus ahead of a light data calendar before this week’s FOMC decision",
+  "raw_text": "- Modexus Solutions (MOD) (formerly Modine) jumps more than 50% pre-market after Bloomberg reports Samsung is in advanced talks for an approximately $15 billion all-cash acquisition of the data-center cooling specialist\n- Nvidia (NVDA) remains under pressure after NHN Cloud said hackers exploited a vulnerability in its GPU drivers at a data center, with Citi (C) cutting its price target by 20% on governance concerns and tighter chip-export controls\n- S&P 500 futures (@ES) edge up roughly 0.05%, Dow Jones futures (@YM) gain about 0.20%, Nasdaq 100 futures (@NQ) fall around 0.25%, and Russell 2000 futures (@ER2) rise about 0.10% ahead of the US open\n- Hello Group (MOMO) reported Q3 revenue down 9% year over year and forecast Q4 revenue to decline 13%–16.9% year over year, with Toll Brothers (TOL) due to post results after the close\n- European shares trade slightly lower on weakness in tech and industrials as investors stay cautious on AI-linked names ahead of revised euro zone GDP data\n- Asian markets finished mostly lower, pressured by continued uncertainty around the region’s AI sector\n- The US macro calendar is light, featuring a 3-year note auction at 1:00 PM ET and consumer credit data at 3:00 PM ET, with this week’s FOMC decision highlighted as the primary macro catalyst",
+  "raw_summary_md": "- **Modexus Solutions** ([MOD](https://finviz.com/quote?t=MOD)) (formerly Modine) jumps **more than 50%** pre-market after Bloomberg reports Samsung is in advanced talks for an approximately **$15 billion all-cash** acquisition of the data-center cooling specialist\n- **Nvidia** ([NVDA](https://finviz.com/quote?t=NVDA)) remains under pressure after NHN Cloud said hackers **exploited a vulnerability** in its GPU drivers at a data center, with **Citi** ([C](https://finviz.com/quote?t=C)) cutting its price target by **20%** on governance concerns and tighter chip-export controls\n- **S&P 500 futures** ([@ES](https://finviz.com/futures_charts?t=ES)) edge up roughly 0.05%, **Dow Jones futures** ([@YM](https://finviz.com/futures_charts?t=YM)) gain about 0.20%, **Nasdaq 100 futures** ([@NQ](https://finviz.com/futures_charts?t=NQ)) **fall around 0.25%**, and **Russell 2000 futures** ([@ER2](https://finviz.com/futures_charts?t=ER2)) rise about 0.10% ahead of the US open\n- **Hello Group** ([MOMO](https://finviz.com/quote?t=MOMO)) reported Q3 revenue down 9% year over year and forecast Q4 revenue to **decline 13%–16.9%** year over year, with **Toll Brothers** ([TOL](https://finviz.com/quote?t=TOL)) due to post results after the close\n- European shares trade **slightly lower** on weakness in tech and industrials as investors stay cautious on **AI-linked names** ahead of revised euro zone GDP data\n- Asian markets finished **mostly lower**, pressured by continued uncertainty around the region’s **AI sector**\n- The US macro calendar is light, featuring a 3-year note auction at 1:00 PM ET and consumer credit data at 3:00 PM ET, with **this week’s FOMC decision** highlighted as the primary macro catalyst",
+  "index_moves": [],
+  "oil": null,
+  "cpi": null,
+  "fed_odds": null,
+  "named_tickers": [
+    "MOD",
+    "NVDA",
+    "C",
+    "MOMO",
+    "TOL"
+  ],
+  "named_leaders": [
+    "MOD",
+    "NVDA",
+    "C",
+    "MOMO",
+    "TOL"
+  ],
+  "calendar": [
+    "The US macro calendar is light, featuring a 3-year note auction at 1:00 PM ET and consumer credit data at 3:00 PM ET, with this week’s FOMC decision highlighted as the primary macro catalyst"
+  ],
+  "prior_close": {
+    "spx": null,
+    "nasdaq": null,
+    "dow": null
+  },
+  "cpi_fed": {
+    "cpi": null,
+    "fed_odds": null
+  },
+  "next_session_calendar": {
+    "housing": false,
+    "retail": false,
+    "fed": true,
+    "bullets": [
+      "The US macro calendar is light, featuring a 3-year note auction at 1:00 PM ET and consumer credit data at 3:00 PM ET, with this week’s FOMC decision highlighted as the primary macro catalyst"
+    ],
+    "text": "The US macro calendar is light, featuring a 3-year note auction at 1:00 PM ET and consumer credit data at 3:00 PM ET, with this week’s FOMC decision highlighted as the primary macro catalyst"
+  },
+  "earnings_slate": {
+    "tickers": [],
+    "text": ""
+  },
+  "geo_grain": {
+    "geo": false,
+    "grain": false,
+    "flags": [],
+    "text": ""
+  },
+  "finviz_id": 361014,
+  "finviz_ticker": "$MARKET",
+  "finviz_published_at": "2026-12-07T05:07:06.75",
+  "finviz_source": "market_summary",
+  "finviz_sentiment": "neutral"
+}
