@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T05:06:45.784653-05:00",
+  "generated_at": "2026-12-07T05:06:53.350466-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
@@ -178,11 +178,11 @@
     },
     {
       "key": "news_actions",
-      "title": "News actions",
+      "title": "News actions (no LLM)",
       "date": "2026-12-07",
       "ok": true,
       "pushed": true,
-      "at": "2026-12-07T05:06:45.012256-05:00",
+      "at": "2026-12-07T05:06:52.552434-05:00",
       "files": [
         {
           "path": "01_daily/news/2026-12-07_actions.json",
