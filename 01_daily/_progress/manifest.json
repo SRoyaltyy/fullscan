@@ -1,12 +1,6 @@
 {
-  "updated_at": "2026-12-07T16:58:56-05:00",
+  "updated_at": "2026-12-07T18:46:13-05:00",
   "runs": [
-    {
-      "date": "2026-11-25",
-      "workflow": "factor_mine",
-      "file": "2026-11-25_factor_mine.json",
-      "updated_at": "2026-11-25T23:20:30-05:00"
-    },
     {
       "date": "2026-11-26",
       "workflow": "preopen",
@@ -240,6 +234,12 @@
       "workflow": "factor_mine",
       "file": "2026-12-07_factor_mine.json",
       "updated_at": "2026-12-07T16:58:56-05:00"
+    },
+    {
+      "date": "2026-12-07",
+      "workflow": "preopen",
+      "file": "2026-12-07_preopen.json",
+      "updated_at": "2026-12-07T18:46:13-05:00"
     }
   ]
 }
