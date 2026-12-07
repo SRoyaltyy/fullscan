@@ -1,4 +1,4 @@
-# CATALYST DAILY — 2026-12-04
+# CATALYST DAILY — 2026-12-07
 
 0/7 dossiers · max=8 · routing=Grok → DeepSeek
 
