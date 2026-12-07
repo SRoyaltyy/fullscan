@@ -1,12 +1,12 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T05:05:22.778105-05:00",
+  "generated_at": "2026-12-07T05:05:46.941313-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
-    "ok": 3,
+    "ok": 4,
     "partial": 3,
-    "fail": 2,
+    "fail": 1,
     "n": 8
   },
   "buy_1d": [],
@@ -15,31 +15,6 @@
   "general": {},
   "sectors": {},
   "lands": [
-    {
-      "key": "finviz_market_digest",
-      "title": "Finviz homepage market digest",
-      "date": "2026-12-07",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-12-07T04:50:34.400279-05:00",
-      "files": [
-        {
-          "path": "01_daily/news/2026-12-07_finviz_market_digest.json",
-          "ok": true,
-          "reason": "",
-          "size": 5738,
-          "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for"
-        },
-        {
-          "path": "01_daily/news/2026-12-07_finviz_market_digest.md",
-          "ok": true,
-          "reason": "",
-          "size": 2788,
-          "preview": "# Finviz homepage market digest \u2014 2026-12-07\n**Generated:** 2026-12-07T04:50:34.384691-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US futures point to a mildly higher open in a quiet session as traders look ahead to Fed decision and CPI amid ongoing AI-related caution overseas\n**Prior close:** SPX \u2014  Nasdaq \u2014  Dow \u2014\n**SPX:** \u2014  **Nasdaq:** \u2014  **Dow:** \u2014\n**Oil:** \u2014\n**CPI/Fed:** and CPI release\n**Leaders:** MOD, MOMO, TOL, NVDA\n**Next session:** housing no \u00b7 retail no \u00b7 Fed yes\n**Earnings slate:** TOL\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-12-07\n**Clock use:** `same_morning`"
-        }
-      ],
-      "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for \u00b7 # Finviz homepage market digest \u2014 2026-12-07\n**Generated:** 2026-12-07T04:50:34.384691-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US futures point to a mildly higher open in a quiet session as traders look ahead to Fed decision and CPI amid ongoing AI-related caution overseas\n**Prior close:** SPX \u2014  Nasdaq \u2014  Dow \u2014\n**SPX:** \u2014  **Nasdaq:** \u2014  **Dow:** \u2014\n**Oil:** \u2014\n**CPI/Fed:** and CPI release\n**Leaders:** MOD, MOMO, TOL, NVDA\n**Next session:** housing no \u00b7 retail no \u00b7 Fed yes\n**Earnings slate:** TOL\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-12-07\n**Clock use:** `same_morning`"
-    },
     {
       "key": "map_heat",
       "title": "Map heat morning overlay",
@@ -200,6 +175,31 @@
         }
       ],
       "preview": "5889 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 GCT, REGN, ONC, LLY, CDNA"
+    },
+    {
+      "key": "ab",
+      "title": "AB checklist",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T05:05:46.221591-05:00",
+      "files": [
+        {
+          "path": "data/ab_checklist/2026-12-07_ab_checklist.csv",
+          "ok": true,
+          "reason": "",
+          "size": 7552438,
+          "preview": "2634 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 CBRL, CL, SLDE, AES, POWW"
+        },
+        {
+          "path": "data/ab_checklist/2026-12-07_ab_checklist_enriched.csv",
+          "ok": true,
+          "reason": "",
+          "size": 8339467,
+          "preview": "2634 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 CL, CBRL, DRH, TRP, AES"
+        }
+      ],
+      "preview": "2634 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 CBRL, CL, SLDE, AES, POWW \u00b7 2634 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 CL, CBRL, DRH, TRP, AES"
     }
   ],
   "day_board": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"
