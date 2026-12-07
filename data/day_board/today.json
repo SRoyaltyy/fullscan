@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T09:10:50.599877-05:00",
+  "generated_at": "2026-12-07T09:10:57.848471-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
@@ -15,31 +15,6 @@
   "general": {},
   "sectors": {},
   "lands": [
-    {
-      "key": "news_parse",
-      "title": "News parse",
-      "date": "2026-12-07",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-12-07T05:06:26.500328-05:00",
-      "files": [
-        {
-          "path": "01_daily/news/2026-12-07_parsed.json",
-          "ok": true,
-          "reason": "",
-          "size": 3236787,
-          "preview": "raw=4431 usable=491 single=186 \u00b7 2007 - 2027 FOMC / NFP / CPI / PPI / OPEX / News Highlighter \u2014 Indicator by Stok | Reuters reports China attempted to intercept a missile from space - \u0412\u043e\u0435\u043d\u043d\u043e\u0435 \u0434\u0435\u043b\u043e | China Space Technology | Satellite Missile Test | Shiyan-33 | Reuters - Aaj News | China Space Technology | Satellite Missile Test | Shiyan-33 | Reuters - Aaj News | Trump calls for \u2018giant\u2019 rate cut ahead of Federal Reserve meeting"
-        },
-        {
-          "path": "01_daily/news/2026-12-07_parsed.md",
-          "ok": true,
-          "reason": "",
-          "size": 10448,
-          "preview": "# News Parse v2 \u2014 2026-12-07T05:06:17.733075-05:00\nWindow\u224848h | news_mode=on | raw=4431 | usable=491 | single_name=186 | noise_dropped=3663\nusable polarity={'+': 60, '-': 91, 'mixed': 0, 'neutral': 340}"
-        }
-      ],
-      "preview": "raw=4431 usable=491 single=186 \u00b7 2007 - 2027 FOMC / NFP / CPI / PPI / OPEX / News Highlighter \u2014 Indicator by Stok | Reuters reports China attempted to intercept a missile from space - \u0412\u043e\u0435\u043d\u043d\u043e\u0435 \u0434\u0435\u043b\u043e | China Space Technology | Satellite Missile Test | Shiyan-33 | Reuters - Aaj News | China Space Technology | Satellite Missile Test | Shiyan-33 | Reuters - Aaj News | Trump calls for \u2018giant\u2019 rate cut ahead of Federal Reserve meeting \u00b7 # News Parse v2 \u2014 2026-12-07T05:06:17.733075-05:00\nWindow\u224848h | news_mode=on | raw=4431 | usable=491 | single_name=186 | noise_dropped=3663\nusable polarity={'+': 60, '-': 91, 'mixed': 0, 'neutral': 340}"
-    },
     {
       "key": "news_actions",
       "title": "News actions (no LLM)",
@@ -242,6 +217,24 @@
         }
       ],
       "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 2.21, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 0.56, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -1.03, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.425, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 1.375, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 0.12, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 2.0300000000000002, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 2.68, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'} \u00b7 # Weather report \u2014 2026-12-07\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
+    },
+    {
+      "key": "join",
+      "title": "Join / match rank",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T09:10:57.154219-05:00",
+      "files": [
+        {
+          "path": "data/join/2026-12-07_ranked.csv",
+          "ok": true,
+          "reason": "",
+          "size": 2191298,
+          "preview": "5889 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 GCT, REGN, ONC, LLY, CDNA"
+        }
+      ],
+      "preview": "5889 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 GCT, REGN, ONC, LLY, CDNA"
     }
   ],
   "day_board": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"
