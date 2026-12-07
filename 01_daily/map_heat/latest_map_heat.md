@@ -1,6 +1,6 @@
 # MAP HEAT — 2026-12-07
 
-Export `finviz_2026-12-04.csv` · 11786 names · generated 2026-12-07T04:52:44.042840-05:00
+Export `finviz_2026-12-07.csv` · 11786 names · generated 2026-12-07T05:12:34.874010-05:00
 
 ## TAPE (live futures)
 | Contract | Last | Change |
@@ -266,31 +266,31 @@ COLD (1w):
 - **Sector Rotation / Combinations** 0.0% 1d -2.9% 1w · FV, GRNY, SECT
 
 ## TICKER-TAGGED NEWS (Finviz v=3)
-- 2 min **ADBE,SNPS,AVGO,COST,BHP** This week's earnings calendar (MarketWatch)
-- 5 min **TSM** MediaTek-Denso automotive chip project put on hold  report (Just Auto)
-- 23 min **DB** Deutsche Bank cuts Hermes, LVMH ratings as luxury outlook darkens (Investing.com)
-- 24 min **ANT,NVDA,ADBE,AVGO,LULU** Stock market today: Dow, S&P 500, Nasdaq futures dip ahead of busy week, bitcoin stabilizes (Yahoo Finance)
-- 25 min **INTU,TYL,ROP** Ropers 18.6x P/E Looks Cheap Until You Check the Second Quarter (Investing.com)
-- 25 min **MDB** AI Database Hype Met Reality This Week as MongoDB Dropped 19% (Investing.com)
-- 25 min **MSI** Every 911 Call Runs on MotorolaNow Shares Trade at 45x Earnings (Investing.com)
-- 29 min **ABBV** Genmab Shares Drop After Delay to FDA Submission for Lymphoma Drug (The Wall Street Journal)
-- 29 min **NVDA** Stocks ease as caution prevails before Nvidia earnings, Fed meeting (Reuters)
-- 34 min **CELH,STLA,XLP,SPY,QQQ** Retail Therapy: Consumer ETFs Slip But JMIA, SG, CELH Buck The Trend  M, STLA, DKS Stocks Drag (Stocktwits)
-- 34 min **OI** O-I Glass, Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - OI (PR Newswire)
-- 34 min **QBTS** D-Wave Quantum Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - QBTS (PR Newswire)
-- 36 min **EG** Everest Group, Ltd. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - EG (PR Newswire)
-- 37 min **BAC** Bank of America Corporation Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - BAC (PR Newswire)
-- 39 min **B** Eight killed in attack at Barricks Reko Diq site in Pakistan (Mining Technology)
-- 40 min **CRML,ALOY** Critical Metals completes Tanbreez pilot plant installation (Mining Technology)
-- 40 min **GIL** Gildan Activewear Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - GIL (PR Newswire)
-- 40 min **ENSG** The Ensign Group, Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - ENSG (PR Newswire)
-- 42 min **BULL** Webull Corporation Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - BULL (PR Newswire)
-- 44 min **CC** The Chemours Company Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - CC (PR Newswire)
-- 44 min **MU,SKHY** Bernstein Slashes Micron Rating, Sees Limited Upside From New Buybacks, Pricing (Stocktwits)
-- 44 min **NVDA** Wall Street strategist who called the recent selloff reveals what happens next (Investing.com)
-- 47 min **DUOL** Duolingo, Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - DUOL (PR Newswire)
-- 52 min **ROK** Rockwell Automation Announces Collaboration with Fine Lady Bakeries to Modernize Manufacturing Operations (PR Newswire)
-- 52 min **FICO** September UK Credit Card Data Will Ring Alarm Bells for Risk Teams Ahead of Festive Season (Business Wire)
+- 4 min **NVDA,CIEN,LULU,PL** A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week (Yahoo Finance)
+- 8 min **NVDA** U.S. Stock Indexes Steady as 23-Hour Trade Arrives (The Wall Street Journal)
+- 11 min **NVDA** Nvidia Stock Falls Again. Jensen Huang's Return Is Getting Costlier. (Barrons.com)
+- 12 min **MRP** Millrose Properties, Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - MRP (PR Newswire)
+- 12 min **STI** Solidion Technology (NASDAQ: STI) Granted a New US Patent on a Silane-free Silicon Anode Technology for the Space, Drone, AI Data Center and Robotics Industry (PR Newswire)
+- 12 min **SGLD** Scorpio Gold Drills 6.83 g/t Gold over 13.26 Metres from 15.09 Metres, Including 98.21 g/t Gold over 1.22 Metres at the Zanzibar Trend (Newsfile Corp.)
+- 12 min **NVDA,ANT,AVGO,ADBE,LULU** Stock market today: Dow, S&P 500, Nasdaq futures dip ahead of busy week, bitcoin stabilizes (Yahoo Finance)
+- 16 min **NVDA,SMCI** Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs (Yahoo Finance)
+- 17 min **NVDA,ASML** European shares hold ground as banks counter industrials weakness; GDP data, Fed in focus (Reuters)
+- 22 min **AVGO,SNPS,ADBE,COST,BHP** This week's earnings calendar (MarketWatch)
+- 24 min **TSM,TM** MediaTek-Denso automotive chip project put on hold  report (Just Auto)
+- 25 min **JPM** OMV jumps as J.P. Morgan backs diesel exposure, strong cash generation (Investing.com)
+- 42 min **C** Wealthy Borrow Against Gold Bars for Cash as Cyber Concerns Grow (Bloomberg)
+- 43 min **DB** Deutsche Bank cuts Hermes, LVMH ratings as luxury outlook darkens (Investing.com)
+- 45 min **INTU,ROP,TYL** Ropers 18.6x P/E Looks Cheap Until You Check the Second Quarter (Investing.com)
+- 45 min **MDB** AI Database Hype Met Reality This Week as MongoDB Dropped 19% (Investing.com)
+- 45 min **MSI** Every 911 Call Runs on MotorolaNow Shares Trade at 45x Earnings (Investing.com)
+- 49 min **ABBV** Genmab Shares Drop After Delay to FDA Submission for Lymphoma Drug (The Wall Street Journal)
+- 49 min **NVDA** Stocks ease as caution prevails before Nvidia earnings, Fed meeting (Reuters)
+- 54 min **CELH,STLA,M,XLP,QQQ** Retail Therapy: Consumer ETFs Slip But JMIA, SG, CELH Buck The Trend  M, STLA, DKS Stocks Drag (Stocktwits)
+- 54 min **OI** O-I Glass, Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - OI (PR Newswire)
+- 54 min **QBTS** D-Wave Quantum Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - QBTS (PR Newswire)
+- 56 min **EG** Everest Group, Ltd. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - EG (PR Newswire)
+- 57 min **BAC** Bank of America Corporation Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - BAC (PR Newswire)
+- 59 min **B** Eight killed in attack at Barricks Reko Diq site in Pakistan (Mining Technology)
 
 ## NOTES
 - Captains = top 2 by market cap. RUT needs ≥ $5m 20-day dollar volume.
