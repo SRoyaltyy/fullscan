@@ -1884,6 +1884,30 @@
       "workflow": "Finviz ALL (GH-hosted Elite)",
       "run_id": "47501662940",
       "manifest": "research/input_freeze/2026-12-04/manifest.json"
+    },
+    {
+      "path": "data/ab_checklist/2026-12-04_ab_checklist.csv",
+      "at": "2026-12-07T04:59:29-05:00",
+      "commit_msg": "chore: ab checklist 2026-12-07",
+      "workflow": "A+B1 Checklist (liquid universe)",
+      "run_id": "47791867846",
+      "manifest": "research/input_freeze/2026-12-04/manifest.json"
+    },
+    {
+      "path": "data/ab_checklist/2026-12-04_ab_checklist.json",
+      "at": "2026-12-07T04:59:29-05:00",
+      "commit_msg": "chore: ab checklist 2026-12-07",
+      "workflow": "A+B1 Checklist (liquid universe)",
+      "run_id": "47791867846",
+      "manifest": "research/input_freeze/2026-12-04/manifest.json"
+    },
+    {
+      "path": "data/ab_checklist/2026-12-04_ab_checklist_enriched.csv",
+      "at": "2026-12-07T04:59:29-05:00",
+      "commit_msg": "chore: ab checklist 2026-12-07",
+      "workflow": "A+B1 Checklist (liquid universe)",
+      "run_id": "47791867846",
+      "manifest": "research/input_freeze/2026-12-04/manifest.json"
     }
   ]
 }
