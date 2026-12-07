@@ -1,9 +1,1233 @@
 [
   {
-    "n": 14330,
-    "title": "20270316: EQT AB; Terrence and Catherine Fancher",
-    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270316",
-    "published_at": "2026-12-04T18:33:47+00:00",
+    "n": 14338,
+    "title": "Technical Amendment to List of User Fee Airports: Adding Waterbury-Oxford Airport and Removing Two Airports",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24804/technical-amendment-to-list-of-user-fee-airports-adding-waterbury-oxford-airport-and-removing-two",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Homeland Security Department; U.S. Customs and Border Protection",
+    "document_type": "Rule",
+    "document_stage": "final_rule_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14339,
+    "title": "Cost of Living Adjustment to Royalty Rates for Webcaster Statutory License",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24792/cost-of-living-adjustment-to-royalty-rates-for-webcaster-statutory-license",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Library of Congress; Copyright Royalty Board",
+    "document_type": "Rule",
+    "document_stage": "final_rule_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14340,
+    "title": "Notice of Proposals To Engage in or To Acquire Companies Engaged in Permissible Nonbanking Activities",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24791/notice-of-proposals-to-engage-in-or-to-acquire-companies-engaged-in-permissible-nonbanking",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Federal Reserve System",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14341,
+    "title": "Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24790/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Federal Reserve System",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14342,
+    "title": "Presidential Declaration of a Major Disaster for Public Assistance Only for the State of Kansas",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24789/presidential-declaration-of-a-major-disaster-for-public-assistance-only-for-the-state-of-kansas",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Small Business Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14343,
+    "title": "Presidential Declaration of a Major Disaster for Public Assistance Only for the State of Washington",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24788/presidential-declaration-of-a-major-disaster-for-public-assistance-only-for-the-state-of-washington",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Small Business Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14344,
+    "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget for Review and Approval; Request for Comment; Annual Motor Vehicle and Child Restraint Compliance Information Requests",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24787/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-for",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Transportation Department; National Highway Traffic Safety Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14345,
+    "title": "Sunshine Act Meetings",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24786/sunshine-act-meetings",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Nuclear Regulatory Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14346,
+    "title": "Endangered and Threatened Wildlife and Plants; Initiation of 5-Year Reviews of Seven Northeastern Species",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24785/endangered-and-threatened-wildlife-and-plants-initiation-of-5-year-reviews-of-seven-northeastern",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Interior Department; Fish and Wildlife Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14347,
+    "title": "Notice of Public Meeting of the West Virginia Advisory Committee to the U.S. Commission on Civil Rights",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24784/notice-of-public-meeting-of-the-west-virginia-advisory-committee-to-the-us-commission-on-civil",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Civil Rights Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14348,
+    "title": "Agency Information Collection Activity: Description of Materials",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24782/agency-information-collection-activity-description-of-materials",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Veterans Affairs Department",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14349,
+    "title": "FFP Missouri 2, LLC; Notice of Request for Extension of Time To Commence and Complete Construction Accepted for Filing, Soliciting Comments, Motions To Intervene, and Protests",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24781/ffp-missouri-2-llc-notice-of-request-for-extension-of-time-to-commence-and-complete-construction",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Energy Department; Federal Energy Regulatory Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14350,
+    "title": "Restricted Area: Fort McNair",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24780/restricted-area-fort-mcnair",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Defense Department; Engineers Corps",
+    "document_type": "Proposed Rule",
+    "document_stage": "proposal_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14351,
+    "title": "FFP Missouri 2, LLC; Notice of Request for Extension of Time To Commence and Complete Construction Accepted for Filing, Soliciting Comments, Motions To Intervene, and Protests",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24779/ffp-missouri-2-llc-notice-of-request-for-extension-of-time-to-commence-and-complete-construction",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Energy Department; Federal Energy Regulatory Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14352,
+    "title": "Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review; Extension of Comment Period",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24778/additional-reconsideration-standards-of-performance-for-new-reconstructed-and-modified-sources-and",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Environmental Protection Agency",
+    "document_type": "Proposed Rule",
+    "document_stage": "proposal_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14353,
+    "title": "FFP Missouri 2, LLC; Notice of Request for Extension of Time To Commence and Complete Construction Accepted for Filing, Soliciting Comments, Motions To Intervene, and Protests",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24777/ffp-missouri-2-llc-notice-of-request-for-extension-of-time-to-commence-and-complete-construction",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Energy Department; Federal Energy Regulatory Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14354,
+    "title": "FFP Missouri 2, LLC; Notice of Request for Extension of Time To Commence and Complete Construction Accepted for Filing, Soliciting Comments, Motions To Intervene, and Protests",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24776/ffp-missouri-2-llc-notice-of-request-for-extension-of-time-to-commence-and-complete-construction",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Energy Department; Federal Energy Regulatory Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14355,
+    "title": "Becoming A Labor Arbitrator Refresher Course",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24775/becoming-a-labor-arbitrator-refresher-course",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Federal Mediation and Conciliation Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14356,
+    "title": "Nordwind Airlines, Leningradskaya Str., Building 25, Office 27.28, Khimki City, 141402, Russia; Order Renewing Temporary Denial of Export Privileges",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24774/nordwind-airlines-leningradskaya-str-building-25-office-2728-khimki-city-141402-russia-order",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Commerce Department; Industry and Security Bureau",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14357,
+    "title": "Truck Bed Covers From China; Determination",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24773/truck-bed-covers-from-china-determination",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "International Trade Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14358,
+    "title": "Coastal Migratory Pelagic Resources in the Gulf of America and Atlantic Region; Framework Amendment 14",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24772/coastal-migratory-pelagic-resources-in-the-gulf-of-america-and-atlantic-region-framework-amendment",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
+    "document_type": "Rule",
+    "document_stage": "final_rule_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14359,
+    "title": "Horse Protection",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24771/horse-protection",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Agriculture Department; Animal and Plant Health Inspection Service",
+    "document_type": "Proposed Rule",
+    "document_stage": "proposal_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14360,
+    "title": "Disciplinary Appeals Board Panel",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24770/disciplinary-appeals-board-panel",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Veterans Affairs Department",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14361,
+    "title": "The Shyft Group, Inc., Formerly Spartan Motors USA, Inc., Denial of Petition for Decision of Inconsequential Noncompliance",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24769/the-shyft-group-inc-formerly-spartan-motors-usa-inc-denial-of-petition-for-decision-of",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Transportation Department; National Highway Traffic Safety Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14362,
+    "title": "Update to Notification of Travel Authorization Validity Period Changes Under the Visa Waiver Program",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24768/update-to-notification-of-travel-authorization-validity-period-changes-under-the-visa-waiver-program",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Homeland Security Department",
+    "document_type": "Rule",
+    "document_stage": "final_rule_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14363,
+    "title": "Agency Information Collection Activities; Extension; Medical Records Privacy Act Release Form",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24767/agency-information-collection-activities-extension-medical-records-privacy-act-release-form",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Homeland Security Department; U.S. Customs and Border Protection",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14364,
+    "title": "Agency Information Collection Activities; Extension; Application To Pay Off or Discharge an Alien Crewman (CBP Form I-408)",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24766/agency-information-collection-activities-extension-application-to-pay-off-or-discharge-an-alien",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Homeland Security Department; U.S. Customs and Border Protection",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14365,
+    "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; NOAA Marine Fisheries Advisory Committee Survey on Marine Mammal Deterrents",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24765/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14366,
+    "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Southeast Region Permit Family of Forms",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24764/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14367,
+    "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; West Coast Groundfish Trawl Economic Data Collection",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24762/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14368,
+    "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Weather Modification Activities Reports",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24761/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14369,
+    "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; U.S.-Canada Albacore Treaty Reporting System",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24760/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14370,
+    "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Greater Atlantic Region Dealer Purchase Reports",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24759/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14371,
+    "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; National Sea Turtle Stranding and Salvage Network Stranding and Gear Interaction Data Collection",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24758/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14372,
+    "title": "Information Collection Being Reviewed by the Federal Communications Commission Under Delegated Authority",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24757/information-collection-being-reviewed-by-the-federal-communications-commission-under-delegated",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Federal Communications Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14373,
+    "title": "Agency Information Collection Activities: Proposed Collection; Comment Request",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24756/agency-information-collection-activities-proposed-collection-comment-request",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Health and Human Services Department; Centers for Medicare & Medicaid Services",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14374,
+    "title": "Information Collection Being Reviewed by the Federal Communications Commission",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24754/information-collection-being-reviewed-by-the-federal-communications-commission",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Federal Communications Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14375,
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24753/airworthiness-directives-airbus-sas-airplanes",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Transportation Department; Federal Aviation Administration",
+    "document_type": "Proposed Rule",
+    "document_stage": "proposal_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14376,
+    "title": "Providing Submissions in Electronic Format-Postmarketing Safety Reports (Revised); Draft Guidance for Industry; Availability",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24752/providing-submissions-in-electronic-format-postmarketing-safety-reports-revised-draft-guidance-for",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Health and Human Services Department; Food and Drug Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14377,
+    "title": "Department of the Air Force Scientific Advisory Board; Notice of Federal Advisory Committee Meeting",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24751/department-of-the-air-force-scientific-advisory-board-notice-of-federal-advisory-committee-meeting",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Defense Department; Air Force Department",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14378,
+    "title": "Agency Information Collection Activities; Proposed Collection; Comments Requested; Revising a Previously Approved Collection; Title: Drug Activity Questionnaire-ATF Form 8620.12",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24750/agency-information-collection-activities-proposed-collection-comments-requested-revising-a",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Justice Department",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14379,
+    "title": "Marine Mammals; File No. 29879",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24749/marine-mammals-file-no-29879",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14380,
+    "title": "New Postal Products",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24748/new-postal-products",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Postal Regulatory Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14381,
+    "title": "Agency Information Collection Activities; Proposed Collection; Comments Requested; Revising a Previously Approved Collection; Investigator Quality Survey-ATF Form 8620.7",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24747/agency-information-collection-activities-proposed-collection-comments-requested-revising-a",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Justice Department",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14382,
+    "title": "Compliance Policy for Registration and Product Listing for Owners and Operators of Domestic Tobacco Product Establishments; Guidance for Industry; Availability",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24746/compliance-policy-for-registration-and-product-listing-for-owners-and-operators-of-domestic-tobacco",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Health and Human Services Department; Food and Drug Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14383,
+    "title": "Presidential Declaration of a Major Disaster for Public Assistance Only for the State of Kansas",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24745/presidential-declaration-of-a-major-disaster-for-public-assistance-only-for-the-state-of-kansas",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Small Business Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14384,
+    "title": "Notice of Appointments of Individuals To Serve as Members of Performance Review Boards",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24743/notice-of-appointments-of-individuals-to-serve-as-members-of-performance-review-boards",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "National Labor Relations Board",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14385,
+    "title": "Agency Information Collection Activities; Renewal of an Approved Information Collection: Inspection, Repair and Maintenance",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24742/agency-information-collection-activities-renewal-of-an-approved-information-collection-inspection",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Transportation Department; Federal Motor Carrier Safety Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14386,
+    "title": "NHTSA Workshop on Aftermarket Modifications and ADAS Performance; Change of Meeting Location",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24741/nhtsa-workshop-on-aftermarket-modifications-and-adas-performance-change-of-meeting-location",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Transportation Department; National Highway Traffic Safety Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14387,
+    "title": "60-Day Notice of Proposed Information Collection: DS-5544, “Report Visa Fraud” Form",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24739/60-day-notice-of-proposed-information-collection-ds-5544-report-visa-fraud-form",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "State Department",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14388,
+    "title": "Establishment of the Conneaut Creek Viticultural Area",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24738/establishment-of-the-conneaut-creek-viticultural-area",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Treasury Department; Alcohol and Tobacco Tax and Trade Bureau",
+    "document_type": "Rule",
+    "document_stage": "final_rule_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14389,
+    "title": "Renaming of the Mendocino Ridge Viticultural Area",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24737/renaming-of-the-mendocino-ridge-viticultural-area",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Treasury Department; Alcohol and Tobacco Tax and Trade Bureau",
+    "document_type": "Rule",
+    "document_stage": "final_rule_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14390,
+    "title": "Bureau of Political-Military Affairs, Directorate of Defense Trade Controls: Notifications to the Congress of Proposed Commercial Export Licenses",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24736/bureau-of-political-military-affairs-directorate-of-defense-trade-controls-notifications-to-the",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "State Department",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14391,
+    "title": "Safety Zone; Downed Aircraft, San Juan Harbor; San Juan, PR",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24735/safety-zone-downed-aircraft-san-juan-harbor-san-juan-pr",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Homeland Security Department; Coast Guard",
+    "document_type": "Rule",
+    "document_stage": "final_rule_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14392,
+    "title": "Record of Decision; Upper Maple River Watershed Plan Environmental Impact Statement, North Dakota",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24734/record-of-decision-upper-maple-river-watershed-plan-environmental-impact-statement-north-dakota",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Agriculture Department; Natural Resources Conservation Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14393,
+    "title": "2026 Quarterly Listings; Third Quarter; Safety Zones, Security Zones, and Special Local Regulations",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24733/2026-quarterly-listings-third-quarter-safety-zones-security-zones-and-special-local-regulations",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Homeland Security Department; Coast Guard",
+    "document_type": "Rule",
+    "document_stage": "final_rule_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14394,
+    "title": "Establishment of Class E Airspace Over Lexington, VA",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24732/establishment-of-class-e-airspace-over-lexington-va",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Transportation Department; Federal Aviation Administration",
+    "document_type": "Rule",
+    "document_stage": "final_rule_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14395,
+    "title": "Kentucky; Approval of State Plans for Designated Facilities and Pollutants; Control of Emissions From Existing Municipal Solid Waste Landfills",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24731/kentucky-approval-of-state-plans-for-designated-facilities-and-pollutants-control-of-emissions-from",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Environmental Protection Agency",
+    "document_type": "Rule",
+    "document_stage": "final_rule_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14396,
+    "title": "Change in Rates and Classifications of General Applicability for Competitive Products",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24730/change-in-rates-and-classifications-of-general-applicability-for-competitive-products",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Postal Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14397,
+    "title": "Combined Notice of Filings #1",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24729/combined-notice-of-filings-1",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Energy Department; Federal Energy Regulatory Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14398,
+    "title": "Combined Notice of Filings",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24728/combined-notice-of-filings",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Energy Department; Federal Energy Regulatory Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14399,
+    "title": "Donald Nchamukong: Final Debarment Order",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24727/donald-nchamukong-final-debarment-order",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Health and Human Services Department; Food and Drug Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14400,
+    "title": "Certain Existing Chemicals; Request To Submit Unpublished Health and Safety Data Under the Toxic Substances Control ACT (TSCA); Revision to Regulation",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24726/certain-existing-chemicals-request-to-submit-unpublished-health-and-safety-data-under-the-toxic",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Environmental Protection Agency",
+    "document_type": "Proposed Rule",
+    "document_stage": "proposal_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14401,
+    "title": "Agency Information Collection Activities; Proposed Information Collection Request; Comment Request; Public Water System Supervision Program (Renewal)",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24725/agency-information-collection-activities-proposed-information-collection-request-comment-request",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Environmental Protection Agency",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14402,
+    "title": "60 Day Notice of Request for Extension of a Currently Approved Information Collection: Advance of Loan Funds and Budgetary Control and Other Related Burdens, OMB Control No.: 0572-0015",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24724/60-day-notice-of-request-for-extension-of-a-currently-approved-information-collection-advance-of",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Agriculture Department; Rural Utilities Service",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14403,
+    "title": "Certain Balloon Dilation Devices, Systems, and Components Thereof; Notice of a Final Determination Finding a Violation of Section 337; Issuance of a Limited Exclusion Order and a Cease and Desist Order; Termination of Investigation",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24723/certain-balloon-dilation-devices-systems-and-components-thereof-notice-of-a-final-determination",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "International Trade Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14404,
+    "title": "Oil Country Tubular Goods From Austria, Taiwan, and United Arab Emirates; Scheduling of the Final Phase of Countervailing Duty and Antidumping Duty Investigations",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24722/oil-country-tubular-goods-from-austria-taiwan-and-united-arab-emirates-scheduling-of-the-final-phase",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "International Trade Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14405,
+    "title": "Agency Information Collection Activities; Proposed Information Collection Request; Comment Request; On-Highway Motorcycle Certification and Compliance Program (Renewal)",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24721/agency-information-collection-activities-proposed-information-collection-request-comment-request",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Environmental Protection Agency",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14406,
+    "title": "Credit Watch Termination Initiative; Terminations of Direct Endorsement (DE) Approval",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24720/credit-watch-termination-initiative-terminations-of-direct-endorsement-de-approval",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Housing and Urban Development Department",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14407,
+    "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Extension: Rule 498",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24719/agency-information-collection-activities-submission-for-omb-review-comment-request-extension-rule",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Securities and Exchange Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14408,
+    "title": "Self-Regulatory Organizations; Investors Exchange LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Adopt an Optional Dark Remove Only Order Instruction",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24718/self-regulatory-organizations-investors-exchange-llc-notice-of-filing-and-immediate-effectiveness-of",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Securities and Exchange Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14409,
+    "title": "Self-Regulatory Organizations; Cboe Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend Its Fees Schedule",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24717/self-regulatory-organizations-cboe-exchange-inc-notice-of-filing-and-immediate-effectiveness-of-a",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Securities and Exchange Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14410,
+    "title": "Self-Regulatory Organizations; Nasdaq ISE, LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Decrease the Exchange's Options Regulatory Fee (ORF)",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24716/self-regulatory-organizations-nasdaq-ise-llc-notice-of-filing-and-immediate-effectiveness-of-a",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Securities and Exchange Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14411,
+    "title": "Self-Regulatory Organizations; Texas Stock Exchange LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend TXSE Rule 11.020 To Implement the Temporary Overnight Price Band Protections Pursuant to the Twenty-Seventh Amendment to the National Market System Plan To Address Extraordinary Market Volatility",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24715/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-and-immediate-effectiveness",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Securities and Exchange Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14412,
+    "title": "Self-Regulatory Organizations; Cboe Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the Short Term Option Series Program To Permit Additional Expirations for Exchange-Traded Funds (“ETFs”) and Establish New, Additional Criteria for Qualifying Securities for ETFs",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24714/self-regulatory-organizations-cboe-exchange-inc-notice-of-filing-and-immediate-effectiveness-of-a",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Securities and Exchange Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14413,
+    "title": "Self-Regulatory Organizations; MEMX LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend Exchange Rule 11.21 To Permit the Identification of Orders as Retail on the Exchange's Proprietary Data Feeds",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24713/self-regulatory-organizations-memx-llc-notice-of-filing-and-immediate-effectiveness-of-a-proposed",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Securities and Exchange Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14414,
+    "title": "Notice of Clarifications to the Harmonized Tariff Schedule of the United States for Duties Imposed by Presidential Proclamation 11052",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24712/notice-of-clarifications-to-the-harmonized-tariff-schedule-of-the-united-states-for-duties-imposed",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Commerce Department; Industry and Security Bureau",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14415,
+    "title": "Self-Regulatory Organizations; New York Stock Exchange LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 7.18 Trading Halts",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24711/self-regulatory-organizations-new-york-stock-exchange-llc-notice-of-filing-and-immediate",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Securities and Exchange Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14416,
+    "title": "Self-Regulatory Organizations; NYSE American LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 7.18E Trading Halts",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24710/self-regulatory-organizations-nyse-american-llc-notice-of-filing-and-immediate-effectiveness-of",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Securities and Exchange Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14417,
+    "title": "Self-Regulatory Organizations; NYSE Arca, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 7.18-E Trading Halts",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24709/self-regulatory-organizations-nyse-arca-inc-notice-of-filing-and-immediate-effectiveness-of-proposed",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Securities and Exchange Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14418,
+    "title": "Self-Regulatory Organizations; Texas Stock Exchange LLC; Notice of Designation of Longer Period for Commission Action on Proceedings To Determine Whether To Approve or Disapprove a Proposed Rule Change To Amend Exchange Rule 13.003 Related to Proxy Voting",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24708/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-designation-of-longer-period-for",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Securities and Exchange Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14419,
+    "title": "Self-Regulatory Organizations; KalshiEX LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change Relating to Listing Standards for Security Futures Products",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24707/self-regulatory-organizations-kalshiex-llc-notice-of-filing-and-immediate-effectiveness-of-a",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Securities and Exchange Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14420,
+    "title": "Self-Regulatory Organizations; The Nasdaq Stock Market LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 4120 Regarding Regulatory Halts",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24706/self-regulatory-organizations-the-nasdaq-stock-market-llc-notice-of-filing-and-immediate",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Securities and Exchange Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14421,
+    "title": "Self-Regulatory Organizations; MEMX LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the Exchange's Fee Schedule",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24705/self-regulatory-organizations-memx-llc-notice-of-filing-and-immediate-effectiveness-of-a-proposed",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Securities and Exchange Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14422,
+    "title": "Self-Regulatory Organizations; Cboe BZX Exchange, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend BZX Rule 11.18 To Implement the Temporary Overnight Price Band Protections Pursuant to the Twenty-Seventh Amendment to the National Market System Plan To Address Extraordinary Market Volatility",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24704/self-regulatory-organizations-cboe-bzx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Securities and Exchange Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14423,
+    "title": "Self-Regulatory Organizations; Cboe EDGX Exchange, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Adopt New EDGX Rule 11.16(c) To Implement the Temporary Overnight Price Band Protections Pursuant to the Twenty-Seventh Amendment to the National Market System Plan To Address Extraordinary Market Volatility",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24703/self-regulatory-organizations-cboe-edgx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Securities and Exchange Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14424,
+    "title": "Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Securities and Exchange Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14425,
+    "title": "Self-Regulatory Organizations; NYSE American LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the NYSE American Options Fee Schedule To Adopt Fees Applicable To Trading in Binary Return Derivatives",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24701/self-regulatory-organizations-nyse-american-llc-notice-of-filing-and-immediate-effectiveness-of-a",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Securities and Exchange Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14426,
+    "title": "Self-Regulatory Organizations; NYSE Texas, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 7.18 Trading Halts",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24700/self-regulatory-organizations-nyse-texas-inc-notice-of-filing-and-immediate-effectiveness-of",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Securities and Exchange Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14427,
+    "title": "Center for Scientific Review; Notice of Closed Meetings",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24699/center-for-scientific-review-notice-of-closed-meetings",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Health and Human Services Department; National Institutes of Health",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14428,
+    "title": "Records Schedules; Availability and Request for Comments",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24697/records-schedules-availability-and-request-for-comments",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "National Archives and Records Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14429,
+    "title": "Advisory Committee on the Medical Uses of Isotopes: Call for Nominations",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24696/advisory-committee-on-the-medical-uses-of-isotopes-call-for-nominations",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Nuclear Regulatory Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14430,
+    "title": "Advisory Committee on the Medical Uses of Isotopes: Call for Nominations",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24695/advisory-committee-on-the-medical-uses-of-isotopes-call-for-nominations",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Nuclear Regulatory Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14431,
+    "title": "Advisory Committee on the Medical Uses of Isotopes: Call for Nominations",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24694/advisory-committee-on-the-medical-uses-of-isotopes-call-for-nominations",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Nuclear Regulatory Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14432,
+    "title": "Notice of Adoption of the Categorical Exclusions Under Section 109 of the National Environmental Policy Act",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24688/notice-of-adoption-of-the-categorical-exclusions-under-section-109-of-the-national-environmental",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Denali Commission",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14433,
+    "title": "Agency Information Collection Activities; Proposed Information Collection Request; Comment Request; Environmental Education Local Grants Progress Report Form",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24687/agency-information-collection-activities-proposed-information-collection-request-comment-request",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Environmental Protection Agency",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14434,
+    "title": "30-Day Notice of Proposed Information Collection: Department of State Acquisition Regulation (DOSAR)",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24686/30-day-notice-of-proposed-information-collection-department-of-state-acquisition-regulation-dosar",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "State Department",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14435,
+    "title": "Presidential Declaration of a Major Disaster for Public Assistance Only for the State of Ohio",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24685/presidential-declaration-of-a-major-disaster-for-public-assistance-only-for-the-state-of-ohio",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Small Business Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14436,
+    "title": "Senior Executive Service Performance Review Board; Membership",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24684/senior-executive-service-performance-review-board-membership",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Environmental Protection Agency",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14437,
+    "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Implementation of Vessel Speed Restrictions To Reduce the Threat of Ship Collisions With North Atlantic Right Whales",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24683/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14438,
+    "title": "Presidential Declaration Amendment of a Major Disaster for the State of Ohio",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24682/presidential-declaration-amendment-of-a-major-disaster-for-the-state-of-ohio",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Small Business Administration",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14439,
+    "title": "Meeting of the Religious Liberty Commission",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24681/meeting-of-the-religious-liberty-commission",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "official_issuer": "Justice Department",
+    "document_type": "Notice",
+    "document_stage": "notice_published",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "n": 14440,
+    "title": "20270368: Teva Pharmaceutical Industries, Ltd.; Samsung Epis Holdings Co., Ltd.",
+    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270368",
+    "published_at": "2026-12-04T18:33:55+00:00",
     "official_issuer": "Federal Trade Commission — HSR Early Termination Notices",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -12,87 +1236,231 @@
     ]
   },
   {
-    "n": 14331,
-    "title": "20270336: Diamondback Energy, Inc.; Double Eagle Energy Holdings V, LLC",
-    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270336",
-    "published_at": "2026-12-04T18:33:49+00:00",
-    "official_issuer": "Federal Trade Commission — HSR Early Termination Notices",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-ftc-df73e297e1"
-    ]
-  },
-  {
-    "n": 14332,
-    "title": "20270339: EnCap Energy Capital Fund XII, L.P.; Diamondback Energy, Inc.",
-    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270339",
-    "published_at": "2026-12-04T18:33:49+00:00",
-    "official_issuer": "Federal Trade Commission — HSR Early Termination Notices",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-ftc-df73e297e1"
-    ]
-  },
-  {
-    "n": 14333,
-    "title": "20270342: BioNTech SE; Scholar Rock Holding Corporation",
-    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270342",
-    "published_at": "2026-12-04T18:33:51+00:00",
-    "official_issuer": "Federal Trade Commission — HSR Early Termination Notices",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-ftc-df73e297e1"
-    ]
-  },
-  {
-    "n": 14334,
-    "title": "20270248: Bold Eagle Acquisition Corp.; REDL Ultimate Holdings, LP",
-    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270248",
-    "published_at": "2026-12-04T18:33:35+00:00",
-    "official_issuer": "Federal Trade Commission — HSR Early Termination Notices",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-ftc-df73e297e1"
-    ]
-  },
-  {
-    "n": 14335,
-    "title": "20270350: Ares Core Infrastructure Fund; KKR Management LLP",
-    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270350",
-    "published_at": "2026-12-04T18:33:53+00:00",
-    "official_issuer": "Federal Trade Commission — HSR Early Termination Notices",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-ftc-df73e297e1"
-    ]
-  },
-  {
-    "n": 14336,
-    "title": "20270274: Axcelis Technologies, Inc.; Veeco Instruments Inc.",
-    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270274",
-    "published_at": "2026-12-04T18:33:37+00:00",
-    "official_issuer": "Federal Trade Commission — HSR Early Termination Notices",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-ftc-df73e297e1"
-    ]
-  },
-  {
-    "n": 14337,
-    "title": "CDER SBIA Chronicles (Podcast)",
-    "url": "http://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/cder-sbia-chronicles-podcast",
-    "published_at": "2026-12-06T14:36:40+00:00",
+    "n": 14441,
+    "title": "Questions and Answers on FDA’s Regulatory Actions on Over-the-Counter Sunscreen",
+    "url": "http://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fdas-regulatory-actions-over-counter-sunscreen",
+    "published_at": "2026-12-07T03:18:51+00:00",
     "official_issuer": "Food and Drug Administration — What's New: Drugs",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
       "us-fda-5696b24295"
+    ]
+  },
+  {
+    "n": 14442,
+    "title": "Commission adopts new EU Merger Guidelines",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2673",
+    "published_at": "2026-12-06T23:00:00+00:00",
+    "official_issuer": "European Commission press and decisions",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "eu-commission-07d4f58ccf"
+    ]
+  },
+  {
+    "n": 14443,
+    "title": "Council adopts new rules to modernise EU legislation on plant reproductive material",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/07/council-adopts-new-rules-to-modernise-eu-legislation-on-plant-reproductive-material/",
+    "published_at": "2026-12-07T08:50:00+00:00",
+    "official_issuer": "Council of the European Union",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "eu-council-9d9e9444da"
+    ]
+  },
+  {
+    "n": 14444,
+    "title": "The EBA consults on Guidelines on supervisory and resolution data requests",
+    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-consults-guidelines-supervisory-and-resolution-data-requests",
+    "published_at": "2026-12-07T08:57:08+00:00",
+    "official_issuer": "European Banking Authority",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "eu-eba-60bdc59843"
+    ]
+  },
+  {
+    "n": 14445,
+    "title": "FCA and Bank of England set out path to tranform UK wholesale markets through tokenisation",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+    "published_at": "2026-12-07T08:30:00+00:00",
+    "official_issuer": "Bank of England",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "uk-boe-4feb372611"
+    ]
+  },
+  {
+    "n": 14447,
+    "title": "RBI releases data on ECB / FCCB / RDB for October 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64139",
+    "published_at": "2026-12-07T15:00:00+00:00",
+    "official_issuer": "Reserve Bank of India",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "in-rbi-cc71120b98"
+    ]
+  },
+  {
+    "n": 14448,
+    "title": "Result of the Second Overnight Variable Rate Repo (VRR) auction held on December 07, 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64138",
+    "published_at": "2026-12-07T12:55:00+00:00",
+    "official_issuer": "Reserve Bank of India",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "in-rbi-cc71120b98"
+    ]
+  },
+  {
+    "n": 14449,
+    "title": "RBI to conduct Second Overnight Variable Rate Repo (VRR) auction under LAF on December 07, 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64137",
+    "published_at": "2026-12-07T11:40:00+00:00",
+    "official_issuer": "Reserve Bank of India",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "in-rbi-cc71120b98"
+    ]
+  },
+  {
+    "n": 14450,
+    "title": "Money Market Operations as on December 06, 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64136",
+    "published_at": "2026-12-07T11:05:00+00:00",
+    "official_issuer": "Reserve Bank of India",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "in-rbi-cc71120b98"
+    ]
+  },
+  {
+    "n": 14451,
+    "title": "Money Market Operations as on December 05, 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64135",
+    "published_at": "2026-12-07T11:00:00+00:00",
+    "official_issuer": "Reserve Bank of India",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "in-rbi-cc71120b98"
+    ]
+  },
+  {
+    "n": 14452,
+    "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 07, 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64134",
+    "published_at": "2026-12-07T10:30:00+00:00",
+    "official_issuer": "Reserve Bank of India",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "in-rbi-cc71120b98"
+    ]
+  },
+  {
+    "n": 14453,
+    "title": "Money Market Operations as on December 04, 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64133",
+    "published_at": "2026-12-07T09:00:00+00:00",
+    "official_issuer": "Reserve Bank of India",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "in-rbi-cc71120b98"
+    ]
+  },
+  {
+    "n": 14454,
+    "title": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
+    "url": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
+    "published_at": "2026-12-06T23:50:00+00:00",
+    "official_issuer": "Bank of Japan",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "jp-boj-d488538690"
+    ]
+  },
+  {
+    "n": 14455,
+    "title": "Bank of Japan's Transactions with the Government (Nov.)",
+    "url": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+    "published_at": "2026-12-06T23:50:00+00:00",
+    "official_issuer": "Bank of Japan",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "jp-boj-d488538690"
+    ]
+  },
+  {
+    "n": 14456,
+    "title": "Market Operations by the Bank of Japan (Nov.)",
+    "url": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+    "published_at": "2026-12-06T23:50:00+00:00",
+    "official_issuer": "Bank of Japan",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "jp-boj-d488538690"
+    ]
+  },
+  {
+    "n": 14458,
+    "title": "2026-12-07 - Data portal - Important monetary policy data, 7 December 2026",
+    "url": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261207_gwd",
+    "published_at": "2026-12-07T09:00:00+00:00",
+    "official_issuer": "Swiss National Bank",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "ch-snb-b0f42db828"
+    ]
+  },
+  {
+    "n": 14459,
+    "title": "2026-12-07 - Data portal - Exchange rate indices, December 2026",
+    "url": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261207_wki",
+    "published_at": "2026-12-07T08:00:00+00:00",
+    "official_issuer": "Swiss National Bank",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "ch-snb-b0f42db828"
+    ]
+  },
+  {
+    "n": 14460,
+    "title": "2026-12-07 - Data portal - IMF SDDS Plus, 7 December 2026",
+    "url": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261207_sddsplus",
+    "published_at": "2026-12-07T08:00:00+00:00",
+    "official_issuer": "Swiss National Bank",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "ch-snb-b0f42db828"
+    ]
+  },
+  {
+    "n": 14461,
+    "title": "Invitation to bid by auction – Reopening of Federal Treasury notes",
+    "url": "https://www.bundesbank.de/en/press/press-releases/federal-securities/invitation-to-bid-by-auction-reopening-of-federal-treasury-notes-1017882",
+    "published_at": "2026-12-07T08:30:00+00:00",
+    "official_issuer": "Deutsche Bundesbank",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "de-bundesbank-027ac4024f"
     ]
   }
 ]

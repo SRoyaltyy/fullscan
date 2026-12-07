@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+    "url": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
+    "native_id": "178591",
+    "published_at": null,
+    "published_raw": "Monday, December 7, 2026 - 08:34",
+    "summary": "UK financial markets could take full advantage of tokenisation under a joint roadmap of 18 initiatives set out by the FCA and the Bank of England (The Bank). Tokenisation can make capital markets more efficient and effective and in doing so could help drive UK economic growth. One estimate suggests it could add up to £33 billion a year to UK GDP by 2035, with two-thirds of that gain outside the financial sector. The roadmap builds on the FCA and the Bank’s shared vision for tokenisation, published in May, supporting the Government’s Wholesale Financial Markets Digital Strategy and its ambition for the UK to lead in digital wholesale markets. The roadmap provides greater clarity on regulation and market infrastructure to help industry turn that ambition into reality. It outlines how the authorities will support tokenisation across the trade lifecycle including:Issuance: a permanent regime for issuing and settling tokenised securities by mid-2028.Use: giving firms greater clarity on safeguarding, operational resilience, collateral and the prudential treatment of tokenised assets, helping firms use tokenised assets in similar ways to traditional assets where possible. Payments and set",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Financial Conduct Authority",
+      "jurisdiction": "UK",
+      "family": "financial_enforcement"
+    },
+    "primary_source_id": "uk-fca-7b9977ec8e",
+    "n": 14446,
+    "first_seen": "2026-12-07T09:52:50.513424+00:00",
+    "last_seen": "2026-12-07T09:52:50.513424+00:00",
+    "source_ids": [
+      "uk-fca-7b9977ec8e"
+    ]
+  },
+  {
+    "title": "State Minister TAKAGI Holds Meeting with the Hon. Roger Cook MLA, Premier of Western Australia",
+    "url": "https://www.meti.go.jp/english/press/2026/11/20261127005.html",
+    "native_id": "https://www.meti.go.jp/english/press/2026/11/20261127005.html",
+    "published_at": null,
+    "published_raw": null,
+    "summary": "",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Japan Ministry of Economy Trade and Industry",
+      "jurisdiction": "JP",
+      "family": "trade_and_industry_policy"
+    },
+    "primary_source_id": "jp-meti-index",
+    "n": 14457,
+    "first_seen": "2026-12-07T09:52:50.513424+00:00",
+    "last_seen": "2026-12-07T09:52:50.513424+00:00",
+    "source_ids": [
+      "jp-meti-index"
+    ]
+  }
+]

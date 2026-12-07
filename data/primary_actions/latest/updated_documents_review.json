@@ -1,26 +1,122 @@
 [
   {
-    "title": "Don’t Be Left Out in the Cold This Holiday Season with Unsafe Presents: Buy from Trusted Sources",
-    "url": "https://www.cpsc.gov/Newsroom/News-Releases/2026/Dont-Be-Left-Out-in-the-Cold-This-Holiday-Season-with-Unsafe-Presents-Buy-from-Trusted-Sources",
-    "native_id": "https://www.cpsc.gov/_6d039050-7fba-4cdf-8361-f7db2f5e3963",
-    "published_at": null,
-    "published_raw": "Tue, 12/09/2025 - 12:00",
-    "summary": "CPSC Reminds Consumers to Shop Safely This Holiday Season",
+    "title": "Amounts Outstanding in the Call Money Market (Nov.)",
+    "url": "http://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
+    "native_id": "http://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
+    "published_at": "2026-12-07T06:00:00+00:00",
+    "published_raw": "Mon, 07 Dec 2026 15:00:00 +0900",
+    "summary": "",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Consumer Product Safety Commission",
-      "jurisdiction": "US",
-      "family": "product_safety"
+      "issuer": "Bank of Japan",
+      "jurisdiction": "JP",
+      "family": "monetary_operations"
     },
-    "primary_source_id": "us-cpsc-08fe06e2e6",
-    "n": 3537,
-    "first_seen": "2026-10-16T10:36:18.842579+00:00",
-    "last_seen": "2026-12-06T21:19:00.789717+00:00",
+    "primary_source_id": "jp-boj-d488538690",
+    "n": 9283,
+    "first_seen": "2026-11-09T08:00:48.097881+00:00",
+    "last_seen": "2026-12-07T09:52:50.513424+00:00",
     "source_ids": [
-      "us-cpsc-08fe06e2e6"
+      "jp-boj-d488538690"
+    ]
+  },
+  {
+    "title": "Consumption Activity Index",
+    "url": "http://www.boj.or.jp/en/research/research_data/cai/index.htm",
+    "native_id": "http://www.boj.or.jp/en/research/research_data/cai/index.htm",
+    "published_at": "2026-12-07T05:00:00+00:00",
+    "published_raw": "Mon, 07 Dec 2026 14:00:00 +0900",
+    "summary": "",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Bank of Japan",
+      "jurisdiction": "JP",
+      "family": "monetary_operations"
+    },
+    "primary_source_id": "jp-boj-d488538690",
+    "n": 9284,
+    "first_seen": "2026-11-09T08:00:48.097881+00:00",
+    "last_seen": "2026-12-07T09:52:50.513424+00:00",
+    "source_ids": [
+      "jp-boj-d488538690"
+    ]
+  },
+  {
+    "title": "Withdrawn Guidances | Biologics",
+    "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/withdrawn-guidances-biologics",
+    "native_id": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/withdrawn-guidances-biologics",
+    "published_at": "2026-12-07T03:24:37+00:00",
+    "published_raw": "Sun, 06 Dec 2026 22:24:37 EST",
+    "summary": "This page displays withdrawn CBER guidance documents",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
+      "jurisdiction": "US",
+      "family": "product_permissions_and_safety"
+    },
+    "primary_source_id": "us-fda-03f7703006",
+    "n": 13522,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-07T09:52:50.513424+00:00",
+    "source_ids": [
+      "us-fda-03f7703006"
+    ]
+  },
+  {
+    "title": "Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II | Draft Guidance for Industry",
+    "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-testing-blood-donations-human-t-lymphotropic-viruses-i-and-ii-draft-guidance",
+    "native_id": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-testing-blood-donations-human-t-lymphotropic-viruses-i-and-ii-draft-guidance",
+    "published_at": "2026-12-07T03:29:55+00:00",
+    "published_raw": "Sun, 06 Dec 2026 22:29:55 EST",
+    "summary": "We, FDA, are providing you, blood establishments that collect blood and blood components, with FDA’s revised recommendations for testing blood and blood component donations for human T-lymphotropic virus, types I and II (collectively referred to as HTLV1) to reduce the risk of...",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
+      "jurisdiction": "US",
+      "family": "product_permissions_and_safety"
+    },
+    "primary_source_id": "us-fda-03f7703006",
+    "n": 13524,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-07T09:52:50.513424+00:00",
+    "source_ids": [
+      "us-fda-03f7703006"
+    ]
+  },
+  {
+    "title": "Model-Informed Drug Development Paired Meeting Program",
+    "url": "http://www.fda.gov/drugs/development-resources/model-informed-drug-development-paired-meeting-program",
+    "native_id": "http://www.fda.gov/drugs/development-resources/model-informed-drug-development-paired-meeting-program",
+    "published_at": "2026-12-07T03:14:15+00:00",
+    "published_raw": "Sun, 06 Dec 2026 22:14:15 EST",
+    "summary": "FDA is conducting a MIDD Pilot Program to facilitate the development and application of exposure-based, biological, and statistical models derived from preclinical and clinical data sources, referred to as MIDD approaches.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Food and Drug Administration — What's New: Drugs",
+      "jurisdiction": "US",
+      "family": "product_permissions_and_safety"
+    },
+    "primary_source_id": "us-fda-5696b24295",
+    "n": 14113,
+    "first_seen": "2026-12-04T13:33:50.301777+00:00",
+    "last_seen": "2026-12-07T09:52:50.513424+00:00",
+    "source_ids": [
+      "us-fda-5696b24295"
     ]
   }
 ]

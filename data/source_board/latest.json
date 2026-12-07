@@ -1,6 +1,6 @@
 {
- "date": "2026-12-06",
- "generated_at": "2026-12-06T21:19:10.695593+00:00",
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T09:53:00.978410+00:00",
  "catalog": {
   "generated_at": "2026-12-05T21:18:27.108065+00:00",
   "channels": 365,
@@ -34,42 +34,57 @@
   }
  },
  "collect": {
-  "generated_at": "2026-12-06T21:19:00.789717+00:00",
+  "generated_at": "2026-12-07T09:52:50.513424+00:00",
   "enabled_sources": 114,
   "sources_ok": 114,
   "sources_failed": 0,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 2182,
-   "old": 1575,
+   "observed": 1610,
+   "old": 1102,
    "future": 2,
-   "undated": 297,
-   "new": 8,
-   "duplicates": 597
+   "undated": 288,
+   "new": 124,
+   "duplicates": 382
   },
-  "current_dated_documents": 380
+  "current_dated_documents": 311
  },
  "new_today": {
-  "count": 8,
+  "count": 124,
   "by_source": {
-   "us-ftc-df73e297e1": 7,
-   "us-fda-5696b24295": 1
+   "us-federal-register": 102,
+   "in-rbi-cc71120b98": 7,
+   "jp-boj-d488538690": 3,
+   "ch-snb-b0f42db828": 3,
+   "us-ftc-df73e297e1": 1,
+   "us-fda-5696b24295": 1,
+   "eu-commission-07d4f58ccf": 1,
+   "eu-council-9d9e9444da": 1,
+   "eu-eba-60bdc59843": 1,
+   "uk-boe-4feb372611": 1,
+   "uk-fca-7b9977ec8e": 1,
+   "jp-meti-index": 1,
+   "de-bundesbank-027ac4024f": 1
   },
   "by_class": {
-   "watch": 7,
-   "high": 1
+   "routine": 82,
+   "high": 23,
+   "noise": 1,
+   "watch": 18
   }
  },
  "parsed_today": {
-  "count": 1,
+  "count": 50,
   "by_class": {
-   "watch": 1
+   "high": 22,
+   "routine": 11,
+   "watch": 17
   }
  },
  "n_failures": 0,
  "dates": [
-  "2026-12-06"
+  "2026-12-07"
  ],
- "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2026-12-06.json",
+ "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2026-12-07.json",
  "pages": "https://sroyaltyy.github.io/fullscan/dashboard/source-board/"
 }
