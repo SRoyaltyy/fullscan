@@ -1,17 +1,16 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T05:06:27.279759-05:00",
+  "generated_at": "2026-12-07T05:06:45.784653-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
     "MISSING General predict MD `01_daily/general/2026-12-07_predict.md` \u2014 missing",
-    "MISSING News actions JSON `01_daily/news/2026-12-07_actions.json` \u2014 missing",
     "MISSING News judge MD `01_daily/news/2026-12-07_judge.md` \u2014 missing"
   ],
   "counts": {
     "ok": 4,
-    "partial": 3,
-    "fail": 1,
+    "partial": 4,
+    "fail": 0,
     "n": 8
   },
   "processes": [
@@ -183,7 +182,7 @@
       "inputs_ready": true,
       "n_req_ok": 2,
       "n_req": 9,
-      "n_opt_ok": 1,
+      "n_opt_ok": 2,
       "n_opt": 14,
       "files": [
         {
@@ -294,11 +293,16 @@
           "name": "News actions JSON",
           "path": "01_daily/news/2026-12-07_actions.json",
           "role": "optional",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "OK",
+          "reason": "",
+          "size": 80393,
+          "said": "114 ticker actions \u00b7 8 events \u00b7 4430 headlines \u00b7 DAL SELL, UAL SELL, AAL SELL, ALK SELL, LUV SELL, SKYW SELL, ALGT SELL, ULCC SELL",
+          "bullets": [
+            "SELL DAL",
+            "SELL UAL",
+            "SELL AAL",
+            "SELL ALK"
+          ]
         },
         {
           "key": "general",
@@ -577,8 +581,8 @@
       "key": "catalyst",
       "name": "Catalyst dossiers",
       "yaml": "catalyst_daily.yml",
-      "status": "FAIL",
-      "inputs_ready": false,
+      "status": "PARTIAL",
+      "inputs_ready": true,
       "n_req_ok": 0,
       "n_req": 0,
       "n_opt_ok": 0,
@@ -589,11 +593,16 @@
           "name": "News actions JSON",
           "path": "01_daily/news/2026-12-07_actions.json",
           "role": "input",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "OK",
+          "reason": "",
+          "size": 80393,
+          "said": "114 ticker actions \u00b7 8 events \u00b7 4430 headlines \u00b7 DAL SELL, UAL SELL, AAL SELL, ALK SELL, LUV SELL, SKYW SELL, ALGT SELL, ULCC SELL",
+          "bullets": [
+            "SELL DAL",
+            "SELL UAL",
+            "SELL AAL",
+            "SELL ALK"
+          ]
         },
         {
           "key": "in_digest",
@@ -622,8 +631,17 @@
           "bullets": []
         }
       ],
-      "said": "",
-      "bullets": []
+      "said": "114 ticker actions \u00b7 8 events \u00b7 4430 headlines \u00b7 DAL SELL, UAL SELL, AAL SELL, ALK SELL, LUV SELL, SKYW SELL, ALGT SELL, ULCC SELL",
+      "bullets": [
+        "SELL DAL",
+        "SELL UAL",
+        "SELL AAL",
+        "SELL ALK",
+        "SELL LUV",
+        "SELL SKYW",
+        "SELL ALGT",
+        "SELL ULCC"
+      ]
     },
     {
       "key": "stock_book",
@@ -663,11 +681,16 @@
           "name": "News actions JSON",
           "path": "01_daily/news/2026-12-07_actions.json",
           "role": "input",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "OK",
+          "reason": "",
+          "size": 80393,
+          "said": "114 ticker actions \u00b7 8 events \u00b7 4430 headlines \u00b7 DAL SELL, UAL SELL, AAL SELL, ALK SELL, LUV SELL, SKYW SELL, ALGT SELL, ULCC SELL",
+          "bullets": [
+            "SELL DAL",
+            "SELL UAL",
+            "SELL AAL",
+            "SELL ALK"
+          ]
         },
         {
           "key": "in_digest",
@@ -1165,6 +1188,31 @@
         }
       ],
       "preview": "raw=4431 usable=491 single=186 \u00b7 2007 - 2027 FOMC / NFP / CPI / PPI / OPEX / News Highlighter \u2014 Indicator by Stok | Reuters reports China attempted to intercept a missile from space - \u0412\u043e\u0435\u043d\u043d\u043e\u0435 \u0434\u0435\u043b\u043e | China Space Technology | Satellite Missile Test | Shiyan-33 | Reuters - Aaj News | China Space Technology | Satellite Missile Test | Shiyan-33 | Reuters - Aaj News | Trump calls for \u2018giant\u2019 rate cut ahead of Federal Reserve meeting \u00b7 # News Parse v2 \u2014 2026-12-07T05:06:17.733075-05:00\nWindow\u224848h | news_mode=on | raw=4431 | usable=491 | single_name=186 | noise_dropped=3663\nusable polarity={'+': 60, '-': 91, 'mixed': 0, 'neutral': 340}"
+    },
+    {
+      "key": "news_actions",
+      "title": "News actions",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T05:06:45.012256-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-12-07_actions.json",
+          "ok": true,
+          "reason": "",
+          "size": 80393,
+          "preview": "keys: generated_at, hours, raw_headlines, news_source, news_mode, unique_events, universe_rows, interactions, reasoned_events, edge_actions, ticker_actions, judge_tickers"
+        },
+        {
+          "path": "01_daily/news/2026-12-07_actions.md",
+          "ok": true,
+          "reason": "",
+          "size": 17313,
+          "preview": "# News \u2192 Actions v4 (full framework) \u2014 2026-12-07T05:06:44.999162-05:00\nraw=4430 unique_events=8 tickers=114"
+        }
+      ],
+      "preview": "keys: generated_at, hours, raw_headlines, news_source, news_mode, unique_events, universe_rows, interactions, reasoned_events, edge_actions, ticker_actions, judge_tickers \u00b7 # News \u2192 Actions v4 (full framework) \u2014 2026-12-07T05:06:44.999162-05:00\nraw=4430 unique_events=8 tickers=114"
     }
   ],
   "href": {

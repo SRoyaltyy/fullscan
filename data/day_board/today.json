@@ -1,12 +1,12 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T05:06:27.279759-05:00",
+  "generated_at": "2026-12-07T05:06:45.784653-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
     "ok": 4,
-    "partial": 3,
-    "fail": 1,
+    "partial": 4,
+    "fail": 0,
     "n": 8
   },
   "buy_1d": [],
@@ -15,31 +15,6 @@
   "general": {},
   "sectors": {},
   "lands": [
-    {
-      "key": "finviz_digest",
-      "title": "Finviz digest",
-      "date": "2026-12-07",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-12-07T05:04:21.583968-05:00",
-      "files": [
-        {
-          "path": "01_daily/news/2026-12-07_finviz_digest.json",
-          "ok": true,
-          "reason": "",
-          "size": 98571,
-          "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample"
-        },
-        {
-          "path": "01_daily/news/2026-12-07_finviz_digest.md",
-          "ok": true,
-          "reason": "",
-          "size": 11929,
-          "preview": "# Finviz Daily Digest \u2014 2026-12-07\n_Generated 2026-12-07T04:50:24.801986-05:00 \u00b7 export=data/exports/finviz_2026-12-04.csv \u00b7 ticker digests=1097 \u00b7 high-signal=230_"
-        }
-      ],
-      "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample \u00b7 # Finviz Daily Digest \u2014 2026-12-07\n_Generated 2026-12-07T04:50:24.801986-05:00 \u00b7 export=data/exports/finviz_2026-12-04.csv \u00b7 ticker digests=1097 \u00b7 high-signal=230_"
-    },
     {
       "key": "map_heat",
       "title": "Map heat tables",
@@ -200,6 +175,31 @@
         }
       ],
       "preview": "raw=4431 usable=491 single=186 \u00b7 2007 - 2027 FOMC / NFP / CPI / PPI / OPEX / News Highlighter \u2014 Indicator by Stok | Reuters reports China attempted to intercept a missile from space - \u0412\u043e\u0435\u043d\u043d\u043e\u0435 \u0434\u0435\u043b\u043e | China Space Technology | Satellite Missile Test | Shiyan-33 | Reuters - Aaj News | China Space Technology | Satellite Missile Test | Shiyan-33 | Reuters - Aaj News | Trump calls for \u2018giant\u2019 rate cut ahead of Federal Reserve meeting \u00b7 # News Parse v2 \u2014 2026-12-07T05:06:17.733075-05:00\nWindow\u224848h | news_mode=on | raw=4431 | usable=491 | single_name=186 | noise_dropped=3663\nusable polarity={'+': 60, '-': 91, 'mixed': 0, 'neutral': 340}"
+    },
+    {
+      "key": "news_actions",
+      "title": "News actions",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T05:06:45.012256-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-12-07_actions.json",
+          "ok": true,
+          "reason": "",
+          "size": 80393,
+          "preview": "keys: generated_at, hours, raw_headlines, news_source, news_mode, unique_events, universe_rows, interactions, reasoned_events, edge_actions, ticker_actions, judge_tickers"
+        },
+        {
+          "path": "01_daily/news/2026-12-07_actions.md",
+          "ok": true,
+          "reason": "",
+          "size": 17313,
+          "preview": "# News \u2192 Actions v4 (full framework) \u2014 2026-12-07T05:06:44.999162-05:00\nraw=4430 unique_events=8 tickers=114"
+        }
+      ],
+      "preview": "keys: generated_at, hours, raw_headlines, news_source, news_mode, unique_events, universe_rows, interactions, reasoned_events, edge_actions, ticker_actions, judge_tickers \u00b7 # News \u2192 Actions v4 (full framework) \u2014 2026-12-07T05:06:44.999162-05:00\nraw=4430 unique_events=8 tickers=114"
     }
   ],
   "day_board": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"
