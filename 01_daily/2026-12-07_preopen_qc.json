@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T05:04:29.309389-05:00",
+  "generated_at": "2026-12-07T05:06:17.920606-05:00",
   "items": [
     {
       "ok": false,
@@ -36,14 +36,14 @@
       "missing_markers": []
     },
     {
-      "ok": false,
+      "ok": true,
       "kind": "news_parse",
       "path": "01_daily/news/2026-12-07_parsed.json",
-      "reason": "missing",
-      "size": 0,
+      "reason": "",
+      "size": 3236787,
       "carried": false,
       "timeout": false,
-      "empty": true,
+      "empty": false,
       "missing_markers": []
     },
     {
