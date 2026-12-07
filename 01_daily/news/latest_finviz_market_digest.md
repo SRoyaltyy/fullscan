@@ -1,22 +1,22 @@
-# Finviz homepage market digest — 2026-12-04
+# Finviz homepage market digest — 2026-12-07
 
-**Generated:** 2026-12-04T05:06:32.625396-05:00 (America/New_York)
+**Generated:** 2026-12-07T04:50:34.384691-05:00 (America/New_York)
 **Source:** `live`
-**Banner:** US stock futures point to a gap-down open as tech and AI names weaken on OpenAI revenue report ahead of key November jobs data
+**Banner:** US futures point to a mildly higher open in a quiet session as traders look ahead to Fed decision and CPI amid ongoing AI-related caution overseas
 **Prior close:** SPX —  Nasdaq —  Dow —
 **SPX:** —  **Nasdaq:** —  **Dow:** —
 **Oil:** —
-**CPI/Fed:** —
-**Leaders:** QXL, RACC, AIFC, KNOP, TORO
-**Next session:** housing no · retail no · Fed no
-**Earnings slate:** —
+**CPI/Fed:** and CPI release
+**Leaders:** MOD, MOMO, TOL, NVDA
+**Next session:** housing no · retail no · Fed yes
+**Earnings slate:** TOL
 **Geo/grain:** —
-**Clock legal for:** 2026-12-04
+**Clock legal for:** 2026-12-07
 **Clock use:** `same_morning`
 
 ## Clock
 
-Capture is **before 09:30 ET on this date**, so it is legal for that morning's Pre-Open (`clock_legal_for` = 2026-12-04).
+Capture is **before 09:30 ET on this date**, so it is legal for that morning's Pre-Open (`clock_legal_for` = 2026-12-07).
 
 Homepage `$MARKET` prose — **not** `YYYY-MM-DD_finviz_digest.md` (quote-page headlines + ticker blurbs). Capture only. Not wired into tape_anchor / predict / #210.
 
@@ -24,22 +24,24 @@ Homepage `$MARKET` prose — **not** `YYYY-MM-DD_finviz_digest.md` (quote-page h
 
 - **Prior close:** SPX — · Nasdaq — · Dow —
 - **Oil:** —
-- **CPI / Fed-odds:** —
-- **Named leaders:** QXL, RACC, AIFC, KNOP, TORO
-- **Next-session calendar:** housing no · retail no · Fed no
-- **Earnings slate:** —
+- **CPI / Fed-odds:** and CPI release
+- **Named leaders:** MOD, MOMO, TOL, NVDA
+- **Next-session calendar:** housing no · retail no · Fed yes
+  - Today’s US economic calendar features a 3-year Treasury note auction at 1:00 PM ET and consumer credit data at 3:00 PM ET
+  - Investors look ahead to this week’s Federal Reserve decision and CPI release
+- **Earnings slate:** TOL
 - **Geo / grain:** —
 
 ## Narrative
 
-**US stock futures point to a gap-down open as tech and AI names weaken on OpenAI revenue report ahead of key November jobs data**
+**US futures point to a mildly higher open in a quiet session as traders look ahead to Fed decision and CPI amid ongoing AI-related caution overseas**
 
-- Quantum X Labs (QXL) jumps about 4% in pre-market trading after announcing a breakthrough in quantum-native encryption technology amid concerns that AI could threaten existing encryption standards
-- Research Alliance Corp III (RACC) climbs sharply pre-market with no clear catalyst identified, as retail flow in the illiquid SPAC drives spikes while the Oak Hill Bio deal remains pending
-- AI Financial (AIFC) trades lower pre-market on reverse-split and potential delisting concerns
-- Nasdaq 100 Futures (@NQ) are off about 2.08%, S&P 500 Futures (@ES) are down 0.95%, Dow Jones Futures (@YM) are 0.24% lower, and Russell 2000 Futures (@ER2) are down 0.62% as technology and AI-related names come under pressure
-- The Wall Street Journal reports that OpenAI is missing internal Q4 revenue targets by nearly 20%, with annualized revenue stalled near $50 billion, pressuring AI-exposed stocks globally
-- Bitcoin (@BTC) continues sliding toward $50,000 as worries over AI-driven risks to current encryption spur flows into quantum-safe assets
-- The November U.S. jobs report is due at 8:30 AM ET, covering nonfarm payrolls, the unemployment rate, and hourly earnings, and is expected to drive volatility in rate expectations and sector rotation out of AI-exposed names into quantum-safe and defensive areas
-- Asian markets traded broadly lower overnight, with the Nikkei (@NKD) down roughly 2.4% on the OpenAI news, while European shares trade mixed
-- Pre-market earnings are light, with KNOP (KNOP) reporting fiscal Q3 results that beat EPS and revenue estimates and TORO (TORO) scheduled to report, and no major corporate releases highlighted
+- Modexus Solutions (MOD) (formerly Modine) jumps more than 50% pre-market after Bloomberg reports Samsung is in advanced talks for an approximately $15 billion all-cash acquisition of the data-center cooling specialist
+- S&P 500 futures (@ES) rise 0.17%, Dow Jones futures (@YM) gain 0.24%, Nasdaq 100 futures (@NQ) are roughly unchanged, and Russell 2000 futures (@ER2) climb 0.18%
+- Hello Group (MOMO) reported Q3 revenue down 9% year over year and forecast Q4 revenue to decline 13%–16.9% year over year
+- Toll Brothers (TOL) is set to report earnings after the close
+- Today’s US economic calendar features a 3-year Treasury note auction at 1:00 PM ET and consumer credit data at 3:00 PM ET
+- Investors look ahead to this week’s Federal Reserve decision and CPI release
+- European shares edge lower, with tech and industrials under pressure amid ongoing caution on AI-related stocks after Nvidia (NVDA) shares fell on reports that hackers exploited a vulnerability in Nvidia (NVDA) GPU drivers
+- Asian markets trade lower as AI sector caution weighs on regional indices
+- No major new geopolitical or commodity catalysts, nor other significant US-specific catalysts, have emerged since early this morning
