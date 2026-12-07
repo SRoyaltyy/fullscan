@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T18:55:39.819856-05:00",
+  "generated_at": "2026-12-07T18:55:50.391823-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
@@ -1525,125 +1525,120 @@
       "preview": "4994 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
     },
     {
-      "key": "weather",
-      "title": "Weather / regime",
+      "key": "live_boards",
+      "title": "Live 1d BUY/SELL strip",
       "date": "2026-12-07",
       "ok": true,
       "pushed": true,
-      "at": "2026-12-07T18:47:49.278624-05:00",
+      "at": "2026-12-07T18:55:49.359876-05:00",
       "files": [
         {
-          "path": "01_daily/weather/2026-12-07_weather.json",
+          "path": "data/day_board/today.json",
           "ok": true,
           "reason": "",
-          "size": 9465,
-          "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 2.21, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 0.56, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -1.03, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.425, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 1.375, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 0.12, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 2.0300000000000002, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 2.68, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}"
-        },
-        {
-          "path": "01_daily/weather/2026-12-07_weather.md",
-          "ok": true,
-          "reason": "",
-          "size": 5163,
-          "preview": "# Weather report \u2014 2026-12-07\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
-        },
-        {
-          "path": "01_daily/weather/2026-12-07_weather.after-freeze-1.json",
-          "ok": true,
-          "reason": "",
-          "size": 9644,
-          "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 2.21, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 0.56, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -1.03, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.425, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 1.375, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 0.12, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 2.0300000000000002, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 2.68, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}"
-        }
-      ],
-      "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 2.21, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 0.56, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -1.03, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.425, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 1.375, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 0.12, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 2.0300000000000002, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 2.68, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'} \u00b7 # Weather report \u2014 2026-12-07\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade. \u00b7 weather sectors 11 \u00b7 Basic Materials={'score': 2.21, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 0.56, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -1.03, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.425,"
-    },
-    {
-      "key": "join",
-      "title": "Join / match rank",
-      "date": "2026-12-07",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-12-07T18:48:00.861686-05:00",
-      "files": [
-        {
-          "path": "data/join/2026-12-07_ranked.csv",
-          "ok": true,
-          "reason": "",
-          "size": 2191298,
-          "preview": "5889 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 GCT, REGN, ONC, LLY, CDNA"
-        }
-      ],
-      "preview": "5889 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 GCT, REGN, ONC, LLY, CDNA"
-    },
-    {
-      "key": "peer_rs",
-      "title": "Peer RS",
-      "date": "2026-12-07",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-12-07T18:48:08.321806-05:00",
-      "files": [
-        {
-          "path": "data/peers/2026-12-07_peer_rs.csv",
-          "ok": true,
-          "reason": "",
-          "size": 804808,
-          "preview": "4994 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
-        }
-      ],
-      "preview": "4994 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
-    },
-    {
-      "key": "stock_book",
-      "title": "Stock book + green",
-      "date": "2026-12-07",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-12-07T18:55:37.421496-05:00",
-      "files": [
-        {
-          "path": "data/stock_book/2026-12-07_stock_book.json",
-          "ok": true,
-          "reason": "",
-          "size": 1458624,
-          "preview": "1d BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS"
-        },
-        {
-          "path": "data/stock_book/2026-12-07_green.json",
-          "ok": true,
-          "reason": "",
-          "size": 585,
-          "preview": "green 0 \u00b7 "
-        },
-        {
-          "path": "data/stock_book/2026-12-07_input_health.json",
-          "ok": true,
-          "reason": "",
-          "size": 2616,
-          "preview": "keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst"
-        },
-        {
-          "path": "data/stock_book/2026-12-07_suggestions.json",
-          "ok": true,
-          "reason": "",
-          "size": 12096,
+          "size": 14040,
           "preview": "2026-12-07 BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS"
         },
         {
-          "path": "data/stock_book/latest_suggestions.json",
+          "path": "data/day_board/latest.json",
           "ok": true,
           "reason": "",
-          "size": 12096,
+          "size": 1116,
+          "preview": "keys: date, generated_at, overall, ranker_ready, counts, dates, href, pages"
+        },
+        {
+          "path": "data/day_board/2026-12-07.after-freeze-1.json",
+          "ok": true,
+          "reason": "",
+          "size": 76325,
+          "preview": "keys: date, generated_at, overall, ranker_ready, blockers, counts, processes, news_mode, news_mode_reason, selections, lands, href"
+        },
+        {
+          "path": "data/day_board/2026-12-07_tickets.json",
+          "ok": true,
+          "reason": "",
+          "size": 40109,
           "preview": "2026-12-07 BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS"
         },
         {
-          "path": "01_daily/2026-12-07_stock_book.md",
+          "path": "data/day_board/strategy_tickets.json",
           "ok": true,
           "reason": "",
-          "size": 80799,
-          "preview": "# Stock book \u2014 2026-12-07\n_Generated 2026-12-07T18:48:19.261819-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+          "size": 884430,
+          "preview": "keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open"
+        },
+        {
+          "path": "data/day_board/2026-12-07_strategy_tickets.json",
+          "ok": true,
+          "reason": "",
+          "size": 884430,
+          "preview": "keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open"
+        },
+        {
+          "path": "data/factor_mine/morning_look/2026-12-07.json",
+          "ok": true,
+          "reason": "",
+          "size": 163129,
+          "preview": "keys: asof_commit, asof_committed_at, cutoff_et, date, n, read_from, rows"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-25.json",
+          "ok": true,
+          "reason": "",
+          "size": 1280933,
+          "preview": "2026-12-07 BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS"
+        },
+        {
+          "path": "data/factor_mine/strategy_tickets.json",
+          "ok": true,
+          "reason": "",
+          "size": 884430,
+          "preview": "keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open"
+        },
+        {
+          "path": "dashboard/factor-mine/today.json",
+          "ok": true,
+          "reason": "",
+          "size": 40109,
+          "preview": "2026-12-07 BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS"
+        },
+        {
+          "path": "dashboard/factor-mine/strategy_tickets.json",
+          "ok": true,
+          "reason": "",
+          "size": 884430,
+          "preview": "keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open"
+        },
+        {
+          "path": "dashboard/factor-mine/today_strategies.json",
+          "ok": true,
+          "reason": "",
+          "size": 884430,
+          "preview": "keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open"
+        },
+        {
+          "path": "dashboard/today_strategies.json",
+          "ok": true,
+          "reason": "",
+          "size": 1280933,
+          "preview": "2026-12-07 BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS"
+        },
+        {
+          "path": "data/day_board/hold_live_px.json",
+          "ok": true,
+          "reason": "",
+          "size": 1591,
+          "preview": "keys: date, generated_at, featured, quote, banner, clock_rule, sleeves, n_lots, looker"
+        },
+        {
+          "path": "dashboard/factor-mine/hold_live_px.json",
+          "ok": true,
+          "reason": "",
+          "size": 1591,
+          "preview": "keys: date, generated_at, featured, quote, banner, clock_rule, sleeves, n_lots, looker"
         }
       ],
-      "preview": "1d BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS \u00b7 green 0 \u00b7  \u00b7 keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst \u00b7 2026-12-07 BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS \u00b7 2026-12-07 BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS \u00b7 # Stock book \u2014 2026-12-07\n_Generated 2026-12-07T18:48:19.261819-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+      "preview": "2026-12-07 BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS \u00b7 keys: date, generated_at, overall, ranker_ready, counts, dates, href, pages \u00b7 keys: date, generated_at, overall, ranker_ready, blockers, counts, processes, news_mode, news_mode_reason, selections, lands, href \u00b7 2026-12-07 BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS \u00b7 keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open \u00b7 keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open \u00b7 keys: asof_commit, asof_committed_at, cutoff_et, date, n, read_from, rows \u00b7 2026-12-07 BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS \u00b7 keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open \u00b7 2026-12-07 BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS \u00b7 keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open \u00b7 keys: date, generated_at, n, n_ok, families, stra"
     }
   ],
   "href": {
@@ -1654,41 +1649,9 @@
   },
   "frozen_write_skips": [
     {
-      "path": "01_daily/2026-12-07_preopen_qc.json",
-      "at": "2026-12-07T18:45:14-05:00",
-      "commit_msg": "auto: pre-open leftover sweep [2026-12-07_2345]",
-      "workflow": "Pre-Open ALL (predictive one-shot)",
-      "run_id": "47943826749",
-      "manifest": "research/input_freeze/2026-12-07/manifest.json"
-    },
-    {
       "path": "data/day_board/2026-12-07.json",
-      "at": "2026-12-07T18:47:50-05:00",
-      "commit_msg": "auto: land weather [2026-12-07]",
-      "workflow": "Pre-Open ALL (predictive one-shot)",
-      "run_id": "47943826749",
-      "manifest": "research/input_freeze/2026-12-07/manifest.json"
-    },
-    {
-      "path": "data/day_board/2026-12-07.json",
-      "at": "2026-12-07T18:48:02-05:00",
-      "commit_msg": "auto: land join [2026-12-07]",
-      "workflow": "Pre-Open ALL (predictive one-shot)",
-      "run_id": "47943826749",
-      "manifest": "research/input_freeze/2026-12-07/manifest.json"
-    },
-    {
-      "path": "data/day_board/2026-12-07.json",
-      "at": "2026-12-07T18:48:09-05:00",
-      "commit_msg": "auto: land peer_rs [2026-12-07]",
-      "workflow": "Pre-Open ALL (predictive one-shot)",
-      "run_id": "47943826749",
-      "manifest": "research/input_freeze/2026-12-07/manifest.json"
-    },
-    {
-      "path": "data/day_board/2026-12-07.json",
-      "at": "2026-12-07T18:55:42-05:00",
-      "commit_msg": "auto: land stock_book [2026-12-07]",
+      "at": "2026-12-07T18:55:51-05:00",
+      "commit_msg": "auto: land live_boards [2026-12-07]",
       "workflow": "Pre-Open ALL (predictive one-shot)",
       "run_id": "47943826749",
       "manifest": "research/input_freeze/2026-12-07/manifest.json"
