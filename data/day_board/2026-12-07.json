@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T18:48:01.824681-05:00",
+  "generated_at": "2026-12-07T18:48:09.260129-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
@@ -1516,6 +1516,24 @@
         }
       ],
       "preview": "5889 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 GCT, REGN, ONC, LLY, CDNA"
+    },
+    {
+      "key": "peer_rs",
+      "title": "Peer RS",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T18:48:08.321806-05:00",
+      "files": [
+        {
+          "path": "data/peers/2026-12-07_peer_rs.csv",
+          "ok": true,
+          "reason": "",
+          "size": 804808,
+          "preview": "4994 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
+        }
+      ],
+      "preview": "4994 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
     }
   ],
   "href": {
@@ -1545,6 +1563,14 @@
       "path": "data/day_board/2026-12-07.json",
       "at": "2026-12-07T18:48:02-05:00",
       "commit_msg": "auto: land join [2026-12-07]",
+      "workflow": "Pre-Open ALL (predictive one-shot)",
+      "run_id": "47943826749",
+      "manifest": "research/input_freeze/2026-12-07/manifest.json"
+    },
+    {
+      "path": "data/day_board/2026-12-07.json",
+      "at": "2026-12-07T18:48:09-05:00",
+      "commit_msg": "auto: land peer_rs [2026-12-07]",
       "workflow": "Pre-Open ALL (predictive one-shot)",
       "run_id": "47943826749",
       "manifest": "research/input_freeze/2026-12-07/manifest.json"
