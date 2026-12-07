@@ -1,6 +1,6 @@
 {
- "date": "2026-12-04",
- "generated_at": "2026-12-04T17:11:51.472091-05:00",
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T04:48:57.322797-05:00",
  "stance_vocabulary": [
   "favorable",
   "neutral",
@@ -8,109 +8,107 @@
   "unknown"
  ],
  "signals": {
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "risk": "unknown",
   "yields_score": null,
   "fed_score": null,
   "dollar_oil_score": null,
   "futures_score": null,
-  "yields": "flat",
-  "yields_source": "fred_dgs10",
-  "dgs10_delta_1d": 0.01,
-  "dgs10_current": 5.08,
+  "yields": "unknown",
+  "yields_source": "llm_factor_fallback",
   "dollar": "flat",
   "dollar_source": "dxy",
-  "dxy_pct_1d": -0.09,
-  "vix_ratio": 0.961,
-  "vix_spot": 21.67,
-  "vix_delta_1d": 3.21,
+  "dxy_pct_1d": -0.14,
+  "vix_ratio": 0.95,
+  "vix_spot": 21.41,
+  "vix_delta_1d": -0.26,
   "vix_ratio_source": "vix/vix3m",
-  "vix": "spiking",
-  "oil_pct_1d": -1.53,
-  "oil": "falling",
+  "vix": "calm",
+  "oil_pct_1d": 0.54,
+  "oil": "flat",
   "fear_greed": null,
   "fear_greed_label": null,
   "regime_corr": 0.704,
   "sectors": {
    "Basic Materials": {
-    "score": 6.89,
+    "score": 2.21,
     "dir": "up",
     "conf": 0.4,
     "source": "finviz_week"
    },
    "Communication Services": {
-    "score": 1.885,
-    "dir": "up",
+    "score": 0.56,
+    "dir": "flat",
     "conf": 0.4,
     "source": "finviz_week"
    },
    "Consumer Cyclical": {
-    "score": -0.28,
+    "score": -1.03,
     "dir": "flat",
     "conf": 0.4,
     "source": "finviz_week"
    },
    "Consumer Defensive": {
-    "score": 0.76,
+    "score": 0.425,
     "dir": "flat",
     "conf": 0.4,
     "source": "finviz_week"
    },
    "Energy": {
-    "score": 3.51,
-    "dir": "up",
+    "score": 1.375,
+    "dir": "flat",
     "conf": 0.4,
     "source": "finviz_week"
    },
    "Financial": {
-    "score": 1.37,
+    "score": 0.12,
     "dir": "flat",
     "conf": 0.4,
     "source": "finviz_week"
    },
    "Healthcare": {
-    "score": 3.775,
+    "score": 2.0300000000000002,
     "dir": "up",
     "conf": 0.4,
     "source": "finviz_week"
    },
    "Industrials": {
-    "score": 5.785,
+    "score": 2.68,
     "dir": "up",
     "conf": 0.4,
     "source": "finviz_week"
    },
    "Real Estate": {
-    "score": -1.275,
+    "score": -1.3450000000000002,
     "dir": "flat",
     "conf": 0.4,
     "source": "finviz_week"
    },
    "Technology": {
-    "score": 7.225,
+    "score": 2.5300000000000002,
     "dir": "up",
     "conf": 0.4,
     "source": "finviz_week"
    },
    "Utilities": {
-    "score": 1.395,
+    "score": 0.97,
     "dir": "flat",
     "conf": 0.4,
     "source": "finviz_week"
    }
   },
   "sector_tape": {
-   "Basic Materials": 6.89,
-   "Communication Services": 1.885,
-   "Consumer Cyclical": -0.28,
-   "Consumer Defensive": 0.76,
-   "Energy": 3.51,
-   "Financial": 1.37,
-   "Healthcare": 3.775,
-   "Industrials": 5.785,
-   "Real Estate": -1.275,
-   "Technology": 7.225,
-   "Utilities": 1.395
+   "Basic Materials": 2.21,
+   "Communication Services": 0.56,
+   "Consumer Cyclical": -1.03,
+   "Consumer Defensive": 0.425,
+   "Energy": 1.375,
+   "Financial": 0.12,
+   "Healthcare": 2.0300000000000002,
+   "Industrials": 2.68,
+   "Real Estate": -1.3450000000000002,
+   "Technology": 2.5300000000000002,
+   "Utilities": 0.97
   },
   "events_bull": 0,
   "events_bear": 0,
@@ -121,37 +119,37 @@
    "Basic Materials": {
     "stance": "favorable",
     "confidence": "medium",
-    "why": "finviz sector median week +6.89% [tape]"
+    "why": "finviz sector median week +2.21% [tape]"
    },
    "Communication Services": {
-    "stance": "favorable",
+    "stance": "neutral",
     "confidence": "medium",
-    "why": "finviz sector median week +1.89% [tape]"
+    "why": "finviz sector median week +0.56% [tape]"
    },
    "Consumer Cyclical": {
     "stance": "neutral",
     "confidence": "medium",
-    "why": "finviz sector median week -0.28% [tape]"
+    "why": "finviz sector median week -1.03% [tape]"
    },
    "Consumer Defensive": {
     "stance": "neutral",
     "confidence": "medium",
-    "why": "finviz sector median week +0.76% [tape]"
+    "why": "finviz sector median week +0.42% [tape]"
    },
    "Energy": {
-    "stance": "favorable",
+    "stance": "neutral",
     "confidence": "medium",
-    "why": "finviz sector median week +3.51% [tape]"
+    "why": "finviz sector median week +1.38% [tape]"
    },
    "Financial": {
     "stance": "neutral",
     "confidence": "medium",
-    "why": "finviz sector median week +1.37% [tape]"
+    "why": "finviz sector median week +0.12% [tape]"
    },
    "Healthcare": {
     "stance": "favorable",
     "confidence": "medium",
-    "why": "finviz sector median week +3.77% [tape]"
+    "why": "finviz sector median week +2.03% [tape]"
    },
    "Industrials": {
     "stance": "hostile",
@@ -161,17 +159,17 @@
    "Real Estate": {
     "stance": "neutral",
     "confidence": "medium",
-    "why": "finviz sector median week -1.27% [tape]"
+    "why": "finviz sector median week -1.35% [tape]"
    },
    "Technology": {
     "stance": "favorable",
     "confidence": "medium",
-    "why": "finviz sector median week +7.22% [tape]"
+    "why": "finviz sector median week +2.53% [tape]"
    },
    "Utilities": {
     "stance": "neutral",
     "confidence": "medium",
-    "why": "finviz sector median week +1.40% [tape]"
+    "why": "finviz sector median week +0.97% [tape]"
    }
   },
   "size": {
@@ -242,14 +240,14 @@
   },
   "beta": {
    "high": {
-    "stance": "hostile",
-    "confidence": "high",
-    "why": "VIX spiking — high beta is the exit door [channel1 + general]"
+    "stance": "neutral",
+    "confidence": "low",
+    "why": "risk-unknown, VIX calm"
    },
    "low": {
-    "stance": "favorable",
-    "confidence": "medium",
-    "why": "defensive ballast bid in stress [general + channel1]"
+    "stance": "neutral",
+    "confidence": "low",
+    "why": "risk-unknown, VIX calm"
    },
    "mid": {
     "stance": "neutral",
@@ -281,14 +279,14 @@
   },
   "vol": {
    "high": {
-    "stance": "hostile",
-    "confidence": "medium",
-    "why": "stress market — high-vol names de-rate fast [general + channel1]"
+    "stance": "neutral",
+    "confidence": "low",
+    "why": "calm tape — vol regime not decisive [general + channel1]"
    },
    "low": {
-    "stance": "favorable",
+    "stance": "neutral",
     "confidence": "low",
-    "why": "low-vol preferred in stress"
+    "why": "calm tape"
    },
    "mid": {
     "stance": "neutral",
@@ -298,58 +296,58 @@
   },
   "profit": {
    "no": {
-    "stance": "neutral",
+    "stance": "unknown",
     "confidence": "low",
-    "why": "risk-unknown, F&G None"
-   },
-   "yes": {
-    "stance": "neutral",
-    "confidence": "low",
-    "why": "—"
+    "why": "no yields/risk signals"
    },
    "thin": {
-    "stance": "neutral",
+    "stance": "unknown",
     "confidence": "low",
-    "why": "—"
+    "why": "no yields/risk signals"
+   },
+   "yes": {
+    "stance": "unknown",
+    "confidence": "low",
+    "why": "no yields/risk signals"
    }
   },
   "lev": {
-   "high": {
-    "stance": "neutral",
-    "confidence": "low",
-    "why": "—"
-   },
    "low": {
-    "stance": "neutral",
+    "stance": "unknown",
     "confidence": "low",
-    "why": "—"
+    "why": "no signals"
    },
    "mid": {
-    "stance": "neutral",
+    "stance": "unknown",
     "confidence": "low",
-    "why": "—"
+    "why": "no signals"
+   },
+   "high": {
+    "stance": "unknown",
+    "confidence": "low",
+    "why": "no signals"
    },
    "neg_equity": {
-    "stance": "hostile",
+    "stance": "unknown",
     "confidence": "low",
-    "why": "negative equity is distressed in any regime"
+    "why": "no signals"
    }
   },
   "style": {
    "growth": {
-    "stance": "neutral",
+    "stance": "unknown",
     "confidence": "low",
-    "why": "yields flat/unknown"
-   },
-   "value": {
-    "stance": "neutral",
-    "confidence": "low",
-    "why": "yields flat/unknown"
+    "why": "no yields/risk signals"
    },
    "blend": {
-    "stance": "neutral",
+    "stance": "unknown",
     "confidence": "low",
-    "why": "—"
+    "why": "no yields/risk signals"
+   },
+   "value": {
+    "stance": "unknown",
+    "confidence": "low",
+    "why": "no yields/risk signals"
    }
   },
   "mom": {
