@@ -1,11 +1,11 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T05:10:08.437574-05:00",
+  "generated_at": "2026-12-07T05:12:35.285941-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
-    "ok": 1,
-    "partial": 3,
+    "ok": 2,
+    "partial": 2,
     "fail": 4,
     "n": 8
   },
@@ -15,24 +15,6 @@
   "general": {},
   "sectors": {},
   "lands": [
-    {
-      "key": "join",
-      "title": "Join / match rank",
-      "date": "2026-12-07",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-12-07T05:05:22.491620-05:00",
-      "files": [
-        {
-          "path": "data/join/2026-12-07_ranked.csv",
-          "ok": true,
-          "reason": "",
-          "size": 2191298,
-          "preview": "5889 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 GCT, REGN, ONC, LLY, CDNA"
-        }
-      ],
-      "preview": "5889 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 GCT, REGN, ONC, LLY, CDNA"
-    },
     {
       "key": "ab",
       "title": "AB checklist",
@@ -235,6 +217,31 @@
         }
       ],
       "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for \u00b7 # Finviz homepage market digest \u2014 2026-12-07\n**Generated:** 2026-12-07T05:10:08.083729-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US futures set for a mixed, flat open as Nvidia faces renewed scrutiny and M&A chatter lifts Modexus ahead of a light data calendar before this week\u2019s FOMC decision\n**Prior close:** SPX \u2014  Nasdaq \u2014  Dow \u2014\n**SPX:** \u2014  **Nasdaq:** \u2014  **Dow:** \u2014\n**Oil:** \u2014\n**CPI/Fed:** \u2014\n**Leaders:** MOD, NVDA, C, MOMO, TOL\n**Next session:** housing no \u00b7 retail no \u00b7 Fed yes\n**Earnings slate:** \u2014\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-12-07\n**Clock use:** `same_morning`"
+    },
+    {
+      "key": "map_heat",
+      "title": "Map heat morning overlay",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T05:12:34.956788-05:00",
+      "files": [
+        {
+          "path": "01_daily/map_heat/2026-12-07_map_heat.json",
+          "ok": true,
+          "reason": "",
+          "size": 269579,
+          "preview": "keys: date, generated_at, phase, export, n_tickers, sectors, industries, hot, cold, overrides, themes, theme_tape"
+        },
+        {
+          "path": "01_daily/map_heat/2026-12-07_map_heat.md",
+          "ok": true,
+          "reason": "",
+          "size": 17641,
+          "preview": "# MAP HEAT \u2014 2026-12-07\nExport `finviz_2026-12-07.csv` \u00b7 11786 names \u00b7 generated 2026-12-07T05:12:34.874010-05:00"
+        }
+      ],
+      "preview": "keys: date, generated_at, phase, export, n_tickers, sectors, industries, hot, cold, overrides, themes, theme_tape \u00b7 # MAP HEAT \u2014 2026-12-07\nExport `finviz_2026-12-07.csv` \u00b7 11786 names \u00b7 generated 2026-12-07T05:12:34.874010-05:00"
     }
   ],
   "day_board": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"
