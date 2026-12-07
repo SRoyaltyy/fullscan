@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T04:50:34.384691-05:00",
+  "timezone": "America/New_York",
+  "source": "live",
+  "source_url": "https://elite.finviz.com/",
+  "archive_snapshot_ts": null,
+  "archive_snapshot_at": null,
+  "archive_url": null,
+  "clock_legal": true,
+  "clock_same_morning": true,
+  "clock_use": "same_morning",
+  "clock_legal_for": "2026-12-07",
+  "clock_rule": "Live: Generated must be before 09:30 ET on this date or leave missing. Wayback: capture before 09:30 ET that day is legal for that morning's Pre-Open. Afternoon Wayback is legal for the NEXT session open only (prior-day close recap), marked by clock_legal_for. Gaps stay gaps. Capture only — not tape_anchor / predict / #210.",
+  "kind": "finviz_homepage_market_digest",
+  "represents": "Finviz homepage market-day prose. Same-morning Pre-Open when Generated is before 09:30 ET; afternoon Wayback is a prior-day close recap legal for the next session only. Not quote-page ticker blurbs.",
+  "error": null,
+  "headline": "US futures point to a mildly higher open in a quiet session as traders look ahead to Fed decision and CPI amid ongoing AI-related caution overseas",
+  "raw_text": "- Modexus Solutions (MOD) (formerly Modine) jumps more than 50% pre-market after Bloomberg reports Samsung is in advanced talks for an approximately $15 billion all-cash acquisition of the data-center cooling specialist\n- S&P 500 futures (@ES) rise 0.17%, Dow Jones futures (@YM) gain 0.24%, Nasdaq 100 futures (@NQ) are roughly unchanged, and Russell 2000 futures (@ER2) climb 0.18%\n- Hello Group (MOMO) reported Q3 revenue down 9% year over year and forecast Q4 revenue to decline 13%–16.9% year over year\n- Toll Brothers (TOL) is set to report earnings after the close\n- Today’s US economic calendar features a 3-year Treasury note auction at 1:00 PM ET and consumer credit data at 3:00 PM ET\n- Investors look ahead to this week’s Federal Reserve decision and CPI release\n- European shares edge lower, with tech and industrials under pressure amid ongoing caution on AI-related stocks after Nvidia (NVDA) shares fell on reports that hackers exploited a vulnerability in Nvidia (NVDA) GPU drivers\n- Asian markets trade lower as AI sector caution weighs on regional indices\n- No major new geopolitical or commodity catalysts, nor other significant US-specific catalysts, have emerged since early this morning",
+  "raw_summary_md": "- **Modexus Solutions** ([MOD](https://finviz.com/quote?t=MOD)) (formerly Modine) jumps **more than 50%** pre-market after Bloomberg reports Samsung is in advanced talks for an **approximately $15 billion** all-cash acquisition of the data-center cooling specialist\n- **S&P 500 futures** ([@ES](https://finviz.com/futures_charts?t=ES)) rise 0.17%, **Dow Jones futures** ([@YM](https://finviz.com/futures_charts?t=YM)) gain 0.24%, **Nasdaq 100 futures** ([@NQ](https://finviz.com/futures_charts?t=NQ)) are **roughly unchanged**, and **Russell 2000 futures** ([@ER2](https://finviz.com/futures_charts?t=ER2)) climb 0.18%\n- **Hello Group** ([MOMO](https://finviz.com/quote?t=MOMO)) reported Q3 revenue down 9% year over year and forecast Q4 revenue to **decline 13%–16.9%** year over year\n- **Toll Brothers** ([TOL](https://finviz.com/quote?t=TOL)) is set to report earnings **after the close**\n- Today’s US economic calendar features a **3-year Treasury note auction** at 1:00 PM ET and **consumer credit data** at 3:00 PM ET\n- Investors look ahead to this week’s **Federal Reserve decision** and CPI release\n- European shares **edge lower**, with tech and industrials under pressure amid ongoing caution on AI-related stocks after **Nvidia** ([NVDA](https://finviz.com/quote?t=NVDA)) shares fell on reports that **hackers exploited a vulnerability** in **Nvidia** ([NVDA](https://finviz.com/quote?t=NVDA)) GPU drivers\n- Asian markets **trade lower** as AI sector caution weighs on regional indices\n- **No major new** geopolitical or commodity catalysts, nor other significant US-specific catalysts, have emerged since early this morning",
+  "index_moves": [],
+  "oil": null,
+  "cpi": {
+    "text": "and CPI release",
+    "hotter": false
+  },
+  "fed_odds": null,
+  "named_tickers": [
+    "MOD",
+    "MOMO",
+    "TOL",
+    "NVDA"
+  ],
+  "named_leaders": [
+    "MOD",
+    "MOMO",
+    "TOL",
+    "NVDA"
+  ],
+  "calendar": [
+    "Today’s US economic calendar features a 3-year Treasury note auction at 1:00 PM ET and consumer credit data at 3:00 PM ET",
+    "Investors look ahead to this week’s Federal Reserve decision and CPI release"
+  ],
+  "prior_close": {
+    "spx": null,
+    "nasdaq": null,
+    "dow": null
+  },
+  "cpi_fed": {
+    "cpi": {
+      "text": "and CPI release",
+      "hotter": false
+    },
+    "fed_odds": null
+  },
+  "next_session_calendar": {
+    "housing": false,
+    "retail": false,
+    "fed": true,
+    "bullets": [
+      "Today’s US economic calendar features a 3-year Treasury note auction at 1:00 PM ET and consumer credit data at 3:00 PM ET",
+      "Investors look ahead to this week’s Federal Reserve decision and CPI release"
+    ],
+    "text": "Today’s US economic calendar features a 3-year Treasury note auction at 1:00 PM ET and consumer credit data at 3:00 PM ET Investors look ahead to this week’s Federal Reserve decision and CPI release"
+  },
+  "earnings_slate": {
+    "tickers": [
+      "TOL"
+    ],
+    "text": "Toll Brothers (TOL) is set to report earnings after the close"
+  },
+  "geo_grain": {
+    "geo": false,
+    "grain": false,
+    "flags": [],
+    "text": ""
+  },
+  "finviz_id": 361009,
+  "finviz_ticker": "$MARKET",
+  "finviz_published_at": "2026-12-07T04:36:35.98",
+  "finviz_source": "market_summary",
+  "finviz_sentiment": "good"
+}
