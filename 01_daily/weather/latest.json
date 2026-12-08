@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "generated_at": "2026-12-07T18:47:49.138317-05:00",
+ "generated_at": "2026-12-07T19:12:37.741444-05:00",
  "stance_vocabulary": [
   "favorable",
   "neutral",
@@ -26,7 +26,7 @@
   "vix_delta_1d": 1.59,
   "vix_ratio_source": "vix/vix3m",
   "vix": "spiking",
-  "oil_pct_1d": -2.42,
+  "oil_pct_1d": -2.57,
   "oil": "falling",
   "fear_greed": null,
   "fear_greed_label": null,
