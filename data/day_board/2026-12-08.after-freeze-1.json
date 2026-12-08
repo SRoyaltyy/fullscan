@@ -1,0 +1,1923 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T16:58:52.576906-05:00",
+  "overall": "PARTIAL",
+  "ranker_ready": false,
+  "blockers": [
+    "MISSING General predict MD `01_daily/general/2026-12-08_predict.md` \u2014 missing",
+    "MISSING News judge MD `01_daily/news/2026-12-08_judge.md` \u2014 missing"
+  ],
+  "counts": {
+    "ok": 6,
+    "partial": 1,
+    "fail": 1,
+    "n": 8
+  },
+  "processes": [
+    {
+      "key": "postclose",
+      "name": "Post-close research",
+      "yaml": "map_heat_postclose.yml",
+      "status": "OK",
+      "inputs_ready": true,
+      "n_req_ok": 2,
+      "n_req": 2,
+      "n_opt_ok": 2,
+      "n_opt": 2,
+      "files": [
+        {
+          "key": "baseline_json",
+          "name": "Captain baseline JSON",
+          "path": "01_daily/map_heat/2026-12-08_research_baseline.json",
+          "role": "required",
+          "status": "OK",
+          "reason": "",
+          "size": 188000,
+          "said": "postclose_baseline \u00b7 141 cards \u00b7 HEAT=128 SPLIT=9 OVERRIDE=4 \u00b7 err Basic Materials:coverage:0/8<required:1",
+          "bullets": []
+        },
+        {
+          "key": "baseline_md",
+          "name": "Captain baseline MD",
+          "path": "01_daily/map_heat/2026-12-08_research_baseline.md",
+          "role": "optional",
+          "status": "OK",
+          "reason": "",
+          "size": 25397,
+          "said": "MAP HEAT RESEARCH \u2014 2026-12-08",
+          "bullets": [
+            "141 captain cards \u00b7 size_gate=False set by pre-open refresh",
+            "CAPTAIN CARDS"
+          ]
+        },
+        {
+          "key": "heat_json",
+          "name": "Map heat tables JSON",
+          "path": "01_daily/map_heat/2026-12-08_map_heat.json",
+          "role": "required",
+          "status": "OK",
+          "reason": "",
+          "size": 272484,
+          "said": "morning_overlay \u00b7 11786 names \u00b7 hot Mortgage Finance, Metal Fabrication, Apparel Retail, Furnishings, Fixtures & Appliances \u00b7 cold Shell Companies, Silver, Other Precious Metals & Mining \u00b7 macro_gate",
+          "bullets": []
+        },
+        {
+          "key": "heat_md",
+          "name": "Map heat tables MD",
+          "path": "01_daily/map_heat/2026-12-08_map_heat.md",
+          "role": "optional",
+          "status": "OK",
+          "reason": "",
+          "size": 17220,
+          "said": "MAP HEAT \u2014 2026-12-08",
+          "bullets": [
+            "Export `finviz_2026-12-07.csv` \u00b7 11786 names \u00b7 generated 2026-12-08T04:53:40.631489-05:00",
+            "TAPE (live futures)"
+          ]
+        }
+      ],
+      "said": "tables on disk",
+      "bullets": []
+    },
+    {
+      "key": "finviz",
+      "name": "Finviz scrape",
+      "yaml": "finviz_preopen_scrape.yml",
+      "status": "OK",
+      "inputs_ready": true,
+      "n_req_ok": 1,
+      "n_req": 1,
+      "n_opt_ok": 3,
+      "n_opt": 5,
+      "files": [
+        {
+          "key": "digest_json",
+          "name": "Quote-page digest JSON (*_finviz_digest)",
+          "path": "01_daily/news/2026-12-08_finviz_digest.json",
+          "role": "required",
+          "status": "OK",
+          "reason": "",
+          "size": 85759,
+          "said": "534 tickers \u00b7 112 signals \u00b7 top AON, AZO, BA, BSX, GEV, INTC, LHX, MU",
+          "bullets": [
+            "Aon Provides Update to Full-Year 2026 Guidance Following USI Acquisition",
+            "AutoZone 1st Quarter Total Company Same Store Sales Increase 3.7%; Domestic Same Store Sales Increase 3.5%; 1st Quarter EPS of $37.51",
+            "South Koreas Jeju Air to add eight Boeing jets"
+          ]
+        },
+        {
+          "key": "digest_md",
+          "name": "Quote-page digest MD (*_finviz_digest)",
+          "path": "01_daily/news/2026-12-08_finviz_digest.md",
+          "role": "optional",
+          "status": "OK",
+          "reason": "",
+          "size": 10077,
+          "said": "Finviz Daily Digest \u2014 2026-12-08",
+          "bullets": [
+            "_Generated 2026-12-08T06:58:14.494713-05:00 \u00b7 export=data/exports/finviz_2026-12-08.csv \u00b7 ticker digests=534 \u00b7 high-signal=112_",
+            "Major indices (live quote page)"
+          ]
+        },
+        {
+          "key": "market_digest_json",
+          "name": "Homepage warm-up JSON (*_finviz_market_digest)",
+          "path": "01_daily/news/2026-12-08_finviz_market_digest.json",
+          "role": "optional",
+          "status": "OK",
+          "reason": "",
+          "size": 6832,
+          "said": "US stocks closed lower for a second session as tech and consumer discretionary weakness weighed ahead of Tuesday data and the Fed\u2019s December meeting \u00b7 neutral",
+          "bullets": []
+        },
+        {
+          "key": "market_digest_md",
+          "name": "Homepage warm-up MD (*_finviz_market_digest)",
+          "path": "01_daily/news/2026-12-08_finviz_market_digest.md",
+          "role": "optional",
+          "status": "OK",
+          "reason": "",
+          "size": 3251,
+          "said": "Finviz homepage market digest \u2014 2026-12-08",
+          "bullets": [
+            "Generated:** 2026-12-08T02:15:46.770615-05:00 (America/New_York)",
+            "Source:** `live`"
+          ]
+        },
+        {
+          "key": "market_digest_close_json",
+          "name": "Close answer-key JSON (*_finviz_market_digest_close)",
+          "path": "01_daily/news/2026-12-08_finviz_market_digest_close.json",
+          "role": "optional",
+          "status": "MISSING",
+          "reason": "missing",
+          "size": 0,
+          "said": "missing",
+          "bullets": []
+        },
+        {
+          "key": "market_digest_close_md",
+          "name": "Close answer-key MD (*_finviz_market_digest_close)",
+          "path": "01_daily/news/2026-12-08_finviz_market_digest_close.md",
+          "role": "optional",
+          "status": "MISSING",
+          "reason": "missing",
+          "size": 0,
+          "said": "missing",
+          "bullets": []
+        }
+      ],
+      "said": "534 tickers \u00b7 112 signals \u00b7 top AON, AZO, BA, BSX, GEV, INTC, LHX, MU",
+      "bullets": [
+        "Aon Provides Update to Full-Year 2026 Guidance Following USI Acquisition",
+        "AutoZone 1st Quarter Total Company Same Store Sales Increase 3.7%; Domestic Same Store Sales Increase 3.5%; 1st Quarter EPS of $37.51",
+        "South Koreas Jeju Air to add eight Boeing jets"
+      ]
+    },
+    {
+      "key": "preopen",
+      "name": "Pre-Open ALL",
+      "yaml": "preopen_all.yml",
+      "status": "PARTIAL",
+      "inputs_ready": true,
+      "n_req_ok": 2,
+      "n_req": 9,
+      "n_opt_ok": 2,
+      "n_opt": 14,
+      "files": [
+        {
+          "key": "in_digest",
+          "name": "Quote-page digest JSON (*_finviz_digest)",
+          "path": "01_daily/news/2026-12-08_finviz_digest.json",
+          "role": "input",
+          "status": "OK",
+          "reason": "",
+          "size": 85759,
+          "said": "534 tickers \u00b7 112 signals \u00b7 top AON, AZO, BA, BSX, GEV, INTC, LHX, MU",
+          "bullets": [
+            "Aon Provides Update to Full-Year 2026 Guidance Following USI Acquisition",
+            "AutoZone 1st Quarter Total Company Same Store Sales Increase 3.7%; Domestic Same Store Sales Increase 3.5%; 1st Quarter EPS of $37.51",
+            "South Koreas Jeju Air to add eight Boeing jets"
+          ]
+        },
+        {
+          "key": "in_market_digest",
+          "name": "Homepage warm-up JSON (*_finviz_market_digest)",
+          "path": "01_daily/news/2026-12-08_finviz_market_digest.json",
+          "role": "optional",
+          "status": "OK",
+          "reason": "",
+          "size": 6832,
+          "said": "US stocks closed lower for a second session as tech and consumer discretionary weakness weighed ahead of Tuesday data and the Fed\u2019s December meeting \u00b7 neutral",
+          "bullets": []
+        },
+        {
+          "key": "in_baseline",
+          "name": "Captain baseline JSON",
+          "path": "01_daily/map_heat/2026-12-08_research_baseline.json",
+          "role": "input",
+          "status": "OK",
+          "reason": "",
+          "size": 188000,
+          "said": "postclose_baseline \u00b7 141 cards \u00b7 HEAT=128 SPLIT=9 OVERRIDE=4 \u00b7 err Basic Materials:coverage:0/8<required:1",
+          "bullets": []
+        },
+        {
+          "key": "in_heat",
+          "name": "Map heat tables JSON",
+          "path": "01_daily/map_heat/2026-12-08_map_heat.json",
+          "role": "input",
+          "status": "OK",
+          "reason": "",
+          "size": 272484,
+          "said": "morning_overlay \u00b7 11786 names \u00b7 hot Mortgage Finance, Metal Fabrication, Apparel Retail, Furnishings, Fixtures & Appliances \u00b7 cold Shell Companies, Silver, Other Precious Metals & Mining \u00b7 macro_gate",
+          "bullets": []
+        },
+        {
+          "key": "parsed",
+          "name": "News parse JSON",
+          "path": "01_daily/news/2026-12-08_parsed.json",
+          "role": "required",
+          "status": "MISSING",
+          "reason": "missing",
+          "size": 0,
+          "said": "missing",
+          "bullets": []
+        },
+        {
+          "key": "events",
+          "name": "Events JSON",
+          "path": "01_daily/events/2026-12-08_events.json",
+          "role": "required",
+          "status": "MISSING",
+          "reason": "missing",
+          "size": 0,
+          "said": "missing",
+          "bullets": []
+        },
+        {
+          "key": "judge",
+          "name": "News judge MD",
+          "path": "01_daily/news/2026-12-08_judge.md",
+          "role": "required",
+          "status": "MISSING",
+          "reason": "missing",
+          "size": 0,
+          "said": "missing",
+          "bullets": []
+        },
+        {
+          "key": "research_json",
+          "name": "Morning refresh JSON",
+          "path": "01_daily/map_heat/2026-12-08_research.json",
+          "role": "required",
+          "status": "MISSING",
+          "reason": "missing",
+          "size": 0,
+          "said": "missing",
+          "bullets": []
+        },
+        {
+          "key": "research_md",
+          "name": "Morning refresh MD",
+          "path": "01_daily/map_heat/2026-12-08_research.md",
+          "role": "required",
+          "status": "MISSING",
+          "reason": "missing",
+          "size": 0,
+          "said": "missing",
+          "bullets": []
+        },
+        {
+          "key": "actions",
+          "name": "News actions JSON",
+          "path": "01_daily/news/2026-12-08_actions.json",
+          "role": "optional",
+          "status": "OK",
+          "reason": "",
+          "size": 83294,
+          "said": "122 ticker actions \u00b7 7 events \u00b7 7422 headlines \u00b7 DAL SELL, UAL SELL, AAL SELL, ALK SELL, LUV SELL, SKYW SELL, ALGT SELL, ULCC SELL",
+          "bullets": [
+            "SELL DAL",
+            "SELL UAL",
+            "SELL AAL",
+            "SELL ALK"
+          ]
+        },
+        {
+          "key": "general",
+          "name": "General predict MD",
+          "path": "01_daily/general/2026-12-08_predict.md",
+          "role": "required",
+          "status": "MISSING",
+          "reason": "missing",
+          "size": 0,
+          "said": "missing",
+          "bullets": []
+        },
+        {
+          "key": "board",
+          "name": "Sector board JSON",
+          "path": "01_daily/sectors/2026-12-08/_board.json",
+          "role": "optional",
+          "status": "SKIP",
+          "reason": "optional \u2014 sector board not required",
+          "size": 0,
+          "said": "optional \u2014 sector board not required",
+          "bullets": []
+        },
+        {
+          "key": "qc",
+          "name": "Pre-open QC JSON",
+          "path": "01_daily/2026-12-08_preopen_qc.json",
+          "role": "required",
+          "status": "OK",
+          "reason": "all_ok=False",
+          "size": 7572,
+          "said": "all_ok=False \u00b7 sectors 0/11 \u00b7 17 fail",
+          "bullets": [
+            "general_predict:missing",
+            "events:missing",
+            "news_judge:missing",
+            "news_parse:missing"
+          ]
+        },
+        {
+          "key": "status",
+          "name": "Pre-open status JSON",
+          "path": "01_daily/2026-12-08_preopen_status.json",
+          "role": "required",
+          "status": "MISSING",
+          "reason": "missing",
+          "size": 0,
+          "said": "missing",
+          "bullets": []
+        },
+        {
+          "key": "review",
+          "name": "Grok review JSON",
+          "path": "01_daily/2026-12-08_grok_review.json",
+          "role": "required",
+          "status": "OK",
+          "reason": "ok=False Grok returned an empty review",
+          "size": 308,
+          "said": "ok=False \u00b7 empty_review_reply (review)",
+          "bullets": [
+            "Grok returned an empty review"
+          ]
+        },
+        {
+          "key": "sector_basic_materials",
+          "name": "Sector predict \u2014 basic_materials",
+          "path": "01_daily/sectors/2026-12-08/basic_materials_predict.md",
+          "role": "optional",
+          "status": "SKIP",
+          "reason": "optional \u2014 sector predict not required",
+          "size": 0,
+          "said": "optional \u2014 sector predict not required",
+          "bullets": []
+        },
+        {
+          "key": "sector_communication_services",
+          "name": "Sector predict \u2014 communication_services",
+          "path": "01_daily/sectors/2026-12-08/communication_services_predict.md",
+          "role": "optional",
+          "status": "SKIP",
+          "reason": "optional \u2014 sector predict not required",
+          "size": 0,
+          "said": "optional \u2014 sector predict not required",
+          "bullets": []
+        },
+        {
+          "key": "sector_consumer_cyclical",
+          "name": "Sector predict \u2014 consumer_cyclical",
+          "path": "01_daily/sectors/2026-12-08/consumer_cyclical_predict.md",
+          "role": "optional",
+          "status": "SKIP",
+          "reason": "optional \u2014 sector predict not required",
+          "size": 0,
+          "said": "optional \u2014 sector predict not required",
+          "bullets": []
+        },
+        {
+          "key": "sector_consumer_defensive",
+          "name": "Sector predict \u2014 consumer_defensive",
+          "path": "01_daily/sectors/2026-12-08/consumer_defensive_predict.md",
+          "role": "optional",
+          "status": "SKIP",
+          "reason": "optional \u2014 sector predict not required",
+          "size": 0,
+          "said": "optional \u2014 sector predict not required",
+          "bullets": []
+        },
+        {
+          "key": "sector_energy",
+          "name": "Sector predict \u2014 energy",
+          "path": "01_daily/sectors/2026-12-08/energy_predict.md",
+          "role": "optional",
+          "status": "SKIP",
+          "reason": "optional \u2014 sector predict not required",
+          "size": 0,
+          "said": "optional \u2014 sector predict not required",
+          "bullets": []
+        },
+        {
+          "key": "sector_financial",
+          "name": "Sector predict \u2014 financial",
+          "path": "01_daily/sectors/2026-12-08/financial_predict.md",
+          "role": "optional",
+          "status": "SKIP",
+          "reason": "optional \u2014 sector predict not required",
+          "size": 0,
+          "said": "optional \u2014 sector predict not required",
+          "bullets": []
+        },
+        {
+          "key": "sector_healthcare",
+          "name": "Sector predict \u2014 healthcare",
+          "path": "01_daily/sectors/2026-12-08/healthcare_predict.md",
+          "role": "optional",
+          "status": "SKIP",
+          "reason": "optional \u2014 sector predict not required",
+          "size": 0,
+          "said": "optional \u2014 sector predict not required",
+          "bullets": []
+        },
+        {
+          "key": "sector_industrials",
+          "name": "Sector predict \u2014 industrials",
+          "path": "01_daily/sectors/2026-12-08/industrials_predict.md",
+          "role": "optional",
+          "status": "SKIP",
+          "reason": "optional \u2014 sector predict not required",
+          "size": 0,
+          "said": "optional \u2014 sector predict not required",
+          "bullets": []
+        },
+        {
+          "key": "sector_real_estate",
+          "name": "Sector predict \u2014 real_estate",
+          "path": "01_daily/sectors/2026-12-08/real_estate_predict.md",
+          "role": "optional",
+          "status": "SKIP",
+          "reason": "optional \u2014 sector predict not required",
+          "size": 0,
+          "said": "optional \u2014 sector predict not required",
+          "bullets": []
+        },
+        {
+          "key": "sector_technology",
+          "name": "Sector predict \u2014 technology",
+          "path": "01_daily/sectors/2026-12-08/technology_predict.md",
+          "role": "optional",
+          "status": "SKIP",
+          "reason": "optional \u2014 sector predict not required",
+          "size": 0,
+          "said": "optional \u2014 sector predict not required",
+          "bullets": []
+        },
+        {
+          "key": "sector_utilities",
+          "name": "Sector predict \u2014 utilities",
+          "path": "01_daily/sectors/2026-12-08/utilities_predict.md",
+          "role": "optional",
+          "status": "SKIP",
+          "reason": "optional \u2014 sector predict not required",
+          "size": 0,
+          "said": "optional \u2014 sector predict not required",
+          "bullets": []
+        }
+      ],
+      "said": "",
+      "bullets": []
+    },
+    {
+      "key": "weather",
+      "name": "Label + weather",
+      "yaml": "label_weather.yml",
+      "status": "OK",
+      "inputs_ready": true,
+      "n_req_ok": 1,
+      "n_req": 1,
+      "n_opt_ok": 0,
+      "n_opt": 0,
+      "files": [
+        {
+          "key": "in_digest",
+          "name": "Quote-page digest JSON (*_finviz_digest)",
+          "path": "01_daily/news/2026-12-08_finviz_digest.json",
+          "role": "input",
+          "status": "OK",
+          "reason": "",
+          "size": 85759,
+          "said": "534 tickers \u00b7 112 signals \u00b7 top AON, AZO, BA, BSX, GEV, INTC, LHX, MU",
+          "bullets": [
+            "Aon Provides Update to Full-Year 2026 Guidance Following USI Acquisition",
+            "AutoZone 1st Quarter Total Company Same Store Sales Increase 3.7%; Domestic Same Store Sales Increase 3.5%; 1st Quarter EPS of $37.51",
+            "South Koreas Jeju Air to add eight Boeing jets"
+          ]
+        },
+        {
+          "key": "weather",
+          "name": "Weather JSON",
+          "path": "01_daily/weather/2026-12-08_weather.json",
+          "role": "required",
+          "status": "OK",
+          "reason": "sectors=11 bytes=9459 vix=calm yields=falling",
+          "size": 9459,
+          "said": "hostile 5 \u00b7 neutral 6",
+          "bullets": [
+            "hostile: Consumer Cyclical, Financial, Industrials, Real Estate, Technology"
+          ]
+        }
+      ],
+      "said": "hostile 5 \u00b7 neutral 6",
+      "bullets": [
+        "hostile: Consumer Cyclical, Financial, Industrials, Real Estate, Technology"
+      ]
+    },
+    {
+      "key": "ab",
+      "name": "AB checklist",
+      "yaml": "ab_checklist.yml",
+      "status": "OK",
+      "inputs_ready": true,
+      "n_req_ok": 1,
+      "n_req": 1,
+      "n_opt_ok": 1,
+      "n_opt": 1,
+      "files": [
+        {
+          "key": "ab_raw",
+          "name": "AB checklist raw",
+          "path": "data/ab_checklist/2026-12-08_ab_checklist.csv",
+          "role": "optional",
+          "status": "OK",
+          "reason": "rows=2578",
+          "size": 7398630,
+          "said": "27 rows",
+          "bullets": [
+            "CBRL, SLDE, CL, POWW, BCE, PRVA, AES, DRH"
+          ]
+        },
+        {
+          "key": "ab_enriched",
+          "name": "AB checklist enriched",
+          "path": "data/ab_checklist/2026-12-08_ab_checklist_enriched.csv",
+          "role": "required",
+          "status": "OK",
+          "reason": "rows=2578",
+          "size": 8181947,
+          "said": "25 rows",
+          "bullets": [
+            "CL, DRH, SO, ELV, NYT, PRVA, TRP, SLDE"
+          ]
+        }
+      ],
+      "said": "25 rows",
+      "bullets": [
+        "CL, DRH, SO, ELV, NYT"
+      ]
+    },
+    {
+      "key": "catalyst",
+      "name": "Catalyst dossiers",
+      "yaml": "catalyst_daily.yml",
+      "status": "FAIL",
+      "inputs_ready": true,
+      "n_req_ok": 0,
+      "n_req": 0,
+      "n_opt_ok": 0,
+      "n_opt": 1,
+      "files": [
+        {
+          "key": "in_actions",
+          "name": "News actions JSON",
+          "path": "01_daily/news/2026-12-08_actions.json",
+          "role": "input",
+          "status": "OK",
+          "reason": "",
+          "size": 83294,
+          "said": "122 ticker actions \u00b7 7 events \u00b7 7422 headlines \u00b7 DAL SELL, UAL SELL, AAL SELL, ALK SELL, LUV SELL, SKYW SELL, ALGT SELL, ULCC SELL",
+          "bullets": [
+            "SELL DAL",
+            "SELL UAL",
+            "SELL AAL",
+            "SELL ALK"
+          ]
+        },
+        {
+          "key": "in_digest",
+          "name": "Quote-page digest JSON (*_finviz_digest)",
+          "path": "01_daily/news/2026-12-08_finviz_digest.json",
+          "role": "input",
+          "status": "OK",
+          "reason": "",
+          "size": 85759,
+          "said": "534 tickers \u00b7 112 signals \u00b7 top AON, AZO, BA, BSX, GEV, INTC, LHX, MU",
+          "bullets": [
+            "Aon Provides Update to Full-Year 2026 Guidance Following USI Acquisition",
+            "AutoZone 1st Quarter Total Company Same Store Sales Increase 3.7%; Domestic Same Store Sales Increase 3.5%; 1st Quarter EPS of $37.51",
+            "South Koreas Jeju Air to add eight Boeing jets"
+          ]
+        },
+        {
+          "key": "dossiers",
+          "name": "Catalyst dossiers JSON",
+          "path": "01_daily/catalyst/2026-12-08_dossiers.json",
+          "role": "optional",
+          "status": "FAIL",
+          "reason": "zero usable dossiers (n=7)",
+          "size": 2335,
+          "said": "zero usable dossiers (n=7) \u00b7 0/7 usable \u00b7 Grok \u2192 DeepSeek \u00b7 AVGO, ORCL, UNH, CVS, OSCR, PGNY, SGHC",
+          "bullets": [
+            "AVGO: OpenClaw and DeepSeek both returned empty for CATALYST STEP1 AVGO",
+            "ORCL: OpenClaw and DeepSeek both returned empty for CATALYST STEP1 ORCL",
+            "UNH: OpenClaw and DeepSeek both returned empty for CATALYST STEP1 UNH",
+            "CVS: OpenClaw and DeepSeek both returned empty for CATALYST STEP1 CVS"
+          ]
+        }
+      ],
+      "said": "122 ticker actions \u00b7 7 events \u00b7 7422 headlines \u00b7 DAL SELL, UAL SELL, AAL SELL, ALK SELL, LUV SELL, SKYW SELL, ALGT SELL, ULCC SELL",
+      "bullets": [
+        "SELL DAL",
+        "SELL UAL",
+        "SELL AAL",
+        "SELL ALK",
+        "SELL LUV",
+        "SELL SKYW",
+        "SELL ALGT",
+        "SELL ULCC"
+      ]
+    },
+    {
+      "key": "stock_book",
+      "name": "Stock Book ALL",
+      "yaml": "stock_book_all.yml",
+      "status": "OK",
+      "inputs_ready": false,
+      "n_req_ok": 4,
+      "n_req": 4,
+      "n_opt_ok": 3,
+      "n_opt": 4,
+      "files": [
+        {
+          "key": "in_general",
+          "name": "General predict MD",
+          "path": "01_daily/general/2026-12-08_predict.md",
+          "role": "input",
+          "status": "MISSING",
+          "reason": "missing",
+          "size": 0,
+          "said": "missing",
+          "bullets": []
+        },
+        {
+          "key": "in_board",
+          "name": "Sector board JSON",
+          "path": "01_daily/sectors/2026-12-08/_board.json",
+          "role": "optional",
+          "status": "SKIP",
+          "reason": "optional \u2014 sector board not required",
+          "size": 0,
+          "said": "optional \u2014 sector board not required",
+          "bullets": []
+        },
+        {
+          "key": "in_actions",
+          "name": "News actions JSON",
+          "path": "01_daily/news/2026-12-08_actions.json",
+          "role": "input",
+          "status": "OK",
+          "reason": "",
+          "size": 83294,
+          "said": "122 ticker actions \u00b7 7 events \u00b7 7422 headlines \u00b7 DAL SELL, UAL SELL, AAL SELL, ALK SELL, LUV SELL, SKYW SELL, ALGT SELL, ULCC SELL",
+          "bullets": [
+            "SELL DAL",
+            "SELL UAL",
+            "SELL AAL",
+            "SELL ALK"
+          ]
+        },
+        {
+          "key": "in_digest",
+          "name": "Quote-page digest JSON (*_finviz_digest)",
+          "path": "01_daily/news/2026-12-08_finviz_digest.json",
+          "role": "input",
+          "status": "OK",
+          "reason": "",
+          "size": 85759,
+          "said": "534 tickers \u00b7 112 signals \u00b7 top AON, AZO, BA, BSX, GEV, INTC, LHX, MU",
+          "bullets": [
+            "Aon Provides Update to Full-Year 2026 Guidance Following USI Acquisition",
+            "AutoZone 1st Quarter Total Company Same Store Sales Increase 3.7%; Domestic Same Store Sales Increase 3.5%; 1st Quarter EPS of $37.51",
+            "South Koreas Jeju Air to add eight Boeing jets"
+          ]
+        },
+        {
+          "key": "in_judge",
+          "name": "News judge MD",
+          "path": "01_daily/news/2026-12-08_judge.md",
+          "role": "input",
+          "status": "MISSING",
+          "reason": "missing",
+          "size": 0,
+          "said": "missing",
+          "bullets": []
+        },
+        {
+          "key": "in_weather",
+          "name": "Weather JSON",
+          "path": "01_daily/weather/2026-12-08_weather.json",
+          "role": "input",
+          "status": "OK",
+          "reason": "sectors=11 bytes=9459 vix=calm yields=falling",
+          "size": 9459,
+          "said": "hostile 5 \u00b7 neutral 6",
+          "bullets": [
+            "hostile: Consumer Cyclical, Financial, Industrials, Real Estate, Technology"
+          ]
+        },
+        {
+          "key": "in_ab",
+          "name": "AB checklist enriched",
+          "path": "data/ab_checklist/2026-12-08_ab_checklist_enriched.csv",
+          "role": "input",
+          "status": "OK",
+          "reason": "rows=2578",
+          "size": 8181947,
+          "said": "25 rows",
+          "bullets": [
+            "CL, DRH, SO, ELV, NYT, PRVA, TRP, SLDE"
+          ]
+        },
+        {
+          "key": "join",
+          "name": "Join ranked CSV",
+          "path": "data/join/2026-12-08_ranked.csv",
+          "role": "required",
+          "status": "OK",
+          "reason": "rows=5889",
+          "size": 2240852,
+          "said": "208 rows",
+          "bullets": [
+            "REGN, ONC, LLY, CDNA, ETON, SEI, MEOH, TMDX"
+          ]
+        },
+        {
+          "key": "peers",
+          "name": "Peer RS CSV",
+          "path": "data/peers/2026-12-08_peer_rs.csv",
+          "role": "required",
+          "status": "OK",
+          "reason": "rows=4971",
+          "size": 793904,
+          "said": "500 rows",
+          "bullets": [
+            "A, AA, AACG, AAL, AAME, AAMI, AAOI, AAON"
+          ]
+        },
+        {
+          "key": "book_json",
+          "name": "Stock book JSON",
+          "path": "data/stock_book/2026-12-08_stock_book.json",
+          "role": "required",
+          "status": "OK",
+          "reason": "horizons=5 names=214",
+          "size": 1493459,
+          "said": "1d BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR",
+          "bullets": []
+        },
+        {
+          "key": "book_md",
+          "name": "Stock book MD",
+          "path": "01_daily/2026-12-08_stock_book.md",
+          "role": "required",
+          "status": "OK",
+          "reason": "",
+          "size": 82812,
+          "said": "Stock book \u2014 2026-12-08",
+          "bullets": [
+            "_Generated 2026-12-08T16:58:23.405143-05:00_",
+            "This file is the **human read** of one run. CSV/JSON next to it are the machine files."
+          ]
+        },
+        {
+          "key": "green",
+          "name": "Green-pile JSON",
+          "path": "data/stock_book/2026-12-08_green.json",
+          "role": "optional",
+          "status": "OK",
+          "reason": "",
+          "size": 585,
+          "said": "0 green \u00b7",
+          "bullets": []
+        },
+        {
+          "key": "paper",
+          "name": "Paper trading MD",
+          "path": "03_scoreboard/PAPER_TRADING.md",
+          "role": "optional",
+          "status": "OK",
+          "reason": "",
+          "size": 1823,
+          "said": "Paper trading \u2014 Futubull-fee simulation",
+          "bullets": [
+            "As of **2026-12-04** \u00b7 $10,000 starting capital per sleeve \u00b7 fees per `00_grounding/futubull_fees.json`",
+            "Latest book **2026-12-04** ranker: **weighted** (green pile liquid=0, need 8)."
+          ]
+        },
+        {
+          "key": "dashboard",
+          "name": "Dashboard HTML",
+          "path": "dashboard/index.html",
+          "role": "optional",
+          "status": "OK",
+          "reason": "live-book poller + today.json (2026-12-08)",
+          "size": 18442347,
+          "said": "live-book poller + today.json (2026-12-08)",
+          "bullets": []
+        }
+      ],
+      "said": "208 rows",
+      "bullets": [
+        "REGN, ONC, LLY, CDNA, ETON"
+      ]
+    },
+    {
+      "key": "publish",
+      "name": "Dashboard / .io",
+      "yaml": "deploy-dashboard.yml",
+      "status": "OK",
+      "inputs_ready": true,
+      "n_req_ok": 2,
+      "n_req": 2,
+      "n_opt_ok": 0,
+      "n_opt": 1,
+      "files": [
+        {
+          "key": "in_book",
+          "name": "Stock book JSON",
+          "path": "data/stock_book/2026-12-08_stock_book.json",
+          "role": "input",
+          "status": "OK",
+          "reason": "horizons=5 names=214",
+          "size": 1493459,
+          "said": "1d BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR",
+          "bullets": []
+        },
+        {
+          "key": "dash_html",
+          "name": "Dashboard HTML (repo)",
+          "path": "dashboard/index.html",
+          "role": "required",
+          "status": "OK",
+          "reason": "live-book poller + today.json (2026-12-08)",
+          "size": 18442347,
+          "said": "live-book poller + today.json (2026-12-08)",
+          "bullets": []
+        },
+        {
+          "key": "paper",
+          "name": "Paper trading MD",
+          "path": "03_scoreboard/PAPER_TRADING.md",
+          "role": "required",
+          "status": "OK",
+          "reason": "",
+          "size": 1823,
+          "said": "Paper trading \u2014 Futubull-fee simulation",
+          "bullets": [
+            "As of **2026-12-04** \u00b7 $10,000 starting capital per sleeve \u00b7 fees per `00_grounding/futubull_fees.json`",
+            "Latest book **2026-12-04** ranker: **weighted** (green pile liquid=0, need 8)."
+          ]
+        },
+        {
+          "key": "pages",
+          "name": "Live GitHub Pages",
+          "path": "https://sroyaltyy.github.io/fullscan/dashboard/",
+          "role": "optional",
+          "status": "SKIP",
+          "reason": "day-board reads main disk, not live Pages",
+          "size": 0,
+          "said": "day-board reads main disk, not live Pages",
+          "bullets": []
+        }
+      ],
+      "said": "",
+      "bullets": []
+    }
+  ],
+  "news_mode": "on",
+  "news_mode_reason": "",
+  "selections": {
+    "buy_1d": [
+      {
+        "ticker": "CDNA",
+        "score": 0.7551809677947556
+      },
+      {
+        "ticker": "VCYT",
+        "score": 0.7779929026235735
+      },
+      {
+        "ticker": "PLX",
+        "score": 0.4670063027895263
+      },
+      {
+        "ticker": "ACRS",
+        "score": 0.7668335455104338
+      },
+      {
+        "ticker": "REGN",
+        "score": 0.4332881031001403
+      },
+      {
+        "ticker": "ADPT",
+        "score": 0.6358573141929051
+      }
+    ],
+    "sell_1d": [
+      {
+        "ticker": "JKS",
+        "score": -0.37797965565146646
+      },
+      {
+        "ticker": "FICO",
+        "score": -0.23529127864175808
+      },
+      {
+        "ticker": "CSIQ",
+        "score": -0.49105328309615304
+      },
+      {
+        "ticker": "BTDR",
+        "score": -0.3692426565257289
+      },
+      {
+        "ticker": "ALKT",
+        "score": -0.4357165890851709
+      },
+      {
+        "ticker": "GRRR",
+        "score": -0.4113373298548947
+      },
+      {
+        "ticker": "INDI",
+        "score": -0.3748316314087961
+      },
+      {
+        "ticker": "BNAI",
+        "score": -0.3059270150220381
+      }
+    ],
+    "flatten": {
+      "said": "0 priced buys \u00b7 cash $7,739.93 \u00b7 morning S missing",
+      "bullets": [
+        "0 priced buys",
+        "cash $7,739.93",
+        "morning S missing"
+      ]
+    },
+    "general": {},
+    "sectors": {},
+    "news": {},
+    "weather": {
+      "said": "hostile 5 \u00b7 neutral 6",
+      "bullets": [
+        "hostile: Consumer Cyclical, Financial, Industrials, Real Estate, Technology"
+      ]
+    }
+  },
+  "lands": [
+    {
+      "key": "finviz_market_digest",
+      "title": "Finviz homepage market digest",
+      "date": "2026-12-08",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-08T02:15:46.789830-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-12-08_finviz_market_digest.json",
+          "ok": true,
+          "reason": "",
+          "size": 6832,
+          "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for"
+        },
+        {
+          "path": "01_daily/news/2026-12-08_finviz_market_digest.md",
+          "ok": true,
+          "reason": "",
+          "size": 3251,
+          "preview": "# Finviz homepage market digest \u2014 2026-12-08\n**Generated:** 2026-12-08T02:15:46.770615-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US stocks closed lower for a second session as tech and consumer discretionary weakness weighed ahead of Tuesday data and the Fed\u2019s December meeting\n**Prior close:** SPX -1.02%  Nasdaq -1.49%  Dow -0.67%\n**SPX:** -1.02%  **Nasdaq:** -1.49%  **Dow:** -0.67%\n**Oil:** \u2014\n**CPI/Fed:** \u2014\n**Leaders:** \u2014\n**Next session:** housing no \u00b7 retail no \u00b7 Fed yes\n**Earnings slate:** \u2014\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-12-08\n**Clock use:** `same_morning`"
+        }
+      ],
+      "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for \u00b7 # Finviz homepage market digest \u2014 2026-12-08\n**Generated:** 2026-12-08T02:15:46.770615-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US stocks closed lower for a second session as tech and consumer discretionary weakness weighed ahead of Tuesday data and the Fed\u2019s December meeting\n**Prior close:** SPX -1.02%  Nasdaq -1.49%  Dow -0.67%\n**SPX:** -1.02%  **Nasdaq:** -1.49%  **Dow:** -0.67%\n**Oil:** \u2014\n**CPI/Fed:** \u2014\n**Leaders:** \u2014\n**Next session:** housing no \u00b7 retail no \u00b7 Fed yes\n**Earnings slate:** \u2014\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-12-08\n**Clock use:** `same_morning`"
+    },
+    {
+      "key": "universe",
+      "title": "Universe labels",
+      "date": "2026-12-08",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-08T04:47:17.197209-05:00",
+      "files": [
+        {
+          "path": "data/universe/2026-12-08_membership.csv",
+          "ok": true,
+          "reason": "",
+          "size": 1122591,
+          "preview": "5889 rows \u00b7 Ticker,sector,industry,size,index,geo,beta,short,liq,rvol,vol,profit,lev,style,mom,ext,range,earn,earnsurp,analyst,theme \u00b7 A, AA, AAC, AACG, AACI"
+        }
+      ],
+      "preview": "5889 rows \u00b7 Ticker,sector,industry,size,index,geo,beta,short,liq,rvol,vol,profit,lev,style,mom,ext,range,earn,earnsurp,analyst,theme \u00b7 A, AA, AAC, AACG, AACI"
+    },
+    {
+      "key": "finviz_digest",
+      "title": "Finviz digest",
+      "date": "2026-12-08",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-08T04:51:26.095047-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-12-08_finviz_digest.json",
+          "ok": true,
+          "reason": "",
+          "size": 98134,
+          "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample"
+        },
+        {
+          "path": "01_daily/news/2026-12-08_finviz_digest.md",
+          "ok": true,
+          "reason": "",
+          "size": 11496,
+          "preview": "# Finviz Daily Digest \u2014 2026-12-08\n_Generated 2026-12-08T04:51:25.936307-05:00 \u00b7 export=data/exports/finviz_2026-12-07.csv \u00b7 ticker digests=740 \u00b7 high-signal=147_"
+        },
+        {
+          "path": "data/finviz/latest.csv",
+          "ok": true,
+          "reason": "",
+          "size": 11046459,
+          "preview": "11799 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAA\", \"AAAA\", \"AAAB\""
+        },
+        {
+          "path": "01_daily/news/2026-12-08_finviz_digest_preopen.json",
+          "ok": true,
+          "reason": "",
+          "size": 98134,
+          "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample"
+        }
+      ],
+      "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample \u00b7 # Finviz Daily Digest \u2014 2026-12-08\n_Generated 2026-12-08T04:51:25.936307-05:00 \u00b7 export=data/exports/finviz_2026-12-07.csv \u00b7 ticker digests=740 \u00b7 high-signal=147_ \u00b7 11799 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAA\", \"AAAA\", \"AAAB\" \u00b7 keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample"
+    },
+    {
+      "key": "map_heat",
+      "title": "Map heat morning overlay",
+      "date": "2026-12-08",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-08T04:53:40.718286-05:00",
+      "files": [
+        {
+          "path": "01_daily/map_heat/2026-12-08_map_heat.json",
+          "ok": true,
+          "reason": "",
+          "size": 272484,
+          "preview": "keys: date, generated_at, phase, export, n_tickers, sectors, industries, hot, cold, overrides, themes, theme_tape"
+        },
+        {
+          "path": "01_daily/map_heat/2026-12-08_map_heat.md",
+          "ok": true,
+          "reason": "",
+          "size": 17621,
+          "preview": "# MAP HEAT \u2014 2026-12-08\nExport `finviz_2026-12-07.csv` \u00b7 11786 names \u00b7 generated 2026-12-08T04:53:40.631489-05:00"
+        }
+      ],
+      "preview": "keys: date, generated_at, phase, export, n_tickers, sectors, industries, hot, cold, overrides, themes, theme_tape \u00b7 # MAP HEAT \u2014 2026-12-08\nExport `finviz_2026-12-07.csv` \u00b7 11786 names \u00b7 generated 2026-12-08T04:53:40.631489-05:00"
+    },
+    {
+      "key": "news_actions",
+      "title": "News actions",
+      "date": "2026-12-08",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-08T05:17:28.224122-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-12-08_actions.json",
+          "ok": true,
+          "reason": "",
+          "size": 83294,
+          "preview": "keys: generated_at, hours, raw_headlines, news_source, news_mode, unique_events, universe_rows, interactions, reasoned_events, edge_actions, ticker_actions, judge_tickers"
+        },
+        {
+          "path": "01_daily/news/2026-12-08_actions.md",
+          "ok": true,
+          "reason": "",
+          "size": 15917,
+          "preview": "# News \u2192 Actions v4 (full framework) \u2014 2026-12-08T05:17:28.192447-05:00\nraw=7422 unique_events=7 tickers=122"
+        }
+      ],
+      "preview": "keys: generated_at, hours, raw_headlines, news_source, news_mode, unique_events, universe_rows, interactions, reasoned_events, edge_actions, ticker_actions, judge_tickers \u00b7 # News \u2192 Actions v4 (full framework) \u2014 2026-12-08T05:17:28.192447-05:00\nraw=7422 unique_events=7 tickers=122"
+    },
+    {
+      "key": "finviz_digest",
+      "title": "Finviz digest",
+      "date": "2026-12-08",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-08T06:58:14.642527-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-12-08_finviz_digest.json",
+          "ok": true,
+          "reason": "",
+          "size": 85759,
+          "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample"
+        },
+        {
+          "path": "01_daily/news/2026-12-08_finviz_digest.md",
+          "ok": true,
+          "reason": "",
+          "size": 10133,
+          "preview": "# Finviz Daily Digest \u2014 2026-12-08\n_Generated 2026-12-08T06:58:14.494713-05:00 \u00b7 export=data/exports/finviz_2026-12-08.csv \u00b7 ticker digests=534 \u00b7 high-signal=112_"
+        },
+        {
+          "path": "data/exports/finviz_2026-12-08.csv",
+          "ok": true,
+          "reason": "",
+          "size": 5344484,
+          "preview": "5566 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAC\", \"AACG\", \"AACI\""
+        },
+        {
+          "path": "data/finviz/latest.csv",
+          "ok": true,
+          "reason": "",
+          "size": 5344484,
+          "preview": "5566 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAC\", \"AACG\", \"AACI\""
+        },
+        {
+          "path": "01_daily/news/2026-12-08_finviz_digest_preopen.json",
+          "ok": true,
+          "reason": "",
+          "size": 98134,
+          "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample"
+        }
+      ],
+      "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample \u00b7 # Finviz Daily Digest \u2014 2026-12-08\n_Generated 2026-12-08T06:58:14.494713-05:00 \u00b7 export=data/exports/finviz_2026-12-08.csv \u00b7 ticker digests=534 \u00b7 high-signal=112_ \u00b7 5566 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAC\", \"AACG\", \"AACI\" \u00b7 5566 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAC\", \"AACG\", \"AACI\" \u00b7 keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample"
+    },
+    {
+      "key": "weather",
+      "title": "Weather / regime",
+      "date": "2026-12-08",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-08T09:13:50.821176-05:00",
+      "files": [
+        {
+          "path": "01_daily/weather/2026-12-08_weather.json",
+          "ok": true,
+          "reason": "",
+          "size": 9459,
+          "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 0.64, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': -0.2, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -2.455, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.545, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': -0.96, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': -1.82, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': -0.495, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': -1.04, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}"
+        },
+        {
+          "path": "01_daily/weather/2026-12-08_weather.md",
+          "ok": true,
+          "reason": "",
+          "size": 5072,
+          "preview": "# Weather report \u2014 2026-12-08\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
+        }
+      ],
+      "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 0.64, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': -0.2, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -2.455, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.545, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': -0.96, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': -1.82, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': -0.495, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': -1.04, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'} \u00b7 # Weather report \u2014 2026-12-08\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
+    },
+    {
+      "key": "join",
+      "title": "Join / match rank",
+      "date": "2026-12-08",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-08T09:14:01.823444-05:00",
+      "files": [
+        {
+          "path": "data/join/2026-12-08_ranked.csv",
+          "ok": true,
+          "reason": "",
+          "size": 2240852,
+          "preview": "5889 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 REGN, ONC, LLY, CDNA, ETON"
+        }
+      ],
+      "preview": "5889 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 REGN, ONC, LLY, CDNA, ETON"
+    },
+    {
+      "key": "peer_rs",
+      "title": "Peer RS",
+      "date": "2026-12-08",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-08T09:14:19.546195-05:00",
+      "files": [
+        {
+          "path": "data/peers/2026-12-08_peer_rs.csv",
+          "ok": true,
+          "reason": "",
+          "size": 793904,
+          "preview": "4971 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
+        }
+      ],
+      "preview": "4971 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
+    },
+    {
+      "key": "ab",
+      "title": "AB checklist",
+      "date": "2026-12-08",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-08T09:14:58.019327-05:00",
+      "files": [
+        {
+          "path": "data/ab_checklist/2026-12-08_ab_checklist.csv",
+          "ok": true,
+          "reason": "",
+          "size": 7398630,
+          "preview": "2578 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 CBRL, SLDE, CL, POWW, BCE"
+        },
+        {
+          "path": "data/ab_checklist/2026-12-08_ab_checklist_enriched.csv",
+          "ok": true,
+          "reason": "",
+          "size": 8181947,
+          "preview": "2578 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 CL, DRH, SO, ELV, NYT"
+        }
+      ],
+      "preview": "2578 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 CBRL, SLDE, CL, POWW, BCE \u00b7 2578 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 CL, DRH, SO, ELV, NYT"
+    },
+    {
+      "key": "stock_book",
+      "title": "Stock book + green",
+      "date": "2026-12-08",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-08T09:22:36.304958-05:00",
+      "files": [
+        {
+          "path": "data/stock_book/2026-12-08_stock_book.json",
+          "ok": true,
+          "reason": "",
+          "size": 1493459,
+          "preview": "1d BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI"
+        },
+        {
+          "path": "data/stock_book/2026-12-08_green.json",
+          "ok": true,
+          "reason": "",
+          "size": 585,
+          "preview": "green 0 \u00b7 "
+        },
+        {
+          "path": "data/stock_book/2026-12-08_input_health.json",
+          "ok": true,
+          "reason": "",
+          "size": 2628,
+          "preview": "keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst"
+        },
+        {
+          "path": "data/stock_book/2026-12-08_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 12224,
+          "preview": "2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI"
+        },
+        {
+          "path": "data/stock_book/latest_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 12224,
+          "preview": "2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI"
+        },
+        {
+          "path": "01_daily/2026-12-08_stock_book.md",
+          "ok": true,
+          "reason": "",
+          "size": 83932,
+          "preview": "# Stock book \u2014 2026-12-08\n_Generated 2026-12-08T09:15:13.472076-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+        }
+      ],
+      "preview": "1d BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI \u00b7 green 0 \u00b7  \u00b7 keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst \u00b7 2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI \u00b7 2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI \u00b7 # Stock book \u2014 2026-12-08\n_Generated 2026-12-08T09:15:13.472076-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+    },
+    {
+      "key": "live_boards",
+      "title": "Live 1d BUY/SELL strip",
+      "date": "2026-12-08",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-08T09:22:47.278651-05:00",
+      "files": [
+        {
+          "path": "data/day_board/today.json",
+          "ok": true,
+          "reason": "",
+          "size": 14174,
+          "preview": "2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI"
+        },
+        {
+          "path": "data/day_board/latest.json",
+          "ok": true,
+          "reason": "",
+          "size": 1116,
+          "preview": "keys: date, generated_at, overall, ranker_ready, counts, dates, href, pages"
+        },
+        {
+          "path": "data/day_board/2026-12-08.json",
+          "ok": true,
+          "reason": "",
+          "size": 51796,
+          "preview": "keys: date, generated_at, overall, ranker_ready, blockers, counts, processes, news_mode, news_mode_reason, selections, lands, href"
+        },
+        {
+          "path": "data/day_board/2026-12-08_tickets.json",
+          "ok": true,
+          "reason": "",
+          "size": 17019,
+          "preview": "2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI"
+        },
+        {
+          "path": "data/day_board/strategy_tickets.json",
+          "ok": true,
+          "reason": "",
+          "size": 939976,
+          "preview": "keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open"
+        },
+        {
+          "path": "data/day_board/2026-12-08_strategy_tickets.json",
+          "ok": true,
+          "reason": "",
+          "size": 939976,
+          "preview": "keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open"
+        },
+        {
+          "path": "data/factor_mine/morning_look/2026-12-08.json",
+          "ok": true,
+          "reason": "",
+          "size": 208149,
+          "preview": "keys: asof_commit, asof_committed_at, cutoff_et, date, n, read_from, rows"
+        },
+        {
+          "path": "data/day_board/today_strategies.json",
+          "ok": true,
+          "reason": "",
+          "size": 1346944,
+          "preview": "2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI"
+        },
+        {
+          "path": "data/factor_mine/strategy_tickets.json",
+          "ok": true,
+          "reason": "",
+          "size": 939976,
+          "preview": "keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open"
+        },
+        {
+          "path": "dashboard/factor-mine/today.json",
+          "ok": true,
+          "reason": "",
+          "size": 17019,
+          "preview": "2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI"
+        },
+        {
+          "path": "dashboard/factor-mine/strategy_tickets.json",
+          "ok": true,
+          "reason": "",
+          "size": 939976,
+          "preview": "keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open"
+        },
+        {
+          "path": "dashboard/factor-mine/today_strategies.json",
+          "ok": true,
+          "reason": "",
+          "size": 939976,
+          "preview": "keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open"
+        },
+        {
+          "path": "dashboard/today_strategies.json",
+          "ok": true,
+          "reason": "",
+          "size": 1346944,
+          "preview": "2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI"
+        },
+        {
+          "path": "data/day_board/hold_live_px.json",
+          "ok": true,
+          "reason": "",
+          "size": 1556,
+          "preview": "keys: date, generated_at, featured, quote, banner, clock_rule, sleeves, n_lots, looker"
+        },
+        {
+          "path": "dashboard/factor-mine/hold_live_px.json",
+          "ok": true,
+          "reason": "",
+          "size": 1556,
+          "preview": "keys: date, generated_at, featured, quote, banner, clock_rule, sleeves, n_lots, looker"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-1.json",
+          "ok": true,
+          "reason": "",
+          "size": 281364,
+          "preview": "2026-11-04 BUY CDNA, BLFS, VEEV, ILMN, PRCH, LAUR, CNK, CHEF \u00b7 SELL NEOV, BIDU, ROIV, BAK, PAL, GFL, VNET, NOK"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-10.json",
+          "ok": true,
+          "reason": "",
+          "size": 1259490,
+          "preview": "2026-11-18 BUY UHS, PAYS, PSN, TTEC, VIV, VRSK, FTNT \u00b7 SELL QBTS, FLNC, QUBT, CWEN, FCEL, RGTI, METC, TE"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-11.json",
+          "ok": true,
+          "reason": "",
+          "size": 1362800,
+          "preview": "2026-11-18 BUY UHS, PAYS, PSN, TTEC, VIV, VRSK, FTNT \u00b7 SELL QBTS, FLNC, QUBT, CWEN, FCEL, RGTI, METC, TE"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-12.json",
+          "ok": true,
+          "reason": "",
+          "size": 1362800,
+          "preview": "2026-11-18 BUY UHS, PAYS, PSN, TTEC, VIV, VRSK, FTNT \u00b7 SELL QBTS, FLNC, QUBT, CWEN, FCEL, RGTI, METC, TE"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-13.json",
+          "ok": true,
+          "reason": "",
+          "size": 1362859,
+          "preview": "2026-11-18 BUY UHS, PAYS, PSN, TTEC, VIV, VRSK, FTNT \u00b7 SELL QBTS, FLNC, QUBT, CWEN, FCEL, RGTI, METC, TE"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-14.json",
+          "ok": true,
+          "reason": "",
+          "size": 1296957,
+          "preview": "2026-11-20 BUY PANW, OKTA, BOX, PM, RBRK, CON, PSN, CLBT \u00b7 SELL QBTS, TE, FLNC, METC, RGTI, FCEL, CWEN, EAF"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-15.json",
+          "ok": true,
+          "reason": "",
+          "size": 1402094,
+          "preview": "2026-11-20 BUY PANW, OKTA, BOX, PM, RBRK, CON, PSN, CLBT \u00b7 SELL QBTS, TE, FLNC, METC, RGTI, FCEL, CWEN, EAF"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-16.json",
+          "ok": true,
+          "reason": "",
+          "size": 1402094,
+          "preview": "2026-11-20 BUY PANW, OKTA, BOX, PM, RBRK, CON, PSN, CLBT \u00b7 SELL QBTS, TE, FLNC, METC, RGTI, FCEL, CWEN, EAF"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-17.json",
+          "ok": true,
+          "reason": "",
+          "size": 1402094,
+          "preview": "2026-11-20 BUY PANW, OKTA, BOX, PM, RBRK, CON, PSN, CLBT \u00b7 SELL QBTS, TE, FLNC, METC, RGTI, FCEL, CWEN, EAF"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-18.json",
+          "ok": true,
+          "reason": "",
+          "size": 1100402,
+          "preview": "2026-11-27 BUY A, ANF, RKT, EWTX, ADMA, RZLT, ALEC, XNCR \u00b7 SELL CSIQ, MSTR, RYDE, WRD, HYMC, BTDR, GORO, MUX"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-19.json",
+          "ok": true,
+          "reason": "",
+          "size": 1185294,
+          "preview": "2026-11-27 BUY A, ANF, RKT, EWTX, ADMA, RZLT, ALEC, XNCR \u00b7 SELL CSIQ, MSTR, RYDE, WRD, HYMC, BTDR, GORO, MUX"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-2.json",
+          "ok": true,
+          "reason": "",
+          "size": 1165723,
+          "preview": "2026-11-04 BUY CDNA, BLFS, VEEV, ILMN, PRCH, LAUR, CNK, TRU \u00b7 SELL NEOV, BIDU, ROIV, BAK, GFL, PAL, VNET, NFLX"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-20.json",
+          "ok": true,
+          "reason": "",
+          "size": 1191148,
+          "preview": "2026-11-27 BUY A, ANF, RKT, EWTX, ADMA, RZLT, ALEC, XNCR \u00b7 SELL CSIQ, MSTR, RYDE, WRD, HYMC, BTDR, GORO, MUX"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-21.json",
+          "ok": true,
+          "reason": "",
+          "size": 1055017,
+          "preview": "2026-12-04 BUY ACRS, CORT, ALNY, VOR, DMRA \u00b7 SELL NCMI, CSIQ, ENVX, EH, ALKT, XPEV, MSTR, EAF"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-22.json",
+          "ok": true,
+          "reason": "",
+          "size": 1137139,
+          "preview": "2026-12-04 BUY ACRS, CORT, ALNY, VOR, DMRA \u00b7 SELL NCMI, CSIQ, ENVX, EH, ALKT, XPEV, MSTR, EAF"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-23.json",
+          "ok": true,
+          "reason": "",
+          "size": 1137139,
+          "preview": "2026-12-04 BUY ACRS, CORT, ALNY, VOR, DMRA \u00b7 SELL NCMI, CSIQ, ENVX, EH, ALKT, XPEV, MSTR, EAF"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-24.json",
+          "ok": true,
+          "reason": "",
+          "size": 1137139,
+          "preview": "2026-12-04 BUY ACRS, CORT, ALNY, VOR, DMRA \u00b7 SELL NCMI, CSIQ, ENVX, EH, ALKT, XPEV, MSTR, EAF"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-25.json",
+          "ok": true,
+          "reason": "",
+          "size": 1280933,
+          "preview": "2026-12-07 BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-26.json",
+          "ok": true,
+          "reason": "",
+          "size": 1276919,
+          "preview": "2026-12-07 BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-27.json",
+          "ok": true,
+          "reason": "",
+          "size": 1276919,
+          "preview": "2026-12-07 BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-3.json",
+          "ok": true,
+          "reason": "",
+          "size": 885881,
+          "preview": "2026-11-05 BUY XYZ, CDW, KD, JKHY, APPN, VRSN, DBX, MSFT \u00b7 SELL ENVX, AMKR, FCEL, METC, AMPX, EAF, HYLN, RGTI"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-4.json",
+          "ok": true,
+          "reason": "",
+          "size": 1462227,
+          "preview": "2026-11-10 BUY MGNI, TMDX, ETON, WRBY, ADPT, RBLX, SG, SEZL \u00b7 SELL XPRO, KOS, ACDC, BTU, VET, AESI, IEP, SOC"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-5.json",
+          "ok": true,
+          "reason": "",
+          "size": 1410192,
+          "preview": "2026-11-11 BUY HNST, HLF, CLX, PRCH, PFGC, TTD, GCT, ZETA \u00b7 SELL GTM, VSAT, ZS, ENPH, EXFY, ASTS, ECX, CGC"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-6.json",
+          "ok": true,
+          "reason": "",
+          "size": 1388700,
+          "preview": "2026-11-13 BUY PM, CON, NET, ARDT, ATEN \u00b7 SELL BLDP, FLNC, BEP, LTBR, CWEN, AXON, FMC, JBI"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-7.json",
+          "ok": true,
+          "reason": "",
+          "size": 1373415,
+          "preview": "2026-11-13 BUY PM, CON, NET, ARDT, ATEN \u00b7 SELL BLDP, FLNC, BEP, LTBR, CWEN, AXON, FMC, JBI"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-8.json",
+          "ok": true,
+          "reason": "",
+          "size": 1373415,
+          "preview": "2026-11-13 BUY PM, CON, NET, ARDT, ATEN \u00b7 SELL BLDP, FLNC, BEP, LTBR, CWEN, AXON, FMC, JBI"
+        },
+        {
+          "path": "data/day_board/today_strategies.after-freeze-9.json",
+          "ok": true,
+          "reason": "",
+          "size": 1373578,
+          "preview": "2026-11-13 BUY PM, CON, NET, ARDT, ATEN \u00b7 SELL BLDP, FLNC, BEP, LTBR, CWEN, AXON, FMC, JBI"
+        }
+      ],
+      "preview": "2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI \u00b7 keys: date, generated_at, overall, ranker_ready, counts, dates, href, pages \u00b7 keys: date, generated_at, overall, ranker_ready, blockers, counts, processes, news_mode, news_mode_reason, selections, lands, href \u00b7 2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI \u00b7 keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open \u00b7 keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open \u00b7 keys: asof_commit, asof_committed_at, cutoff_et, date, n, read_from, rows \u00b7 2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI \u00b7 keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open \u00b7 2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI \u00b7 keys: date, generated_at, n, n_ok, families, strategies, order, errors, look, clock_use, clock_legal_for, session_open \u00b7 keys: date, g"
+    },
+    {
+      "key": "paper",
+      "title": "Paper dashboard",
+      "date": "2026-12-08",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-08T09:23:02.882812-05:00",
+      "files": [
+        {
+          "path": "03_scoreboard/PAPER_TRADING.md",
+          "ok": true,
+          "reason": "",
+          "size": 1829,
+          "preview": "# Paper trading \u2014 Futubull-fee simulation\nAs of **2026-12-04** \u00b7 $10,000 starting capital per sleeve \u00b7 fees per `00_grounding/futubull_fees.json`\nLatest book **2026-12-04** ranker: **weighted** (green pile liquid=0, need 8).\nSleeves: `{horizon}_top` = top-N overall buys, `{horizon}_size` = top 3 per size bucket. Fill at signal-day close. Sell only after min-hold (1d=1, 3d=3, 1w=5, 2w=10, 1m=21 **trading sessions** \u2014 weekends and NYSE holidays do not count) AND the name has left the book.\n| Sleeve | Equity | Return | Cash | Open pos | Trades | Fees paid | Realized P/L | Unrealized P/L | Closed win | Open win |\n|--------|--------|--------|------|----------|--------|-----------|--------------|----------------|------------|----------|\n| 1d_top | $8,381.62 | -16.18% | $156.29 | 5 | 727 | $1,579.30 | $-1,604.41 | $-13.97 | 36.0% | 0.0% |\n| 1d_size | $8,835.06 | -11.65% | $71.81 | 5 | 653 | $1,"
+        },
+        {
+          "path": "dashboard/index.html",
+          "ok": true,
+          "reason": "",
+          "size": 18442498,
+          "preview": "<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">\n<meta name=\"data-asof\" content=\"2026-12-04\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Paper Trading \u2014 Stock Book Simulation</title>\n<style>\n:root{\n--bg:#0f1420; --card:#171e2e; --line:#262f45; --line2:#232c42;\n--fg:#dfe6f2; --mut:#8b96ab; --dim:#66708a; --pos:#4ade80; --neg:#f87171;\n--chip:#2a3450; --day:#121826; --gold:#fbbf24;\n}\n*{box-sizing:border-box}\nhtml,body{overflow-x:hidden}\nbody{margin:0;background:var(--bg);color:var(--fg);font:14px/1.5 -apple-system,Segoe UI,Roboto,sans-serif}\n.wrap{max-width:1180px;margin:0 auto;padding:16px 16px 48px;width:100%}\nh1{font-size:20px;margin:0 0 4px}\n.sub{color:var(--mut);font-size:12px;margin:0 0 12px}\n.merge-hero{display:block;margin:0 0 14px;padding:14px 16px;border-radius:12px;\nbackground:linear-gradient(180deg,#1a2744,#171e2e);border:1px solid #3b"
+        }
+      ],
+      "preview": "# Paper trading \u2014 Futubull-fee simulation\nAs of **2026-12-04** \u00b7 $10,000 starting capital per sleeve \u00b7 fees per `00_grounding/futubull_fees.json`\nLatest book **2026-12-04** ranker: **weighted** (green pile liquid=0, need 8).\nSleeves: `{horizon}_top` = top-N overall buys, `{horizon}_size` = top 3 per size bucket. Fill at signal-day close. Sell only after min-hold (1d=1, 3d=3, 1w=5, 2w=10, 1m=21 **trading sessions** \u2014 weekends and NYSE holidays do not count) AND the name has left the book.\n| Sleeve | Equity | Return | Cash | Open pos | Trades | Fees paid | Realized P/L | Unrealized P/L | Closed win | Open win |\n|--------|--------|--------|------|----------|--------|-----------|--------------|----------------|------------|----------|\n| 1d_top | $8,381.62 | -16.18% | $156.29 | 5 | 727 | $1,579.30 | $-1,604.41 | $-13.97 | 36.0% | 0.0% |\n| 1d_size | $8,835.06 | -11.65% | $71.81 | 5 | 653 | $1, \u00b7 <!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">\n<meta name=\"data-asof\" content=\"2026-12-04\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Paper Trading \u2014 Stock Book Simulation</title>\n<style>\n:root{\n--bg:#0f1420; --card:#171e2e; --line:#262f45; --line2:#"
+    },
+    {
+      "key": "flatten",
+      "title": "Flatten live card",
+      "date": "2026-12-08",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-08T09:28:27.238854-05:00",
+      "files": [
+        {
+          "path": "01_daily/2026-12-08_flatten_card.md",
+          "ok": true,
+          "reason": "",
+          "size": 4528,
+          "preview": "# flatten_robust card \u2014 2026-12-08\n_Generated 2026-12-08T14:28:25 \u2014 live `flatten_robust`._\n**morning S missing; no flatten (0 priced BUYs, prior book=yes); 16:00 refill robust:3d_size from leftover cash; skip names already held**\n- Score **\u2014** (\u2014) \u00b7 route **io**\n- Cash leftover **$7,739.93** (after 09:30 $1.75 \u00b7 after 16:00 $95,356.41)\n- Prior close **$103,415.29** \u00b7 09:30 **$103,415.29** \u00b7 overnight **$+0.00** \u00b7 session **$-8,058.88** \u00b7 16:00 **$95,356.41**\n- Overnight lots **9** \u00b7 priced mover BUYs **0** \u00b7 prior book yes\n- Planned buy cost **$7,738.17** \u2264 leftover after sells **$103,094.59**"
+        },
+        {
+          "path": "data/sleeve_merge/today.json",
+          "ok": true,
+          "reason": "",
+          "size": 15427,
+          "preview": "2026-11-30 BUY \u2014 \u00b7 SELL \u2014"
+        },
+        {
+          "path": "data/sleeve_merge/today_live.json",
+          "ok": true,
+          "reason": "",
+          "size": 19355,
+          "preview": "keys: date, policy, generated, score, predict, hard_red, flatten_ok, n_priced_buys, prior_book, route, cash_open, cash_after_0930"
+        },
+        {
+          "path": "data/sleeve_merge/daily_marks.json",
+          "ok": true,
+          "reason": "",
+          "size": 161757,
+          "preview": "[{\"date\": \"2026-08-13\", \"route\": \"io\", \"score\": 8.525, \"predict\": \"UP\", \"yday_equity\": 100000.0, \"open_cash\": 100000.0, \"open_held\": 0, \"open_equity\": 100000.0, \"overnight_delta\": 0.0, \"session_delta\": -169.94, \"equity\": 99830.06, \"cash\": 9917.52, \"overnight_names\": \"\", \"overnight\": [], \"marks\": [{\"ticker\": \"BTSG\", \"sleeve\": \"io_core\", \"shares_open\": 0, \"shares_close\": 166, \"shares\": 166, \"side\": \"BUY\", \"yday_px\": null, \"open_px\": 59.8, \"close_px\": 60.23, \"entry_px\": 60.23, \"entry_date\": \"2026-08-13\", \"overnight\": 0.0, \"session\": 71.38, \"day\": 71.38, \"pct_overnight\": null, \"pct_session\": 0.719, \"held\": \"bought\"}, {\"ticker\": \"IREN\", \"sleeve\": \"io_core\", \"shares_open\": 0, \"shares_close\": 223, \"shares\": 223, \"side\": \"BUY\", \"yday_px\": null, \"open_px\": 45.98, \"close_px\": 44.76, \"entry_px\": 44.76, \"entry_date\": \"2026-08-13\", \"overnight\": 0.0, \"session\": -272.06, \"day\": -272.06, \"pct_overnight\""
+        },
+        {
+          "path": "data/sleeve_merge/equity_curve.csv",
+          "ok": true,
+          "reason": "",
+          "size": 4033,
+          "preview": "25 rows \u00b7 date,equity,cash,core_n,tac_io_n,tac_n,core_mv,tac_mv,route,score,predict,open_held,open_cash,open_equity,yday_equity,ov \u00b7 2026-08-13, 2026-08-14, 2026-08-17, 2026-08-18, 2026-08-19"
+        },
+        {
+          "path": "dashboard/sleeve-merge/index.html",
+          "ok": true,
+          "reason": "",
+          "size": 57050,
+          "preview": "<!doctype html>\n<html><head><meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Combined sleeve \u2014 .io \u00d7 mover</title>\n<style>\n:root{--bg:#0b1020;--card:#131b31;--line:#2b3552;--text:#edf2ff;--muted:#9cabc9}\n*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 system-ui}\nmain{max-width:1240px;margin:auto;padding:16px}h1,h2{margin:.4em 0}\n.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:14px 0}\n.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}\n.card b{display:block;font-size:22px;margin-top:4px}\n.muted{color:var(--muted)}a{color:#93c5fd}\n.sheet{overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:14px 0}\ntable{border-collapse:separate;border-spacing:0;width:100%;background:var(--card)}\nth,td{padding:7px 8"
+        },
+        {
+          "path": "data/sleeve_merge/today.after-freeze-1.json",
+          "ok": true,
+          "reason": "",
+          "size": 4472,
+          "preview": "keys: date, policy, generated, score, predict, hard_red, flatten_ok, n_priced_buys, prior_book, route, cash_open, cash_after_0930"
+        },
+        {
+          "path": "data/sleeve_merge/today.after-freeze-2.json",
+          "ok": true,
+          "reason": "",
+          "size": 6001,
+          "preview": "keys: date, policy, generated, score, predict, hard_red, flatten_ok, n_priced_buys, prior_book, route, cash_open, cash_after_0930"
+        }
+      ],
+      "preview": "# flatten_robust card \u2014 2026-12-08\n_Generated 2026-12-08T14:28:25 \u2014 live `flatten_robust`._\n**morning S missing; no flatten (0 priced BUYs, prior book=yes); 16:00 refill robust:3d_size from leftover cash; skip names already held**\n- Score **\u2014** (\u2014) \u00b7 route **io**\n- Cash leftover **$7,739.93** (after 09:30 $1.75 \u00b7 after 16:00 $95,356.41)\n- Prior close **$103,415.29** \u00b7 09:30 **$103,415.29** \u00b7 overnight **$+0.00** \u00b7 session **$-8,058.88** \u00b7 16:00 **$95,356.41**\n- Overnight lots **9** \u00b7 priced mover BUYs **0** \u00b7 prior book yes\n- Planned buy cost **$7,738.17** \u2264 leftover after sells **$103,094.59** \u00b7 2026-11-30 BUY \u2014 \u00b7 SELL \u2014 \u00b7 keys: date, policy, generated, score, predict, hard_red, flatten_ok, n_priced_buys, prior_book, route, cash_open, cash_after_0930 \u00b7 [{\"date\": \"2026-08-13\", \"route\": \"io\", \"score\": 8.525, \"predict\": \"UP\", \"yday_equity\": 100000.0, \"open_cash\": 100000.0, \"open_held\": 0, \"open_equity\": 100000.0, \"overnight_delta\": 0.0, \"session_delta\": -169.94, \"equity\": 99830.06, \"cash\": 9917.52, \"overnight_names\": \"\", \"overnight\": [], \"marks\": [{\"ticker\": \"BTSG\", \"sleeve\": \"io_core\", \"shares_open\": 0, \"shares_close\": 166, \"shares\": 166, \"side\": \"BUY\", \"yday_px\": null, \"open_px\": 5"
+    },
+    {
+      "key": "weather",
+      "title": "Weather / regime",
+      "date": "2026-12-08",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-08T16:57:47.035239-05:00",
+      "files": [
+        {
+          "path": "01_daily/weather/2026-12-08_weather.json",
+          "ok": true,
+          "reason": "",
+          "size": 9459,
+          "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 0.64, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': -0.2, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -2.455, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.545, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': -0.96, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': -1.82, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': -0.495, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': -1.04, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}"
+        },
+        {
+          "path": "01_daily/weather/2026-12-08_weather.md",
+          "ok": true,
+          "reason": "",
+          "size": 5004,
+          "preview": "# Weather report \u2014 2026-12-08\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
+        },
+        {
+          "path": "01_daily/weather/2026-12-08_weather.after-freeze-1.json",
+          "ok": true,
+          "reason": "",
+          "size": 9393,
+          "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 0.64, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': -0.2, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -2.455, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.545, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': -0.96, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': -1.82, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': -0.495, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': -1.04, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}"
+        }
+      ],
+      "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 0.64, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': -0.2, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -2.455, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.545, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': -0.96, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': -1.82, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': -0.495, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': -1.04, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'} \u00b7 # Weather report \u2014 2026-12-08\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade. \u00b7 weather sectors 11 \u00b7 Basic Materials={'score': 0.64, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': -0.2, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -2.455, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.545,"
+    },
+    {
+      "key": "join",
+      "title": "Join / match rank",
+      "date": "2026-12-08",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-08T16:58:05.170640-05:00",
+      "files": [
+        {
+          "path": "data/join/2026-12-08_ranked.csv",
+          "ok": true,
+          "reason": "",
+          "size": 2240852,
+          "preview": "5889 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 REGN, ONC, LLY, CDNA, ETON"
+        },
+        {
+          "path": "data/join/2026-12-08_ranked.after-freeze-1.csv",
+          "ok": true,
+          "reason": "",
+          "size": 2240852,
+          "preview": "5889 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 REGN, ONC, LLY, CDNA, ETON"
+        }
+      ],
+      "preview": "5889 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 REGN, ONC, LLY, CDNA, ETON \u00b7 5889 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 REGN, ONC, LLY, CDNA, ETON"
+    },
+    {
+      "key": "peer_rs",
+      "title": "Peer RS",
+      "date": "2026-12-08",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-08T16:58:13.180185-05:00",
+      "files": [
+        {
+          "path": "data/peers/2026-12-08_peer_rs.csv",
+          "ok": true,
+          "reason": "",
+          "size": 793904,
+          "preview": "4971 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
+        }
+      ],
+      "preview": "4971 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
+    },
+    {
+      "key": "stock_book",
+      "title": "Stock book + green",
+      "date": "2026-12-08",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-08T16:58:51.662854-05:00",
+      "files": [
+        {
+          "path": "data/stock_book/2026-12-08_stock_book.json",
+          "ok": true,
+          "reason": "",
+          "size": 1493459,
+          "preview": "1d BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI"
+        },
+        {
+          "path": "data/stock_book/2026-12-08_green.json",
+          "ok": true,
+          "reason": "",
+          "size": 585,
+          "preview": "green 0 \u00b7 "
+        },
+        {
+          "path": "data/stock_book/2026-12-08_input_health.json",
+          "ok": true,
+          "reason": "",
+          "size": 2628,
+          "preview": "keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst"
+        },
+        {
+          "path": "data/stock_book/2026-12-08_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 12224,
+          "preview": "2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI"
+        },
+        {
+          "path": "data/stock_book/latest_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 12224,
+          "preview": "2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI"
+        },
+        {
+          "path": "01_daily/2026-12-08_stock_book.md",
+          "ok": true,
+          "reason": "",
+          "size": 83932,
+          "preview": "# Stock book \u2014 2026-12-08\n_Generated 2026-12-08T16:58:23.405143-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+        }
+      ],
+      "preview": "1d BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI \u00b7 green 0 \u00b7  \u00b7 keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst \u00b7 2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI \u00b7 2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI \u00b7 # Stock book \u2014 2026-12-08\n_Generated 2026-12-08T16:58:23.405143-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+    }
+  ],
+  "href": {
+    "pages": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/",
+    "readiness_action": "https://github.com/SRoyaltyy/fullscan/actions/workflows/stock_book_diag.yml",
+    "factor_mine": "https://sroyaltyy.github.io/fullscan/dashboard/factor-mine/",
+    "paper": "https://sroyaltyy.github.io/fullscan/dashboard/"
+  },
+  "frozen_write_skips": [
+    {
+      "path": "data/day_board/2026-12-08.json",
+      "at": "2026-12-08T09:22:40-05:00",
+      "commit_msg": "auto: land stock_book [2026-12-08]",
+      "workflow": "Stock Book ALL (one-shot)",
+      "run_id": "48076578129",
+      "manifest": "research/input_freeze/2026-12-08/manifest.json"
+    },
+    {
+      "path": "data/day_board/2026-12-08.json",
+      "at": "2026-12-08T09:22:49-05:00",
+      "commit_msg": "auto: land live_boards [2026-12-08]",
+      "workflow": "Stock Book ALL (one-shot)",
+      "run_id": "48076578129",
+      "manifest": "research/input_freeze/2026-12-08/manifest.json"
+    },
+    {
+      "path": "data/day_board/2026-12-08.json",
+      "at": "2026-12-08T09:23:05-05:00",
+      "commit_msg": "auto: land paper [2026-12-08]",
+      "workflow": "Stock Book ALL (one-shot)",
+      "run_id": "48076578129",
+      "manifest": "research/input_freeze/2026-12-08/manifest.json"
+    },
+    {
+      "path": "data/day_board/2026-12-08.json",
+      "at": "2026-12-08T09:28:29-05:00",
+      "commit_msg": "auto: land flatten [2026-12-08]",
+      "workflow": "Stock Book ALL (one-shot)",
+      "run_id": "48076578129",
+      "manifest": "research/input_freeze/2026-12-08/manifest.json"
+    },
+    {
+      "path": "01_daily/_channel1/2026-12-08_predict.json",
+      "at": "2026-12-08T09:29:48-05:00",
+      "commit_msg": "auto: stock book leftover sweep",
+      "workflow": "Stock Book ALL (one-shot)",
+      "run_id": "48076578129",
+      "manifest": "research/input_freeze/2026-12-08/manifest.json"
+    },
+    {
+      "path": "01_daily/2026-12-08_preopen_qc.json",
+      "at": "2026-12-08T16:57:47-05:00",
+      "commit_msg": "auto: pre-open leftover sweep [2026-12-08_2157]",
+      "workflow": "Pre-Open ALL (predictive one-shot)",
+      "run_id": "48166960549",
+      "manifest": "research/input_freeze/2026-12-08/manifest.json"
+    },
+    {
+      "path": "data/day_board/2026-12-08.json",
+      "at": "2026-12-08T16:57:48-05:00",
+      "commit_msg": "auto: land weather [2026-12-08]",
+      "workflow": "Pre-Open ALL (predictive one-shot)",
+      "run_id": "48166960549",
+      "manifest": "research/input_freeze/2026-12-08/manifest.json"
+    },
+    {
+      "path": "data/day_board/2026-12-08.json",
+      "at": "2026-12-08T16:58:06-05:00",
+      "commit_msg": "auto: land join [2026-12-08]",
+      "workflow": "Pre-Open ALL (predictive one-shot)",
+      "run_id": "48166960549",
+      "manifest": "research/input_freeze/2026-12-08/manifest.json"
+    },
+    {
+      "path": "data/day_board/2026-12-08.json",
+      "at": "2026-12-08T16:58:14-05:00",
+      "commit_msg": "auto: land peer_rs [2026-12-08]",
+      "workflow": "Pre-Open ALL (predictive one-shot)",
+      "run_id": "48166960549",
+      "manifest": "research/input_freeze/2026-12-08/manifest.json"
+    },
+    {
+      "path": "data/day_board/2026-12-08.json",
+      "at": "2026-12-08T16:58:53-05:00",
+      "commit_msg": "auto: land stock_book [2026-12-08]",
+      "workflow": "Pre-Open ALL (predictive one-shot)",
+      "run_id": "48166960549",
+      "manifest": "research/input_freeze/2026-12-08/manifest.json"
+    }
+  ]
+}
