@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T09:14:58.987509-05:00",
+  "generated_at": "2026-12-08T09:22:37.473429-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
@@ -8,8 +8,8 @@
     "MISSING News judge MD `01_daily/news/2026-12-08_judge.md` \u2014 missing"
   ],
   "counts": {
-    "ok": 4,
-    "partial": 3,
+    "ok": 6,
+    "partial": 1,
     "fail": 1,
     "n": 8
   },
@@ -654,11 +654,11 @@
       "key": "stock_book",
       "name": "Stock Book ALL",
       "yaml": "stock_book_all.yml",
-      "status": "PARTIAL",
+      "status": "OK",
       "inputs_ready": false,
-      "n_req_ok": 2,
+      "n_req_ok": 4,
       "n_req": 4,
-      "n_opt_ok": 1,
+      "n_opt_ok": 3,
       "n_opt": 4,
       "files": [
         {
@@ -782,10 +782,10 @@
           "name": "Stock book JSON",
           "path": "data/stock_book/2026-12-08_stock_book.json",
           "role": "required",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
+          "status": "OK",
+          "reason": "horizons=5 names=214",
+          "size": 1493459,
+          "said": "1d BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR",
           "bullets": []
         },
         {
@@ -793,21 +793,24 @@
           "name": "Stock book MD",
           "path": "01_daily/2026-12-08_stock_book.md",
           "role": "required",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "OK",
+          "reason": "",
+          "size": 82812,
+          "said": "Stock book \u2014 2026-12-08",
+          "bullets": [
+            "_Generated 2026-12-08T09:15:13.472076-05:00_",
+            "This file is the **human read** of one run. CSV/JSON next to it are the machine files."
+          ]
         },
         {
           "key": "green",
           "name": "Green-pile JSON",
           "path": "data/stock_book/2026-12-08_green.json",
           "role": "optional",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
+          "status": "OK",
+          "reason": "",
+          "size": 585,
+          "said": "0 green \u00b7",
           "bullets": []
         },
         {
@@ -829,10 +832,10 @@
           "name": "Dashboard HTML",
           "path": "dashboard/index.html",
           "role": "optional",
-          "status": "FAIL",
-          "reason": "session 2026-12-08 not in dashboard dates (last=2026-12-04)",
-          "size": 18442268,
-          "said": "session 2026-12-08 not in dashboard dates (last=2026-12-04)",
+          "status": "OK",
+          "reason": "live-book poller + today.json (2026-12-08)",
+          "size": 18442284,
+          "said": "live-book poller + today.json (2026-12-08)",
           "bullets": []
         }
       ],
@@ -845,9 +848,9 @@
       "key": "publish",
       "name": "Dashboard / .io",
       "yaml": "deploy-dashboard.yml",
-      "status": "PARTIAL",
-      "inputs_ready": false,
-      "n_req_ok": 1,
+      "status": "OK",
+      "inputs_ready": true,
+      "n_req_ok": 2,
       "n_req": 2,
       "n_opt_ok": 0,
       "n_opt": 1,
@@ -857,10 +860,10 @@
           "name": "Stock book JSON",
           "path": "data/stock_book/2026-12-08_stock_book.json",
           "role": "input",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
+          "status": "OK",
+          "reason": "horizons=5 names=214",
+          "size": 1493459,
+          "said": "1d BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR",
           "bullets": []
         },
         {
@@ -868,10 +871,10 @@
           "name": "Dashboard HTML (repo)",
           "path": "dashboard/index.html",
           "role": "required",
-          "status": "FAIL",
-          "reason": "session 2026-12-08 not in dashboard dates (last=2026-12-04)",
-          "size": 18442268,
-          "said": "session 2026-12-08 not in dashboard dates (last=2026-12-04)",
+          "status": "OK",
+          "reason": "live-book poller + today.json (2026-12-08)",
+          "size": 18442284,
+          "said": "live-book poller + today.json (2026-12-08)",
           "bullets": []
         },
         {
@@ -907,8 +910,66 @@
   "news_mode": "on",
   "news_mode_reason": "",
   "selections": {
-    "buy_1d": [],
-    "sell_1d": [],
+    "buy_1d": [
+      {
+        "ticker": "CDNA",
+        "score": 0.7551809677947556
+      },
+      {
+        "ticker": "VCYT",
+        "score": 0.7779929026235735
+      },
+      {
+        "ticker": "PLX",
+        "score": 0.4670063027895263
+      },
+      {
+        "ticker": "ACRS",
+        "score": 0.7668335455104338
+      },
+      {
+        "ticker": "REGN",
+        "score": 0.4332881031001403
+      },
+      {
+        "ticker": "ADPT",
+        "score": 0.6358573141929051
+      }
+    ],
+    "sell_1d": [
+      {
+        "ticker": "JKS",
+        "score": -0.37797965565146646
+      },
+      {
+        "ticker": "FICO",
+        "score": -0.23529127864175808
+      },
+      {
+        "ticker": "CSIQ",
+        "score": -0.49105328309615304
+      },
+      {
+        "ticker": "BTDR",
+        "score": -0.3692426565257289
+      },
+      {
+        "ticker": "ALKT",
+        "score": -0.4357165890851709
+      },
+      {
+        "ticker": "GRRR",
+        "score": -0.4113373298548947
+      },
+      {
+        "ticker": "INDI",
+        "score": -0.3748316314087961
+      },
+      {
+        "ticker": "BNAI",
+        "score": -0.3059270150220381
+      }
+    ],
     "flatten": {},
     "general": {},
     "sectors": {},
@@ -1184,6 +1245,59 @@
         }
       ],
       "preview": "2578 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 CBRL, SLDE, CL, POWW, BCE \u00b7 2578 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 CL, DRH, SO, ELV, NYT"
+    },
+    {
+      "key": "stock_book",
+      "title": "Stock book + green",
+      "date": "2026-12-08",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-08T09:22:36.304958-05:00",
+      "files": [
+        {
+          "path": "data/stock_book/2026-12-08_stock_book.json",
+          "ok": true,
+          "reason": "",
+          "size": 1493459,
+          "preview": "1d BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI"
+        },
+        {
+          "path": "data/stock_book/2026-12-08_green.json",
+          "ok": true,
+          "reason": "",
+          "size": 585,
+          "preview": "green 0 \u00b7 "
+        },
+        {
+          "path": "data/stock_book/2026-12-08_input_health.json",
+          "ok": true,
+          "reason": "",
+          "size": 2628,
+          "preview": "keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst"
+        },
+        {
+          "path": "data/stock_book/2026-12-08_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 12224,
+          "preview": "2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI"
+        },
+        {
+          "path": "data/stock_book/latest_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 12224,
+          "preview": "2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI"
+        },
+        {
+          "path": "01_daily/2026-12-08_stock_book.md",
+          "ok": true,
+          "reason": "",
+          "size": 83932,
+          "preview": "# Stock book \u2014 2026-12-08\n_Generated 2026-12-08T09:15:13.472076-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+        }
+      ],
+      "preview": "1d BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI \u00b7 green 0 \u00b7  \u00b7 keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst \u00b7 2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI \u00b7 2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI \u00b7 # Stock book \u2014 2026-12-08\n_Generated 2026-12-08T09:15:13.472076-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
     }
   ],
   "href": {
@@ -1191,5 +1305,15 @@
     "readiness_action": "https://github.com/SRoyaltyy/fullscan/actions/workflows/stock_book_diag.yml",
     "factor_mine": "https://sroyaltyy.github.io/fullscan/dashboard/factor-mine/",
     "paper": "https://sroyaltyy.github.io/fullscan/dashboard/"
-  }
+  },
+  "frozen_write_skips": [
+    {
+      "path": "data/day_board/2026-12-08.json",
+      "at": "2026-12-08T09:22:40-05:00",
+      "commit_msg": "auto: land stock_book [2026-12-08]",
+      "workflow": "Stock Book ALL (one-shot)",
+      "run_id": "48076578129",
+      "manifest": "research/input_freeze/2026-12-08/manifest.json"
+    }
+  ]
 }
