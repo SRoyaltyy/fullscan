@@ -18,28 +18,28 @@
 
 | Ticker | enr | base | ctx | rs_w | beat% | ind_med_w | sector | board | label |
 |--------|----:|-----:|----:|-----:|------:|----------:|--------|-------|-------|
-| CL | +18 | +17 | +1 | -2.0 | 22% | +0.4 | Consumer Defensive | — | LAG,peers↑,ind↑ |
-| CBRL | +18 | +17 | +1 | -5.9 | 33% | +1.0 | Consumer Cyclical | — | LAG,peers↑,ind↑ |
-| DRH | +17 | +14 | +3 | +1.2 | 80% | +2.9 | Real Estate | — | LEAD,peers↑,ind↑ |
-| TRP | +17 | +14 | +3 | +2.4 | 78% | +2.1 | Energy | — | LEAD,peers↑,ind↑ |
-| AES | +16 | +15 | +1 | -1.2 | 10% | +0.2 | Utilities | — | LAG,peers↑,ind↑ |
-| WEN | +16 | +13 | +3 | +10.1 | 100% | +1.0 | Consumer Cyclical | — | LEAD,peers↑,ind↑ |
-| POWW | +16 | +15 | +1 | -3.0 | 38% | +4.7 | Industrials | — | LAG,peers↑,ind↑ |
-| SO | +15 | +14 | +1 | -0.3 | 40% | +0.8 | Utilities | — | LAG,peers↑,ind↑ |
-| ELV | +15 | +14 | +1 | -2.2 | 14% | +3.1 | Healthcare | — | LAG,peers↑,ind↑ |
-| SG | +15 | +12 | +3 | +20.2 | 100% | +1.0 | Consumer Cyclical | — | LEAD,peers↑,ind↑ |
-| SLDE | +15 | +16 | -1 | — | — | -1.8 | Financial | — | ind↓ |
-| PBH | +15 | +14 | +1 | -0.4 | 30% | +2.3 | Healthcare | — | LAG,peers↑,ind↑ |
-| SEZL | +15 | +14 | +1 | +0.9 | 67% | -1.7 | Financial | — | LEAD,peers↑,ind↓ |
-| ALEC | +15 | +12 | +3 | +16.4 | 100% | +2.6 | Healthcare | — | LEAD,peers↑,ind↑ |
-| CDRE | +15 | +12 | +3 | +0.5 | 67% | +4.7 | Industrials | — | LEAD,peers↑,ind↑ |
-| SHO | +15 | +12 | +3 | +0.1 | 50% | +2.9 | Real Estate | — | LEAD,peers↑,ind↑ |
-| PACS | +15 | +12 | +3 | +3.8 | 90% | +0.9 | Healthcare | — | LEAD,peers↑,ind↑ |
-| PRVA | +15 | +14 | +1 | -0.7 | 40% | +1.7 | Healthcare | — | LAG,peers↑,ind↑ |
-| RHP | +15 | +14 | +1 | -0.8 | 20% | +2.9 | Real Estate | — | LAG,peers↑,ind↑ |
-| VOXR | +14 | +13 | +1 | -3.9 | 0% | +4.1 | Basic Materials | — | LAG,peers↑,ind↑ |
-| RTX | +14 | +11 | +3 | +0.4 | 89% | +4.7 | Industrials | — | LEAD,peers↑,ind↑ |
-| CAMT | +14 | +13 | +1 | -3.5 | 20% | +3.5 | Technology | — | LAG,peers↑,ind↑ |
-| LIVN | +14 | +13 | +1 | +4.1 | 80% | +1.3 | Healthcare | — | LEAD,peers↓,ind↑ |
-| RLJ | +14 | +11 | +3 | +1.7 | 80% | +2.9 | Real Estate | — | LEAD,peers↑,ind↑ |
-| PSN | +14 | +11 | +3 | +4.6 | 70% | +2.6 | Technology | — | LEAD,peers↑,ind↑ |
+| FLYW | +18 | +17 | +1 | +2.5 | 90% | +1.9 | Technology | — | LEAD,peers↓,ind↑ |
+| WAY | +18 | +15 | +3 | +0.5 | 50% | +1.7 | Healthcare | — | LEAD,peers↑,ind↑ |
+| TMO | +18 | +15 | +3 | +1.1 | 75% | +3.9 | Healthcare | — | LEAD,peers↑,ind↑ |
+| FA | +17 | +14 | +3 | +4.0 | 100% | +0.8 | Industrials | — | LEAD,peers↑,ind↑ |
+| SB | +17 | +14 | +3 | +0.1 | 50% | +2.9 | Industrials | — | LEAD,peers↑,ind↑ |
+| WMB | +17 | +14 | +3 | +6.2 | 89% | +2.1 | Energy | — | LEAD,peers↑,ind↑ |
+| ITT | +16 | +13 | +3 | +1.7 | 90% | +2.3 | Industrials | — | LEAD,peers↑,ind↑ |
+| GME | +16 | +17 | -1 | +2.7 | 62% | -0.9 | Consumer Cyclical | — | LEAD,peers↓,ind↓ |
+| EXTR | +16 | +13 | +3 | +1.9 | 62% | +5.8 | Technology | — | LEAD,peers↑,ind↑ |
+| MBGL | +16 | +15 | +1 | — | — | +1.9 | Technology | — | ind↑ |
+| PACS | +16 | +13 | +3 | +3.8 | 90% | +0.9 | Healthcare | — | LEAD,peers↑,ind↑ |
+| CELH | +16 | +13 | +3 | +10.4 | 100% | +3.7 | Consumer Defensive | — | LEAD,peers↑,ind↑ |
+| IR | +16 | +13 | +3 | +1.4 | 89% | +2.3 | Industrials | — | LEAD,peers↑,ind↑ |
+| A | +16 | +13 | +3 | +0.4 | 62% | +3.9 | Healthcare | — | LEAD,peers↑,ind↑ |
+| ICLR | +16 | +13 | +3 | +4.4 | 100% | +3.9 | Healthcare | — | LEAD,peers↑,ind↑ |
+| MO | +16 | +13 | +3 | +2.7 | 80% | +0.4 | Consumer Defensive | — | LEAD,peers↑,ind↑ |
+| HLN | +15 | +12 | +3 | +0.5 | 80% | +2.3 | Healthcare | — | LEAD,peers↑,ind↑ |
+| TAC | +15 | +12 | +3 | +10.8 | 100% | +5.5 | Utilities | — | LEAD,peers↑,ind↑ |
+| YOU | +15 | +12 | +3 | +1.3 | 70% | +0.2 | Technology | — | LEAD,peers↑,ind↑ |
+| AMH | +15 | +12 | +3 | +0.6 | 62% | +0.4 | Real Estate | — | LEAD,peers↑,ind↑ |
+| PBA | +15 | +12 | +3 | +1.5 | 70% | +2.1 | Energy | — | LEAD,peers↑,ind↑ |
+| AMT | +15 | +12 | +3 | +0.2 | 62% | +1.1 | Real Estate | — | LEAD,peers↑,ind↑ |
+| SPGI | +15 | +12 | +3 | +1.0 | 67% | +1.8 | Financial | — | LEAD,peers↑,ind↑ |
+| PH | +15 | +12 | +3 | +1.2 | 70% | +2.3 | Industrials | — | LEAD,peers↑,ind↑ |
+| GCT | +15 | +14 | +1 | +12.2 | 100% | +1.9 | Technology | — | LEAD,peers↓,ind↑ |
