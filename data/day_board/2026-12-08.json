@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T05:17:28.689056-05:00",
+  "generated_at": "2026-12-08T06:58:15.157427-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
@@ -98,12 +98,12 @@
           "role": "required",
           "status": "OK",
           "reason": "",
-          "size": 98134,
-          "said": "740 tickers \u00b7 147 signals \u00b7 top ABBV, ARM, ASML, BAC, BNY, CM, CRM, CVE",
+          "size": 85759,
+          "said": "534 tickers \u00b7 112 signals \u00b7 top AON, AZO, BA, BSX, GEV, INTC, LHX, MU",
           "bullets": [
-            "IBD 50 Stock Genmab Slammed On A Surprise Delay For Its AbbVie-Tied Cancer Drug",
-            "Hunterbrook and Bear Cave allege SoftBank props up Arm amid AI debt strain",
-            "European stocks log second-straight weekly gain on AI rotation"
+            "Aon Provides Update to Full-Year 2026 Guidance Following USI Acquisition",
+            "AutoZone 1st Quarter Total Company Same Store Sales Increase 3.7%; Domestic Same Store Sales Increase 3.5%; 1st Quarter EPS of $37.51",
+            "South Koreas Jeju Air to add eight Boeing jets"
           ]
         },
         {
@@ -113,10 +113,10 @@
           "role": "optional",
           "status": "OK",
           "reason": "",
-          "size": 11444,
+          "size": 10077,
           "said": "Finviz Daily Digest \u2014 2026-12-08",
           "bullets": [
-            "_Generated 2026-12-08T04:51:25.936307-05:00 \u00b7 export=data/exports/finviz_2026-12-07.csv \u00b7 ticker digests=740 \u00b7 high-signal=147_",
+            "_Generated 2026-12-08T06:58:14.494713-05:00 \u00b7 export=data/exports/finviz_2026-12-08.csv \u00b7 ticker digests=534 \u00b7 high-signal=112_",
             "Major indices (live quote page)"
           ]
         },
@@ -168,11 +168,11 @@
           "bullets": []
         }
       ],
-      "said": "740 tickers \u00b7 147 signals \u00b7 top ABBV, ARM, ASML, BAC, BNY, CM, CRM, CVE",
+      "said": "534 tickers \u00b7 112 signals \u00b7 top AON, AZO, BA, BSX, GEV, INTC, LHX, MU",
       "bullets": [
-        "IBD 50 Stock Genmab Slammed On A Surprise Delay For Its AbbVie-Tied Cancer Drug",
-        "Hunterbrook and Bear Cave allege SoftBank props up Arm amid AI debt strain",
-        "European stocks log second-straight weekly gain on AI rotation"
+        "Aon Provides Update to Full-Year 2026 Guidance Following USI Acquisition",
+        "AutoZone 1st Quarter Total Company Same Store Sales Increase 3.7%; Domestic Same Store Sales Increase 3.5%; 1st Quarter EPS of $37.51",
+        "South Koreas Jeju Air to add eight Boeing jets"
       ]
     },
     {
@@ -193,12 +193,12 @@
           "role": "input",
           "status": "OK",
           "reason": "",
-          "size": 98134,
-          "said": "740 tickers \u00b7 147 signals \u00b7 top ABBV, ARM, ASML, BAC, BNY, CM, CRM, CVE",
+          "size": 85759,
+          "said": "534 tickers \u00b7 112 signals \u00b7 top AON, AZO, BA, BSX, GEV, INTC, LHX, MU",
           "bullets": [
-            "IBD 50 Stock Genmab Slammed On A Surprise Delay For Its AbbVie-Tied Cancer Drug",
-            "Hunterbrook and Bear Cave allege SoftBank props up Arm amid AI debt strain",
-            "European stocks log second-straight weekly gain on AI rotation"
+            "Aon Provides Update to Full-Year 2026 Guidance Following USI Acquisition",
+            "AutoZone 1st Quarter Total Company Same Store Sales Increase 3.7%; Domestic Same Store Sales Increase 3.5%; 1st Quarter EPS of $37.51",
+            "South Koreas Jeju Air to add eight Boeing jets"
           ]
         },
         {
@@ -334,8 +334,8 @@
           "role": "required",
           "status": "OK",
           "reason": "all_ok=False",
-          "size": 7589,
-          "said": "all_ok=False \u00b7 sectors 0/11 \u00b7 20 fail",
+          "size": 7572,
+          "said": "all_ok=False \u00b7 sectors 0/11 \u00b7 17 fail",
           "bullets": [
             "general_predict:missing",
             "events:missing",
@@ -510,12 +510,12 @@
           "role": "input",
           "status": "OK",
           "reason": "",
-          "size": 98134,
-          "said": "740 tickers \u00b7 147 signals \u00b7 top ABBV, ARM, ASML, BAC, BNY, CM, CRM, CVE",
+          "size": 85759,
+          "said": "534 tickers \u00b7 112 signals \u00b7 top AON, AZO, BA, BSX, GEV, INTC, LHX, MU",
           "bullets": [
-            "IBD 50 Stock Genmab Slammed On A Surprise Delay For Its AbbVie-Tied Cancer Drug",
-            "Hunterbrook and Bear Cave allege SoftBank props up Arm amid AI debt strain",
-            "European stocks log second-straight weekly gain on AI rotation"
+            "Aon Provides Update to Full-Year 2026 Guidance Following USI Acquisition",
+            "AutoZone 1st Quarter Total Company Same Store Sales Increase 3.7%; Domestic Same Store Sales Increase 3.5%; 1st Quarter EPS of $37.51",
+            "South Koreas Jeju Air to add eight Boeing jets"
           ]
         },
         {
@@ -608,12 +608,12 @@
           "role": "input",
           "status": "OK",
           "reason": "",
-          "size": 98134,
-          "said": "740 tickers \u00b7 147 signals \u00b7 top ABBV, ARM, ASML, BAC, BNY, CM, CRM, CVE",
+          "size": 85759,
+          "said": "534 tickers \u00b7 112 signals \u00b7 top AON, AZO, BA, BSX, GEV, INTC, LHX, MU",
           "bullets": [
-            "IBD 50 Stock Genmab Slammed On A Surprise Delay For Its AbbVie-Tied Cancer Drug",
-            "Hunterbrook and Bear Cave allege SoftBank props up Arm amid AI debt strain",
-            "European stocks log second-straight weekly gain on AI rotation"
+            "Aon Provides Update to Full-Year 2026 Guidance Following USI Acquisition",
+            "AutoZone 1st Quarter Total Company Same Store Sales Increase 3.7%; Domestic Same Store Sales Increase 3.5%; 1st Quarter EPS of $37.51",
+            "South Koreas Jeju Air to add eight Boeing jets"
           ]
         },
         {
@@ -701,12 +701,12 @@
           "role": "input",
           "status": "OK",
           "reason": "",
-          "size": 98134,
-          "said": "740 tickers \u00b7 147 signals \u00b7 top ABBV, ARM, ASML, BAC, BNY, CM, CRM, CVE",
+          "size": 85759,
+          "said": "534 tickers \u00b7 112 signals \u00b7 top AON, AZO, BA, BSX, GEV, INTC, LHX, MU",
           "bullets": [
-            "IBD 50 Stock Genmab Slammed On A Surprise Delay For Its AbbVie-Tied Cancer Drug",
-            "Hunterbrook and Bear Cave allege SoftBank props up Arm amid AI debt strain",
-            "European stocks log second-straight weekly gain on AI rotation"
+            "Aon Provides Update to Full-Year 2026 Guidance Following USI Acquisition",
+            "AutoZone 1st Quarter Total Company Same Store Sales Increase 3.7%; Domestic Same Store Sales Increase 3.5%; 1st Quarter EPS of $37.51",
+            "South Koreas Jeju Air to add eight Boeing jets"
           ]
         },
         {
@@ -1043,6 +1043,52 @@
         }
       ],
       "preview": "keys: generated_at, hours, raw_headlines, news_source, news_mode, unique_events, universe_rows, interactions, reasoned_events, edge_actions, ticker_actions, judge_tickers \u00b7 # News \u2192 Actions v4 (full framework) \u2014 2026-12-08T05:17:28.192447-05:00\nraw=7422 unique_events=7 tickers=122"
+    },
+    {
+      "key": "finviz_digest",
+      "title": "Finviz digest",
+      "date": "2026-12-08",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-08T06:58:14.642527-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-12-08_finviz_digest.json",
+          "ok": true,
+          "reason": "",
+          "size": 85759,
+          "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample"
+        },
+        {
+          "path": "01_daily/news/2026-12-08_finviz_digest.md",
+          "ok": true,
+          "reason": "",
+          "size": 10133,
+          "preview": "# Finviz Daily Digest \u2014 2026-12-08\n_Generated 2026-12-08T06:58:14.494713-05:00 \u00b7 export=data/exports/finviz_2026-12-08.csv \u00b7 ticker digests=534 \u00b7 high-signal=112_"
+        },
+        {
+          "path": "data/exports/finviz_2026-12-08.csv",
+          "ok": true,
+          "reason": "",
+          "size": 5344484,
+          "preview": "5566 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAC\", \"AACG\", \"AACI\""
+        },
+        {
+          "path": "data/finviz/latest.csv",
+          "ok": true,
+          "reason": "",
+          "size": 5344484,
+          "preview": "5566 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAC\", \"AACG\", \"AACI\""
+        },
+        {
+          "path": "01_daily/news/2026-12-08_finviz_digest_preopen.json",
+          "ok": true,
+          "reason": "",
+          "size": 98134,
+          "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample"
+        }
+      ],
+      "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample \u00b7 # Finviz Daily Digest \u2014 2026-12-08\n_Generated 2026-12-08T06:58:14.494713-05:00 \u00b7 export=data/exports/finviz_2026-12-08.csv \u00b7 ticker digests=534 \u00b7 high-signal=112_ \u00b7 5566 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAC\", \"AACG\", \"AACI\" \u00b7 5566 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAC\", \"AACG\", \"AACI\" \u00b7 keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, scraped_at, all_ticker_digests_sample"
     }
   ],
   "href": {

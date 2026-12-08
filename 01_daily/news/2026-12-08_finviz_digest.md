@@ -1,6 +1,6 @@
 # Finviz Daily Digest — 2026-12-08
 
-_Generated 2026-12-08T04:51:25.936307-05:00 · export=data/exports/finviz_2026-12-07.csv · ticker digests=740 · high-signal=147_
+_Generated 2026-12-08T06:58:14.494713-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
 
 ## Major indices (live quote page)
 
@@ -11,105 +11,93 @@ _Generated 2026-12-08T04:51:25.936307-05:00 · export=data/exports/finviz_2026-1
 
 ## High-signal ticker digests (ranked)
 
-- **ABBV** [Healthcare]: AbbVie and Genmab expect a delay in U.S. submission of epcoritamab plus R-CHOP after FDA feedback, pending an independent review of Phase 3 data.
-- **ARM** [Technology]: Arm falls with AI-chip peers after OpenAI reportedly misses internal revenue target
-- **ASML** [Technology]: Deutsche Bank cut its ASML price target to €1,750 from €2,150, citing concerns that chip stocks are entering an AI-driven digestion phase.
-- **BAC** [Financial]: Morgan Stanley downgraded Bank of America to Equal-weight, cut its price target to $58 from $61, and lowered its 2027–28 EPS estimates.
-- **BNY** [Financial]: No clear catalyst identified; BNY’s jump coincides with weak November payrolls
-- **CM** [Financial]: CIBC reports fiscal Q4 2026 non-GAAP EPS of $1.81, up 14% YoY and above estimates, raises quarterly dividend 19% to C$1.27
-- **CRM** [Technology]: Salesforce posts record Q3, beats estimates and raises FY27 outlook as AI and Slack demand accelerate, while Q4 guidance trails estimates
-- **CVE** [Energy]: Cenovus completed its acquisition of Athabasca Oil, paying $4.3 billion in cash and issuing 31.7 million common shares.
-- **DEO** [Consumer Defensive]: Citi raised its Diageo price target to £22.50 from £21.50, reiterating its Buy rating on expected cost savings and an earnings inflection.
-- **FDX** [Industrials]: FedEx plans to cut 693 jobs and close several Southern California facilities in early 2027 as part of its Network 2.0 restructuring.
-- **FTNT** [Technology]: Scotiabank upgrades Fortinet, raises target to $240 on post-quantum security demand
-- **GEV** [Industrials]: GE Vernova shares fall as Barron's reports an analyst cut its price target by more than half.
-- **HUM** [Healthcare]: Humana shares rise after Argus upgrades the stock to Buy from Hold, citing stronger EPS growth through 2028.
-- **IBM** [Technology]: IBM CEO Arvind Krishna said companies have about two years to upgrade post-quantum security, estimating the effort could cost 2% of enterprise spending.
-- **MRK** [Healthcare]: FDA accepts Merck’s supplemental applications for Keytruda and Keytruda Qlex in certain patients with advanced or recurrent dMMR endometrial cancer.
-- **MU** [Technology]: Goldman upgrades Micron to Buy, cuts price target to $1,100 from $1,250, and calls pullback a tactical entry point
-- **NVO** [Healthcare]: FDA approves Novo Nordisk's 25-mg once-daily Ozempic pill for adults with type 2 diabetes
-- **NVS** [Healthcare]: J.P. Morgan downgraded Novartis to neutral and cut its price target to CHF 135 from CHF 145, citing limited scope for 2027 earnings upgrades.
-- **OXY** [Energy]: Occidental raises senior-note tender-offer caps to $2 billion and reports early results, including consents for amendments to three series
-- **PNC** [Financial]: PNC shares edge lower after Morgan Stanley cuts its price target to $267 from $273, maintaining an Equal-weight rating.
-- **RELX** [Industrials]: RELX launches £250 million buyback program after completing its 2026 repurchases
-- **RY** [Financial]: Royal Bank of Canada guides to mid-to-high-single-digit fiscal 2027 net interest income growth and high-single-digit net income growth after Q4 EPS misses estimates
-- **SNOW** [Technology]: Snowflake reports Q3 revenue of $1.74B, above $1.65B consensus, while adjusted EPS of $0.57 misses estimates
-- **TD** [Financial]: TD reports higher-than-expected loan-loss provisions as impaired loans rise across most segments, weighing on fourth-quarter earnings
-- **VLO** [Energy]: Valero completed its previously announced acquisition of LyondellBasell’s former Houston refinery.
-- **ATO** [Utilities]: Atmos Energy rises after weak November payrolls strengthen expectations for lower interest rates
-- **BAP** [Financial]: Credicorp rises after S&P highlights earnings resilience and limited El Niño exposure
-- **BF-A** [Consumer Defensive]: Brown-Forman reports fiscal Q2 2027 EPS of $0.48 (+2% YoY), beats EPS but misses revenue estimates at $1.0B (-2% YoY), reaffirms fiscal 2027 flat organic-sales outlook
-- **CACI** [Technology]: CACI extends gains after Tuesday’s management update highlighted backlog-backed growth acceleration
-- **CBRS** [Technology]: Cerebras falls after OpenAI revenue report raises customer-concentration concerns
-- **COO** [Healthcare]: CooperCompanies beats Q4 2026 estimates and raises fiscal 2027–2029 cumulative free-cash-flow target to approximately $2.5 billion
-- **CPRT** [Industrials]: Barclays cuts Copart target to $23 after earnings and keeps Underweight
-- **CRDO** [Technology]: Credo falls with chip peers after OpenAI reportedly misses internal revenue target
-- **DG** [Consumer Defensive]: Dollar General reports Q3 FY2027 EPS of $1.49, raises fiscal 2026 guidance and reiterates long-term margin targets
-- **DOCU** [Technology]: DocuSign beats fiscal Q3 2027 estimates and raises FY27 outlook as IAM and AI ecosystem drive accelerating ARR and margins
-- **FFIV** [Technology]: F5 announced plans to acquire Zenity for about $700 million, raised FY2027 revenue-growth guidance to 9%–10%, and set non-GAAP EPS guidance at $17.25–$17.55.
-- **GMAB** [Healthcare]: Genmab and AbbVie expect a delay in the U.S. regulatory submission of epcoritamab plus R-CHOP while they commission an independent review of trial data following FDA feedback.
-- **GWRE** [Technology]: Raymond James and Guggenheim cut Guidewire price targets to $200, maintain bullish ratings
-- **HAL** [Energy]: Halliburton announced a $3.7 billion expansion of its share repurchase authorization, bringing funds available for buybacks to approximately $5 billion.
-- **HRL** [Consumer Defensive]: Hormel guides FY27 adjusted EPS to $1.32–$1.42, below $1.48 consensus, as investments and costs weigh
+- **AON** [Financial]: Aon updates full-year 2026 guidance to reflect the USI acquisition’s contribution from its November 16 closing.
+- **AZO** [Consumer Cyclical]: Autozone Inc is scheduled to announce earnings today before market open
+- **BA** [Industrials]: Boeing shares fell after Deutsche Bank cut its 737 production and free-cash-flow forecasts and lowered its price target.
+- **BSX** [Healthcare]: Boston Scientific agreed to sell its peripheral embolization-coil business to Merit Medical for $750 million, contingent on closing its Penumbra acquisition.
+- **GEV** [Industrials]: GE Vernova secured a contract to supply three gas turbines for Newfoundland and Labrador Hydro’s 150-megawatt backup power project.
+- **INTC** [Technology]: Intel falls with chip peers after Nvidia’s filing delay and Micron downgrade
+- **LHX** [Industrials]: L3Harris received a $500 million U.S. Army IDIQ contract for counter-drone systems.
+- **MU** [Technology]: Stifel cuts Micron's price target to $1,000 from $1,500, while maintaining its Buy rating.
+- **SKHY** [Technology]: Morningstar cut its fair-value estimate for SK Hynix to ₩1.7 million per Korean-listed share, while still seeing 38% upside.
+- **SNPS** [Technology]: Synopsys Inc is scheduled to announce earnings today after market close
+- **SPCX** [Industrials]: SpaceX and Tesla formally end merger talks after failing to agree on terms, including valuation, Tesla's SEC filing says
+- **T** [Communication Serv]: AT&T raises 2026 adjusted EBITDA growth outlook to 4% or better, from the upper end of its prior 3%–4% range
+- **TSLA** [Consumer Cyclical]: Tesla dissolves special committees and ends SpaceX merger talks after failing to agree on valuation and other terms
+- **VZ** [Communication Serv]: Verizon expects its Fidium acquisition for about $6.5 billion to be accretive to mobility and broadband service revenue and adjusted EBITDA growth upon completion
+- **ALC** [Healthcare]: Goldman Sachs downgraded Alcon to Neutral from Buy and cut its price target to CHF 67 from CHF 69, citing slower market growth and tougher competition.
+- **ARXS** [Industrials]: Arxis announces 14.1 million-share secondary offering by Arcline-affiliated holders and plans up to $200 million repurchase
+- **CASY** [Consumer Cyclical]: Casey's General Stores Inc is scheduled to announce earnings today after market close
+- **CRWV** [Technology]: CoreWeave prices $3 billion offering at $60 per share and says Jane Street will invest an additional $3 billion for backlog financing
+- **EFX** [Industrials]: Equifax completes $750 million acquisition of Mexican credit bureau Círculo de Crédito
+- **ES** [Utilities]: S&P 500 futures fall after Nvidia delays filing and Tesla ends merger talks
+- **FLUT** [Consumer Cyclical]: Moody’s downgraded Flutter Entertainment’s long-term corporate rating to Ba2 from Ba1, citing a weaker 2026 earnings outlook and elevated leverage.
+- **FMS** [Healthcare]: Fresenius Medical Care completes €600 million buyback tranche, bringing 2026 repurchases above €1 billion with €400 million remaining
+- **GME** [Consumer Cyclical]: Gamestop Corp is scheduled to announce earnings today after market close
+- **GWRE** [Technology]: Guidewire beats Q1, raises subscription outlook and cuts services outlook as AI compresses project scope
+- **IONQ** [Technology]: IonQ secured a £12.9 million UK government contract to develop its 256-qubit OCTET quantum computer.
+- **LULU** [Consumer Cyclical]: Lululemon Athletica Inc is scheduled to announce earnings today after market close
+- **NBIS** [Technology]: Bloomberg reported Monday that its Intelligence unit cut its 2027–30 AI-cloud spending forecast by $515 billion, as Nebius shares fell about 7%.
+- **PHG** [Healthcare]: UBS downgraded Philips to sell from neutral, citing China and inflation risks to 2027 earnings and a stretched valuation.
+- **QNT** [Technology]: Quantinuum says the UK government awarded it a contract to develop a quantum-computing platform with Nu Quantum and Riverlane
+- **RBLX** [Communication Serv]: Bank of America upgrades Roblox to Buy and raises price target to $80 from $48, citing AI coding tools' potential to accelerate game creation and expand content supply
+- **RDY** [Healthcare]: Dr. Reddy’s receives U.S. FDA approval for denosumab biosimilars SYBDENSI and FIDONCY
+- **SAIL** [Technology]: Sailpoint Inc is scheduled to announce earnings today before market open
+- **SITM** [Technology]: SiTime falls with chip peers after Nvidia filing delay and Micron downgrade
+- **SUNB** [Industrials]: Sunbelt Rentals Holdings Inc is scheduled to announce earnings today before market open
+- **TOL** [Consumer Cyclical]: Toll Brothers reports fiscal Q4 2026 EPS of $4.11, below $4.86 estimate, while revenue of $3.6B beats estimates
+- **AAON** [Industrials]: AAON completed its prior $100 million share repurchase program and approved a new authorization to repurchase up to $400 million of common stock.
+- **ACHR** [Industrials]: State WARN notices detail about 432 planned layoffs at Archer’s Wisk and San Jose facilities, with Wisk cuts set to begin Feb. 2.
+- **ADT** [Industrials]: ADT acquirer Abode Parent extends noteholder consent deadline to Dec. 9, raises consent fees to $2.50 per $1,000 and expects majority support for three note series
+- **AGCO** [Industrials]: AGCO said a cyberattack will affect its upcoming earnings.
+- **ALH** [Consumer Cyclical]: Alliance Laundry announced a 14 million-share secondary offering by its principal shareholder and plans to repurchase 1.4 million shares, subject to completion.
 
 ## By sector (top signal)
 
+### Industrials (n=8)
+- BA: Boeing shares fell after Deutsche Bank cut its 737 production and free-cash-flow forecasts and lowered its price target.
+- GEV: GE Vernova secured a contract to supply three gas turbines for Newfoundland and Labrador Hydro’s 150-megawatt backup power project.
+- LHX: L3Harris received a $500 million U.S. Army IDIQ contract for counter-drone systems.
+- SPCX: SpaceX and Tesla formally end merger talks after failing to agree on terms, including valuation, Tesla's SEC filing says
+- ARXS: Arxis announces 14.1 million-share secondary offering by Arcline-affiliated holders and plans up to $200 million repurchase
+
 ### Technology (n=8)
-- ARM: Arm falls with AI-chip peers after OpenAI reportedly misses internal revenue target
-- ASML: Deutsche Bank cut its ASML price target to €1,750 from €2,150, citing concerns that chip stocks are entering an AI-driven digestion phase.
-- CRM: Salesforce posts record Q3, beats estimates and raises FY27 outlook as AI and Slack demand accelerate, while Q4 guidance trails estimates
-- FTNT: Scotiabank upgrades Fortinet, raises target to $240 on post-quantum security demand
-- IBM: IBM CEO Arvind Krishna said companies have about two years to upgrade post-quantum security, estimating the effort could cost 2% of enterprise spending.
+- INTC: Intel falls with chip peers after Nvidia’s filing delay and Micron downgrade
+- MU: Stifel cuts Micron's price target to $1,000 from $1,500, while maintaining its Buy rating.
+- SKHY: Morningstar cut its fair-value estimate for SK Hynix to ₩1.7 million per Korean-listed share, while still seeing 38% upside.
+- SNPS: Synopsys Inc is scheduled to announce earnings today after market close
+- CRWV: CoreWeave prices $3 billion offering at $60 per share and says Jane Street will invest an additional $3 billion for backlog financing
+
+### Consumer Cyclical (n=8)
+- AZO: Autozone Inc is scheduled to announce earnings today before market open
+- TSLA: Tesla dissolves special committees and ends SpaceX merger talks after failing to agree on valuation and other terms
+- CASY: Casey's General Stores Inc is scheduled to announce earnings today after market close
+- FLUT: Moody’s downgraded Flutter Entertainment’s long-term corporate rating to Ba2 from Ba1, citing a weaker 2026 earnings outlook and elevated leverage.
+- GME: Gamestop Corp is scheduled to announce earnings today after market close
 
 ### Healthcare (n=8)
-- ABBV: AbbVie and Genmab expect a delay in U.S. submission of epcoritamab plus R-CHOP after FDA feedback, pending an independent review of Phase 3 data.
-- HUM: Humana shares rise after Argus upgrades the stock to Buy from Hold, citing stronger EPS growth through 2028.
-- MRK: FDA accepts Merck’s supplemental applications for Keytruda and Keytruda Qlex in certain patients with advanced or recurrent dMMR endometrial cancer.
-- NVO: FDA approves Novo Nordisk's 25-mg once-daily Ozempic pill for adults with type 2 diabetes
-- NVS: J.P. Morgan downgraded Novartis to neutral and cut its price target to CHF 135 from CHF 145, citing limited scope for 2027 earnings upgrades.
+- BSX: Boston Scientific agreed to sell its peripheral embolization-coil business to Merit Medical for $750 million, contingent on closing its Penumbra acquisition.
+- ALC: Goldman Sachs downgraded Alcon to Neutral from Buy and cut its price target to CHF 67 from CHF 69, citing slower market growth and tougher competition.
+- FMS: Fresenius Medical Care completes €600 million buyback tranche, bringing 2026 repurchases above €1 billion with €400 million remaining
+- PHG: UBS downgraded Philips to sell from neutral, citing China and inflation risks to 2027 earnings and a stretched valuation.
+- RDY: Dr. Reddy’s receives U.S. FDA approval for denosumab biosimilars SYBDENSI and FIDONCY
 
-### Financial (n=7)
-- BAC: Morgan Stanley downgraded Bank of America to Equal-weight, cut its price target to $58 from $61, and lowered its 2027–28 EPS estimates.
-- BNY: No clear catalyst identified; BNY’s jump coincides with weak November payrolls
-- CM: CIBC reports fiscal Q4 2026 non-GAAP EPS of $1.81, up 14% YoY and above estimates, raises quarterly dividend 19% to C$1.27
-- PNC: PNC shares edge lower after Morgan Stanley cuts its price target to $267 from $273, maintaining an Equal-weight rating.
-- RY: Royal Bank of Canada guides to mid-to-high-single-digit fiscal 2027 net interest income growth and high-single-digit net income growth after Q4 EPS misses estimates
+### Communication Services (n=4)
+- T: AT&T raises 2026 adjusted EBITDA growth outlook to 4% or better, from the upper end of its prior 3%–4% range
+- VZ: Verizon expects its Fidium acquisition for about $6.5 billion to be accretive to mobility and broadband service revenue and adjusted EBITDA growth upon completion
+- RBLX: Bank of America upgrades Roblox to Buy and raises price target to $80 from $48, citing AI coding tools' potential to accelerate game creation and expand content supply
+- IDT: IDT resumes its earnings rally after record margins and top-of-range guidance
 
-### Consumer Defensive (n=5)
-- DEO: Citi raised its Diageo price target to £22.50 from £21.50, reiterating its Buy rating on expected cost savings and an earnings inflection.
-- BF-A: Brown-Forman reports fiscal Q2 2027 EPS of $0.48 (+2% YoY), beats EPS but misses revenue estimates at $1.0B (-2% YoY), reaffirms fiscal 2027 flat organic-sales outlook
-- DG: Dollar General reports Q3 FY2027 EPS of $1.49, raises fiscal 2026 guidance and reiterates long-term margin targets
-- HRL: Hormel guides FY27 adjusted EPS to $1.32–$1.42, below $1.48 consensus, as investments and costs weigh
-- HSY: Hershey expects $2.8 billion BUILT Brands acquisition to immediately boost adjusted EBITDA and margins, making it a U.S. protein-bar leader
+### Financial (n=3)
+- AON: Aon updates full-year 2026 guidance to reflect the USI acquisition’s contribution from its November 16 closing.
+- BHF: Brighthouse Financial terminates merger agreement with Aquarian after it failed to provide binding financing commitments beyond December 6 outside date
+- MORN: Morningstar raises quarterly dividend to 55 cents per share and authorizes a new $1 billion share repurchase program
 
-### Industrials (n=5)
-- FDX: FedEx plans to cut 693 jobs and close several Southern California facilities in early 2027 as part of its Network 2.0 restructuring.
-- GEV: GE Vernova shares fall as Barron's reports an analyst cut its price target by more than half.
-- RELX: RELX launches £250 million buyback program after completing its 2026 repurchases
-- CPRT: Barclays cuts Copart target to $23 after earnings and keeps Underweight
-- ACHR: Archer disclosed plans to cut roughly 20% of its workforce, targeting $150 million to $190 million in annual savings and $20 million to $30 million in charges.
-
-### Energy (n=4)
-- CVE: Cenovus completed its acquisition of Athabasca Oil, paying $4.3 billion in cash and issuing 31.7 million common shares.
-- OXY: Occidental raises senior-note tender-offer caps to $2 billion and reports early results, including consents for amendments to three series
-- VLO: Valero completed its previously announced acquisition of LyondellBasell’s former Houston refinery.
-- HAL: Halliburton announced a $3.7 billion expansion of its share repurchase authorization, bringing funds available for buybacks to approximately $5 billion.
-
-### Consumer Cyclical (n=4)
-- RIVN: Morgan Stanley raises Rivian FY2027 R2 delivery estimate 50% to 75,000, lifting total forecast to 119,000 from 94,000
-- TCOM: Trip.com falls as analysts cut targets following cautious fourth-quarter guidance
-- ULTA: Ulta rises after quarterly beat and stronger fiscal 2026 guidance
-- AEO: American Eagle raises full-year operating income outlook to $550 million–$555 million as Aerie/Offline drive stronger Q4 comps
-
-### Utilities (n=2)
-- ATO: Atmos Energy rises after weak November payrolls strengthen expectations for lower interest rates
-- WEC: WEC Energy plans a 7.1% dividend increase for 2027 and forecasts 2027 earnings of $5.97-$6.07 per share.
-
-### Communication Services (n=1)
-- LLYVA: Liberty Live Holdings Inc reports fiscal Q3 2026 results with non-GAAP EPS $3.60 (+721% YoY) and revenue $105.9M (+50% YoY), beats EPS and revenue estimates
-
-### Basic Materials (n=1)
-- SOLS: Solstice Advanced Materials increased its share repurchase authorization by $1 billion, bringing the total to $1.5 billion.
+### Utilities (n=1)
+- ES: S&P 500 futures fall after Nvidia delays filing and Tesla ends merger talks
 
 ### Real Estate (n=1)
-- WY: Weyerhaeuser expects Q4 Wood Products production to fall 5%–10% and segment earnings below prior outlook
+- ARE: Alexandria authorized a new $500 million share repurchase program effective Jan. 1, 2027, replacing its existing program and running through year-end 2027.
+
+### Consumer Defensive (n=1)
+- OLLI: Ollies Bargain Outlet Holdings Inc is scheduled to announce earnings today before market open
