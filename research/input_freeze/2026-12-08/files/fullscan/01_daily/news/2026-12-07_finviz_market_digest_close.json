@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T20:22:48.906282-05:00",
+  "timezone": "America/New_York",
+  "source": "live",
+  "source_url": "https://elite.finviz.com/",
+  "archive_snapshot_ts": null,
+  "archive_snapshot_at": null,
+  "archive_url": null,
+  "clock_legal": true,
+  "clock_same_morning": false,
+  "clock_use": "next_open",
+  "clock_legal_for": "2026-12-08",
+  "capture_slot": "close",
+  "clock_rule": "Live post-close answer-key (~16:05 ET). Always next_open for the NEXT session (2026-12-08) — never same_morning. Writes *_finviz_market_digest_close.* only. Capture only — not tape_anchor / predict / #210.",
+  "kind": "finviz_homepage_market_digest_close",
+  "represents": "Finviz homepage post-close answer-key. clock_use is always next_open; clock_legal_for is the next NYSE session. Lives at *_finviz_market_digest_close.*. Does not replace the same_morning warm-up file. Not quote-page ticker blurbs.",
+  "error": null,
+  "headline": "US stocks extended losses as tech and consumer discretionary weakness weighed ahead of FOMC meeting and productivity data",
+  "raw_text": "- The S&P 500 ($SPX) fell 1.02% to 7,222.54, the Dow Jones Industrial Average ($DJI) lost 0.67% to 50,420.61, the Nasdaq Composite ($COMP) declined 1.49% to 23,826.04, and the Russell 2000 (IWM) dropped 1.72% to 2,725.26.\n- Technology and Consumer Discretionary sectors each saw losses topping 5%, while Communication Services rose roughly 0.7%–1.25% and was one of only a couple of sectors to finish higher.\n- Nvidia sank 5.7% to $130.87 after delaying its 10-Q filing and disclosing material weaknesses in internal controls, with additional pressure from reports about CEO Jensen Huang’s affair and related governance and leadership questions.\n- Tesla plunged 10.4% after Tesla and SpaceX terminated merger talks over core disagreements on valuation and strategy.\n- Micron fell about 6.7% as multiple reports labeled it the “canary in the AI coal mine,” framing the stock as a warning signal for the AI trade amid concerns about returns on AI spending.\n- Meta Platforms gained 4.0%, supported by the launch of its Muse AI app in Europe, while Microsoft rose 1.9%, helping to buoy the S&P 500 ($SPX) despite broader tech weakness.\n- Modexus Solutions surged about 33% after Bloomberg reported that Samsung Electronics is nearing a $15 billion acquisition of the data-center cooling firm.\n- After the close, Toll Brothers, GameStop, and Dave & Buster’s reported earnings, along with several smaller names, with initial after-hours reactions mixed and not significantly moving the major indices.\n- Looking ahead to Tuesday, investors are focused on AutoZone’s pre-market earnings release.\n- Traders are also watching revised Q3 productivity and unit labor costs data and the start of the FOMC meeting as part of broader Fed meeting preparations.",
+  "raw_summary_md": "- The **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) fell 1.02% to 7,222.54, the **Dow Jones Industrial Average** ([$DJI](https://finviz.com/index/DJI?p=d)) lost 0.67% to 50,420.61, the **Nasdaq Composite** ([$COMP](https://finviz.com/index/COMP?p=d)) declined 1.49% to 23,826.04, and the **Russell 2000** ([IWM](https://finviz.com/quote?t=IWM)) dropped **1.72%** to 2,725.26.\n- Technology and Consumer Discretionary sectors each saw **losses topping 5%**, while Communication Services **rose roughly 0.7%–1.25%** and was one of only a couple of sectors to finish higher.\n- Nvidia sank 5.7% to $130.87 after **delaying its 10-Q filing** and disclosing material **weaknesses in internal controls**, with additional pressure from reports about CEO Jensen Huang’s affair and related governance and leadership questions.\n- Tesla plunged **10.4%** after Tesla and SpaceX **terminated merger talks** over core disagreements on valuation and strategy.\n- Micron fell about 6.7% as multiple reports labeled it the “canary in the **AI coal mine**,” framing the stock as a warning signal for the AI trade amid concerns about returns on AI spending.\n- Meta Platforms gained 4.0%, supported by the launch of its **Muse AI app** in Europe, while Microsoft rose 1.9%, helping to buoy the **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) despite broader tech weakness.\n- Modexus Solutions surged **about 33%** after Bloomberg reported that Samsung Electronics is nearing a **$15 billion acquisition** of the data-center cooling firm.\n- After the close, Toll Brothers, GameStop, and Dave & Buster’s reported earnings, along with several smaller names, with **initial after-hours reactions mixed** and not significantly moving the major indices.\n- Looking ahead to Tuesday, investors are focused on **AutoZone’s pre-market earnings release**.\n- Traders are also watching revised Q3 productivity and **unit labor costs data** and the start of the **FOMC meeting** as part of broader Fed meeting preparations.",
+  "index_moves": [
+    {
+      "name": "S&P 500",
+      "code": "SPX",
+      "change_pct": -1.02,
+      "verb": "fell"
+    },
+    {
+      "name": "Dow Jones Industrial Average",
+      "code": "DJI",
+      "change_pct": -0.67,
+      "verb": "lost"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "code": "COMP",
+      "change_pct": -1.49,
+      "verb": "declined"
+    },
+    {
+      "name": "Russell 2000",
+      "code": "RUT",
+      "change_pct": -1.72,
+      "verb": "dropped"
+    }
+  ],
+  "oil": null,
+  "cpi": null,
+  "fed_odds": null,
+  "named_tickers": [],
+  "named_leaders": [],
+  "calendar": [
+    "Looking ahead to Tuesday, investors are focused on AutoZone’s pre-market earnings release.",
+    "Traders are also watching revised Q3 productivity and unit labor costs data and the start of the FOMC meeting as part of broader Fed meeting preparations."
+  ],
+  "prior_close": {
+    "spx": -1.02,
+    "nasdaq": -1.49,
+    "dow": -0.67
+  },
+  "cpi_fed": {
+    "cpi": null,
+    "fed_odds": null
+  },
+  "next_session_calendar": {
+    "housing": false,
+    "retail": false,
+    "fed": true,
+    "bullets": [
+      "Looking ahead to Tuesday, investors are focused on AutoZone’s pre-market earnings release.",
+      "Traders are also watching revised Q3 productivity and unit labor costs data and the start of the FOMC meeting as part of broader Fed meeting preparations."
+    ],
+    "text": "Looking ahead to Tuesday, investors are focused on AutoZone’s pre-market earnings release. Traders are also watching revised Q3 productivity and unit labor costs data and the start of the FOMC meeting as part of broader Fed meeting preparations."
+  },
+  "earnings_slate": {
+    "tickers": [],
+    "text": ""
+  },
+  "geo_grain": {
+    "geo": false,
+    "grain": false,
+    "flags": [],
+    "text": ""
+  },
+  "finviz_id": 361971,
+  "finviz_ticker": "$MARKET",
+  "finviz_published_at": "2026-12-07T20:06:43.713",
+  "finviz_source": "market_summary",
+  "finviz_sentiment": "neutral"
+}

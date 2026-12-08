@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-04",
+  "pair": "2026-12-03",
+  "p_risk_on": 0.0417,
+  "pct_up": 0.3667,
+  "median_ret": -0.003565,
+  "n_universe": 11798,
+  "conviction": 0.9166,
+  "z_note": "price_derived breadth only (v1)"
+}
