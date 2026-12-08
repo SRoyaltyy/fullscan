@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T16:58:14.122801-05:00",
+  "generated_at": "2026-12-08T16:58:52.576906-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
@@ -80,31 +80,6 @@
   "general": {},
   "sectors": {},
   "lands": [
-    {
-      "key": "ab",
-      "title": "AB checklist",
-      "date": "2026-12-08",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-12-08T09:14:58.019327-05:00",
-      "files": [
-        {
-          "path": "data/ab_checklist/2026-12-08_ab_checklist.csv",
-          "ok": true,
-          "reason": "",
-          "size": 7398630,
-          "preview": "2578 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 CBRL, SLDE, CL, POWW, BCE"
-        },
-        {
-          "path": "data/ab_checklist/2026-12-08_ab_checklist_enriched.csv",
-          "ok": true,
-          "reason": "",
-          "size": 8181947,
-          "preview": "2578 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 CL, DRH, SO, ELV, NYT"
-        }
-      ],
-      "preview": "2578 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 CBRL, SLDE, CL, POWW, BCE \u00b7 2578 rows \u00b7 Ticker,asof_date,Sector,Industry,mcap_usd,adv_shares,price,score,n_good,n_bad,pair_day_a,pair_day_b,val_A01_rsi_value,fl \u00b7 CL, DRH, SO, ELV, NYT"
-    },
     {
       "key": "stock_book",
       "title": "Stock book + green",
@@ -629,6 +604,59 @@
         }
       ],
       "preview": "4971 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
+    },
+    {
+      "key": "stock_book",
+      "title": "Stock book + green",
+      "date": "2026-12-08",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-08T16:58:51.662854-05:00",
+      "files": [
+        {
+          "path": "data/stock_book/2026-12-08_stock_book.json",
+          "ok": true,
+          "reason": "",
+          "size": 1493459,
+          "preview": "1d BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI"
+        },
+        {
+          "path": "data/stock_book/2026-12-08_green.json",
+          "ok": true,
+          "reason": "",
+          "size": 585,
+          "preview": "green 0 \u00b7 "
+        },
+        {
+          "path": "data/stock_book/2026-12-08_input_health.json",
+          "ok": true,
+          "reason": "",
+          "size": 2628,
+          "preview": "keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst"
+        },
+        {
+          "path": "data/stock_book/2026-12-08_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 12224,
+          "preview": "2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI"
+        },
+        {
+          "path": "data/stock_book/latest_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 12224,
+          "preview": "2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI"
+        },
+        {
+          "path": "01_daily/2026-12-08_stock_book.md",
+          "ok": true,
+          "reason": "",
+          "size": 83932,
+          "preview": "# Stock book \u2014 2026-12-08\n_Generated 2026-12-08T16:58:23.405143-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+        }
+      ],
+      "preview": "1d BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI \u00b7 green 0 \u00b7  \u00b7 keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst \u00b7 2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI \u00b7 2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI \u00b7 # Stock book \u2014 2026-12-08\n_Generated 2026-12-08T16:58:23.405143-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
     }
   ],
   "day_board": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"
