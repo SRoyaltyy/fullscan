@@ -1,6 +1,6 @@
 {
   "stage": "outcome",
-  "fetched_at": "2026-12-08T02:18:38.652374-05:00",
+  "fetched_at": "2026-12-08T02:34:42.723572-05:00",
   "fred": {
     "DGS30": {
       "available": true,
@@ -88,26 +88,26 @@
     "CL=F": {
       "available": true,
       "date": "2026-12-08",
-      "last": 81.08,
-      "pct_1d": -0.63
+      "last": 81.12,
+      "pct_1d": -0.58
     },
     "BZ=F": {
       "available": true,
       "date": "2026-12-08",
-      "last": 89.39,
-      "pct_1d": -0.56
+      "last": 89.44,
+      "pct_1d": -0.5
     },
     "GC=F": {
       "available": true,
       "date": "2026-12-08",
-      "last": 3810.5,
-      "pct_1d": 0.68
+      "last": 3812.8,
+      "pct_1d": 0.74
     },
     "DXY": {
       "available": true,
       "date": "2026-12-08",
       "source": "DX-Y.NYB",
-      "pct_1d": 0.0,
+      "pct_1d": 0.01,
       "pct_1m": 2.29
     }
   },
@@ -115,14 +115,14 @@
     "ES=F": {
       "available": true,
       "date": "2026-12-08",
-      "last": 7256.5,
+      "last": 7256.25,
       "pct_1d": 0.35
     },
     "NQ=F": {
       "available": true,
       "date": "2026-12-08",
-      "last": 26691.25,
-      "pct_1d": 0.76
+      "last": 26690.0,
+      "pct_1d": 0.75
     }
   },
   "finviz_futures_tape": {
@@ -497,7 +497,7 @@
         "Hang Seng": {
           "available": true,
           "date": "2026-12-08",
-          "last": 22587.37,
+          "last": 22587.36,
           "pct_1d": 1.05
         },
         "Shanghai": {
