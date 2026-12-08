@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T02:15:46.770615-05:00",
+  "timezone": "America/New_York",
+  "source": "live",
+  "source_url": "https://elite.finviz.com/",
+  "archive_snapshot_ts": null,
+  "archive_snapshot_at": null,
+  "archive_url": null,
+  "clock_legal": true,
+  "clock_same_morning": true,
+  "clock_use": "same_morning",
+  "clock_legal_for": "2026-12-08",
+  "clock_rule": "Live: Generated must be before 09:30 ET on this date or leave missing. Wayback: capture before 09:30 ET that day is legal for that morning's Pre-Open. Afternoon Wayback is legal for the NEXT session open only (prior-day close recap), marked by clock_legal_for. Gaps stay gaps. Capture only — not tape_anchor / predict / #210.",
+  "kind": "finviz_homepage_market_digest",
+  "represents": "Finviz homepage market-day prose. Same-morning Pre-Open when Generated is before 09:30 ET; afternoon Wayback is a prior-day close recap legal for the next session only. Not quote-page ticker blurbs.",
+  "error": null,
+  "headline": "US stocks closed lower for a second session as tech and consumer discretionary weakness weighed ahead of Tuesday data and the Fed’s December meeting",
+  "raw_text": "- The S&P 500 ($SPX) fell 1.02% to 7,222.54, the Dow Jones Industrial Average ($DJI) lost 0.67% to 50,420.61, the Nasdaq Composite ($COMP) declined 1.49% to 23,826.04, and the Russell 2000 (IWM) dropped 1.72% to 2,725.26.\n- Nvidia sank 5.72% to $130.87 after delaying its 10-Q filing due to material weaknesses in internal controls tied to CEO Jensen Huang’s undisclosed relationship with an employee, raising questions about his leadership.\n- Tesla slid 10.36% after Tesla and SpaceX terminated merger talks over disagreements on valuation, strategy, and leadership priorities.\n- Micron Technology declined 6.73% as multiple reports cast it as a “canary in the AI coal mine” and an AI demand bellwether amid concerns over returns on AI spending.\n- Meta Platforms rose 3.98% on the launch of its Muse AI app in Europe, helping communication services finish as one of only two positive sectors out of 16 and limiting broader index losses.\n- Microsoft gained 1.9%, providing additional support to the S&P 500 ($SPX) despite broader tech and AI-related weakness.\n- Modexus Solutions jumped 33% on reports that Samsung Electronics was nearing a $15 billion acquisition of the company.\n- Market breadth was weak, with 2,321 decliners versus 781 advancers, and consumer discretionary stocks lagged sharply.\n- After the close, Toll Brothers, GameStop, and Dave & Buster’s reported earnings, with initial reactions mixed and no major extended-hours moves above 2% among large caps as investors look ahead to Tuesday’s economic data and the start of the Federal Reserve’s December policy meeting tomorrow.",
+  "raw_summary_md": "- The **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) fell 1.02% to 7,222.54, the **Dow Jones Industrial Average** ([$DJI](https://finviz.com/index/DJI?p=d)) lost 0.67% to 50,420.61, the **Nasdaq Composite** ([$COMP](https://finviz.com/index/COMP?p=d)) declined 1.49% to 23,826.04, and the **Russell 2000** ([IWM](https://finviz.com/quote?t=IWM)) dropped 1.72% to 2,725.26.\n- Nvidia sank **5.72%** to $130.87 after **delaying its 10-Q filing** due to **material weaknesses in internal controls** tied to CEO Jensen Huang’s undisclosed relationship with an employee, raising questions about his leadership.\n- Tesla slid **10.36%** after Tesla and SpaceX **terminated merger talks** over disagreements on valuation, strategy, and leadership priorities.\n- Micron Technology declined **6.73%** as multiple reports cast it as a “canary in the AI coal mine” and an AI demand bellwether amid concerns over **returns on AI spending**.\n- Meta Platforms rose **3.98%** on the launch of its **Muse AI app** in Europe, helping communication services finish as one of only two positive sectors out of 16 and limiting broader index losses.\n- Microsoft gained **1.9%**, providing additional support to the **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) despite broader tech and AI-related weakness.\n- Modexus Solutions jumped **33%** on reports that Samsung Electronics was nearing a **$15 billion acquisition** of the company.\n- Market breadth was weak, with **2,321 decliners** versus 781 advancers, and consumer discretionary stocks lagged sharply.\n- After the close, Toll Brothers, GameStop, and Dave & Buster’s reported earnings, with initial reactions mixed and no major extended-hours moves above 2% among large caps as investors look ahead to **Tuesday’s economic data** and the start of the **Federal Reserve’s December policy meeting** tomorrow.",
+  "index_moves": [
+    {
+      "name": "S&P 500",
+      "code": "SPX",
+      "change_pct": -1.02,
+      "verb": "fell"
+    },
+    {
+      "name": "Dow Jones Industrial Average",
+      "code": "DJI",
+      "change_pct": -0.67,
+      "verb": "lost"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "code": "COMP",
+      "change_pct": -1.49,
+      "verb": "declined"
+    },
+    {
+      "name": "Russell 2000",
+      "code": "RUT",
+      "change_pct": -1.72,
+      "verb": "dropped"
+    }
+  ],
+  "oil": null,
+  "cpi": null,
+  "fed_odds": null,
+  "named_tickers": [],
+  "named_leaders": [],
+  "calendar": [
+    "After the close, Toll Brothers, GameStop, and Dave & Buster’s reported earnings, with initial reactions mixed and no major extended-hours moves above 2% among large caps as investors look ahead to Tuesday’s economic data and the start of the Federal Reserve’s December policy meeting tomorrow."
+  ],
+  "prior_close": {
+    "spx": -1.02,
+    "nasdaq": -1.49,
+    "dow": -0.67
+  },
+  "cpi_fed": {
+    "cpi": null,
+    "fed_odds": null
+  },
+  "next_session_calendar": {
+    "housing": false,
+    "retail": false,
+    "fed": true,
+    "bullets": [
+      "After the close, Toll Brothers, GameStop, and Dave & Buster’s reported earnings, with initial reactions mixed and no major extended-hours moves above 2% among large caps as investors look ahead to Tuesday’s economic data and the start of the Federal Reserve’s December policy meeting tomorrow."
+    ],
+    "text": "After the close, Toll Brothers, GameStop, and Dave & Buster’s reported earnings, with initial reactions mixed and no major extended-hours moves above 2% among large caps as investors look ahead to Tuesday’s economic data and the start of the Federal Reserve’s December policy meeting tomorrow."
+  },
+  "earnings_slate": {
+    "tickers": [],
+    "text": ""
+  },
+  "geo_grain": {
+    "geo": false,
+    "grain": false,
+    "flags": [],
+    "text": ""
+  },
+  "finviz_id": 362024,
+  "finviz_ticker": "$MARKET",
+  "finviz_published_at": "2026-12-07T20:36:40.453",
+  "finviz_source": "market_summary",
+  "finviz_sentiment": "neutral"
+}
