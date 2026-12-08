@@ -1,48 +1,47 @@
-# Finviz homepage market digest (close) — 2026-12-07
+# Finviz homepage market digest (close) — 2026-12-08
 
-**Generated:** 2026-12-07T20:22:48.906282-05:00 (America/New_York)
+**Generated:** 2026-12-08T18:09:43.240024-05:00 (America/New_York)
 **Source:** `live`
-**Banner:** US stocks extended losses as tech and consumer discretionary weakness weighed ahead of FOMC meeting and productivity data
-**Prior close:** SPX -1.02%  Nasdaq -1.49%  Dow -0.67%
-**SPX:** -1.02%  **Nasdaq:** -1.49%  **Dow:** -0.67%
+**Banner:** US stocks closed higher as large-cap tech rebounded from recent AI-related selling while the Fed opened its final 2026 meeting ahead of key inflation data
+**Prior close:** SPX +0.48%  Nasdaq +0.84%  Dow +0.63%
+**SPX:** +0.48%  **Nasdaq:** +0.84%  **Dow:** +0.63%
 **Oil:** —
 **CPI/Fed:** —
-**Leaders:** —
+**Leaders:** MSFT, CSCO, IBM, FTNT, CRWD, PANW, CHTR, APP, NVDA, AMD, TSLA, SPCX, COGT, AZO, AVAV, LULU
 **Next session:** housing no · retail no · Fed yes
 **Earnings slate:** —
 **Geo/grain:** —
-**Clock legal for:** 2026-12-08
+**Clock legal for:** 2026-12-09
 **Clock use:** `next_open`
 
 ## Clock
 
-Live post-close answer-key (~16:05 ET). **Legal for the NEXT session open only** (`clock_legal_for` = 2026-12-08) — **NOT** the same morning. `clock_use` is always `next_open`. File is `*_finviz_market_digest_close.*`; the same_morning warm-up file is left untouched.
+Live post-close answer-key (~16:05 ET). **Legal for the NEXT session open only** (`clock_legal_for` = 2026-12-09) — **NOT** the same morning. `clock_use` is always `next_open`. File is `*_finviz_market_digest_close.*`; the same_morning warm-up file is left untouched.
 
 Homepage `$MARKET` prose — **not** `YYYY-MM-DD_finviz_digest.md` (quote-page headlines + ticker blurbs). Capture only. Not wired into tape_anchor / predict / #210.
 
 ## Theme Radar
 
-- **Prior close:** SPX -1.02% · Nasdaq -1.49% · Dow -0.67%
+- **Prior close:** SPX +0.48% · Nasdaq +0.84% · Dow +0.63%
 - **Oil:** —
 - **CPI / Fed-odds:** —
-- **Named leaders:** —
+- **Named leaders:** MSFT, CSCO, IBM, FTNT, CRWD, PANW, CHTR, APP, NVDA, AMD, TSLA, SPCX, COGT, AZO, AVAV, LULU
 - **Next-session calendar:** housing no · retail no · Fed yes
-  - Looking ahead to Tuesday, investors are focused on AutoZone’s pre-market earnings release.
-  - Traders are also watching revised Q3 productivity and unit labor costs data and the start of the FOMC meeting as part of broader Fed meeting preparations.
+  - The session coincided with the Federal Reserve opening its final 2026 policy meeting, with a widely expected 25-basis-point rate hike due Wednesday and consumer inflation data scheduled for Thursday, while in after-hours trading AeroVironment (AVAV) rose over 15% after raising fiscal 2027 guidance and lululemon (LULU) fell about 7% after saying 2027 will be a reset year
 - **Earnings slate:** —
 - **Geo / grain:** —
 
 ## Narrative
 
-**US stocks extended losses as tech and consumer discretionary weakness weighed ahead of FOMC meeting and productivity data**
+**US stocks closed higher as large-cap tech rebounded from recent AI-related selling while the Fed opened its final 2026 meeting ahead of key inflation data**
 
-- The S&P 500 ($SPX) fell 1.02% to 7,222.54, the Dow Jones Industrial Average ($DJI) lost 0.67% to 50,420.61, the Nasdaq Composite ($COMP) declined 1.49% to 23,826.04, and the Russell 2000 (IWM) dropped 1.72% to 2,725.26.
-- Technology and Consumer Discretionary sectors each saw losses topping 5%, while Communication Services rose roughly 0.7%–1.25% and was one of only a couple of sectors to finish higher.
-- Nvidia sank 5.7% to $130.87 after delaying its 10-Q filing and disclosing material weaknesses in internal controls, with additional pressure from reports about CEO Jensen Huang’s affair and related governance and leadership questions.
-- Tesla plunged 10.4% after Tesla and SpaceX terminated merger talks over core disagreements on valuation and strategy.
-- Micron fell about 6.7% as multiple reports labeled it the “canary in the AI coal mine,” framing the stock as a warning signal for the AI trade amid concerns about returns on AI spending.
-- Meta Platforms gained 4.0%, supported by the launch of its Muse AI app in Europe, while Microsoft rose 1.9%, helping to buoy the S&P 500 ($SPX) despite broader tech weakness.
-- Modexus Solutions surged about 33% after Bloomberg reported that Samsung Electronics is nearing a $15 billion acquisition of the data-center cooling firm.
-- After the close, Toll Brothers, GameStop, and Dave & Buster’s reported earnings, along with several smaller names, with initial after-hours reactions mixed and not significantly moving the major indices.
-- Looking ahead to Tuesday, investors are focused on AutoZone’s pre-market earnings release.
-- Traders are also watching revised Q3 productivity and unit labor costs data and the start of the FOMC meeting as part of broader Fed meeting preparations.
+- The Dow Jones Industrial Average ($DJI) rose 0.63% to 50,738.80, the S&P 500 ($SPX) gained 0.48% to 7,257.08, and the Nasdaq Composite ($COMP) advanced 0.84% to 24,026.11, while the Russell 2000 (IWM) slipped 0.32% to 2,716.49 for a fourth straight decline
+- Microsoft (MSFT) climbed 3.99% to $476.88, Cisco Systems (CSCO) added 5.76% to $117.01, and IBM (IBM) advanced 6.76% to $286.19, lifting the S&P 500 ($SPX) information technology sector by 1.4%
+- Cybersecurity stocks outperformed, with Fortinet (FTNT) jumping nearly 10%, CrowdStrike (CRWD) rising 5%, and Palo Alto Networks (PANW) gaining 3.5% to a record high
+- Charter Communications (CHTR) jumped 11.5% after its CEO said Starlink has not cost the company customers but has slowed broadband penetration in rural areas, while AppLovin (APP) rose 11.4%
+- Nvidia (NVDA) fell nearly 1% for a fifth straight session after a Delaware shareholder lawsuit challenged the board's reinstatement of Jensen Huang, as Advanced Micro Devices (AMD) lost 2.27% and the Philadelphia Semiconductor Index declined 0.7%
+- Tesla (TSLA) dropped about 1% after ending merger talks with SpaceX (SPCX)
+- Cogent Biosciences (COGT) sank 32% after the FDA requested additional safety controls for its drug candidate
+- Communication services stocks also outperformed while materials lagged on the day
+- AutoZone (AZO) beat expectations with fiscal first-quarter EPS of $37.51 versus $36.06 expected
+- The session coincided with the Federal Reserve opening its final 2026 policy meeting, with a widely expected 25-basis-point rate hike due Wednesday and consumer inflation data scheduled for Thursday, while in after-hours trading AeroVironment (AVAV) rose over 15% after raising fiscal 2027 guidance and lululemon (LULU) fell about 7% after saying 2027 will be a reset year
