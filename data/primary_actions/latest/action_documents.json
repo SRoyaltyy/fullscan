@@ -1,5 +1,275 @@
 [
   {
+    "title": "DCPD-202600717 - Remarks and an Exchange With Reporters Prior to Departure for Dalton, Georgia",
+    "url": "https://www.govinfo.gov/app/details/DCPD-202600717",
+    "native_id": "DCPD-202600717",
+    "published_at": "2026-12-07T22:21:11+00:00",
+    "published_raw": "Mon, 07 Dec 2026 22:21:11 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "presidential_document",
+      "document_stage": "presidential_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Compilation of Presidential Documents",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-dcpd",
+    "n": 12294,
+    "first_seen": "2026-11-24T23:02:21.350972+00:00",
+    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "source_ids": [
+      "us-govinfo-dcpd"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 148 - An act to expand the sharing of information with respect to suspected violations of intellectual property rights in trade.",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ148",
+    "native_id": "PLAW-119publ148",
+    "published_at": "2026-12-07T21:03:57+00:00",
+    "published_raw": "Mon, 07 Dec 2026 21:03:57 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 13751,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 149 - Veterans' Compensation Cost-of-Living Adjustment Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ149",
+    "native_id": "PLAW-119publ149",
+    "published_at": "2026-12-07T21:03:57+00:00",
+    "published_raw": "Mon, 07 Dec 2026 21:03:57 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 13750,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 147 - Strengthening America's Turning Point Act",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ147",
+    "native_id": "PLAW-119publ147",
+    "published_at": "2026-12-07T21:03:57+00:00",
+    "published_raw": "Mon, 07 Dec 2026 21:03:57 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 13749,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Beis Yaakov Primary School: 2 December 2026",
+    "url": "https://www.gov.uk/government/publications/beis-yaakov-primary-school-2-december-2026",
+    "native_id": "/government/publications/beis-yaakov-primary-school-2-december-2026",
+    "published_at": "2026-12-07T16:52:46+00:00",
+    "published_raw": "2026-12-07T16:52:46Z",
+    "document_type": "decision",
+    "issuer": "Office of the Schools Adjudicator",
+    "issuer_ids": [
+      "uk-gov:office-of-the-schools-adjudicator"
+    ],
+    "summary": "The schools adjudicator’s admission objection decision about Beis Yaakov Primary School.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Office of the Schools Adjudicator",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 13728,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Suspended and revoked licences and registrations for manufacturers and wholesalers of medicines and ingredients",
+    "url": "https://www.gov.uk/government/publications/suspended-licences-for-manufacturers-and-wholesalers-of-medicines",
+    "native_id": "/government/publications/suspended-licences-for-manufacturers-and-wholesalers-of-medicines",
+    "published_at": "2026-12-07T14:48:09+00:00",
+    "published_raw": "2026-12-07T14:48:09Z",
+    "document_type": "decision",
+    "issuer": "Medicines and Healthcare products Regulatory Agency",
+    "issuer_ids": [
+      "uk-gov:medicines-and-healthcare-products-regulatory-agency"
+    ],
+    "summary": "Public list of companies in the UK who have had their licence/registration to manufacture or wholesale medicines/ingredients revoked or suspended.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Medicines and Healthcare products Regulatory Agency",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 2102,
+    "first_seen": "2026-10-15T12:16:32.997656+00:00",
+    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "CAC Outcome: UNISON & Acacia Care Investments Ltd",
+    "url": "https://www.gov.uk/government/publications/cac-outcome-unison-acacia-care-investments-ltd",
+    "native_id": "/government/publications/cac-outcome-unison-acacia-care-investments-ltd",
+    "published_at": "2026-12-07T11:56:51+00:00",
+    "published_raw": "2026-12-07T11:56:51Z",
+    "document_type": "decision",
+    "issuer": "Central Arbitration Committee",
+    "issuer_ids": [
+      "uk-gov:central-arbitration-committee"
+    ],
+    "summary": "Outcome(s) by the Central Arbitration Committee on an application from UNISON.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Central Arbitration Committee",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 14464,
+    "first_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "SL0 9EE, Amazon Data Services UK Limited: environmental permit issued - EPR/MP3824MG/A001",
+    "url": "https://www.gov.uk/government/publications/sl0-9ee-amazon-data-services-uk-limited-environmental-permit-issued-eprmp3824mga001",
+    "native_id": "/government/publications/sl0-9ee-amazon-data-services-uk-limited-environmental-permit-issued-eprmp3824mga001",
+    "published_at": "2026-12-07T11:51:34+00:00",
+    "published_raw": "2026-12-07T11:51:34Z",
+    "document_type": "decision",
+    "issuer": "Environment Agency",
+    "issuer_ids": [
+      "uk-gov:environment-agency"
+    ],
+    "summary": "View the permit issued for Thorney Lane Data Centre Emergency Back-up Generation Facility, Iver under the Industrial Emissions Directive.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Environment Agency",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 14465,
+    "first_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "PE23 4BB, Hawkes Limited: environmental permit issued - EPR/UP3624MF/A001",
+    "url": "https://www.gov.uk/government/publications/pe23-4bb-hawkes-limited-environmental-permit-issued-eprup3624mfa001",
+    "native_id": "/government/publications/pe23-4bb-hawkes-limited-environmental-permit-issued-eprup3624mfa001",
+    "published_at": "2026-12-07T11:38:43+00:00",
+    "published_raw": "2026-12-07T11:38:43Z",
+    "document_type": "decision",
+    "issuer": "Environment Agency",
+    "issuer_ids": [
+      "uk-gov:environment-agency"
+    ],
+    "summary": "View the permit issued for North Keal Poultry Unit, Spilsby under the Industrial Emissions Directive.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Environment Agency",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 14466,
+    "first_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Teacher misconduct panel outcome: Mr Daniel David Jackson",
+    "url": "https://www.gov.uk/government/publications/teacher-misconduct-panel-outcome-mr-daniel-david-jackson",
+    "native_id": "/government/publications/teacher-misconduct-panel-outcome-mr-daniel-david-jackson",
+    "published_at": "2026-12-07T10:52:26+00:00",
+    "published_raw": "2026-12-07T10:52:26Z",
+    "document_type": "decision",
+    "issuer": "Teaching Regulation Agency",
+    "issuer_ids": [
+      "uk-gov:teaching-regulation-agency"
+    ],
+    "summary": "Professional conduct panel outcome, including decision and reasons.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Teaching Regulation Agency",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 14467,
+    "first_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
     "title": "Kentucky; Approval of State Plans for Designated Facilities and Pollutants; Control of Emissions From Existing Municipal Solid Waste Landfills",
     "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24731/kentucky-approval-of-state-plans-for-designated-facilities-and-pollutants-control-of-emissions-from",
     "native_id": "2026-24731",
@@ -24,7 +294,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14395,
     "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-07T09:52:50.513424+00:00",
+    "last_seen": "2026-12-08T02:59:53.668577+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -55,7 +325,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14394,
     "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-07T09:52:50.513424+00:00",
+    "last_seen": "2026-12-08T02:59:53.668577+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -86,7 +356,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14393,
     "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-07T09:52:50.513424+00:00",
+    "last_seen": "2026-12-08T02:59:53.668577+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -117,7 +387,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14391,
     "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-07T09:52:50.513424+00:00",
+    "last_seen": "2026-12-08T02:59:53.668577+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -148,7 +418,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14389,
     "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-07T09:52:50.513424+00:00",
+    "last_seen": "2026-12-08T02:59:53.668577+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -179,7 +449,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14388,
     "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-07T09:52:50.513424+00:00",
+    "last_seen": "2026-12-08T02:59:53.668577+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -209,7 +479,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14362,
     "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-07T09:52:50.513424+00:00",
+    "last_seen": "2026-12-08T02:59:53.668577+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -240,7 +510,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14358,
     "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-07T09:52:50.513424+00:00",
+    "last_seen": "2026-12-08T02:59:53.668577+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -271,7 +541,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14339,
     "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-07T09:52:50.513424+00:00",
+    "last_seen": "2026-12-08T02:59:53.668577+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -302,627 +572,9 @@
     "primary_source_id": "us-federal-register",
     "n": 14338,
     "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-07T09:52:50.513424+00:00",
+    "last_seen": "2026-12-08T02:59:53.668577+00:00",
     "source_ids": [
       "us-federal-register"
-    ]
-  },
-  {
-    "title": "DCPD-202600720 - Remarks at a Republican National Committee Reception in Palm Beach, Florida",
-    "url": "https://www.govinfo.gov/app/details/DCPD-202600720",
-    "native_id": "DCPD-202600720",
-    "published_at": "2026-12-04T22:23:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 22:23:00 +0000",
-    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "presidential_document",
-      "document_stage": "presidential_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Compilation of Presidential Documents",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-dcpd",
-    "n": 14211,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-06T21:19:00.789717+00:00",
-    "source_ids": [
-      "us-govinfo-dcpd"
-    ]
-  },
-  {
-    "title": "DCPD-202600727 - Remarks and an Exchange With Reporters Prior to Departure for Park City, Kansas",
-    "url": "https://www.govinfo.gov/app/details/DCPD-202600727",
-    "native_id": "DCPD-202600727",
-    "published_at": "2026-12-04T22:23:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 22:23:00 +0000",
-    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "presidential_document",
-      "document_stage": "presidential_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Compilation of Presidential Documents",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-dcpd",
-    "n": 14210,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-06T21:19:00.789717+00:00",
-    "source_ids": [
-      "us-govinfo-dcpd"
-    ]
-  },
-  {
-    "title": "DCPD-202600728 - Message on National Forest Products Week",
-    "url": "https://www.govinfo.gov/app/details/DCPD-202600728",
-    "native_id": "DCPD-202600728",
-    "published_at": "2026-12-04T22:23:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 22:23:00 +0000",
-    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "presidential_document",
-      "document_stage": "presidential_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Compilation of Presidential Documents",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-dcpd",
-    "n": 14209,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-06T21:19:00.789717+00:00",
-    "source_ids": [
-      "us-govinfo-dcpd"
-    ]
-  },
-  {
-    "title": "DCPD-202600729 - Remarks at a Campaign Rally for Kansas Republican Candidates in Park City, Kansas",
-    "url": "https://www.govinfo.gov/app/details/DCPD-202600729",
-    "native_id": "DCPD-202600729",
-    "published_at": "2026-12-04T22:23:00+00:00",
-    "published_raw": "Fri, 04 Dec 2026 22:23:00 +0000",
-    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "presidential_document",
-      "document_stage": "presidential_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Compilation of Presidential Documents",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-dcpd",
-    "n": 14208,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-06T21:19:00.789717+00:00",
-    "source_ids": [
-      "us-govinfo-dcpd"
-    ]
-  },
-  {
-    "title": "CAC Outcome: Unite the Union & Jet2.com Ltd",
-    "url": "https://www.gov.uk/government/publications/cac-outcome-unite-the-union-jet2com-ltd",
-    "native_id": "/government/publications/cac-outcome-unite-the-union-jet2com-ltd",
-    "published_at": "2026-12-04T17:19:33+00:00",
-    "published_raw": "2026-12-04T17:19:33Z",
-    "document_type": "decision",
-    "issuer": "Central Arbitration Committee",
-    "issuer_ids": [
-      "uk-gov:central-arbitration-committee"
-    ],
-    "summary": "Outcome(s) by the Central Arbitration Committee on an application from Unite the Union.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Central Arbitration Committee",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 14179,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-07T09:52:50.513424+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "CAC Outcome: Unite the Union & Amnesty International Limited (International Secretariat)",
-    "url": "https://www.gov.uk/government/publications/cac-outcome-unite-the-union-amnesty-international-limited-international-secretariat",
-    "native_id": "/government/publications/cac-outcome-unite-the-union-amnesty-international-limited-international-secretariat",
-    "published_at": "2026-12-04T16:15:38+00:00",
-    "published_raw": "2026-12-04T16:15:38Z",
-    "document_type": "decision",
-    "issuer": "Central Arbitration Committee",
-    "issuer_ids": [
-      "uk-gov:central-arbitration-committee"
-    ],
-    "summary": "Outcome(s) by the Central Arbitration Committee on an application from Unite the Union.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Central Arbitration Committee",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 14180,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-07T09:52:50.513424+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Marlin Development",
-    "url": "https://www.gov.uk/government/publications/marlin-development",
-    "native_id": "/government/publications/marlin-development",
-    "published_at": "2026-12-04T16:11:48+00:00",
-    "published_raw": "2026-12-04T16:11:48Z",
-    "document_type": "decision",
-    "issuer": "Offshore Petroleum Regulator for Environment and Decommissioning",
-    "issuer_ids": [
-      "uk-gov:offshore-petroleum-regulator-for-environment-and-decommissioning"
-    ],
-    "summary": "Project Summary",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Offshore Petroleum Regulator for Environment and Decommissioning",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 14181,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-07T09:52:50.513424+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Data Centre Campus, Longmarsh Green Energy, Norfolk: Section 35 Direction, Planning Act 2008",
-    "url": "https://www.gov.uk/government/publications/data-centre-campus-longmarsh-green-energy-norfolk-section-35-direction-planning-act-2008",
-    "native_id": "/government/publications/data-centre-campus-longmarsh-green-energy-norfolk-section-35-direction-planning-act-2008",
-    "published_at": "2026-12-04T15:00:03+00:00",
-    "published_raw": "2026-12-04T15:00:03Z",
-    "document_type": "decision",
-    "issuer": "Ministry of Housing, Communities and Local Government",
-    "issuer_ids": [
-      "uk-gov:ministry-of-housing-communities-local-government"
-    ],
-    "summary": "Direction by the Secretary of State relating to a proposed business or commercial project: application by EPL Norfolk Ltd.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Ministry of Housing, Communities and Local Government",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 14182,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-07T09:52:50.513424+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Parallel import licences granted in 2026",
-    "url": "https://www.gov.uk/government/publications/parallel-import-licences-granted-in-2026",
-    "native_id": "/government/publications/parallel-import-licences-granted-in-2026",
-    "published_at": "2026-12-04T14:47:14+00:00",
-    "published_raw": "2026-12-04T14:47:14Z",
-    "document_type": "decision",
-    "issuer": "Medicines and Healthcare products Regulatory Agency",
-    "issuer_ids": [
-      "uk-gov:medicines-and-healthcare-products-regulatory-agency"
-    ],
-    "summary": "Parallel import licences granted in 2026.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Medicines and Healthcare products Regulatory Agency",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 5609,
-    "first_seen": "2026-10-20T18:00:04.951908+00:00",
-    "last_seen": "2026-12-07T09:52:50.513424+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Marketing authorisations granted in 2026",
-    "url": "https://www.gov.uk/government/publications/marketing-authorisations-granted-in-2026",
-    "native_id": "/government/publications/marketing-authorisations-granted-in-2026",
-    "published_at": "2026-12-04T14:47:11+00:00",
-    "published_raw": "2026-12-04T14:47:11Z",
-    "document_type": "decision",
-    "issuer": "Medicines and Healthcare products Regulatory Agency",
-    "issuer_ids": [
-      "uk-gov:medicines-and-healthcare-products-regulatory-agency"
-    ],
-    "summary": "Marketing authorisations granted in 2026.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Medicines and Healthcare products Regulatory Agency",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 5610,
-    "first_seen": "2026-10-20T18:00:04.951908+00:00",
-    "last_seen": "2026-12-07T09:52:50.513424+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Company Names Tribunal undefended decisions and orders",
-    "url": "https://www.gov.uk/government/publications/company-names-tribunal-undefended-decisions-and-orders",
-    "native_id": "/government/publications/company-names-tribunal-undefended-decisions-and-orders",
-    "published_at": "2026-12-04T13:25:27+00:00",
-    "published_raw": "2026-12-04T13:25:27Z",
-    "document_type": "decision",
-    "issuer": "Company Names Tribunal",
-    "issuer_ids": [
-      "uk-gov:company-names-tribunal"
-    ],
-    "summary": "Decisions and orders of the Company Names Tribunal - undefended.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Company Names Tribunal",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 2103,
-    "first_seen": "2026-10-15T12:16:32.997656+00:00",
-    "last_seen": "2026-12-07T09:52:50.513424+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Company Names Tribunal decision: Moduxbuy Ltd",
-    "url": "https://www.gov.uk/government/publications/company-names-tribunal-decision-moduxbuy-ltd",
-    "native_id": "/government/publications/company-names-tribunal-decision-moduxbuy-ltd",
-    "published_at": "2026-12-04T13:24:19+00:00",
-    "published_raw": "2026-12-04T13:24:19Z",
-    "document_type": "decision",
-    "issuer": "Company Names Tribunal",
-    "issuer_ids": [
-      "uk-gov:company-names-tribunal"
-    ],
-    "summary": "Decision for applicant Modux Limited registration number 16821717 applicant successful.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Company Names Tribunal",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 13995,
-    "first_seen": "2026-12-04T13:33:50.301777+00:00",
-    "last_seen": "2026-12-07T09:52:50.513424+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Advertising investigations: November 2026",
-    "url": "https://www.gov.uk/government/publications/advertising-investigations-november-2026",
-    "native_id": "/government/publications/advertising-investigations-november-2026",
-    "published_at": "2026-12-04T13:05:00+00:00",
-    "published_raw": "2026-12-04T13:05:00Z",
-    "document_type": "decision",
-    "issuer": "Medicines and Healthcare products Regulatory Agency",
-    "issuer_ids": [
-      "uk-gov:medicines-and-healthcare-products-regulatory-agency"
-    ],
-    "summary": "Decisions made by MHRA on adverts reported to have breached the legislation on advertising medicines.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Medicines and Healthcare products Regulatory Agency",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 13996,
-    "first_seen": "2026-12-04T13:33:50.301777+00:00",
-    "last_seen": "2026-12-07T09:52:50.513424+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Human and veterinary medicines: register of licensed manufacturing sites",
-    "url": "https://www.gov.uk/government/publications/human-and-veterinary-medicines-register-of-licensed-manufacturing-sites",
-    "native_id": "/government/publications/human-and-veterinary-medicines-register-of-licensed-manufacturing-sites",
-    "published_at": "2026-12-04T12:11:45+00:00",
-    "published_raw": "2026-12-04T12:11:45Z",
-    "document_type": "decision",
-    "issuer": "Medicines and Healthcare products Regulatory Agency",
-    "issuer_ids": [
-      "uk-gov:medicines-and-healthcare-products-regulatory-agency"
-    ],
-    "summary": "The MHRA register of licensed manufacturing sites: manufacturer specials - human (MS) and manufacturer specials authorisation - veterinary (MANSA) only.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Medicines and Healthcare products Regulatory Agency",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 9551,
-    "first_seen": "2026-11-10T20:28:57.994479+00:00",
-    "last_seen": "2026-12-07T09:52:50.513424+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Medicines: new manufacturing and wholesale dealer licences",
-    "url": "https://www.gov.uk/government/publications/medicines-new-manufacturing-and-wholesale-dealer-licences",
-    "native_id": "/government/publications/medicines-new-manufacturing-and-wholesale-dealer-licences",
-    "published_at": "2026-12-04T12:11:43+00:00",
-    "published_raw": "2026-12-04T12:11:43Z",
-    "document_type": "decision",
-    "issuer": "Medicines and Healthcare products Regulatory Agency",
-    "issuer_ids": [
-      "uk-gov:medicines-and-healthcare-products-regulatory-agency"
-    ],
-    "summary": "List of sites granted a manufacturer or wholesale dealer licence.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Medicines and Healthcare products Regulatory Agency",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 9552,
-    "first_seen": "2026-11-10T20:28:57.994479+00:00",
-    "last_seen": "2026-12-07T09:52:50.513424+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Human medicines: register of licensed wholesale distribution sites",
-    "url": "https://www.gov.uk/government/publications/human-and-veterinary-medicines-register-of-licensed-wholesale-distribution-sites",
-    "native_id": "/government/publications/human-and-veterinary-medicines-register-of-licensed-wholesale-distribution-sites",
-    "published_at": "2026-12-04T12:11:41+00:00",
-    "published_raw": "2026-12-04T12:11:41Z",
-    "document_type": "decision",
-    "issuer": "Medicines and Healthcare products Regulatory Agency",
-    "issuer_ids": [
-      "uk-gov:medicines-and-healthcare-products-regulatory-agency"
-    ],
-    "summary": "Department of Health and Social Care and MHRA register of licensed wholesale distribution sites (human).",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Medicines and Healthcare products Regulatory Agency",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 9553,
-    "first_seen": "2026-11-10T20:28:57.994479+00:00",
-    "last_seen": "2026-12-07T09:52:50.513424+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Human medicines: register of electronic export certificates",
-    "url": "https://www.gov.uk/government/publications/human-medicines-register-of-electronic-export-certificates",
-    "native_id": "/government/publications/human-medicines-register-of-electronic-export-certificates",
-    "published_at": "2026-12-04T12:05:17+00:00",
-    "published_raw": "2026-12-04T12:05:17Z",
-    "document_type": "decision",
-    "issuer": "Medicines and Healthcare products Regulatory Agency",
-    "issuer_ids": [
-      "uk-gov:medicines-and-healthcare-products-regulatory-agency"
-    ],
-    "summary": "Department of Health and Social Care and MHRA register of electronic export certificates (human).",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Medicines and Healthcare products Regulatory Agency",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 9289,
-    "first_seen": "2026-11-09T23:08:47.577478+00:00",
-    "last_seen": "2026-12-07T09:52:50.513424+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Deep Drilling Screening Directions – 2026",
-    "url": "https://www.gov.uk/government/publications/deep-drilling-screening-directions-2026",
-    "native_id": "/government/publications/deep-drilling-screening-directions-2026",
-    "published_at": "2026-12-04T10:18:44+00:00",
-    "published_raw": "2026-12-04T10:18:44Z",
-    "document_type": "decision",
-    "issuer": "Offshore Petroleum Regulator for Environment and Decommissioning",
-    "issuer_ids": [
-      "uk-gov:offshore-petroleum-regulator-for-environment-and-decommissioning"
-    ],
-    "summary": "Screening Directions",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Offshore Petroleum Regulator for Environment and Decommissioning",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 3303,
-    "first_seen": "2026-10-16T10:36:18.842579+00:00",
-    "last_seen": "2026-12-07T09:52:50.513424+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Suspended and revoked licences and registrations for manufacturers and wholesalers of medicines and ingredients",
-    "url": "https://www.gov.uk/government/publications/suspended-licences-for-manufacturers-and-wholesalers-of-medicines",
-    "native_id": "/government/publications/suspended-licences-for-manufacturers-and-wholesalers-of-medicines",
-    "published_at": "2026-12-04T10:09:46+00:00",
-    "published_raw": "2026-12-04T10:09:46Z",
-    "document_type": "decision",
-    "issuer": "Medicines and Healthcare products Regulatory Agency",
-    "issuer_ids": [
-      "uk-gov:medicines-and-healthcare-products-regulatory-agency"
-    ],
-    "summary": "Public list of companies in the UK who have had their licence/registration to manufacture or wholesale medicines/ingredients revoked or suspended.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Medicines and Healthcare products Regulatory Agency",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 2102,
-    "first_seen": "2026-10-15T12:16:32.997656+00:00",
-    "last_seen": "2026-12-07T09:52:50.513424+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "An individual's complaint against a consumer goods company",
-    "url": "https://www.gov.uk/government/publications/an-individuals-complaint-against-a-consumer-goods-company",
-    "native_id": "/government/publications/an-individuals-complaint-against-a-consumer-goods-company",
-    "published_at": "2026-12-04T10:00:01+00:00",
-    "published_raw": "2026-12-04T10:00:01Z",
-    "document_type": "decision",
-    "issuer": "Office for Responsible Business Conduct",
-    "issuer_ids": [
-      "uk-gov:office-for-responsible-business-conduct"
-    ],
-    "summary": "A complaint was filed by an individual concerning the end of their employment with a subsidiary of a multinational consumer goods company.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Office for Responsible Business Conduct",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 13999,
-    "first_seen": "2026-12-04T13:33:50.301777+00:00",
-    "last_seen": "2026-12-07T09:52:50.513424+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "A group of trade unions' complaint about NTGIL",
-    "url": "https://www.gov.uk/government/publications/a-group-of-trade-unions-complaint-about-ntgil",
-    "native_id": "/government/publications/a-group-of-trade-unions-complaint-about-ntgil",
-    "published_at": "2026-12-04T10:00:01+00:00",
-    "published_raw": "2026-12-04T10:00:01Z",
-    "document_type": "decision",
-    "issuer": "Office for Responsible Business Conduct",
-    "issuer_ids": [
-      "uk-gov:office-for-responsible-business-conduct"
-    ],
-    "summary": "Four trade unions allege that Northern Trust Global Investments Limited did not carry out sufficient risk-based due diligence into its investment in Starbucks.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Office for Responsible Business Conduct",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 13998,
-    "first_seen": "2026-12-04T13:33:50.301777+00:00",
-    "last_seen": "2026-12-07T09:52:50.513424+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "A complaint by two individuals against an oil and gas company",
-    "url": "https://www.gov.uk/government/publications/a-complaint-by-two-individuals-against-an-oil-and-gas-company",
-    "native_id": "/government/publications/a-complaint-by-two-individuals-against-an-oil-and-gas-company",
-    "published_at": "2026-12-04T10:00:01+00:00",
-    "published_raw": "2026-12-04T10:00:01Z",
-    "document_type": "decision",
-    "issuer": "Office for Responsible Business Conduct",
-    "issuer_ids": [
-      "uk-gov:office-for-responsible-business-conduct"
-    ],
-    "summary": "A complaint was filed by two individuals alleging that a multinational oil and gas company breached a number of provisions of the OECD Guidelines.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Office for Responsible Business Conduct",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 13997,
-    "first_seen": "2026-12-04T13:33:50.301777+00:00",
-    "last_seen": "2026-12-07T09:52:50.513424+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
     ]
   }
 ]

@@ -1,6 +1,6 @@
 {
- "date": "2026-12-07",
- "generated_at": "2026-12-07T09:53:00.978410+00:00",
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T03:00:16.476392+00:00",
  "catalog": {
   "generated_at": "2026-12-05T21:18:27.108065+00:00",
   "channels": 365,
@@ -34,57 +34,75 @@
   }
  },
  "collect": {
-  "generated_at": "2026-12-07T09:52:50.513424+00:00",
+  "generated_at": "2026-12-08T02:59:53.668577+00:00",
   "enabled_sources": 114,
-  "sources_ok": 114,
-  "sources_failed": 0,
+  "sources_ok": 112,
+  "sources_failed": 2,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 1610,
-   "old": 1102,
-   "future": 2,
-   "undated": 288,
-   "new": 124,
-   "duplicates": 382
+   "observed": 2441,
+   "old": 1783,
+   "future": 10,
+   "undated": 369,
+   "new": 117,
+   "duplicates": 531
   },
-  "current_dated_documents": 311
+  "current_dated_documents": 282
  },
  "new_today": {
-  "count": 124,
+  "count": 117,
   "by_source": {
-   "us-federal-register": 102,
-   "in-rbi-cc71120b98": 7,
-   "jp-boj-d488538690": 3,
-   "ch-snb-b0f42db828": 3,
-   "us-ftc-df73e297e1": 1,
-   "us-fda-5696b24295": 1,
-   "eu-commission-07d4f58ccf": 1,
-   "eu-council-9d9e9444da": 1,
+   "uk-govuk-international_treaty": 26,
+   "us-doj-b3d27e1dc3": 17,
+   "us-govinfo-crpt": 8,
+   "eu-commission-07d4f58ccf": 8,
+   "us-fda-5696b24295": 5,
+   "us-fda-03f7703006": 5,
+   "us-fcc-e95ecda3bb": 5,
+   "eu-council-9d9e9444da": 5,
+   "uk-govuk-decision": 4,
+   "us-doj-e05071794d": 3,
+   "us-fcc-eeb7d739be": 3,
+   "hk-hkma-public-press": 2,
+   "uk-govuk-regulation": 2,
+   "us-govinfo-bills-enr": 2,
+   "us-sec-8940dd7737": 2,
+   "us-fda-2cdcdcca63": 2,
+   "us-dol-99f477805a": 2,
+   "jp-boj-d488538690": 2,
+   "uk-govuk-medical_safety_alert": 1,
+   "uk-govuk-drug_safety_update": 1,
+   "us-sec-2476f14c28": 1,
+   "us-ofac-index": 1,
+   "us-ustr-index": 1,
+   "us-itc-index": 1,
+   "us-cftc-fda5c3631d": 1,
    "eu-eba-60bdc59843": 1,
-   "uk-boe-4feb372611": 1,
-   "uk-fca-7b9977ec8e": 1,
-   "jp-meti-index": 1,
-   "de-bundesbank-027ac4024f": 1
+   "ca-gazette-2d47daa483": 1,
+   "jp-jftc-gnews": 1,
+   "de-bundesbank-027ac4024f": 1,
+   "de-bundesbank-e5b1c4a067": 1,
+   "de-bundesbank-617511c682": 1,
+   "io-wto-497f28e20d": 1
   },
   "by_class": {
-   "routine": 82,
-   "high": 23,
-   "noise": 1,
-   "watch": 18
+   "noise": 2,
+   "watch": 32,
+   "routine": 63,
+   "high": 12,
+   "docket": 8
   }
  },
  "parsed_today": {
-  "count": 50,
+  "count": 1,
   "by_class": {
-   "high": 22,
-   "routine": 11,
-   "watch": 17
+   "watch": 1
   }
  },
- "n_failures": 0,
+ "n_failures": 2,
  "dates": [
-  "2026-12-07"
+  "2026-12-08"
  ],
- "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2026-12-07.json",
+ "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2026-12-08.json",
  "pages": "https://sroyaltyy.github.io/fullscan/dashboard/source-board/"
 }
