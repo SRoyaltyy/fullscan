@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-08",
-    "generated_at": "2026-12-08T16:58:23.405143-05:00",
+    "generated_at": "2026-12-08T17:15:06.285581-05:00",
     "general_bias": 0.0,
     "sector_bias": {},
     "accuracy_gates": {
@@ -197,7 +197,7 @@
       },
       {
         "name": "Sector LLM essays",
-        "found": false,
+        "found": true,
         "used_as": "s_sector (0 if essays missing)"
       },
       {
@@ -247,7 +247,7 @@
       },
       {
         "name": "Learnings / mutable policy",
-        "found": false,
+        "found": true,
         "used_as": "next predict prompt, not a ticker score"
       }
     ],
