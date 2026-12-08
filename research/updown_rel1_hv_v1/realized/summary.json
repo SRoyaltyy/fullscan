@@ -1,8 +1,8 @@
 {
  "strategy": "updown_rel1_hv_v1",
  "label": "paper only \u2014 failed multiple-testing haircut (t 2.02 vs 3.37)",
- "days_locked": 42,
- "days_realized": 41,
+ "days_locked": 44,
+ "days_realized": 42,
  "days_missed": 0,
  "missed_dates": [],
  "rule": {
@@ -11,44 +11,44 @@
   "missed": "Missed days (not frozen before 09:25 ET) are recorded in MISSED.jsonl, never back-filled, and earn nothing."
  },
  "gross": {
-  "cum": 0.0932214936,
-  "mean_bp": 27.2476885972,
-  "t_nw": 0.6737603875
+  "cum": 0.1328021785,
+  "mean_bp": 35.1451013374,
+  "t_nw": 0.8462803759
  },
  "net5": {
-  "cum": 0.0344162265,
-  "mean_bp": 13.7696398167,
-  "t_nw": 0.339210108
+  "cum": 0.0707706266,
+  "mean_bp": 21.7355775279,
+  "t_nw": 0.5211840194
  },
  "net10": {
-  "cum": -0.02130185,
-  "mean_bp": 0.2915910362,
-  "t_nw": 0.0071559792
+  "cum": 0.0120562372,
+  "mean_bp": 8.3260537184,
+  "t_nw": 0.1987976857
  },
  "net15": {
-  "cum": -0.0740908155,
-  "mean_bp": -13.1864577443,
-  "t_nw": -0.3223670337
+  "cum": -0.0435141134,
+  "mean_bp": -5.0834700911,
+  "t_nw": -0.1208556508
  },
  "hedged_net10": {
-  "cum": -0.0926038481,
-  "mean_bp": -19.208253506,
-  "t_nw": -0.4731360124
+  "cum": -0.0701675525,
+  "mean_bp": -12.914994597,
+  "t_nw": -0.3082069883
  },
  "iwm_oo1": {
-  "cum": -0.004456389,
-  "mean_bp": -0.2197937736,
-  "t_nw": -0.0126588494
+  "cum": -0.0120395547,
+  "mean_bp": -2.0281583396,
+  "t_nw": -0.1205821969
  },
  "rand_med_net10": {
-  "cum": -0.1353575083,
-  "mean_bp": -35.4093454288,
-  "t_nw": -82.2548839176
+  "cum": -0.1395961146,
+  "mean_bp": -35.7334412887,
+  "t_nw": -68.6296600558
  },
  "best_stock": "OMH",
  "best_stock_contrib": 0.0260968996,
- "net10_ex_best_cum": -0.0470722531,
- "mean_turnover": 2.6956097561,
- "status": "collecting (41 realized days; kill check from day 20/60, promotion review not before day 120)",
+ "net10_ex_best_cum": -0.0145836047,
+ "mean_turnover": 2.6819047619,
+ "status": "collecting (42 realized days; kill check from day 20/60, promotion review not before day 120)",
  "killed": false
 }
