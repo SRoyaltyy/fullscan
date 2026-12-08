@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T17:29:56.436903-05:00",
+  "generated_at": "2026-12-08T17:30:03.453123-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
@@ -1503,6 +1503,24 @@
         }
       ],
       "preview": "5889 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 REGN, ONC, LLY, CDNA, ETON \u00b7 5889 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 REGN, ONC, LLY, CDNA, ETON \u00b7 5889 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 REGN, ONC, LLY, CDNA, ETON"
+    },
+    {
+      "key": "peer_rs",
+      "title": "Peer RS",
+      "date": "2026-12-08",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-08T17:30:02.831639-05:00",
+      "files": [
+        {
+          "path": "data/peers/2026-12-08_peer_rs.csv",
+          "ok": true,
+          "reason": "",
+          "size": 793904,
+          "preview": "4971 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
+        }
+      ],
+      "preview": "4971 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
     }
   ],
   "href": {
@@ -1548,6 +1566,14 @@
       "path": "data/day_board/2026-12-08.json",
       "at": "2026-12-08T17:29:56-05:00",
       "commit_msg": "auto: land join [2026-12-08]",
+      "workflow": "Stock Book ALL (one-shot)",
+      "run_id": "48174900085",
+      "manifest": "research/input_freeze/2026-12-08/manifest.json"
+    },
+    {
+      "path": "data/day_board/2026-12-08.json",
+      "at": "2026-12-08T17:30:03-05:00",
+      "commit_msg": "auto: land peer_rs [2026-12-08]",
       "workflow": "Stock Book ALL (one-shot)",
       "run_id": "48174900085",
       "manifest": "research/input_freeze/2026-12-08/manifest.json"
