@@ -1,12 +1,12 @@
-# Finviz Daily Digest — 2026-12-07
+# Finviz Daily Digest — 2026-12-08
 
-_Generated 2026-12-07T05:09:49.101079-05:00 · export=data/exports/finviz_2026-12-07.csv · ticker digests=740 · high-signal=147_
+_Generated 2026-12-08T04:51:25.936307-05:00 · export=data/exports/finviz_2026-12-07.csv · ticker digests=740 · high-signal=147_
 
 ## Major indices (live quote page)
 
-- **S&P 500 (SPY)**: Retail Therapy: Consumer ETFs Slip But JMIA, SG, CELH Buck The Trend  M, STLA, DKS Stocks Drag
-- **Nasdaq-100 (QQQ)**: Retail Therapy: Consumer ETFs Slip But JMIA, SG, CELH Buck The Trend  M, STLA, DKS Stocks Drag
-- **Dow Jones (DIA)**: Biotech Stocks Open December Strong  Arrowheads Obesity Bet, Lillys Cancer Test And Vandas FDA Deadline Are Up Next
+- **S&P 500 (SPY)**: Stock Market: Will S&P 500 Open Up or Down Today?
+- **Nasdaq-100 (QQQ)**: Bear Market? What Bear Market? Investors Pile Into ETFs
+- **Dow Jones (DIA)**: Fed Decision, Broadcom Earnings, Bitcoin's Losing Streak: 3 Charts To Watch This Week
 - **Russell 2000 (IWM)**: Autocallable ETFs: 15% Yields, But What's the Catch?
 
 ## High-signal ticker digests (ranked)
