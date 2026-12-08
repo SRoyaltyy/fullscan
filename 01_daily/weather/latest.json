@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T09:13:50.660455-05:00",
+ "generated_at": "2026-12-08T16:57:46.913835-05:00",
  "stance_vocabulary": [
   "favorable",
   "neutral",
@@ -14,23 +14,23 @@
   "fed_score": null,
   "dollar_oil_score": null,
   "futures_score": null,
-  "yields": "falling",
+  "yields": "flat",
   "yields_source": "fred_dgs10",
-  "dgs10_delta_1d": -0.07,
+  "dgs10_delta_1d": 0.0,
   "dgs10_current": 5.01,
-  "dollar": "strong",
+  "dollar": "flat",
   "dollar_source": "dxy",
-  "dxy_pct_1d": 0.15,
-  "vix_ratio": 0.955,
-  "vix_spot": 22.72,
-  "vix_delta_1d": -0.54,
+  "dxy_pct_1d": 0.09,
+  "vix_ratio": 0.957,
+  "vix_spot": 21.83,
+  "vix_delta_1d": -1.43,
   "vix_ratio_source": "vix/vix3m",
   "vix": "calm",
-  "oil_pct_1d": 0.33,
+  "oil_pct_1d": 0.87,
   "oil": "flat",
   "fear_greed": null,
   "fear_greed_label": null,
-  "regime_corr": 0.902,
+  "regime_corr": 0.834,
   "sectors": {
    "Basic Materials": {
     "score": 0.64,
@@ -337,14 +337,14 @@
   },
   "style": {
    "growth": {
-    "stance": "favorable",
-    "confidence": "medium",
-    "why": "yields falling — duration/growth re-rates [factor: Bond yields]"
+    "stance": "neutral",
+    "confidence": "low",
+    "why": "yields flat/unknown"
    },
    "value": {
     "stance": "neutral",
     "confidence": "low",
-    "why": "value lags duration rallies"
+    "why": "yields flat/unknown"
    },
    "blend": {
     "stance": "neutral",
