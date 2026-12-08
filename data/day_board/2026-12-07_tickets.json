@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T19:13:15.513266-05:00",
+  "generated_at": "2026-12-07T22:43:02.262075-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
@@ -611,13 +611,13 @@
       "date": "2026-12-07",
       "ok": true,
       "pushed": true,
-      "at": "2026-12-07T18:55:49.359876-05:00",
+      "at": "2026-12-07T19:13:51.506237-05:00",
       "files": [
         {
           "path": "data/day_board/today.json",
           "ok": true,
           "reason": "",
-          "size": 14040,
+          "size": 26517,
           "preview": "2026-12-07 BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS"
         },
         {
@@ -628,17 +628,17 @@
           "preview": "keys: date, generated_at, overall, ranker_ready, counts, dates, href, pages"
         },
         {
-          "path": "data/day_board/2026-12-07.after-freeze-1.json",
+          "path": "data/day_board/2026-12-07.after-freeze-2.json",
           "ok": true,
           "reason": "",
-          "size": 76325,
+          "size": 93577,
           "preview": "keys: date, generated_at, overall, ranker_ready, blockers, counts, processes, news_mode, news_mode_reason, selections, lands, href"
         },
         {
           "path": "data/day_board/2026-12-07_tickets.json",
           "ok": true,
           "reason": "",
-          "size": 40109,
+          "size": 56780,
           "preview": "2026-12-07 BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS"
         },
         {
@@ -663,10 +663,10 @@
           "preview": "keys: asof_commit, asof_committed_at, cutoff_et, date, n, read_from, rows"
         },
         {
-          "path": "data/day_board/today_strategies.after-freeze-25.json",
+          "path": "data/day_board/today_strategies.after-freeze-26.json",
           "ok": true,
           "reason": "",
-          "size": 1280933,
+          "size": 1276919,
           "preview": "2026-12-07 BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS"
         },
         {
@@ -680,7 +680,7 @@
           "path": "dashboard/factor-mine/today.json",
           "ok": true,
           "reason": "",
-          "size": 40109,
+          "size": 56780,
           "preview": "2026-12-07 BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS"
         },
         {
@@ -727,7 +727,7 @@
       "date": "2026-12-07",
       "ok": true,
       "pushed": true,
-      "at": "2026-12-07T18:56:03.282803-05:00",
+      "at": "2026-12-07T19:14:04.918115-05:00",
       "files": [
         {
           "path": "03_scoreboard/PAPER_TRADING.md",
@@ -747,57 +747,29 @@
       "preview": "# Paper trading \u2014 Futubull-fee simulation\nAs of **2026-12-04** \u00b7 $10,000 starting capital per sleeve \u00b7 fees per `00_grounding/futubull_fees.json`\nLatest book **2026-12-04** ranker: **weighted** (green pile liquid=0, need 8).\nSleeves: `{horizon}_top` = top-N overall buys, `{horizon}_size` = top 3 per size bucket. Fill at signal-day close. Sell only after min-hold (1d=1, 3d=3, 1w=5, 2w=10, 1m=21 **trading sessions** \u2014 weekends and NYSE holidays do not count) AND the name has left the book.\n| Sleeve | Equity | Return | Cash | Open pos | Trades | Fees paid | Realized P/L | Unrealized P/L | Closed win | Open win |\n|--------|--------|--------|------|----------|--------|-----------|--------------|----------------|------------|----------|\n| 1d_top | $8,381.62 | -16.18% | $156.29 | 5 | 727 | $1,579.30 | $-1,604.41 | $-13.97 | 36.0% | 0.0% |\n| 1d_size | $8,835.06 | -11.65% | $71.81 | 5 | 653 | $1, \u00b7 <!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">\n<meta name=\"data-asof\" content=\"2026-12-04\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Paper Trading \u2014 Stock Book Simulation</title>\n<style>\n:root{\n--bg:#0f1420; --card:#171e2e; --line:#262f45; --line2:#"
     },
     {
-      "key": "flatten",
-      "title": "Flatten live card",
+      "key": "finviz_market_digest_close",
+      "title": "Finviz homepage market digest (close)",
       "date": "2026-12-07",
       "ok": true,
       "pushed": true,
-      "at": "2026-12-07T19:00:02.097646-05:00",
+      "at": "2026-12-07T20:22:48.950418-05:00",
       "files": [
         {
-          "path": "01_daily/2026-12-07_flatten_card.md",
+          "path": "01_daily/news/2026-12-07_finviz_market_digest_close.json",
           "ok": true,
           "reason": "",
-          "size": 2158,
-          "preview": "# flatten_robust card \u2014 2026-12-07\n_Generated 2026-12-08T00:00:00 \u2014 live `flatten_robust`._\n**morning S missing; no flatten (0 priced BUYs, prior book=yes); 16:00 refill robust:3d_size from leftover cash; skip names already held**\n- Score **\u2014** (\u2014) \u00b7 route **io**\n- Cash leftover **$104,963.42** (after 09:30 $104,963.42 \u00b7 after 16:00 $104,963.42)\n- Prior close **$104,963.42** \u00b7 09:30 **$104,963.42** \u00b7 overnight **$+0.00** \u00b7 session **$+0.00** \u00b7 16:00 **$104,963.42**\n- Overnight lots **0** \u00b7 priced mover BUYs **0** \u00b7 prior book yes\n- Planned buy cost **$0.00** \u2264 leftover after sells **$104,963.42**"
+          "size": 6906,
+          "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for"
         },
         {
-          "path": "data/sleeve_merge/today.after-freeze-2.json",
+          "path": "01_daily/news/2026-12-07_finviz_market_digest_close.md",
           "ok": true,
           "reason": "",
-          "size": 6001,
-          "preview": "keys: date, policy, generated, score, predict, hard_red, flatten_ok, n_priced_buys, prior_book, route, cash_open, cash_after_0930"
-        },
-        {
-          "path": "data/sleeve_merge/today_live.json",
-          "ok": true,
-          "reason": "",
-          "size": 6001,
-          "preview": "keys: date, policy, generated, score, predict, hard_red, flatten_ok, n_priced_buys, prior_book, route, cash_open, cash_after_0930"
-        },
-        {
-          "path": "data/sleeve_merge/daily_marks.json",
-          "ok": true,
-          "reason": "",
-          "size": 161757,
-          "preview": "[{\"date\": \"2026-08-13\", \"route\": \"io\", \"score\": 8.525, \"predict\": \"UP\", \"yday_equity\": 100000.0, \"open_cash\": 100000.0, \"open_held\": 0, \"open_equity\": 100000.0, \"overnight_delta\": 0.0, \"session_delta\": -169.94, \"equity\": 99830.06, \"cash\": 9917.52, \"overnight_names\": \"\", \"overnight\": [], \"marks\": [{\"ticker\": \"BTSG\", \"sleeve\": \"io_core\", \"shares_open\": 0, \"shares_close\": 166, \"shares\": 166, \"side\": \"BUY\", \"yday_px\": null, \"open_px\": 59.8, \"close_px\": 60.23, \"entry_px\": 60.23, \"entry_date\": \"2026-08-13\", \"overnight\": 0.0, \"session\": 71.38, \"day\": 71.38, \"pct_overnight\": null, \"pct_session\": 0.719, \"held\": \"bought\"}, {\"ticker\": \"IREN\", \"sleeve\": \"io_core\", \"shares_open\": 0, \"shares_close\": 223, \"shares\": 223, \"side\": \"BUY\", \"yday_px\": null, \"open_px\": 45.98, \"close_px\": 44.76, \"entry_px\": 44.76, \"entry_date\": \"2026-08-13\", \"overnight\": 0.0, \"session\": -272.06, \"day\": -272.06, \"pct_overnight\""
-        },
-        {
-          "path": "data/sleeve_merge/equity_curve.csv",
-          "ok": true,
-          "reason": "",
-          "size": 4033,
-          "preview": "25 rows \u00b7 date,equity,cash,core_n,tac_io_n,tac_n,core_mv,tac_mv,route,score,predict,open_held,open_cash,open_equity,yday_equity,ov \u00b7 2026-08-13, 2026-08-14, 2026-08-17, 2026-08-18, 2026-08-19"
-        },
-        {
-          "path": "dashboard/sleeve-merge/index.html",
-          "ok": true,
-          "reason": "",
-          "size": 52223,
-          "preview": "<!doctype html>\n<html><head><meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Combined sleeve \u2014 .io \u00d7 mover</title>\n<style>\n:root{--bg:#0b1020;--card:#131b31;--line:#2b3552;--text:#edf2ff;--muted:#9cabc9}\n*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 system-ui}\nmain{max-width:1240px;margin:auto;padding:16px}h1,h2{margin:.4em 0}\n.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:14px 0}\n.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}\n.card b{display:block;font-size:22px;margin-top:4px}\n.muted{color:var(--muted)}a{color:#93c5fd}\n.sheet{overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:14px 0}\ntable{border-collapse:separate;border-spacing:0;width:100%;background:var(--card)}\nth,td{padding:7px 8"
+          "size": 3446,
+          "preview": "# Finviz homepage market digest (close) \u2014 2026-12-07\n**Generated:** 2026-12-07T20:22:48.906282-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US stocks extended losses as tech and consumer discretionary weakness weighed ahead of FOMC meeting and productivity data\n**Prior close:** SPX -1.02%  Nasdaq -1.49%  Dow -0.67%\n**SPX:** -1.02%  **Nasdaq:** -1.49%  **Dow:** -0.67%\n**Oil:** \u2014\n**CPI/Fed:** \u2014\n**Leaders:** \u2014\n**Next session:** housing no \u00b7 retail no \u00b7 Fed yes\n**Earnings slate:** \u2014\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-12-08\n**Clock use:** `next_open`"
         }
       ],
-      "preview": "# flatten_robust card \u2014 2026-12-07\n_Generated 2026-12-08T00:00:00 \u2014 live `flatten_robust`._\n**morning S missing; no flatten (0 priced BUYs, prior book=yes); 16:00 refill robust:3d_size from leftover cash; skip names already held**\n- Score **\u2014** (\u2014) \u00b7 route **io**\n- Cash leftover **$104,963.42** (after 09:30 $104,963.42 \u00b7 after 16:00 $104,963.42)\n- Prior close **$104,963.42** \u00b7 09:30 **$104,963.42** \u00b7 overnight **$+0.00** \u00b7 session **$+0.00** \u00b7 16:00 **$104,963.42**\n- Overnight lots **0** \u00b7 priced mover BUYs **0** \u00b7 prior book yes\n- Planned buy cost **$0.00** \u2264 leftover after sells **$104,963.42** \u00b7 keys: date, policy, generated, score, predict, hard_red, flatten_ok, n_priced_buys, prior_book, route, cash_open, cash_after_0930 \u00b7 keys: date, policy, generated, score, predict, hard_red, flatten_ok, n_priced_buys, prior_book, route, cash_open, cash_after_0930 \u00b7 [{\"date\": \"2026-08-13\", \"route\": \"io\", \"score\": 8.525, \"predict\": \"UP\", \"yday_equity\": 100000.0, \"open_cash\": 100000.0, \"open_held\": 0, \"open_equity\": 100000.0, \"overnight_delta\": 0.0, \"session_delta\": -169.94, \"equity\": 99830.06, \"cash\": 9917.52, \"overnight_names\": \"\", \"overnight\": [], \"marks\": [{\"ticker\": \"BTSG\", \"sleeve\": \"io"
+      "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for \u00b7 # Finviz homepage market digest (close) \u2014 2026-12-07\n**Generated:** 2026-12-07T20:22:48.906282-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US stocks extended losses as tech and consumer discretionary weakness weighed ahead of FOMC meeting and productivity data\n**Prior close:** SPX -1.02%  Nasdaq -1.49%  Dow -0.67%\n**SPX:** -1.02%  **Nasdaq:** -1.49%  **Dow:** -0.67%\n**Oil:** \u2014\n**CPI/Fed:** \u2014\n**Leaders:** \u2014\n**Next session:** housing no \u00b7 retail no \u00b7 Fed yes\n**Earnings slate:** \u2014\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-12-08\n**Clock use:** `next_open`"
     },
     {
       "key": "weather",
@@ -805,7 +777,7 @@
       "date": "2026-12-07",
       "ok": true,
       "pushed": true,
-      "at": "2026-12-07T19:12:37.904954-05:00",
+      "at": "2026-12-07T22:42:40.985431-05:00",
       "files": [
         {
           "path": "01_daily/weather/2026-12-07_weather.json",
@@ -834,6 +806,13 @@
           "reason": "",
           "size": 9644,
           "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 2.21, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 0.56, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -1.03, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.425, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 1.375, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 0.12, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 2.0300000000000002, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 2.68, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}"
+        },
+        {
+          "path": "01_daily/weather/2026-12-07_weather.after-freeze-3.json",
+          "ok": true,
+          "reason": "",
+          "size": 9644,
+          "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 2.21, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 0.56, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -1.03, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.425, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 1.375, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 0.12, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 2.0300000000000002, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 2.68, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}"
         }
       ],
       "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 2.21, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 0.56, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -1.03, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.425, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': 1.375, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': 0.12, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': 2.0300000000000002, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': 2.68, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'} \u00b7 # Weather report \u2014 2026-12-07\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade. \u00b7 weather sectors 11 \u00b7 Basic Materials={'score': 2.21, 'dir': 'up', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': 0.56, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -1.03, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.425,"
@@ -844,7 +823,7 @@
       "date": "2026-12-07",
       "ok": true,
       "pushed": true,
-      "at": "2026-12-07T19:12:50.480806-05:00",
+      "at": "2026-12-07T22:42:48.226860-05:00",
       "files": [
         {
           "path": "data/join/2026-12-07_ranked.csv",
@@ -869,7 +848,7 @@
       "date": "2026-12-07",
       "ok": true,
       "pushed": true,
-      "at": "2026-12-07T19:12:59.707173-05:00",
+      "at": "2026-12-07T22:42:52.651606-05:00",
       "files": [
         {
           "path": "data/peers/2026-12-07_peer_rs.csv",
