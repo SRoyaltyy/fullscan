@@ -17089,3 +17089,5 @@
 {"date":"2026-12-03","kind":"day","name":"","record":"paper_trades","sha256":"55c89279564ca22981a04be39a6219867c17eb519a48b93b09cbeee7695ac085"}
 {"date":"2026-12-03","kind":"day","name":"","record":"paper_skipped","sha256":"c939f810e396f8c724ce3b85acbc01424db2553a7a86997b9779f11beda81158"}
 {"date":"2026-12-07","kind":"day","name":"","record":"strategy_tickets","sha256":"cf488429279ecb9d5d1928664ed6285fbbc5fa951018fc2349d41c5c44be9140"}
+{"date":"2026-12-04","kind":"day","name":"","record":"flatten_robust","sealed_at":"2026-12-08T14:28:26Z","sha256":"a285a1a0759b6fa69ccd8fd777dcb851a5ba5353775f10ee648ecdf7ccbfb0cb"}
+{"date":"2026-12-07","kind":"day","name":"","record":"flatten_robust","sealed_at":"2026-12-08T14:28:26Z","sha256":"afd3b8c83181483819f13169d814935cd19ddcaad08d6be1be7b44afb95949a3"}

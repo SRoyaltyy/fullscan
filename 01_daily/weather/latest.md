@@ -5,7 +5,7 @@ Is today good for each *kind* of stock? Labels come from `data/universe/`; this 
 ## Snapshot
 
 - **Risk state:** UNKNOWN
-- **Yields:** falling (fred_dgs10) | **Dollar:** strong (dxy) | **Oil:** flat | **VIX:** calm (ratio 0.93 via vix/vix3m) spot 22.07
+- **Yields:** falling (fred_dgs10) | **Dollar:** strong (dxy) | **Oil:** flat | **VIX:** calm (ratio 0.95 via vix/vix3m) spot 22.72
 - **Fear & Greed:** n/a | **Yield/SPX 5d corr:** +0.90
 - **High-impact events:** 0 bullish vs 0 bearish
 - ⚠️ **Data gaps:** general predict run, general predict factor scoreboard, event scanner output
@@ -14,17 +14,17 @@ Is today good for each *kind* of stock? Labels come from `data/universe/`; this 
 
 | Label | Weather | Conf | Why |
 |---|---|---|---|
-| sector:Basic Materials | 🌤️ favorable | medium | finviz sector median week +2.21% [tape] |
-| sector:Communication Services | ⛅ neutral | medium | finviz sector median week +0.56% [tape] |
-| sector:Consumer Cyclical | ⛅ neutral | medium | finviz sector median week -1.03% [tape] |
-| sector:Consumer Defensive | ⛅ neutral | medium | finviz sector median week +0.42% [tape] |
-| sector:Energy | ⛅ neutral | medium | finviz sector median week +1.38% [tape] |
-| sector:Financial | ⛅ neutral | medium | finviz sector median week +0.12% [tape] |
-| sector:Healthcare | 🌤️ favorable | medium | finviz sector median week +2.03% [tape] |
+| sector:Basic Materials | ⛅ neutral | medium | finviz sector median week +0.64% [tape] |
+| sector:Communication Services | ⛅ neutral | medium | finviz sector median week -0.20% [tape] |
+| sector:Consumer Cyclical | 🌧️ hostile | medium | finviz sector median week -2.46% [tape] |
+| sector:Consumer Defensive | ⛅ neutral | medium | finviz sector median week +0.55% [tape] |
+| sector:Energy | ⛅ neutral | medium | finviz sector median week -0.96% [tape] |
+| sector:Financial | 🌧️ hostile | medium | finviz sector median week -1.82% [tape] |
+| sector:Healthcare | ⛅ neutral | medium | finviz sector median week -0.49% [tape] |
 | sector:Industrials | 🌧️ hostile | medium | news_judge SECTOR Industrials [bearish] |
-| sector:Real Estate | ⛅ neutral | medium | finviz sector median week -1.35% [tape] |
-| sector:Technology | 🌤️ favorable | medium | finviz sector median week +2.53% [tape] |
-| sector:Utilities | ⛅ neutral | medium | finviz sector median week +0.97% [tape] |
+| sector:Real Estate | 🌧️ hostile | medium | finviz sector median week -1.53% [tape] |
+| sector:Technology | 🌧️ hostile | medium | finviz sector median week -2.30% [tape] |
+| sector:Utilities | ⛅ neutral | medium | finviz sector median week +0.46% [tape] |
 
 ## Size
 
