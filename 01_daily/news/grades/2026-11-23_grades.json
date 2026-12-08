@@ -100,7 +100,7 @@
         "3d": 2.56,
         "5d": 7.83
       },
-      "mfe_pct": 15.67,
+      "mfe_pct": 15.77,
       "mfe_day": "2026-12-07",
       "ever_profitable": true,
       "first_profitable_day": "2026-11-23"
@@ -620,7 +620,7 @@
         "3d": -4.41,
         "5d": -0.88
       },
-      "mfe_pct": 7.04,
+      "mfe_pct": 7.18,
       "mfe_day": "2026-12-07",
       "ever_profitable": true,
       "first_profitable_day": "2026-11-23"
@@ -1454,7 +1454,7 @@
         "n": 17,
         "wins": 17,
         "win_rate": 100.0,
-        "avg": 5.82
+        "avg": 5.83
       },
       "close_5d": {
         "n": 17,

@@ -20,7 +20,7 @@
       "horizon_returns_pct": {
         "1d": -1.45
       },
-      "mfe_pct": 1.15,
+      "mfe_pct": 1.17,
       "mfe_day": "2026-12-07",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-04"
@@ -68,7 +68,7 @@
       "horizon_returns_pct": {
         "1d": 8.66
       },
-      "mfe_pct": 12.74,
+      "mfe_pct": 12.84,
       "mfe_day": "2026-12-07",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-04"
@@ -236,7 +236,7 @@
       "horizon_returns_pct": {
         "1d": -0.6
       },
-      "mfe_pct": 0.88,
+      "mfe_pct": 0.89,
       "mfe_day": "2026-12-07",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-07"
@@ -428,7 +428,7 @@
       "horizon_returns_pct": {
         "1d": 4.2
       },
-      "mfe_pct": 4.73,
+      "mfe_pct": 4.75,
       "mfe_day": "2026-12-07",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-04"
@@ -692,7 +692,7 @@
       "horizon_returns_pct": {
         "1d": 2.15
       },
-      "mfe_pct": 2.42,
+      "mfe_pct": 2.44,
       "mfe_day": "2026-12-07",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-04"
@@ -1052,7 +1052,7 @@
       "horizon_returns_pct": {
         "1d": 1.02
       },
-      "mfe_pct": 1.03,
+      "mfe_pct": 1.02,
       "mfe_day": "2026-12-07",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-04"
@@ -1076,7 +1076,7 @@
       "horizon_returns_pct": {
         "1d": 2.71
       },
-      "mfe_pct": 3.17,
+      "mfe_pct": 3.22,
       "mfe_day": "2026-12-07",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-04"
@@ -1292,7 +1292,7 @@
       "horizon_returns_pct": {
         "1d": -1.95
       },
-      "mfe_pct": 0.95,
+      "mfe_pct": 0.96,
       "mfe_day": "2026-12-07",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-04"
@@ -1844,7 +1844,7 @@
       "horizon_returns_pct": {
         "1d": 12.63
       },
-      "mfe_pct": 13.13,
+      "mfe_pct": 13.11,
       "mfe_day": "2026-12-07",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-04"
@@ -1868,7 +1868,7 @@
       "horizon_returns_pct": {
         "1d": 2.96
       },
-      "mfe_pct": 5.83,
+      "mfe_pct": 5.88,
       "mfe_day": "2026-12-07",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-04"
@@ -2771,7 +2771,7 @@
         "n": 58,
         "wins": 58,
         "win_rate": 100.0,
-        "avg": 5.3
+        "avg": 5.31
       },
       "close_5d": null
     }
