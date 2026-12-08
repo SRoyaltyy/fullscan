@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T19:13:00.821249-05:00",
+  "generated_at": "2026-12-07T19:13:43.893717-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
@@ -815,7 +815,7 @@
           "size": 79678,
           "said": "Stock book \u2014 2026-12-07",
           "bullets": [
-            "_Generated 2026-12-07T18:48:19.261819-05:00_",
+            "_Generated 2026-12-07T19:13:11.950002-05:00_",
             "This file is the **human read** of one run. CSV/JSON next to it are the machine files."
           ]
         },
@@ -851,7 +851,7 @@
           "role": "optional",
           "status": "OK",
           "reason": "live-book poller + today.json (2026-12-07)",
-          "size": 18442268,
+          "size": 18442284,
           "said": "live-book poller + today.json (2026-12-07)",
           "bullets": []
         }
@@ -890,7 +890,7 @@
           "role": "required",
           "status": "OK",
           "reason": "live-book poller + today.json (2026-12-07)",
-          "size": 18442268,
+          "size": 18442284,
           "said": "live-book poller + today.json (2026-12-07)",
           "bullets": []
         },
@@ -1806,6 +1806,59 @@
         }
       ],
       "preview": "4994 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
+    },
+    {
+      "key": "stock_book",
+      "title": "Stock book + green",
+      "date": "2026-12-07",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-07T19:13:42.780629-05:00",
+      "files": [
+        {
+          "path": "data/stock_book/2026-12-07_stock_book.json",
+          "ok": true,
+          "reason": "",
+          "size": 1458624,
+          "preview": "1d BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS"
+        },
+        {
+          "path": "data/stock_book/2026-12-07_green.json",
+          "ok": true,
+          "reason": "",
+          "size": 585,
+          "preview": "green 0 \u00b7 "
+        },
+        {
+          "path": "data/stock_book/2026-12-07_input_health.json",
+          "ok": true,
+          "reason": "",
+          "size": 2616,
+          "preview": "keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst"
+        },
+        {
+          "path": "data/stock_book/2026-12-07_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 12096,
+          "preview": "2026-12-07 BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS"
+        },
+        {
+          "path": "data/stock_book/latest_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 12096,
+          "preview": "2026-12-07 BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS"
+        },
+        {
+          "path": "01_daily/2026-12-07_stock_book.md",
+          "ok": true,
+          "reason": "",
+          "size": 80799,
+          "preview": "# Stock book \u2014 2026-12-07\n_Generated 2026-12-07T19:13:11.950002-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+        }
+      ],
+      "preview": "1d BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS \u00b7 green 0 \u00b7  \u00b7 keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst \u00b7 2026-12-07 BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS \u00b7 2026-12-07 BUY PRAX, AGEN, ICLR, PTGX, TMO \u00b7 SELL NCMI, DQ, CSIQ, LODE, MSTR, ENVX, NNE, JKS \u00b7 # Stock book \u2014 2026-12-07\n_Generated 2026-12-07T19:13:11.950002-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
     }
   ],
   "href": {
@@ -1859,6 +1912,14 @@
       "path": "data/day_board/2026-12-07.json",
       "at": "2026-12-07T19:13:01-05:00",
       "commit_msg": "auto: land peer_rs [2026-12-07]",
+      "workflow": "Stock Book ALL (one-shot)",
+      "run_id": "47949746049",
+      "manifest": "research/input_freeze/2026-12-07/manifest.json"
+    },
+    {
+      "path": "data/day_board/2026-12-07.json",
+      "at": "2026-12-07T19:13:44-05:00",
+      "commit_msg": "auto: land stock_book [2026-12-07]",
       "workflow": "Stock Book ALL (one-shot)",
       "run_id": "47949746049",
       "manifest": "research/input_freeze/2026-12-07/manifest.json"
