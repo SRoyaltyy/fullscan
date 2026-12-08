@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T17:15:09.745230-05:00",
+  "generated_at": "2026-12-08T17:30:12.917043-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
@@ -365,13 +365,13 @@
       "date": "2026-12-08",
       "ok": true,
       "pushed": true,
-      "at": "2026-12-08T16:58:58.285068-05:00",
+      "at": "2026-12-08T17:15:43.782212-05:00",
       "files": [
         {
           "path": "data/day_board/today.json",
           "ok": true,
           "reason": "",
-          "size": 35787,
+          "size": 22277,
           "preview": "2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI"
         },
         {
@@ -382,17 +382,17 @@
           "preview": "keys: date, generated_at, overall, ranker_ready, counts, dates, href, pages"
         },
         {
-          "path": "data/day_board/2026-12-08.after-freeze-1.json",
+          "path": "data/day_board/2026-12-08.after-freeze-2.json",
           "ok": true,
           "reason": "",
-          "size": 86515,
+          "size": 70040,
           "preview": "keys: date, generated_at, overall, ranker_ready, blockers, counts, processes, news_mode, news_mode_reason, selections, lands, href"
         },
         {
           "path": "data/day_board/2026-12-08_tickets.json",
           "ok": true,
           "reason": "",
-          "size": 48926,
+          "size": 33403,
           "preview": "2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI"
         },
         {
@@ -417,10 +417,10 @@
           "preview": "keys: asof_commit, asof_committed_at, cutoff_et, date, n, read_from, rows"
         },
         {
-          "path": "data/day_board/today_strategies.after-freeze-28.json",
+          "path": "data/day_board/today_strategies.after-freeze-29.json",
           "ok": true,
           "reason": "",
-          "size": 1346944,
+          "size": 1457835,
           "preview": "2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI"
         },
         {
@@ -434,7 +434,7 @@
           "path": "dashboard/factor-mine/today.json",
           "ok": true,
           "reason": "",
-          "size": 48926,
+          "size": 33403,
           "preview": "2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI"
         },
         {
@@ -481,7 +481,7 @@
       "date": "2026-12-08",
       "ok": true,
       "pushed": true,
-      "at": "2026-12-08T16:59:39.295576-05:00",
+      "at": "2026-12-08T17:16:26.743589-05:00",
       "files": [
         {
           "path": "03_scoreboard/PAPER_TRADING.md",
@@ -506,7 +506,7 @@
       "date": "2026-12-08",
       "ok": true,
       "pushed": true,
-      "at": "2026-12-08T17:14:38.656781-05:00",
+      "at": "2026-12-08T17:29:47.213793-05:00",
       "files": [
         {
           "path": "01_daily/weather/2026-12-08_weather.json",
@@ -535,6 +535,13 @@
           "reason": "",
           "size": 9393,
           "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 0.64, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': -0.2, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -2.455, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.545, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': -0.96, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': -1.82, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': -0.495, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': -1.04, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}"
+        },
+        {
+          "path": "01_daily/weather/2026-12-08_weather.after-freeze-3.json",
+          "ok": true,
+          "reason": "",
+          "size": 9392,
+          "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 0.64, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': -0.2, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -2.455, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.545, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': -0.96, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': -1.82, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': -0.495, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': -1.04, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}"
         }
       ],
       "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 0.64, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': -0.2, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -2.455, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.545, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': -0.96, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': -1.82, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': -0.495, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': -1.04, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'} \u00b7 # Weather report \u2014 2026-12-08\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade. \u00b7 weather sectors 11 \u00b7 Basic Materials={'score': 0.64, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': -0.2, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -2.455, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.545,"
@@ -545,7 +552,7 @@
       "date": "2026-12-08",
       "ok": true,
       "pushed": true,
-      "at": "2026-12-08T17:14:47.326531-05:00",
+      "at": "2026-12-08T17:29:55.820189-05:00",
       "files": [
         {
           "path": "data/join/2026-12-08_ranked.csv",
@@ -560,9 +567,16 @@
           "reason": "",
           "size": 2240852,
           "preview": "5889 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 REGN, ONC, LLY, CDNA, ETON"
+        },
+        {
+          "path": "data/join/2026-12-08_ranked.after-freeze-2.csv",
+          "ok": true,
+          "reason": "",
+          "size": 2240852,
+          "preview": "5889 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 REGN, ONC, LLY, CDNA, ETON"
         }
       ],
-      "preview": "5889 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 REGN, ONC, LLY, CDNA, ETON \u00b7 5889 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 REGN, ONC, LLY, CDNA, ETON"
+      "preview": "5889 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 REGN, ONC, LLY, CDNA, ETON \u00b7 5889 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 REGN, ONC, LLY, CDNA, ETON \u00b7 5889 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 REGN, ONC, LLY, CDNA, ETON"
     },
     {
       "key": "peer_rs",
@@ -570,7 +584,7 @@
       "date": "2026-12-08",
       "ok": true,
       "pushed": true,
-      "at": "2026-12-08T17:14:54.467197-05:00",
+      "at": "2026-12-08T17:30:02.831639-05:00",
       "files": [
         {
           "path": "data/peers/2026-12-08_peer_rs.csv",
