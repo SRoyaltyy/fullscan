@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T17:29:47.065106-05:00",
+ "generated_at": "2026-12-08T19:51:50.399200-05:00",
  "stance_vocabulary": [
   "favorable",
   "neutral",
@@ -20,13 +20,13 @@
   "dgs10_current": 5.01,
   "dollar": "flat",
   "dollar_source": "dxy",
-  "dxy_pct_1d": 0.1,
+  "dxy_pct_1d": 0.11,
   "vix_ratio": 0.957,
   "vix_spot": 21.83,
   "vix_delta_1d": -1.43,
   "vix_ratio_source": "vix/vix3m",
   "vix": "calm",
-  "oil_pct_1d": 0.85,
+  "oil_pct_1d": 0.61,
   "oil": "flat",
   "fear_greed": null,
   "fear_greed_label": null,

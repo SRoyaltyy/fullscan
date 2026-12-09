@@ -1452,6 +1452,14 @@
       "workflow": "Stock Book ALL (one-shot)",
       "run_id": "48198467715",
       "manifest": "research/input_freeze/2026-12-08/manifest.json"
+    },
+    {
+      "path": "01_daily/_channel1/2026-12-08_predict.json",
+      "at": "2026-12-08T19:53:43-05:00",
+      "commit_msg": "auto: stock book leftover sweep",
+      "workflow": "Stock Book ALL (one-shot)",
+      "run_id": "48198467715",
+      "manifest": "research/input_freeze/2026-12-08/manifest.json"
     }
   ]
 }
