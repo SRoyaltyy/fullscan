@@ -22,11 +22,11 @@
     "impulse_updown_listed": 18254,
     "graded_articles": {
       "0-1d": 2155,
-      "2d": 2120,
-      "3d": 2100,
-      "4d": 2090,
-      "5d": 2077,
-      "1-4w": 12131
+      "2d": 2141,
+      "3d": 2120,
+      "4d": 2100,
+      "5d": 2088,
+      "1-4w": 12301
     }
   },
   "hit_rates": {
@@ -37,34 +37,34 @@
       "graded_articles": 2155
     },
     "2d": {
-      "hits": 1846,
-      "n_calls": 3852,
-      "hit_rate": 0.4792,
-      "graded_articles": 2120
+      "hits": 1857,
+      "n_calls": 3874,
+      "hit_rate": 0.4793,
+      "graded_articles": 2141
     },
     "3d": {
-      "hits": 1761,
-      "n_calls": 3827,
-      "hit_rate": 0.4602,
-      "graded_articles": 2100
+      "hits": 1779,
+      "n_calls": 3852,
+      "hit_rate": 0.4618,
+      "graded_articles": 2120
     },
     "4d": {
-      "hits": 1789,
-      "n_calls": 3816,
+      "hits": 1794,
+      "n_calls": 3827,
       "hit_rate": 0.4688,
-      "graded_articles": 2090
+      "graded_articles": 2100
     },
     "5d": {
-      "hits": 1807,
-      "n_calls": 3801,
-      "hit_rate": 0.4754,
-      "graded_articles": 2077
+      "hits": 1814,
+      "n_calls": 3812,
+      "hit_rate": 0.4759,
+      "graded_articles": 2088
     },
     "1-4w": {
-      "hits": 8307,
-      "n_calls": 17720,
-      "hit_rate": 0.4688,
-      "graded_articles": 12131
+      "hits": 8429,
+      "n_calls": 17957,
+      "hit_rate": 0.4694,
+      "graded_articles": 12301
     }
   },
   "hit_rates_broad_short": {
@@ -75,28 +75,28 @@
       "graded_articles": 13736
     },
     "2d": {
-      "hits": 9862,
-      "n_calls": 19795,
+      "hits": 9899,
+      "n_calls": 19868,
       "hit_rate": 0.4982,
-      "graded_articles": 13649
+      "graded_articles": 13706
     },
     "3d": {
-      "hits": 9781,
-      "n_calls": 19734,
-      "hit_rate": 0.4956,
-      "graded_articles": 13599
+      "hits": 9813,
+      "n_calls": 19793,
+      "hit_rate": 0.4958,
+      "graded_articles": 13647
     },
     "4d": {
-      "hits": 9789,
-      "n_calls": 19699,
-      "hit_rate": 0.4969,
-      "graded_articles": 13568
+      "hits": 9807,
+      "n_calls": 19732,
+      "hit_rate": 0.497,
+      "graded_articles": 13597
     },
     "5d": {
-      "hits": 9715,
-      "n_calls": 19666,
-      "hit_rate": 0.494,
-      "graded_articles": 13541
+      "hits": 9729,
+      "n_calls": 19689,
+      "hit_rate": 0.4941,
+      "graded_articles": 13564
     }
   },
   "rippers": {
@@ -15049,8 +15049,8 @@
       ]
     },
     "2d": {
-      "ge_5_n": 1930,
-      "ge_10_n": 1261,
+      "ge_5_n": 1937,
+      "ge_10_n": 1265,
       "ge_5": [
         {
           "ticker": "BBDC",
@@ -15429,6 +15429,15 @@
           "published_at": "2026-11-10 09:55:23",
           "title": "GMR Solutions Clears A Low Bar On Adjusted EPS, But IDR Catch-Up And A Lowered Revenue Ceiling Temper The Quarter",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "CAL",
+          "direction": "down",
+          "ret": -9.8,
+          "entry_date": "2026-12-04",
+          "published_at": "2026-12-03 11:12:32",
+          "title": "Caleres Lands In Line, But A Guidance Cut And Famous Footwear's Slide Overshadow Brand Portfolio Margin Gains",
+          "event_class": "guidance"
         },
         {
           "ticker": "DELL",
@@ -16392,6 +16401,15 @@
           "published_at": "2026-10-26 11:53:24",
           "title": "Digital Turbine's Guidance Raise Faces A Skeptical Market As Device Headwinds Test Momentum",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "LE",
+          "direction": "down",
+          "ret": -9.42,
+          "entry_date": "2026-12-04",
+          "published_at": "2026-12-03 10:12:27",
+          "title": "Lands' End Misses Its Own Guidance As Warehouse Problems Return And EBITDA Outlook Is Nearly Halved",
+          "event_class": "guidance"
         },
         {
           "ticker": "BPRN",
@@ -20444,6 +20462,15 @@
           "event_class": "guidance"
         },
         {
+          "ticker": "HRB",
+          "direction": "up",
+          "ret": 7.69,
+          "entry_date": "2026-12-04",
+          "published_at": "2026-12-03 10:08:00",
+          "title": "H&R Block Outlines Long-Term Strategy and Three-Year Financial Framework at Investor Day",
+          "event_class": "capital_return"
+        },
+        {
           "ticker": "NBN",
           "direction": "down",
           "ret": -7.68,
@@ -21758,6 +21785,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "TPCS",
+          "direction": "down",
+          "ret": -7.31,
+          "entry_date": "2026-12-04",
+          "published_at": "2026-12-03 16:05:00",
+          "title": "TechPrecision Corporation Reports Fiscal Year 2027 Second Quarter Financial Results",
+          "event_class": "guidance"
+        },
+        {
           "ticker": "SNES",
           "direction": "down",
           "ret": -7.3,
@@ -22053,6 +22089,15 @@
           "published_at": "2026-10-27 11:16:30",
           "title": "Northeast Bank Edges Past Estimates As Record Loan Volume Collides With A Shrinking Margin And Rising Funding Costs",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "AKAN",
+          "direction": "down",
+          "ret": -7.24,
+          "entry_date": "2026-12-04",
+          "published_at": "2026-12-04 08:30:00",
+          "title": "Akanda Corp. Announces Pricing of $12.0 Million Underwritten Public Offering of Series A Convertible Voting Preferred Shares",
+          "event_class": "dilution"
         },
         {
           "ticker": "BBD",
@@ -26231,6 +26276,15 @@
           "event_class": "dilution"
         },
         {
+          "ticker": "SNOW",
+          "direction": "up",
+          "ret": 6.16,
+          "entry_date": "2026-12-04",
+          "published_at": "2026-12-03 11:31:00",
+          "title": "A timeline of Snowflake from 2020's record IPO to 2024 data thefts to 2026 forecast raise",
+          "event_class": "listing_flow"
+        },
+        {
           "ticker": "QNST",
           "direction": "up",
           "ret": 6.15,
@@ -30110,6 +30164,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "DXLG",
+          "direction": "down",
+          "ret": -5.41,
+          "entry_date": "2026-12-04",
+          "published_at": "2026-12-03 22:12:01",
+          "title": "Destination XL's Recovery Stalls As October Slump, Cash Drain And FullBeauty Fight Overshadow September's Bright Spot",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "IPOS",
           "direction": "up",
           "ret": 5.4,
@@ -33208,6 +33271,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "CHPT",
+          "direction": "down",
+          "ret": -31.9,
+          "entry_date": "2026-12-04",
+          "published_at": "2026-12-03 20:10:37",
+          "title": "ChargePoint Reaches Its First Positive Adjusted EBITDA, But A GAAP Miss, Lumpy Revenue And A Soft Q4 Guide Temper The Milestone",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "CHRS",
           "direction": "down",
           "ret": -31.77,
@@ -36169,6 +36241,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "ATEN",
+          "direction": "up",
+          "ret": 17.43,
+          "entry_date": "2026-12-04",
+          "published_at": "2026-12-04 09:00:00",
+          "title": "A10 Networks Supports Post-quantum Readiness for Mission-critical Applications",
+          "event_class": "peer_spill"
+        },
+        {
           "ticker": "ATLC",
           "direction": "down",
           "ret": -17.38,
@@ -37409,6 +37490,15 @@
           "published_at": "2026-08-07 16:05:00",
           "title": "Braveheart Bio Announces Closing of Upsized Initial Public Offering Including Full Exercise of Underwriters' Option to Purchase Additional Shares",
           "event_class": "dilution"
+        },
+        {
+          "ticker": "HOV",
+          "direction": "down",
+          "ret": -15.04,
+          "entry_date": "2026-12-04",
+          "published_at": "2026-12-03 09:37:23",
+          "title": "Hovnanian: Fiscal Q4 Earnings Snapshot",
+          "event_class": "print_vs_priced"
         },
         {
           "ticker": "TRAK",
@@ -40388,6 +40478,15 @@
           "published_at": "2026-10-20 16:05:00",
           "title": "Intuitive Announces Third Quarter Earnings",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "VSXY",
+          "direction": "up",
+          "ret": 12.35,
+          "entry_date": "2026-12-04",
+          "published_at": "2026-12-03 14:19:15",
+          "title": "Victoria's Secret is crashing, and crypto and quantum computing aren't to blame",
+          "event_class": "guidance"
         },
         {
           "ticker": "OESX",
@@ -43776,8 +43875,8 @@
       ]
     },
     "3d": {
-      "ge_5_n": 2083,
-      "ge_10_n": 1519,
+      "ge_5_n": 2085,
+      "ge_10_n": 1523,
       "ge_5": [
         {
           "ticker": "HOOD",
@@ -47576,6 +47675,24 @@
           "published_at": "2026-11-05 17:30:00",
           "title": "TKO Announces Pricing of Senior Secured Notes Offering",
           "event_class": "capital_return"
+        },
+        {
+          "ticker": "CBIO",
+          "direction": "down",
+          "ret": -8.54,
+          "entry_date": "2026-12-03",
+          "published_at": "2026-12-02 16:01:00",
+          "title": "Crescent Biopharma Announces Proposed Public Offering of Ordinary Shares and Pre-Funded Warrants",
+          "event_class": "dilution"
+        },
+        {
+          "ticker": "CBIO",
+          "direction": "down",
+          "ret": -8.54,
+          "entry_date": "2026-12-03",
+          "published_at": "2026-12-02 22:45:00",
+          "title": "Crescent Biopharma Announces Pricing of $250 Million Public Offering of Ordinary Shares",
+          "event_class": "dilution"
         },
         {
           "ticker": "TH",
@@ -64761,6 +64878,15 @@
           "event_class": "guidance"
         },
         {
+          "ticker": "DXLG",
+          "direction": "down",
+          "ret": -23.91,
+          "entry_date": "2026-12-03",
+          "published_at": "2026-12-03 07:08:09",
+          "title": "Destination XL: Fiscal Q3 Earnings Snapshot",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "JACK",
           "direction": "down",
           "ret": -23.89,
@@ -66892,6 +67018,15 @@
           "published_at": "2026-11-16 16:01:00",
           "title": "Windward Bio Announces Closing of $251.2 Million Initial Public Offering and Concurrent Private Placement, Including Full Exercise of Underwriters' Option to Purchase Additional Sh",
           "event_class": "dilution"
+        },
+        {
+          "ticker": "NTSK",
+          "direction": "up",
+          "ret": 18.09,
+          "entry_date": "2026-12-03",
+          "published_at": "2026-12-02 16:16:47",
+          "title": "Netskope: Fiscal Q3 Earnings Snapshot",
+          "event_class": "print_vs_priced"
         },
         {
           "ticker": "LFTO",
@@ -74031,6 +74166,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "NVDA",
+          "direction": "down",
+          "ret": -11.16,
+          "entry_date": "2026-12-03",
+          "published_at": "2026-12-02 18:13:01",
+          "title": "China's Tech Giants Rethink Billions in Nvidia Spending After New US Export Curbs",
+          "event_class": "access_control"
+        },
+        {
           "ticker": "EROK",
           "direction": "up",
           "ret": 11.15,
@@ -76020,6 +76164,15 @@
           "event_class": "capacity"
         },
         {
+          "ticker": "DSC",
+          "direction": "down",
+          "ret": -10.1,
+          "entry_date": "2026-12-03",
+          "published_at": "2026-12-03 03:00:00",
+          "title": "DSC Reports Third Quarter 2026 Unaudited Financial Results",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "BLSH",
           "direction": "up",
           "ret": 10.09,
@@ -76202,8 +76355,8 @@
       ]
     },
     "4d": {
-      "ge_5_n": 2205,
-      "ge_10_n": 1766,
+      "ge_5_n": 2208,
+      "ge_10_n": 1774,
       "ge_5": [
         {
           "ticker": "NVDA",
@@ -83629,6 +83782,15 @@
           "published_at": "2026-11-23 12:33:00",
           "title": "Cizzle Brands Corporation Announces Closing of US$15,150,000 Public Offering",
           "event_class": "dilution"
+        },
+        {
+          "ticker": "NSLR",
+          "direction": "down",
+          "ret": -7.41,
+          "entry_date": "2026-12-02",
+          "published_at": "2026-12-01 12:35:00",
+          "title": "Okta Stock Is Up 147% in a Brutal Year for Software. Earnings Must Be Stellar.",
+          "event_class": "print_vs_priced"
         },
         {
           "ticker": "DAL",
@@ -93261,6 +93423,15 @@
           "event_class": "capital_return"
         },
         {
+          "ticker": "CRM",
+          "direction": "down",
+          "ret": -5.46,
+          "entry_date": "2026-12-02",
+          "published_at": "2026-12-01 15:38:04",
+          "title": "Strong software earnings could lift sector sentiment, with Salesforce as the bellwether",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "PR",
           "direction": "up",
           "ret": 5.45,
@@ -93600,6 +93771,15 @@
           "entry_date": "2026-11-11",
           "published_at": "2026-11-10 09:54:52",
           "title": "Gladstone Investment Misses As Core Income Slips Below Its Payout, While Record Deployment And The SFEG Exit Shift The Story To Gains And Growth",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "TCOM",
+          "direction": "up",
+          "ret": 5.41,
+          "entry_date": "2026-12-02",
+          "published_at": "2026-12-01 17:10:05",
+          "title": "Trip.com: Q3 Earnings Snapshot",
           "event_class": "print_vs_priced"
         },
         {
@@ -99050,6 +99230,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "CD",
+          "direction": "down",
+          "ret": -23.63,
+          "entry_date": "2026-12-02",
+          "published_at": "2026-12-02 07:00:00",
+          "title": "Chaince Digital Holdings Inc. Added to the MSCI US Small Cap 1750 Index and MSCI US Investable Market 2500 Index",
+          "event_class": "flow_index"
+        },
+        {
           "ticker": "WEST",
           "direction": "down",
           "ret": -23.62,
@@ -103388,6 +103577,15 @@
           "event_class": "dilution"
         },
         {
+          "ticker": "NVDA",
+          "direction": "down",
+          "ret": -15.18,
+          "entry_date": "2026-12-02",
+          "published_at": "2026-12-01 17:47:00",
+          "title": "Rocket Companies Set to Join S&P 500",
+          "event_class": "flow_index"
+        },
+        {
           "ticker": "DTST",
           "direction": "down",
           "ret": -15.17,
@@ -105879,6 +106077,15 @@
           "published_at": "2026-11-12 19:00:39",
           "title": "Dragonfly Energy Misses As RV Weakness Overwhelms A Real Trucking Inflection, And The Balance Sheet Becomes The Story",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "CTRN",
+          "direction": "down",
+          "ret": -13.05,
+          "entry_date": "2026-12-02",
+          "published_at": "2026-12-01 22:11:09",
+          "title": "Citi Trends Narrows Its Q3 Loss And Expands Margins, But Slowing Comps And Trimmed Guidance Shift The Story Toward Execution",
+          "event_class": "guidance"
         },
         {
           "ticker": "PRPL",
@@ -108419,6 +108626,24 @@
           "event_class": "capital_return"
         },
         {
+          "ticker": "ALAB",
+          "direction": "down",
+          "ret": -11.69,
+          "entry_date": "2026-12-02",
+          "published_at": "2026-12-02 09:28:00",
+          "title": "Astera Labs, Coherent, Applied Optoelectronics Drop. Why Marvell Hit Networking Stocks.",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "ALAB",
+          "direction": "down",
+          "ret": -11.69,
+          "entry_date": "2026-12-02",
+          "published_at": "2026-12-02 09:28:00",
+          "title": "Astera Labs, Coherent, Applied Optoelectronics Drop. Why Marvell Hit Networking Stocks.",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "CRM",
           "direction": "up",
           "ret": 11.68,
@@ -109904,6 +110129,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "TRX",
+          "direction": "up",
+          "ret": 10.96,
+          "entry_date": "2026-12-02",
+          "published_at": "2026-12-01 12:10:44",
+          "title": "TRX Gold Matches EPS On Record Output, But Flat, Costlier FY2027 Guidance And A Slipping Mill Timeline Reset The Story",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "ITUB",
           "direction": "down",
           "ret": -10.95,
@@ -110156,6 +110390,15 @@
           "event_class": "guidance"
         },
         {
+          "ticker": "HELP",
+          "direction": "down",
+          "ret": -10.84,
+          "entry_date": "2026-12-02",
+          "published_at": "2026-12-02 07:00:41",
+          "title": "Helus $125M Stock Offering Comes At More Than 11% Discount To Tuesdays Closing Price  But Retail Says Not Bad At All",
+          "event_class": "dilution"
+        },
+        {
           "ticker": "UWMC",
           "direction": "down",
           "ret": -10.83,
@@ -110243,6 +110486,15 @@
           "entry_date": "2026-11-12",
           "published_at": "2026-11-11 10:46:25",
           "title": "CitroTech Narrows Its Loss And Grows Its Partner Network, But Tiny Revenue And A Dilutive Raise Keep The Stock Under Pressure",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "DBI",
+          "direction": "down",
+          "ret": -10.79,
+          "entry_date": "2026-12-02",
+          "published_at": "2026-12-01 14:56:00",
+          "title": "Designer Brands faces earnings misses and guidance downgrade, UBS warns",
           "event_class": "print_vs_priced"
         },
         {
@@ -111949,8 +112201,8 @@
       ]
     },
     "5d": {
-      "ge_5_n": 2337,
-      "ge_10_n": 1943,
+      "ge_5_n": 2339,
+      "ge_10_n": 1947,
       "ge_5": [
         {
           "ticker": "NE",
@@ -122528,6 +122780,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "CHRD",
+          "direction": "down",
+          "ret": -6.84,
+          "entry_date": "2026-12-01",
+          "published_at": "2026-12-01 08:37:48",
+          "title": "Chord Energy Expects Fourth-Quarter Oil Production Near Lower End of Guidance Following Organic Chloride Testing",
+          "event_class": "guidance"
+        },
+        {
           "ticker": "TROX",
           "direction": "down",
           "ret": -6.83,
@@ -126558,6 +126819,15 @@
           "published_at": "2026-11-05 11:16:46",
           "title": "Zoetis Clears A Lowered Bar And Lifts EPS Guidance, But Shrinking Companion Animal Sales Make This A Stabilization Quarter, Not A Recovery",
           "event_class": "guidance"
+        },
+        {
+          "ticker": "CHYM",
+          "direction": "up",
+          "ret": 6.1,
+          "entry_date": "2026-12-01",
+          "published_at": "2026-11-30 13:35:00",
+          "title": "IPO Leader Chime Looks To Ring In New Breakout With Big Expectations",
+          "event_class": "listing_flow"
         },
         {
           "ticker": "SIBN",
@@ -134887,6 +135157,15 @@
           "event_class": "dilution"
         },
         {
+          "ticker": "SRFM",
+          "direction": "down",
+          "ret": -31.04,
+          "entry_date": "2026-12-01",
+          "published_at": "2026-12-01 05:30:00",
+          "title": "Surf Air Mobility Signs OperatorOS Contract with QuikCharter",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "AMPL",
           "direction": "up",
           "ret": 30.91,
@@ -137758,6 +138037,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "MNTK",
+          "direction": "down",
+          "ret": -20.49,
+          "entry_date": "2026-12-01",
+          "published_at": "2026-12-01 01:02:00",
+          "title": "Montauk Renewables, Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - MNTK",
+          "event_class": "blast_legal"
+        },
+        {
           "ticker": "KZIA",
           "direction": "down",
           "ret": -20.48,
@@ -140375,6 +140663,15 @@
           "published_at": "2026-09-10 08:00:00",
           "title": "Ginkgo Bioworks Joins ARPA-H GIVE Program to Build Autonomous Manufacturing System for Individualized RNA Medicines",
           "event_class": "capacity"
+        },
+        {
+          "ticker": "TTRX",
+          "direction": "down",
+          "ret": -16.67,
+          "entry_date": "2026-12-01",
+          "published_at": "2026-12-01 07:00:00",
+          "title": "Turn Therapeutics Set to Join the Russell 2000 and Russell 3000 Indexes",
+          "event_class": "flow_index"
         },
         {
           "ticker": "DELL",
@@ -146164,6 +146461,15 @@
           "event_class": "guidance"
         },
         {
+          "ticker": "SECZ",
+          "direction": "down",
+          "ret": -12.07,
+          "entry_date": "2026-12-01",
+          "published_at": "2026-11-30 16:30:00",
+          "title": "Securitize Joins MSCI USA Small Cap Index",
+          "event_class": "flow_index"
+        },
+        {
           "ticker": "APPN",
           "direction": "up",
           "ret": 12.06,
@@ -150506,7 +150812,7 @@
     "agree_5d": true,
     "ret_20d": 2.11,
     "agree_20d": true,
-    "note": "window open (1-6m not elapsed; through 2026-12-07)",
+    "note": "window open (1-6m not elapsed; through 2026-12-08)",
     "clock_rule": "Friday 2026-09-18 16:01 is after the cash close. Entry is Monday 2026-09-21 open→close for 0-1d, never Friday cash. Published at/after 09:30 ET (09:30+30m included) waits for the next RTH."
   },
   "harvest_source_mix": {
@@ -150533,24 +150839,24 @@
           "hit_rate": 0.4761
         },
         "2d": {
-          "hits": 989,
-          "n": 2014,
+          "hits": 998,
+          "n": 2032,
           "hit_rate": 0.4911
         },
         "3d": {
-          "hits": 955,
-          "n": 1996,
-          "hit_rate": 0.4785
+          "hits": 966,
+          "n": 2014,
+          "hit_rate": 0.4796
         },
         "4d": {
-          "hits": 963,
-          "n": 1985,
-          "hit_rate": 0.4851
+          "hits": 968,
+          "n": 1996,
+          "hit_rate": 0.485
         },
         "5d": {
-          "hits": 976,
-          "n": 1972,
-          "hit_rate": 0.4949
+          "hits": 983,
+          "n": 1983,
+          "hit_rate": 0.4957
         }
       },
       "converge": {
@@ -150561,13 +150867,13 @@
         },
         "2d": {
           "hits": 90,
-          "n": 208,
-          "hit_rate": 0.4327
+          "n": 209,
+          "hit_rate": 0.4306
         },
         "3d": {
-          "hits": 93,
-          "n": 205,
-          "hit_rate": 0.4537
+          "hits": 96,
+          "n": 208,
+          "hit_rate": 0.4615
         },
         "4d": {
           "hits": 91,
