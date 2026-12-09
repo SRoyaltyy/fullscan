@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "workflow": "preopen",
+  "date": "2026-12-09",
+  "run_id": "48273082942",
+  "model": "glm-5.3-flash",
+  "started_at": "2026-12-09T05:03:02-05:00",
+  "updated_at": "2026-12-09T05:03:03-05:00",
+  "heartbeat_at": "2026-12-09T05:03:03-05:00",
+  "stages": [
+    {
+      "name": "prep",
+      "state": "skipped",
+      "started_at": "",
+      "ended_at": "2026-12-09T05:03:03-05:00",
+      "heartbeat_at": "",
+      "done": 0,
+      "total": 1,
+      "model": "glm-5.3-flash",
+      "error": "not reached"
+    },
+    {
+      "name": "news",
+      "state": "pending",
+      "started_at": "",
+      "ended_at": "",
+      "heartbeat_at": "",
+      "done": 0,
+      "total": 1,
+      "model": "glm-5.3-flash",
+      "error": ""
+    },
+    {
+      "name": "judge",
+      "state": "pending",
+      "started_at": "",
+      "ended_at": "",
+      "heartbeat_at": "",
+      "done": 0,
+      "total": 1,
+      "model": "glm-5.3-flash",
+      "error": ""
+    },
+    {
+      "name": "general_predict",
+      "state": "pending",
+      "started_at": "",
+      "ended_at": "",
+      "heartbeat_at": "",
+      "done": 0,
+      "total": 1,
+      "model": "glm-5.3-flash",
+      "error": ""
+    },
+    {
+      "name": "sectors",
+      "state": "pending",
+      "started_at": "",
+      "ended_at": "",
+      "heartbeat_at": "",
+      "done": 0,
+      "total": 1,
+      "model": "glm-5.3-flash",
+      "error": ""
+    },
+    {
+      "name": "map_heat",
+      "state": "pending",
+      "started_at": "",
+      "ended_at": "",
+      "heartbeat_at": "",
+      "done": 0,
+      "total": 1,
+      "model": "glm-5.3-flash",
+      "error": ""
+    },
+    {
+      "name": "book_sleeve",
+      "state": "pending",
+      "started_at": "",
+      "ended_at": "",
+      "heartbeat_at": "",
+      "done": 0,
+      "total": 1,
+      "model": "glm-5.3-flash",
+      "error": ""
+    },
+    {
+      "name": "catalyst",
+      "state": "pending",
+      "started_at": "",
+      "ended_at": "",
+      "heartbeat_at": "",
+      "done": 0,
+      "total": 1,
+      "model": "glm-5.3-flash",
+      "error": ""
+    },
+    {
+      "name": "qc",
+      "state": "pending",
+      "started_at": "",
+      "ended_at": "",
+      "heartbeat_at": "",
+      "done": 0,
+      "total": 1,
+      "model": "glm-5.3-flash",
+      "error": ""
+    },
+    {
+      "name": "deploy",
+      "state": "pending",
+      "started_at": "",
+      "ended_at": "",
+      "heartbeat_at": "",
+      "done": 0,
+      "total": 1,
+      "model": "glm-5.3-flash",
+      "error": ""
+    }
+  ]
+}
