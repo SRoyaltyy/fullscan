@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T04:49:39.735567-05:00",
+  "generated_at": "2026-12-09T07:48:10.597401-05:00",
   "export_used": "data/exports/finviz_2026-12-08.csv",
   "ticker_digest_count": 534,
   "signal_count": 112,
@@ -8,14 +8,14 @@
     {
       "ticker": "SPY",
       "index": "S&P 500",
-      "digest": "Stock Market: Will S&P 500 Open Up or Down Today?",
+      "digest": "This Stock Market Is a Muddle. How to Profit Anyway.",
       "source": "finviz_elite_news",
       "error": null
     },
     {
       "ticker": "QQQ",
       "index": "Nasdaq-100",
-      "digest": "Fed Hike, AI Productivity Boom, and Nvidia 10-Q",
+      "digest": "This Stock Market Is a Muddle. How to Profit Anyway.",
       "source": "finviz_elite_news",
       "error": null
     },
