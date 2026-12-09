@@ -1,11 +1,11 @@
-# Finviz Daily Digest — 2026-12-08
+# Finviz Daily Digest — 2026-12-09
 
-_Generated 2026-12-08T06:58:14.494713-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
+_Generated 2026-12-09T04:49:39.735567-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
 
 ## Major indices (live quote page)
 
 - **S&P 500 (SPY)**: Stock Market: Will S&P 500 Open Up or Down Today?
-- **Nasdaq-100 (QQQ)**: Bear Market? What Bear Market? Investors Pile Into ETFs
+- **Nasdaq-100 (QQQ)**: Fed Hike, AI Productivity Boom, and Nvidia 10-Q
 - **Dow Jones (DIA)**: Fed Decision, Broadcom Earnings, Bitcoin's Losing Streak: 3 Charts To Watch This Week
 - **Russell 2000 (IWM)**: Autocallable ETFs: 15% Yields, But What's the Catch?
 

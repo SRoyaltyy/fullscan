@@ -1,6 +1,6 @@
-# MAP HEAT — 2026-12-08
+# MAP HEAT — 2026-12-09
 
-Export `finviz_2026-12-07.csv` · 11786 names · generated 2026-12-08T04:53:40.631489-05:00
+Export `finviz_2026-12-08.csv` · 11786 names · generated 2026-12-09T04:52:03.626383-05:00
 
 ## TAPE (live futures)
 | Contract | Last | Change |
@@ -69,13 +69,6 @@ Export `finviz_2026-12-07.csv` · 11786 names · generated 2026-12-08T04:53:40.6
 **SIZE GATE on** — high-impact print and/or mega-cap earnings today.
 
 Econ (importance ≥ 2):
-- 08:15 ET  ADP Employment Change Weekly  actual —  cons —  surprise —  prev 21.0K
-- 08:30 ET  Balance of Trade  actual —  cons -$119.3B  surprise —  prev -$105B
-- 08:30 ET  Exports  actual —  cons —  surprise —  prev $321.5B
-- 08:30 ET  Imports  actual —  cons —  surprise —  prev $426.6B
-- 11:00 ET  Atlanta Fed GDPNow  actual —  cons 3.1%  surprise —  prev 3.1%
-- 12:00 ET  EIA Short-Term Energy Outlook  actual —  cons —  surprise —  prev —
-- 16:30 ET  API Crude Oil Stock Change  actual —  cons —  surprise —  prev -1.191M
 - 07:00 ET  MBA 30-Year Mortgage Rate  actual —  cons —  surprise —  prev 7.28%
 - 10:00 ET  Existing Home Sales  actual —  cons 3.65M  surprise —  prev 3.75M
 - 10:00 ET  Existing Home Sales MoM  actual —  cons —  surprise —  prev -5.5%
@@ -109,44 +102,44 @@ Econ (importance ≥ 2):
 - 08:30 ET  Retail Sales MoM  actual —  cons —  surprise —  prev 0.2%
 - 08:30 ET  Retail Sales Control Group MoM  actual —  cons —  surprise —  prev 0.6%
 - 08:30 ET  Retail Sales Ex Autos MoM  actual —  cons —  surprise —  prev 0.6%
+- 09:15 ET  Industrial Production MoM  actual —  cons —  surprise —  prev -0.4%
+- 10:00 ET  Business Inventories MoM  actual —  cons —  surprise —  prev 0.5%
+- 10:00 ET  NAHB Housing Market Index  actual —  cons —  surprise —  prev 25
+- 10:30 ET  EIA Crude Oil Stocks Change  actual —  cons —  surprise —  prev —
+- 10:30 ET  EIA Gasoline Stocks Change  actual —  cons —  surprise —  prev —
+- 11:00 ET  Atlanta Fed GDPNow  actual —  cons —  surprise —  prev —
+- 08:30 ET  Building Permits Prel  actual —  cons —  surprise —  prev 1.297M
 
 Mega-cap earnings:
 - AMC **AVGO**  EPS est 3.8291  (Broadcom Inc)
 - AMC **MU**  EPS est 38.2701  (Micron Technology Inc)
-- AMC **COST**  EPS est 4.9423  (Costco Wholesale Corp)
-- AMC **ORCL**  EPS est 1.8894  (Oracle Corp)
-- BMO **ACN**  EPS est 3.9462  (Accenture plc)
+- AMC **COST**  EPS est 4.9468  (Costco Wholesale Corp)
+- AMC **ORCL**  EPS est 1.8881  (Oracle Corp)
+- BMO **ACN**  EPS est 3.9442  (Accenture plc)
 - BMO **CTAS**  EPS est 1.3658  (Cintas Corp)
 - AMC **ADBE**  EPS est 6.3296  (Adobe Inc)
-- AMC **SNPS**  EPS est 4.124  (Synopsys Inc)
-- BMO **AZO**  EPS est 35.1366  (Autozone Inc)
-- AMC **NKE**  EPS est 0.3821  (Nike Inc)
-- BMO **PAYX**  EPS est 1.3204  (Paychex Inc)
+- AMC **NKE**  EPS est 0.3836  (Nike Inc)
 - AMC **HEI**  EPS est 1.6456  (Heico Corp)
+- BMO **PAYX**  EPS est 1.2735  (Paychex Inc)
 - BMO **CIEN**  EPS est 2.0771  (CIENA Corp)
-- BMO **SUNB**  EPS est 1.2649  (Sunbelt Rentals Holdings Inc)
-- BMO **DRI**  EPS est 2.2616  (Darden Restaurants Inc)
-- AMC **CASY**  EPS est 5.7498  (Casey\u0027s General Stores Inc)
+- BMO **DRI**  EPS est 2.2594  (Darden Restaurants Inc)
 - BMO **JBL**  EPS est 4.0502  (Jabil Inc)
+- AMC **NDSN**  EPS est 3.455  (Nordson Corp)
 - BMO **SNX**  EPS est 4.7019  (TD Synnex Corp)
 - AMC **LEN**  EPS est 1.4271  (Lennar Corp)
-- AMC **NDSN**  EPS est 3.455  (Nordson Corp)
-- BMO **GIS**  EPS est 0.9379  (General Mills Inc)
-- BMO **SAIL**  EPS est 0.0797  (Sailpoint Inc)
-- AMC **GME**  EPS est 0.295  (Gamestop Corp)
+- BMO **GIS**  EPS est 0.9361  (General Mills Inc)
 - BMO **FDS**  EPS est 5.0046  (Factset Research Systems Inc)
-- AMC **LULU**  EPS est 1.0123  (Lululemon Athletica Inc)
 - BMO **TTC**  EPS est 0.9767  (Toro Co)
 
 Options event-vol flags (NOT direction):
-- **AVGO** exp 2026-12-11 ATM IV 0.001 implied move +0.0% put/call OI —
-- **MU** exp 2026-12-09 ATM IV 0.002 implied move +0.0% put/call OI —
+- **AVGO** exp 2026-12-11 ATM IV 0.002 implied move +0.0% put/call OI —
+- **MU** exp 2026-12-09 ATM IV 0.001 implied move +0.0% put/call OI —
 - **COST** exp 2026-12-11 ATM IV 0.001 implied move +0.0% put/call OI —
 - **ORCL** exp 2026-12-11 ATM IV 0.0039 implied move +0.0% put/call OI —
 - **ACN** exp 2026-12-11 ATM IV 0.0039 implied move +0.0% put/call OI —
-- **CTAS** exp 2026-12-11 ATM IV 0.001 implied move +0.0% put/call OI —
-- **ADBE** exp 2026-12-11 ATM IV 0.001 implied move +0.0% put/call OI —
-- **SNPS** exp 2026-12-11 ATM IV 0.0005 implied move 0.0% put/call OI —
+- **CTAS** exp 2026-12-11 ATM IV 0.0078 implied move +0.1% put/call OI —
+- **ADBE** exp 2026-12-11 ATM IV 0.0039 implied move +0.0% put/call OI —
+- **NKE** exp 2026-12-11 ATM IV 0.0078 implied move +0.1% put/call OI —
 
 ## SECTOR RS (live groups, else export median)
 | Sector | 1d | 1w | rvol |
@@ -266,31 +259,31 @@ COLD (1w):
 - **Sector Rotation / Combinations** 0.0% 1d -2.9% 1w · FV, GRNY, SECT
 
 ## TICKER-TAGGED NEWS (Finviz v=3)
-- 9 min **NVDA** Nvidia board sued by investor for rehiring Huang after affairs (Bloomberg)
-- 10 min **NVDA,TSLA** Tech Stocks Rebound After Nvidia-Fueled Selloff (Barrons.com)
-- 11 min **AMD,ANET,NVDA,TXN,CSCO** Here is what needs to happen before the AI trade rebounds, according to strategist (MarketWatch)
-- 11 min **NVDA,MDT** Jensen Huang's odds of exiting Nvidia again are nearly a coin flip as a key Nvidia filing deadline looms (Yahoo Finance)
-- 14 min **SPCX,TSLA** Tesla's record $168 billion wipeout erases its entire SpaceX merger run (Yahoo Finance)
-- 14 min **NVDA,SPCX,TSLA** Stocks bounce as tech selloff eases ahead of key central bank decisions (Reuters)
-- 15 min **NVDA,TSLA** AI Stocks Rebound After Bad Start to the Week. Watch This Space. (Barrons.com)
-- 17 min **AVAV,AZO,SNPS,CNM,LULU** Synopsys headlines earnings slate, while lululemon results also in focus (MarketWatch)
-- 19 min **EGO** Eldorado Gold begins shipments of Skouries concentrate to Bulgaria (Mining Technology)
-- 21 min **NVDA** Nvidia filing uncertainty, Fed decision and oil prices - Whats moving markets (Investing.com)
-- 23 min **MGNI** Magnite to Acquire Yospace, Adding Leading Dynamic Ad Insertion Technology to Its Full Stack CTV Platform (GlobeNewswire)
-- 23 min **OVV** Ovintiv to acquire CSV Midstream for $1.2bn in all-cash deal (Offshore Technology)
-- 32 min **MORN** Morningstar Says 7 AI Stocks Drive US Markets 11% Discount As 2027 Could Test Investment Boom (Stocktwits)
-- 34 min **MU** Micron Should Buy Back Entire Company, Investor Says  Traders Eye Fresh Repurchase With Chips Act Restrictions Expiring (Stocktwits)
-- 36 min **AAPL** Factbox-Major European regulatory probes into Big Tech (Reuters)
-- 39 min **SAIL,AZO,SNPS,LULU** Stock market today: Dow, S&P 500, Nasdaq futures creep higher as chip stocks recover, Fed meeting looms (Yahoo Finance)
-- 41 min **DASH** DoorDash and Wing to widen US drone deliveries in 2027 (Retail Insight Network)
-- 47 min **NVDA** Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle. (MarketWatch)
-- 51 min **DLR** Digital Realty Expands Rhine-Ruhr Presence with Strategic Land Acquisition for New Data Center Campus (GlobeNewswire)
-- 53 min **IDCC** InterDigital's Alain Mourad Re-elected to ETSI Board (GlobeNewswire)
-- 53 min **HUIZ** Huize Holding Limited to Present at Sidoti's Year-End Virtual Investor Conference December 9-10 (GlobeNewswire)
-- 53 min **BZ** KANZHUN LIMITED Announces Proposed Offering of Approximately US$480 Million Convertible Senior Notes and Up to Approximately US$190 Million Concurrent Delta Repurchase (GlobeNewswire)
-- 55 min **NVDA** Some Nvidia board members are hoping for additional 10-Q filing delay, per Semafor report (MarketWatch)
-- 56 min **LRCX,KLAC,AMAT,ASML** Why Are Chip Equipment Stocks LRCX, AMAT, KLAC Rising Overnight? (Stocktwits)
-- 57 min **NVDA,CSCO** Every Office Wi-Fi Runs on CiscoNow Shares Are Surging (Investing.com)
+- 3 min **ANT,NVDA,SNEX** Nvidia's 10Q and Huang Baggage Are 'Distractions' But Here's Why The Stock Will Still Double (Barrons.com)
+- 5 min **CART** Instacart and FreshDirect partner for same-day delivery (Retail Insight Network)
+- 9 min **CME** Fed meeting live updates: Federal Reserve meets for final interest rate decision of 2026, with dot plot in focus (Yahoo Finance)
+- 10 min **LULU,NKE** Lululemon stock falls on sales decline, downbeat guidance (Yahoo Finance)
+- 12 min **AVGO** Stocks Fall Ahead of Fed Decision, Nvidia Deadline (Barrons.com)
+- 15 min **SOXX,NVDA** Nvidia Stock: Hold Your Nose and Wait. (Barrons.com)
+- 19 min **AVGO** Stock Futures Slide as Fed Decision Looms Over the Market (Barrons.com)
+- 19 min **AVGO,NVDA** Nvidia 10-Q filing deadline; Fed decision ahead - whats moving markets (Investing.com)
+- 29 min **SKHY,NVDA** Global stocks steady ahead of Fed, AI jitters persist (Reuters)
+- 30 min **BABA** Why Is BABA Up Premarket? (Stocktwits)
+- 31 min **IVA** Inventiva shares halted, down more than 70% after delaying MASH trial results (Investing.com)
+- 32 min **NVDA,SKM,NOK** NOK Stock Eyes Third Straight Annual Gain: Nokia Connects The Dots On AI-Native Networks With Nvidia, SK Telecom (Stocktwits)
+- 34 min **AVGO** Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision (Yahoo Finance)
+- 38 min **DB** Deutsche Bank sees inflation, not volumes, driving auto earnings in 2027 (Investing.com)
+- 41 min **YRD** Kaplan Fox & Kilsheimer LLP Encourages Yiren Digital Ltd. (YRD) Investors With Losses to Seek Appointment as Lead Plaintiff Before December 28, 2026 (Newsfile)
+- 46 min **COIN** Binance Is 0.2 Points From Overtaking Coinbase as Top Crypto Exchange (BeInCrypto)
+- 50 min **NET,NBIS** Cloudflare and Nebius to integrate security into AI cloud (Verdict)
+- 50 min **SPCX,TSLA** TSLA Stock Slips Overnight: Retail Debates A SpaceX Selloff As The Lockup On Teslas Stake Ends This Month (Stocktwits)
+- 51 min **FAMI** FARMMI Subsidiary Signs Construction Materials Delivery Cooperation Agreement, Expanding Its Logistics Services into the Construction Materials Sector (PR Newswire)
+- 51 min **WTW** Global race for critical minerals shaping political risk landscape in emerging markets, says Willis (GlobeNewswire)
+- 51 min **NTRS** Northern Trust Supports Mandatum's First ETF Launch on Waystone's ETF ICAV Platform (Business Wire)
+- 55 min **GME** GME Stock Extends Slide Overnight: Retail Calls On Ryan Cohen To Use GameStops Untouched $2B Buyback (Stocktwits)
+- 55 min **NVDA** Londons FTSE 100 edges up near record territory ahead of Fed (Investing.com)
+- 57 min **ING** Moscow greenlights local firms takeover of ING Russian unit (Retail Banker International)
+- 59 min **CB** Soaring Home and Auto Insurance Bills Are Fueling Chubbs Quiet Run (Investing.com)
 
 ## NOTES
 - Captains = top 2 by market cap. RUT needs ≥ $5m 20-day dollar volume.
