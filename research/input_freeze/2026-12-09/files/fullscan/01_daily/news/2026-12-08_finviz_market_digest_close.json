@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T18:09:43.240024-05:00",
+  "timezone": "America/New_York",
+  "source": "live",
+  "source_url": "https://elite.finviz.com/",
+  "archive_snapshot_ts": null,
+  "archive_snapshot_at": null,
+  "archive_url": null,
+  "clock_legal": true,
+  "clock_same_morning": false,
+  "clock_use": "next_open",
+  "clock_legal_for": "2026-12-09",
+  "capture_slot": "close",
+  "clock_rule": "Live post-close answer-key (~16:05 ET). Always next_open for the NEXT session (2026-12-09) — never same_morning. Writes *_finviz_market_digest_close.* only. Capture only — not tape_anchor / predict / #210.",
+  "kind": "finviz_homepage_market_digest_close",
+  "represents": "Finviz homepage post-close answer-key. clock_use is always next_open; clock_legal_for is the next NYSE session. Lives at *_finviz_market_digest_close.*. Does not replace the same_morning warm-up file. Not quote-page ticker blurbs.",
+  "error": null,
+  "headline": "US stocks closed higher as large-cap tech rebounded from recent AI-related selling while the Fed opened its final 2026 meeting ahead of key inflation data",
+  "raw_text": "- The Dow Jones Industrial Average ($DJI) rose 0.63% to 50,738.80, the S&P 500 ($SPX) gained 0.48% to 7,257.08, and the Nasdaq Composite ($COMP) advanced 0.84% to 24,026.11, while the Russell 2000 (IWM) slipped 0.32% to 2,716.49 for a fourth straight decline\n- Microsoft (MSFT) climbed 3.99% to $476.88, Cisco Systems (CSCO) added 5.76% to $117.01, and IBM (IBM) advanced 6.76% to $286.19, lifting the S&P 500 ($SPX) information technology sector by 1.4%\n- Cybersecurity stocks outperformed, with Fortinet (FTNT) jumping nearly 10%, CrowdStrike (CRWD) rising 5%, and Palo Alto Networks (PANW) gaining 3.5% to a record high\n- Charter Communications (CHTR) jumped 11.5% after its CEO said Starlink has not cost the company customers but has slowed broadband penetration in rural areas, while AppLovin (APP) rose 11.4%\n- Nvidia (NVDA) fell nearly 1% for a fifth straight session after a Delaware shareholder lawsuit challenged the board's reinstatement of Jensen Huang, as Advanced Micro Devices (AMD) lost 2.27% and the Philadelphia Semiconductor Index declined 0.7%\n- Tesla (TSLA) dropped about 1% after ending merger talks with SpaceX (SPCX)\n- Cogent Biosciences (COGT) sank 32% after the FDA requested additional safety controls for its drug candidate\n- Communication services stocks also outperformed while materials lagged on the day\n- AutoZone (AZO) beat expectations with fiscal first-quarter EPS of $37.51 versus $36.06 expected\n- The session coincided with the Federal Reserve opening its final 2026 policy meeting, with a widely expected 25-basis-point rate hike due Wednesday and consumer inflation data scheduled for Thursday, while in after-hours trading AeroVironment (AVAV) rose over 15% after raising fiscal 2027 guidance and lululemon (LULU) fell about 7% after saying 2027 will be a reset year",
+  "raw_summary_md": "- The **Dow Jones Industrial Average** ([$DJI](https://finviz.com/index/DJI?p=d)) rose 0.63% to 50,738.80, the **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) gained 0.48% to 7,257.08, and the **Nasdaq Composite** ([$COMP](https://finviz.com/index/COMP?p=d)) advanced **0.84%** to 24,026.11, while the **Russell 2000** ([IWM](https://finviz.com/quote?t=IWM)) slipped 0.32% to 2,716.49 for a **fourth straight decline**\n- **Microsoft** ([MSFT](https://finviz.com/quote?t=MSFT)) climbed 3.99% to $476.88, **Cisco Systems** ([CSCO](https://finviz.com/quote?t=CSCO)) added 5.76% to $117.01, and **IBM** ([IBM](https://finviz.com/quote?t=IBM)) advanced 6.76% to $286.19, lifting the **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) information technology sector by **1.4%**\n- Cybersecurity stocks **outperformed**, with **Fortinet** ([FTNT](https://finviz.com/quote?t=FTNT)) jumping **nearly 10%**, **CrowdStrike** ([CRWD](https://finviz.com/quote?t=CRWD)) rising 5%, and **Palo Alto Networks** ([PANW](https://finviz.com/quote?t=PANW)) gaining 3.5% to a record high\n- **Charter Communications** ([CHTR](https://finviz.com/quote?t=CHTR)) jumped **11.5%** after its CEO said Starlink has not cost the company customers but has slowed broadband penetration in rural areas, while **AppLovin** ([APP](https://finviz.com/quote?t=APP)) rose 11.4%\n- **Nvidia** ([NVDA](https://finviz.com/quote?t=NVDA)) fell nearly 1% for a **fifth straight session** after a Delaware **shareholder lawsuit** challenged the board's reinstatement of Jensen Huang, as **Advanced Micro Devices** ([AMD](https://finviz.com/quote?t=AMD)) lost 2.27% and the Philadelphia Semiconductor Index declined 0.7%\n- **Tesla** ([TSLA](https://finviz.com/quote?t=TSLA)) dropped about 1% after **ending merger talks** with **SpaceX** ([SPCX](https://finviz.com/quote?t=SPCX))\n- **Cogent Biosciences** ([COGT](https://finviz.com/quote?t=COGT)) sank **32%** after the FDA requested **additional safety controls** for its drug candidate\n- Communication services stocks also **outperformed** while **materials lagged** on the day\n- **AutoZone** ([AZO](https://finviz.com/quote?t=AZO)) **beat expectations** with fiscal first-quarter EPS of $37.51 versus $36.06 expected\n- The session coincided with the Federal Reserve opening its final 2026 policy meeting, with a widely expected **25-basis-point rate hike** due Wednesday and consumer inflation data scheduled for Thursday, while in after-hours trading **AeroVironment** ([AVAV](https://finviz.com/quote?t=AVAV)) rose **over 15%** after raising fiscal 2027 guidance and **lululemon** ([LULU](https://finviz.com/quote?t=LULU)) fell about 7% after saying 2027 will be a **reset year**",
+  "index_moves": [
+    {
+      "name": "Dow Jones Industrial Average",
+      "code": "DJI",
+      "change_pct": 0.63,
+      "verb": "rose"
+    },
+    {
+      "name": "S&P 500",
+      "code": "SPX",
+      "change_pct": 0.48,
+      "verb": "gained"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "code": "COMP",
+      "change_pct": 0.84,
+      "verb": "advanced"
+    },
+    {
+      "name": "Russell 2000",
+      "code": "RUT",
+      "change_pct": -0.32,
+      "verb": "slipped"
+    }
+  ],
+  "oil": null,
+  "cpi": null,
+  "fed_odds": null,
+  "named_tickers": [
+    "MSFT",
+    "CSCO",
+    "IBM",
+    "FTNT",
+    "CRWD",
+    "PANW",
+    "CHTR",
+    "APP",
+    "NVDA",
+    "AMD",
+    "TSLA",
+    "SPCX",
+    "COGT",
+    "AZO",
+    "AVAV",
+    "LULU"
+  ],
+  "named_leaders": [
+    "MSFT",
+    "CSCO",
+    "IBM",
+    "FTNT",
+    "CRWD",
+    "PANW",
+    "CHTR",
+    "APP",
+    "NVDA",
+    "AMD",
+    "TSLA",
+    "SPCX",
+    "COGT",
+    "AZO",
+    "AVAV",
+    "LULU"
+  ],
+  "calendar": [
+    "The session coincided with the Federal Reserve opening its final 2026 policy meeting, with a widely expected 25-basis-point rate hike due Wednesday and consumer inflation data scheduled for Thursday, while in after-hours trading AeroVironment (AVAV) rose over 15% after raising fiscal 2027 guidance and lululemon (LULU) fell about 7% after saying 2027 will be a reset year"
+  ],
+  "prior_close": {
+    "spx": 0.48,
+    "nasdaq": 0.84,
+    "dow": 0.63
+  },
+  "cpi_fed": {
+    "cpi": null,
+    "fed_odds": null
+  },
+  "next_session_calendar": {
+    "housing": false,
+    "retail": false,
+    "fed": true,
+    "bullets": [
+      "The session coincided with the Federal Reserve opening its final 2026 policy meeting, with a widely expected 25-basis-point rate hike due Wednesday and consumer inflation data scheduled for Thursday, while in after-hours trading AeroVironment (AVAV) rose over 15% after raising fiscal 2027 guidance and lululemon (LULU) fell about 7% after saying 2027 will be a reset year"
+    ],
+    "text": "The session coincided with the Federal Reserve opening its final 2026 policy meeting, with a widely expected 25-basis-point rate hike due Wednesday and consumer inflation data scheduled for Thursday, while in after-hours trading AeroVironment (AVAV) rose over 15% after raising fiscal 2027 guidance and lululemon (LULU) fell about 7% after saying 2027 will be a reset year"
+  },
+  "earnings_slate": {
+    "tickers": [],
+    "text": ""
+  },
+  "geo_grain": {
+    "geo": false,
+    "grain": false,
+    "flags": [],
+    "text": ""
+  },
+  "finviz_id": 363110,
+  "finviz_ticker": "$MARKET",
+  "finviz_published_at": "2026-12-08T18:07:31.123",
+  "finviz_source": "market_summary",
+  "finviz_sentiment": "good"
+}
