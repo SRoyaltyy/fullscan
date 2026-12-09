@@ -16,8 +16,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 80.49,
-      "current_return_pct": 3.83,
+      "latest_close": 82.14,
+      "current_return_pct": 1.74,
       "horizon_returns_pct": {
         "1d": 5.2
       },
@@ -41,8 +41,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 103.59,
-      "current_return_pct": 2.58,
+      "latest_close": 106.32,
+      "current_return_pct": -0.06,
       "horizon_returns_pct": {
         "1d": 5.15
       },
@@ -66,8 +66,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 11.825,
-      "current_return_pct": 2.83,
+      "latest_close": 12.1,
+      "current_return_pct": 0.5,
       "horizon_returns_pct": {
         "1d": 5.37
       },
@@ -91,8 +91,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 34.585,
-      "current_return_pct": 5.91,
+      "latest_close": 35.76,
+      "current_return_pct": 2.43,
       "horizon_returns_pct": {
         "1d": 7.17
       },
@@ -116,12 +116,12 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 42.555,
-      "current_return_pct": 10.75,
+      "latest_close": 42.84,
+      "current_return_pct": 10.01,
       "horizon_returns_pct": {
         "1d": 6.85
       },
-      "mfe_pct": 11.05,
+      "mfe_pct": 12.67,
       "mfe_day": "2026-12-09",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-07"
@@ -141,8 +141,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 78.68,
-      "current_return_pct": 1.68,
+      "latest_close": 80.89,
+      "current_return_pct": -1.1,
       "horizon_returns_pct": {
         "1d": 4.48
       },
@@ -166,8 +166,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 85.8,
-      "current_return_pct": 7.28,
+      "latest_close": 89.37,
+      "current_return_pct": 3.0,
       "horizon_returns_pct": {
         "1d": 10.6
       },
@@ -191,8 +191,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 7.949,
-      "current_return_pct": 8.06,
+      "latest_close": 8.4,
+      "current_return_pct": 2.26,
       "horizon_returns_pct": {
         "1d": 10.84
       },
@@ -215,8 +215,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 136.76,
-      "current_return_pct": -1.22,
+      "latest_close": 136.12,
+      "current_return_pct": -1.68,
       "horizon_returns_pct": {
         "1d": -1.23
       },
@@ -239,8 +239,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 149.5,
-      "current_return_pct": -1.37,
+      "latest_close": 150.11,
+      "current_return_pct": -0.96,
       "horizon_returns_pct": {
         "1d": -1.22
       },
@@ -263,8 +263,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 30.72,
-      "current_return_pct": 1.39,
+      "latest_close": 30.32,
+      "current_return_pct": 0.07,
       "horizon_returns_pct": {
         "1d": 4.16
       },
@@ -287,8 +287,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 127.96,
-      "current_return_pct": 0.56,
+      "latest_close": 128.27,
+      "current_return_pct": 0.8,
       "horizon_returns_pct": {
         "1d": -0.43
       },
@@ -311,8 +311,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 7.82,
-      "current_return_pct": -0.26,
+      "latest_close": 7.78,
+      "current_return_pct": -0.77,
       "horizon_returns_pct": {
         "1d": -1.79
       },
@@ -335,8 +335,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 1.585,
-      "current_return_pct": -0.94,
+      "latest_close": 1.56,
+      "current_return_pct": -2.5,
       "horizon_returns_pct": {
         "1d": 2.5
       },
@@ -359,8 +359,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 54.505,
-      "current_return_pct": -0.83,
+      "latest_close": 54.4,
+      "current_return_pct": -1.02,
       "horizon_returns_pct": {
         "1d": -0.98
       },
@@ -383,8 +383,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 180.55,
-      "current_return_pct": -1.32,
+      "latest_close": 182.25,
+      "current_return_pct": -0.39,
       "horizon_returns_pct": {
         "1d": -1.02
       },
@@ -407,8 +407,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 140.215,
-      "current_return_pct": -3.15,
+      "latest_close": 141.51,
+      "current_return_pct": -2.25,
       "horizon_returns_pct": {
         "1d": -4.88
       },
@@ -431,8 +431,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 0.9341,
-      "current_return_pct": -7.51,
+      "latest_close": 0.9254,
+      "current_return_pct": -8.38,
       "horizon_returns_pct": {
         "1d": -6.93
       },
@@ -455,12 +455,12 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 1164.73,
-      "current_return_pct": 3.57,
+      "latest_close": 1168.47,
+      "current_return_pct": 3.9,
       "horizon_returns_pct": {
         "1d": 0.22
       },
-      "mfe_pct": 3.86,
+      "mfe_pct": 4.18,
       "mfe_day": "2026-12-09",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-07"
@@ -479,8 +479,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 85.165,
-      "current_return_pct": 4.37,
+      "latest_close": 85.19,
+      "current_return_pct": 4.4,
       "horizon_returns_pct": {
         "1d": 2.71
       },
@@ -503,8 +503,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 48.94,
-      "current_return_pct": -1.81,
+      "latest_close": 49.05,
+      "current_return_pct": -1.59,
       "horizon_returns_pct": {
         "1d": -0.82
       },
@@ -527,8 +527,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 54.65,
-      "current_return_pct": -1.53,
+      "latest_close": 55.34,
+      "current_return_pct": -0.29,
       "horizon_returns_pct": {
         "1d": -0.92
       },
@@ -551,12 +551,12 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 40.865,
-      "current_return_pct": 1.53,
+      "latest_close": 41.47,
+      "current_return_pct": 3.03,
       "horizon_returns_pct": {
         "1d": 0.72
       },
-      "mfe_pct": 2.93,
+      "mfe_pct": 3.9,
       "mfe_day": "2026-12-09",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-07"
@@ -575,8 +575,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 294.645,
-      "current_return_pct": -2.45,
+      "latest_close": 292.95,
+      "current_return_pct": -3.01,
       "horizon_returns_pct": {
         "1d": -2.44
       },
@@ -599,8 +599,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 163.7401,
-      "current_return_pct": 0.34,
+      "latest_close": 163.31,
+      "current_return_pct": 0.07,
       "horizon_returns_pct": {
         "1d": -0.28
       },
@@ -623,8 +623,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 213.49,
-      "current_return_pct": -0.09,
+      "latest_close": 212.37,
+      "current_return_pct": -0.62,
       "horizon_returns_pct": {
         "1d": -0.58
       },
@@ -647,8 +647,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 74.14,
-      "current_return_pct": 0.03,
+      "latest_close": 73.85,
+      "current_return_pct": -0.36,
       "horizon_returns_pct": {
         "1d": 0.45
       },
@@ -671,8 +671,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 12.72,
-      "current_return_pct": 0.79,
+      "latest_close": 12.82,
+      "current_return_pct": 1.58,
       "horizon_returns_pct": {
         "1d": 0.55
       },
@@ -695,8 +695,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 32.7547,
-      "current_return_pct": -4.59,
+      "latest_close": 32.69,
+      "current_return_pct": -4.41,
       "horizon_returns_pct": {
         "1d": -3.93
       },
@@ -719,8 +719,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 203.15,
-      "current_return_pct": 0.56,
+      "latest_close": 203.48,
+      "current_return_pct": 0.4,
       "horizon_returns_pct": {
         "1d": 1.11
       },
@@ -743,13 +743,13 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 134.075,
-      "current_return_pct": 2.29,
+      "latest_close": 133.38,
+      "current_return_pct": 2.82,
       "horizon_returns_pct": {
         "1d": 3.28
       },
-      "mfe_pct": 4.27,
-      "mfe_day": "2026-12-08",
+      "mfe_pct": 4.78,
+      "mfe_day": "2026-12-09",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-07"
     },
@@ -767,8 +767,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 9.34,
-      "current_return_pct": -1.61,
+      "latest_close": 9.4,
+      "current_return_pct": -2.23,
       "horizon_returns_pct": {
         "1d": -1.82
       },
@@ -791,8 +791,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 6.14,
-      "current_return_pct": -5.7,
+      "latest_close": 6.05,
+      "current_return_pct": -4.3,
       "horizon_returns_pct": {
         "1d": -1.19
       },
@@ -815,8 +815,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 24.47,
-      "current_return_pct": -2.53,
+      "latest_close": 24.43,
+      "current_return_pct": -2.37,
       "horizon_returns_pct": {
         "1d": -3.79
       },
@@ -839,8 +839,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 239.84,
-      "current_return_pct": -1.29,
+      "latest_close": 242.32,
+      "current_return_pct": -0.27,
       "horizon_returns_pct": {
         "1d": -1.17
       },
@@ -863,12 +863,12 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 132.06,
-      "current_return_pct": 5.46,
+      "latest_close": 137.04,
+      "current_return_pct": 9.44,
       "horizon_returns_pct": {
         "1d": 4.66
       },
-      "mfe_pct": 6.13,
+      "mfe_pct": 9.52,
       "mfe_day": "2026-12-09",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-07"
@@ -887,8 +887,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 84.815,
-      "current_return_pct": -3.04,
+      "latest_close": 84.91,
+      "current_return_pct": -2.93,
       "horizon_returns_pct": {
         "1d": -2.38
       },
@@ -911,8 +911,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 94.595,
-      "current_return_pct": -1.97,
+      "latest_close": 94.54,
+      "current_return_pct": -2.03,
       "horizon_returns_pct": {
         "1d": -1.23
       },
@@ -935,7 +935,7 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 140.66,
+      "latest_close": 140.65,
       "current_return_pct": -3.6,
       "horizon_returns_pct": {
         "1d": -3.09
@@ -959,13 +959,13 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 59.225,
-      "current_return_pct": 0.04,
+      "latest_close": 59.46,
+      "current_return_pct": 0.44,
       "horizon_returns_pct": {
         "1d": -0.07
       },
-      "mfe_pct": 0.27,
-      "mfe_day": "2026-12-07",
+      "mfe_pct": 0.44,
+      "mfe_day": "2026-12-09",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-07"
     },
@@ -983,12 +983,12 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 18.955,
-      "current_return_pct": 0.99,
+      "latest_close": 19.11,
+      "current_return_pct": 1.81,
       "horizon_returns_pct": {
         "1d": -0.48
       },
-      "mfe_pct": 1.76,
+      "mfe_pct": 2.02,
       "mfe_day": "2026-12-09",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-07"
@@ -1007,8 +1007,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 9.765,
-      "current_return_pct": 1.82,
+      "latest_close": 9.78,
+      "current_return_pct": 1.98,
       "horizon_returns_pct": {
         "1d": -4.17
       },
@@ -1031,8 +1031,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 168.01,
-      "current_return_pct": 0.56,
+      "latest_close": 168.58,
+      "current_return_pct": 0.22,
       "horizon_returns_pct": {
         "1d": 1.31
       },
@@ -1055,12 +1055,12 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 177.23,
-      "current_return_pct": 3.99,
+      "latest_close": 174.77,
+      "current_return_pct": 5.45,
       "horizon_returns_pct": {
         "1d": 0.5
       },
-      "mfe_pct": 4.18,
+      "mfe_pct": 6.28,
       "mfe_day": "2026-12-09",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-07"
@@ -1079,13 +1079,13 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 84.405,
-      "current_return_pct": 1.81,
+      "latest_close": 83.98,
+      "current_return_pct": 2.32,
       "horizon_returns_pct": {
         "1d": -0.28
       },
-      "mfe_pct": 3.43,
-      "mfe_day": "2026-12-07",
+      "mfe_pct": 3.51,
+      "mfe_day": "2026-12-09",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-07"
     },
@@ -1103,8 +1103,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 120.0,
-      "current_return_pct": -1.0,
+      "latest_close": 118.47,
+      "current_return_pct": 0.28,
       "horizon_returns_pct": {
         "1d": 1.71
       },
@@ -1127,8 +1127,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 189.84,
-      "current_return_pct": 0.24,
+      "latest_close": 186.68,
+      "current_return_pct": 1.93,
       "horizon_returns_pct": {
         "1d": 0.95
       },
@@ -1151,12 +1151,12 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 16.94,
-      "current_return_pct": 5.55,
+      "latest_close": 17.06,
+      "current_return_pct": 4.81,
       "horizon_returns_pct": {
         "1d": 1.48
       },
-      "mfe_pct": 5.96,
+      "mfe_pct": 7.78,
       "mfe_day": "2026-12-09",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-07"
@@ -1175,8 +1175,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 22.46,
-      "current_return_pct": -4.25,
+      "latest_close": 22.84,
+      "current_return_pct": -5.85,
       "horizon_returns_pct": {
         "1d": -7.11
       },
@@ -1199,12 +1199,12 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 3.165,
-      "current_return_pct": 3.32,
+      "latest_close": 3.24,
+      "current_return_pct": 0.93,
       "horizon_returns_pct": {
         "1d": 0.31
       },
-      "mfe_pct": 3.81,
+      "mfe_pct": 4.31,
       "mfe_day": "2026-12-09",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-07"
@@ -1223,12 +1223,12 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 60.95,
-      "current_return_pct": 6.47,
+      "latest_close": 61.57,
+      "current_return_pct": 5.4,
       "horizon_returns_pct": {
         "1d": 4.03
       },
-      "mfe_pct": 6.49,
+      "mfe_pct": 6.79,
       "mfe_day": "2026-12-09",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-07"
@@ -1247,8 +1247,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 178.38,
-      "current_return_pct": -1.1,
+      "latest_close": 177.14,
+      "current_return_pct": -1.79,
       "horizon_returns_pct": {
         "1d": -3.26
       },
@@ -1271,12 +1271,12 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 204.035,
-      "current_return_pct": 1.65,
+      "latest_close": 203.22,
+      "current_return_pct": 1.25,
       "horizon_returns_pct": {
         "1d": -0.71
       },
-      "mfe_pct": 1.74,
+      "mfe_pct": 1.82,
       "mfe_day": "2026-12-09",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-09"
@@ -1295,8 +1295,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 332.855,
-      "current_return_pct": -1.07,
+      "latest_close": 332.68,
+      "current_return_pct": -1.12,
       "horizon_returns_pct": {
         "1d": -3.91
       },
@@ -1319,8 +1319,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 28.485,
-      "current_return_pct": -2.18,
+      "latest_close": 28.5,
+      "current_return_pct": -2.13,
       "horizon_returns_pct": {
         "1d": -2.82
       },
@@ -1343,8 +1343,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 12.11,
-      "current_return_pct": -0.82,
+      "latest_close": 12.04,
+      "current_return_pct": -1.39,
       "horizon_returns_pct": {
         "1d": -1.72
       },
@@ -1367,8 +1367,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 32.95,
-      "current_return_pct": -4.55,
+      "latest_close": 32.88,
+      "current_return_pct": -4.75,
       "horizon_returns_pct": {
         "1d": -5.85
       },
@@ -1391,8 +1391,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 61.5,
-      "current_return_pct": -2.84,
+      "latest_close": 61.28,
+      "current_return_pct": -3.19,
       "horizon_returns_pct": {
         "1d": -3.08
       },
@@ -1415,8 +1415,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 29.735,
-      "current_return_pct": 0.76,
+      "latest_close": 29.52,
+      "current_return_pct": 0.03,
       "horizon_returns_pct": {
         "1d": -0.1
       },
@@ -1439,8 +1439,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 3.5142,
-      "current_return_pct": 5.0,
+      "latest_close": 3.69,
+      "current_return_pct": 0.0,
       "horizon_returns_pct": {
         "1d": -0.81
       },
@@ -1463,8 +1463,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 292.55,
-      "current_return_pct": -4.11,
+      "latest_close": 293.05,
+      "current_return_pct": -3.95,
       "horizon_returns_pct": {
         "1d": -3.64
       },
@@ -1487,8 +1487,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 50.25,
-      "current_return_pct": -4.38,
+      "latest_close": 49.7,
+      "current_return_pct": -5.42,
       "horizon_returns_pct": {
         "1d": -3.37
       },
@@ -1511,8 +1511,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 30.0417,
-      "current_return_pct": -2.75,
+      "latest_close": 30.28,
+      "current_return_pct": -1.97,
       "horizon_returns_pct": {
         "1d": -3.17
       },
@@ -1535,8 +1535,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 35.625,
-      "current_return_pct": -3.92,
+      "latest_close": 35.57,
+      "current_return_pct": -4.07,
       "horizon_returns_pct": {
         "1d": -3.86
       },
@@ -1559,8 +1559,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 40.225,
-      "current_return_pct": 2.12,
+      "latest_close": 40.41,
+      "current_return_pct": 2.59,
       "horizon_returns_pct": {
         "1d": 2.03
       },
@@ -1583,8 +1583,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 328.17,
-      "current_return_pct": -3.61,
+      "latest_close": 329.77,
+      "current_return_pct": -3.14,
       "horizon_returns_pct": {
         "1d": -3.21
       },
@@ -1607,8 +1607,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 295.45,
-      "current_return_pct": -0.04,
+      "latest_close": 293.2,
+      "current_return_pct": -0.8,
       "horizon_returns_pct": {
         "1d": -0.59
       },
@@ -1631,8 +1631,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 306.565,
-      "current_return_pct": -5.47,
+      "latest_close": 307.16,
+      "current_return_pct": -5.28,
       "horizon_returns_pct": {
         "1d": -5.0
       },
@@ -1655,8 +1655,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 113.96,
-      "current_return_pct": -4.56,
+      "latest_close": 113.8,
+      "current_return_pct": -4.7,
       "horizon_returns_pct": {
         "1d": -4.07
       },
@@ -1679,8 +1679,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 58.66,
-      "current_return_pct": -1.73,
+      "latest_close": 58.29,
+      "current_return_pct": -2.35,
       "horizon_returns_pct": {
         "1d": -2.81
       },
@@ -1703,8 +1703,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 160.36,
-      "current_return_pct": 0.52,
+      "latest_close": 158.53,
+      "current_return_pct": -0.63,
       "horizon_returns_pct": {
         "1d": -1.07
       },
@@ -1727,8 +1727,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 23.18,
-      "current_return_pct": -1.02,
+      "latest_close": 22.57,
+      "current_return_pct": -3.63,
       "horizon_returns_pct": {
         "1d": -6.06
       },
@@ -1751,8 +1751,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 9.785,
-      "current_return_pct": -6.54,
+      "latest_close": 9.7,
+      "current_return_pct": -7.35,
       "horizon_returns_pct": {
         "1d": -7.64
       },
@@ -1775,8 +1775,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 205.635,
-      "current_return_pct": -0.63,
+      "latest_close": 203.9,
+      "current_return_pct": -1.46,
       "horizon_returns_pct": {
         "1d": -0.59
       },
@@ -1799,8 +1799,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 235.09,
-      "current_return_pct": -0.97,
+      "latest_close": 233.04,
+      "current_return_pct": -1.84,
       "horizon_returns_pct": {
         "1d": -2.08
       },
@@ -1823,8 +1823,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 132.5899,
-      "current_return_pct": 2.24,
+      "latest_close": 132.82,
+      "current_return_pct": 2.42,
       "horizon_returns_pct": {
         "1d": 0.14
       },
@@ -1847,8 +1847,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 312.965,
-      "current_return_pct": 2.07,
+      "latest_close": 316.37,
+      "current_return_pct": 3.18,
       "horizon_returns_pct": {
         "1d": 1.76
       },
@@ -1871,13 +1871,13 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 102.01,
-      "current_return_pct": 1.82,
+      "latest_close": 104.05,
+      "current_return_pct": 3.85,
       "horizon_returns_pct": {
         "1d": -0.22
       },
-      "mfe_pct": 3.48,
-      "mfe_day": "2026-12-08",
+      "mfe_pct": 3.89,
+      "mfe_day": "2026-12-09",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-07"
     },
@@ -1895,12 +1895,12 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 80.13,
-      "current_return_pct": 3.3,
+      "latest_close": 81.94,
+      "current_return_pct": 5.63,
       "horizon_returns_pct": {
         "1d": 1.24
       },
-      "mfe_pct": 5.13,
+      "mfe_pct": 5.71,
       "mfe_day": "2026-12-09",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-07"
@@ -1919,12 +1919,12 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 18.17,
-      "current_return_pct": 4.73,
+      "latest_close": 18.65,
+      "current_return_pct": 7.49,
       "horizon_returns_pct": {
         "1d": 2.42
       },
-      "mfe_pct": 6.63,
+      "mfe_pct": 7.67,
       "mfe_day": "2026-12-09",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-07"
@@ -1943,8 +1943,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 23.61,
-      "current_return_pct": -5.64,
+      "latest_close": 24.08,
+      "current_return_pct": -3.76,
       "horizon_returns_pct": {
         "1d": -4.56
       },
@@ -1967,12 +1967,12 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 730.42,
-      "current_return_pct": 7.08,
+      "latest_close": 739.08,
+      "current_return_pct": 8.35,
       "horizon_returns_pct": {
         "1d": -2.49
       },
-      "mfe_pct": 8.43,
+      "mfe_pct": 8.45,
       "mfe_day": "2026-12-09",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-08"
@@ -1991,12 +1991,12 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 432.87,
-      "current_return_pct": 1.73,
+      "latest_close": 437.85,
+      "current_return_pct": 2.9,
       "horizon_returns_pct": {
         "1d": -1.54
       },
-      "mfe_pct": 2.98,
+      "mfe_pct": 2.99,
       "mfe_day": "2026-12-09",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-07"
@@ -2015,8 +2015,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 429.01,
-      "current_return_pct": 0.95,
+      "latest_close": 426.33,
+      "current_return_pct": 0.32,
       "horizon_returns_pct": {
         "1d": 1.68
       },
@@ -2039,8 +2039,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 374.35,
-      "current_return_pct": 0.97,
+      "latest_close": 371.97,
+      "current_return_pct": 0.33,
       "horizon_returns_pct": {
         "1d": 1.19
       },
@@ -2063,8 +2063,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 79.33,
-      "current_return_pct": 1.04,
+      "latest_close": 78.89,
+      "current_return_pct": 0.48,
       "horizon_returns_pct": {
         "1d": 0.5
       },
@@ -2087,8 +2087,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 123.49,
-      "current_return_pct": -1.04,
+      "latest_close": 124.15,
+      "current_return_pct": -0.51,
       "horizon_returns_pct": {
         "1d": -0.36
       },
@@ -2111,8 +2111,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 34.22,
-      "current_return_pct": -1.16,
+      "latest_close": 34.65,
+      "current_return_pct": 0.09,
       "horizon_returns_pct": {
         "1d": -4.04
       },
@@ -2135,8 +2135,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 193.965,
-      "current_return_pct": 0.57,
+      "latest_close": 196.36,
+      "current_return_pct": 1.81,
       "horizon_returns_pct": {
         "1d": 1.36
       },
@@ -2159,8 +2159,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 1308.37,
-      "current_return_pct": -0.77,
+      "latest_close": 1309.24,
+      "current_return_pct": -0.7,
       "horizon_returns_pct": {
         "1d": 0.84
       },
@@ -2183,12 +2183,12 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 316.09,
-      "current_return_pct": 1.66,
+      "latest_close": 325.98,
+      "current_return_pct": 4.84,
       "horizon_returns_pct": {
         "1d": 1.75
       },
-      "mfe_pct": 4.39,
+      "mfe_pct": 4.92,
       "mfe_day": "2026-12-09",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-07"
@@ -2207,8 +2207,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 187.475,
-      "current_return_pct": -1.59,
+      "latest_close": 191.72,
+      "current_return_pct": 0.64,
       "horizon_returns_pct": {
         "1d": -0.81
       },
@@ -2231,8 +2231,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 176.41,
-      "current_return_pct": -2.17,
+      "latest_close": 180.4,
+      "current_return_pct": 0.04,
       "horizon_returns_pct": {
         "1d": -0.9
       },
@@ -2255,8 +2255,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 31.18,
-      "current_return_pct": -2.9,
+      "latest_close": 32.03,
+      "current_return_pct": -0.25,
       "horizon_returns_pct": {
         "1d": -1.68
       },
@@ -2279,8 +2279,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 3.25,
-      "current_return_pct": -18.55,
+      "latest_close": 3.22,
+      "current_return_pct": -19.3,
       "horizon_returns_pct": {
         "1d": -27.07
       },
@@ -2303,8 +2303,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 138.635,
-      "current_return_pct": -2.16,
+      "latest_close": 143.6,
+      "current_return_pct": 1.35,
       "horizon_returns_pct": {
         "1d": -1.4
       },
@@ -2327,12 +2327,12 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 221.98,
-      "current_return_pct": -1.86,
+      "latest_close": 228.66,
+      "current_return_pct": 1.09,
       "horizon_returns_pct": {
         "1d": -2.1
       },
-      "mfe_pct": 0.49,
+      "mfe_pct": 1.11,
       "mfe_day": "2026-12-09",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-07"
@@ -2351,13 +2351,13 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 112.195,
-      "current_return_pct": -0.84,
+      "latest_close": 114.58,
+      "current_return_pct": 1.26,
       "horizon_returns_pct": {
         "1d": -1.58
       },
-      "mfe_pct": 1.09,
-      "mfe_day": "2026-12-07",
+      "mfe_pct": 1.54,
+      "mfe_day": "2026-12-09",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-07"
     },
@@ -2375,8 +2375,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 40.625,
-      "current_return_pct": -1.42,
+      "latest_close": 41.19,
+      "current_return_pct": -0.05,
       "horizon_returns_pct": {
         "1d": -1.31
       },
@@ -2399,12 +2399,12 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 81.69,
-      "current_return_pct": -0.07,
+      "latest_close": 83.9,
+      "current_return_pct": 2.63,
       "horizon_returns_pct": {
         "1d": -1.1
       },
-      "mfe_pct": 2.51,
+      "mfe_pct": 3.06,
       "mfe_day": "2026-12-09",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-07"
@@ -2423,8 +2423,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 71.01,
-      "current_return_pct": 2.19,
+      "latest_close": 73.67,
+      "current_return_pct": 6.02,
       "horizon_returns_pct": {
         "1d": 1.04
       },
@@ -2447,12 +2447,12 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 25.9,
-      "current_return_pct": 4.77,
+      "latest_close": 26.63,
+      "current_return_pct": 7.73,
       "horizon_returns_pct": {
         "1d": 1.78
       },
-      "mfe_pct": 7.12,
+      "mfe_pct": 7.89,
       "mfe_day": "2026-12-09",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-07"
@@ -2471,8 +2471,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 10.395,
-      "current_return_pct": -1.28,
+      "latest_close": 10.65,
+      "current_return_pct": 1.14,
       "horizon_returns_pct": {
         "1d": -0.38
       },
@@ -2495,8 +2495,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 4.271,
-      "current_return_pct": 0.97,
+      "latest_close": 4.42,
+      "current_return_pct": 4.49,
       "horizon_returns_pct": {
         "1d": -0.47
       },
@@ -2519,12 +2519,12 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 265.1,
-      "current_return_pct": 0.79,
+      "latest_close": 271.24,
+      "current_return_pct": 3.13,
       "horizon_returns_pct": {
         "1d": 0.4
       },
-      "mfe_pct": 2.27,
+      "mfe_pct": 3.75,
       "mfe_day": "2026-12-09",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-07"
@@ -2543,8 +2543,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 159.97,
-      "current_return_pct": 1.35,
+      "latest_close": 160.87,
+      "current_return_pct": 1.92,
       "horizon_returns_pct": {
         "1d": 1.08
       },
@@ -2567,8 +2567,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 312.42,
-      "current_return_pct": 1.49,
+      "latest_close": 312.69,
+      "current_return_pct": 1.4,
       "horizon_returns_pct": {
         "1d": 1.78
       },
@@ -2591,13 +2591,13 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 46.32,
-      "current_return_pct": 1.04,
+      "latest_close": 46.44,
+      "current_return_pct": 0.78,
       "horizon_returns_pct": {
         "1d": 0.56
       },
-      "mfe_pct": 1.83,
-      "mfe_day": "2026-12-08",
+      "mfe_pct": 1.85,
+      "mfe_day": "2026-12-09",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-07"
     },
@@ -2615,8 +2615,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 18.31,
-      "current_return_pct": -0.38,
+      "latest_close": 18.56,
+      "current_return_pct": -1.72,
       "horizon_returns_pct": {
         "1d": -1.19
       },
@@ -2639,13 +2639,13 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 79.07,
-      "current_return_pct": 2.66,
+      "latest_close": 79.37,
+      "current_return_pct": 2.27,
       "horizon_returns_pct": {
         "1d": 2.23
       },
-      "mfe_pct": 3.52,
-      "mfe_day": "2026-12-08",
+      "mfe_pct": 3.64,
+      "mfe_day": "2026-12-09",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-07"
     },
@@ -2663,8 +2663,8 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 112.12,
-      "current_return_pct": 3.75,
+      "latest_close": 112.55,
+      "current_return_pct": 3.36,
       "horizon_returns_pct": {
         "1d": 2.62
       },
@@ -2687,13 +2687,13 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 158.35,
-      "current_return_pct": 0.68,
+      "latest_close": 158.19,
+      "current_return_pct": 0.78,
       "horizon_returns_pct": {
         "1d": -0.2
       },
-      "mfe_pct": 0.92,
-      "mfe_day": "2026-12-08",
+      "mfe_pct": 1.76,
+      "mfe_day": "2026-12-09",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-07"
     },
@@ -2711,13 +2711,13 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 108.42,
-      "current_return_pct": 1.44,
+      "latest_close": 108.14,
+      "current_return_pct": 1.7,
       "horizon_returns_pct": {
         "1d": -0.05
       },
-      "mfe_pct": 1.92,
-      "mfe_day": "2026-12-07",
+      "mfe_pct": 3.11,
+      "mfe_day": "2026-12-09",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-07"
     },
@@ -2735,13 +2735,13 @@
       "window_through": "2026-12-09",
       "trading_days_elapsed": 2,
       "complete": false,
-      "latest_close": 144.925,
-      "current_return_pct": 0.46,
+      "latest_close": 142.43,
+      "current_return_pct": 2.22,
       "horizon_returns_pct": {
         "1d": -1.01
       },
-      "mfe_pct": 1.81,
-      "mfe_day": "2026-12-07",
+      "mfe_pct": 2.97,
+      "mfe_day": "2026-12-09",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-07"
     }
@@ -2769,7 +2769,7 @@
         "n": 74,
         "wins": 74,
         "win_rate": 100.0,
-        "avg": 2.24
+        "avg": 2.4
       },
       "close_5d": null
     },
@@ -2779,7 +2779,7 @@
         "n": 32,
         "wins": 32,
         "win_rate": 100.0,
-        "avg": 4.8
+        "avg": 5.12
       },
       "close_5d": null
     }
