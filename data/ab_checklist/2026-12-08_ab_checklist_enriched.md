@@ -18,28 +18,28 @@
 
 | Ticker | enr | base | ctx | rs_w | beat% | ind_med_w | sector | board | label |
 |--------|----:|-----:|----:|-----:|------:|----------:|--------|-------|-------|
-| CL | +19 | +16 | +3 | +0.5 | 67% | +0.6 | Consumer Defensive | — | LEAD,peers↑,ind↑ |
-| DRH | +17 | +14 | +3 | +2.0 | 80% | +3.0 | Real Estate | — | LEAD,peers↑,ind↑ |
-| SO | +17 | +14 | +3 | +1.2 | 80% | +0.6 | Utilities | — | LEAD,peers↑,ind↑ |
-| ELV | +17 | +14 | +3 | +0.3 | 57% | +2.2 | Healthcare | — | LEAD,peers↑,ind↑ |
+| TMO | +18 | +15 | +3 | +2.1 | 100% | +2.2 | Healthcare | — | LEAD,peers↑,ind↑ |
 | NYT | +17 | +14 | +3 | +0.9 | 70% | +1.3 | Communication Serv | — | LEAD,peers↑,ind↑ |
-| PRVA | +16 | +15 | +1 | -0.4 | 30% | +0.8 | Healthcare | — | LAG,peers↑,ind↑ |
-| TRP | +16 | +13 | +3 | +2.0 | 89% | +1.6 | Energy | — | LEAD,peers↑,ind↑ |
-| SLDE | +15 | +16 | -1 | — | — | -0.8 | Financial | — | ind↓ |
-| HCA | +15 | +12 | +3 | +0.7 | 57% | +0.6 | Healthcare | — | LEAD,peers↑,ind↑ |
-| REYN | +15 | +14 | +1 | +1.9 | 80% | -1.2 | Consumer Cyclical | — | LEAD,peers↑,ind↓ |
-| PACS | +15 | +12 | +3 | +5.5 | 80% | +0.6 | Healthcare | — | LEAD,peers↑,ind↑ |
-| AVAH | +15 | +12 | +3 | +2.2 | 86% | +0.6 | Healthcare | — | LEAD,peers↑,ind↑ |
-| POWW | +14 | +15 | -1 | -0.1 | 38% | -1.8 | Industrials | — | LAG,peers↑,ind↓ |
-| WEC | +14 | +11 | +3 | +0.6 | 67% | +0.6 | Utilities | — | LEAD,peers↑,ind↑ |
-| BCE | +14 | +15 | -1 | -0.8 | 33% | -0.1 | Communication Serv | — | LAG,peers↑,ind↓ |
-| RNW | +14 | +13 | +1 | -1.2 | 0% | +2.4 | Utilities | — | LAG,peers↑,ind↑ |
-| LIVN | +14 | +13 | +1 | +3.8 | 90% | -1.0 | Healthcare | — | LEAD,peers↑,ind↓ |
-| CBRL | +14 | +16 | -2 | -0.7 | 44% | +0.0 | Consumer Cyclical | — | LAG,peers↓ |
-| CNC | +14 | +13 | +1 | -5.3 | 0% | +2.2 | Healthcare | — | LAG,peers↑,ind↑ |
-| SHO | +14 | +11 | +3 | +2.7 | 90% | +3.0 | Real Estate | — | LEAD,peers↑,ind↑ |
-| VOXR | +14 | +13 | +1 | -0.3 | 50% | +5.1 | Basic Materials | — | LAG,peers↑,ind↑ |
-| WAY | +14 | +11 | +3 | +0.6 | 60% | +0.8 | Healthcare | — | LEAD,peers↑,ind↑ |
-| LFST | +14 | +11 | +3 | +3.6 | 80% | +0.6 | Healthcare | — | LEAD,peers↑,ind↑ |
-| TTE | +14 | +11 | +3 | +0.4 | 67% | +0.0 | Energy | — | LEAD,peers↑,ind↑ |
-| BTSG | +14 | +11 | +3 | +0.8 | 75% | +0.8 | Healthcare | — | LEAD,peers↑,ind↑ |
+| WMB | +17 | +14 | +3 | +6.0 | 100% | +1.6 | Energy | — | LEAD,peers↑,ind↑ |
+| CELH | +17 | +14 | +3 | +6.8 | 100% | +3.6 | Consumer Defensive | — | LEAD,peers↑,ind↑ |
+| WTRG | +16 | +15 | +1 | +3.5 | 80% | -0.3 | Utilities | — | LEAD,peers↑,ind↓ |
+| ABBV | +16 | +15 | +1 | -1.8 | 20% | +1.5 | Healthcare | — | LAG,peers↑,ind↑ |
+| HTHT | +16 | +15 | +1 | +1.7 | 60% | -1.2 | Consumer Cyclical | — | LEAD,peers↑,ind↓ |
+| DRH | +16 | +13 | +3 | +2.0 | 80% | +3.0 | Real Estate | — | LEAD,peers↑,ind↑ |
+| V | +16 | +17 | -1 | +3.4 | 89% | -2.3 | Financial | — | LEAD,peers↓,ind↓ |
+| OLLI | +16 | +15 | +1 | +1.6 | 56% | +1.1 | Consumer Defensive | — | LEAD,peers↓,ind↑ |
+| A | +16 | +13 | +3 | +1.1 | 62% | +2.2 | Healthcare | — | LEAD,peers↑,ind↑ |
+| MPLX | +16 | +13 | +3 | +0.4 | 70% | +1.6 | Energy | — | LEAD,peers↑,ind↑ |
+| BTSG | +15 | +12 | +3 | +0.8 | 75% | +0.8 | Healthcare | — | LEAD,peers↑,ind↑ |
+| HNGE | +15 | +14 | +1 | — | — | +0.8 | Healthcare | — | ind↑ |
+| TRMD | +15 | +12 | +3 | +1.4 | 80% | +1.6 | Energy | — | LEAD,peers↑,ind↑ |
+| SU | +15 | +14 | +1 | +3.7 | 100% | +0.0 | Energy | — | LEAD,peers↓,ind↑ |
+| DHT | +15 | +14 | +1 | -0.2 | 40% | +1.6 | Energy | — | LAG,peers↑,ind↑ |
+| LFST | +15 | +12 | +3 | +3.6 | 80% | +0.6 | Healthcare | — | LEAD,peers↑,ind↑ |
+| PBA | +15 | +12 | +3 | +2.3 | 90% | +1.6 | Energy | — | LEAD,peers↑,ind↑ |
+| SPGI | +15 | +12 | +3 | +2.3 | 100% | +1.1 | Financial | — | LEAD,peers↑,ind↑ |
+| MH | +15 | +16 | -1 | — | — | -0.1 | Consumer Defensive | — | ind↓ |
+| TS | +14 | +15 | -1 | +3.8 | 78% | -0.9 | Energy | — | LEAD,peers↓,ind↓ |
+| SONO | +14 | +15 | -1 | +7.4 | 100% | -2.4 | Technology | — | LEAD,peers↓,ind↓ |
+| LFTO | +14 | +15 | -1 | — | — | -1.2 | Communication Serv | — | ind↓ |
+| MBGL | +14 | +15 | -1 | — | — | -0.5 | Technology | — | ind↓ |
