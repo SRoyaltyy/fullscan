@@ -1,46 +1,47 @@
-# Finviz homepage market digest — 2026-12-08
+# Finviz homepage market digest — 2026-12-09
 
-**Generated:** 2026-12-08T02:15:46.770615-05:00 (America/New_York)
+**Generated:** 2026-12-09T00:46:24.188748-05:00 (America/New_York)
 **Source:** `live`
-**Banner:** US stocks closed lower for a second session as tech and consumer discretionary weakness weighed ahead of Tuesday data and the Fed’s December meeting
-**Prior close:** SPX -1.02%  Nasdaq -1.49%  Dow -0.67%
-**SPX:** -1.02%  **Nasdaq:** -1.49%  **Dow:** -0.67%
+**Banner:** US stocks closed higher as technology and telecom rebounded ahead of the Fed’s final 2026 policy decision with the 10-year yield holding near 5%
+**Prior close:** SPX +0.48%  Nasdaq +0.84%  Dow +0.63%
+**SPX:** +0.48%  **Nasdaq:** +0.84%  **Dow:** +0.63%
 **Oil:** —
 **CPI/Fed:** —
-**Leaders:** —
+**Leaders:** MSFT, CSCO, IBM, FTNT, CRWD, CHTR, CMCSA, NVDA, AMD, TSLA, SPCX, AVAV, SNPS, AVGO
 **Next session:** housing no · retail no · Fed yes
 **Earnings slate:** —
 **Geo/grain:** —
-**Clock legal for:** 2026-12-08
+**Clock legal for:** 2026-12-09
 **Clock use:** `same_morning`
 
 ## Clock
 
-Capture is **before 09:30 ET on this date**, so it is legal for that morning's Pre-Open (`clock_legal_for` = 2026-12-08).
+Capture is **before 09:30 ET on this date**, so it is legal for that morning's Pre-Open (`clock_legal_for` = 2026-12-09).
 
 Homepage `$MARKET` prose — **not** `YYYY-MM-DD_finviz_digest.md` (quote-page headlines + ticker blurbs). Capture only. Not wired into tape_anchor / predict / #210.
 
 ## Theme Radar
 
-- **Prior close:** SPX -1.02% · Nasdaq -1.49% · Dow -0.67%
+- **Prior close:** SPX +0.48% · Nasdaq +0.84% · Dow +0.63%
 - **Oil:** —
 - **CPI / Fed-odds:** —
-- **Named leaders:** —
+- **Named leaders:** MSFT, CSCO, IBM, FTNT, CRWD, CHTR, CMCSA, NVDA, AMD, TSLA, SPCX, AVAV, SNPS, AVGO
 - **Next-session calendar:** housing no · retail no · Fed yes
-  - After the close, Toll Brothers, GameStop, and Dave & Buster’s reported earnings, with initial reactions mixed and no major extended-hours moves above 2% among large caps as investors look ahead to Tuesday’s economic data and the start of the Federal Reserve’s December policy meeting tomorrow.
+  - The 10-year Treasury yield (@10Y) held at 5.01% as the Federal Reserve opened its final 2026 policy meeting, with a 25-basis-point rate hike widely expected on Wednesday
+  - Looking ahead, Wednesday brings the Fed rate decision, updated dot plot, and Chair Kevin Warsh’s press conference alongside Broadcom (AVGO) earnings, followed by consumer inflation data on Thursday
 - **Earnings slate:** —
 - **Geo / grain:** —
 
 ## Narrative
 
-**US stocks closed lower for a second session as tech and consumer discretionary weakness weighed ahead of Tuesday data and the Fed’s December meeting**
+**US stocks closed higher as technology and telecom rebounded ahead of the Fed’s final 2026 policy decision with the 10-year yield holding near 5%**
 
-- The S&P 500 ($SPX) fell 1.02% to 7,222.54, the Dow Jones Industrial Average ($DJI) lost 0.67% to 50,420.61, the Nasdaq Composite ($COMP) declined 1.49% to 23,826.04, and the Russell 2000 (IWM) dropped 1.72% to 2,725.26.
-- Nvidia sank 5.72% to $130.87 after delaying its 10-Q filing due to material weaknesses in internal controls tied to CEO Jensen Huang’s undisclosed relationship with an employee, raising questions about his leadership.
-- Tesla slid 10.36% after Tesla and SpaceX terminated merger talks over disagreements on valuation, strategy, and leadership priorities.
-- Micron Technology declined 6.73% as multiple reports cast it as a “canary in the AI coal mine” and an AI demand bellwether amid concerns over returns on AI spending.
-- Meta Platforms rose 3.98% on the launch of its Muse AI app in Europe, helping communication services finish as one of only two positive sectors out of 16 and limiting broader index losses.
-- Microsoft gained 1.9%, providing additional support to the S&P 500 ($SPX) despite broader tech and AI-related weakness.
-- Modexus Solutions jumped 33% on reports that Samsung Electronics was nearing a $15 billion acquisition of the company.
-- Market breadth was weak, with 2,321 decliners versus 781 advancers, and consumer discretionary stocks lagged sharply.
-- After the close, Toll Brothers, GameStop, and Dave & Buster’s reported earnings, with initial reactions mixed and no major extended-hours moves above 2% among large caps as investors look ahead to Tuesday’s economic data and the start of the Federal Reserve’s December policy meeting tomorrow.
+- The S&P 500 ($SPX) rose 0.48% to 7,257.08, the Dow Jones Industrial Average ($DJI) gained 0.63% to 50,738.80, and the Nasdaq Composite ($COMP) climbed 0.84% to 24,026.11, while the Russell 2000 (IWM) slipped 0.32% for a fourth straight decline
+- The S&P 500 ($SPX) information technology sector gained 1.4% as Microsoft (MSFT) rose 3.99% after the EU named Azure a gatekeeper under its Big Tech law, Cisco Systems (CSCO) gained 5.76% extending a post-quantum rally after an NSA warning, and IBM (IBM) climbed 6.76% as it was spotlighted for its role in Washington’s cybersecurity overhaul
+- Cybersecurity names outperformed, with Fortinet (FTNT) up nearly 10% and CrowdStrike (CRWD) rising about 5% as peers rallied after federal AI-encryption warnings
+- Communication and telecom stocks rallied, led by Charter Communications (CHTR) surging roughly 11.5% and Comcast (CMCSA) climbing 8.55%
+- Semiconductors lagged as Nvidia (NVDA) fell about 0.8% amid a Delaware shareholder lawsuit challenging the board’s reinstatement of Jensen Huang and an FBI investigation of a former Megaspeed executive, Advanced Micro Devices (AMD) dropped 2.27% after acquiring Robotec.ai to expand its physical AI and robotics capabilities, and the Philadelphia Semiconductor Index slipped 0.7%
+- Tesla (TSLA) declined about 1% and extended recent losses after its merger talks with SpaceX (SPCX) were called off
+- The 10-year Treasury yield (@10Y) held at 5.01% as the Federal Reserve opened its final 2026 policy meeting, with a 25-basis-point rate hike widely expected on Wednesday
+- In extended trading, AeroVironment (AVAV) jumped about 17% after an earnings beat and a FY27 guidance raise, while Synopsys (SNPS) gained after reporting Q4 earnings that beat expectations
+- Looking ahead, Wednesday brings the Fed rate decision, updated dot plot, and Chair Kevin Warsh’s press conference alongside Broadcom (AVGO) earnings, followed by consumer inflation data on Thursday
