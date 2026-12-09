@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T19:52:07.151837-05:00",
+  "generated_at": "2026-12-08T19:52:33.928765-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
@@ -818,7 +818,7 @@
           "size": 82776,
           "said": "Stock book \u2014 2026-12-08",
           "bullets": [
-            "_Generated 2026-12-08T17:30:10.991226-05:00_",
+            "_Generated 2026-12-08T19:52:14.521554-05:00_",
             "This file is the **human read** of one run. CSV/JSON next to it are the machine files."
           ]
         },
@@ -854,7 +854,7 @@
           "role": "optional",
           "status": "OK",
           "reason": "live-book poller + today.json (2026-12-08)",
-          "size": 18633590,
+          "size": 18633606,
           "said": "live-book poller + today.json (2026-12-08)",
           "bullets": []
         }
@@ -893,7 +893,7 @@
           "role": "required",
           "status": "OK",
           "reason": "live-book poller + today.json (2026-12-08)",
-          "size": 18633590,
+          "size": 18633606,
           "said": "live-book poller + today.json (2026-12-08)",
           "bullets": []
         },
@@ -1563,6 +1563,59 @@
         }
       ],
       "preview": "4971 rows \u00b7 Ticker,n_peers,n_peers_present,perf_week,perf_month,perf_quarter,change,peer_med_week,peer_med_month,rs_week,rs_month,rs \u00b7 A, AA, AACG, AAL, AAME"
+    },
+    {
+      "key": "stock_book",
+      "title": "Stock book + green",
+      "date": "2026-12-08",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-08T19:52:33.337670-05:00",
+      "files": [
+        {
+          "path": "data/stock_book/2026-12-08_stock_book.json",
+          "ok": true,
+          "reason": "",
+          "size": 1493457,
+          "preview": "1d BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI"
+        },
+        {
+          "path": "data/stock_book/2026-12-08_green.json",
+          "ok": true,
+          "reason": "",
+          "size": 585,
+          "preview": "green 0 \u00b7 "
+        },
+        {
+          "path": "data/stock_book/2026-12-08_input_health.json",
+          "ok": true,
+          "reason": "",
+          "size": 2628,
+          "preview": "keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst"
+        },
+        {
+          "path": "data/stock_book/2026-12-08_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 12224,
+          "preview": "2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI"
+        },
+        {
+          "path": "data/stock_book/latest_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 12224,
+          "preview": "2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI"
+        },
+        {
+          "path": "01_daily/2026-12-08_stock_book.md",
+          "ok": true,
+          "reason": "",
+          "size": 83896,
+          "preview": "# Stock book \u2014 2026-12-08\n_Generated 2026-12-08T19:52:14.521554-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+        }
+      ],
+      "preview": "1d BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI \u00b7 green 0 \u00b7  \u00b7 keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst \u00b7 2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI \u00b7 2026-12-08 BUY CDNA, VCYT, PLX, ACRS, REGN, ADPT \u00b7 SELL JKS, FICO, CSIQ, BTDR, ALKT, GRRR, INDI, BNAI \u00b7 # Stock book \u2014 2026-12-08\n_Generated 2026-12-08T19:52:14.521554-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
     }
   ],
   "href": {
@@ -1624,6 +1677,14 @@
       "path": "data/day_board/2026-12-08.json",
       "at": "2026-12-08T19:52:07-05:00",
       "commit_msg": "auto: land peer_rs [2026-12-08]",
+      "workflow": "Stock Book ALL (one-shot)",
+      "run_id": "48198467715",
+      "manifest": "research/input_freeze/2026-12-08/manifest.json"
+    },
+    {
+      "path": "data/day_board/2026-12-08.json",
+      "at": "2026-12-08T19:52:34-05:00",
+      "commit_msg": "auto: land stock_book [2026-12-08]",
       "workflow": "Stock Book ALL (one-shot)",
       "run_id": "48198467715",
       "manifest": "research/input_freeze/2026-12-08/manifest.json"
