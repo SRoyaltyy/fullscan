@@ -1,113 +1,16 @@
 [
   {
-    "title": "What's New Related to Drugs",
-    "url": "http://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
-    "native_id": "http://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
-    "published_at": "2026-12-07T18:30:45+00:00",
-    "published_raw": "Mon, 07 Dec 2026 13:30:45 EST",
-    "summary": "Want to know what's new on drugs from FDA? This page provides quick links to the latest on a variety of topics including: drug approvals, safety warnings, drug shortages, etc.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 1394,
-    "first_seen": "2026-10-15T10:17:11.133023+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "Drugs@FDA Data Files",
-    "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
-    "native_id": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
-    "published_at": "2026-12-07T14:00:30+00:00",
-    "published_raw": "Mon, 07 Dec 2026 09:00:30 EST",
-    "summary": "Drugs@FDA Downloadable Data File in ZIP format, Data Definitions, and Entity Relationship Diagram (ERD)",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 1398,
-    "first_seen": "2026-10-15T10:17:11.133023+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
-    "source_ids": [
-      "us-fda-03f7703006",
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "Registered Outsourcing Facilities",
-    "url": "http://www.fda.gov/drugs/human-drug-compounding/registered-outsourcing-facilities",
-    "native_id": "http://www.fda.gov/drugs/human-drug-compounding/registered-outsourcing-facilities",
-    "published_at": "2026-12-07T16:28:47+00:00",
-    "published_raw": "Mon, 07 Dec 2026 11:28:47 EST",
-    "summary": "Discover FDA's comprehensive list of registered outsourcing facilities engaged in human drug compounding. Get the latest updates, compliance guidelines, and resources to ensure safe, high-quality compounded medications. Explore regulations and stay informed with verified facility details.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 1404,
-    "first_seen": "2026-10-15T10:17:11.133023+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "What’s New for Biologics",
-    "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
-    "native_id": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
-    "published_at": "2026-12-07T20:22:14+00:00",
-    "published_raw": "Mon, 07 Dec 2026 15:22:14 EST",
-    "summary": "Latest news from the Center for Biologics Evaluation and Research",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-03f7703006",
-    "n": 1413,
-    "first_seen": "2026-10-15T10:17:11.133023+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
-    "source_ids": [
-      "us-fda-03f7703006"
-    ]
-  },
-  {
-    "title": "Suspended and revoked licences and registrations for manufacturers and wholesalers of medicines and ingredients",
-    "url": "https://www.gov.uk/government/publications/suspended-licences-for-manufacturers-and-wholesalers-of-medicines",
-    "native_id": "/government/publications/suspended-licences-for-manufacturers-and-wholesalers-of-medicines",
-    "published_at": "2026-12-07T14:48:09+00:00",
-    "published_raw": "2026-12-07T14:48:09Z",
+    "title": "Orphan registered medicinal products",
+    "url": "https://www.gov.uk/government/publications/orphan-registered-medicinal-products",
+    "native_id": "/government/publications/orphan-registered-medicinal-products",
+    "published_at": "2026-12-08T16:06:09+00:00",
+    "published_raw": "2026-12-08T16:06:09Z",
     "document_type": "decision",
     "issuer": "Medicines and Healthcare products Regulatory Agency",
     "issuer_ids": [
       "uk-gov:medicines-and-healthcare-products-regulatory-agency"
     ],
-    "summary": "Public list of companies in the UK who have had their licence/registration to manufacture or wholesale medicines/ingredients revoked or suspended.",
+    "summary": "A list of authorised orphan medicinal products registered by the UK licensing authority.",
     "source_metadata": {
       "document_type": "decision",
       "document_stage": "decision_published",
@@ -118,35 +21,99 @@
       "family": "typed_government_documents"
     },
     "primary_source_id": "uk-govuk-decision",
-    "n": 2102,
-    "first_seen": "2026-10-15T12:16:32.997656+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "n": 4,
+    "first_seen": "2026-10-15T10:17:11.133023+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
   },
   {
-    "title": "CDER Small Business & Industry Assistance (SBIA)",
-    "url": "http://www.fda.gov/drugs/development-approval-process-drugs/cder-small-business-industry-assistance-sbia",
-    "native_id": "http://www.fda.gov/drugs/development-approval-process-drugs/cder-small-business-industry-assistance-sbia",
-    "published_at": "2026-12-07T19:14:09+00:00",
-    "published_raw": "Mon, 07 Dec 2026 14:14:09 EST",
-    "summary": "A Comprehensive Resource for Information on Human Drug Development in Regulation",
+    "title": "Notice of proposed amendments (NPA) reference table",
+    "url": "https://www.gov.uk/government/publications/notice-of-proposed-amendments-npa-reference-table",
+    "native_id": "/government/publications/notice-of-proposed-amendments-npa-reference-table",
+    "published_at": "2026-12-08T15:24:38+00:00",
+    "published_raw": "2026-12-08T15:24:38Z",
+    "document_type": "regulation",
+    "issuer": "Ministry of Defence; Military Aviation Authority",
+    "issuer_ids": [
+      "uk-gov:ministry-of-defence",
+      "uk-gov:military-aviation-authority"
+    ],
+    "summary": "The Military Aviation Authority (MAA) NPA table provides information of proposed changes in regulations and release date.",
     "source_metadata": {
-      "document_type": "official_announcement",
+      "document_type": "regulation",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
+      "issuer": "Ministry of Defence; Military Aviation Authority",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
     },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 3279,
-    "first_seen": "2026-10-16T05:53:15.995133+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "primary_source_id": "uk-govuk-regulation",
+    "n": 22,
+    "first_seen": "2026-10-15T10:17:11.133023+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
-      "us-fda-5696b24295"
+      "uk-govuk-regulation"
+    ]
+  },
+  {
+    "title": "Company Names Tribunal undefended decisions and orders",
+    "url": "https://www.gov.uk/government/publications/company-names-tribunal-undefended-decisions-and-orders",
+    "native_id": "/government/publications/company-names-tribunal-undefended-decisions-and-orders",
+    "published_at": "2026-12-08T13:52:42+00:00",
+    "published_raw": "2026-12-08T13:52:42Z",
+    "document_type": "decision",
+    "issuer": "Company Names Tribunal",
+    "issuer_ids": [
+      "uk-gov:company-names-tribunal"
+    ],
+    "summary": "Decisions and orders of the Company Names Tribunal - undefended.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Company Names Tribunal",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 2103,
+    "first_seen": "2026-10-15T12:16:32.997656+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Deep Drilling Screening Directions – 2026",
+    "url": "https://www.gov.uk/government/publications/deep-drilling-screening-directions-2026",
+    "native_id": "/government/publications/deep-drilling-screening-directions-2026",
+    "published_at": "2026-12-08T15:24:16+00:00",
+    "published_raw": "2026-12-08T15:24:16Z",
+    "document_type": "decision",
+    "issuer": "Offshore Petroleum Regulator for Environment and Decommissioning",
+    "issuer_ids": [
+      "uk-gov:offshore-petroleum-regulator-for-environment-and-decommissioning"
+    ],
+    "summary": "Screening Directions",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Offshore Petroleum Regulator for Environment and Decommissioning",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 3303,
+    "first_seen": "2026-10-16T10:36:18.842579+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
     ]
   },
   {
@@ -168,18 +135,18 @@
     "primary_source_id": "us-cpsc-08fe06e2e6",
     "n": 3537,
     "first_seen": "2026-10-16T10:36:18.842579+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
       "us-cpsc-08fe06e2e6"
     ]
   },
   {
-    "title": "Put Safety on the Menu: Consumer Product Safety Commission Offers Safe Cooking Tips for a Joyful Holiday Season",
-    "url": "https://www.cpsc.gov/Newsroom/News-Releases/2026/Put-Safety-on-the-Menu-Consumer-Product-Safety-Commission-Offers-Safe-Cooking-Tips-for-a-Joyful-Holiday-Season",
+    "title": "Ponga la seguridad en el menú para unas felices fiestas: la Comisión de Seguridad de Productos del Consumidor ofrece consejos para cocinar con seguridad",
+    "url": "https://www.cpsc.gov/es/Newsroom/News-Releases/2026/Put-Safety-on-the-Menu-Consumer-Product-Safety-Commission-Offers-Safe-Cooking-Tips-for-a-Joyful-Holiday-Season",
     "native_id": "https://www.cpsc.gov/_59de4207-4ace-44ca-ace0-3cde0cfb8ddb",
     "published_at": null,
     "published_raw": "Wed, 11/19/2025 - 12:00",
-    "summary": "WASHINGTON, D.C. – As families across America prepare to gather for Thanksgiving, the U.S. Consumer Product Safety Commission (CPSC) is issuing an urgent reminder that the holiday season marks the most dangerous time of year for cooking-related fires and",
+    "summary": "WASHINGTON, D.C. – A medida que las familias de todo Estados Unidos se preparan para reunirse en Acción de Gracias, la Comisión de Seguridad de Productos del Consumidor de Estados Unidos (CPSC, por sus siglas en inglés) emite un recordatorio urgente: la",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -192,163 +159,18 @@
     "primary_source_id": "us-cpsc-08fe06e2e6",
     "n": 3538,
     "first_seen": "2026-10-16T10:36:18.842579+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
       "us-cpsc-08fe06e2e6"
     ]
   },
   {
-    "title": "Novel Drug Approvals for 2026",
-    "url": "http://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
-    "native_id": "http://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
-    "published_at": "2026-12-07T15:27:55+00:00",
-    "published_raw": "Mon, 07 Dec 2026 10:27:55 EST",
-    "summary": "FDA Novel Drug Therapy Approvals for 2026",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 5806,
-    "first_seen": "2026-10-21T06:03:26.053264+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "Rare Disease News & Events",
-    "url": "http://www.fda.gov/about-fda/accelerating-rare-disease-cures-arc-program/rare-disease-news-events",
-    "native_id": "http://www.fda.gov/about-fda/accelerating-rare-disease-cures-arc-program/rare-disease-news-events",
-    "published_at": "2026-12-07T19:25:46+00:00",
-    "published_raw": "Mon, 07 Dec 2026 14:25:46 EST",
-    "summary": "Learn more about recent news and events related to rare diseases.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 5870,
-    "first_seen": "2026-10-21T18:05:07.789957+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "Recently Issued Biologics Guidance Documents",
-    "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/recently-issued-biologics-guidance-documents",
-    "native_id": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/recently-issued-biologics-guidance-documents",
-    "published_at": "2026-12-07T18:57:24+00:00",
-    "published_raw": "Mon, 07 Dec 2026 13:57:24 EST",
-    "summary": "This page lists Recently Issued CBER and Cross-Center Guidance Documents.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 6382,
-    "first_seen": "2026-10-23T17:53:51.765604+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
-    "source_ids": [
-      "us-fda-03f7703006",
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "Generic Drug Facilities, Sites and Organization Lists",
-    "url": "http://www.fda.gov/industry/generic-drug-user-fee-amendments/generic-drug-facilities-sites-and-organization-lists",
-    "native_id": "http://www.fda.gov/industry/generic-drug-user-fee-amendments/generic-drug-facilities-sites-and-organization-lists",
-    "published_at": "2026-12-07T13:39:20+00:00",
-    "published_raw": "Mon, 07 Dec 2026 08:39:20 EST",
-    "summary": "Generic Drug Facilities, Sites and Organization Lists",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 6652,
-    "first_seen": "2026-10-26T19:21:36.282284+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "Generic Drug User Fee Amendments",
-    "url": "http://www.fda.gov/industry/fda-user-fee-programs/generic-drug-user-fee-amendments",
-    "native_id": "http://www.fda.gov/industry/fda-user-fee-programs/generic-drug-user-fee-amendments",
-    "published_at": "2026-12-07T13:36:46+00:00",
-    "published_raw": "Mon, 07 Dec 2026 08:36:46 EST",
-    "summary": "This page features news and information for industry and stakeholders about GDUFA, its fee structure, payment methods, and related information.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 7920,
-    "first_seen": "2026-10-31T07:20:30.145427+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "Newly Added Guidance Documents | Drugs",
-    "url": "http://www.fda.gov/drugs/guidances-drugs/newly-added-guidance-documents-drugs",
-    "native_id": "http://www.fda.gov/drugs/guidances-drugs/newly-added-guidance-documents-drugs",
-    "published_at": "2026-12-07T18:29:36+00:00",
-    "published_raw": "Mon, 07 Dec 2026 13:29:36 EST",
-    "summary": "Guidance documents represent the FDA's current thinking on a particular subject. New guidance documents are listed here for three months.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 9423,
-    "first_seen": "2026-11-10T08:27:24.121930+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "CBER-Regulated Products with Supporting Documents",
-    "url": "http://www.fda.gov/vaccines-blood-biologics/cber-regulated-products-supporting-documents",
-    "native_id": "http://www.fda.gov/vaccines-blood-biologics/cber-regulated-products-supporting-documents",
-    "published_at": "2026-12-07T19:28:39+00:00",
-    "published_raw": "Mon, 07 Dec 2026 14:28:39 EST",
-    "summary": "CBER-Regulated Products with Supporting Documents",
+    "title": "Biosimilar Product Information",
+    "url": "http://www.fda.gov/drugs/biosimilars/biosimilar-product-information",
+    "native_id": "http://www.fda.gov/drugs/biosimilars/biosimilar-product-information",
+    "published_at": "2026-12-08T18:43:09+00:00",
+    "published_raw": "Tue, 08 Dec 2026 13:43:09 EST",
+    "summary": "This page includes a chart of the approved biosimilar and interchangeable products. The approval of biosimilar products can improve access to care for patients by increasing the number of medication options and potentially lower costs.",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -359,72 +181,258 @@
       "family": "product_permissions_and_safety"
     },
     "primary_source_id": "us-fda-03f7703006",
-    "n": 10362,
-    "first_seen": "2026-11-13T20:30:06.658433+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "n": 7186,
+    "first_seen": "2026-10-28T19:21:07.640451+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
-      "us-fda-03f7703006"
+      "us-fda-03f7703006",
+      "us-fda-5696b24295"
     ]
   },
   {
-    "title": "DCPD-202600717 - Remarks and an Exchange With Reporters Prior to Departure for Dalton, Georgia",
-    "url": "https://www.govinfo.gov/app/details/DCPD-202600717",
-    "native_id": "DCPD-202600717",
-    "published_at": "2026-12-07T22:21:11+00:00",
-    "published_raw": "Mon, 07 Dec 2026 22:21:11 +0000",
-    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "presidential_document",
-      "document_stage": "presidential_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Compilation of Presidential Documents",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-dcpd",
-    "n": 12294,
-    "first_seen": "2026-11-24T23:02:21.350972+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
-    "source_ids": [
-      "us-govinfo-dcpd"
-    ]
-  },
-  {
-    "title": "Beis Yaakov Primary School: 2 December 2026",
-    "url": "https://www.gov.uk/government/publications/beis-yaakov-primary-school-2-december-2026",
-    "native_id": "/government/publications/beis-yaakov-primary-school-2-december-2026",
-    "published_at": "2026-12-07T16:52:46+00:00",
-    "published_raw": "2026-12-07T16:52:46Z",
+    "title": "David Lammy - former Deputy Prime Minister, Lord Chancellor and Secretary of State for Justice, Ministry of Justice - advice under the Business Appointment Rules",
+    "url": "https://www.gov.uk/government/publications/david-lammy-former-deputy-prime-minister-lord-chancellor-and-secretary-of-state-for-justice-ministry-of-justice-advice-under-the-business-appointment-",
+    "native_id": "/government/publications/david-lammy-former-deputy-prime-minister-lord-chancellor-and-secretary-of-state-for-justice-ministry-of-justice-advice-under-the-business-appointment-",
+    "published_at": "2026-12-08T17:02:41+00:00",
+    "published_raw": "2026-12-08T17:02:41Z",
     "document_type": "decision",
-    "issuer": "Office of the Schools Adjudicator",
+    "issuer": "Independent Adviser on Ministerial Standards",
     "issuer_ids": [
-      "uk-gov:office-of-the-schools-adjudicator"
+      "uk-gov:independent-adviser-on-ministers-interests"
     ],
-    "summary": "The schools adjudicator’s admission objection decision about Beis Yaakov Primary School.",
+    "summary": "Advice provided to The Rt Hon David Lammy MP, former Deputy Prime Minister, Lord Chancellor and Secretary of State for Justice at the Ministry of Justice, on appointments and employment taken up within two years of leaving office",
     "source_metadata": {
       "document_type": "decision",
       "document_stage": "decision_published",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Office of the Schools Adjudicator",
+      "issuer": "Independent Adviser on Ministerial Standards",
       "jurisdiction": "UK",
       "family": "typed_government_documents"
     },
     "primary_source_id": "uk-govuk-decision",
-    "n": 13728,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "n": 8068,
+    "first_seen": "2026-11-02T22:20:55.750782+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
       "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "UK's steel trade measure from 1 July 2026",
+    "url": "https://www.gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026",
+    "native_id": "/government/publications/uks-steel-trade-measure-from-1-july-2026",
+    "published_at": "2026-12-08T18:00:02+00:00",
+    "published_raw": "2026-12-08T18:00:02Z",
+    "document_type": "decision",
+    "issuer": "Department for Business, Innovation, Science and Trade; Department for Business and Trade",
+    "issuer_ids": [
+      "uk-gov:department-for-business-innovation-science-and-trade",
+      "uk-gov:department-for-business-and-trade"
+    ],
+    "summary": "Details about a new steel trade measure from 1 July 2026, which limits tariff-free steel import quota volumes.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Department for Business, Innovation, Science and Trade; Department for Business and Trade",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 8273,
+    "first_seen": "2026-11-03T20:18:37.164529+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Notice of authorised amendments (NAA) 2026 documents",
+    "url": "https://www.gov.uk/government/publications/notice-of-authorised-amendments-naa-2026-documents",
+    "native_id": "/government/publications/notice-of-authorised-amendments-naa-2026-documents",
+    "published_at": "2026-12-08T15:26:02+00:00",
+    "published_raw": "2026-12-08T15:26:02Z",
+    "document_type": "regulation",
+    "issuer": "Ministry of Defence; Military Aviation Authority",
+    "issuer_ids": [
+      "uk-gov:ministry-of-defence",
+      "uk-gov:military-aviation-authority"
+    ],
+    "summary": "Issuing of an NAA gives notice to the changes in regulations and manuals. Produced by the Military Aviation Authority (MAA).",
+    "source_metadata": {
+      "document_type": "regulation",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Ministry of Defence; Military Aviation Authority",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-regulation",
+    "n": 9776,
+    "first_seen": "2026-11-11T20:12:59.574202+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "uk-govuk-regulation"
+    ]
+  },
+  {
+    "title": "Notice of authorised amendments (NAA) reference table",
+    "url": "https://www.gov.uk/government/publications/notice-of-authorised-amendments-naa-reference-table",
+    "native_id": "/government/publications/notice-of-authorised-amendments-naa-reference-table",
+    "published_at": "2026-12-08T15:26:12+00:00",
+    "published_raw": "2026-12-08T15:26:12Z",
+    "document_type": "regulation",
+    "issuer": "Ministry of Defence; Military Aviation Authority",
+    "issuer_ids": [
+      "uk-gov:ministry-of-defence",
+      "uk-gov:military-aviation-authority"
+    ],
+    "summary": "The NAA table provides information of changes in regulations and manuals and release date produced by the Military Aviation Authority (MAA).",
+    "source_metadata": {
+      "document_type": "regulation",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Ministry of Defence; Military Aviation Authority",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-regulation",
+    "n": 9777,
+    "first_seen": "2026-11-11T20:12:59.574202+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "uk-govuk-regulation"
+    ]
+  },
+  {
+    "title": "Notice of proposed amendments (NPA) comment response sheets",
+    "url": "https://www.gov.uk/government/publications/notice-of-proposed-amendments-npa-comment-response-sheets",
+    "native_id": "/government/publications/notice-of-proposed-amendments-npa-comment-response-sheets",
+    "published_at": "2026-12-08T15:23:47+00:00",
+    "published_raw": "2026-12-08T15:23:47Z",
+    "document_type": "regulation",
+    "issuer": "Ministry of Defence; Military Aviation Authority",
+    "issuer_ids": [
+      "uk-gov:ministry-of-defence",
+      "uk-gov:military-aviation-authority"
+    ],
+    "summary": "NPA comment response sheets contains the collated MAA responses to individual NPA publications.",
+    "source_metadata": {
+      "document_type": "regulation",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Ministry of Defence; Military Aviation Authority",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-regulation",
+    "n": 9778,
+    "first_seen": "2026-11-11T20:12:59.574202+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "uk-govuk-regulation"
+    ]
+  },
+  {
+    "title": "MAA Regulatory Publications (MRP) amendment record sheet",
+    "url": "https://www.gov.uk/government/publications/maa-regulatory-publications-mrp-amendment-record-sheet",
+    "native_id": "/government/publications/maa-regulatory-publications-mrp-amendment-record-sheet",
+    "published_at": "2026-12-08T15:25:52+00:00",
+    "published_raw": "2026-12-08T15:25:52Z",
+    "document_type": "regulation",
+    "issuer": "Ministry of Defence; Military Aviation Authority",
+    "issuer_ids": [
+      "uk-gov:ministry-of-defence",
+      "uk-gov:military-aviation-authority"
+    ],
+    "summary": "This document contains dates of issue of regulatory publications. Produced by the Military Aviation Authority (MAA).",
+    "source_metadata": {
+      "document_type": "regulation",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Ministry of Defence; Military Aviation Authority",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-regulation",
+    "n": 9780,
+    "first_seen": "2026-11-11T20:12:59.574202+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "uk-govuk-regulation"
+    ]
+  },
+  {
+    "title": "Teacher misconduct panel outcome: Mr Peter Roberts",
+    "url": "https://www.gov.uk/government/publications/teacher-misconduct-panel-outcome-mr-peter-roberts",
+    "native_id": "/government/publications/teacher-misconduct-panel-outcome-mr-peter-roberts",
+    "published_at": "2026-12-08T14:03:52+00:00",
+    "published_raw": "2026-12-08T14:03:52Z",
+    "document_type": "decision",
+    "issuer": "Teaching Regulation Agency",
+    "issuer_ids": [
+      "uk-gov:teaching-regulation-agency"
+    ],
+    "summary": "Professional conduct panel outcome, including decision and reasons.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Teaching Regulation Agency",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 12285,
+    "first_seen": "2026-11-24T23:02:21.350972+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Regulatory article (RA) 1000 series: general regulations (GEN)",
+    "url": "https://www.gov.uk/government/publications/regulatory-article-ra-1000-series-general-regulations-gen",
+    "native_id": "/government/publications/regulatory-article-ra-1000-series-general-regulations-gen",
+    "published_at": "2026-12-08T15:26:30+00:00",
+    "published_raw": "2026-12-08T15:26:30Z",
+    "document_type": "regulation",
+    "issuer": "Ministry of Defence; Military Aviation Authority",
+    "issuer_ids": [
+      "uk-gov:ministry-of-defence",
+      "uk-gov:military-aviation-authority"
+    ],
+    "summary": "This is the combined series for the 1000 general RAs. Produced by the Military Aviation Authority (MAA).",
+    "source_metadata": {
+      "document_type": "regulation",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Ministry of Defence; Military Aviation Authority",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-regulation",
+    "n": 13210,
+    "first_seen": "2026-12-01T03:54:14.315486+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "uk-govuk-regulation"
     ]
   },
   {
     "title": "Public Law 119 - 147 - Strengthening America's Turning Point Act",
     "url": "https://www.govinfo.gov/app/details/PLAW-119publ147",
     "native_id": "PLAW-119publ147",
-    "published_at": "2026-12-07T21:03:57+00:00",
-    "published_raw": "Mon, 07 Dec 2026 21:03:57 +0000",
+    "published_at": "2026-12-08T17:01:00+00:00",
+    "published_raw": "Tue, 08 Dec 2026 17:01:00 +0000",
     "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
     "source_metadata": {
       "document_type": "public_law",
@@ -438,7 +446,7 @@
     "primary_source_id": "us-govinfo-plaw",
     "n": 13749,
     "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
       "us-govinfo-plaw"
     ]
@@ -447,8 +455,8 @@
     "title": "Public Law 119 - 149 - Veterans' Compensation Cost-of-Living Adjustment Act of 2026",
     "url": "https://www.govinfo.gov/app/details/PLAW-119publ149",
     "native_id": "PLAW-119publ149",
-    "published_at": "2026-12-07T21:03:57+00:00",
-    "published_raw": "Mon, 07 Dec 2026 21:03:57 +0000",
+    "published_at": "2026-12-08T17:01:00+00:00",
+    "published_raw": "Tue, 08 Dec 2026 17:01:00 +0000",
     "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
     "source_metadata": {
       "document_type": "public_law",
@@ -462,7 +470,7 @@
     "primary_source_id": "us-govinfo-plaw",
     "n": 13750,
     "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
       "us-govinfo-plaw"
     ]
@@ -471,8 +479,8 @@
     "title": "Public Law 119 - 148 - An act to expand the sharing of information with respect to suspected violations of intellectual property rights in trade.",
     "url": "https://www.govinfo.gov/app/details/PLAW-119publ148",
     "native_id": "PLAW-119publ148",
-    "published_at": "2026-12-07T21:03:57+00:00",
-    "published_raw": "Mon, 07 Dec 2026 21:03:57 +0000",
+    "published_at": "2026-12-08T17:01:00+00:00",
+    "published_raw": "Tue, 08 Dec 2026 17:01:00 +0000",
     "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
     "source_metadata": {
       "document_type": "public_law",
@@ -486,57 +494,112 @@
     "primary_source_id": "us-govinfo-plaw",
     "n": 13751,
     "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
       "us-govinfo-plaw"
     ]
   },
   {
-    "title": "Providing Submissions in Electronic Format — Postmarketing Safety Reports",
-    "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports",
-    "native_id": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports",
-    "published_at": "2026-12-07T18:24:27+00:00",
-    "published_raw": "Mon, 07 Dec 2026 13:24:27 EST",
-    "summary": "Providing Submissions in Electronic Format — Postmarketing Safety Reports",
+    "title": "HKMA announces the introduction of Offshore Renminbi (RMB) 7-day Liquidity Tender Facility",
+    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261207-3/",
+    "native_id": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261207-3/",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "published_raw": "2026-12-07",
+    "issuer": "Hong Kong Monetary Authority",
+    "summary": "",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
+      "issuer": "Hong Kong Monetary Authority",
+      "jurisdiction": "HK",
+      "family": "monetary_and_supervisory"
     },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 14271,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "primary_source_id": "hk-hkma-public-press",
+    "n": 14462,
+    "first_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
-      "us-fda-5696b24295"
+      "hk-hkma-public-press"
     ]
   },
   {
-    "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
-    "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
-    "native_id": "{421C3EB4-5C60-46A5-8426-4FDED04E1277}",
-    "published_at": "2026-12-07T08:30:00+00:00",
-    "published_raw": "Mon, 07 Dec 2026 08:30:00 Z",
-    "summary": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+    "title": "MAA regulatory notices (RN)",
+    "url": "https://www.gov.uk/government/publications/maa-regulatory-notices-rn",
+    "native_id": "/government/publications/maa-regulatory-notices-rn",
+    "published_at": "2026-12-08T15:27:15+00:00",
+    "published_raw": "2026-12-08T15:27:15Z",
+    "document_type": "regulation",
+    "issuer": "Ministry of Defence; Military Aviation Authority",
+    "issuer_ids": [
+      "uk-gov:ministry-of-defence",
+      "uk-gov:military-aviation-authority"
+    ],
+    "summary": "RNs will be issued by the MAA to notify changes in MAA owned process, or provide operational or engineering guidance.",
     "source_metadata": {
-      "document_type": "official_announcement",
+      "document_type": "regulation",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Bank of England",
+      "issuer": "Ministry of Defence; Military Aviation Authority",
       "jurisdiction": "UK",
-      "family": "monetary_and_supervisory"
+      "family": "typed_government_documents"
     },
-    "primary_source_id": "uk-boe-4feb372611",
-    "n": 14445,
-    "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "primary_source_id": "uk-govuk-regulation",
+    "n": 14469,
+    "first_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
-      "uk-boe-4feb372611"
+      "uk-govuk-regulation"
+    ]
+  },
+  {
+    "title": "S. 233 (ENR) - Donna M. Doss Memorial Act of 2021",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117s233enr",
+    "native_id": "BILLS-117s233enr",
+    "published_at": "2026-12-08T17:01:00+00:00",
+    "published_raw": "Tue, 08 Dec 2026 17:01:00 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 14498,
+    "first_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 2126 (ENR) - An Act To designate the Federal Office Building located at 308 W. 21st Street in Cheyenne, Wyoming, as the \"Louisa Swain Federal Office Building\", and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117s2126enr",
+    "native_id": "BILLS-117s2126enr",
+    "published_at": "2026-12-08T17:01:00+00:00",
+    "published_raw": "Tue, 08 Dec 2026 17:01:00 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 14499,
+    "first_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
     ]
   }
 ]

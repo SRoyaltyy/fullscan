@@ -1,5 +1,758 @@
 [
   {
+    "title": "UK's steel trade measure from 1 July 2026",
+    "url": "https://www.gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026",
+    "native_id": "/government/publications/uks-steel-trade-measure-from-1-july-2026",
+    "published_at": "2026-12-08T18:00:02+00:00",
+    "published_raw": "2026-12-08T18:00:02Z",
+    "document_type": "decision",
+    "issuer": "Department for Business, Innovation, Science and Trade; Department for Business and Trade",
+    "issuer_ids": [
+      "uk-gov:department-for-business-innovation-science-and-trade",
+      "uk-gov:department-for-business-and-trade"
+    ],
+    "summary": "Details about a new steel trade measure from 1 July 2026, which limits tariff-free steel import quota volumes.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Department for Business, Innovation, Science and Trade; Department for Business and Trade",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 8273,
+    "first_seen": "2026-11-03T20:18:37.164529+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "DCPD-202600731 - Remarks at a Campaign Rally for North Carolina Republican Candidates in Greenville, North Carolina",
+    "url": "https://www.govinfo.gov/app/details/DCPD-202600731",
+    "native_id": "DCPD-202600731",
+    "published_at": "2026-12-08T17:28:00+00:00",
+    "published_raw": "Tue, 08 Dec 2026 17:28:00 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "presidential_document",
+      "document_stage": "presidential_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Compilation of Presidential Documents",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-dcpd",
+    "n": 14715,
+    "first_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "us-govinfo-dcpd"
+    ]
+  },
+  {
+    "title": "David Lammy - former Deputy Prime Minister, Lord Chancellor and Secretary of State for Justice, Ministry of Justice - advice under the Business Appointment Rules",
+    "url": "https://www.gov.uk/government/publications/david-lammy-former-deputy-prime-minister-lord-chancellor-and-secretary-of-state-for-justice-ministry-of-justice-advice-under-the-business-appointment-",
+    "native_id": "/government/publications/david-lammy-former-deputy-prime-minister-lord-chancellor-and-secretary-of-state-for-justice-ministry-of-justice-advice-under-the-business-appointment-",
+    "published_at": "2026-12-08T17:02:41+00:00",
+    "published_raw": "2026-12-08T17:02:41Z",
+    "document_type": "decision",
+    "issuer": "Independent Adviser on Ministerial Standards",
+    "issuer_ids": [
+      "uk-gov:independent-adviser-on-ministers-interests"
+    ],
+    "summary": "Advice provided to The Rt Hon David Lammy MP, former Deputy Prime Minister, Lord Chancellor and Secretary of State for Justice at the Ministry of Justice, on appointments and employment taken up within two years of leaving office",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Independent Adviser on Ministerial Standards",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 8068,
+    "first_seen": "2026-11-02T22:20:55.750782+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 148 - An act to expand the sharing of information with respect to suspected violations of intellectual property rights in trade.",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ148",
+    "native_id": "PLAW-119publ148",
+    "published_at": "2026-12-08T17:01:00+00:00",
+    "published_raw": "Tue, 08 Dec 2026 17:01:00 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 13751,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 149 - Veterans' Compensation Cost-of-Living Adjustment Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ149",
+    "native_id": "PLAW-119publ149",
+    "published_at": "2026-12-08T17:01:00+00:00",
+    "published_raw": "Tue, 08 Dec 2026 17:01:00 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 13750,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 147 - Strengthening America's Turning Point Act",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ147",
+    "native_id": "PLAW-119publ147",
+    "published_at": "2026-12-08T17:01:00+00:00",
+    "published_raw": "Tue, 08 Dec 2026 17:01:00 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 13749,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Orphan registered medicinal products",
+    "url": "https://www.gov.uk/government/publications/orphan-registered-medicinal-products",
+    "native_id": "/government/publications/orphan-registered-medicinal-products",
+    "published_at": "2026-12-08T16:06:09+00:00",
+    "published_raw": "2026-12-08T16:06:09Z",
+    "document_type": "decision",
+    "issuer": "Medicines and Healthcare products Regulatory Agency",
+    "issuer_ids": [
+      "uk-gov:medicines-and-healthcare-products-regulatory-agency"
+    ],
+    "summary": "A list of authorised orphan medicinal products registered by the UK licensing authority.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Medicines and Healthcare products Regulatory Agency",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 4,
+    "first_seen": "2026-10-15T10:17:11.133023+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Deep Drilling Screening Directions – 2026",
+    "url": "https://www.gov.uk/government/publications/deep-drilling-screening-directions-2026",
+    "native_id": "/government/publications/deep-drilling-screening-directions-2026",
+    "published_at": "2026-12-08T15:24:16+00:00",
+    "published_raw": "2026-12-08T15:24:16Z",
+    "document_type": "decision",
+    "issuer": "Offshore Petroleum Regulator for Environment and Decommissioning",
+    "issuer_ids": [
+      "uk-gov:offshore-petroleum-regulator-for-environment-and-decommissioning"
+    ],
+    "summary": "Screening Directions",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Offshore Petroleum Regulator for Environment and Decommissioning",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 3303,
+    "first_seen": "2026-10-16T10:36:18.842579+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Teacher misconduct panel outcome: Mr Peter Roberts",
+    "url": "https://www.gov.uk/government/publications/teacher-misconduct-panel-outcome-mr-peter-roberts",
+    "native_id": "/government/publications/teacher-misconduct-panel-outcome-mr-peter-roberts",
+    "published_at": "2026-12-08T14:03:52+00:00",
+    "published_raw": "2026-12-08T14:03:52Z",
+    "document_type": "decision",
+    "issuer": "Teaching Regulation Agency",
+    "issuer_ids": [
+      "uk-gov:teaching-regulation-agency"
+    ],
+    "summary": "Professional conduct panel outcome, including decision and reasons.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Teaching Regulation Agency",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 12285,
+    "first_seen": "2026-11-24T23:02:21.350972+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Company Names Tribunal undefended decisions and orders",
+    "url": "https://www.gov.uk/government/publications/company-names-tribunal-undefended-decisions-and-orders",
+    "native_id": "/government/publications/company-names-tribunal-undefended-decisions-and-orders",
+    "published_at": "2026-12-08T13:52:42+00:00",
+    "published_raw": "2026-12-08T13:52:42Z",
+    "document_type": "decision",
+    "issuer": "Company Names Tribunal",
+    "issuer_ids": [
+      "uk-gov:company-names-tribunal"
+    ],
+    "summary": "Decisions and orders of the Company Names Tribunal - undefended.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Company Names Tribunal",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 2103,
+    "first_seen": "2026-10-15T12:16:32.997656+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Company Names Tribunal decision: Transact Client PVT Ltd",
+    "url": "https://www.gov.uk/government/publications/company-names-tribunal-decision-transact-client-pvt-ltd",
+    "native_id": "/government/publications/company-names-tribunal-decision-transact-client-pvt-ltd",
+    "published_at": "2026-12-08T13:52:11+00:00",
+    "published_raw": "2026-12-08T13:52:11Z",
+    "document_type": "decision",
+    "issuer": "Company Names Tribunal",
+    "issuer_ids": [
+      "uk-gov:company-names-tribunal"
+    ],
+    "summary": "Decision for applicant Integrated Financial Arrangements Ltd registration number 16451878 applicant successful.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Company Names Tribunal",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 14680,
+    "first_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "CW1 6XQ, Centrica Business Solutions (Generation) Limited: environmental permit issued - EPR/YP3524SR/A001",
+    "url": "https://www.gov.uk/government/publications/cw1-6xq-centrica-business-solutions-generation-limited-environmental-permit-issued-epryp3524sra001",
+    "native_id": "/government/publications/cw1-6xq-centrica-business-solutions-generation-limited-environmental-permit-issued-epryp3524sra001",
+    "published_at": "2026-12-08T12:57:06+00:00",
+    "published_raw": "2026-12-08T12:57:06Z",
+    "document_type": "decision",
+    "issuer": "Environment Agency",
+    "issuer_ids": [
+      "uk-gov:environment-agency"
+    ],
+    "summary": "View the permit issued for Crewe CHP Plant, Crewe under the Industrial Emissions Directive.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Environment Agency",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 14681,
+    "first_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "CIL Appeal 1895626 — 21 October 26 — extensions to building",
+    "url": "https://www.gov.uk/government/publications/cil-appeal-1895626-21-october-26-extensions-to-building",
+    "native_id": "/government/publications/cil-appeal-1895626-21-october-26-extensions-to-building",
+    "published_at": "2026-12-08T09:30:07+00:00",
+    "published_raw": "2026-12-08T09:30:07Z",
+    "document_type": "decision",
+    "issuer": "HM Revenue & Customs",
+    "issuer_ids": [
+      "uk-gov:hm-revenue-customs"
+    ],
+    "summary": "Data centre alterations to north and south façades, infill of reception atrium, installation of new flues and plant, upgrade of rooftop chillers and associated works.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "HM Revenue & Customs",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 14683,
+    "first_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "CIL Appeal 1890217 — 29 October 26 — buildings changed to new homes",
+    "url": "https://www.gov.uk/government/publications/cil-appeal-1890217-29-october-26-buildings-changed-to-new-homes",
+    "native_id": "/government/publications/cil-appeal-1890217-29-october-26-buildings-changed-to-new-homes",
+    "published_at": "2026-12-08T09:30:07+00:00",
+    "published_raw": "2026-12-08T09:30:07Z",
+    "document_type": "decision",
+    "issuer": "HM Revenue & Customs",
+    "issuer_ids": [
+      "uk-gov:hm-revenue-customs"
+    ],
+    "summary": "Change of use of existing buildings to provide new homes (Use Class C3), together with internal and external works to the buildings, landscaping, etc.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "HM Revenue & Customs",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 14682,
+    "first_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "CIL Appeal 1896917 — 07 October 26 — conversion to 4 flats",
+    "url": "https://www.gov.uk/government/publications/cil-appeal-1896917-07-october-26-conversion-to-4-flats",
+    "native_id": "/government/publications/cil-appeal-1896917-07-october-26-conversion-to-4-flats",
+    "published_at": "2026-12-08T09:30:06+00:00",
+    "published_raw": "2026-12-08T09:30:06Z",
+    "document_type": "decision",
+    "issuer": "HM Revenue & Customs",
+    "issuer_ids": [
+      "uk-gov:hm-revenue-customs"
+    ],
+    "summary": "Conversion of dwellinghouse into 4 self-contained flats, alterations to front and rear fenestration, alteration to roof of first-floor side extension.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "HM Revenue & Customs",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 14684,
+    "first_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Special Local Regulations Northern California and Lake Tahoe Area Annual Fireworks Events; Sausalito Lighted Boat Parade Fireworks, Sausalito, CA",
+    "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24824/special-local-regulations-northern-california-and-lake-tahoe-area-annual-fireworks-events-sausalito",
+    "native_id": "2026-24824",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "published_raw": "2026-12-08",
+    "document_type": "Rule",
+    "issuer": "Homeland Security Department; Coast Guard",
+    "issuer_ids": [
+      "us-fr:227",
+      "us-fr:53"
+    ],
+    "summary": "The Coast Guard will enforce the special local regulations for the Sausalito Lighted Boat Parade Fireworks on December 12, 2026, to provide for the safety of life on navigable waterways during this event. Our regulation for marine events within Northern California identifies this regulated area in Sausalito, CA. During the enforcement period, unauthorized persons or vessels are prohibited from entering into, transiting through, or loitering or anchoring in the regulated area, unless authorized by the designated Patrol Commander or other Federal, State, or local law enforcement agencies on scene to assist the Coast Guard in enforcing the regulated area.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24824.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Homeland Security Department; Coast Guard",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 14648,
+    "first_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Oranges and Grapefruit Grown in Lower Rio Grande Valley in Texas; Increased Assessment Rate",
+    "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24827/oranges-and-grapefruit-grown-in-lower-rio-grande-valley-in-texas-increased-assessment-rate",
+    "native_id": "2026-24827",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "published_raw": "2026-12-08",
+    "document_type": "Rule",
+    "issuer": "Agriculture Department; Agricultural Marketing Service",
+    "issuer_ids": [
+      "us-fr:12",
+      "us-fr:9"
+    ],
+    "summary": "This final rule implements a recommendation from the Texas Valley Citrus Committee to increase the assessment rate established for the 2025-2026 fiscal period and subsequent fiscal periods from $0.04 to $0.07 per 7/10-bushel carton or equivalent of oranges and grapefruit grown in Texas. The assessment rate will remain in effect indefinitely unless modified, suspended, or terminated.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24827.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Agriculture Department; Agricultural Marketing Service",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 14645,
+    "first_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Rescission of the Western Order Regulation",
+    "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24833/rescission-of-the-western-order-regulation",
+    "native_id": "2026-24833",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "published_raw": "2026-12-08",
+    "document_type": "Rule",
+    "issuer": "Agriculture Department; Agricultural Marketing Service",
+    "issuer_ids": [
+      "us-fr:12",
+      "us-fr:9"
+    ],
+    "summary": "This action removes the implementing regulation for the Federal milk marketing order, \"Milk in the Western Marketing Area.\" This milk marketing order was terminated on April 1, 2004, and its implementing regulation is obsolete. Removing the regulation will provide transparency and may reduce confusion for dairy producers, handlers, and other stakeholders.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24833.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Agriculture Department; Agricultural Marketing Service",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 14639,
+    "first_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Sunlamp Products; Amendment to Performance Standard",
+    "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24834/sunlamp-products-amendment-to-performance-standard",
+    "native_id": "2026-24834",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "published_raw": "2026-12-08",
+    "document_type": "Rule",
+    "issuer": "Health and Human Services Department; Food and Drug Administration",
+    "issuer_ids": [
+      "us-fr:221",
+      "us-fr:199"
+    ],
+    "summary": "The Food and Drug Administration (FDA, we, or the Agency) is issuing a final rule to amend the electronic product performance standard for sunlamp products and ultraviolet (UV) lamps intended for use in these products. The standard was last substantively amended in 1985, and this action will improve consumer safety by requiring more effective communication about the risks posed by these products. These amendments will also reduce risks to consumers by modernizing technical requirements to reflect current science and by adopting and incorporating by reference standards from the International Electrotechnical Commission (IEC).",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24834.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Health and Human Services Department; Food and Drug Administration",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 14638,
+    "first_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "American Security Drone Act of 2023; Unmanned Aircraft System (UAS) List of Associated Elements",
+    "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24845/american-security-drone-act-of-2023-unmanned-aircraft-system-uas-list-of-associated-elements",
+    "native_id": "2026-24845",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "published_raw": "2026-12-08",
+    "document_type": "Rule",
+    "issuer": "Federal Acquisition Security Council",
+    "issuer_ids": [
+      "us-fr:628"
+    ],
+    "summary": "The American Security Drone Act of 2023 restricts the ability of Federal agencies and recipients of Federal funding to procure or operate an unmanned aircraft (UA) or associated elements (collectively \"unmanned aircraft system (UAS)\") manufactured or assembled by certain foreign entities. This interim rule establishes the list of items that constitute \"associated elements\" subject to the Act's restrictions, and so helps to ensure that no Federal funds are used to buy or operate UAS that pose national security risks.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24845.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Acquisition Security Council",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 14627,
+    "first_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Atlantic Highly Migratory Species; Atlantic Bluefin Tuna Fisheries; Closure of the General Category December Fishery for 2026",
+    "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24872/atlantic-highly-migratory-species-atlantic-bluefin-tuna-fisheries-closure-of-the-general-category",
+    "native_id": "2026-24872",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "published_raw": "2026-12-08",
+    "document_type": "Rule",
+    "issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
+    "issuer_ids": [
+      "us-fr:54",
+      "us-fr:361"
+    ],
+    "summary": "NMFS closes the General category fishery for Atlantic bluefin tuna (BFT) for the remainder of the December time period. The General category may only retain, possess, or land large medium and giant (i.e., measuring 73 inches (185 centimeters (cm) curved fork length (CFL) or greater) BFT when the fishery is open. This action applies to Atlantic Tunas General category (commercial) permitted vessels and Atlantic highly migratory species (HMS) Charter/Headboat permitted vessels with a commercial sale endorsement when fishing commercially for BFT. During the closure, fishermen aboard General category permitted vessels and HMS Charter/Headboat permitted vessels may tag and release BFT of all sizes, subject to the requirements of the catch- and-release and tag-and-release programs. On January 1, 2027, the fishery will reopen automatically for the January through March 2027 time period.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24872.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 14601,
+    "first_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Imposition of Special Measure Prohibiting Certain Transmittal of Funds Involving MEXC Global; Extension of Effective Date",
+    "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24887/imposition-of-special-measure-prohibiting-certain-transmittal-of-funds-involving-mexc-global",
+    "native_id": "2026-24887",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "published_raw": "2026-12-08",
+    "document_type": "Rule",
+    "issuer": "Treasury Department; Financial Crimes Enforcement Network",
+    "issuer_ids": [
+      "us-fr:497",
+      "us-fr:194"
+    ],
+    "summary": "FinCEN is issuing notice of an order amending its November 2026 order prohibiting certain transmittals of funds involving MEXC Global, a financial institution operating outside of the United States determined to be of primary money laundering concern in connection with Russian illicit finance. This order extends the effective date of the prior order by 30 days, to January 9, 2027.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24887.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Treasury Department; Financial Crimes Enforcement Network",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 14587,
+    "first_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Impact Aid Programs; Corrections",
+    "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24891/impact-aid-programs-corrections",
+    "native_id": "2026-24891",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "published_raw": "2026-12-08",
+    "document_type": "Rule",
+    "issuer": "Education Department",
+    "issuer_ids": [
+      "us-fr:126"
+    ],
+    "summary": "The U.S. Department of Education (Department) is correcting technical and typographical errors in the preamble and regulatory text of a final rule published in the Federal Register on October 8, 2026, (91 FR 64268), This document also makes corresponding correcting amendments to 34 CFR part 222. These corrections do not change the substance or effect of the final regulations or impose new regulatory, recordkeeping, or reporting requirements.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24891.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Education Department",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 14585,
+    "first_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Presidential Determination Pursuant to Section 907 of the FREEDOM Support Act",
+    "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24970/presidential-determination-pursuant-to-section-907-of-the-freedom-support-act",
+    "native_id": "2026-24970",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "published_raw": "2026-12-08",
+    "document_type": "Presidential Document",
+    "issuer": "Executive Office of the President",
+    "issuer_ids": [
+      "us-fr:538"
+    ],
+    "summary": "",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24970.pdf",
+    "source_metadata": {
+      "document_type": "Presidential Document",
+      "document_stage": "presidential_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Executive Office of the President",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 14581,
+    "first_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Granting Pardon to Joe Louis",
+    "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24997/granting-pardon-to-joe-louis",
+    "native_id": "2026-24997",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "published_raw": "2026-12-08",
+    "document_type": "Presidential Document",
+    "issuer": "Executive Office of the President",
+    "issuer_ids": [
+      "us-fr:538"
+    ],
+    "summary": "",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24997.pdf",
+    "source_metadata": {
+      "document_type": "Presidential Document",
+      "document_stage": "presidential_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Executive Office of the President",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 14580,
+    "first_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Automatic Enrollment Requirements Under Section 414A",
+    "url": "https://www.federalregister.gov/documents/2026/12/08/C1-2026-23530/automatic-enrollment-requirements-under-section-414a",
+    "native_id": "C1-2026-23530",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "published_raw": "2026-12-08",
+    "document_type": "Rule",
+    "issuer": "Treasury Department; Internal Revenue Service",
+    "issuer_ids": [
+      "us-fr:497",
+      "us-fr:254"
+    ],
+    "summary": "",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/C1-2026-23530.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Treasury Department; Internal Revenue Service",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 14579,
+    "first_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
     "title": "DCPD-202600717 - Remarks and an Exchange With Reporters Prior to Departure for Dalton, Georgia",
     "url": "https://www.govinfo.gov/app/details/DCPD-202600717",
     "native_id": "DCPD-202600717",
@@ -18,81 +771,9 @@
     "primary_source_id": "us-govinfo-dcpd",
     "n": 12294,
     "first_seen": "2026-11-24T23:02:21.350972+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
       "us-govinfo-dcpd"
-    ]
-  },
-  {
-    "title": "Public Law 119 - 148 - An act to expand the sharing of information with respect to suspected violations of intellectual property rights in trade.",
-    "url": "https://www.govinfo.gov/app/details/PLAW-119publ148",
-    "native_id": "PLAW-119publ148",
-    "published_at": "2026-12-07T21:03:57+00:00",
-    "published_raw": "Mon, 07 Dec 2026 21:03:57 +0000",
-    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "public_law",
-      "document_stage": "law_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Public and Private Laws",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-plaw",
-    "n": 13751,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
-    "source_ids": [
-      "us-govinfo-plaw"
-    ]
-  },
-  {
-    "title": "Public Law 119 - 149 - Veterans' Compensation Cost-of-Living Adjustment Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/PLAW-119publ149",
-    "native_id": "PLAW-119publ149",
-    "published_at": "2026-12-07T21:03:57+00:00",
-    "published_raw": "Mon, 07 Dec 2026 21:03:57 +0000",
-    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "public_law",
-      "document_stage": "law_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Public and Private Laws",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-plaw",
-    "n": 13750,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
-    "source_ids": [
-      "us-govinfo-plaw"
-    ]
-  },
-  {
-    "title": "Public Law 119 - 147 - Strengthening America's Turning Point Act",
-    "url": "https://www.govinfo.gov/app/details/PLAW-119publ147",
-    "native_id": "PLAW-119publ147",
-    "published_at": "2026-12-07T21:03:57+00:00",
-    "published_raw": "Mon, 07 Dec 2026 21:03:57 +0000",
-    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "public_law",
-      "document_stage": "law_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Public and Private Laws",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-plaw",
-    "n": 13749,
-    "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
-    "source_ids": [
-      "us-govinfo-plaw"
     ]
   },
   {
@@ -119,7 +800,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 13728,
     "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -148,7 +829,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 2102,
     "first_seen": "2026-10-15T12:16:32.997656+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -177,7 +858,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 14464,
     "first_seen": "2026-12-08T02:59:53.668577+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -206,7 +887,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 14465,
     "first_seen": "2026-12-08T02:59:53.668577+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -235,7 +916,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 14466,
     "first_seen": "2026-12-08T02:59:53.668577+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -264,7 +945,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 14467,
     "first_seen": "2026-12-08T02:59:53.668577+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -294,7 +975,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14395,
     "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -325,7 +1006,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14394,
     "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -356,7 +1037,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14393,
     "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -387,7 +1068,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14391,
     "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -418,7 +1099,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14389,
     "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -449,7 +1130,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14388,
     "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -479,7 +1160,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14362,
     "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -510,7 +1191,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14358,
     "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -541,7 +1222,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14339,
     "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -572,7 +1253,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14338,
     "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
       "us-federal-register"
     ]

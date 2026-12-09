@@ -1,8 +1,8 @@
 [
   {
-    "title": "USITC Submits Report to President Recommending Certain Modifications to the Harmonized Tariff Schedule Nomenclature",
-    "url": "https://www.usitc.gov/press_room/news_release/2026/er1207_69607.htm",
-    "native_id": "https://www.usitc.gov/press_room/news_release/2026/er1207_69607.htm",
+    "title": "USITC Institutes Section 337 Investigation of Certain Electronic Control Units and Products Containing the Same",
+    "url": "https://www.usitc.gov/press_room/news_release/2026/er1208_69625.htm",
+    "native_id": "https://www.usitc.gov/press_room/news_release/2026/er1208_69625.htm",
     "published_at": null,
     "published_raw": null,
     "summary": "",
@@ -16,20 +16,141 @@
       "family": "trade_and_judicial"
     },
     "primary_source_id": "us-itc-index",
-    "n": 14533,
-    "first_seen": "2026-12-08T02:59:53.668577+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "n": 14758,
+    "first_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
       "us-itc-index"
     ]
   },
   {
-    "title": "Hubbard's Advertising Agency, Inc., Licensee of WLLL(AM), Lynchburg, Virginia",
-    "url": "https://www.fcc.gov/edoc/427751",
-    "native_id": "427751",
+    "title": "USITC Makes Determinations In Five-Year (Sunset) Reviews Concerning Potassium Phosphate Salts From China",
+    "url": "https://www.usitc.gov/press_room/news_release/2026/er1208_69615.htm",
+    "native_id": "https://www.usitc.gov/press_room/news_release/2026/er1208_69615.htm",
+    "published_at": null,
+    "published_raw": null,
+    "summary": "",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "United States International Trade Commission",
+      "jurisdiction": "US",
+      "family": "trade_and_judicial"
+    },
+    "primary_source_id": "us-itc-index",
+    "n": 14759,
+    "first_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "us-itc-index"
+    ]
+  },
+  {
+    "title": "USITC Institutes Section 337 Investigation of Certain Dynamic Random Access Memory (DRAM) Devices and NAND Flash Memory Devices, Products Containing the Same, and Components Thereof",
+    "url": "https://www.usitc.gov/press_room/news_release/2026/er1208_69624.htm",
+    "native_id": "https://www.usitc.gov/press_room/news_release/2026/er1208_69624.htm",
+    "published_at": null,
+    "published_raw": null,
+    "summary": "",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "United States International Trade Commission",
+      "jurisdiction": "US",
+      "family": "trade_and_judicial"
+    },
+    "primary_source_id": "us-itc-index",
+    "n": 14760,
+    "first_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "us-itc-index"
+    ]
+  },
+  {
+    "title": "FCC Provides Guidance to Help Holiday Shoppers Keep Carts Clean and Avoid Scams",
+    "url": "https://www.fcc.gov/edoc/427908",
+    "native_id": "427908",
     "published_at": null,
     "published_raw": "",
-    "summary": "The Media Bureau and the Office of Managing Director revoke the license of Hubbard's Advertising Agency Station WLLL(AM), Lynchburg, Virginia, for failure to pay delinquent regulatory fees or show cause why payment should be waived or deferred.",
+    "summary": "FCC provides guidance to help holiday shoppers keep carts clean and avoid scams. Consumer tips include how to shop for safe technology, helping family and friends set up call blocking, and sharing the latest robocall scam news.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — News Releases",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-685c5e7dd2",
+    "n": 14787,
+    "first_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "us-fcc-685c5e7dd2"
+    ]
+  },
+  {
+    "title": "FCC Suspends Convicted Fraudster from USF Programs",
+    "url": "https://www.fcc.gov/edoc/427915",
+    "native_id": "427915",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — News Releases",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-685c5e7dd2",
+    "n": 14788,
+    "first_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "us-fcc-364d1b4932",
+      "us-fcc-685c5e7dd2"
+    ]
+  },
+  {
+    "title": "Commissioner Trusty Announces Staff Changes",
+    "url": "https://www.fcc.gov/edoc/428055",
+    "native_id": "428055",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — News Releases",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-685c5e7dd2",
+    "n": 14789,
+    "first_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "source_ids": [
+      "us-fcc-685c5e7dd2"
+    ]
+  },
+  {
+    "title": "Notice of Suspension Issued, Krandon Wenger",
+    "url": "https://www.fcc.gov/edoc/427895",
+    "native_id": "427895",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "FCC Enforcement Bureau suspends Krandon Wenger from participating in activities related to universal service support mechanisms, and begins debarment proceedings.",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -40,179 +161,84 @@
       "family": "telecom_rules_and_licences"
     },
     "primary_source_id": "us-fcc-eeb7d739be",
-    "n": 14547,
-    "first_seen": "2026-12-08T02:59:53.668577+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "n": 14790,
+    "first_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
+      "us-fcc-364d1b4932",
       "us-fcc-eeb7d739be"
     ]
   },
   {
-    "title": "Table of FM Allotments, Various Locations",
-    "url": "https://www.fcc.gov/edoc/427753",
-    "native_id": "427753",
+    "title": "Dustin G. Bailey and Carmen Bailey Mackey, Center, Texas",
+    "url": "https://www.fcc.gov/edoc/427714",
+    "native_id": "427714",
     "published_at": null,
     "published_raw": "",
-    "summary": "Media Bureau reinstates certain FM channels in various communities as vacant FM allotments.",
+    "summary": "Notice of Illegal Pirate Radio Broadcasting issued following investigation of a complaint about an unlicensed FM broadcast station operating on frequency 95.1 MHz in Center, Texas",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Orders",
+      "issuer": "Federal Communications Commission — Enforcement Bureau",
       "jurisdiction": "US",
       "family": "telecom_rules_and_licences"
     },
-    "primary_source_id": "us-fcc-eeb7d739be",
-    "n": 14548,
-    "first_seen": "2026-12-08T02:59:53.668577+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "primary_source_id": "us-fcc-364d1b4932",
+    "n": 14791,
+    "first_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
-      "us-fcc-eeb7d739be"
+      "us-fcc-364d1b4932"
     ]
   },
   {
-    "title": "2027 Modification of Average Schedule Universal Service Support Formula",
-    "url": "https://www.fcc.gov/edoc/427757",
-    "native_id": "427757",
+    "title": "In the Matter of Nueva Vida/New Life Assembly, Licensee of Station KRQP-LP, Arlington, Texas",
+    "url": "https://www.fcc.gov/edoc/427713",
+    "native_id": "427713",
     "published_at": null,
     "published_raw": "",
-    "summary": "The Wireline Competition Bureau approves NECA's proposed HCLS formula for 2027.",
+    "summary": "Notice of Violation issued for violation(s) as noted in the attached.",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Orders",
+      "issuer": "Federal Communications Commission — Enforcement Bureau",
       "jurisdiction": "US",
       "family": "telecom_rules_and_licences"
     },
-    "primary_source_id": "us-fcc-eeb7d739be",
-    "n": 14549,
-    "first_seen": "2026-12-08T02:59:53.668577+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "primary_source_id": "us-fcc-364d1b4932",
+    "n": 14792,
+    "first_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
-      "us-fcc-eeb7d739be"
+      "us-fcc-364d1b4932"
     ]
   },
   {
-    "title": "Actions",
-    "url": "https://www.fcc.gov/edoc/427744",
-    "native_id": "427744",
+    "title": "Minister AKAZAWA Holds Meeting with H.E. Badr bin Hamad Al BUSAIDI, Foreign Minister of the Sultanate of Oman, and H.E. Ms. Asila Nasser Zaid AL KIYUMI, Ambassador of the Sultanate of Oman to Japan",
+    "url": "https://www.meti.go.jp/english/press/2026/11/20261126002.html",
+    "native_id": "https://www.meti.go.jp/english/press/2026/11/20261126002.html",
     "published_at": null,
-    "published_raw": "",
-    "summary": ".",
+    "published_raw": null,
+    "summary": "",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
+      "issuer": "Japan Ministry of Economy Trade and Industry",
+      "jurisdiction": "JP",
+      "family": "trade_and_industry_policy"
     },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14550,
-    "first_seen": "2026-12-08T02:59:53.668577+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
+    "primary_source_id": "jp-meti-index",
+    "n": 14826,
+    "first_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-09T00:08:04.100343+00:00",
     "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Applications",
-    "url": "https://www.fcc.gov/edoc/427745",
-    "native_id": "427745",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14551,
-    "first_seen": "2026-12-08T02:59:53.668577+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "KVMD Market Modification Public Notice",
-    "url": "https://www.fcc.gov/edoc/427748",
-    "native_id": "427748",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14552,
-    "first_seen": "2026-12-08T02:59:53.668577+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Pleadings",
-    "url": "https://www.fcc.gov/edoc/427743",
-    "native_id": "427743",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14553,
-    "first_seen": "2026-12-08T02:59:53.668577+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Erratum - Wireline Competition Bureau Releases the 2027 Telecommunications Reporting Worksheets and Accompanying Instructions",
-    "url": "https://www.fcc.gov/edoc/427730",
-    "native_id": "427730",
-    "published_at": null,
-    "published_raw": "",
-    "summary": "Issued an Erratum correcting a Public Notice, DA 26-1263, released on November 23, 2026",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 14554,
-    "first_seen": "2026-12-08T02:59:53.668577+00:00",
-    "last_seen": "2026-12-08T02:59:53.668577+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
+      "jp-meti-index"
     ]
   }
 ]
