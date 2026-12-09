@@ -1,0 +1,2326 @@
+{
+  "generated_at": "2026-12-09T05:32:04.421505-05:00",
+  "hours": 48,
+  "raw_headlines": 6818,
+  "news_source": "local_files:empty+free_intake",
+  "news_mode": "on",
+  "unique_events": 6,
+  "universe_rows": 5565,
+  "interactions": [
+    "INTERACTION: AI chip demand (bullish) vs solar/semi tariff (bearish) → net semis mixed; prefer not to double-count NVDA both ways without split.",
+    "INTERACTION: Weak labor is the driver of Fed path this window — treat as one rates cluster, not two independent scores."
+  ],
+  "reasoned_events": [
+    {
+      "event": "fed_rate_path",
+      "headline_count": 368,
+      "framework": {
+        "keep": "keep",
+        "us_relevance": "high",
+        "us_relevance_why": "Discount rate / risk appetite for all US duration and banks",
+        "channel": "rates",
+        "geography": "us_domestic",
+        "severity": "regime",
+        "horizon": "1d-1w",
+        "action_object": "spx",
+        "action_object_detail": "SPX beta + rate-sensitive baskets (not a single stock thesis)",
+        "polarity": "hawkish",
+        "polarity_why": "hawkish language dominant",
+        "confidence": 0.9,
+        "drop_reason": "",
+        "notes": [
+          "headline_count=368 supports non-noise severity",
+          "rates polarity=hawkish"
+        ]
+      },
+      "mechanism": "Discount-rate channel: hawkish (hikes / higher-for-longer) pressures long-duration growth and rate-sensitive REITs, mixed for banks via curve; dovish (cuts / cooling hike odds) inverts those duration sides and often supports gold. Labor prints move Fed path expectations without being a ‘jobs ETF’ trade.",
+      "amp_damp": "Sides flip on dovish vs hawkish; unknown polarity → no hard book",
+      "mean_revert": "after FOMC / next print",
+      "taxonomy": [
+        "Institutional policy (Fed rate cut, QE, stimulus)",
+        "Rate hike/monetary tightening/liquidity withdrawal"
+      ],
+      "evidence": [
+        {
+          "title": "E-mini S&P 500 futures fell 1% ahead of December FOMC decision. - CME Group",
+          "source": "lane_factor_impulse",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOczJEcmVtVW14VE9mVTduREJacE1hMU5Nb3d1bjdHYVFUcmZwbks1RDF3dy1uQUlpdUhrV01oclFDWVNpSDRtRGNNRFNJSFAwNHhzcDhTdzdzemlXRXRDcG5rdkpVSHNlbC1SSkR4SFllR19IM3BHNzdORUE4WFp3UXE4SF8tUHNEX3dwSjVuTU1EVTFYNnM0QUpybDdIU0VueVR2Rl9vdlB5REJ2NDFJ?oc=5",
+          "published_at": "2026-12-09T07:09:52+00:00"
+        },
+        {
+          "title": "FOMC meeting in focus - FXStreet",
+          "source": "topic_fed",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xSi1iaU1xeTU4cmdIU2NHX2s3d3VsR2dhZnk5V0FNekNVMGlsY3RyX2hYNWJZZ0lPQThnWnVWdUt3cVY0OVlTOVh6Rk02LTNTbHU0bHJxdjNYWWUwS2ZwVHlpT2ZRelRPYW1OTEZ1MXJ0NWpySHBB?oc=5",
+          "published_at": "2026-12-09T06:45:00+00:00"
+        },
+        {
+          "title": "FOMC preview: What are markets pricing in ahead of the Fed decision later today? - investingLive",
+          "source": "topic_fed",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWnhUVjdFTjc4R2lLSFdZZ0V4RTJTLWM1cE5LcW4tQmh1S2Z5dGdEY25yYWlqbGVyYzRTSUxTaVJieW5fMzZKWjJ5WGMzWnlubzFnOGpWY3RTWWlKRGE0OV9xRzVsZjdHU0JBYUQ4Q2M1djVGSkw3SERzOUV2LW1iNEs4b3VwVk1veUNHaVhuNzlhdUtGVmRINFFWVk1EYVlxUjFLa3IyQ1dGLWgzc0V1Qldja2V3Zm9sRGZR?oc=5",
+          "published_at": "2026-12-09T05:43:49+00:00"
+        },
+        {
+          "title": "Silver forecast ahead of FOMC and CPI: XAG/USD tests key resistance - FOREX.com",
+          "source": "topic_fed",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWlZPdzY0RWJ4WXY4NGtZcEdQeExhZDRjMGprZGxrcXpuMkw4d1UycmFTaVJoOS1taURFTHNPZndjeFc5TERSOERNa3djTTlsd3J0LUJyc21mcGJqbW1pNVNJbVpyaFlBc2ZMejJib0QzdEVhd0o1bGRmN19oTnRJekotNHRQRlVlQ3VXcnhKRnFCdzQtUTdMS2o5NlNqNDI1QmU0QzVGblotVWVKSW80RTJXTQ?oc=5",
+          "published_at": "2026-12-09T05:25:49+00:00"
+        },
+        {
+          "title": "10-Year T-Note futures steady as yields hover near 5% pre-FOMC. - CME Group",
+          "source": "topic_fed",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPM2FHaTk1M2dlcnNaMDNfOGM1S1JNcGFNa2ZUa0p0ekNhc2ItTFdtdDVSSGhON2ZhQXMwX21Jb1U0TlRJalMzeTU3QWhfWThlZllnWjQ0dUxSTUMteUpPaTB5Qlh3b1h0YVllR3hsZHRKNEFMQ2FCMUZJMTlCVkl1bmpvNDE0c1NQek5YYW5vcm1aQm0yaU9KeGZ0bGVod3VXQmQzbElrWUtEa09NaFkyWjVEUGM0T2podmE5eXFQM0FoUktNVXhUbjNBWndLeVJqU0VDc2JqTm9IclhydHFHQ3lsVkJMNHd1LXlxTHhGQ05XOTIzUXktalhmX2Z5NldM?oc=5",
+          "published_at": "2026-12-09T05:17:31+00:00"
+        },
+        {
+          "title": "Silver Price Forecast: XAG/USD rises to near $45.50 despite Fed rate hike odds - FXStreet",
+          "source": "rss_google_macro",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOODFudWlVMFByQWV6YmZLcTAxejZ1QktoNzJIQ3FEeGwxcG81aVJRcU9ITnZ2SFJyeENZYnZrbFphM2hlbXQ1Yk5LbGxHR19FODhCZmFwNmJ2QmN5VFBNMVZPbDJ1cm1ubW5ZR18yV01vMU5LdnRYRzc2UDB4M1NjblhwTTlIOThlSXVPWGJKajlmQjdqbmJ6TnlFZFRwTTE4U013OEhVU2R0VTN5c2VlclAtX2JGdUZFa2c?oc=5",
+          "published_at": "2026-12-09T04:49:16+00:00"
+        },
+        {
+          "title": "South Korea shares decline ahead of FOMC; won gains - marketscreener.com",
+          "source": "topic_fed",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMVZQMmJuWkFMM3FaeVZHTjJIeERGc2otSmpEakktOXZUbkpOZDNhMWZYMEpKS1FNcHFGdktXeVRodU1NZm1EWmVDdXdLbGEyczljVFNzSk5YNjByV0hzY25DOFVmemhPV2hWWDljTll2ZnhSS194dnh5Tjh6TXdITXlNdTdDdTF0dU40bWNVNm1YZHNiOFdaRW5hQlE4SE5mOVNxUmZB?oc=5",
+          "published_at": "2026-12-09T03:21:23+00:00"
+        },
+        {
+          "title": "Quantum panic combined with interest rate hike expectations triggered a 22% plunge in BTC, igniting activity in perpetual futures markets. - Moomoo",
+          "source": "lane_factor_impulse",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQzR5V3VaZXI5U24xMlpvNlQ1dzVIN2JIemYzakZ4YW5Ib01HcXY5NVl2RlpfZlFYek1vZVhTOVdwYkRsYnFzSXJmQ1hMLWdQck13NDM2TTRNYkhCTTBEUlhuc0UtUFRIRnFFSnNyeldUZDFTZkkxdk9FbUg3WlBlVm1HUGRHckg3MVNYcURfUDNPS2ZRNDdLLUYtU3lZanVrWE9jSXZVcjJDcnJEWG94WDBTeDZMQQ?oc=5",
+          "published_at": "2026-12-09T01:18:09+00:00"
+        }
+      ]
+    },
+    {
+      "event": "hormuz_energy_risk",
+      "headline_count": 87,
+      "framework": {
+        "keep": "keep",
+        "us_relevance": "high",
+        "us_relevance_why": "Global oil chokepoint the US market prices daily (WTI/Brent, XLE, fuel costs)",
+        "channel": "risk",
+        "geography": "global_priced",
+        "severity": "regime",
+        "horizon": "1d-1w",
+        "action_object": "sector_etf",
+        "action_object_detail": "XLE long bias / airline basket short / optional SPX if risk-off",
+        "polarity": "mixed",
+        "polarity_why": "bullish upstream oil risk premium; bearish fuel-cost airlines",
+        "confidence": 0.92,
+        "drop_reason": "",
+        "notes": [
+          "headline_count=87 supports non-noise severity",
+          "transit/tanker/fuel language → higher severity"
+        ]
+      },
+      "mechanism": "Hormuz/Red Sea transit risk → oil risk premium → upstream producers benefit if price holds; airlines and other fuel-intensive transport are cost-shocked. Geography is global oil, but US E&P still price to WTI/Brent. Not a pure-gas trade.",
+      "amp_damp": "[+] real transit threat + oil up [−] rhetoric only, oil unchanged",
+      "mean_revert": "de-escalation / oil giveback",
+      "taxonomy": [
+        "Geopolitical event that hurts sector (sanctions, conflict disrupting supply chain)",
+        "Commodity price move favorable to the company"
+      ],
+      "evidence": [
+        {
+          "title": "Oil prices edge higher as Strait of Hormuz risks offset rising US inventories - Energy Update",
+          "source": "lane_regime_state",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOVo1OWpyY3lxYmRNYnZ5dlVRVUlmWjNWb0NESDFJU09jZkZBZU83MnlBU1BacVo1V1BkSHdES1NsN0JlMmlyN3dwcTdKRHhBZnM3b1lQLVZoN3FoOW1jRkJHdkwyb3dmdVF2ZVdlOHIzQktqbzR6X0VGU0hRdXhNRjZ2UFhPbE13WVFZYk80bk9heTdhU3B3X0FoR3NRWFhjYWpET0tYaTdsNWxfVm4w?oc=5",
+          "published_at": "2026-12-09T07:06:27+00:00"
+        },
+        {
+          "title": "Explainer: What's behind frequent tanker attacks in Strait of Hormuz - Xinhua",
+          "source": "topic_geopolitics",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vU1d3Rm04eXVwWFRJcThfNDMyM3RzRTRZME1TR2FRdjJ0QVFUN012YkNoRzUtQ3E1UW1jSENnRzV0aXZ4dVQyYTBfSHhKeGRibWh5eURCYUpqSHVhbkYzeU5LeXJpWDBBVjNFNEZfVExMbkZ1VG9wUE1iN1U?oc=5",
+          "published_at": "2026-12-09T04:57:15+00:00"
+        },
+        {
+          "title": "80 countries call to reopen Strait of Hormuz at UN - Riviera Maritime Media",
+          "source": "topic_geopolitics",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLVkxbkcwV1RKRzNnUTM3WElOMk5hOEZFU0FIXzBHSnBvVTBBVHY5ZlRrNXlDNWV5ZnJ3X3FtQzh4bURVVTZFNkwxeUtTcFp6dDVLTF8zd21UN1lRSi1CdFU0SWxnSFBZWUZYeGJ5RzJzX2VSTHBJRTFWRk10NXJmYkVzUkNwbVY5bmw3RWhjVnlpdEFGVFFHSGViUkd0d2piZWg2cUpFX210UUJSM3J0bkpBQnl1NXFUYUFHV0hhN1QtdF80QnRYNGpheGdNOUpW?oc=5",
+          "published_at": "2026-12-09T00:00:51+00:00"
+        },
+        {
+          "title": "Iranian lawmaker warns Tehran could cut undersea cables in Strait of Hormuz - Anadolu Ajansı",
+          "source": "topic_geopolitics",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR0oxTDVpZmlkNlRHZ3ZGMm1laUtlUk5VeDNHV2tSb3l3bzlOUE56NlhCUE5KeDR4aEVjVDBHNHR4OHZDNVBJX0htb2hyVlIwdlFySGszczlsdDJLdHQ2bkdvOE4yN1p3bENTZHNlYUdUSHpZdi1oZVJnbXZnMTYyYUJoSFhpdHhtMVpoVExEeWpOQ3lRZUpYTkxFODVLVkI0cmVEOXVFd3AyTFZhS0RIQXl4ZmJJSW5HQzdMZA?oc=5",
+          "published_at": "2026-12-08T23:46:18+00:00"
+        },
+        {
+          "title": "Iran Claims 7 Tankers Hit Strait Of Hormuz Mines, US Denies - https://houseofsaud.com/",
+          "source": "topic_geopolitics",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DUTd3UUc4Mk9QVWl6bHpreFNrVkNveTg5TkFZYUdETGJVa2MzNWd6Z0dYWmQtcFdDSjhBalcxdFZDVFBpQ1hJN1lQWkhsb3Q3ODd1YTJwMjdaVGcyMEJoeUh3QldOZFRUamZva1I5TGdMSDk1R09vSmhn?oc=5",
+          "published_at": "2026-12-08T23:45:38+00:00"
+        },
+        {
+          "title": "US Treasury Secretary Says Blockade Will Cut Off All Iranian Oil Exports, Projects 25% Annual GDP Contraction - BigGo Finance",
+          "source": "topic_government",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yc2haV2xmVWdvbHRPaThPREgwRUNqRjBZRkxvTWxyZEZFa3hZT05leTZQcHRFX1ZTTTRmd2Y2NGJ0akN4TEJSREdJR3FKbzUxR2MzbkVJU0tXaWVzMkk2TjhiMllJT1FPZjMyd2hwX2FhMXBWRXc?oc=5",
+          "published_at": "2026-12-08T23:25:00+00:00"
+        },
+        {
+          "title": "Oil extends decline as surplus concern outweighs Hormuz shipping risk - ETCFO.com",
+          "source": "lane_regime_state",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRGFvaTNLQ2l4YUFOT09oekZRbHFjSkE0YTF4RUFKVzdMWjJhemMxNEpkeWVFMGxDZS0xMXkxSG14THZudWNJOEc1Yno5UG1nMnk3c2ZuVDFqNGcwSWdlbEJMT3ZORnBBUWdlYU1seFNxaGxZd0ZiNlo0LTdJNTFWSnpXSWF5NmtWVUNFTEtEbGN0OVRYMWdoQVFoem5sQVpvcjhWT3NpS2R0UWNqaUFCQURjcGsxQjRMUVVaZnp5a2pZUm_SAcgBQVVfeXFMUDRQbGVfYTlyMzdzRWV1ajY5dnR4bWlZazlYQVB1VkJQVXBSUVZrWldmLWkydHc5eTA0aXdPUGd4SlFocEttZzNzVmJvSVZTZk5ySVQwUGdPR09nT1BzemdQcl9OZ1lnRW9QT204aGViUEZIMldSaGd3TERIMjA1TUpjMXlobjViMy1WZk9mMXlSa01Udm5GQUFuRmEwc091QS1Ma1o2Qjc5NVJWS3hkbVVWeTdUNDZ5amc1a25ZVXMzRFVoRTdZVWs?oc=5",
+          "published_at": "2026-12-08T20:01:34+00:00"
+        },
+        {
+          "title": "U.S. Treasury Removes Eight Iran-Linked Tankers From Sanctions List: how 10 outlets framed it - NewsCord",
+          "source": "topic_government",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT2UxcGc5dElROGxRSFFVLUNITnBrd01rZmpUWUNLSG1pR29YdWVadHo4MXFrRlJGWF9mc1l3azk3OFY4YVpiZXNYNGtJdUd6ajNNVkd6WVA3Y1dpY01zTlBlekNHUHk3ci0xX1FsS3AxSENWTndmbkhQRHZPMXc0c0RDSEtuREtJN2I4Tk80ZWp0eW1ZV050bVUyVDJvdTVJWHN6QS1CMzBBay01NTlHVUt1Q0dRVFRJNFJLXw?oc=5",
+          "published_at": "2026-12-08T17:24:16+00:00"
+        }
+      ]
+    },
+    {
+      "event": "tariff_semis_solar",
+      "headline_count": 1,
+      "framework": {
+        "keep": "keep",
+        "us_relevance": "high",
+        "us_relevance_why": "US policy directly hits costs/structure of solar & semi supply chains",
+        "channel": "sector_policy",
+        "geography": "us_domestic",
+        "severity": "regime",
+        "horizon": "1w-1m",
+        "action_object": "basket",
+        "action_object_detail": "solar basket first-order; semis second-order unless chip-specific",
+        "polarity": "bearish",
+        "polarity_why": "bearish verbs/outcomes in headlines",
+        "confidence": 0.7,
+        "drop_reason": "",
+        "notes": []
+      },
+      "mechanism": "US tariff on solar/semi inputs raises cost or uncertainty for import-linked supply chains. Solar project IRRs and some module names are first-order; mega-cap semis are second-order unless the tariff text is chip-specific. Domestic producers can be relative winners — edge defaults are cautious sells pending issuer mix.",
+      "amp_damp": "",
+      "mean_revert": "walk-back / exclusions / phase-in delay",
+      "taxonomy": [
+        "Government policy (tariffs, subsidies, mandates)",
+        "Policy reversal/new regulation/tax increase"
+      ],
+      "evidence": [
+        {
+          "title": "Opinion | Trump’s tariffs will leave the solar industry with a nasty burn - The Washington Post",
+          "source": "topic_geopolitics",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORWpLYnZZMzFaRTFoaTd5NmJDSnFhd1d5MXhEeEZxejZMRWduZWhFTi1IS2gyRUJrRVIxZTNzc1dqRW9HRk1QWHhMNFVFSl9ZcmRXdEdfSENuQ19SSE4zZlMxaml1Q2p2Q2NwbVV4MFNRUGR6VDl2ZlpwSmZTRW5uTjlYbTZJLTJJVWs0Vmh6VlphZDhXVGg2V05ZN0lObTVMeHNLMUExRW9QM2RwQTVTc3d3?oc=5",
+          "published_at": "2026-12-09T01:01:56+00:00"
+        }
+      ]
+    },
+    {
+      "event": "ai_power_demand",
+      "headline_count": 8,
+      "framework": {
+        "keep": "keep",
+        "us_relevance": "high",
+        "us_relevance_why": "US data-center load → US generation/utilities cash-flow narrative",
+        "channel": "sector_fundamental",
+        "geography": "us_domestic",
+        "severity": "session",
+        "horizon": "1w-1m",
+        "action_object": "basket",
+        "action_object_detail": "CEG/VST/NRG-type power; not pollution pure-plays",
+        "polarity": "bullish",
+        "polarity_why": "load growth narrative for generation/power scarcity names",
+        "confidence": 0.75,
+        "drop_reason": "",
+        "notes": [
+          "headline_count=8 supports non-noise severity"
+        ]
+      },
+      "mechanism": "Hyperscale/AI data centers raise electricity load expectations → independent power and some utilities with generation leverage are the listed US expression. Headline pollution angle is secondary; the equity channel is power demand and capacity.",
+      "amp_damp": "",
+      "mean_revert": "if projects delayed / power deals disappoint",
+      "taxonomy": [
+        "Sector tailwind/index inclusion",
+        "Capacity expansion announced (new factory, satellite constellation)"
+      ],
+      "evidence": [
+        {
+          "title": "AI-Powered Penetration Testing Tool Becomes Cyber Attack Threat - Campus Technology",
+          "source": "lane_blast_cyber",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWTdPNnBXVjhFSFlOalMtZEtIbFdVVERWY0ZnQmpOajhzUklFUWFHaURMYktxSm5GNGtCTkFZT2E1a3dLOUJyMVB0SmxFenRJM3VJYmJFNHl2Wm1ZbDVCSi1zUVd5ZTdxMk9qQU85X2x6MHVVM1lWVDVKdlpHLXl2SWNYM3N3bHhvSmpWN2hWOHpNVGZTOHk4eHlYUWxRS0JtdDdHMVpWVW43aUZtS0oxNHJTY3BCVzRP?oc=5",
+          "published_at": "2026-12-09T00:56:15+00:00"
+        },
+        {
+          "title": "Ukraine’s AI-Powered Interceptor Shoots Down Russia’s Jet-Powered Geran-5 Head-On for First Time - Kyiv Post",
+          "source": "rss_google_world",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53U2hqNVR2TlE1LVBKVnI2VFR6V0QzblhkVEdpank4NU0xNUR3dm9xY0RJYTBqU3Z3bllEd19QZUJ6ZkxTWU14alcycw?oc=5",
+          "published_at": "2026-12-08T17:40:24+00:00"
+        },
+        {
+          "title": "AI-powered DoorDash data breach involves sensitive details—including delivery addresses and emails - Fast Company",
+          "source": "lane_blast_cyber",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRmstMGd5Vm5nd3N2LXhHcEYxcUhrRkVYZlZaV3FmSUpJc0M0TGNCNm9YNkdaQnhuRTY4dXB5MU40Rkd4YmRKdDE3ZWpkTGd6dXIwNmxDRzNDS0w3Q3YtTktqWkRYX2ZTeW5GemNjdGswREJPV2xKNnAyaGJ0Nms0cC11ZTRVMWYyYzZaeUZ2UURDMGlmZXVPNXhyTEdFb2k5clNiTVo1YjF5WHNsUTdDSXZyWThGYlQ5azQtWTlqNnpMNkVaalZxYVlZVjZyYWZx?oc=5",
+          "published_at": "2026-12-08T14:00:05+00:00"
+        },
+        {
+          "title": "Efekta Education Announces Spin-Off from EF (Education First) to Expand AI-Powered Education Globally - Go Skagit",
+          "source": "lane_corporate_action_spinoff",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcWhLbWI4OHVrSGgzdE04NFA5Nk5IRGpsWmMxQl96UU1YX0Y4bl91RjExUGhGZnBIYy1vUjctUlNsdzkyaVY0YW9pRHJCTWVfcXpCM3UyMkRIYWR2YWFDMHdwdjY3eWswa2R4Mm5rWmNkUm4weWlneXlzT2FkalJfa1JpTHRxOUw5NkxvRHdFdWRuY2VGSDFnSXpNN09QM2R0MUJUZ1A3UF9Vd3hOTE50N2wxZ0hpQWlOWkhXTDFvbklkSlFhbDVFZy1sSi1WSmVnX0xta2c5NXRlQmNRX0FkS0xmNXBEekNMek0tdHBETG1Ibi1nWnFYMmFBaGN3cklsSExHWQ?oc=5",
+          "published_at": "2026-12-08T14:00:00+00:00"
+        },
+        {
+          "title": "Korean clinics, factories emerge as ransomware targets as AI empowers hackers - KED Global",
+          "source": "lane_blast_cyber",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93LW13VUVkcURGX3kyZW85NGpkZlg3b05NLTVfUkk1LWxGMXZYWUF2Vi11ZkMyMlZvVm9aVThKZGZSZldwQUpUV05TRlNoMUxuTG9PenplUWlXZU9MLWNPcV9lYlN0M29RWkQ2NF9ROA?oc=5",
+          "published_at": "2026-12-08T10:45:00+00:00"
+        },
+        {
+          "title": "South Korea says US asked for $7.6 billion second payment for Texas AI power plant - Reuters",
+          "source": "publisher_reuters",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZGFmMnBpQ1ZMZ3JsVjB5c1FXal9rYl9kVGZfeVlTMGcwTUFOd2JXWTZkS2prV0oxRURYSk01MWJTX1lVY1h2U1ZjRjlxWlpaaFJBM1ljX25qWDJRUDJ1TGpyUnJnWlJwaEJ4WjZXaWw2R1gzR1hUcVd6c0pTNnhNczUzZVhxTjZQREkzWnFGUF96Y2FocjdabVhUeml6Rkhfclc0MlVaVXVscDZuUXhIaWhXZVZ3cWtra2lET3Vn?oc=5",
+          "published_at": "2026-12-08T07:16:04+00:00"
+        },
+        {
+          "title": "ECB reviews euro zone banks’ plans to withstand AI-powered cyberattacks - Crypto Briefing",
+          "source": "topic_central_banks",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RNWg5MmNfZERFT0NFVXZnRkNxTEJ0REphZXNHTVZhQ0hVNmZMLVBfcnh2LThDVnFrUkxVUmphWmI2TUR6MFhzU25ia25DVDNkOEtfQkxiM3gtbDdCUGU0MnZhUHVTNERDZzRBRUxGMC1QQnBx?oc=5",
+          "published_at": "2026-12-07T22:06:06+00:00"
+        },
+        {
+          "title": "Avaya Receives Frost & Sullivan's 2026 North American New Product Innovation Recognition for Advancing AI-Powered CX Platforms - The Manila Times",
+          "source": "topic_corporate_announcements",
+          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNSUhWTkktVzNPZno5WmdVUnRsZW5iLWtyV0RfamY2ZjFjOFlBeDNmelRtUVl3VG9PVWdROU9MU1lRSDlMS2RWMjNnLTJqMlNrbzVOS1VMaTVpWHNTemJjRXRKczAxYnZmLW5OaENFZkFqNmVzb3p0aVptZzM0WFpoU2kxMUZFbXJQam55MXdncloyUG5iS1hxRmVfTzBBcUhlQzhhS3ZTeGU0NGFOQjVRUkhMQkZaNFAxT0JRX2FLclR6MHhlNS1OVWpHVmdoT1F2cEhMUE1tNjMyRFc1TlBvUENnVFRza1gzS250S0xVaFZnUzc2Z1dkT09JSDUzNFJNN1FlUU1PQy0tY3VSREdUZGpINFIweUI2TGVwSFdObTVHaWV0QlHSAaYCQVVfeXFMTUlIVk5JLVczT2Z6OVpnVVJ0bGVuYi1rcldEX2pmNmYxYzhZQXgzZnpUbVFZd1RvT1VnUTlPTFNZUUg5TEtkVjIzZy0yajJTa281TktVTGk1aVhzU3piY0V0SnMwMWJ2Zi1uTmhDRWZBajZlc296dGlabWczNFhaaFNpMTFGRW1yUGpueTF3Z3JaMlBuYktYcUZlX08wQXFIZUM4YUt2U3hlNDRhTkI1UVJITEJGWjRQMU9CUV9hS3JUejB4ZTUtTlVqR1ZnaE9RdnBITFBNbTYzMkRXNU5Qb1BDZ1RUc2tYM0tudEtMVWhWZ1M3NmdXZE9PSUg1MzRSTTdRZVFNT0MtLWN1UkRHVGRqSDRSMHlCNkxlcEhXTm01R2lldEJR?oc=5",
+          "published_at": "2026-12-07T14:25:11+00:00"
+        }
+      ]
+    },
+    {
+      "event": "ai_chip_demand_spike",
+      "headline_count": 4,
+      "framework": {
+        "keep": "keep",
+        "us_relevance": "high",
+        "us_relevance_why": "US-listed semi demand / domestic fab narrative",
+        "channel": "sector_fundamental",
+        "geography": "us_domestic",
+        "severity": "session",
+        "horizon": "1d-1w",
+        "action_object": "basket",
+        "action_object_detail": "SOX/SMH bias; NVDA often first-price",
+        "polarity": "bullish",
+        "polarity_why": "named AI demand / fab investment narrative",
+        "confidence": 0.6,
+        "drop_reason": "",
+        "notes": []
+      },
+      "mechanism": "Named AI/hyperscale demand (e.g. SpaceX chip commit) supports semi and equipment risk appetite. Differs from tariff shock: this is demand +, not cost +. Still often priced fast in NVDA — equipment/secondaries may lag.",
+      "amp_damp": "",
+      "mean_revert": "fade if no follow-through orders",
+      "taxonomy": [
+        "Sector tailwind/index inclusion",
+        "Operational milestone (e.g., first patient dosed, satellite commissioned)"
+      ],
+      "evidence": [
+        {
+          "title": "Nvidia, Micron, SpaceX, Tesla, Charter, Toll Brothers, and More Stocks That Explain Today’s Market - Barron's",
+          "source": "rss_google_markets",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcnlVdFo2NVU0OFdLUFc1ZHlGM0hmQXlhNDBJVzlxTDVMSHl2alNsVkY1X3FaUGNXQ0k5YmVIVUNxRGJVbHJwS0NMaXpJUjdYX2JyTmZoY0hvVGFxaVFSWHJKT054TGpEX3VodWVGYl9TNlplVFBGMXpGX281WnphZ1Rodk9SOWZDXzE5NkFFVEFFUGJ3QzV6SE5OaHlJWFZ2ZUFNVV93b3F0QV9RUjJjTERIZENTbFdf?oc=5",
+          "published_at": "2026-12-08T21:31:00+00:00"
+        },
+        {
+          "title": "Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO - The Globe and Mail",
+          "source": "lane_listing_flow",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPeE1YMG5pSEdncDlNWTBDb1ZicUtrbXYxR1J3ODVNMlE4MnJEX1VxQ3l5Z0RJeFcwcEhJeEp5UmgzT1I4SE9Ranp2N1ZGZTNyOXVjS0hEcmlRYkZ5QXgwVnZZZ09nVDBZNThKTnRkN3RpWlpjWTlkMEpLZmhyOGk4cUlQWUIyRmhMa1U5VHpmbG9md2VrdmRjOUVwMmFydTJhWjFXbi1rajh6TF9TdlRIMGQwSkNyMXlKUmk3UUtJSm1PbjlHcTRPNVkxOFJJY1hMQjYwbjlUMXl6RUtkRkQ1Z0kta2FNcGJvaHN2UXUyRDZpRXlqaTRQOVBiS3BXOWZGRXZmUzRvbGp1NWJUM1Nn?oc=5",
+          "published_at": "2026-12-08T19:35:38+00:00"
+        },
+        {
+          "title": "Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO - Yahoo Finance",
+          "source": "lane_listing_flow",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQzkxVENON3JoZElLZ1RRQndFY1Qwa1JRMHU3VHdnUkg5LTNBazF2Y3Nja05FclM0b2lOVU4xdnhKSEVVNWthYXlPbUlfbzZKVHQwMzlSeEpjSm5Pd3U0OVV0WFc5OGI5N05QT3dROTNOR0VOanpoanFYVWdObWhlWjBaWmk3enVhTVBpeDNOellsTWRSZlBrR0JPbFc?oc=5",
+          "published_at": "2026-12-08T19:06:01+00:00"
+        },
+        {
+          "title": "Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO - The Motley Fool",
+          "source": "rss_google_markets",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT1ZqR2tCOFNsRzNLbUlyakw0aE5SYlhhaDNQOHRhN3gyM1pzckt2VV9tblZ1TmlucmxIaGVOYXBtSmk0T05YSFZGZE9PZVM3TFFKcC1kN1VRY2hWMHdkeUgzN21SOHRhaVdKcHoxaUpGS1BGaDREMDk3NjNWNmhmcFJYb3UwSTNIZ1ZJQmVhazZHWWs2SUVWVEdsV3dfMDUxbFdtbXFKb1ZkOGdmZGlSSmFIektvUmZJbFk3MzdKUzNNekVIQ1hqaWRDcWpSaHdYZ1ExVkVtbw?oc=5",
+          "published_at": "2026-12-08T18:46:01+00:00"
+        }
+      ]
+    },
+    {
+      "event": "weak_labor_print",
+      "headline_count": 32,
+      "framework": {
+        "keep": "keep",
+        "us_relevance": "high",
+        "us_relevance_why": "Hard US macro print that moves Fed path and risk appetite",
+        "channel": "rates",
+        "geography": "us_domestic",
+        "severity": "session",
+        "horizon": "1d-1w",
+        "action_object": "spx",
+        "action_object_detail": "SPX/rates path; gold; not ‘jobs ETF’",
+        "polarity": "dovish",
+        "polarity_why": "dovish language dominant (eases hike fears / cut odds / soft jobs→Fed)",
+        "confidence": 0.9,
+        "drop_reason": "",
+        "notes": [
+          "headline_count=32 supports non-noise severity",
+          "rates polarity=dovish"
+        ]
+      },
+      "mechanism": "Weak US labor print → growth scare + higher cut odds. Near-term: risk assets can wobble while duration/gold catch a bid if the Fed path dominates. Not automatic risk-off for every name — check whether rates or recession narrative wins the day.",
+      "amp_damp": "",
+      "mean_revert": "next labor/CPI or Fed speak",
+      "taxonomy": [
+        "Macro headwinds (inflation spike, recession, unemployment surge)",
+        "Institutional policy (Fed rate cut, QE, stimulus)"
+      ],
+      "evidence": [
+        {
+          "title": "The Weekly Market Update – 12/07/26: Weak Jobs Report Won’t Stop the Fed - AdvisorHub",
+          "source": "lane_print_vs_priced",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMEtzQnFvZGthUjBrdnN3ZnJoXzhVSExEUE5uYlB0bWp2b3drbklzWEtLbUg0N3pBU2VKOUtwZlRTSzVNS1ktcWNOMUpHUmI2bVVqM0pVS2dlRUw5cHd4SFRsRUl3V2NXS1ktU2Z4Njc4QndRWlhDNHVFS2wzenJ3QTFwb29lNFdHNkdvTVlkWkMtWmZ3Q2huT1lqTUNFNmdwNnp2eGY1LVhudw?oc=5",
+          "published_at": "2026-12-07T23:58:59+00:00"
+        },
+        {
+          "title": "Health Care Added 17,000 Jobs in November, Less Than Half of October's Gain, as Overall Payrolls Slipped - Medical Daily",
+          "source": "lane_factor_impulse",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWmc3b2ZGTjE2ZVp5QjM4MWF1ZlJmMy1VSm5kQmlBMXowcUttR09pTENRUGZGMXBlZTI3Q1pyUGYyYjd3a2lZOEFFQVppaDJmQUVRalVadDNwUDZQZ2JPbWxkRmFfYTkwMzFVQ2FCeEVfMmdmRmtzekVoM2V1Mm8yeQ?oc=5",
+          "published_at": "2026-12-09T02:15:05+00:00"
+        },
+        {
+          "title": "Raising rates into falling payrolls - Robinhood",
+          "source": "lane_factor_impulse",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IdWxkb1pub0g0QzBMZDZkWVhxQ3g0SWlpa2pZc1FxNHZjVjBmUmF3T2Qtc0V5dU12S2E0V2ZRNHZYSlBQRXZRbWNSTVotcXdaRk4xNEVtUmpHa1ZkZWVnVmJGR2kxSHlJeE1xVmsyUURWc0NLVWRBV1huQlc?oc=5",
+          "published_at": "2026-12-09T00:19:50+00:00"
+        },
+        {
+          "title": "November Payrolls Reveal Labor-Market Disconnect - Briefs Finance",
+          "source": "lane_factor_impulse",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX2cyVi00clZhRkVmSnczUHh4Q0pwcXUtdGtqRzJBUjAxTXJEa3lfbE5PdThXRDJkaUh5clVWcGZ1aEp0NHBCVW9CZ2RGX0ZZMFRXaEpXSFlCeEszOE5TX2IzZFd5S1A4d29OblZOMk96UUhhd290UmtISEh5OTkzT2FCNEFSTWEtdFJkUWJUZFJjZw?oc=5",
+          "published_at": "2026-12-08T23:45:00+00:00"
+        },
+        {
+          "title": "The Future of Jobs Report 2027 | World Economic Forum - Brian Heger",
+          "source": "lane_print_vs_priced",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU3NmTVU0dU95eG5FMUJfSFBXNWdCOU81WE9IYW1jM010VFV5RDFmVWV6YWZQUHh3N1NRT3I4eGQwZXk0UFpDWDRRNzNwcUdXNXA5LWdrTlJTQTVqODczTlNyTUZod1MzNk1ZNWRydlhMb0tQQTNGS3Y1Zk5QR1R1aTNoTUVsQQ?oc=5",
+          "published_at": "2026-12-08T16:45:47+00:00"
+        },
+        {
+          "title": "Fed Unlikely To Deliver Supersized Half-Point Hike As Latest Jobs Report 'Closes The Door,' Says Morningstar's Caldwell - TradingView",
+          "source": "lane_print_vs_priced",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPcWFra0thSTQwMWw5ZVk5bjBNM1BHRHBwclhybFBtVTVyVUJlamNZRVNIYkJObGIyd0FfZWFrTXVMQmpHVzlGQUpWTm5RSFhYQ2huci0zWHlIX2QzZnZOaFZUM29HN0NvMTMyRDBmNndLSG1jamlESkdvVS12MW9qcTlpUXhUdmpPaldhYzRjX1d0OXp0TEhkSTBsbUlXLUdtdDhpYXpLSFNqNmI0RHJxV2lBMFU1b05MR1hlbVhlSTZRMFRmLW91NzVmS1ZhLWNYRDBza09hTndBMHc0d0s5bFdUdmRFUEo0VkkxZEpiYWRkOE5EdERLUlBJci1KZ2FKNEJ4a3VkcEw?oc=5",
+          "published_at": "2026-12-08T11:38:34+00:00"
+        },
+        {
+          "title": "Fed stress test: The decision hour has been as demanding as payrolls - FXStreet",
+          "source": "lane_factor_impulse",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQmhSQnZGWFN5ZXVWR2JFSnY3TU9WQXJObFlVN0NnMVlNY1c2WXJWQV9EUk8yWWVRWlVVbklGc3JPMDdmdUJUUUR1TW1icUs4NHQtc0JUS2tybnE2d2g0SXNiUlIzTlRtQ1BrclJ5NUpBWGFTZ2luczM1RXJiVGlxQ2thVnZsczM0X3JEVjN1ZG9PMjVrcVlNV1BYaGdZNk5HQktEc0o5bGVTd3RyNkp2TE9QeGU?oc=5",
+          "published_at": "2026-12-08T11:21:05+00:00"
+        },
+        {
+          "title": "Canada's November Jobs Report: Employment Rises by 24,000 and Unemployment Falls to 6.4% - kalkine.ca",
+          "source": "lane_print_vs_priced",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTnVITWRUZDFrd2J5WkZTNnREdDU4Q1A4Q3REakZPN2J6d2JKQXBEb1lRTXJCQzlMNi1ScGFEQ0tuUTdibnR3U3RMYW84YVFsZU5GeXRqV2l4ejFqaXFOS0xXbGROZUpHR0QxN01Da3V5ejBTZFVwZjk2ZHQ0VGVXdDc3ZkpUZ2lLVW8wMm1SS0FTOFEyM185LXY3c041UkxrQlI1UHdsOHdsejl5MUx4UlB5NGN2THBw?oc=5",
+          "published_at": "2026-12-08T10:56:00+00:00"
+        }
+      ]
+    }
+  ],
+  "edge_actions": [
+    {
+      "event": "fed_rate_path",
+      "role": "primary",
+      "bucket": "banks_diversified",
+      "side": "buy",
+      "weight": 2.83,
+      "tickers": [
+        "JPM",
+        "BAC",
+        "FRBT",
+        "WFC",
+        "C",
+        "BMO",
+        "BNY"
+      ],
+      "note": "curve/NIM — polarity adjusted",
+      "why": "Framework keep=keep channel=rates object=spx:SPX beta + rate-sensitive baskets (not a single stock thesis) horizon=1d-1w severity=regime conf=0.9. Edge=primary buy `banks_diversified` because curve/NIM — polarity adjusted.",
+      "framework_polarity": "hawkish"
+    },
+    {
+      "event": "fed_rate_path",
+      "role": "primary",
+      "bucket": "reit_office",
+      "side": "sell",
+      "weight": 3.65,
+      "tickers": [
+        "BXP",
+        "VNO",
+        "CDP",
+        "CUZ",
+        "DEA",
+        "PSTL",
+        "KRC",
+        "SLG"
+      ],
+      "note": "duration — polarity adjusted",
+      "why": "Framework keep=keep channel=rates object=spx:SPX beta + rate-sensitive baskets (not a single stock thesis) horizon=1d-1w severity=regime conf=0.9. Edge=primary sell `reit_office` because duration — polarity adjusted.",
+      "framework_polarity": "hawkish"
+    },
+    {
+      "event": "fed_rate_path",
+      "role": "primary",
+      "bucket": "software_app",
+      "side": "sell",
+      "weight": 2.83,
+      "tickers": [
+        "CRM",
+        "NOW",
+        "ANT",
+        "PCTY",
+        "FIG",
+        "PAR",
+        "SECZ",
+        "UBER"
+      ],
+      "note": "duration growth — polarity adjusted",
+      "why": "Framework keep=keep channel=rates object=spx:SPX beta + rate-sensitive baskets (not a single stock thesis) horizon=1d-1w severity=regime conf=0.9. Edge=primary sell `software_app` because duration growth — polarity adjusted.",
+      "framework_polarity": "hawkish"
+    },
+    {
+      "event": "fed_rate_path",
+      "role": "primary",
+      "bucket": "gold",
+      "side": "sell",
+      "weight": 2.83,
+      "tickers": [
+        "NEM",
+        "GOLD",
+        "AU",
+        "AUGO",
+        "SSRM",
+        "CNL",
+        "DC",
+        "RGLD"
+      ],
+      "note": "real rate — polarity adjusted",
+      "why": "Framework keep=keep channel=rates object=spx:SPX beta + rate-sensitive baskets (not a single stock thesis) horizon=1d-1w severity=regime conf=0.9. Edge=primary sell `gold` because real rate — polarity adjusted.",
+      "framework_polarity": "hawkish"
+    },
+    {
+      "event": "hormuz_energy_risk",
+      "role": "primary",
+      "bucket": "oil_ep",
+      "side": "buy",
+      "weight": 7.36,
+      "tickers": [
+        "COP",
+        "EOG",
+        "SM",
+        "CHRD",
+        "HPK",
+        "KOS",
+        "OXY",
+        "FANG"
+      ],
+      "note": "oil risk premium → producer cash flow leverage",
+      "why": "Framework keep=keep channel=risk object=sector_etf:XLE long bias / airline basket short / optional SPX if risk-off horizon=1d-1w severity=regime conf=0.92. Edge=primary buy `oil_ep` because oil risk premium → producer cash flow leverage.",
+      "framework_polarity": "mixed"
+    },
+    {
+      "event": "hormuz_energy_risk",
+      "role": "primary",
+      "bucket": "oil_integrated",
+      "side": "buy",
+      "weight": 5.15,
+      "tickers": [
+        "XOM",
+        "CVX",
+        "NFG",
+        "DEC"
+      ],
+      "note": "US integrated oil",
+      "why": "Framework keep=keep channel=risk object=sector_etf:XLE long bias / airline basket short / optional SPX if risk-off horizon=1d-1w severity=regime conf=0.92. Edge=primary buy `oil_integrated` because US integrated oil.",
+      "framework_polarity": "mixed"
+    },
+    {
+      "event": "hormuz_energy_risk",
+      "role": "primary",
+      "bucket": "airlines",
+      "side": "sell",
+      "weight": 5.15,
+      "tickers": [
+        "DAL",
+        "UAL",
+        "AAL",
+        "ALK",
+        "RJET",
+        "LUV",
+        "SKYW",
+        "ALGT"
+      ],
+      "note": "jet fuel is a major cost; disruption raises fuel",
+      "why": "Framework keep=keep channel=risk object=sector_etf:XLE long bias / airline basket short / optional SPX if risk-off horizon=1d-1w severity=regime conf=0.92. Edge=primary sell `airlines` because jet fuel is a major cost; disruption raises fuel.",
+      "framework_polarity": "mixed"
+    },
+    {
+      "event": "tariff_semis_solar",
+      "role": "primary",
+      "bucket": "solar",
+      "side": "sell",
+      "weight": 4.41,
+      "tickers": [
+        "FSLR",
+        "ENPH",
+        "NXT",
+        "RUN",
+        "ARRY",
+        "SHLS"
+      ],
+      "note": "import-heavy project economics / module cost",
+      "why": "Framework keep=keep channel=sector_policy object=basket:solar basket first-order; semis second-order unless chip-specific horizon=1w-1m severity=regime conf=0.7. Edge=primary sell `solar` because import-heavy project economics / module cost.",
+      "framework_polarity": "bearish"
+    },
+    {
+      "event": "tariff_semis_solar",
+      "role": "primary",
+      "bucket": "semiconductors",
+      "side": "sell",
+      "weight": 2.45,
+      "tickers": [
+        "NVDA",
+        "AVGO",
+        "SMTC",
+        "RMBS",
+        "AIP",
+        "AOSL",
+        "MU",
+        "AMD"
+      ],
+      "note": "cost & policy uncertainty — less direct if domestic",
+      "why": "Framework keep=keep channel=sector_policy object=basket:solar basket first-order; semis second-order unless chip-specific horizon=1w-1m severity=regime conf=0.7. Edge=primary sell `semiconductors` because cost & policy uncertainty — less direct if domestic.",
+      "framework_polarity": "bearish"
+    },
+    {
+      "event": "tariff_semis_solar",
+      "role": "primary",
+      "bucket": "semi_equipment",
+      "side": "sell",
+      "weight": 1.96,
+      "tickers": [
+        "ASML",
+        "AMAT",
+        "LRCX",
+        "ONTO",
+        "AMKR",
+        "NANO",
+        "KLAC",
+        "TER"
+      ],
+      "note": "capex hesitation risk",
+      "why": "Framework keep=keep channel=sector_policy object=basket:solar basket first-order; semis second-order unless chip-specific horizon=1w-1m severity=regime conf=0.7. Edge=primary sell `semi_equipment` because capex hesitation risk.",
+      "framework_polarity": "bearish"
+    },
+    {
+      "event": "ai_power_demand",
+      "role": "primary",
+      "bucket": "utilities_power",
+      "side": "buy",
+      "weight": 4.05,
+      "tickers": [
+        "CEG",
+        "VST",
+        "NEE",
+        "SONN",
+        "IDA",
+        "TXNM",
+        "GNE",
+        "HNRG"
+      ],
+      "note": "load growth / power scarcity narrative",
+      "why": "Framework keep=keep channel=sector_fundamental object=basket:CEG/VST/NRG-type power; not pollution pure-plays horizon=1w-1m severity=session conf=0.75. Edge=primary buy `utilities_power` because load growth / power scarcity narrative.",
+      "framework_polarity": "bullish"
+    },
+    {
+      "event": "ai_chip_demand_spike",
+      "role": "primary",
+      "bucket": "semiconductors",
+      "side": "buy",
+      "weight": 2.52,
+      "tickers": [
+        "NVDA",
+        "AVGO",
+        "SMTC",
+        "RMBS",
+        "AIP",
+        "AOSL",
+        "MU",
+        "AMD",
+        "AI"
+      ],
+      "note": "incremental AI/demand narrative",
+      "why": "Framework keep=keep channel=sector_fundamental object=basket:SOX/SMH bias; NVDA often first-price horizon=1d-1w severity=session conf=0.6. Edge=primary buy `semiconductors` because incremental AI/demand narrative.",
+      "framework_polarity": "bullish"
+    },
+    {
+      "event": "ai_chip_demand_spike",
+      "role": "primary",
+      "bucket": "semi_equipment",
+      "side": "buy",
+      "weight": 1.8,
+      "tickers": [
+        "ASML",
+        "AMAT",
+        "LRCX",
+        "ONTO",
+        "AMKR",
+        "NANO",
+        "KLAC",
+        "TER",
+        "AI"
+      ],
+      "note": "fab/tooling second order",
+      "why": "Framework keep=keep channel=sector_fundamental object=basket:SOX/SMH bias; NVDA often first-price horizon=1d-1w severity=session conf=0.6. Edge=primary buy `semi_equipment` because fab/tooling second order.",
+      "framework_polarity": "bullish"
+    },
+    {
+      "event": "weak_labor_print",
+      "role": "primary",
+      "bucket": "banks_diversified",
+      "side": "sell",
+      "weight": 1.89,
+      "tickers": [
+        "JPM",
+        "BAC",
+        "FRBT",
+        "WFC",
+        "C",
+        "BMO",
+        "BNY"
+      ],
+      "note": "growth scare / credit cycle fear",
+      "why": "Framework keep=keep channel=rates object=spx:SPX/rates path; gold; not ‘jobs ETF’ horizon=1d-1w severity=session conf=0.9. Edge=primary sell `banks_diversified` because growth scare / credit cycle fear.",
+      "framework_polarity": "dovish"
+    },
+    {
+      "event": "weak_labor_print",
+      "role": "primary",
+      "bucket": "software_app",
+      "side": "buy",
+      "weight": 1.57,
+      "tickers": [
+        "CRM",
+        "NOW",
+        "ANT",
+        "PCTY",
+        "FIG",
+        "PAR",
+        "SECZ",
+        "UBER"
+      ],
+      "note": "if rates path dovish dominates — soft",
+      "why": "Framework keep=keep channel=rates object=spx:SPX/rates path; gold; not ‘jobs ETF’ horizon=1d-1w severity=session conf=0.9. Edge=primary buy `software_app` because if rates path dovish dominates — soft.",
+      "framework_polarity": "dovish"
+    },
+    {
+      "event": "weak_labor_print",
+      "role": "primary",
+      "bucket": "gold",
+      "side": "buy",
+      "weight": 2.52,
+      "tickers": [
+        "NEM",
+        "GOLD",
+        "AU",
+        "AUGO",
+        "SSRM",
+        "CNL",
+        "DC",
+        "RGLD"
+      ],
+      "note": "growth scare + cut odds",
+      "why": "Framework keep=keep channel=rates object=spx:SPX/rates path; gold; not ‘jobs ETF’ horizon=1d-1w severity=session conf=0.9. Edge=primary buy `gold` because growth scare + cut odds.",
+      "framework_polarity": "dovish"
+    }
+  ],
+  "ticker_actions": [
+    {
+      "ticker": "COP",
+      "buy_score": 7.36,
+      "sell_score": 0.0,
+      "events": [
+        {
+          "event": "hormuz_energy_risk",
+          "side": "buy",
+          "weight": 7.36,
+          "bucket": "oil_ep"
+        }
+      ],
+      "net": 7.36,
+      "side": "buy",
+      "size": "large"
+    },
+    {
+      "ticker": "EOG",
+      "buy_score": 7.36,
+      "sell_score": 0.0,
+      "events": [
+        {
+          "event": "hormuz_energy_risk",
+          "side": "buy",
+          "weight": 7.36,
+          "bucket": "oil_ep"
+        }
+      ],
+      "net": 7.36,
+      "side": "buy",
+      "size": "large"
+    },
+    {
+      "ticker": "SM",
+      "buy_score": 7.36,
+      "sell_score": 0.0,
+      "events": [
+        {
+          "event": "hormuz_energy_risk",
+          "side": "buy",
+          "weight": 7.36,
+          "bucket": "oil_ep"
+        }
+      ],
+      "net": 7.36,
+      "side": "buy",
+      "size": "mid"
+    },
+    {
+      "ticker": "CHRD",
+      "buy_score": 7.36,
+      "sell_score": 0.0,
+      "events": [
+        {
+          "event": "hormuz_energy_risk",
+          "side": "buy",
+          "weight": 7.36,
+          "bucket": "oil_ep"
+        }
+      ],
+      "net": 7.36,
+      "side": "buy",
+      "size": "mid"
+    },
+    {
+      "ticker": "HPK",
+      "buy_score": 7.36,
+      "sell_score": 0.0,
+      "events": [
+        {
+          "event": "hormuz_energy_risk",
+          "side": "buy",
+          "weight": 7.36,
+          "bucket": "oil_ep"
+        }
+      ],
+      "net": 7.36,
+      "side": "buy",
+      "size": "small"
+    },
+    {
+      "ticker": "KOS",
+      "buy_score": 7.36,
+      "sell_score": 0.0,
+      "events": [
+        {
+          "event": "hormuz_energy_risk",
+          "side": "buy",
+          "weight": 7.36,
+          "bucket": "oil_ep"
+        }
+      ],
+      "net": 7.36,
+      "side": "buy",
+      "size": "small"
+    },
+    {
+      "ticker": "OXY",
+      "buy_score": 7.36,
+      "sell_score": 0.0,
+      "events": [
+        {
+          "event": "hormuz_energy_risk",
+          "side": "buy",
+          "weight": 7.36,
+          "bucket": "oil_ep"
+        }
+      ],
+      "net": 7.36,
+      "side": "buy",
+      "size": "large"
+    },
+    {
+      "ticker": "FANG",
+      "buy_score": 7.36,
+      "sell_score": 0.0,
+      "events": [
+        {
+          "event": "hormuz_energy_risk",
+          "side": "buy",
+          "weight": 7.36,
+          "bucket": "oil_ep"
+        }
+      ],
+      "net": 7.36,
+      "side": "buy",
+      "size": "large"
+    },
+    {
+      "ticker": "XOM",
+      "buy_score": 5.15,
+      "sell_score": 0.0,
+      "events": [
+        {
+          "event": "hormuz_energy_risk",
+          "side": "buy",
+          "weight": 5.15,
+          "bucket": "oil_integrated"
+        }
+      ],
+      "net": 5.15,
+      "side": "buy",
+      "size": "mega"
+    },
+    {
+      "ticker": "CVX",
+      "buy_score": 5.15,
+      "sell_score": 0.0,
+      "events": [
+        {
+          "event": "hormuz_energy_risk",
+          "side": "buy",
+          "weight": 5.15,
+          "bucket": "oil_integrated"
+        }
+      ],
+      "net": 5.15,
+      "side": "buy",
+      "size": "mega"
+    },
+    {
+      "ticker": "NFG",
+      "buy_score": 5.15,
+      "sell_score": 0.0,
+      "events": [
+        {
+          "event": "hormuz_energy_risk",
+          "side": "buy",
+          "weight": 5.15,
+          "bucket": "oil_integrated"
+        }
+      ],
+      "net": 5.15,
+      "side": "buy",
+      "size": "mid"
+    },
+    {
+      "ticker": "DEC",
+      "buy_score": 5.15,
+      "sell_score": 0.0,
+      "events": [
+        {
+          "event": "hormuz_energy_risk",
+          "side": "buy",
+          "weight": 5.15,
+          "bucket": "oil_integrated"
+        }
+      ],
+      "net": 5.15,
+      "side": "buy",
+      "size": "small"
+    },
+    {
+      "ticker": "DAL",
+      "buy_score": 0.0,
+      "sell_score": 5.15,
+      "events": [
+        {
+          "event": "hormuz_energy_risk",
+          "side": "sell",
+          "weight": 5.15,
+          "bucket": "airlines"
+        }
+      ],
+      "net": -5.15,
+      "side": "sell",
+      "size": "large"
+    },
+    {
+      "ticker": "UAL",
+      "buy_score": 0.0,
+      "sell_score": 5.15,
+      "events": [
+        {
+          "event": "hormuz_energy_risk",
+          "side": "sell",
+          "weight": 5.15,
+          "bucket": "airlines"
+        }
+      ],
+      "net": -5.15,
+      "side": "sell",
+      "size": "large"
+    },
+    {
+      "ticker": "AAL",
+      "buy_score": 0.0,
+      "sell_score": 5.15,
+      "events": [
+        {
+          "event": "hormuz_energy_risk",
+          "side": "sell",
+          "weight": 5.15,
+          "bucket": "airlines"
+        }
+      ],
+      "net": -5.15,
+      "side": "sell",
+      "size": "mid"
+    },
+    {
+      "ticker": "ALK",
+      "buy_score": 0.0,
+      "sell_score": 5.15,
+      "events": [
+        {
+          "event": "hormuz_energy_risk",
+          "side": "sell",
+          "weight": 5.15,
+          "bucket": "airlines"
+        }
+      ],
+      "net": -5.15,
+      "side": "sell",
+      "size": "mid"
+    },
+    {
+      "ticker": "RJET",
+      "buy_score": 0.0,
+      "sell_score": 5.15,
+      "events": [
+        {
+          "event": "hormuz_energy_risk",
+          "side": "sell",
+          "weight": 5.15,
+          "bucket": "airlines"
+        }
+      ],
+      "net": -5.15,
+      "side": "sell",
+      "size": "small"
+    },
+    {
+      "ticker": "LUV",
+      "buy_score": 0.0,
+      "sell_score": 5.15,
+      "events": [
+        {
+          "event": "hormuz_energy_risk",
+          "side": "sell",
+          "weight": 5.15,
+          "bucket": "airlines"
+        }
+      ],
+      "net": -5.15,
+      "side": "sell",
+      "size": "large"
+    },
+    {
+      "ticker": "SKYW",
+      "buy_score": 0.0,
+      "sell_score": 5.15,
+      "events": [
+        {
+          "event": "hormuz_energy_risk",
+          "side": "sell",
+          "weight": 5.15,
+          "bucket": "airlines"
+        }
+      ],
+      "net": -5.15,
+      "side": "sell",
+      "size": "mid"
+    },
+    {
+      "ticker": "ALGT",
+      "buy_score": 0.0,
+      "sell_score": 5.15,
+      "events": [
+        {
+          "event": "hormuz_energy_risk",
+          "side": "sell",
+          "weight": 5.15,
+          "bucket": "airlines"
+        }
+      ],
+      "net": -5.15,
+      "side": "sell",
+      "size": "mid"
+    },
+    {
+      "ticker": "FSLR",
+      "buy_score": 0.0,
+      "sell_score": 4.41,
+      "events": [
+        {
+          "event": "tariff_semis_solar",
+          "side": "sell",
+          "weight": 4.41,
+          "bucket": "solar"
+        }
+      ],
+      "net": -4.41,
+      "side": "sell",
+      "size": "large"
+    },
+    {
+      "ticker": "ENPH",
+      "buy_score": 0.0,
+      "sell_score": 4.41,
+      "events": [
+        {
+          "event": "tariff_semis_solar",
+          "side": "sell",
+          "weight": 4.41,
+          "bucket": "solar"
+        }
+      ],
+      "net": -4.41,
+      "side": "sell",
+      "size": "mid"
+    },
+    {
+      "ticker": "NXT",
+      "buy_score": 0.0,
+      "sell_score": 4.41,
+      "events": [
+        {
+          "event": "tariff_semis_solar",
+          "side": "sell",
+          "weight": 4.41,
+          "bucket": "solar"
+        }
+      ],
+      "net": -4.41,
+      "side": "sell",
+      "size": "large"
+    },
+    {
+      "ticker": "RUN",
+      "buy_score": 0.0,
+      "sell_score": 4.41,
+      "events": [
+        {
+          "event": "tariff_semis_solar",
+          "side": "sell",
+          "weight": 4.41,
+          "bucket": "solar"
+        }
+      ],
+      "net": -4.41,
+      "side": "sell",
+      "size": "small"
+    },
+    {
+      "ticker": "ARRY",
+      "buy_score": 0.0,
+      "sell_score": 4.41,
+      "events": [
+        {
+          "event": "tariff_semis_solar",
+          "side": "sell",
+          "weight": 4.41,
+          "bucket": "solar"
+        }
+      ],
+      "net": -4.41,
+      "side": "sell",
+      "size": "small"
+    },
+    {
+      "ticker": "SHLS",
+      "buy_score": 0.0,
+      "sell_score": 4.41,
+      "events": [
+        {
+          "event": "tariff_semis_solar",
+          "side": "sell",
+          "weight": 4.41,
+          "bucket": "solar"
+        }
+      ],
+      "net": -4.41,
+      "side": "sell",
+      "size": "small"
+    },
+    {
+      "ticker": "AI",
+      "buy_score": 4.32,
+      "sell_score": 0.0,
+      "events": [
+        {
+          "event": "ai_chip_demand_spike",
+          "side": "buy",
+          "weight": 2.52,
+          "bucket": "semiconductors"
+        },
+        {
+          "event": "ai_chip_demand_spike",
+          "side": "buy",
+          "weight": 1.8,
+          "bucket": "semi_equipment"
+        }
+      ],
+      "net": 4.32,
+      "side": "buy",
+      "size": "small"
+    },
+    {
+      "ticker": "CEG",
+      "buy_score": 4.05,
+      "sell_score": 0.0,
+      "events": [
+        {
+          "event": "ai_power_demand",
+          "side": "buy",
+          "weight": 4.05,
+          "bucket": "utilities_power"
+        }
+      ],
+      "net": 4.05,
+      "side": "buy",
+      "size": "large"
+    },
+    {
+      "ticker": "VST",
+      "buy_score": 4.05,
+      "sell_score": 0.0,
+      "events": [
+        {
+          "event": "ai_power_demand",
+          "side": "buy",
+          "weight": 4.05,
+          "bucket": "utilities_power"
+        }
+      ],
+      "net": 4.05,
+      "side": "buy",
+      "size": "large"
+    },
+    {
+      "ticker": "NEE",
+      "buy_score": 4.05,
+      "sell_score": 0.0,
+      "events": [
+        {
+          "event": "ai_power_demand",
+          "side": "buy",
+          "weight": 4.05,
+          "bucket": "utilities_power"
+        }
+      ],
+      "net": 4.05,
+      "side": "buy",
+      "size": "large"
+    },
+    {
+      "ticker": "SONN",
+      "buy_score": 4.05,
+      "sell_score": 0.0,
+      "events": [
+        {
+          "event": "ai_power_demand",
+          "side": "buy",
+          "weight": 4.05,
+          "bucket": "utilities_power"
+        }
+      ],
+      "net": 4.05,
+      "side": "buy",
+      "size": "large"
+    },
+    {
+      "ticker": "IDA",
+      "buy_score": 4.05,
+      "sell_score": 0.0,
+      "events": [
+        {
+          "event": "ai_power_demand",
+          "side": "buy",
+          "weight": 4.05,
+          "bucket": "utilities_power"
+        }
+      ],
+      "net": 4.05,
+      "side": "buy",
+      "size": "mid"
+    },
+    {
+      "ticker": "TXNM",
+      "buy_score": 4.05,
+      "sell_score": 0.0,
+      "events": [
+        {
+          "event": "ai_power_demand",
+          "side": "buy",
+          "weight": 4.05,
+          "bucket": "utilities_power"
+        }
+      ],
+      "net": 4.05,
+      "side": "buy",
+      "size": "mid"
+    },
+    {
+      "ticker": "GNE",
+      "buy_score": 4.05,
+      "sell_score": 0.0,
+      "events": [
+        {
+          "event": "ai_power_demand",
+          "side": "buy",
+          "weight": 4.05,
+          "bucket": "utilities_power"
+        }
+      ],
+      "net": 4.05,
+      "side": "buy",
+      "size": "small"
+    },
+    {
+      "ticker": "HNRG",
+      "buy_score": 4.05,
+      "sell_score": 0.0,
+      "events": [
+        {
+          "event": "ai_power_demand",
+          "side": "buy",
+          "weight": 4.05,
+          "bucket": "utilities_power"
+        }
+      ],
+      "net": 4.05,
+      "side": "buy",
+      "size": "small"
+    },
+    {
+      "ticker": "XLI",
+      "buy_score": 0.0,
+      "sell_score": 4.0,
+      "events": [
+        {
+          "event": "news_judge",
+          "side": "sell",
+          "weight": 4.0,
+          "bucket": "judge"
+        }
+      ],
+      "net": -4.0,
+      "side": "sell"
+    },
+    {
+      "ticker": "BXP",
+      "buy_score": 0.0,
+      "sell_score": 3.65,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "sell",
+          "weight": 3.65,
+          "bucket": "reit_office"
+        }
+      ],
+      "net": -3.65,
+      "side": "sell",
+      "size": "large"
+    },
+    {
+      "ticker": "VNO",
+      "buy_score": 0.0,
+      "sell_score": 3.65,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "sell",
+          "weight": 3.65,
+          "bucket": "reit_office"
+        }
+      ],
+      "net": -3.65,
+      "side": "sell",
+      "size": "mid"
+    },
+    {
+      "ticker": "CDP",
+      "buy_score": 0.0,
+      "sell_score": 3.65,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "sell",
+          "weight": 3.65,
+          "bucket": "reit_office"
+        }
+      ],
+      "net": -3.65,
+      "side": "sell",
+      "size": "mid"
+    },
+    {
+      "ticker": "CUZ",
+      "buy_score": 0.0,
+      "sell_score": 3.65,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "sell",
+          "weight": 3.65,
+          "bucket": "reit_office"
+        }
+      ],
+      "net": -3.65,
+      "side": "sell",
+      "size": "mid"
+    },
+    {
+      "ticker": "DEA",
+      "buy_score": 0.0,
+      "sell_score": 3.65,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "sell",
+          "weight": 3.65,
+          "bucket": "reit_office"
+        }
+      ],
+      "net": -3.65,
+      "side": "sell",
+      "size": "small"
+    },
+    {
+      "ticker": "PSTL",
+      "buy_score": 0.0,
+      "sell_score": 3.65,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "sell",
+          "weight": 3.65,
+          "bucket": "reit_office"
+        }
+      ],
+      "net": -3.65,
+      "side": "sell",
+      "size": "small"
+    },
+    {
+      "ticker": "KRC",
+      "buy_score": 0.0,
+      "sell_score": 3.65,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "sell",
+          "weight": 3.65,
+          "bucket": "reit_office"
+        }
+      ],
+      "net": -3.65,
+      "side": "sell",
+      "size": "mid"
+    },
+    {
+      "ticker": "SLG",
+      "buy_score": 0.0,
+      "sell_score": 3.65,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "sell",
+          "weight": 3.65,
+          "bucket": "reit_office"
+        }
+      ],
+      "net": -3.65,
+      "side": "sell",
+      "size": "mid"
+    },
+    {
+      "ticker": "XLK",
+      "buy_score": 1.5,
+      "sell_score": 0.0,
+      "events": [
+        {
+          "event": "news_judge",
+          "side": "buy",
+          "weight": 1.5,
+          "bucket": "judge"
+        }
+      ],
+      "net": 1.5,
+      "side": "buy"
+    },
+    {
+      "ticker": "CRM",
+      "buy_score": 1.57,
+      "sell_score": 2.83,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "sell",
+          "weight": 2.83,
+          "bucket": "software_app"
+        },
+        {
+          "event": "weak_labor_print",
+          "side": "buy",
+          "weight": 1.57,
+          "bucket": "software_app"
+        }
+      ],
+      "net": -1.26,
+      "side": "sell",
+      "size": "large"
+    },
+    {
+      "ticker": "NOW",
+      "buy_score": 1.57,
+      "sell_score": 2.83,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "sell",
+          "weight": 2.83,
+          "bucket": "software_app"
+        },
+        {
+          "event": "weak_labor_print",
+          "side": "buy",
+          "weight": 1.57,
+          "bucket": "software_app"
+        }
+      ],
+      "net": -1.26,
+      "side": "sell",
+      "size": "large"
+    },
+    {
+      "ticker": "ANT",
+      "buy_score": 1.57,
+      "sell_score": 2.83,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "sell",
+          "weight": 2.83,
+          "bucket": "software_app"
+        },
+        {
+          "event": "weak_labor_print",
+          "side": "buy",
+          "weight": 1.57,
+          "bucket": "software_app"
+        }
+      ],
+      "net": -1.26,
+      "side": "sell",
+      "size": "mega"
+    },
+    {
+      "ticker": "PCTY",
+      "buy_score": 1.57,
+      "sell_score": 2.83,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "sell",
+          "weight": 2.83,
+          "bucket": "software_app"
+        },
+        {
+          "event": "weak_labor_print",
+          "side": "buy",
+          "weight": 1.57,
+          "bucket": "software_app"
+        }
+      ],
+      "net": -1.26,
+      "side": "sell",
+      "size": "mid"
+    },
+    {
+      "ticker": "FIG",
+      "buy_score": 1.57,
+      "sell_score": 2.83,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "sell",
+          "weight": 2.83,
+          "bucket": "software_app"
+        },
+        {
+          "event": "weak_labor_print",
+          "side": "buy",
+          "weight": 1.57,
+          "bucket": "software_app"
+        }
+      ],
+      "net": -1.26,
+      "side": "sell",
+      "size": "mid"
+    },
+    {
+      "ticker": "PAR",
+      "buy_score": 1.57,
+      "sell_score": 2.83,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "sell",
+          "weight": 2.83,
+          "bucket": "software_app"
+        },
+        {
+          "event": "weak_labor_print",
+          "side": "buy",
+          "weight": 1.57,
+          "bucket": "software_app"
+        }
+      ],
+      "net": -1.26,
+      "side": "sell",
+      "size": "small"
+    },
+    {
+      "ticker": "SECZ",
+      "buy_score": 1.57,
+      "sell_score": 2.83,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "sell",
+          "weight": 2.83,
+          "bucket": "software_app"
+        },
+        {
+          "event": "weak_labor_print",
+          "side": "buy",
+          "weight": 1.57,
+          "bucket": "software_app"
+        }
+      ],
+      "net": -1.26,
+      "side": "sell",
+      "size": "small"
+    },
+    {
+      "ticker": "UBER",
+      "buy_score": 1.57,
+      "sell_score": 2.83,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "sell",
+          "weight": 2.83,
+          "bucket": "software_app"
+        },
+        {
+          "event": "weak_labor_print",
+          "side": "buy",
+          "weight": 1.57,
+          "bucket": "software_app"
+        }
+      ],
+      "net": -1.26,
+      "side": "sell",
+      "size": "large"
+    },
+    {
+      "ticker": "JPM",
+      "buy_score": 2.83,
+      "sell_score": 1.89,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "buy",
+          "weight": 2.83,
+          "bucket": "banks_diversified"
+        },
+        {
+          "event": "weak_labor_print",
+          "side": "sell",
+          "weight": 1.89,
+          "bucket": "banks_diversified"
+        }
+      ],
+      "net": 0.94,
+      "side": "buy",
+      "size": "mega"
+    },
+    {
+      "ticker": "BAC",
+      "buy_score": 2.83,
+      "sell_score": 1.89,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "buy",
+          "weight": 2.83,
+          "bucket": "banks_diversified"
+        },
+        {
+          "event": "weak_labor_print",
+          "side": "sell",
+          "weight": 1.89,
+          "bucket": "banks_diversified"
+        }
+      ],
+      "net": 0.94,
+      "side": "buy",
+      "size": "mega"
+    },
+    {
+      "ticker": "FRBT",
+      "buy_score": 2.83,
+      "sell_score": 1.89,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "buy",
+          "weight": 2.83,
+          "bucket": "banks_diversified"
+        },
+        {
+          "event": "weak_labor_print",
+          "side": "sell",
+          "weight": 1.89,
+          "bucket": "banks_diversified"
+        }
+      ],
+      "net": 0.94,
+      "side": "buy",
+      "size": "small"
+    },
+    {
+      "ticker": "WFC",
+      "buy_score": 2.83,
+      "sell_score": 1.89,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "buy",
+          "weight": 2.83,
+          "bucket": "banks_diversified"
+        },
+        {
+          "event": "weak_labor_print",
+          "side": "sell",
+          "weight": 1.89,
+          "bucket": "banks_diversified"
+        }
+      ],
+      "net": 0.94,
+      "side": "buy",
+      "size": "mega"
+    },
+    {
+      "ticker": "C",
+      "buy_score": 2.83,
+      "sell_score": 1.89,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "buy",
+          "weight": 2.83,
+          "bucket": "banks_diversified"
+        },
+        {
+          "event": "weak_labor_print",
+          "side": "sell",
+          "weight": 1.89,
+          "bucket": "banks_diversified"
+        }
+      ],
+      "net": 0.94,
+      "side": "buy",
+      "size": "large"
+    },
+    {
+      "ticker": "BMO",
+      "buy_score": 2.83,
+      "sell_score": 1.89,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "buy",
+          "weight": 2.83,
+          "bucket": "banks_diversified"
+        },
+        {
+          "event": "weak_labor_print",
+          "side": "sell",
+          "weight": 1.89,
+          "bucket": "banks_diversified"
+        }
+      ],
+      "net": 0.94,
+      "side": "buy",
+      "size": "large"
+    },
+    {
+      "ticker": "BNY",
+      "buy_score": 2.83,
+      "sell_score": 1.89,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "buy",
+          "weight": 2.83,
+          "bucket": "banks_diversified"
+        },
+        {
+          "event": "weak_labor_print",
+          "side": "sell",
+          "weight": 1.89,
+          "bucket": "banks_diversified"
+        }
+      ],
+      "net": 0.94,
+      "side": "buy",
+      "size": "large"
+    },
+    {
+      "ticker": "NEM",
+      "buy_score": 2.52,
+      "sell_score": 2.83,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "sell",
+          "weight": 2.83,
+          "bucket": "gold"
+        },
+        {
+          "event": "weak_labor_print",
+          "side": "buy",
+          "weight": 2.52,
+          "bucket": "gold"
+        }
+      ],
+      "net": -0.31,
+      "side": "sell",
+      "size": "large"
+    },
+    {
+      "ticker": "GOLD",
+      "buy_score": 2.52,
+      "sell_score": 2.83,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "sell",
+          "weight": 2.83,
+          "bucket": "gold"
+        },
+        {
+          "event": "weak_labor_print",
+          "side": "buy",
+          "weight": 2.52,
+          "bucket": "gold"
+        }
+      ],
+      "net": -0.31,
+      "side": "sell",
+      "size": "small"
+    },
+    {
+      "ticker": "AU",
+      "buy_score": 2.52,
+      "sell_score": 2.83,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "sell",
+          "weight": 2.83,
+          "bucket": "gold"
+        },
+        {
+          "event": "weak_labor_print",
+          "side": "buy",
+          "weight": 2.52,
+          "bucket": "gold"
+        }
+      ],
+      "net": -0.31,
+      "side": "sell",
+      "size": "large"
+    },
+    {
+      "ticker": "AUGO",
+      "buy_score": 2.52,
+      "sell_score": 2.83,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "sell",
+          "weight": 2.83,
+          "bucket": "gold"
+        },
+        {
+          "event": "weak_labor_print",
+          "side": "buy",
+          "weight": 2.52,
+          "bucket": "gold"
+        }
+      ],
+      "net": -0.31,
+      "side": "sell",
+      "size": "mid"
+    },
+    {
+      "ticker": "SSRM",
+      "buy_score": 2.52,
+      "sell_score": 2.83,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "sell",
+          "weight": 2.83,
+          "bucket": "gold"
+        },
+        {
+          "event": "weak_labor_print",
+          "side": "buy",
+          "weight": 2.52,
+          "bucket": "gold"
+        }
+      ],
+      "net": -0.31,
+      "side": "sell",
+      "size": "mid"
+    },
+    {
+      "ticker": "CNL",
+      "buy_score": 2.52,
+      "sell_score": 2.83,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "sell",
+          "weight": 2.83,
+          "bucket": "gold"
+        },
+        {
+          "event": "weak_labor_print",
+          "side": "buy",
+          "weight": 2.52,
+          "bucket": "gold"
+        }
+      ],
+      "net": -0.31,
+      "side": "sell",
+      "size": "small"
+    },
+    {
+      "ticker": "DC",
+      "buy_score": 2.52,
+      "sell_score": 2.83,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "sell",
+          "weight": 2.83,
+          "bucket": "gold"
+        },
+        {
+          "event": "weak_labor_print",
+          "side": "buy",
+          "weight": 2.52,
+          "bucket": "gold"
+        }
+      ],
+      "net": -0.31,
+      "side": "sell",
+      "size": "small"
+    },
+    {
+      "ticker": "RGLD",
+      "buy_score": 2.52,
+      "sell_score": 2.83,
+      "events": [
+        {
+          "event": "fed_rate_path",
+          "side": "sell",
+          "weight": 2.83,
+          "bucket": "gold"
+        },
+        {
+          "event": "weak_labor_print",
+          "side": "buy",
+          "weight": 2.52,
+          "bucket": "gold"
+        }
+      ],
+      "net": -0.31,
+      "side": "sell",
+      "size": "large"
+    },
+    {
+      "ticker": "ASML",
+      "buy_score": 1.8,
+      "sell_score": 1.96,
+      "events": [
+        {
+          "event": "tariff_semis_solar",
+          "side": "sell",
+          "weight": 1.96,
+          "bucket": "semi_equipment"
+        },
+        {
+          "event": "ai_chip_demand_spike",
+          "side": "buy",
+          "weight": 1.8,
+          "bucket": "semi_equipment"
+        }
+      ],
+      "net": -0.16,
+      "side": "sell",
+      "size": "mega"
+    },
+    {
+      "ticker": "AMAT",
+      "buy_score": 1.8,
+      "sell_score": 1.96,
+      "events": [
+        {
+          "event": "tariff_semis_solar",
+          "side": "sell",
+          "weight": 1.96,
+          "bucket": "semi_equipment"
+        },
+        {
+          "event": "ai_chip_demand_spike",
+          "side": "buy",
+          "weight": 1.8,
+          "bucket": "semi_equipment"
+        }
+      ],
+      "net": -0.16,
+      "side": "sell",
+      "size": "mega"
+    },
+    {
+      "ticker": "LRCX",
+      "buy_score": 1.8,
+      "sell_score": 1.96,
+      "events": [
+        {
+          "event": "tariff_semis_solar",
+          "side": "sell",
+          "weight": 1.96,
+          "bucket": "semi_equipment"
+        },
+        {
+          "event": "ai_chip_demand_spike",
+          "side": "buy",
+          "weight": 1.8,
+          "bucket": "semi_equipment"
+        }
+      ],
+      "net": -0.16,
+      "side": "sell",
+      "size": "mega"
+    },
+    {
+      "ticker": "ONTO",
+      "buy_score": 1.8,
+      "sell_score": 1.96,
+      "events": [
+        {
+          "event": "tariff_semis_solar",
+          "side": "sell",
+          "weight": 1.96,
+          "bucket": "semi_equipment"
+        },
+        {
+          "event": "ai_chip_demand_spike",
+          "side": "buy",
+          "weight": 1.8,
+          "bucket": "semi_equipment"
+        }
+      ],
+      "net": -0.16,
+      "side": "sell",
+      "size": "mid"
+    },
+    {
+      "ticker": "AMKR",
+      "buy_score": 1.8,
+      "sell_score": 1.96,
+      "events": [
+        {
+          "event": "tariff_semis_solar",
+          "side": "sell",
+          "weight": 1.96,
+          "bucket": "semi_equipment"
+        },
+        {
+          "event": "ai_chip_demand_spike",
+          "side": "buy",
+          "weight": 1.8,
+          "bucket": "semi_equipment"
+        }
+      ],
+      "net": -0.16,
+      "side": "sell",
+      "size": "mid"
+    },
+    {
+      "ticker": "NANO",
+      "buy_score": 1.8,
+      "sell_score": 1.96,
+      "events": [
+        {
+          "event": "tariff_semis_solar",
+          "side": "sell",
+          "weight": 1.96,
+          "bucket": "semi_equipment"
+        },
+        {
+          "event": "ai_chip_demand_spike",
+          "side": "buy",
+          "weight": 1.8,
+          "bucket": "semi_equipment"
+        }
+      ],
+      "net": -0.16,
+      "side": "sell",
+      "size": "small"
+    },
+    {
+      "ticker": "KLAC",
+      "buy_score": 1.8,
+      "sell_score": 1.96,
+      "events": [
+        {
+          "event": "tariff_semis_solar",
+          "side": "sell",
+          "weight": 1.96,
+          "bucket": "semi_equipment"
+        },
+        {
+          "event": "ai_chip_demand_spike",
+          "side": "buy",
+          "weight": 1.8,
+          "bucket": "semi_equipment"
+        }
+      ],
+      "net": -0.16,
+      "side": "sell",
+      "size": "large"
+    },
+    {
+      "ticker": "TER",
+      "buy_score": 1.8,
+      "sell_score": 1.96,
+      "events": [
+        {
+          "event": "tariff_semis_solar",
+          "side": "sell",
+          "weight": 1.96,
+          "bucket": "semi_equipment"
+        },
+        {
+          "event": "ai_chip_demand_spike",
+          "side": "buy",
+          "weight": 1.8,
+          "bucket": "semi_equipment"
+        }
+      ],
+      "net": -0.16,
+      "side": "sell",
+      "size": "large"
+    },
+    {
+      "ticker": "NVDA",
+      "buy_score": 2.52,
+      "sell_score": 2.45,
+      "events": [
+        {
+          "event": "tariff_semis_solar",
+          "side": "sell",
+          "weight": 2.45,
+          "bucket": "semiconductors"
+        },
+        {
+          "event": "ai_chip_demand_spike",
+          "side": "buy",
+          "weight": 2.52,
+          "bucket": "semiconductors"
+        }
+      ],
+      "net": 0.07,
+      "side": "buy",
+      "size": "mega"
+    },
+    {
+      "ticker": "AVGO",
+      "buy_score": 2.52,
+      "sell_score": 2.45,
+      "events": [
+        {
+          "event": "tariff_semis_solar",
+          "side": "sell",
+          "weight": 2.45,
+          "bucket": "semiconductors"
+        },
+        {
+          "event": "ai_chip_demand_spike",
+          "side": "buy",
+          "weight": 2.52,
+          "bucket": "semiconductors"
+        }
+      ],
+      "net": 0.07,
+      "side": "buy",
+      "size": "mega"
+    },
+    {
+      "ticker": "SMTC",
+      "buy_score": 2.52,
+      "sell_score": 2.45,
+      "events": [
+        {
+          "event": "tariff_semis_solar",
+          "side": "sell",
+          "weight": 2.45,
+          "bucket": "semiconductors"
+        },
+        {
+          "event": "ai_chip_demand_spike",
+          "side": "buy",
+          "weight": 2.52,
+          "bucket": "semiconductors"
+        }
+      ],
+      "net": 0.07,
+      "side": "buy",
+      "size": "mid"
+    },
+    {
+      "ticker": "RMBS",
+      "buy_score": 2.52,
+      "sell_score": 2.45,
+      "events": [
+        {
+          "event": "tariff_semis_solar",
+          "side": "sell",
+          "weight": 2.45,
+          "bucket": "semiconductors"
+        },
+        {
+          "event": "ai_chip_demand_spike",
+          "side": "buy",
+          "weight": 2.52,
+          "bucket": "semiconductors"
+        }
+      ],
+      "net": 0.07,
+      "side": "buy",
+      "size": "mid"
+    },
+    {
+      "ticker": "AIP",
+      "buy_score": 2.52,
+      "sell_score": 2.45,
+      "events": [
+        {
+          "event": "tariff_semis_solar",
+          "side": "sell",
+          "weight": 2.45,
+          "bucket": "semiconductors"
+        },
+        {
+          "event": "ai_chip_demand_spike",
+          "side": "buy",
+          "weight": 2.52,
+          "bucket": "semiconductors"
+        }
+      ],
+      "net": 0.07,
+      "side": "buy",
+      "size": "small"
+    },
+    {
+      "ticker": "AOSL",
+      "buy_score": 2.52,
+      "sell_score": 2.45,
+      "events": [
+        {
+          "event": "tariff_semis_solar",
+          "side": "sell",
+          "weight": 2.45,
+          "bucket": "semiconductors"
+        },
+        {
+          "event": "ai_chip_demand_spike",
+          "side": "buy",
+          "weight": 2.52,
+          "bucket": "semiconductors"
+        }
+      ],
+      "net": 0.07,
+      "side": "buy",
+      "size": "small"
+    },
+    {
+      "ticker": "MU",
+      "buy_score": 2.52,
+      "sell_score": 2.45,
+      "events": [
+        {
+          "event": "tariff_semis_solar",
+          "side": "sell",
+          "weight": 2.45,
+          "bucket": "semiconductors"
+        },
+        {
+          "event": "ai_chip_demand_spike",
+          "side": "buy",
+          "weight": 2.52,
+          "bucket": "semiconductors"
+        }
+      ],
+      "net": 0.07,
+      "side": "buy",
+      "size": "mega"
+    },
+    {
+      "ticker": "AMD",
+      "buy_score": 2.52,
+      "sell_score": 2.45,
+      "events": [
+        {
+          "event": "tariff_semis_solar",
+          "side": "sell",
+          "weight": 2.45,
+          "bucket": "semiconductors"
+        },
+        {
+          "event": "ai_chip_demand_spike",
+          "side": "buy",
+          "weight": 2.52,
+          "bucket": "semiconductors"
+        }
+      ],
+      "net": 0.07,
+      "side": "buy",
+      "size": "mega"
+    }
+  ],
+  "judge_tickers": {
+    "XLI": -4.0,
+    "XLK": 1.5
+  }
+}
