@@ -1,11 +1,11 @@
 # Finviz Daily Digest — 2026-12-09
 
-_Generated 2026-12-09T04:49:39.735567-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
+_Generated 2026-12-09T07:48:10.597401-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
 
 ## Major indices (live quote page)
 
-- **S&P 500 (SPY)**: Stock Market: Will S&P 500 Open Up or Down Today?
-- **Nasdaq-100 (QQQ)**: Fed Hike, AI Productivity Boom, and Nvidia 10-Q
+- **S&P 500 (SPY)**: This Stock Market Is a Muddle. How to Profit Anyway.
+- **Nasdaq-100 (QQQ)**: This Stock Market Is a Muddle. How to Profit Anyway.
 - **Dow Jones (DIA)**: Fed Decision, Broadcom Earnings, Bitcoin's Losing Streak: 3 Charts To Watch This Week
 - **Russell 2000 (IWM)**: Autocallable ETFs: 15% Yields, But What's the Catch?
 
