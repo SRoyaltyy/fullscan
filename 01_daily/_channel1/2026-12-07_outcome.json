@@ -1,6 +1,6 @@
 {
   "stage": "outcome",
-  "fetched_at": "2026-12-08T16:51:07.464331-05:00",
+  "fetched_at": "2026-12-09T00:49:58.826986-05:00",
   "fred": {
     "DGS30": {
       "available": true,
@@ -87,42 +87,42 @@
   "commodities_fx": {
     "CL=F": {
       "available": true,
-      "date": "2026-12-08",
-      "last": 82.33,
-      "pct_1d": 0.91
+      "date": "2026-12-09",
+      "last": 82.29,
+      "pct_1d": 0.0
     },
     "BZ=F": {
       "available": true,
-      "date": "2026-12-08",
-      "last": 90.77,
-      "pct_1d": 0.98
+      "date": "2026-12-09",
+      "last": 88.44,
+      "pct_1d": -2.55
     },
     "GC=F": {
       "available": true,
-      "date": "2026-12-08",
-      "last": 3780.0,
-      "pct_1d": -0.13
+      "date": "2026-12-09",
+      "last": 3795.8,
+      "pct_1d": -0.03
     },
     "DXY": {
       "available": true,
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "source": "DX-Y.NYB",
-      "pct_1d": 0.09,
-      "pct_1m": 2.38
+      "pct_1d": 0.02,
+      "pct_1m": 3.06
     }
   },
   "futures": {
     "ES=F": {
       "available": true,
-      "date": "2026-12-08",
-      "last": 7251.5,
-      "pct_1d": 0.28
+      "date": "2026-12-09",
+      "last": 7218.5,
+      "pct_1d": -0.59
     },
     "NQ=F": {
       "available": true,
-      "date": "2026-12-08",
-      "last": 26677.75,
-      "pct_1d": 0.71
+      "date": "2026-12-09",
+      "last": 26434.25,
+      "pct_1d": -1.04
     }
   },
   "finviz_futures_tape": {
@@ -490,43 +490,43 @@
       "per_index": {
         "Nikkei": {
           "available": true,
-          "date": "2026-12-07",
-          "last": 59623.36,
-          "pct_1d": -0.54
+          "date": "2026-12-09",
+          "last": 59335.44,
+          "pct_1d": -1.13
         },
         "Hang Seng": {
           "available": true,
-          "date": "2026-12-07",
-          "last": 22351.86,
-          "pct_1d": 0.36
+          "date": "2026-12-09",
+          "last": 22394.14,
+          "pct_1d": -0.7
         },
         "Shanghai": {
           "available": true,
-          "date": "2026-12-07",
-          "last": 3600.62,
-          "pct_1d": -0.5
+          "date": "2026-12-09",
+          "last": 3636.25,
+          "pct_1d": -0.09
         },
         "Kospi": {
           "available": true,
-          "date": "2026-12-07",
-          "last": 5223.94,
-          "pct_1d": -0.34
+          "date": "2026-12-09",
+          "last": 5253.61,
+          "pct_1d": -1.4
         },
         "ASX200": {
           "available": true,
-          "date": "2026-12-08",
-          "last": 9135.8,
-          "pct_1d": -0.07
+          "date": "2026-12-09",
+          "last": 9084.4,
+          "pct_1d": -0.56
         }
       },
-      "composite_avg": -0.22
+      "composite_avg": -0.78
     },
     "europe": {
       "per_index": {
         "FTSE": {
           "available": true,
           "date": "2026-12-08",
-          "last": 10951.74,
+          "last": 10951.7,
           "pct_1d": -0.23
         },
         "DAX": {
