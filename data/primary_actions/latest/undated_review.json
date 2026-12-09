@@ -1,226 +1,32 @@
 [
   {
-    "title": "USITC Institutes Section 337 Investigation of Certain Electronic Control Units and Products Containing the Same",
-    "url": "https://www.usitc.gov/press_room/news_release/2026/er1208_69625.htm",
-    "native_id": "https://www.usitc.gov/press_room/news_release/2026/er1208_69625.htm",
+    "title": "Home and travel insurance: update on our commitments",
+    "url": "https://www.fca.org.uk/news/statements/home-travel-insurance-update-commitments",
+    "native_id": "178661",
     "published_at": null,
-    "published_raw": null,
-    "summary": "",
+    "published_raw": "Wednesday, December 9, 2026 - 10:01",
+    "summary": "The FCA has seen encouraging improvements in home and travel insurance claims handling following Which?’s super-complaint, and will continue monitoring firms and taking action to ensure better consumer outcomes. We have made substantial progress against the commitments we made in response to Which?'s super-complaint on home and travel insurance in December 2025, and firms have changed how they work as a result.We have challenged firms to strengthen claims handling and oversight, resulting in 15 firms taking action to improve systems and controls. This includes senior managers taking personal accountability for making improvements in 12 firms, and skilled persons reviews and enforcement investigations in 3.Firms have made improvements ranging from how they identify and monitor vulnerable consumers; improving how they communicate to customers about issues like storm cover and maintenance requirements during the sales and claims processes; and strengthening senior management oversight of and accountability for claims handling. We have tested the evidence of improvements and provided further challenge where we needed to.Recent research provides encouraging evidence of improvements in c",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "United States International Trade Commission",
-      "jurisdiction": "US",
-      "family": "trade_and_judicial"
+      "issuer": "Financial Conduct Authority",
+      "jurisdiction": "UK",
+      "family": "financial_enforcement"
     },
-    "primary_source_id": "us-itc-index",
-    "n": 14758,
-    "first_seen": "2026-12-09T00:08:04.100343+00:00",
-    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "primary_source_id": "uk-fca-7b9977ec8e",
+    "n": 14993,
+    "first_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-09T12:49:27.228158+00:00",
     "source_ids": [
-      "us-itc-index"
+      "uk-fca-7b9977ec8e"
     ]
   },
   {
-    "title": "USITC Makes Determinations In Five-Year (Sunset) Reviews Concerning Potassium Phosphate Salts From China",
-    "url": "https://www.usitc.gov/press_room/news_release/2026/er1208_69615.htm",
-    "native_id": "https://www.usitc.gov/press_room/news_release/2026/er1208_69615.htm",
-    "published_at": null,
-    "published_raw": null,
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "United States International Trade Commission",
-      "jurisdiction": "US",
-      "family": "trade_and_judicial"
-    },
-    "primary_source_id": "us-itc-index",
-    "n": 14759,
-    "first_seen": "2026-12-09T00:08:04.100343+00:00",
-    "last_seen": "2026-12-09T00:08:04.100343+00:00",
-    "source_ids": [
-      "us-itc-index"
-    ]
-  },
-  {
-    "title": "USITC Institutes Section 337 Investigation of Certain Dynamic Random Access Memory (DRAM) Devices and NAND Flash Memory Devices, Products Containing the Same, and Components Thereof",
-    "url": "https://www.usitc.gov/press_room/news_release/2026/er1208_69624.htm",
-    "native_id": "https://www.usitc.gov/press_room/news_release/2026/er1208_69624.htm",
-    "published_at": null,
-    "published_raw": null,
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "United States International Trade Commission",
-      "jurisdiction": "US",
-      "family": "trade_and_judicial"
-    },
-    "primary_source_id": "us-itc-index",
-    "n": 14760,
-    "first_seen": "2026-12-09T00:08:04.100343+00:00",
-    "last_seen": "2026-12-09T00:08:04.100343+00:00",
-    "source_ids": [
-      "us-itc-index"
-    ]
-  },
-  {
-    "title": "FCC Provides Guidance to Help Holiday Shoppers Keep Carts Clean and Avoid Scams",
-    "url": "https://www.fcc.gov/edoc/427908",
-    "native_id": "427908",
-    "published_at": null,
-    "published_raw": "",
-    "summary": "FCC provides guidance to help holiday shoppers keep carts clean and avoid scams. Consumer tips include how to shop for safe technology, helping family and friends set up call blocking, and sharing the latest robocall scam news.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — News Releases",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-685c5e7dd2",
-    "n": 14787,
-    "first_seen": "2026-12-09T00:08:04.100343+00:00",
-    "last_seen": "2026-12-09T00:08:04.100343+00:00",
-    "source_ids": [
-      "us-fcc-685c5e7dd2"
-    ]
-  },
-  {
-    "title": "FCC Suspends Convicted Fraudster from USF Programs",
-    "url": "https://www.fcc.gov/edoc/427915",
-    "native_id": "427915",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — News Releases",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-685c5e7dd2",
-    "n": 14788,
-    "first_seen": "2026-12-09T00:08:04.100343+00:00",
-    "last_seen": "2026-12-09T00:08:04.100343+00:00",
-    "source_ids": [
-      "us-fcc-364d1b4932",
-      "us-fcc-685c5e7dd2"
-    ]
-  },
-  {
-    "title": "Commissioner Trusty Announces Staff Changes",
-    "url": "https://www.fcc.gov/edoc/428055",
-    "native_id": "428055",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — News Releases",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-685c5e7dd2",
-    "n": 14789,
-    "first_seen": "2026-12-09T00:08:04.100343+00:00",
-    "last_seen": "2026-12-09T00:08:04.100343+00:00",
-    "source_ids": [
-      "us-fcc-685c5e7dd2"
-    ]
-  },
-  {
-    "title": "Notice of Suspension Issued, Krandon Wenger",
-    "url": "https://www.fcc.gov/edoc/427895",
-    "native_id": "427895",
-    "published_at": null,
-    "published_raw": "",
-    "summary": "FCC Enforcement Bureau suspends Krandon Wenger from participating in activities related to universal service support mechanisms, and begins debarment proceedings.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Orders",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-eeb7d739be",
-    "n": 14790,
-    "first_seen": "2026-12-09T00:08:04.100343+00:00",
-    "last_seen": "2026-12-09T00:08:04.100343+00:00",
-    "source_ids": [
-      "us-fcc-364d1b4932",
-      "us-fcc-eeb7d739be"
-    ]
-  },
-  {
-    "title": "Dustin G. Bailey and Carmen Bailey Mackey, Center, Texas",
-    "url": "https://www.fcc.gov/edoc/427714",
-    "native_id": "427714",
-    "published_at": null,
-    "published_raw": "",
-    "summary": "Notice of Illegal Pirate Radio Broadcasting issued following investigation of a complaint about an unlicensed FM broadcast station operating on frequency 95.1 MHz in Center, Texas",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Enforcement Bureau",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-364d1b4932",
-    "n": 14791,
-    "first_seen": "2026-12-09T00:08:04.100343+00:00",
-    "last_seen": "2026-12-09T00:08:04.100343+00:00",
-    "source_ids": [
-      "us-fcc-364d1b4932"
-    ]
-  },
-  {
-    "title": "In the Matter of Nueva Vida/New Life Assembly, Licensee of Station KRQP-LP, Arlington, Texas",
-    "url": "https://www.fcc.gov/edoc/427713",
-    "native_id": "427713",
-    "published_at": null,
-    "published_raw": "",
-    "summary": "Notice of Violation issued for violation(s) as noted in the attached.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Enforcement Bureau",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-364d1b4932",
-    "n": 14792,
-    "first_seen": "2026-12-09T00:08:04.100343+00:00",
-    "last_seen": "2026-12-09T00:08:04.100343+00:00",
-    "source_ids": [
-      "us-fcc-364d1b4932"
-    ]
-  },
-  {
-    "title": "Minister AKAZAWA Holds Meeting with H.E. Badr bin Hamad Al BUSAIDI, Foreign Minister of the Sultanate of Oman, and H.E. Ms. Asila Nasser Zaid AL KIYUMI, Ambassador of the Sultanate of Oman to Japan",
-    "url": "https://www.meti.go.jp/english/press/2026/11/20261126002.html",
-    "native_id": "https://www.meti.go.jp/english/press/2026/11/20261126002.html",
+    "title": "State Minister TAKAGI Receives a Courtesy Call from Dr. Himanta Biswa Sarma, Chief Minister of Assam, Republic of India",
+    "url": "https://www.meti.go.jp/english/press/2026/12/20261209001.html",
+    "native_id": "https://www.meti.go.jp/english/press/2026/12/20261209001.html",
     "published_at": null,
     "published_raw": null,
     "summary": "",
@@ -234,9 +40,9 @@
       "family": "trade_and_industry_policy"
     },
     "primary_source_id": "jp-meti-index",
-    "n": 14826,
-    "first_seen": "2026-12-09T00:08:04.100343+00:00",
-    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "n": 15008,
+    "first_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-09T12:49:27.228158+00:00",
     "source_ids": [
       "jp-meti-index"
     ]
