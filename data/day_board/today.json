@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T20:17:48.936200-05:00",
+  "generated_at": "2026-12-09T20:18:48.704299-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
@@ -12,12 +12,12 @@
   "buy_1d": [],
   "sell_1d": [
     {
-      "ticker": "SECZ",
-      "score": -0.254470269497887
-    },
-    {
       "ticker": "FLUT",
       "score": -0.23470901689050883
+    },
+    {
+      "ticker": "SECZ",
+      "score": -0.254470269497887
     },
     {
       "ticker": "ENPH",
@@ -70,45 +70,6 @@
     ]
   },
   "lands": [
-    {
-      "key": "finviz_digest",
-      "title": "Finviz digest",
-      "date": "2026-12-09",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-12-09T07:48:10.874744-05:00",
-      "files": [
-        {
-          "path": "01_daily/news/2026-12-09_finviz_digest.json",
-          "ok": true,
-          "reason": "",
-          "size": 85759,
-          "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample"
-        },
-        {
-          "path": "01_daily/news/2026-12-09_finviz_digest.md",
-          "ok": true,
-          "reason": "",
-          "size": 10133,
-          "preview": "# Finviz Daily Digest \u2014 2026-12-09\n_Generated 2026-12-09T07:48:10.597401-05:00 \u00b7 export=data/exports/finviz_2026-12-08.csv \u00b7 ticker digests=534 \u00b7 high-signal=112_"
-        },
-        {
-          "path": "data/finviz/latest.csv",
-          "ok": true,
-          "reason": "",
-          "size": 5344484,
-          "preview": "5566 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAC\", \"AACG\", \"AACI\""
-        },
-        {
-          "path": "01_daily/news/2026-12-09_finviz_digest_preopen.json",
-          "ok": true,
-          "reason": "",
-          "size": 85751,
-          "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample"
-        }
-      ],
-      "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample \u00b7 # Finviz Daily Digest \u2014 2026-12-09\n_Generated 2026-12-09T07:48:10.597401-05:00 \u00b7 export=data/exports/finviz_2026-12-08.csv \u00b7 ticker digests=534 \u00b7 high-signal=112_ \u00b7 5566 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAC\", \"AACG\", \"AACI\" \u00b7 keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample"
-    },
     {
       "key": "weather",
       "title": "Weather / regime",
@@ -409,6 +370,59 @@
         }
       ],
       "preview": "5536 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 CDNA, LLY, SUPN, TMDX, REGN \u00b7 5536 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 LLY, CDNA, TMDX, SUPN, REGN"
+    },
+    {
+      "key": "stock_book",
+      "title": "Stock book + green",
+      "date": "2026-12-09",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-09T20:18:48.225234-05:00",
+      "files": [
+        {
+          "path": "data/stock_book/2026-12-09_stock_book.json",
+          "ok": true,
+          "reason": "",
+          "size": 850088,
+          "preview": "1d BUY \u2014 \u00b7 SELL FLUT, SECZ, ENPH, DKNG, GTM, ARRY, PEGA, BTDR"
+        },
+        {
+          "path": "data/stock_book/2026-12-09_green.json",
+          "ok": true,
+          "reason": "",
+          "size": 633,
+          "preview": "green 0 \u00b7 "
+        },
+        {
+          "path": "data/stock_book/2026-12-09_input_health.json",
+          "ok": true,
+          "reason": "",
+          "size": 2708,
+          "preview": "keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst"
+        },
+        {
+          "path": "data/stock_book/2026-12-09_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 6415,
+          "preview": "2026-12-09 BUY \u2014 \u00b7 SELL FLUT, SECZ, ENPH, DKNG, GTM, ARRY, PEGA, BTDR"
+        },
+        {
+          "path": "data/stock_book/latest_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 6415,
+          "preview": "2026-12-09 BUY \u2014 \u00b7 SELL FLUT, SECZ, ENPH, DKNG, GTM, ARRY, PEGA, BTDR"
+        },
+        {
+          "path": "01_daily/2026-12-09_stock_book.md",
+          "ok": true,
+          "reason": "",
+          "size": 25276,
+          "preview": "# Stock book \u2014 2026-12-09\n_Generated 2026-12-09T20:18:19.977104-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+        }
+      ],
+      "preview": "1d BUY \u2014 \u00b7 SELL FLUT, SECZ, ENPH, DKNG, GTM, ARRY, PEGA, BTDR \u00b7 green 0 \u00b7  \u00b7 keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst \u00b7 2026-12-09 BUY \u2014 \u00b7 SELL FLUT, SECZ, ENPH, DKNG, GTM, ARRY, PEGA, BTDR \u00b7 2026-12-09 BUY \u2014 \u00b7 SELL FLUT, SECZ, ENPH, DKNG, GTM, ARRY, PEGA, BTDR \u00b7 # Stock book \u2014 2026-12-09\n_Generated 2026-12-09T20:18:19.977104-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
     }
   ],
   "day_board": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"
