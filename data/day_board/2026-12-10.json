@@ -1732,6 +1732,30 @@
       "workflow": "Stock Book ALL (one-shot)",
       "run_id": "48562867316",
       "manifest": "research/input_freeze/2026-12-10/manifest.json"
+    },
+    {
+      "path": "01_daily/_channel1/2026-12-10_predict.json",
+      "at": "2026-12-10T09:46:58-05:00",
+      "commit_msg": "auto: stock book leftover sweep",
+      "workflow": "Stock Book ALL (one-shot)",
+      "run_id": "48562867316",
+      "manifest": "research/input_freeze/2026-12-10/manifest.json"
+    },
+    {
+      "path": "01_daily/weather/2026-12-10_weather.json",
+      "at": "2026-12-10T09:46:58-05:00",
+      "commit_msg": "auto: stock book leftover sweep",
+      "workflow": "Stock Book ALL (one-shot)",
+      "run_id": "48562867316",
+      "manifest": "research/input_freeze/2026-12-10/manifest.json"
+    },
+    {
+      "path": "data/join/2026-12-10_ranked.csv",
+      "at": "2026-12-10T09:46:58-05:00",
+      "commit_msg": "auto: stock book leftover sweep",
+      "workflow": "Stock Book ALL (one-shot)",
+      "run_id": "48562867316",
+      "manifest": "research/input_freeze/2026-12-10/manifest.json"
     }
   ]
 }
