@@ -1,31 +1,267 @@
 [
   {
-    "title": "Marlin Development",
-    "url": "https://www.gov.uk/government/publications/marlin-development",
-    "native_id": "/government/publications/marlin-development",
-    "published_at": "2026-12-09T11:30:07+00:00",
-    "published_raw": "2026-12-09T11:30:07Z",
-    "document_type": "decision",
-    "issuer": "Offshore Petroleum Regulator for Environment and Decommissioning",
-    "issuer_ids": [
-      "uk-gov:offshore-petroleum-regulator-for-environment-and-decommissioning"
-    ],
-    "summary": "Project Summary",
+    "title": "Drugs@FDA Data Files",
+    "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
+    "native_id": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
+    "published_at": "2026-12-09T14:10:12+00:00",
+    "published_raw": "Wed, 09 Dec 2026 09:10:12 EST",
+    "summary": "Drugs@FDA Downloadable Data File in ZIP format, Data Definitions, and Entity Relationship Diagram (ERD)",
     "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Offshore Petroleum Regulator for Environment and Decommissioning",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
+      "issuer": "Food and Drug Administration — What's New: Drugs",
+      "jurisdiction": "US",
+      "family": "product_permissions_and_safety"
     },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 14181,
-    "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "primary_source_id": "us-fda-5696b24295",
+    "n": 1398,
+    "first_seen": "2026-10-15T10:17:11.133023+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
-      "uk-govuk-decision"
+      "us-fda-03f7703006",
+      "us-fda-5696b24295"
+    ]
+  },
+  {
+    "title": "DCPD-2026ACTSAPPROVED - Acts Approved by the President",
+    "url": "https://www.govinfo.gov/app/details/DCPD-2026ACTSAPPROVED",
+    "native_id": "DCPD-2026ACTSAPPROVED",
+    "published_at": "2026-12-09T21:38:24+00:00",
+    "published_raw": "Wed, 09 Dec 2026 21:38:24 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "presidential_document",
+      "document_stage": "presidential_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Compilation of Presidential Documents",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-dcpd",
+    "n": 2475,
+    "first_seen": "2026-10-16T05:53:15.995133+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-govinfo-dcpd"
+    ]
+  },
+  {
+    "title": "DCPD-2026CHECKLIST - Checklist of White House Press Releases",
+    "url": "https://www.govinfo.gov/app/details/DCPD-2026CHECKLIST",
+    "native_id": "DCPD-2026CHECKLIST",
+    "published_at": "2026-12-09T21:38:23+00:00",
+    "published_raw": "Wed, 09 Dec 2026 21:38:23 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "presidential_document",
+      "document_stage": "presidential_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Compilation of Presidential Documents",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-dcpd",
+    "n": 2477,
+    "first_seen": "2026-10-16T05:53:15.995133+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-govinfo-dcpd"
+    ]
+  },
+  {
+    "title": "DCPD-2026DIGEST - Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/app/details/DCPD-2026DIGEST",
+    "native_id": "DCPD-2026DIGEST",
+    "published_at": "2026-12-09T21:38:23+00:00",
+    "published_raw": "Wed, 09 Dec 2026 21:38:23 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "presidential_document",
+      "document_stage": "presidential_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Compilation of Presidential Documents",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-dcpd",
+    "n": 2481,
+    "first_seen": "2026-10-16T05:53:15.995133+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-govinfo-dcpd"
+    ]
+  },
+  {
+    "title": "GDUFA Type II API DMF Payment Receipts Report",
+    "url": "http://www.fda.gov/industry/fda-user-fee-programs/gdufa-type-ii-api-dmf-payment-receipts-report",
+    "native_id": "http://www.fda.gov/industry/fda-user-fee-programs/gdufa-type-ii-api-dmf-payment-receipts-report",
+    "published_at": "2026-12-09T12:59:18+00:00",
+    "published_raw": "Wed, 09 Dec 2026 07:59:18 EST",
+    "summary": "GDUFA Type II API DMF Payment Receipts Report",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Food and Drug Administration — What's New: Drugs",
+      "jurisdiction": "US",
+      "family": "product_permissions_and_safety"
+    },
+    "primary_source_id": "us-fda-5696b24295",
+    "n": 5871,
+    "first_seen": "2026-10-21T18:05:07.789957+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-fda-5696b24295"
+    ]
+  },
+  {
+    "title": "Generic Drug Facilities, Sites and Organization Lists",
+    "url": "http://www.fda.gov/industry/generic-drug-user-fee-amendments/generic-drug-facilities-sites-and-organization-lists",
+    "native_id": "http://www.fda.gov/industry/generic-drug-user-fee-amendments/generic-drug-facilities-sites-and-organization-lists",
+    "published_at": "2026-12-09T13:26:32+00:00",
+    "published_raw": "Wed, 09 Dec 2026 08:26:32 EST",
+    "summary": "Generic Drug Facilities, Sites and Organization Lists",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Food and Drug Administration — What's New: Drugs",
+      "jurisdiction": "US",
+      "family": "product_permissions_and_safety"
+    },
+    "primary_source_id": "us-fda-5696b24295",
+    "n": 6652,
+    "first_seen": "2026-10-26T19:21:36.282284+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-fda-5696b24295"
+    ]
+  },
+  {
+    "title": "Reviews of Pediatric Studies Conducted under BPCA and Pediatric Assessments Conducted Under PREA from 2012 – Present",
+    "url": "http://www.fda.gov/drugs/development-resources/reviews-pediatric-studies-conducted-under-bpca-and-pediatric-assessments-conducted-under-prea-2012",
+    "native_id": "http://www.fda.gov/drugs/development-resources/reviews-pediatric-studies-conducted-under-bpca-and-pediatric-assessments-conducted-under-prea-2012",
+    "published_at": "2026-12-09T22:23:42+00:00",
+    "published_raw": "Wed, 09 Dec 2026 17:23:42 EST",
+    "summary": "The following are the medical, statistical, and clinical pharmacology reviews of pediatric studies conducted in response to a Written Request issued under the BPCA and pediatric assessments conducted under PREA.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Food and Drug Administration — What's New: Drugs",
+      "jurisdiction": "US",
+      "family": "product_permissions_and_safety"
+    },
+    "primary_source_id": "us-fda-5696b24295",
+    "n": 8552,
+    "first_seen": "2026-11-04T20:26:55.940049+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-fda-5696b24295"
+    ]
+  },
+  {
+    "title": "DCPD-2026NOMINATIONS - Nominations Submitted to the Senate",
+    "url": "https://www.govinfo.gov/app/details/DCPD-2026NOMINATIONS",
+    "native_id": "DCPD-2026NOMINATIONS",
+    "published_at": "2026-12-09T21:38:24+00:00",
+    "published_raw": "Wed, 09 Dec 2026 21:38:24 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "presidential_document",
+      "document_stage": "presidential_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Compilation of Presidential Documents",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-dcpd",
+    "n": 11238,
+    "first_seen": "2026-11-19T08:50:38.135120+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-govinfo-dcpd"
+    ]
+  },
+  {
+    "title": "USITC Votes to Continue Investigations on Railway Tank Cars and Parts Thereof from Mexico",
+    "url": "https://www.usitc.gov/press_room/news_release/2026/er1203_69601.htm",
+    "native_id": "https://www.usitc.gov/press_room/news_release/2026/er1203_69601.htm",
+    "published_at": null,
+    "published_raw": null,
+    "summary": "",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "United States International Trade Commission",
+      "jurisdiction": "US",
+      "family": "trade_and_judicial"
+    },
+    "primary_source_id": "us-itc-index",
+    "n": 14102,
+    "first_seen": "2026-12-04T13:33:50.301777+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-itc-index"
+    ]
+  },
+  {
+    "title": "176/2026 : 9 December 2026 - Judgment of the General Court in Case T-8/24",
+    "url": "https://curia.europa.eu/site/jcms/p1_1000090477",
+    "native_id": "https://curia.europa.eu/site/jcms/p1_1000090480",
+    "published_at": "2026-12-09T08:47:58+00:00",
+    "published_raw": "Wed, 9 Dec 2026 09:47:58 +0100",
+    "summary": "Meta Platforms Ireland v European Data Protection Board Law governing the institutions Targeted advertising on Facebook and Instagram: The General Court upholds a decision of the European Data Protection Board (EDPB) concerning Meta as lawful",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Court of Justice of the European Union",
+      "jurisdiction": "EU",
+      "family": "judicial_decisions"
+    },
+    "primary_source_id": "eu-court-1433471e58",
+    "n": 14991,
+    "first_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "eu-court-1433471e58"
+    ]
+  },
+  {
+    "title": "Joachim Nagel: \"Inflationsziel von zwei Prozent kommt im Markt an\" | Interview mit WirtschaftsWoche",
+    "url": "https://www.bundesbank.de/de/presse/interviews/haben-sie-einen-guten-job-gemacht-herr-nagel--1018192",
+    "native_id": "https://www.bundesbank.de/de/presse/interviews/haben-sie-einen-guten-job-gemacht-herr-nagel--1018192",
+    "published_at": "2026-12-09T12:00:00+00:00",
+    "published_raw": "Wed, 09 Dec 2026 12:00:00 GMT",
+    "summary": "Im Interview mit der WirtschaftsWoche sprach Bundesbankpräsident Nagel mit Maja Brankovic und Henrike Adamsen über seine Bilanz des Jahres 2026. Für den Preisauftrieb habe insbesondere der Konflikt am Persischen Golf gesorgt; darauf habe der EZB‑Rat mit Zinserhöhungen reagiert: Möglicherweise müssen wir im Dezember noch einmal nachlegen. Die Umfragen zeigen: Unser mittelfristiges Inflationsziel von zwei Prozent kommt im Markt an, sagte Nagel",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Deutsche Bundesbank — Speeches, Interview and Contributions",
+      "jurisdiction": "DE",
+      "family": "monetary_and_supervisory"
+    },
+    "primary_source_id": "de-bundesbank-617511c682",
+    "n": 15013,
+    "first_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "de-bundesbank-617511c682"
     ]
   }
 ]

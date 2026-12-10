@@ -1,5 +1,284 @@
 [
   {
+    "title": "DCPD-2026NOMINATIONS - Nominations Submitted to the Senate",
+    "url": "https://www.govinfo.gov/app/details/DCPD-2026NOMINATIONS",
+    "native_id": "DCPD-2026NOMINATIONS",
+    "published_at": "2026-12-09T21:38:24+00:00",
+    "published_raw": "Wed, 09 Dec 2026 21:38:24 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "presidential_document",
+      "document_stage": "presidential_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Compilation of Presidential Documents",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-dcpd",
+    "n": 11238,
+    "first_seen": "2026-11-19T08:50:38.135120+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-govinfo-dcpd"
+    ]
+  },
+  {
+    "title": "DCPD-2026ACTSAPPROVED - Acts Approved by the President",
+    "url": "https://www.govinfo.gov/app/details/DCPD-2026ACTSAPPROVED",
+    "native_id": "DCPD-2026ACTSAPPROVED",
+    "published_at": "2026-12-09T21:38:24+00:00",
+    "published_raw": "Wed, 09 Dec 2026 21:38:24 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "presidential_document",
+      "document_stage": "presidential_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Compilation of Presidential Documents",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-dcpd",
+    "n": 2475,
+    "first_seen": "2026-10-16T05:53:15.995133+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-govinfo-dcpd"
+    ]
+  },
+  {
+    "title": "DCPD-202600730 - Remarks Announcing the Fraud Whistleblower Incentive Program and an Exchange With Reporters",
+    "url": "https://www.govinfo.gov/app/details/DCPD-202600730",
+    "native_id": "DCPD-202600730",
+    "published_at": "2026-12-09T21:38:23+00:00",
+    "published_raw": "Wed, 09 Dec 2026 21:38:23 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "presidential_document",
+      "document_stage": "presidential_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Compilation of Presidential Documents",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-dcpd",
+    "n": 15022,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-govinfo-dcpd"
+    ]
+  },
+  {
+    "title": "DCPD-2026DIGEST - Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/app/details/DCPD-2026DIGEST",
+    "native_id": "DCPD-2026DIGEST",
+    "published_at": "2026-12-09T21:38:23+00:00",
+    "published_raw": "Wed, 09 Dec 2026 21:38:23 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "presidential_document",
+      "document_stage": "presidential_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Compilation of Presidential Documents",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-dcpd",
+    "n": 2481,
+    "first_seen": "2026-10-16T05:53:15.995133+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-govinfo-dcpd"
+    ]
+  },
+  {
+    "title": "DCPD-2026CHECKLIST - Checklist of White House Press Releases",
+    "url": "https://www.govinfo.gov/app/details/DCPD-2026CHECKLIST",
+    "native_id": "DCPD-2026CHECKLIST",
+    "published_at": "2026-12-09T21:38:23+00:00",
+    "published_raw": "Wed, 09 Dec 2026 21:38:23 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "presidential_document",
+      "document_stage": "presidential_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Compilation of Presidential Documents",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-dcpd",
+    "n": 2477,
+    "first_seen": "2026-10-16T05:53:15.995133+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-govinfo-dcpd"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 150 - Shingle Springs Band of Miwok Indians Land Transfer Act of 2025",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ150",
+    "native_id": "PLAW-119publ150",
+    "published_at": "2026-12-09T19:32:00+00:00",
+    "published_raw": "Wed, 09 Dec 2026 19:32:00 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 15021,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 151 - Pit River Land Transfer Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ151",
+    "native_id": "PLAW-119publ151",
+    "published_at": "2026-12-09T19:32:00+00:00",
+    "published_raw": "Wed, 09 Dec 2026 19:32:00 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 15020,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 117 - 15 - Timely ReAuthorization of Necessary Stem-cell Programs Lends Access to Needed Therapies Act of 2021\" or the \"TRANSPLANT Act of 2021",
+    "url": "https://www.govinfo.gov/app/details/PLAW-117publ15",
+    "native_id": "PLAW-117publ15",
+    "published_at": "2026-12-09T17:38:00+00:00",
+    "published_raw": "Wed, 09 Dec 2026 17:38:00 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 15019,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "CAC Outcome: RMT & Lanes Group Limited",
+    "url": "https://www.gov.uk/government/publications/cac-outcome-rmt-lanes-group-limited",
+    "native_id": "/government/publications/cac-outcome-rmt-lanes-group-limited",
+    "published_at": "2026-12-09T16:31:26+00:00",
+    "published_raw": "2026-12-09T16:31:26Z",
+    "document_type": "decision",
+    "issuer": "Central Arbitration Committee",
+    "issuer_ids": [
+      "uk-gov:central-arbitration-committee"
+    ],
+    "summary": "Outcome(s) by the Central Arbitration Committee on an application from RMT.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Central Arbitration Committee",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 15015,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "CAC Outcome: GMB & John Pye Auctions",
+    "url": "https://www.gov.uk/government/publications/cac-outcome-gmb-john-pye-auctions",
+    "native_id": "/government/publications/cac-outcome-gmb-john-pye-auctions",
+    "published_at": "2026-12-09T15:00:47+00:00",
+    "published_raw": "2026-12-09T15:00:47Z",
+    "document_type": "decision",
+    "issuer": "Central Arbitration Committee",
+    "issuer_ids": [
+      "uk-gov:central-arbitration-committee"
+    ],
+    "summary": "Outcome(s) by the Central Arbitration Committee on an application from GMB.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Central Arbitration Committee",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 15016,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "CAC Outcome: Unite the Union & NORTHERN MONK BREWING CO. LTD",
+    "url": "https://www.gov.uk/government/publications/cac-outcome-unite-the-union-northern-monk-brewing-co-ltd",
+    "native_id": "/government/publications/cac-outcome-unite-the-union-northern-monk-brewing-co-ltd",
+    "published_at": "2026-12-09T12:53:06+00:00",
+    "published_raw": "2026-12-09T12:53:06Z",
+    "document_type": "decision",
+    "issuer": "Central Arbitration Committee",
+    "issuer_ids": [
+      "uk-gov:central-arbitration-committee"
+    ],
+    "summary": "Outcome(s) by the Central Arbitration Committee on an application from Unite the Union.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Central Arbitration Committee",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 15017,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
     "title": "Marlin Development",
     "url": "https://www.gov.uk/government/publications/marlin-development",
     "native_id": "/government/publications/marlin-development",
@@ -23,7 +302,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 14181,
     "first_seen": "2026-12-05T09:07:46.580421+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -52,7 +331,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 14955,
     "first_seen": "2026-12-09T12:49:27.228158+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -83,7 +362,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14946,
     "first_seen": "2026-12-09T12:49:27.228158+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -114,7 +393,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14931,
     "first_seen": "2026-12-09T12:49:27.228158+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -145,7 +424,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14930,
     "first_seen": "2026-12-09T12:49:27.228158+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -176,7 +455,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14929,
     "first_seen": "2026-12-09T12:49:27.228158+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -207,7 +486,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14927,
     "first_seen": "2026-12-09T12:49:27.228158+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -237,7 +516,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14906,
     "first_seen": "2026-12-09T12:49:27.228158+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -268,7 +547,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14895,
     "first_seen": "2026-12-09T12:49:27.228158+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -299,7 +578,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14880,
     "first_seen": "2026-12-09T12:49:27.228158+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -330,7 +609,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14867,
     "first_seen": "2026-12-09T12:49:27.228158+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -361,7 +640,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14866,
     "first_seen": "2026-12-09T12:49:27.228158+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -392,7 +671,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14865,
     "first_seen": "2026-12-09T12:49:27.228158+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -423,7 +702,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14864,
     "first_seen": "2026-12-09T12:49:27.228158+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -454,7 +733,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14863,
     "first_seen": "2026-12-09T12:49:27.228158+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -484,7 +763,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14862,
     "first_seen": "2026-12-09T12:49:27.228158+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -514,7 +793,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14856,
     "first_seen": "2026-12-09T12:49:27.228158+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -544,7 +823,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14849,
     "first_seen": "2026-12-09T12:49:27.228158+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -574,7 +853,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14842,
     "first_seen": "2026-12-09T12:49:27.228158+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -604,7 +883,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14841,
     "first_seen": "2026-12-09T12:49:27.228158+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -634,7 +913,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 8273,
     "first_seen": "2026-11-03T20:18:37.164529+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -658,7 +937,7 @@
     "primary_source_id": "us-govinfo-dcpd",
     "n": 14715,
     "first_seen": "2026-12-09T00:08:04.100343+00:00",
-    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-govinfo-dcpd"
     ]
@@ -687,7 +966,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 8068,
     "first_seen": "2026-11-02T22:20:55.750782+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -711,7 +990,7 @@
     "primary_source_id": "us-govinfo-plaw",
     "n": 13751,
     "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-govinfo-plaw"
     ]
@@ -735,7 +1014,7 @@
     "primary_source_id": "us-govinfo-plaw",
     "n": 13750,
     "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-govinfo-plaw"
     ]
@@ -759,7 +1038,7 @@
     "primary_source_id": "us-govinfo-plaw",
     "n": 13749,
     "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-govinfo-plaw"
     ]
@@ -788,7 +1067,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 4,
     "first_seen": "2026-10-15T10:17:11.133023+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -817,7 +1096,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 3303,
     "first_seen": "2026-10-16T10:36:18.842579+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -846,7 +1125,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 12285,
     "first_seen": "2026-11-24T23:02:21.350972+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -875,7 +1154,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 2103,
     "first_seen": "2026-10-15T12:16:32.997656+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -904,7 +1183,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 14680,
     "first_seen": "2026-12-09T00:08:04.100343+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -933,7 +1212,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 14681,
     "first_seen": "2026-12-09T00:08:04.100343+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -962,7 +1241,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 14683,
     "first_seen": "2026-12-09T00:08:04.100343+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -991,7 +1270,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 14682,
     "first_seen": "2026-12-09T00:08:04.100343+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1020,7 +1299,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 14684,
     "first_seen": "2026-12-09T00:08:04.100343+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1051,7 +1330,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14648,
     "first_seen": "2026-12-09T00:08:04.100343+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1082,7 +1361,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14645,
     "first_seen": "2026-12-09T00:08:04.100343+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1113,7 +1392,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14639,
     "first_seen": "2026-12-09T00:08:04.100343+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1144,7 +1423,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14638,
     "first_seen": "2026-12-09T00:08:04.100343+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1174,7 +1453,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14627,
     "first_seen": "2026-12-09T00:08:04.100343+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1205,7 +1484,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14601,
     "first_seen": "2026-12-09T00:08:04.100343+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1236,7 +1515,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14587,
     "first_seen": "2026-12-09T00:08:04.100343+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1266,7 +1545,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14585,
     "first_seen": "2026-12-09T00:08:04.100343+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1296,7 +1575,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14581,
     "first_seen": "2026-12-09T00:08:04.100343+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1326,7 +1605,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14580,
     "first_seen": "2026-12-09T00:08:04.100343+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1357,7 +1636,7 @@
     "primary_source_id": "us-federal-register",
     "n": 14579,
     "first_seen": "2026-12-09T00:08:04.100343+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1381,7 +1660,7 @@
     "primary_source_id": "us-govinfo-dcpd",
     "n": 12294,
     "first_seen": "2026-11-24T23:02:21.350972+00:00",
-    "last_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "us-govinfo-dcpd"
     ]
@@ -1410,7 +1689,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 13728,
     "first_seen": "2026-12-03T15:53:56.599015+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1439,7 +1718,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 2102,
     "first_seen": "2026-10-15T12:16:32.997656+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1468,7 +1747,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 14464,
     "first_seen": "2026-12-08T02:59:53.668577+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1497,7 +1776,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 14465,
     "first_seen": "2026-12-08T02:59:53.668577+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1526,7 +1805,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 14466,
     "first_seen": "2026-12-08T02:59:53.668577+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1558,314 +1837,6 @@
     "last_seen": "2026-12-09T12:49:27.228158+00:00",
     "source_ids": [
       "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Kentucky; Approval of State Plans for Designated Facilities and Pollutants; Control of Emissions From Existing Municipal Solid Waste Landfills",
-    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24731/kentucky-approval-of-state-plans-for-designated-facilities-and-pollutants-control-of-emissions-from",
-    "native_id": "2026-24731",
-    "published_at": "2026-12-07T00:00:00+00:00",
-    "published_raw": "2026-12-07",
-    "document_type": "Rule",
-    "issuer": "Environmental Protection Agency",
-    "issuer_ids": [
-      "us-fr:145"
-    ],
-    "summary": "The U.S. Environmental Protection Agency (EPA or Agency) is approving a Clean Air Act (CAA) section 111(d) State Plan submitted by the Commonwealth of Kentucky (Commonwealth) through the Kentucky Energy and Environment Cabinet (Cabinet) via a letter dated June 11, 2024. The State Plan was submitted to fulfill the requirements of the CAA and is responsive to the EPA's promulgation of Emissions Guidelines (EG) and Compliance Times applicable to existing municipal solid waste (MSW) landfills (hereinafter \"State Plan\" or \"MSW Landfill State Plan\"). The State Plan establishes performance standards and other operating requirements for existing MSW landfills and provides for the implementation and enforcement of those standards and requirements.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24731.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Environmental Protection Agency",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 14395,
-    "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Establishment of Class E Airspace Over Lexington, VA",
-    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24732/establishment-of-class-e-airspace-over-lexington-va",
-    "native_id": "2026-24732",
-    "published_at": "2026-12-07T00:00:00+00:00",
-    "published_raw": "2026-12-07",
-    "document_type": "Rule",
-    "issuer": "Transportation Department; Federal Aviation Administration",
-    "issuer_ids": [
-      "us-fr:492",
-      "us-fr:159"
-    ],
-    "summary": "This action establishes new Class E airspace over Lexington, VA. This controlled airspace is necessary to support Instrument Flight Rules (IFR) operations, utilizing new Special Instrument Approach Procedures (SIAPs) serving Carilion Rockbridge Community Hospital Heliport.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24732.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Transportation Department; Federal Aviation Administration",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 14394,
-    "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "2026 Quarterly Listings; Third Quarter; Safety Zones, Security Zones, and Special Local Regulations",
-    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24733/2026-quarterly-listings-third-quarter-safety-zones-security-zones-and-special-local-regulations",
-    "native_id": "2026-24733",
-    "published_at": "2026-12-07T00:00:00+00:00",
-    "published_raw": "2026-12-07",
-    "document_type": "Rule",
-    "issuer": "Homeland Security Department; Coast Guard",
-    "issuer_ids": [
-      "us-fr:227",
-      "us-fr:53"
-    ],
-    "summary": "This document provides notification of substantive rules issued by the Coast Guard that were made temporarily effective but expired before they could be published in the Federal Register. This document lists temporary safety zones, security zones, and special local regulations, all of limited duration and for which timely publication in the Federal Register was not possible. This document also announces notifications of enforcement for existing reoccurring regulations that we issued but were unable to be published before the enforcement period ended.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24733.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Homeland Security Department; Coast Guard",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 14393,
-    "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Safety Zone; Downed Aircraft, San Juan Harbor; San Juan, PR",
-    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24735/safety-zone-downed-aircraft-san-juan-harbor-san-juan-pr",
-    "native_id": "2026-24735",
-    "published_at": "2026-12-07T00:00:00+00:00",
-    "published_raw": "2026-12-07",
-    "document_type": "Rule",
-    "issuer": "Homeland Security Department; Coast Guard",
-    "issuer_ids": [
-      "us-fr:227",
-      "us-fr:53"
-    ],
-    "summary": "The Coast Guard is establishing a temporary safety zone for navigable waters of the San Juan Harbor in San Juan, Puerto Rico. The safety zone is needed to protect personnel, vessels, and the marine environment from potential hazards associated with a downed aircraft that sank in navigable waters west of the federal channel. Entry of vessels or persons into this zone is prohibited unless specifically authorized by the Captain of the Port, Sector San Juan, or their designated representative.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24735.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Homeland Security Department; Coast Guard",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 14391,
-    "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Renaming of the Mendocino Ridge Viticultural Area",
-    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24737/renaming-of-the-mendocino-ridge-viticultural-area",
-    "native_id": "2026-24737",
-    "published_at": "2026-12-07T00:00:00+00:00",
-    "published_raw": "2026-12-07",
-    "document_type": "Rule",
-    "issuer": "Treasury Department; Alcohol and Tobacco Tax and Trade Bureau",
-    "issuer_ids": [
-      "us-fr:497",
-      "us-fr:18"
-    ],
-    "summary": "The Alcohol and Tobacco Tax and Trade Bureau (TTB) is renaming the established \"Mendocino Ridge\" American viticultural area (AVA) in Mendocino County, California, as \"Mendocino Coast Ridge.\" The name change does not affect the size or boundary description of the AVA. TTB designates viticultural areas to allow vintners to better describe the origin of their wines and to allow consumers to better identify wines they may purchase.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24737.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Treasury Department; Alcohol and Tobacco Tax and Trade Bureau",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 14389,
-    "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Establishment of the Conneaut Creek Viticultural Area",
-    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24738/establishment-of-the-conneaut-creek-viticultural-area",
-    "native_id": "2026-24738",
-    "published_at": "2026-12-07T00:00:00+00:00",
-    "published_raw": "2026-12-07",
-    "document_type": "Rule",
-    "issuer": "Treasury Department; Alcohol and Tobacco Tax and Trade Bureau",
-    "issuer_ids": [
-      "us-fr:497",
-      "us-fr:18"
-    ],
-    "summary": "The Alcohol and Tobacco Tax and Trade Bureau (TTB) establishes the approximately 37,116-acre \"Conneaut Creek\" American viticultural area (AVA) in Ashtabula County, Ohio.\\1\\ The Conneaut Creek viticultural area lies entirely within the established Lake Erie viticultural area. TTB designates viticultural areas to allow vintners to better describe the origin of their wines and to allow consumers to better identify wines they may purchase. ---------------------------------------------------------------------------",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24738.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Treasury Department; Alcohol and Tobacco Tax and Trade Bureau",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 14388,
-    "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Update to Notification of Travel Authorization Validity Period Changes Under the Visa Waiver Program",
-    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24768/update-to-notification-of-travel-authorization-validity-period-changes-under-the-visa-waiver-program",
-    "native_id": "2026-24768",
-    "published_at": "2026-12-07T00:00:00+00:00",
-    "published_raw": "2026-12-07",
-    "document_type": "Rule",
-    "issuer": "Homeland Security Department",
-    "issuer_ids": [
-      "us-fr:227"
-    ],
-    "summary": "This rule updates the DHS practice for notifying the public of changes to travel authorization validity periods for travelers with approved travel authorization under the Visa Waiver Program (VWP)'s Electronic System for Travel Authorization (ESTA), which is administered by U.S. Customs and Border Protection (CBP). It provides that notice of any change to ESTA validity periods will be posted on the DHS VWP website. This change will allow DHS to announce updates more efficiently and expeditiously by removing the requirement to publish the change in the Federal Register and moving publication of changes from the CBP ESTA website to the DHS VWP website.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24768.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Homeland Security Department",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 14362,
-    "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Coastal Migratory Pelagic Resources in the Gulf of America and Atlantic Region; Framework Amendment 14",
-    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24772/coastal-migratory-pelagic-resources-in-the-gulf-of-america-and-atlantic-region-framework-amendment",
-    "native_id": "2026-24772",
-    "published_at": "2026-12-07T00:00:00+00:00",
-    "published_raw": "2026-12-07",
-    "document_type": "Rule",
-    "issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
-    "issuer_ids": [
-      "us-fr:54",
-      "us-fr:361"
-    ],
-    "summary": "NMFS issues regulations to implement management measures described in Framework Amendment 14 under the Fishery Management Plan (FMP) for the Coastal Migratory Pelagic (CMP) Resources in the Gulf and Atlantic Region, as prepared by the Gulf and South Atlantic Fishery Management Councils (Councils). This final rule revises the stock annual catch limit (ACL) for the Gulf of America (Gulf) migratory group of Spanish mackerel (Gulf Spanish mackerel) based on the results of the most recent stock assessment. Additionally, this final rule revises the current accountability measure (AM) for Gulf Spanish mackerel from an in-season closure AM to a post-season AM. The purpose of this final rule is to ensure the stock ACL and AM are based on the best scientific information available and to achieve optimum yield (OY).",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24772.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 14358,
-    "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Cost of Living Adjustment to Royalty Rates for Webcaster Statutory License",
-    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24792/cost-of-living-adjustment-to-royalty-rates-for-webcaster-statutory-license",
-    "native_id": "2026-24792",
-    "published_at": "2026-12-07T00:00:00+00:00",
-    "published_raw": "2026-12-07",
-    "document_type": "Rule",
-    "issuer": "Library of Congress; Copyright Royalty Board",
-    "issuer_ids": [
-      "us-fr:277",
-      "us-fr:88"
-    ],
-    "summary": "The Copyright Royalty Judges (\"Judges\") announce cost of living adjustments (\"COLAs\") in the royalty rates that commercial and noncommercial noninteractive webcasters pay for eligible transmissions pursuant to the statutory licenses for the public performance of and for the making of ephemeral reproductions of sound recordings.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24792.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Library of Congress; Copyright Royalty Board",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 14339,
-    "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Technical Amendment to List of User Fee Airports: Adding Waterbury-Oxford Airport and Removing Two Airports",
-    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24804/technical-amendment-to-list-of-user-fee-airports-adding-waterbury-oxford-airport-and-removing-two",
-    "native_id": "2026-24804",
-    "published_at": "2026-12-07T00:00:00+00:00",
-    "published_raw": "2026-12-07",
-    "document_type": "Rule",
-    "issuer": "Homeland Security Department; U.S. Customs and Border Protection",
-    "issuer_ids": [
-      "us-fr:227",
-      "us-fr:501"
-    ],
-    "summary": "This document amends U.S. Customs and Border Protection (CBP) regulations by revising the list of user fee airports. This document amends CBP's regulations to reflect the designation of user fee status for the Waterbury-Oxford Airport in Oxford, Connecticut, and the termination of user fee status for the Greater Binghamton Airport in Johnson City, New York, and Ithaca Tompkins Regional Airport in Ithaca, New York.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24804.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Homeland Security Department; U.S. Customs and Border Protection",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 14338,
-    "first_seen": "2026-12-07T09:52:50.513424+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
-    "source_ids": [
-      "us-federal-register"
     ]
   }
 ]

@@ -1,32 +1,632 @@
 [
   {
-    "title": "Home and travel insurance: update on our commitments",
-    "url": "https://www.fca.org.uk/news/statements/home-travel-insurance-update-commitments",
-    "native_id": "178661",
+    "title": "What Stakeholders are Saying about the 6G NOW Initiative",
+    "url": "https://www.fcc.gov/edoc/428068",
+    "native_id": "428068",
     "published_at": null,
-    "published_raw": "Wednesday, December 9, 2026 - 10:01",
-    "summary": "The FCA has seen encouraging improvements in home and travel insurance claims handling following Which?’s super-complaint, and will continue monitoring firms and taking action to ensure better consumer outcomes. We have made substantial progress against the commitments we made in response to Which?'s super-complaint on home and travel insurance in December 2025, and firms have changed how they work as a result.We have challenged firms to strengthen claims handling and oversight, resulting in 15 firms taking action to improve systems and controls. This includes senior managers taking personal accountability for making improvements in 12 firms, and skilled persons reviews and enforcement investigations in 3.Firms have made improvements ranging from how they identify and monitor vulnerable consumers; improving how they communicate to customers about issues like storm cover and maintenance requirements during the sales and claims processes; and strengthening senior management oversight of and accountability for claims handling. We have tested the evidence of improvements and provided further challenge where we needed to.Recent research provides encouraging evidence of improvements in c",
+    "published_raw": "",
+    "summary": "Commissioner Trusty Announces FCC's 6G NOW Initiative",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Financial Conduct Authority",
-      "jurisdiction": "UK",
-      "family": "financial_enforcement"
+      "issuer": "Federal Communications Commission — News Releases",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
     },
-    "primary_source_id": "uk-fca-7b9977ec8e",
-    "n": 14993,
-    "first_seen": "2026-12-09T12:49:27.228158+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "primary_source_id": "us-fcc-685c5e7dd2",
+    "n": 15066,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
-      "uk-fca-7b9977ec8e"
+      "us-fcc-685c5e7dd2"
     ]
   },
   {
-    "title": "State Minister TAKAGI Receives a Courtesy Call from Dr. Himanta Biswa Sarma, Chief Minister of Assam, Republic of India",
-    "url": "https://www.meti.go.jp/english/press/2026/12/20261209001.html",
-    "native_id": "https://www.meti.go.jp/english/press/2026/12/20261209001.html",
+    "title": "Commissioner Trusty Launches the FCC's 6G NOW Innovation Series",
+    "url": "https://www.fcc.gov/edoc/428064",
+    "native_id": "428064",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "Commissioner Trusty Launches the FCC's 6G NOW Innovation Series, 2027 visits will connect emerging technologies with the policies needed to bring them to market.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — News Releases",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-685c5e7dd2",
+    "n": 15067,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-fcc-685c5e7dd2"
+    ]
+  },
+  {
+    "title": "Office of Economics and Analytics and Broadband Data Task Force Announce Updates to the Broadband Serviceable Location Fabric Challenge Process and Provide Additional Details About How Fabric Challenges Are Evaluated",
+    "url": "https://www.fcc.gov/edoc/427679",
+    "native_id": "427679",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "The Office of Economics and Analytics and Broadband Data Task Force announce updates to the Broadband Serviceable Location Fabric challenge process and provide additional details about how Fabric challenges are evaluated.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-60691b9c1e",
+    "n": 15068,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-fcc-60691b9c1e"
+    ]
+  },
+  {
+    "title": "Wireless Telecommunications Bureau Market Based Licenses Termination Pending Public Notice",
+    "url": "https://www.fcc.gov/edoc/427931",
+    "native_id": "427931",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 15069,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Public Safety and Homeland Security Bureau Market Based Licenses Termination Pending Public Notice",
+    "url": "https://www.fcc.gov/edoc/427935",
+    "native_id": "427935",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 15070,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Satellite Communications Services - SES",
+    "url": "https://www.fcc.gov/edoc/428069",
+    "native_id": "428069",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 15071,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Satellite Communications Services - SES",
+    "url": "https://www.fcc.gov/edoc/428070",
+    "native_id": "428070",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 15072,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Wireless Telecommunications Bureau Site Based Licenses Termination Pending Public Notice",
+    "url": "https://www.fcc.gov/edoc/427933",
+    "native_id": "427933",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 15073,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Actions",
+    "url": "https://www.fcc.gov/edoc/428061",
+    "native_id": "428061",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 15074,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Public Safety and Homeland Security Bureau Market-Based Applications Action",
+    "url": "https://www.fcc.gov/edoc/427901",
+    "native_id": "427901",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 15075,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Public Safety and Homeland Security Bureau Market-Based Applications Accepted for Filing",
+    "url": "https://www.fcc.gov/edoc/427897",
+    "native_id": "427897",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 15076,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Applications",
+    "url": "https://www.fcc.gov/edoc/428062",
+    "native_id": "428062",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 15077,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Wireless Telecommunications Bureau Market-Based Applications Accepted for Filing",
+    "url": "https://www.fcc.gov/edoc/427899",
+    "native_id": "427899",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 15078,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Wireless Telecommunications Bureau Market-Based Applications Action",
+    "url": "https://www.fcc.gov/edoc/427902",
+    "native_id": "427902",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 15079,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Wireless Telecommunications Bureau Site-By-Site Accepted for Filing",
+    "url": "https://www.fcc.gov/edoc/427912",
+    "native_id": "427912",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 15080,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Public Safety and Homeland Security Bureau Site-By-Site Accepted for Filing",
+    "url": "https://www.fcc.gov/edoc/427914",
+    "native_id": "427914",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 15081,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Wireless Telecommunications Bureau Site-By-Site Action",
+    "url": "https://www.fcc.gov/edoc/427919",
+    "native_id": "427919",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 15082,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Public Safety and Homeland Security Bureau Site Based Licenses Termination Pending Public Notice",
+    "url": "https://www.fcc.gov/edoc/427937",
+    "native_id": "427937",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 15083,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Public Safety and Homeland Security Bureau Site-By-Site Action",
+    "url": "https://www.fcc.gov/edoc/427921",
+    "native_id": "427921",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 15084,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Wireless Telecommunications Bureau Assignment of License Authorization Applications, Transfer of Control of Licensee Applications, and De Facto Transfer Lease Applications, and Designated Entity Reportable Eligibility Event Applications Accepted for",
+    "url": "https://www.fcc.gov/edoc/427923",
+    "native_id": "427923",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "Filing",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 15085,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Public Safety and Homeland Security Bureau Assignment of License Authorization Applications, Transfer of Control of Licensee Applications, and De Facto Transfer Lease Applications, and Designated Entity Reportable Eligibility Event Applications Accepted",
+    "url": "https://www.fcc.gov/edoc/427925",
+    "native_id": "427925",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "For Filling",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 15086,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Wireless Telecommunications Bureau Assignment of License Authorization Applications, Transfer of Control of Licensee Applications, De Facto Transfer Lease Applications and Spectrum Manager Lease Notifications, Designated Entity Reportable Eligibility",
+    "url": "https://www.fcc.gov/edoc/427927",
+    "native_id": "427927",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "Event Applications, And Designated Entity Annual Reports Action",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 15087,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Public Safety and Homeland Security Bureau Assignment of License authorization Applications, Transfer of Control of Licensee Applications, De Facto Transfer Lease Applications and Spectrum Manager Lease Notifications, Designated Entity Reportable",
+    "url": "https://www.fcc.gov/edoc/427929",
+    "native_id": "427929",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "Eligibility Event Applications, And Designated Entity Annual Reports Action",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 15088,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Pleadings",
+    "url": "https://www.fcc.gov/edoc/428060",
+    "native_id": "428060",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 15089,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "In the Matter of Renda Broadcasting Corporation, Espanola, Florida",
+    "url": "https://www.fcc.gov/edoc/427943",
+    "native_id": "427943",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "Notice of Violation issued for violation(s) as noted in the attached",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Enforcement Bureau",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-364d1b4932",
+    "n": 15090,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "us-fcc-364d1b4932"
+    ]
+  },
+  {
+    "title": "New EU-wide repository brings together financial education initiatives from national financial authorities",
+    "url": "https://www.esma.europa.eu/press-news/esma-news/new-eu-wide-repository-brings-together-financial-education-initiatives",
+    "native_id": "https://www.esma.europa.eu/press-news/esma-news/new-eu-wide-repository-brings-together-financial-education-initiatives",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "New EU-wide repository brings together financial education initiatives from national financial authorities 09 December 2026 Investor protection Joint Committee The three European Supervisory Authorities (EBA, EIOPA, and ESMA) published a repository bringing together 354 financial education initiatives carried out by national financial supervisory authorities across the EU and EEA. The repository provides a unique overview of the approaches taken by authorities to strengthen financial literacy and offers valuable information to citizens and other stakeholders interested in learning about good practices. It includes initiatives from 29 countries from the EU and EEA covering the banking, investment, insurance and pensions sectors, implemented between 2024 and 2025. While most are aimed at consumers in general, many target specific audiences, including retail investors, older people, university students, children, families, women, and migrants. The repository highlights several trends in financial education across Europe, including: a strong focus on digital and multi-channel approaches, including social media content, podcasts, and mobile applications; the growing use of games, simula",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "European Securities and Markets Authority",
+      "jurisdiction": "EU",
+      "family": "market_rules_and_enforcement"
+    },
+    "primary_source_id": "eu-esma-73e01d4013",
+    "n": 15108,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "source_ids": [
+      "eu-esma-73e01d4013"
+    ]
+  },
+  {
+    "title": "Vice-Minister for International Affairs ARAI Visits the Republic of Kazakhstan and the Republic of Azerbaijan",
+    "url": "https://www.meti.go.jp/english/press/2026/12/20261208001.html",
+    "native_id": "https://www.meti.go.jp/english/press/2026/12/20261208001.html",
     "published_at": null,
     "published_raw": null,
     "summary": "",
@@ -40,9 +640,9 @@
       "family": "trade_and_industry_policy"
     },
     "primary_source_id": "jp-meti-index",
-    "n": 15008,
-    "first_seen": "2026-12-09T12:49:27.228158+00:00",
-    "last_seen": "2026-12-09T12:49:27.228158+00:00",
+    "n": 15121,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-10T04:11:46.804108+00:00",
     "source_ids": [
       "jp-meti-index"
     ]
