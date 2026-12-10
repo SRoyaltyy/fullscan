@@ -1,6 +1,6 @@
 # Finviz homepage market digest — 2026-12-10
 
-**Generated:** 2026-12-10T04:37:24.579059-05:00 (America/New_York)
+**Generated:** 2026-12-10T04:49:45.006931-05:00 (America/New_York)
 **Source:** `live`
 **Banner:** US futures point to lower open as Nscale AI data-center pause and Nvidia financing delays weigh ahead of CPI and jobless claims
 **Prior close:** SPX —  Nasdaq —  Dow —

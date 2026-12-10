@@ -1,12 +1,12 @@
-# Finviz Daily Digest — 2026-12-09
+# Finviz Daily Digest — 2026-12-10
 
-_Generated 2026-12-09T07:48:10.597401-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
+_Generated 2026-12-10T04:49:24.951959-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
 
 ## Major indices (live quote page)
 
-- **S&P 500 (SPY)**: This Stock Market Is a Muddle. How to Profit Anyway.
-- **Nasdaq-100 (QQQ)**: This Stock Market Is a Muddle. How to Profit Anyway.
-- **Dow Jones (DIA)**: Fed Decision, Broadcom Earnings, Bitcoin's Losing Streak: 3 Charts To Watch This Week
+- **S&P 500 (SPY)**: The 10 Biggest ETFs in the U.S.
+- **Nasdaq-100 (QQQ)**: The 10 Biggest ETFs in the U.S.
+- **Dow Jones (DIA)**: Fed Expected to Hike Rates +25bps Today
 - **Russell 2000 (IWM)**: Autocallable ETFs: 15% Yields, But What's the Catch?
 
 ## High-signal ticker digests (ranked)
