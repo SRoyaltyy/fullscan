@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T04:37:24.971277-05:00",
+  "generated_at": "2026-12-10T04:49:24.884158-05:00",
   "overall": "FAIL",
   "ranker_ready": false,
   "blockers": [
@@ -861,6 +861,24 @@
         }
       ],
       "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for \u00b7 # Finviz homepage market digest \u2014 2026-12-10\n**Generated:** 2026-12-10T04:37:24.579059-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US futures point to lower open as Nscale AI data-center pause and Nvidia financing delays weigh ahead of CPI and jobless claims\n**Prior close:** SPX \u2014  Nasdaq \u2014  Dow \u2014\n**SPX:** \u2014  **Nasdaq:** \u2014  **Dow:** \u2014\n**Oil:** \u2014\n**CPI/Fed:** November CPI report and initial jobless claims, both due at 8:30 AM ET, are expected to drive intraday volatility and provide fresh inflation and labor\n**Leaders:** NVDA, CIEN, BIRK, COST\n**Next session:** housing no \u00b7 retail no \u00b7 Fed yes\n**Earnings slate:** CIEN, BIRK, COST\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-12-10\n**Clock use:** `same_morning`"
+    },
+    {
+      "key": "universe",
+      "title": "Universe labels",
+      "date": "2026-12-10",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-10T04:49:24.449142-05:00",
+      "files": [
+        {
+          "path": "data/universe/2026-12-10_membership.csv",
+          "ok": true,
+          "reason": "",
+          "size": 1052769,
+          "preview": "5536 rows \u00b7 Ticker,sector,industry,size,index,geo,beta,short,liq,rvol,vol,profit,lev,style,mom,ext,range,earn,earnsurp,analyst,theme \u00b7 A, AA, AAC, AACG, AACI"
+        }
+      ],
+      "preview": "5536 rows \u00b7 Ticker,sector,industry,size,index,geo,beta,short,liq,rvol,vol,profit,lev,style,mom,ext,range,earn,earnsurp,analyst,theme \u00b7 A, AA, AAC, AACG, AACI"
     }
   ],
   "href": {
