@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T04:52:03.626383-05:00",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T04:51:53.959816-05:00",
   "phase": "morning_overlay",
   "export": "finviz_2026-12-08.csv",
   "n_tickers": 11786,
@@ -8876,171 +8876,549 @@
   ],
   "ticker_news": [
     {
-      "time": "3 min",
-      "title": "Nvidia's 10Q and Huang Baggage Are 'Distractions' But Here's Why The Stock Will Still Double",
-      "url": "https://www.barrons.com/articles/nvidia-stock-double-10q-analyst-c79bc27e?mod=bar_FV",
-      "source": "Barrons.com",
-      "tickers": [
-        "ANT",
-        "NVDA",
-        "SNEX"
-      ]
-    },
-    {
-      "time": "5 min",
-      "title": "Instacart and FreshDirect partner for same-day delivery",
-      "url": "https://finance.yahoo.com/news/instacart-freshdirect-partner-same-day-094602738.html",
-      "source": "Retail Insight Network",
-      "tickers": [
-        "CART"
-      ]
-    },
-    {
-      "time": "9 min",
-      "title": "Fed meeting live updates: Federal Reserve meets for final interest rate decision of 2026, with dot plot in focus",
-      "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html",
+      "time": "7 min",
+      "title": "Broadcom stock climbs on strong outlook, revenue and earnings beats",
+      "url": "https://finance.yahoo.com/markets/article/broadcom-stock-climbs-on-strong-outlook-revenue-and-earnings-beats-094354142.html",
       "source": "Yahoo Finance",
-      "tickers": [
-        "CME"
-      ]
-    },
-    {
-      "time": "10 min",
-      "title": "Lululemon stock falls on sales decline, downbeat guidance",
-      "url": "https://finance.yahoo.com/markets/article/lululemon-stock-falls-on-sales-decline-downbeat-guidance-212631870.html",
-      "source": "Yahoo Finance",
-      "tickers": [
-        "LULU",
-        "NKE"
-      ]
-    },
-    {
-      "time": "12 min",
-      "title": "Stocks Fall Ahead of Fed Decision, Nvidia Deadline",
-      "url": "https://www.barrons.com/livecoverage/stock-market-news-today-120926?mod=bar_FV",
-      "source": "Barrons.com",
       "tickers": [
         "AVGO"
       ]
     },
     {
-      "time": "15 min",
-      "title": "Nvidia Stock: Hold Your Nose and Wait.",
-      "url": "https://www.barrons.com/articles/nvidia-stock-hold-your-nose-and-wait-761199d5?mod=bar_FV",
-      "source": "Barrons.com",
+      "time": "11 min",
+      "title": "How Nvidia's chips move across the world",
+      "url": "https://finance.yahoo.com/technology/article/how-nvidias-chips-move-across-the-world-203746274.html",
+      "source": "Yahoo Finance",
       "tickers": [
-        "SOXX",
-        "NVDA"
+        "INTC",
+        "HPE"
       ]
     },
     {
-      "time": "19 min",
-      "title": "Stock Futures Slide as Fed Decision Looms Over the Market",
-      "url": "https://www.barrons.com/livecoverage/stock-market-news-today-120926/card/stock-futures-slide-as-fed-decision-looms-over-the-market-AdK23ddul9EEnjszWB6O?mod=bar_FV",
-      "source": "Barrons.com",
+      "time": "20 min",
+      "title": "Adobe stock sinks as 2027 revenue forecast disappoints",
+      "url": "https://finance.yahoo.com/markets/stocks/article/adobe-to-report-quarterly-results-as-software-stock-lags-amid-ai-disruption-worries-211236418.html",
+      "source": "Yahoo Finance",
       "tickers": [
-        "AVGO"
+        "ADBE",
+        "MRVL"
       ]
     },
     {
-      "time": "19 min",
-      "title": "Nvidia 10-Q filing deadline; Fed decision ahead - whats moving markets",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-deadline-093155871.html",
-      "source": "Investing.com",
+      "time": "21 min",
+      "title": "Adobe's earnings can't arrest stock slide, and other early market movers",
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-investors-digest-fed-hawkish-outlook-cpi-costco/card/adobe-s-earnings-can-t-arrest-stock-slide-and-other-early-market-movers-xL5Zhgj2gaxo1EozZICY?mod=mw_FV",
+      "source": "MarketWatch",
       "tickers": [
+        "ADBE",
+        "MSTR",
+        "COIN",
         "AVGO",
         "NVDA"
       ]
     },
     {
-      "time": "29 min",
-      "title": "Global stocks steady ahead of Fed, AI jitters persist",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-dip-tech-losses-022918521.html",
-      "source": "Reuters",
+      "time": "21 min",
+      "title": "Amazon widens same-day grocery delivery to 3,000-plus US cities and towns",
+      "url": "https://finance.yahoo.com/news/amazon-widens-same-day-grocery-092956840.html",
+      "source": "Retail Insight Network",
       "tickers": [
-        "SKHY",
+        "AMZN"
+      ]
+    },
+    {
+      "time": "22 min",
+      "title": "House passes a bill to ban Chinese cars until at least 2042",
+      "url": "https://finance.yahoo.com/markets/article/house-passes-a-bill-to-ban-chinese-cars-until-at-least-2042-223657436.html",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "GM",
+        "TM"
+      ]
+    },
+    {
+      "time": "23 min",
+      "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1",
+      "url": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html",
+      "source": "Yahoo Finance",
+      "tickers": [
+        "SMCI",
         "NVDA"
       ]
     },
     {
-      "time": "30 min",
-      "title": "Why Is BABA Up Premarket?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-baba-premarket-092151840.html",
-      "source": "Stocktwits",
+      "time": "25 min",
+      "title": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing",
+      "url": "https://finance.yahoo.com/technology/article/nvidia-lists-losing-jensen-huang-investigations-as-new-risk-factors-in-delayed-10-q-filing-224819578.html",
+      "source": "Yahoo Finance",
       "tickers": [
-        "BABA"
+        "SMCI",
+        "NVDA"
+      ]
+    },
+    {
+      "time": "25 min",
+      "title": "Club Offers for Travel Enthusiasts in Germany",
+      "url": "/news/432089/club-offers-for-travel-enthusiasts-in-germany",
+      "source": "PR Newswire",
+      "tickers": [
+        "TZOO"
+      ]
+    },
+    {
+      "time": "26 min",
+      "title": "Kaplan Fox Encourages D-Wave Quantum Inc. (QBTS) Investors Seeking Recovery to Contact the Firm Before December 14, 2026",
+      "url": "https://www.newsfilecorp.com/release/328028/Kaplan-Fox-Encourages-DWave-Quantum-Inc.-QBTS-Investors-Seeking-Recovery-to-Contact-the-Firm-Before-December-14-2026",
+      "source": "Newsfile",
+      "tickers": [
+        "QBTS"
       ]
     },
     {
       "time": "31 min",
-      "title": "Inventiva shares halted, down more than 70% after delaying MASH trial results",
-      "url": "https://finance.yahoo.com/healthcare/articles/inventiva-shares-halted-down-more-092021263.html",
+      "title": "UBS upgrades bioMerieux to buy as it sees 2027 earnings rebound",
+      "url": "https://finance.yahoo.com/healthcare/articles/ubs-upgrades-biomerieux-buy-sees-091952481.html",
       "source": "Investing.com",
       "tickers": [
-        "IVA"
+        "BIOX"
       ]
     },
     {
-      "time": "32 min",
-      "title": "NOK Stock Eyes Third Straight Annual Gain: Nokia Connects The Dots On AI-Native Networks With Nvidia, SK Telecom",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nok-stock-eyes-third-straight-091940656.html",
+      "time": "37 min",
+      "title": "More Competition For MU, SNDK, SKHY? Chinese Giant YMTC Reportedly Plans 4 New Factories",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/more-competition-mu-sndk-skhy-091358125.html",
       "source": "Stocktwits",
       "tickers": [
-        "NVDA",
-        "SKM",
-        "NOK"
+        "SNDK",
+        "MU"
       ]
     },
     {
-      "time": "34 min",
-      "title": "Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
-      "source": "Yahoo Finance",
+      "time": "44 min",
+      "title": "Aterian secures Botswana environmental approval for copper exploration",
+      "url": "https://finance.yahoo.com/news/aterian-secures-botswana-environmental-approval-090731954.html",
+      "source": "Mining Technology",
       "tickers": [
-        "AVGO"
+        "ATER"
       ]
     },
     {
-      "time": "38 min",
-      "title": "Deutsche Bank sees inflation, not volumes, driving auto earnings in 2027",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-sees-inflation-not-091321991.html",
+      "time": "45 min",
+      "title": "Aker shares slide after Nscale pauses $45bn Anthropic data centre project",
+      "url": "https://finance.yahoo.com/technology/ai/articles/aker-shares-slide-nscale-pauses-090553077.html",
       "source": "Investing.com",
       "tickers": [
-        "DB"
-      ]
-    },
-    {
-      "time": "41 min",
-      "title": "Kaplan Fox & Kilsheimer LLP Encourages Yiren Digital Ltd. (YRD) Investors With Losses to Seek Appointment as Lead Plaintiff Before December 28, 2026",
-      "url": "https://www.newsfilecorp.com/release/327874/Kaplan-Fox-Kilsheimer-LLP-Encourages-Yiren-Digital-Ltd.-YRD-Investors-With-Losses-to-Seek-Appointment-as-Lead-Plaintiff-Before-December-28-2026",
-      "source": "Newsfile",
-      "tickers": [
-        "YRD"
+        "ANT"
       ]
     },
     {
       "time": "46 min",
-      "title": "Binance Is 0.2 Points From Overtaking Coinbase as Top Crypto Exchange",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/binance-0-2-points-overtaking-090524775.html",
-      "source": "BeInCrypto",
+      "title": "Trip.com Group Limited Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - TCOM",
+      "url": "/news/432087/tripcom-group-limited-sued-for-securities-law-violations-contact-the-djs-law-group-to-discuss-your-rights-tcom",
+      "source": "PR Newswire",
       "tickers": [
-        "COIN"
+        "TCOM"
       ]
     },
     {
-      "time": "50 min",
-      "title": "Cloudflare and Nebius to integrate security into AI cloud",
-      "url": "https://finance.yahoo.com/news/cloudflare-nebius-integrate-security-ai-090145751.html",
-      "source": "Verdict",
+      "time": "51 min",
+      "title": "111, Inc. Announces Third Quarter 2026 Unaudited Financial Results",
+      "url": "/news/432082/111-inc-announces-third-quarter-2026-unaudited-financial-results",
+      "source": "PR Newswire",
       "tickers": [
-        "NET",
-        "NBIS"
+        "YI"
       ]
     },
     {
-      "time": "50 min",
-      "title": "TSLA Stock Slips Overnight: Retail Debates A SpaceX Selloff As The Lockup On Teslas Stake Ends This Month",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tsla-stock-slips-overnight-retail-090101221.html",
+      "time": "51 min",
+      "title": "Six Flags Over Georgia Unwraps 25+ Reasons to Visit Holiday in the Park this Season",
+      "url": "/news/432083/six-flags-over-georgia-unwraps-25-reasons-to-visit-holiday-in-the-park-this-season",
+      "source": "PR Newswire",
+      "tickers": [
+        "FUN"
+      ]
+    },
+    {
+      "time": "51 min",
+      "title": "Huize's Global Care Partners with Chubb Life Vietnam to Launch \"CI.186\" - A Customized Critical Illness Insurance Product",
+      "url": "/news/432084/huizes-global-care-partners-with-chubb-life-vietnam-to-launch-ci186-a-customized-critical-illness-insurance-product",
+      "source": "GlobeNewswire",
+      "tickers": [
+        "HUIZ"
+      ]
+    },
+    {
+      "time": "51 min",
+      "title": "Navigator Gas and Milaha Announce Proposed 50/50 Joint Venture to Establish World's First Mid-Size Ammonia Shipping Pool",
+      "url": "/news/432085/navigator-gas-and-milaha-announce-proposed-5050-joint-venture-to-establish-worlds-first-mid-size-ammonia-shipping-pool",
+      "source": "GlobeNewswire",
+      "tickers": [
+        "NVGS"
+      ]
+    },
+    {
+      "time": "51 min",
+      "title": "AirJoule Technologies, Data4, and the Net Zero Innovation Hub Deploy First-of-a-Kind Waste-Heat-to-Water System at an Operating Commercial Data Center in France",
+      "url": "/news/432086/airjoule-technologies-data4-and-the-net-zero-innovation-hub-deploy-first-of-a-kind-waste-heat-to-water-system-at-an-operating-commercial-data-center-in-france",
+      "source": "GlobeNewswire",
+      "tickers": [
+        "AIRJ"
+      ]
+    },
+    {
+      "time": "51 min",
+      "title": "FreeCast to Host Earnings and Management Outlook Webcast Today at 10 AM ET, Highlighting Enterprise Expansion, AI Innovation and Commercial Growth Strategy",
+      "url": "/news/432088/freecast-to-host-earnings-and-management-outlook-webcast-today-at-10-am-et-highlighting-enterprise-expansion-ai-innovation-and-commercial-growth-strategy",
+      "source": "Business Wire",
+      "tickers": [
+        "CAST"
+      ]
+    },
+    {
+      "time": "53 min",
+      "title": "Build-A-Bear Workshop, Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - BBW",
+      "url": "/news/432081/build-a-bear-workshop-inc-sued-for-securities-law-violations-contact-the-djs-law-group-to-discuss-your-rights-bbw",
+      "source": "PR Newswire",
+      "tickers": [
+        "BBW"
+      ]
+    },
+    {
+      "time": "56 min",
+      "title": "NuScale Power Corporation Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - SMR",
+      "url": "/news/432080/nuscale-power-corporation-sued-for-securities-law-violations-contact-the-djs-law-group-to-discuss-your-rights-smr",
+      "source": "PR Newswire",
+      "tickers": [
+        "SMR"
+      ]
+    },
+    {
+      "time": "58 min",
+      "title": "Lennar Corporation Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - LEN",
+      "url": "/news/432078/lennar-corporation-sued-for-securities-law-violations-contact-the-djs-law-group-to-discuss-your-rights-len",
+      "source": "PR Newswire",
+      "tickers": [
+        "LEN"
+      ]
+    },
+    {
+      "time": "58 min",
+      "title": "Intel Corporation Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - INTC",
+      "url": "/news/432079/intel-corporation-sued-for-securities-law-violations-contact-the-djs-law-group-to-discuss-your-rights-intc",
+      "source": "PR Newswire",
+      "tickers": [
+        "INTC"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "Londons FTSE 100 treads water near record highs ahead domestic data deluge",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/london-ftse-100-treads-water-085028586.html",
+      "source": "Investing.com",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "European shares slip as hawkish Fed and Nvidia risk sour mood",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slip-hawkish-fed-084944151.html",
+      "source": "Investing.com",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "UBS sees 20% upside in distributor riding aerospace, data-centre growth",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ubs-sees-20-upside-distributor-084547609.html",
+      "source": "Investing.com",
+      "tickers": [
+        "UBS"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "Bank of America Corporation Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - BAC",
+      "url": "/news/432077/bank-of-america-corporation-sued-for-securities-law-violations-contact-the-djs-law-group-to-discuss-your-rights-bac",
+      "source": "PR Newswire",
+      "tickers": [
+        "BAC"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "Stock Market Today: Dow, S&P 500 and Nasdaq set to open lower as investors digest the Fed's hawkish outlook and news of delayed data center; CPI inflation data on tap: live updates",
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-investors-digest-fed-hawkish-outlook-cpi-costco?mod=mw_FV",
+      "source": "MarketWatch",
+      "tickers": [
+        "BIRK",
+        "INTC",
+        "MU",
+        "MRVL",
+        "UEC"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "S&P 500 poised for losses as investors react to signals of additional Fed hikes in 2027",
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-investors-digest-fed-hawkish-outlook-cpi-costco/card/s-p-500-poised-for-losses-as-investors-react-to-signals-of-additional-fed-hikes-in-2027-apONZBCIofzZ0qPKcQBg?mod=mw_FV",
+      "source": "MarketWatch",
+      "tickers": [
+        "INTC",
+        "MU",
+        "MRVL"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "O-I Glass, Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - OI",
+      "url": "/news/432076/o-i-glass-inc-sued-for-securities-law-violations-contact-the-djs-law-group-to-discuss-your-rights-oi",
+      "source": "PR Newswire",
+      "tickers": [
+        "OI"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "Gildan Activewear Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - GIL",
+      "url": "/news/432075/gildan-activewear-inc-sued-for-securities-law-violations-contact-the-djs-law-group-to-discuss-your-rights-gil",
+      "source": "PR Newswire",
+      "tickers": [
+        "GIL"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "Everest Group, Ltd. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - EG",
+      "url": "/news/432074/everest-group-ltd-sued-for-securities-law-violations-contact-the-djs-law-group-to-discuss-your-rights-eg",
+      "source": "PR Newswire",
+      "tickers": [
+        "EG"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "D-Wave Quantum Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - QBTS",
+      "url": "/news/432073/d-wave-quantum-inc-sued-for-securities-law-violations-contact-the-djs-law-group-to-discuss-your-rights-qbts",
+      "source": "PR Newswire",
+      "tickers": [
+        "QBTS"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "Apple And GTA 6 Maker Take-Two Are Among This Analysts December Stocks To Sell  Heres Why",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-gta-6-maker-two-083425410.html",
+      "source": "Stocktwits",
+      "tickers": [
+        "AAPL",
+        "TTWO"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "HSBC upgrades AstraZeneca to Buy on 2027 catalysts and deal potential",
+      "url": "https://finance.yahoo.com/healthcare/articles/hsbc-upgrades-astrazeneca-buy-2027-083337573.html",
+      "source": "Investing.com",
+      "tickers": [
+        "AZN"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "Asian stocks lifted by Fed rate optimism after latest hike",
+      "url": "https://finance.yahoo.com/economy/policy/articles/asian-stocks-lifted-fed-rate-023304729.html",
+      "source": "AFP",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "European shares slip as Fed signals more hikes; tech weighs",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slip-fed-signals-081830463.html",
+      "source": "Reuters",
+      "tickers": [
+        "ASML"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "SLB, Petrobras deploy subsea Electris HFR valve in B\u00fazios field",
+      "url": "https://finance.yahoo.com/news/slb-petrobras-deploy-subsea-electris-081809515.html",
+      "source": "Offshore Technology",
+      "tickers": [
+        "PBR"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "ANT Approaches 50% Gains Since IPO: Rosenblatt Starts ANT Coverage With Buy  Sees Claude Growth, Margin Upside Still Underpriced",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ant-approaches-50-gains-since-081440732.html",
+      "source": "Stocktwits",
+      "tickers": [
+        "ANT"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "Innodata Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - INOD",
+      "url": "/news/432072/innodata-inc-sued-for-securities-law-violations-contact-the-djs-law-group-to-discuss-your-rights-inod",
+      "source": "PR Newswire",
+      "tickers": [
+        "INOD"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "Morgan Stanley, Barclays see more Fed rate hikes in 2027 after hawkish policy meeting",
+      "url": "https://finance.yahoo.com/economy/policy/articles/barclays-sees-fed-hiking-rates-051949783.html",
+      "source": "Reuters",
+      "tickers": [
+        "BCS",
+        "MS"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "Montauk Renewables, Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - MNTK",
+      "url": "/news/432071/montauk-renewables-inc-sued-for-securities-law-violations-contact-the-djs-law-group-to-discuss-your-rights-mntk",
+      "source": "PR Newswire",
+      "tickers": [
+        "MNTK"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "NYSE parent ICE will let brokers post USDC as futures margin from Dec. 21",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/nyse-parent-ice-let-brokers-080708740.html",
+      "source": "Cryptonews",
+      "tickers": [
+        "CRCL"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "FMC Corporation Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - FMC",
+      "url": "/news/432070/fmc-corporation-sued-for-securities-law-violations-contact-the-djs-law-group-to-discuss-your-rights-fmc",
+      "source": "PR Newswire",
+      "tickers": [
+        "FMC"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "Fervo Energy Company Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - FRVO",
+      "url": "/news/432069/fervo-energy-company-sued-for-securities-law-violations-contact-the-djs-law-group-to-discuss-your-rights-frvo",
+      "source": "PR Newswire",
+      "tickers": [
+        "FRVO"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "Dan Ives Cuts Jensen Huangs Odds Of Staying Nvidia CEO To 70%  Sees A Decision Within 4 Weeks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-cuts-jensen-huang-080437671.html",
+      "source": "Stocktwits",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "ChipMOS REPORTS 28.6% YoY INCREASE IN NOVEMBER 2026 REVENUE",
+      "url": "/news/432063/chipmos-reports-286-yoy-increase-in-november-2026-revenue",
+      "source": "PR Newswire",
+      "tickers": [
+        "IMOS"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "Broadridge and LSEG Announce Strategic Collaboration to Advance Onchain Capital Markets",
+      "url": "/news/432064/broadridge-and-lseg-announce-strategic-collaboration-to-advance-onchain-capital-markets",
+      "source": "PR Newswire",
+      "tickers": [
+        "BR"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "O'BRIEN TO NEW YORK CITY COUNCIL: 'MAKE HISTORY BY PASSING THE DELIVERY PROTECTION ACT'",
+      "url": "/news/432065/obrien-to-new-york-city-council-make-history-by-passing-the-delivery-protection-act",
+      "source": "PR Newswire",
+      "tickers": [
+        "AMZN"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "IQM Quantum Computers Plc: Cancellation of shares",
+      "url": "/news/432066/iqm-quantum-computers-plc-cancellation-of-shares",
+      "source": "GlobeNewswire",
+      "tickers": [
+        "IQMX"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "Evaxion to present application of AI platform AI-Immunology in novel sources of cancer antigens at ESMO IO Congress 2026",
+      "url": "/news/432067/evaxion-to-present-application-of-ai-platform-ai-immunology-in-novel-sources-of-cancer-antigens-at-esmo-io-congress-2026",
+      "source": "GlobeNewswire",
+      "tickers": [
+        "EVAX"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "Portillo's Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - PTLO",
+      "url": "/news/432062/portillos-inc-sued-for-securities-law-violations-contact-the-djs-law-group-to-discuss-your-rights-ptlo",
+      "source": "PR Newswire",
+      "tickers": [
+        "PTLO"
+      ]
+    },
+    {
+      "time": "1 hour",
+      "title": "YMTC's seven-fab plan lands on a NAND market that has already turned",
+      "url": "https://www.digitimes.com/news/a20261210VL229/ymtc-nand-capacity-kioxia-2027.html",
+      "source": "DigiTimes",
+      "tickers": [
+        "SKHY"
+      ]
+    },
+    {
+      "time": "2 hours",
+      "title": "Arbor Realty Trust, Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - ABR",
+      "url": "/news/432061/arbor-realty-trust-inc-sued-for-securities-law-violations-contact-the-djs-law-group-to-discuss-your-rights-abr",
+      "source": "PR Newswire",
+      "tickers": [
+        "ABR"
+      ]
+    },
+    {
+      "time": "2 hours",
+      "title": "Kinross Gold Corporation Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - KGC",
+      "url": "/news/432060/kinross-gold-corporation-sued-for-securities-law-violations-contact-the-djs-law-group-to-discuss-your-rights-kgc",
+      "source": "PR Newswire",
+      "tickers": [
+        "KGC"
+      ]
+    },
+    {
+      "time": "2 hours",
+      "title": "lululemon athletica inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - LULU",
+      "url": "/news/432059/lululemon-athletica-inc-sued-for-securities-law-violations-contact-the-djs-law-group-to-discuss-your-rights-lulu",
+      "source": "PR Newswire",
+      "tickers": [
+        "LULU"
+      ]
+    },
+    {
+      "time": "2 hours",
+      "title": "Morgan Stanley Says SpaceX May Need $1T Lead For Tesla Merger Talks  Gary Black Sees No Chance Musk Gives Up Shares",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-says-spacex-may-074236427.html",
       "source": "Stocktwits",
       "tickers": [
         "SPCX",
@@ -9048,445 +9426,132 @@
       ]
     },
     {
-      "time": "51 min",
-      "title": "FARMMI Subsidiary Signs Construction Materials Delivery Cooperation Agreement, Expanding Its Logistics Services into the Construction Materials Sector",
-      "url": "/news/431562/farmmi-subsidiary-signs-construction-materials-delivery-cooperation-agreement-expanding-its-logistics-services-into-the-construction-materials-sector",
-      "source": "PR Newswire",
-      "tickers": [
-        "FAMI"
-      ]
-    },
-    {
-      "time": "51 min",
-      "title": "Global race for critical minerals shaping political risk landscape in emerging markets, says Willis",
-      "url": "/news/431563/global-race-for-critical-minerals-shaping-political-risk-landscape-in-emerging-markets-says-willis",
-      "source": "GlobeNewswire",
-      "tickers": [
-        "WTW"
-      ]
-    },
-    {
-      "time": "51 min",
-      "title": "Northern Trust Supports Mandatum's First ETF Launch on Waystone's ETF ICAV Platform",
-      "url": "/news/431564/northern-trust-supports-mandatums-first-etf-launch-on-waystones-etf-icav-platform",
-      "source": "Business Wire",
-      "tickers": [
-        "NTRS"
-      ]
-    },
-    {
-      "time": "55 min",
-      "title": "GME Stock Extends Slide Overnight: Retail Calls On Ryan Cohen To Use GameStops Untouched $2B Buyback",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/gme-stock-extends-slide-overnight-085624956.html",
+      "time": "2 hours",
+      "title": "Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: Communication-Services And Technology Most Undervalued",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/morningstar-sees-value-avgo-mrvl-073810356.html",
       "source": "Stocktwits",
       "tickers": [
-        "GME"
-      ]
-    },
-    {
-      "time": "55 min",
-      "title": "Londons FTSE 100 edges up near record territory ahead of Fed",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/london-ftse-100-edges-near-085624215.html",
-      "source": "Investing.com",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "time": "57 min",
-      "title": "Moscow greenlights local firms takeover of ING Russian unit",
-      "url": "https://finance.yahoo.com/news/moscow-greenlights-local-firm-takeover-085424832.html",
-      "source": "Retail Banker International",
-      "tickers": [
-        "ING"
-      ]
-    },
-    {
-      "time": "59 min",
-      "title": "Soaring Home and Auto Insurance Bills Are Fueling Chubbs Quiet Run",
-      "url": "https://finance.yahoo.com/real-estate/articles/soaring-home-auto-insurance-bills-085211657.html",
-      "source": "Investing.com",
-      "tickers": [
-        "CB"
-      ]
-    },
-    {
-      "time": "59 min",
-      "title": "Retailers Cant Run Warehouses Without ZebraWhy Is It Cheap?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/retailers-t-run-warehouses-without-085202255.html",
-      "source": "Investing.com",
-      "tickers": [
-        "ZBRA"
-      ]
-    },
-    {
-      "time": "59 min",
-      "title": "Schools and Businesses Buy Tech Through CDWHas It Run Too Far?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/schools-businesses-buy-tech-cdw-085155889.html",
-      "source": "Investing.com",
-      "tickers": [
-        "MSFT",
-        "CDW",
-        "CSCO",
-        "AAPL"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "Every New Highway Starts on AutodeskSo Why Is the Stock Falling?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/every-highway-starts-autodesk-why-085127815.html",
-      "source": "Investing.com",
-      "tickers": [
-        "ADSK"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "Retirees Are Flocking to This $65 Pharma Stock for Steady Income",
-      "url": "https://finance.yahoo.com/healthcare/articles/retirees-flocking-65-pharma-stock-085008942.html",
-      "source": "Investing.com",
-      "tickers": [
-        "BMY"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "Tariffs Are Reshaping U.S. SteelAnd Nucor Is Cashing In",
-      "url": "https://finance.yahoo.com/economy/policy/articles/tariffs-reshaping-u-steel-nucor-084948545.html",
-      "source": "Investing.com",
-      "tickers": [
-        "NUE"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "Hallador approves FID for 460MW Turtle Creek gas plant in Indiana",
-      "url": "https://finance.yahoo.com/news/hallador-approves-fid-460mw-turtle-084714847.html",
-      "source": "Power Technology",
-      "tickers": [
-        "HNRG"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "H World Group Opens Grand Ji Hotel's First Resort in Dali as Upper-Midscale Brand Expands Across China",
-      "url": "/news/431561/h-world-group-opens-grand-ji-hotels-first-resort-in-dali-as-upper-midscale-brand-expands-across-china",
-      "source": "PR Newswire",
-      "tickers": [
-        "HTHT"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "Arthur Hayes Is Quietly Buying Zcash, Calls It High Beta Bitcoin And Plans To Fire The Bazooka After Fed Signal",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/arthur-hayes-quietly-buying-zcash-084556828.html",
-      "source": "Stocktwits",
-      "tickers": [
-        "CYPH"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "Anthropic CEO Welcomes New State AI Safety Bills, Sees Promising Safeguards But Reserves Position",
-      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-welcomes-state-ai-083641271.html",
-      "source": "Stocktwits",
-      "tickers": [
-        "ANT",
-        "MSFT"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "Hyatt signs deals to add three Mexican resorts under Unscripted brand",
-      "url": "https://finance.yahoo.com/news/hyatt-signs-deals-add-three-083601725.html",
-      "source": "Hotel Management Network",
-      "tickers": [
-        "H"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "Ares and Copenhagen Infrastructure Partners Form Long-Term Strategic Partnership Facilitated by Vestas",
-      "url": "/news/431560/ares-and-copenhagen-infrastructure-partners-form-long-term-strategic-partnership-facilitated-by-vestas",
-      "source": "PR Newswire",
-      "tickers": [
-        "ARES"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "European shares tread water ahead of Fed dot-plot and ECBs comments",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-tread-water-ahead-083524413.html",
-      "source": "Investing.com",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "Hudbay begins construction of Copper World project in Arizona",
-      "url": "https://finance.yahoo.com/news/hudbay-begins-construction-copper-world-083402967.html",
-      "source": "Mining Technology",
-      "tickers": [
-        "HBM"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "APLD Stock Drops Overnight: Applied Digital Prices $1.49B In Debt To Build Louisiana AI Data Center",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/apld-stock-drops-overnight-applied-083341401.html",
-      "source": "Stocktwits",
-      "tickers": [
-        "APLD"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "Rio Tinto plans $2.9bn investment to extend Kennecott to 2041",
-      "url": "https://finance.yahoo.com/news/rio-tinto-plans-2-9bn-083316867.html",
-      "source": "Mining Technology",
-      "tickers": [
-        "RIO"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "Richemont reviews De Beers bid role, clouding Anglos year-end sale - report",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/richemont-reviews-beers-bid-role-083206457.html",
-      "source": "Investing.com",
-      "tickers": [
-        "SIG"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "Stock Market Today: Dow, S&P 500 and Nasdaq set to open lower ahead of Fed's interest-rate outlook and Nvidia's filing deadline; Broadcom results on tap: live updates",
-      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-federal-reserve-interest-rate-nvidia-deadline-broadcom?mod=mw_FV",
-      "source": "MarketWatch",
-      "tickers": [
+        "AMAT",
+        "MRVL",
         "AVGO",
-        "NVDA"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "Dow set to fall 200 points ahead of Fed interest-rate decision",
-      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-federal-reserve-interest-rate-nvidia-deadline-broadcom/card/dow-set-to-fall-200-points-ahead-of-fed-interest-rate-decision-ChTs6Rnm5c8xBBRyJ0GJ?mod=mw_FV",
-      "source": "MarketWatch",
-      "tickers": [
-        "AVGO",
-        "NVDA"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "SLB wins contracts for Chevron ventures Venezuela drilling plans",
-      "url": "https://finance.yahoo.com/news/slb-wins-contracts-chevron-ventures-083058498.html",
-      "source": "Offshore Technology",
-      "tickers": [
-        "CVX"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "Polenergia and Equinor install Batyk 2 offshore substation",
-      "url": "https://finance.yahoo.com/news/polenergia-equinor-install-ba-tyk-083045433.html",
-      "source": "Power Technology",
-      "tickers": [
-        "EQNR"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "Kalshi Trader Made Nearly $1 Million Betting on Jensen Huangs Return  Now He Sees Tesla-SpaceX Merger Talks Resuming",
-      "url": "https://finance.yahoo.com/markets/options/articles/kalshi-trader-made-nearly-1-083008118.html",
-      "source": "Benzinga Prediction Markets",
-      "tickers": [
-        "SPCX",
-        "TSLA",
-        "NVDA"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "Cboe and Ondo Finance to Explore Expanding Global Access to Tokenized Securities",
-      "url": "/news/431559/cboe-and-ondo-finance-to-explore-expanding-global-access-to-tokenized-securities",
-      "source": "PR Newswire",
-      "tickers": [
-        "CBOE"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "Samsung to buy Modexus Solutions for $14.5 bln in AI data centre push",
-      "url": "https://finance.yahoo.com/technology/ai/articles/samsung-buy-modexus-solutions-14-082927034.html",
-      "source": "AFP",
-      "tickers": [
-        "MOD",
-        "SKHY"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "Dominos joins ezCater with 4,000 US locations for workplace orders",
-      "url": "https://finance.yahoo.com/news/domino-joins-ezcater-4-000-082400709.html",
-      "source": "Verdict Food Service",
-      "tickers": [
-        "DPZ"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "US House set to consider defense bill with new China chip restrictions",
-      "url": "https://finance.yahoo.com/news/us-house-set-consider-defense-032538327.html",
-      "source": "Reuters",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "BB Stock Gains Steam: Retail Eyes BlackBerrys Arctic Wolf Stake After The Cyber Firm Outgrows 9 Top Rivals",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/bb-stock-gains-steam-retail-082121204.html",
-      "source": "Stocktwits",
-      "tickers": [
-        "BB"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "KKR, Blackstone lead race to become Tepcos strategic partner - Reuters",
-      "url": "https://finance.yahoo.com/energy/articles/kkr-blackstone-lead-race-become-081953365.html",
-      "source": "Investing.com",
-      "tickers": [
-        "KKR",
-        "BX"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "Wall Street Is Catching Up to Tokenized Stocks. What Will Win Investors in 2027?",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/wall-street-catching-tokenized-stocks-080858305.html",
-      "source": "BeInCrypto",
-      "tickers": [
-        "NVDA",
-        "AAPL"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "Zscaler Unveils New Innovations to Secure the Agentic Enterprise",
-      "url": "/news/431557/zscaler-unveils-new-innovations-to-secure-the-agentic-enterprise",
-      "source": "GlobeNewswire",
-      "tickers": [
-        "ZS"
-      ]
-    },
-    {
-      "time": "1 hour",
-      "title": "GameStop Dumps Its Entire Bitcoin Treasury, Sells $329M In BTC Nearly 20% Below Purchase Price  Retail Investors Ask Why It Sold At A Loss",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/gamestop-dumps-entire-bitcoin-treasury-075515731.html",
-      "source": "Stocktwits",
-      "tickers": [
-        "COIN"
+        "MORN"
       ]
     },
     {
       "time": "2 hours",
-      "title": "Chariot prioritises Anchois field in Morocco",
-      "url": "https://finance.yahoo.com/energy/articles/chariot-prioritises-anchois-field-morocco-074800350.html",
+      "title": "Ford Everest expands Middle East line-up with region-exclusive V6 and new Tremor",
+      "url": "/news/432058/ford-everest-expands-middle-east-line-up-with-region-exclusive-v6-and-new-tremor",
+      "source": "PR Newswire",
+      "tickers": [
+        "F"
+      ]
+    },
+    {
+      "time": "2 hours",
+      "title": "Neocloud funding risks explained for CoreWeave, Nebius, IREN and Applied Digital",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/neocloud-funding-risks-explained-coreweave-073547926.html",
+      "source": "Investing.com",
+      "tickers": [
+        "IREN",
+        "CRWV",
+        "NBIS",
+        "APLD",
+        "ANT"
+      ]
+    },
+    {
+      "time": "2 hours",
+      "title": "Shell Eyes Revival of Idled Louisiana Oil Refinery",
+      "url": "https://finance.yahoo.com/energy/articles/shell-eyes-revival-idled-louisiana-073000527.html",
+      "source": "Oilprice.com",
+      "tickers": [
+        "SHEL"
+      ]
+    },
+    {
+      "time": "2 hours",
+      "title": "Arc Minerals extends licence for Virgo project in Botswana",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/arc-minerals-extends-licence-virgo-072100059.html",
       "source": "Proactive",
       "tickers": [
-        "CHAR"
+        "ARCM"
       ]
     },
     {
       "time": "2 hours",
-      "title": "Microns $130B Buyback Opportunity: Why This One Analyst Reportedly Sees A Massive Shareholder Return Ahead",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-130b-buyback-opportunity-why-074755970.html",
+      "title": "BofA names top European tech stock picks for 2027",
+      "url": "https://finance.yahoo.com/technology/articles/bofa-names-top-european-tech-071959851.html",
+      "source": "Investing.com",
+      "tickers": [
+        "SAP",
+        "BAC"
+      ]
+    },
+    {
+      "time": "2 hours",
+      "title": "TSMC November Sales Jumps 64%, But Stock Keeps Sliding",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-november-sales-jumps-64-071745655.html",
       "source": "Stocktwits",
       "tickers": [
-        "MU"
+        "TSM",
+        "AAPL",
+        "NVDA"
       ]
     },
     {
       "time": "2 hours",
-      "title": "NVDA Stock Could Follow Apples Playbook, Gene Munster Says  Even 85% Sales Growth May Not Ease 2028 Fears",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-stock-could-apple-playbook-072649981.html",
+      "title": "The 10 Biggest ETFs in the U.S.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/10-biggest-etfs-u-070933923.html",
+      "source": "etf.com",
+      "tickers": [
+        "QQQ",
+        "SPY",
+        "SPYM",
+        "VOO",
+        "IVV"
+      ]
+    },
+    {
+      "time": "2 hours",
+      "title": "Michael Burry Names His Suspect In Nvidias Pay-Later Mystery  Gene Munster Calls The 10-Q A Material Positive",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-names-suspect-nvidia-070751350.html",
       "source": "Stocktwits",
       "tickers": [
-        "NVDA",
-        "AAPL"
+        "CRWV",
+        "NVDA"
       ]
     },
     {
       "time": "2 hours",
-      "title": "WeRide Unveils GENESIS 2.0, Advancing World Models from Reconstructing Reality to Generating New Experiences",
-      "url": "/news/431556/weride-unveils-genesis-20-advancing-world-models-from-reconstructing-reality-to-generating-new-experiences",
-      "source": "GlobeNewswire",
+      "title": "ACI Worldwide introduces suite for AI-initiated purchases",
+      "url": "https://finance.yahoo.com/news/aci-worldwide-introduces-suite-ai-070309953.html",
+      "source": "Electronic Payments",
       "tickers": [
-        "WRD"
+        "ACIW"
       ]
     },
     {
       "time": "2 hours",
-      "title": "Sintana Energy: Chevron restarts surveying offshore Uruguay",
-      "url": "https://finance.yahoo.com/energy/articles/sintana-energy-chevron-restarts-surveying-072300978.html",
-      "source": "Proactive",
-      "tickers": [
-        "CVX"
-      ]
-    },
-    {
-      "time": "2 hours",
-      "title": "Marvell CEO Matt Murphy Makes The Case For Lumentum Deal: Sees Over $5 In Earnings Per Share From The Combined Business",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-ceo-matt-murphy-makes-072149123.html",
-      "source": "Stocktwits",
-      "tickers": [
-        "LITE",
-        "MRVL"
-      ]
-    },
-    {
-      "time": "2 hours",
-      "title": "PayPal CEO Signals Multi-Year Turnaround As Branded Checkout Growth Tracks Near 1%",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/paypal-ceo-signals-multi-turnaround-072037237.html",
-      "source": "Stocktwits",
-      "tickers": [
-        "PYPL"
-      ]
-    },
-    {
-      "time": "2 hours",
-      "title": "Think Quantum Can Crack Bitcoin? BitGo Is Betting $4.75 Million It Cant, and Crypto Punters See This Outcome",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/think-quantum-crack-bitcoin-bitgo-072026531.html",
-      "source": "Benzinga Prediction Markets",
-      "tickers": [
-        "BTGO"
-      ]
-    },
-    {
-      "time": "2 hours",
-      "title": "3iQ Opens First Middle East Office in Abu Dhabi, Appoints Rachel Pether as Senior Executive Officer",
-      "url": "/news/431555/3iq-opens-first-middle-east-office-in-abu-dhabi-appoints-rachel-pether-as-senior-executive-officer",
+      "title": "Zurich Insurance Switzerland Advances Digital P&C Transformation with Guidewire Cloud",
+      "url": "/news/432054/zurich-insurance-switzerland-advances-digital-pc-transformation-with-guidewire-cloud",
       "source": "PR Newswire",
       "tickers": [
-        "CNCK"
+        "GWRE"
       ]
     },
     {
       "time": "2 hours",
-      "title": "Samsung Electronics to acquire data center cooling tech company Modexus for $14.5B",
-      "url": "https://finance.yahoo.com/technology/articles/samsung-electronics-acquire-data-center-070911333.html",
-      "source": "Associated Press",
+      "title": "Youdao 2026 Annual General Meeting of Shareholders",
+      "url": "/news/432055/youdao-2026-annual-general-meeting-of-shareholders",
+      "source": "PR Newswire",
       "tickers": [
-        "MOD"
+        "DAO"
       ]
     },
     {
       "time": "2 hours",
-      "title": "InterContinental Hotels Group PLC Announces Transaction in Own Shares - December 09",
-      "url": "/news/431553/intercontinental-hotels-group-plc-announces-transaction-in-own-shares-december-09",
+      "title": "InterContinental Hotels Group PLC Announces Transaction in Own Shares - December 10",
+      "url": "/news/432056/intercontinental-hotels-group-plc-announces-transaction-in-own-shares-december-10",
       "source": "ACCESSWIRE",
       "tickers": [
         "IHG"
@@ -9494,44 +9559,30 @@
     },
     {
       "time": "2 hours",
-      "title": "ASE Technology Holding Co., Ltd. Announces Monthly Net Revenues*",
-      "url": "/news/431554/ase-technology-holding-co-ltd-announces-monthly-net-revenues",
-      "source": "PR Newswire",
+      "title": "Guardian Metal Resources PLC - Right of First Refusal Renewed",
+      "url": "/news/432057/guardian-metal-resources-plc-right-of-first-refusal-renewed",
+      "source": "ACCESSWIRE",
       "tickers": [
-        "ASX"
+        "GMTL"
       ]
     },
     {
       "time": "3 hours",
-      "title": "Months Of Scrutiny And Headline Risks: JPMorgan Reportedly Maintains Underweight On NVDA Stock  Analyst Flags Financial Risks Building",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/months-scrutiny-headline-risks-jpmorgan-065028951.html",
+      "title": "Cathie Woods ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks  Offloads AMD, NVDA, PLTR, SHOP",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-doubles-065035396.html",
       "source": "Stocktwits",
       "tickers": [
-        "NVDA"
+        "AMD",
+        "XE",
+        "PLTR",
+        "BEAM",
+        "KTOS"
       ]
     },
     {
       "time": "3 hours",
-      "title": "HAFNIA LIMITED: Information Statement Relating to Dividend for the Third and Fourth Quarter 2026",
-      "url": "https://www.businesswire.com/news/home/20261208698994/en/",
-      "source": "Business Wire",
-      "tickers": [
-        "HAFN"
-      ]
-    },
-    {
-      "time": "3 hours",
-      "title": "HAFNIA LIMITED: Updated Key Information Relating to Dividend for the Third Quarter 2026",
-      "url": "https://www.businesswire.com/news/home/20261208334635/en/",
-      "source": "Business Wire",
-      "tickers": [
-        "HAFN"
-      ]
-    },
-    {
-      "time": "3 hours",
-      "title": "Michael Burry Bought LULU Before Its Kitchen Sink Quarter  Now He Wants Shares Lower So Lululemons Buyback Can Do More Damage",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-bought-lulu-kitchen-063950359.html",
+      "title": "LULU Stock Dips Overnight: Analysts See More Pressure Ahead As Lululemon Prepares For A 2027 Reset",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/lulu-stock-dips-overnight-analysts-063633803.html",
       "source": "Stocktwits",
       "tickers": [
         "LULU"
@@ -9539,375 +9590,228 @@
     },
     {
       "time": "3 hours",
-      "title": "Nvidia smuggling suspect 'Sam Shao' appears to be Lettall chairman, whose group makes missile parts",
-      "url": "https://www.digitimes.com/news/a20261209VL222/nvidia-chairman-2025-chips.html",
-      "source": "DigiTimes",
+      "title": "EHang to Report Third Quarter 2026 Unaudited Financial Results on Tuesday, December 15, 2026",
+      "url": "/news/432053/ehang-to-report-third-quarter-2026-unaudited-financial-results-on-tuesday-december-15-2026",
+      "source": "GlobeNewswire",
       "tickers": [
-        "NVDA",
-        "SMCI"
+        "EH"
       ]
     },
     {
       "time": "3 hours",
-      "title": "Our Twilio Stock Pick Keeps Rising-and Is Now in the S&P 500. Hold It.",
-      "url": "https://www.barrons.com/articles/our-twilio-stock-pick-keeps-rising-hold-3b332515?mod=bar_FV",
+      "title": "Revisiting Former Stock Picks Walmart, Armstrong World Industries, and Atlanta Braves Holdings",
+      "url": "https://www.barrons.com/articles/revisiting-stock-picks-armstrong-atlanta-braves-walmart-a827e699?mod=bar_FV",
       "source": "Barrons.com",
       "tickers": [
-        "BAND",
-        "IGV",
-        "TWLO"
+        "WMT",
+        "AWI",
+        "BATRK"
       ]
     },
     {
       "time": "3 hours",
-      "title": "Jim Cramer Warns the Fed's Expected Rate Hike Won't Fix US Inflation",
-      "url": "https://finance.yahoo.com/economy/policy/articles/jim-cramer-warns-feds-expected-060312631.html",
-      "source": "BeInCrypto",
+      "title": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Amid Financing Holdup",
+      "url": "https://www.wsj.com/tech/ai/nvidia-backed-nscale-pauses-anthropic-data-center-work-amid-financing-holdup-a34e049c?mod=wsj_FV",
+      "source": "The Wall Street Journal",
       "tickers": [
-        "TOL"
-      ]
-    },
-    {
-      "time": "3 hours",
-      "title": "Cathie Woods ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-loads-055855703.html",
-      "source": "Stocktwits",
-      "tickers": [
-        "NET",
-        "CRWD",
-        "XE",
-        "PLTR",
-        "META"
+        "ANT",
+        "NVDA"
       ]
     },
     {
       "time": "3 hours",
       "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-055820540.html",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-061745585.html",
       "source": "Benzinga Prediction Markets",
       "tickers": [
-        "AVGO",
-        "NVDA",
-        "SPY"
+        "SPY",
+        "NVDA"
       ]
     },
     {
       "time": "3 hours",
-      "title": "GRRR Stock In Focus: Gorilla Technology Reportedly Seeks $1.7B For Nvidia Chips, India AI Rollout",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/grrr-stock-focus-gorilla-technology-055304256.html",
+      "title": "Neocloud stocks fall after-hours as Nscale delays $45 bln Anthropic project",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/neocloud-stocks-fall-hours-nscale-060531425.html",
+      "source": "Investing.com",
+      "tickers": [
+        "IREN",
+        "CRWV",
+        "NBIS",
+        "APLD",
+        "ANT"
+      ]
+    },
+    {
+      "time": "3 hours",
+      "title": "Molecular Partners Launches Pentrix Bio to Advance MP0533 in Acute Myeloid Leukemia",
+      "url": "/news/432051/molecular-partners-launches-pentrix-bio-to-advance-mp0533-in-acute-myeloid-leukemia",
+      "source": "GlobeNewswire",
+      "tickers": [
+        "MOLN"
+      ]
+    },
+    {
+      "time": "3 hours",
+      "title": "DSC Holdings to Participate in Water Tower Research Fireside Chat on Thursday, December 10, 2026",
+      "url": "/news/432052/dsc-holdings-to-participate-in-water-tower-research-fireside-chat-on-thursday-december-10-2026",
+      "source": "GlobeNewswire",
+      "tickers": [
+        "DSC"
+      ]
+    },
+    {
+      "time": "3 hours",
+      "title": "The race to smash Jensen Huangs chip monopoly",
+      "url": "https://finance.yahoo.com/technology/ai/articles/race-smash-jensen-huang-chip-060000412.html",
+      "source": "The Telegraph",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "time": "3 hours",
+      "title": "AI Is Both Headwind And Catalyst: Adobe CEO Pushes Back On AI-Led Disruption After Dull Outlook  But This Analyst Feels Otherwise",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-both-headwind-catalyst-adobe-055645567.html",
       "source": "Stocktwits",
       "tickers": [
-        "NVDA",
-        "GRRR"
+        "ADBE"
       ]
     },
     {
       "time": "4 hours",
-      "title": "Cathie Wood's Ark Keeps Buying Crypto Stocks  Adds Coinbase, Robinhood, Circle Again",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/cathie-woods-ark-keeps-buying-053314774.html",
-      "source": "Stocktwits",
+      "title": "Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business",
+      "url": "https://www.wsj.com/politics/policy/mamdani-and-nyc-council-agree-on-bill-set-to-upend-amazon-delivery-business-12eed28b?mod=wsj_FV",
+      "source": "The Wall Street Journal",
       "tickers": [
-        "CRCL",
-        "HOOD",
-        "COIN"
+        "AMZN"
       ]
     },
     {
       "time": "4 hours",
-      "title": "Dollar at 21-month peak before Fed, kiwi firms after RBNZ hike",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-21-month-peak-fed-052642363.html",
+      "title": "Daktronics Posts Loss In Q2",
+      "url": "https://www.rttnews.com/3721992/daktronics-posts-loss-in-q2.aspx",
+      "source": "RTT News",
+      "tickers": [
+        "DAKT"
+      ]
+    },
+    {
+      "time": "4 hours",
+      "title": "SpaceX Denies Using Grain To Buy T-Mobiles Airwaves  Calls AT&Ts Claim A Laughable Conspiracy Theory",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-denies-using-grain-buy-053544253.html",
+      "source": "Stocktwits",
+      "tickers": [
+        "SPCX",
+        "T",
+        "TMUS"
+      ]
+    },
+    {
+      "time": "4 hours",
+      "title": "Morning Bid: Nvidia to Jensen Huang: 'Bah, humbug!'",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/morning-bid-nvidia-jensen-huang-053316306.html",
       "source": "Reuters",
       "tickers": [
-        "CME"
+        "NVDA"
       ]
     },
     {
       "time": "4 hours",
-      "title": "Did You Lose Money Investing in Portillos Inc.? Robbins LLP Urges Investors with Large Losses to Contact the Firm for Information About Their Rights Against PLTO",
-      "url": "/news/431552/did-you-lose-money-investing-in-portillos-inc-robbins-llp-urges-investors-with-large-losses-to-contact-the-firm-for-information-about-their-rights-against-plto",
-      "source": "Business Wire",
-      "tickers": [
-        "PTLO"
-      ]
-    },
-    {
-      "time": "4 hours",
-      "title": "The Dollar's Under-the-Radar Rally",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/dollars-under-radar-rally-051437654.html",
-      "source": "etf.com",
-      "tickers": [
-        "UUP"
-      ]
-    },
-    {
-      "time": "4 hours",
-      "title": "Modexus Stock Rockets After Samsungs $14.5B Buyout",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-stock-rockets-samsung-14-051200537.html",
+      "title": "SLS Stock Snaps 2-Day Losing Streak: Short Interest Hit 2026 Low After Sellas Leukemia Vaccine Trial Win",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sls-stock-snaps-2-day-051955712.html",
       "source": "Stocktwits",
       "tickers": [
-        "MOD"
+        "SLS"
       ]
     },
     {
       "time": "4 hours",
-      "title": "BlackRock Bitcoin ETF Filing Flags Quantum Risk Its CFO Did Not Mention",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/blackrock-bitcoin-etf-filing-flags-051000115.html",
-      "source": "BeInCrypto",
+      "title": "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-samsung-shares-jump-050554902.html",
+      "source": "Investing.com",
       "tickers": [
-        "IBIT",
-        "BLK"
-      ]
-    },
-    {
-      "time": "4 hours",
-      "title": "Traffic at U.S. Retail Real Estate Seen Nearing or at Pre-Pandemic Levels",
-      "url": "https://finance.yahoo.com/real-estate/articles/traffic-u-retail-real-estate-050100711.html",
-      "source": "WWD",
-      "tickers": [
-        "CIGI"
-      ]
-    },
-    {
-      "time": "4 hours",
-      "title": "Zee 5 Partners with Magnite to Strengthen Streaming Monetisation Strategy",
-      "url": "/news/431550/zee-5-partners-with-magnite-to-strengthen-streaming-monetisation-strategy",
-      "source": "GlobeNewswire",
-      "tickers": [
-        "MGNI"
-      ]
-    },
-    {
-      "time": "4 hours",
-      "title": "After 5 Acquisitions Since July 2025, PMGC (Nasdaq: ELAB) Taps 600-Member Los Angeles Network to Find Its Next Deal",
-      "url": "/news/431551/after-5-acquisitions-since-july-2025-pmgc-nasdaq-elab-taps-600-member-los-angeles-network-to-find-its-next-deal",
-      "source": "GlobeNewswire",
-      "tickers": [
-        "ELAB"
-      ]
-    },
-    {
-      "time": "4 hours",
-      "title": "SLB Wins Contracts for Chevrons Venezuela Oil Drilling Expansion",
-      "url": "https://finance.yahoo.com/energy/articles/slb-wins-contracts-chevron-venezuela-050000710.html",
-      "source": "Oilprice.com",
-      "tickers": [
-        "CVX"
-      ]
-    },
-    {
-      "time": "Dec-08",
-      "title": "Ormat Announces Pricing of Upsized Public Offering of Common Stock",
-      "url": "/news/431549/ormat-announces-pricing-of-upsized-public-offering-of-common-stock",
-      "source": "GlobeNewswire",
-      "tickers": [
-        "ORA"
-      ]
-    },
-    {
-      "time": "Dec-08",
-      "title": "Asian stocks mostly fall despite a rebound in technology shares on Wall Street",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-despite-rebound-043417214.html",
-      "source": "Associated Press",
-      "tickers": [
-        "SKHY"
-      ]
-    },
-    {
-      "time": "Dec-08",
-      "title": "S&P 500 2027 Outlook: Morgan Stanley Sees 8,700, Wells Fargo Says Earnings Must Justify Stock Valuations",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-2027-outlook-morgan-043211861.html",
-      "source": "Stocktwits",
-      "tickers": [
-        "MS"
+        "SKHY",
+        "MU",
+        "AVGO"
       ]
     }
   ],
   "major_news_tickers": [],
   "event_options": [
     {
-      "ticker": "AVGO",
+      "ticker": "MU",
       "expiry": "2026-12-11",
-      "spot": 312.04,
+      "spot": 739.08,
       "atm_iv": 0.002,
       "implied_move_pct": 0.01,
-      "put_call_oi": null,
-      "meaning": "event volatility only; not direction"
-    },
-    {
-      "ticker": "MU",
-      "expiry": "2026-12-09",
-      "spot": 665.15,
-      "atm_iv": 0.001,
-      "implied_move_pct": 0.01,
-      "put_call_oi": null,
+      "put_call_oi": 0.124,
       "meaning": "event volatility only; not direction"
     },
     {
       "ticker": "COST",
       "expiry": "2026-12-11",
-      "spot": 1085.86,
-      "atm_iv": 0.001,
+      "spot": 1081.25,
+      "atm_iv": 0.002,
       "implied_move_pct": 0.01,
-      "put_call_oi": null,
+      "put_call_oi": 2.483,
       "meaning": "event volatility only; not direction"
     },
     {
       "ticker": "ORCL",
       "expiry": "2026-12-11",
-      "spot": 97.18,
-      "atm_iv": 0.0039,
-      "implied_move_pct": 0.03,
-      "put_call_oi": null,
+      "spot": 99.35,
+      "atm_iv": 0.0078,
+      "implied_move_pct": 0.04,
+      "put_call_oi": 0.745,
       "meaning": "event volatility only; not direction"
     },
     {
       "ticker": "ACN",
       "expiry": "2026-12-11",
-      "spot": 251.95,
-      "atm_iv": 0.0039,
-      "implied_move_pct": 0.03,
-      "put_call_oi": null,
+      "spot": 243.7,
+      "atm_iv": 0.0078,
+      "implied_move_pct": 0.04,
+      "put_call_oi": 1.806,
       "meaning": "event volatility only; not direction"
     },
     {
       "ticker": "CTAS",
       "expiry": "2026-12-11",
-      "spot": 221.75,
+      "spot": 224.02,
       "atm_iv": 0.0078,
-      "implied_move_pct": 0.06,
-      "put_call_oi": null,
-      "meaning": "event volatility only; not direction"
-    },
-    {
-      "ticker": "ADBE",
-      "expiry": "2026-12-11",
-      "spot": 220.58,
-      "atm_iv": 0.0039,
-      "implied_move_pct": 0.03,
-      "put_call_oi": null,
+      "implied_move_pct": 0.04,
+      "put_call_oi": 0.211,
       "meaning": "event volatility only; not direction"
     },
     {
       "ticker": "NKE",
       "expiry": "2026-12-11",
-      "spot": 34.38,
-      "atm_iv": 0.0078,
+      "spot": 35.25,
+      "atm_iv": 0.0,
+      "implied_move_pct": 0.0,
+      "put_call_oi": 2.37,
+      "meaning": "event volatility only; not direction"
+    },
+    {
+      "ticker": "HEI",
+      "expiry": "2026-12-18",
+      "spot": 359.56,
+      "atm_iv": 0.001,
+      "implied_move_pct": 0.01,
+      "put_call_oi": 0.121,
+      "meaning": "event volatility only; not direction"
+    },
+    {
+      "ticker": "PAYX",
+      "expiry": "2026-12-18",
+      "spot": 115.41,
+      "atm_iv": 0.0039,
       "implied_move_pct": 0.06,
-      "put_call_oi": null,
+      "put_call_oi": 0.3,
       "meaning": "event volatility only; not direction"
     }
   ],
   "econ": [
-    {
-      "event": "MBA 30-Year Mortgage Rate",
-      "datetime": "2026-12-09T07:00:00",
-      "actual": null,
-      "previous": "7.28%",
-      "forecast": null,
-      "surprise": null,
-      "importance": 2,
-      "category": "",
-      "ticker": ""
-    },
-    {
-      "event": "Existing Home Sales",
-      "datetime": "2026-12-09T10:00:00",
-      "actual": null,
-      "previous": "3.75M",
-      "forecast": "3.65M",
-      "surprise": null,
-      "importance": 3,
-      "category": "",
-      "ticker": ""
-    },
-    {
-      "event": "Existing Home Sales MoM",
-      "datetime": "2026-12-09T10:00:00",
-      "actual": null,
-      "previous": "-5.5%",
-      "forecast": null,
-      "surprise": null,
-      "importance": 2,
-      "category": "",
-      "ticker": ""
-    },
-    {
-      "event": "EIA Crude Oil Stocks Change",
-      "datetime": "2026-12-09T10:30:00",
-      "actual": null,
-      "previous": "3.288M",
-      "forecast": null,
-      "surprise": null,
-      "importance": 2,
-      "category": "",
-      "ticker": ""
-    },
-    {
-      "event": "EIA Gasoline Stocks Change",
-      "datetime": "2026-12-09T10:30:00",
-      "actual": null,
-      "previous": "1.138M",
-      "forecast": null,
-      "surprise": null,
-      "importance": 2,
-      "category": "",
-      "ticker": ""
-    },
-    {
-      "event": "Atlanta Fed GDPNow",
-      "datetime": "2026-12-09T11:00:00",
-      "actual": null,
-      "previous": null,
-      "forecast": null,
-      "surprise": null,
-      "importance": 2,
-      "category": "",
-      "ticker": ""
-    },
-    {
-      "event": "Fed Interest Rate Decision",
-      "datetime": "2026-12-09T14:00:00",
-      "actual": null,
-      "previous": "4%",
-      "forecast": "4.25%",
-      "surprise": null,
-      "importance": 3,
-      "category": "",
-      "ticker": ""
-    },
-    {
-      "event": "FOMC Economic Projections",
-      "datetime": "2026-12-09T14:00:00",
-      "actual": null,
-      "previous": null,
-      "forecast": null,
-      "surprise": null,
-      "importance": 3,
-      "category": "",
-      "ticker": ""
-    },
-    {
-      "event": "FOMC Statement",
-      "datetime": "2026-12-09T14:00:00",
-      "actual": null,
-      "previous": null,
-      "forecast": null,
-      "surprise": null,
-      "importance": 3,
-      "category": "",
-      "ticker": ""
-    },
-    {
-      "event": "Fed Press Conference",
-      "datetime": "2026-12-09T14:30:00",
-      "actual": null,
-      "previous": null,
-      "forecast": null,
-      "surprise": null,
-      "importance": 3,
-      "category": "",
-      "ticker": ""
-    },
     {
       "event": "Core Inflation Rate MoM",
       "datetime": "2026-12-10T08:30:00",
@@ -9957,7 +9861,7 @@
       "datetime": "2026-12-10T08:30:00",
       "actual": null,
       "previous": "337.51",
-      "forecast": "335.96",
+      "forecast": "335.89",
       "surprise": null,
       "importance": 2,
       "category": "",
@@ -9979,7 +9883,7 @@
       "datetime": "2026-12-10T08:30:00",
       "actual": null,
       "previous": "181K",
-      "forecast": "190K",
+      "forecast": "191K",
       "surprise": null,
       "importance": 2,
       "category": "",
@@ -9990,7 +9894,7 @@
       "datetime": "2026-12-10T14:00:00",
       "actual": null,
       "previous": "-$404B",
-      "forecast": null,
+      "forecast": "-$257.5B",
       "surprise": null,
       "importance": 2,
       "category": "",
@@ -10055,7 +9959,7 @@
       "event": "ADP Employment Change Weekly",
       "datetime": "2026-12-15T08:15:00",
       "actual": null,
-      "previous": null,
+      "previous": "9.0K",
       "forecast": null,
       "surprise": null,
       "importance": 2,
@@ -10110,7 +10014,7 @@
       "event": "API Crude Oil Stock Change",
       "datetime": "2026-12-15T16:30:00",
       "actual": null,
-      "previous": null,
+      "previous": "2.231M",
       "forecast": null,
       "surprise": null,
       "importance": 2,
@@ -10121,7 +10025,7 @@
       "event": "MBA 30-Year Mortgage Rate",
       "datetime": "2026-12-16T07:00:00",
       "actual": null,
-      "previous": null,
+      "previous": "7.35%",
       "forecast": null,
       "surprise": null,
       "importance": 2,
@@ -10237,168 +10141,12 @@
       "importance": 2,
       "category": "",
       "ticker": ""
-    }
-  ],
-  "earnings": [
-    {
-      "ticker": "AVGO",
-      "company": "Broadcom Inc",
-      "datetime": "2026-12-09T16:30:00",
-      "session": "AMC",
-      "mcap": 1464167.7640504923,
-      "eps_est": 3.8291
     },
     {
-      "ticker": "MU",
-      "company": "Micron Technology Inc",
-      "datetime": "2026-12-17T16:30:00",
-      "session": "AMC",
-      "mcap": 834720.8865627046,
-      "eps_est": 38.2701
-    },
-    {
-      "ticker": "COST",
-      "company": "Costco Wholesale Corp",
-      "datetime": "2026-12-10T16:30:00",
-      "session": "AMC",
-      "mcap": 482009.4953079564,
-      "eps_est": 4.9468
-    },
-    {
-      "ticker": "ORCL",
-      "company": "Oracle Corp",
-      "datetime": "2026-12-14T16:30:00",
-      "session": "AMC",
-      "mcap": 295576.4932807825,
-      "eps_est": 1.8881
-    },
-    {
-      "ticker": "ACN",
-      "company": "Accenture plc",
+      "event": "Export Prices MoM",
       "datetime": "2026-12-17T08:30:00",
-      "session": "BMO",
-      "mcap": 167848.42434772538,
-      "eps_est": 3.9442
-    },
-    {
-      "ticker": "CTAS",
-      "company": "Cintas Corp",
-      "datetime": "2026-12-17T08:30:00",
-      "session": "BMO",
-      "mcap": 88051.4,
-      "eps_est": 1.3658
-    },
-    {
-      "ticker": "ADBE",
-      "company": "Adobe Inc",
-      "datetime": "2026-12-09T16:30:00",
-      "session": "AMC",
-      "mcap": 85378.8053689299,
-      "eps_est": 6.3296
-    },
-    {
-      "ticker": "NKE",
-      "company": "Nike Inc",
-      "datetime": "2026-12-17T16:30:00",
-      "session": "AMC",
-      "mcap": 50738.15023891566,
-      "eps_est": 0.3836
-    },
-    {
-      "ticker": "HEI",
-      "company": "Heico Corp",
-      "datetime": "2026-12-15T16:30:00",
-      "session": "AMC",
-      "mcap": 41583.09425604628,
-      "eps_est": 1.6456
-    },
-    {
-      "ticker": "PAYX",
-      "company": "Paychex Inc",
-      "datetime": "2026-12-22T08:30:00",
-      "session": "BMO",
-      "mcap": 41168.82190765824,
-      "eps_est": 1.2735
-    },
-    {
-      "ticker": "CIEN",
-      "company": "CIENA Corp",
-      "datetime": "2026-12-10T08:30:00",
-      "session": "BMO",
-      "mcap": 36346.943669677006,
-      "eps_est": 2.0771
-    },
-    {
-      "ticker": "DRI",
-      "company": "Darden Restaurants Inc",
-      "datetime": "2026-12-18T08:30:00",
-      "session": "BMO",
-      "mcap": 27109.12,
-      "eps_est": 2.2594
-    },
-    {
-      "ticker": "JBL",
-      "company": "Jabil Inc",
-      "datetime": "2026-12-16T08:30:00",
-      "session": "BMO",
-      "mcap": 24291.68,
-      "eps_est": 4.0502
-    },
-    {
-      "ticker": "NDSN",
-      "company": "Nordson Corp",
-      "datetime": "2026-12-15T16:30:00",
-      "session": "AMC",
-      "mcap": 18493.86,
-      "eps_est": 3.455
-    },
-    {
-      "ticker": "SNX",
-      "company": "TD Synnex Corp",
-      "datetime": "2026-12-24T12:00:00",
-      "session": "BMO",
-      "mcap": 18376.75,
-      "eps_est": 4.7019
-    },
-    {
-      "ticker": "LEN",
-      "company": "Lennar Corp",
-      "datetime": "2026-12-16T16:30:00",
-      "session": "AMC",
-      "mcap": 18177.681098204965,
-      "eps_est": 1.4271
-    },
-    {
-      "ticker": "GIS",
-      "company": "General Mills Inc",
-      "datetime": "2026-12-17T08:30:00",
-      "session": "BMO",
-      "mcap": 17494.96,
-      "eps_est": 0.9361
-    },
-    {
-      "ticker": "FDS",
-      "company": "Factset Research Systems Inc",
-      "datetime": "2026-12-17T08:30:00",
-      "session": "BMO",
-      "mcap": 11916.310000000001,
-      "eps_est": 5.0046
-    },
-    {
-      "ticker": "TTC",
-      "company": "Toro Co",
-      "datetime": "2026-12-16T08:30:00",
-      "session": "BMO",
-      "mcap": 10011.6,
-      "eps_est": 0.9767
-    }
-  ],
-  "econ_today": [
-    {
-      "event": "MBA 30-Year Mortgage Rate",
-      "datetime": "2026-12-09T07:00:00",
       "actual": null,
-      "previous": "7.28%",
+      "previous": "1.1%",
       "forecast": null,
       "surprise": null,
       "importance": 2,
@@ -10406,21 +10154,10 @@
       "ticker": ""
     },
     {
-      "event": "Existing Home Sales",
-      "datetime": "2026-12-09T10:00:00",
+      "event": "Housing Starts",
+      "datetime": "2026-12-17T08:30:00",
       "actual": null,
-      "previous": "3.75M",
-      "forecast": "3.65M",
-      "surprise": null,
-      "importance": 3,
-      "category": "",
-      "ticker": ""
-    },
-    {
-      "event": "Existing Home Sales MoM",
-      "datetime": "2026-12-09T10:00:00",
-      "actual": null,
-      "previous": "-5.5%",
+      "previous": "1.309M",
       "forecast": null,
       "surprise": null,
       "importance": 2,
@@ -10428,10 +10165,10 @@
       "ticker": ""
     },
     {
-      "event": "EIA Crude Oil Stocks Change",
-      "datetime": "2026-12-09T10:30:00",
+      "event": "Import Prices MoM",
+      "datetime": "2026-12-17T08:30:00",
       "actual": null,
-      "previous": "3.288M",
+      "previous": "1.1%",
       "forecast": null,
       "surprise": null,
       "importance": 2,
@@ -10439,10 +10176,43 @@
       "ticker": ""
     },
     {
-      "event": "EIA Gasoline Stocks Change",
-      "datetime": "2026-12-09T10:30:00",
+      "event": "Initial Jobless Claims",
+      "datetime": "2026-12-17T08:30:00",
       "actual": null,
-      "previous": "1.138M",
+      "previous": null,
+      "forecast": null,
+      "surprise": null,
+      "importance": 2,
+      "category": "",
+      "ticker": ""
+    },
+    {
+      "event": "Philadelphia Fed Manufacturing Index",
+      "datetime": "2026-12-17T08:30:00",
+      "actual": null,
+      "previous": "6.3",
+      "forecast": null,
+      "surprise": null,
+      "importance": 2,
+      "category": "",
+      "ticker": ""
+    },
+    {
+      "event": "Pending Home Sales MoM",
+      "datetime": "2026-12-17T10:00:00",
+      "actual": null,
+      "previous": "-4.7%",
+      "forecast": null,
+      "surprise": null,
+      "importance": 2,
+      "category": "",
+      "ticker": ""
+    },
+    {
+      "event": "Pending Home Sales YoY",
+      "datetime": "2026-12-17T10:00:00",
+      "actual": null,
+      "previous": "-16.7%",
       "forecast": null,
       "surprise": null,
       "importance": 2,
@@ -10451,7 +10221,7 @@
     },
     {
       "event": "Atlanta Fed GDPNow",
-      "datetime": "2026-12-09T11:00:00",
+      "datetime": "2026-12-17T11:00:00",
       "actual": null,
       "previous": null,
       "forecast": null,
@@ -10461,66 +10231,272 @@
       "ticker": ""
     },
     {
-      "event": "Fed Interest Rate Decision",
-      "datetime": "2026-12-09T14:00:00",
+      "event": "Current Account",
+      "datetime": "2026-12-18T08:30:00",
       "actual": null,
-      "previous": "4%",
-      "forecast": "4.25%",
+      "previous": "-$246B",
+      "forecast": null,
+      "surprise": null,
+      "importance": 2,
+      "category": "",
+      "ticker": ""
+    },
+    {
+      "event": "Michigan Consumer Sentiment Final",
+      "datetime": "2026-12-18T10:00:00",
+      "actual": null,
+      "previous": "51.5",
+      "forecast": "55.7",
+      "surprise": null,
+      "importance": 2,
+      "category": "",
+      "ticker": ""
+    }
+  ],
+  "earnings": [
+    {
+      "ticker": "MU",
+      "company": "Micron Technology Inc",
+      "datetime": "2026-12-17T16:30:00",
+      "session": "AMC",
+      "mcap": 922016.5087599817,
+      "eps_est": 38.285
+    },
+    {
+      "ticker": "COST",
+      "company": "Costco Wholesale Corp",
+      "datetime": "2026-12-10T16:30:00",
+      "session": "AMC",
+      "mcap": 479674.1948024815,
+      "eps_est": 4.9468
+    },
+    {
+      "ticker": "ORCL",
+      "company": "Oracle Corp",
+      "datetime": "2026-12-14T16:30:00",
+      "session": "AMC",
+      "mcap": 306826.0619392885,
+      "eps_est": 1.8878
+    },
+    {
+      "ticker": "ACN",
+      "company": "Accenture plc",
+      "datetime": "2026-12-17T08:30:00",
+      "session": "BMO",
+      "mcap": 143744.3012415207,
+      "eps_est": 3.9442
+    },
+    {
+      "ticker": "CTAS",
+      "company": "Cintas Corp",
+      "datetime": "2026-12-17T08:30:00",
+      "session": "BMO",
+      "mcap": 88952.77,
+      "eps_est": 1.3664
+    },
+    {
+      "ticker": "NKE",
+      "company": "Nike Inc",
+      "datetime": "2026-12-17T16:30:00",
+      "session": "AMC",
+      "mcap": 51926.39904866969,
+      "eps_est": 0.3854
+    },
+    {
+      "ticker": "HEI",
+      "company": "Heico Corp",
+      "datetime": "2026-12-15T16:30:00",
+      "session": "AMC",
+      "mcap": 41764.1,
+      "eps_est": 1.6488
+    },
+    {
+      "ticker": "PAYX",
+      "company": "Paychex Inc",
+      "datetime": "2026-12-22T08:30:00",
+      "session": "BMO",
+      "mcap": 41083.71,
+      "eps_est": 1.2735
+    },
+    {
+      "ticker": "CCL",
+      "company": "Carnival Corp Ltd",
+      "datetime": "2026-12-18T08:30:00",
+      "session": "BMO",
+      "mcap": 40069.38,
+      "eps_est": 0.2214
+    },
+    {
+      "ticker": "CIEN",
+      "company": "CIENA Corp",
+      "datetime": "2026-12-10T08:30:00",
+      "session": "BMO",
+      "mcap": 37453.61598079397,
+      "eps_est": 2.0771
+    },
+    {
+      "ticker": "DRI",
+      "company": "Darden Restaurants Inc",
+      "datetime": "2026-12-18T08:30:00",
+      "session": "BMO",
+      "mcap": 26463.07,
+      "eps_est": 2.26
+    },
+    {
+      "ticker": "JBL",
+      "company": "Jabil Inc",
+      "datetime": "2026-12-16T08:30:00",
+      "session": "BMO",
+      "mcap": 24684.012690758682,
+      "eps_est": 4.0502
+    },
+    {
+      "ticker": "LEN",
+      "company": "Lennar Corp",
+      "datetime": "2026-12-16T16:30:00",
+      "session": "AMC",
+      "mcap": 18803.47256480555,
+      "eps_est": 1.4179
+    },
+    {
+      "ticker": "SNX",
+      "company": "TD Synnex Corp",
+      "datetime": "2026-12-24T12:00:00",
+      "session": "BMO",
+      "mcap": 18781.22,
+      "eps_est": 4.7019
+    },
+    {
+      "ticker": "NDSN",
+      "company": "Nordson Corp",
+      "datetime": "2026-12-15T16:30:00",
+      "session": "AMC",
+      "mcap": 18462.67,
+      "eps_est": 3.455
+    },
+    {
+      "ticker": "GIS",
+      "company": "General Mills Inc",
+      "datetime": "2026-12-17T08:30:00",
+      "session": "BMO",
+      "mcap": 17175.43088329942,
+      "eps_est": 0.9361
+    },
+    {
+      "ticker": "FDS",
+      "company": "Factset Research Systems Inc",
+      "datetime": "2026-12-17T08:30:00",
+      "session": "BMO",
+      "mcap": 11650.14,
+      "eps_est": 5.012
+    },
+    {
+      "ticker": "TTC",
+      "company": "Toro Co",
+      "datetime": "2026-12-16T08:30:00",
+      "session": "BMO",
+      "mcap": 10034.32,
+      "eps_est": 0.9767
+    }
+  ],
+  "econ_today": [
+    {
+      "event": "Core Inflation Rate MoM",
+      "datetime": "2026-12-10T08:30:00",
+      "actual": null,
+      "previous": "0.3%",
+      "forecast": "0.2%",
       "surprise": null,
       "importance": 3,
       "category": "",
       "ticker": ""
     },
     {
-      "event": "FOMC Economic Projections",
-      "datetime": "2026-12-09T14:00:00",
+      "event": "Core Inflation Rate YoY",
+      "datetime": "2026-12-10T08:30:00",
       "actual": null,
       "previous": null,
-      "forecast": null,
+      "forecast": "2.9%",
       "surprise": null,
       "importance": 3,
       "category": "",
       "ticker": ""
     },
     {
-      "event": "FOMC Statement",
-      "datetime": "2026-12-09T14:00:00",
+      "event": "Inflation Rate MoM",
+      "datetime": "2026-12-10T08:30:00",
       "actual": null,
-      "previous": null,
-      "forecast": null,
+      "previous": "0.4%",
+      "forecast": "-0.1%",
       "surprise": null,
       "importance": 3,
       "category": "",
       "ticker": ""
     },
     {
-      "event": "Fed Press Conference",
-      "datetime": "2026-12-09T14:30:00",
+      "event": "Inflation Rate YoY",
+      "datetime": "2026-12-10T08:30:00",
       "actual": null,
       "previous": null,
-      "forecast": null,
+      "forecast": "3.7%",
       "surprise": null,
       "importance": 3,
+      "category": "",
+      "ticker": ""
+    },
+    {
+      "event": "CPI",
+      "datetime": "2026-12-10T08:30:00",
+      "actual": null,
+      "previous": "337.51",
+      "forecast": "335.89",
+      "surprise": null,
+      "importance": 2,
+      "category": "",
+      "ticker": ""
+    },
+    {
+      "event": "CPI s.a",
+      "datetime": "2026-12-10T08:30:00",
+      "actual": null,
+      "previous": "337.476",
+      "forecast": null,
+      "surprise": null,
+      "importance": 2,
+      "category": "",
+      "ticker": ""
+    },
+    {
+      "event": "Initial Jobless Claims",
+      "datetime": "2026-12-10T08:30:00",
+      "actual": null,
+      "previous": "181K",
+      "forecast": "191K",
+      "surprise": null,
+      "importance": 2,
+      "category": "",
+      "ticker": ""
+    },
+    {
+      "event": "Monthly Budget Statement",
+      "datetime": "2026-12-10T14:00:00",
+      "actual": null,
+      "previous": "-$404B",
+      "forecast": "-$257.5B",
+      "surprise": null,
+      "importance": 2,
       "category": "",
       "ticker": ""
     }
   ],
   "earnings_today": [
     {
-      "ticker": "AVGO",
-      "company": "Broadcom Inc",
-      "datetime": "2026-12-09T16:30:00",
+      "ticker": "COST",
+      "company": "Costco Wholesale Corp",
+      "datetime": "2026-12-10T16:30:00",
       "session": "AMC",
-      "mcap": 1464167.7640504923,
-      "eps_est": 3.8291
-    },
-    {
-      "ticker": "ADBE",
-      "company": "Adobe Inc",
-      "datetime": "2026-12-09T16:30:00",
-      "session": "AMC",
-      "mcap": 85378.8053689299,
-      "eps_est": 6.3296
+      "mcap": 479674.1948024815,
+      "eps_est": 4.9468
     }
   ],
   "macro_gate": true,
@@ -10528,11 +10504,10 @@
   "size_gate": true,
   "calendar_entry_scale": 0.5,
   "earnings_entry_tickers": [
-    "AVGO",
-    "ADBE"
+    "COST"
   ],
   "calendar_window_days": 16,
-  "econ_window_count": 211,
-  "earnings_window_count": 81,
-  "overlay_at": "2026-12-09T04:52:03.626383-05:00"
+  "econ_window_count": 182,
+  "earnings_window_count": 63,
+  "overlay_at": "2026-12-10T04:51:53.959816-05:00"
 }
