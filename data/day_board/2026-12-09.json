@@ -1132,5 +1132,15 @@
     "readiness_action": "https://github.com/SRoyaltyy/fullscan/actions/workflows/stock_book_diag.yml",
     "factor_mine": "https://sroyaltyy.github.io/fullscan/dashboard/factor-mine/",
     "paper": "https://sroyaltyy.github.io/fullscan/dashboard/"
-  }
+  },
+  "frozen_write_skips": [
+    {
+      "path": "01_daily/2026-12-09_preopen_qc.json",
+      "at": "2026-12-09T19:52:31-05:00",
+      "commit_msg": "auto: pre-open leftover sweep [2026-12-10_0052]",
+      "workflow": "Pre-Open ALL (predictive one-shot)",
+      "run_id": "48439235550",
+      "manifest": "research/input_freeze/2026-12-09/manifest.json"
+    }
+  ]
 }
