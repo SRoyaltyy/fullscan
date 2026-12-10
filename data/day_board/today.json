@@ -1,45 +1,53 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T09:32:33.580743-05:00",
+  "generated_at": "2026-12-10T09:40:24.191183-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
-    "ok": 3,
-    "partial": 3,
+    "ok": 4,
+    "partial": 2,
     "fail": 2,
     "n": 8
   },
   "buy_1d": [],
-  "sell_1d": [],
+  "sell_1d": [
+    {
+      "ticker": "FLUT",
+      "score": -0.23470901689050883
+    },
+    {
+      "ticker": "SECZ",
+      "score": -0.36858616059108856
+    },
+    {
+      "ticker": "ENPH",
+      "score": -0.6157266924401652
+    },
+    {
+      "ticker": "DKNG",
+      "score": -0.23046266905183682
+    },
+    {
+      "ticker": "GTM",
+      "score": -0.13268598926100067
+    },
+    {
+      "ticker": "ARRY",
+      "score": -0.6108437753468274
+    },
+    {
+      "ticker": "PEGA",
+      "score": -0.12991695764360556
+    },
+    {
+      "ticker": "BTDR",
+      "score": -0.1282467392297627
+    }
+  ],
   "flatten": {},
   "general": {},
   "sectors": {},
   "lands": [
-    {
-      "key": "finviz_market_digest",
-      "title": "Finviz homepage market digest",
-      "date": "2026-12-10",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-12-10T04:37:24.597924-05:00",
-      "files": [
-        {
-          "path": "01_daily/news/2026-12-10_finviz_market_digest.json",
-          "ok": true,
-          "reason": "",
-          "size": 6251,
-          "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for"
-        },
-        {
-          "path": "01_daily/news/2026-12-10_finviz_market_digest.md",
-          "ok": true,
-          "reason": "",
-          "size": 3065,
-          "preview": "# Finviz homepage market digest \u2014 2026-12-10\n**Generated:** 2026-12-10T04:37:24.579059-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US futures point to lower open as Nscale AI data-center pause and Nvidia financing delays weigh ahead of CPI and jobless claims\n**Prior close:** SPX \u2014  Nasdaq \u2014  Dow \u2014\n**SPX:** \u2014  **Nasdaq:** \u2014  **Dow:** \u2014\n**Oil:** \u2014\n**CPI/Fed:** November CPI report and initial jobless claims, both due at 8:30 AM ET, are expected to drive intraday volatility and provide fresh inflation and labor\n**Leaders:** NVDA, CIEN, BIRK, COST\n**Next session:** housing no \u00b7 retail no \u00b7 Fed yes\n**Earnings slate:** CIEN, BIRK, COST\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-12-10\n**Clock use:** `same_morning`"
-        }
-      ],
-      "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for \u00b7 # Finviz homepage market digest \u2014 2026-12-10\n**Generated:** 2026-12-10T04:37:24.579059-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US futures point to lower open as Nscale AI data-center pause and Nvidia financing delays weigh ahead of CPI and jobless claims\n**Prior close:** SPX \u2014  Nasdaq \u2014  Dow \u2014\n**SPX:** \u2014  **Nasdaq:** \u2014  **Dow:** \u2014\n**Oil:** \u2014\n**CPI/Fed:** November CPI report and initial jobless claims, both due at 8:30 AM ET, are expected to drive intraday volatility and provide fresh inflation and labor\n**Leaders:** NVDA, CIEN, BIRK, COST\n**Next session:** housing no \u00b7 retail no \u00b7 Fed yes\n**Earnings slate:** CIEN, BIRK, COST\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-12-10\n**Clock use:** `same_morning`"
-    },
     {
       "key": "universe",
       "title": "Universe labels",
@@ -214,6 +222,59 @@
         }
       ],
       "preview": "5536 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 LLY, CDNA, TMDX, SUPN, REGN"
+    },
+    {
+      "key": "stock_book",
+      "title": "Stock book + green",
+      "date": "2026-12-10",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-10T09:40:23.588104-05:00",
+      "files": [
+        {
+          "path": "data/stock_book/2026-12-10_stock_book.json",
+          "ok": true,
+          "reason": "",
+          "size": 834506,
+          "preview": "1d BUY \u2014 \u00b7 SELL FLUT, SECZ, ENPH, DKNG, GTM, ARRY, PEGA, BTDR"
+        },
+        {
+          "path": "data/stock_book/2026-12-10_green.json",
+          "ok": true,
+          "reason": "",
+          "size": 633,
+          "preview": "green 0 \u00b7 "
+        },
+        {
+          "path": "data/stock_book/2026-12-10_input_health.json",
+          "ok": true,
+          "reason": "",
+          "size": 2708,
+          "preview": "keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst"
+        },
+        {
+          "path": "data/stock_book/2026-12-10_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 6418,
+          "preview": "2026-12-10 BUY \u2014 \u00b7 SELL FLUT, SECZ, ENPH, DKNG, GTM, ARRY, PEGA, BTDR"
+        },
+        {
+          "path": "data/stock_book/latest_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 6418,
+          "preview": "2026-12-10 BUY \u2014 \u00b7 SELL FLUT, SECZ, ENPH, DKNG, GTM, ARRY, PEGA, BTDR"
+        },
+        {
+          "path": "01_daily/2026-12-10_stock_book.md",
+          "ok": true,
+          "reason": "",
+          "size": 24962,
+          "preview": "# Stock book \u2014 2026-12-10\n_Generated 2026-12-10T09:33:02.697454-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+        }
+      ],
+      "preview": "1d BUY \u2014 \u00b7 SELL FLUT, SECZ, ENPH, DKNG, GTM, ARRY, PEGA, BTDR \u00b7 green 0 \u00b7  \u00b7 keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst \u00b7 2026-12-10 BUY \u2014 \u00b7 SELL FLUT, SECZ, ENPH, DKNG, GTM, ARRY, PEGA, BTDR \u00b7 2026-12-10 BUY \u2014 \u00b7 SELL FLUT, SECZ, ENPH, DKNG, GTM, ARRY, PEGA, BTDR \u00b7 # Stock book \u2014 2026-12-10\n_Generated 2026-12-10T09:33:02.697454-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
     }
   ],
   "day_board": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"

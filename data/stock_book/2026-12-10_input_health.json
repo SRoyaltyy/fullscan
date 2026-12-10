@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T09:32:58.858757-05:00",
+  "inputs": [
+    {
+      "name": "finviz_export",
+      "family": "join",
+      "status": "stale",
+      "n": 5566,
+      "detail": "dated missing \u2014 ranker falls back to finviz_2026-12-08.csv"
+    },
+    {
+      "name": "membership",
+      "family": "join",
+      "status": "ok",
+      "n": 5536,
+      "detail": ""
+    },
+    {
+      "name": "join_ranked",
+      "family": "join",
+      "status": "ok",
+      "n": 5536,
+      "detail": "std=0.985"
+    },
+    {
+      "name": "news_actions",
+      "family": "news",
+      "status": "ok",
+      "n": 89,
+      "detail": ""
+    },
+    {
+      "name": "news_judge",
+      "family": "news",
+      "status": "missing",
+      "n": null,
+      "detail": "LLM ticker tilts absent"
+    },
+    {
+      "name": "finviz_digest",
+      "family": "news",
+      "status": "ok",
+      "n": null,
+      "detail": ""
+    },
+    {
+      "name": "ab_checklist",
+      "family": "ab",
+      "status": "missing",
+      "n": 0,
+      "detail": "s_ab=0 for every name \u2014 its weight will be renormalized away"
+    },
+    {
+      "name": "peer_rs",
+      "family": "peer",
+      "status": "missing",
+      "n": 0,
+      "detail": ""
+    },
+    {
+      "name": "ticker_checklist",
+      "family": "addon",
+      "status": "stale",
+      "n": null,
+      "detail": "no dated file \u2014 rebound flags use latest/history (can be stale)"
+    },
+    {
+      "name": "events",
+      "family": "addon",
+      "status": "stale",
+      "n": null,
+      "detail": "scan_date=2026-11-13 (27d old \u2014 tilt ignored)"
+    },
+    {
+      "name": "map_heat",
+      "family": "heat",
+      "status": "degraded",
+      "n": 15,
+      "detail": "morning research missing; Finviz industry residuals applied (15 OVERRIDE/SPLIT rows)"
+    },
+    {
+      "name": "general_predict",
+      "family": "general",
+      "status": "missing",
+      "n": null,
+      "detail": "s_general=0 \u2014 weight renormalized away"
+    },
+    {
+      "name": "sector_predicts",
+      "family": "sector",
+      "status": "missing",
+      "n": 0,
+      "detail": "0/11 quality"
+    },
+    {
+      "name": "price_store",
+      "family": "learn",
+      "status": "stale",
+      "n": null,
+      "detail": "last_date=2026-11-17"
+    }
+  ],
+  "family_status": {
+    "join": "stale",
+    "news": "missing",
+    "ab": "missing",
+    "peer": "missing",
+    "heat": "degraded",
+    "general": "missing",
+    "sector": "missing"
+  },
+  "families_present": {
+    "join": true,
+    "news": false,
+    "ab": false,
+    "peer": false,
+    "heat": true,
+    "general": false,
+    "sector": false
+  },
+  "learn_grade": false,
+  "worst": "missing"
+}
