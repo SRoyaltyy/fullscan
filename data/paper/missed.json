@@ -17,6 +17,10 @@
     "2026-12-07": {
       "reason": "stock book was not on main before 09:30 ET",
       "status": "missed"
+    },
+    "2026-12-09": {
+      "reason": "stock book was not on main before 09:30 ET",
+      "status": "missed"
     }
   }
 }
