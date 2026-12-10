@@ -1,16 +1,49 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T19:54:22.858858-05:00",
+  "generated_at": "2026-12-09T20:01:11.535870-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
-    "ok": 3,
-    "partial": 3,
+    "ok": 4,
+    "partial": 2,
     "fail": 2,
     "n": 8
   },
   "buy_1d": [],
-  "sell_1d": [],
+  "sell_1d": [
+    {
+      "ticker": "SECZ",
+      "score": -0.254470269497887
+    },
+    {
+      "ticker": "FLUT",
+      "score": -0.23470901689050883
+    },
+    {
+      "ticker": "ENPH",
+      "score": -0.5657266924401652
+    },
+    {
+      "ticker": "DKNG",
+      "score": -0.23046266905183682
+    },
+    {
+      "ticker": "GTM",
+      "score": -0.13268598926100067
+    },
+    {
+      "ticker": "ARRY",
+      "score": -0.6108437753468274
+    },
+    {
+      "ticker": "PEGA",
+      "score": -0.12991695764360556
+    },
+    {
+      "ticker": "BTDR",
+      "score": -0.0782467392297627
+    }
+  ],
   "flatten": {},
   "general": {},
   "sectors": {
@@ -30,24 +63,6 @@
     ]
   },
   "lands": [
-    {
-      "key": "universe",
-      "title": "Universe labels",
-      "date": "2026-12-09",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-12-09T04:51:54.334265-05:00",
-      "files": [
-        {
-          "path": "data/universe/2026-12-09_membership.csv",
-          "ok": true,
-          "reason": "",
-          "size": 1052830,
-          "preview": "5536 rows \u00b7 Ticker,sector,industry,size,index,geo,beta,short,liq,rvol,vol,profit,lev,style,mom,ext,range,earn,earnsurp,analyst,theme \u00b7 A, AA, AAC, AACG, AACI"
-        }
-      ],
-      "preview": "5536 rows \u00b7 Ticker,sector,industry,size,index,geo,beta,short,liq,rvol,vol,profit,lev,style,mom,ext,range,earn,earnsurp,analyst,theme \u00b7 A, AA, AAC, AACG, AACI"
-    },
     {
       "key": "map_heat",
       "title": "Map heat morning overlay",
@@ -229,6 +244,59 @@
         }
       ],
       "preview": "5536 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 CDNA, LLY, SUPN, TMDX, REGN"
+    },
+    {
+      "key": "stock_book",
+      "title": "Stock book + green",
+      "date": "2026-12-09",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-09T20:01:11.055566-05:00",
+      "files": [
+        {
+          "path": "data/stock_book/2026-12-09_stock_book.json",
+          "ok": true,
+          "reason": "",
+          "size": 850080,
+          "preview": "1d BUY \u2014 \u00b7 SELL SECZ, FLUT, ENPH, DKNG, GTM, ARRY, PEGA, BTDR"
+        },
+        {
+          "path": "data/stock_book/2026-12-09_green.json",
+          "ok": true,
+          "reason": "",
+          "size": 633,
+          "preview": "green 0 \u00b7 "
+        },
+        {
+          "path": "data/stock_book/2026-12-09_input_health.json",
+          "ok": true,
+          "reason": "",
+          "size": 2708,
+          "preview": "keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst"
+        },
+        {
+          "path": "data/stock_book/2026-12-09_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 6415,
+          "preview": "2026-12-09 BUY \u2014 \u00b7 SELL SECZ, FLUT, ENPH, DKNG, GTM, ARRY, PEGA, BTDR"
+        },
+        {
+          "path": "data/stock_book/latest_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 6415,
+          "preview": "2026-12-09 BUY \u2014 \u00b7 SELL SECZ, FLUT, ENPH, DKNG, GTM, ARRY, PEGA, BTDR"
+        },
+        {
+          "path": "01_daily/2026-12-09_stock_book.md",
+          "ok": true,
+          "reason": "",
+          "size": 25277,
+          "preview": "# Stock book \u2014 2026-12-09\n_Generated 2026-12-09T19:54:44.211012-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+        }
+      ],
+      "preview": "1d BUY \u2014 \u00b7 SELL SECZ, FLUT, ENPH, DKNG, GTM, ARRY, PEGA, BTDR \u00b7 green 0 \u00b7  \u00b7 keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst \u00b7 2026-12-09 BUY \u2014 \u00b7 SELL SECZ, FLUT, ENPH, DKNG, GTM, ARRY, PEGA, BTDR \u00b7 2026-12-09 BUY \u2014 \u00b7 SELL SECZ, FLUT, ENPH, DKNG, GTM, ARRY, PEGA, BTDR \u00b7 # Stock book \u2014 2026-12-09\n_Generated 2026-12-09T19:54:44.211012-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
     }
   ],
   "day_board": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"
