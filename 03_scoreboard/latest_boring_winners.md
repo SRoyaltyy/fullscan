@@ -1,10 +1,10 @@
-# Boring winners overlay — 2026-12-08
+# Boring winners overlay — 2026-12-10
 
 **Market:** yellow · tone `neutral`
 
-1d BUY n=6 · overlay n=8 (keep 6 · add 2 · drop 0) · stacks `blue_white+ab_and_peer`
+1d BUY n=0 · overlay n=5 (keep 0 · add 5 · drop 0) · stacks `blue+alarm_rebound`
 
-1d BUY walk × mined stacks: keep / drop fade / swap stack-less / add gated extras → swing `blue+white` (white only with blue) → scalp `ab AND peer` (high hit, modest mean)
+1d BUY walk × mined stacks: keep / drop fade / swap stack-less / add gated extras → baseline `blue` → rebound `alarm AND NOT white`
 
 Overlay 1d — · 2d — · 3d — · 1w — · W/L 0/0 · stock-book BUY 1d — · mine-only 1d — · universe med —.
 
@@ -12,14 +12,11 @@ Overlay 1d — · 2d — · 3d — · 1w — · W/L 0/0 · stock-book BUY 1d —
 
 | # | action | Ticker | src | stack | Marks | Cond | Hall-pass | cameras | coaches | 1d | 2d | 3d | 1w |
 |---:|---|---|---|---|---|---|---|---|---|---:|---:|---:|---:|
-| 1 | buy | `ACRS` | book | `blue_white` | 🔵 — ⚪ | 🟢 4/1/2 | group leader | join🟢 sect⬛ gen⬛ news⬛ dig🟢 jdg⬛ AB🟢 peer🔴 heat🟢 vol🔴 cat⬛ buy🟡 yΔ🔴 | mkt🟡 par🟡 chd🟢 co🟡 set🟢 flw🟢 | — | — | — | — |
-| 2 | buy | `PLX` | book | `blue_white` | 🔵 — ⚪ | 🟢 4/2/1 | group leader | join🟢 sect⬛ gen⬛ news⬛ dig🟢 jdg⬛ AB🟢 peer🔴 heat🟢 vol🟡 cat⬛ buy🟡 yΔ🟢 | mkt🟡 par🟡 chd🟢 co🟡 set🟢 flw🟢 | — | — | — | — |
-| 3 | buy | `REGN` | book | `blue_white` | 🔵 — ⚪ | 🟢 4/3/0 | group leader | join🟢 sect⬛ gen⬛ news⬛ dig🟢 jdg⬛ AB🟢 peer🟡 heat🟢 vol🟡 cat⬛ buy🟡 yΔ🟢 | mkt🟡 par🟡 chd🟢 co🟡 set🟢 flw🟢 | — | — | — | — |
-| 4 | buy | `VCYT` | book | `ab_and_peer` | 🔵 — ⚪ | 🟢 5/1/1 | group leader | join🟢 sect⬛ gen⬛ news⬛ dig🟢 jdg⬛ AB🟢 peer🟢 heat🟢 vol🔴 cat⬛ buy🟡 yΔ🔴 | mkt🟡 par🟡 chd🟢 co🟡 set🟢 flw🟢 | — | — | — | — |
-| 5 | buy | `CDNA` | book | `ab_and_peer` | 🔵 — ⚪ | 🟢 5/2/0 | group leader | join🟢 sect⬛ gen⬛ news⬛ dig🟢 jdg⬛ AB🟢 peer🟢 heat🟢 vol🟡 cat⬛ buy🟡 yΔ🔴 | mkt🟡 par🟡 chd🟢 co🟡 set🟢 flw🟢 | — | — | — | — |
-| 6 | buy | `ADPT` | book | `ab_and_peer` | 🔵 — ⚪ | 🟢 5/1/1 | group leader | join🟢 sect⬛ gen⬛ news⬛ dig🟢 jdg⬛ AB🟢 peer🟢 heat🟢 vol🔴 cat⬛ buy🟡 yΔ🔴 | mkt🟡 par🟡 chd🟢 co🟡 set🟢 flw🟢 | — | — | — | — |
-| 7 | buy | `NWL` | extra | `blue_white` | 🔵 — ⚪ | 🟢 5/3/0 | standard | join🟡 sect⬛ gen⬛ news🟢 dig🟢 jdg⬛ AB🟢 peer🟢 heat🟢 vol🟡 cat⬛ buy🟡 yΔ🔴 | mkt🟡 par🟡 chd🟡 co🟡 set🟢 flw🟢 | — | — | — | — |
-| 8 | buy | `BRBR` | extra | `blue_white` | 🔵 — ⚪ | 🟢 4/3/0 | blocked | join🟡 sect⬛ gen⬛ news⬛ dig🟢 jdg⬛ AB🟢 peer🟢 heat🟢 vol🟡 cat⬛ buy🟡 yΔ🔴 | mkt🟡 par🟡 chd🟡 co🟡 set🟡 flw🟢 | — | — | — | — |
+| 1 | buy | `PL` | extra | `blue` | 🔵 — — | 🔴 0/1/7 | blocked | join🔴 sect⬛ gen⬛ news⬛ dig🔴 jdg🔴 AB🔴 peer🔴 heat🔴 vol🔴 cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🔴 chd🔴 co🟡 set🟡 flw🟢 | — | — | — | — |
+| 2 | buy | `RH` | extra | `blue` | 🔵 — — | 🔴 2/2/3 | blocked | join🔴 sect⬛ gen⬛ news⬛ dig🟢 jdg⬛ AB🟡 peer🔴 heat🟢 vol🔴 cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🔴 chd🟡 co🟡 set🟡 flw🟢 | — | — | — | — |
+| 3 | buy | `SUNB` | extra | `blue` | 🔵 — — | 🟡 1/3/3 | blocked | join🟡 sect⬛ gen⬛ news⬛ dig🟡 jdg🔴 AB🟢 peer⬛ heat🔴 vol🔴 cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🔴 chd🔴 co🟡 set🟡 flw🟢 | — | — | — | — |
+| 4 | buy | `GIII` | extra | `alarm_rebound` | — 🚨 — | 🔴 2/1/4 | blocked | join🔴 sect⬛ gen⬛ news⬛ dig🟢 jdg⬛ AB🟢 peer🔴 heat🔴 vol🔴 cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🔴 chd🟡 co🟡 set🟡 flw🟡 | — | — | — | — |
+| 5 | buy | `WOOF` | extra | `alarm_rebound` | — 🚨 — | 🟢 4/1/2 | blocked | join🔴 sect⬛ gen⬛ news⬛ dig🟢 jdg⬛ AB🟢 peer🟢 heat🟢 vol🔴 cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🔴 chd🟡 co🟡 set🟡 flw🟡 | — | — | — | — |
 
 1d not settled — names only.
 
@@ -27,24 +24,9 @@ Overlay 1d — · 2d — · 3d — · 1w — · W/L 0/0 · stock-book BUY 1d —
 
 | # | action | Ticker | src | stack | Marks | Cond | Hall-pass | cameras | coaches | 1d | 2d | 3d | 1w |
 |---:|---|---|---|---|---|---|---|---|---|---:|---:|---:|---:|
-| — | sell | `AGEN` | book | `ab_and_peer` | 🔵 — ⚪ | 🟢 5/1/1 | group leader | join🟢 sect⬛ gen⬛ news⬛ dig🟢 jdg⬛ AB🟢 peer🟢 heat🟢 vol🔴 cat⬛ buy🟡 yΔ🔴 | mkt🟡 par🟡 chd🟢 co🟡 set🟢 flw🟢 | -6.19 | — | — | — |
-| — | sell | `HLF` | extra | `hot_ab_peer` | 🔵 — ⚪ | 🟢 4/3/0 | standard | join🟡 sect⬛ gen⬛ news⬛ dig🟢 jdg⬛ AB🟢 peer🟢 heat🟢 vol🟡 cat⬛ buy🟡 yΔ🟢 | mkt🟡 par🟡 chd🟡 co🟡 set🟢 flw🟢 | +2.29 | — | — | — |
-| — | sell | `ICLR` | book | `ab_and_peer` | 🔵 — ⚪ | 🟢 5/2/0 | group leader | join🟢 sect⬛ gen⬛ news⬛ dig🟢 jdg⬛ AB🟢 peer🟢 heat🟢 vol🟡 cat⬛ buy🟡 yΔ🟢 | mkt🟡 par🟡 chd🟢 co🟡 set🟢 flw🟢 | -2.39 | — | — | — |
-| — | sell | `PRAX` | book | `ab_and_peer` | 🔵 — ⚪ | 🟢 5/2/0 | group leader | join🟢 sect⬛ gen⬛ news⬛ dig🟢 jdg⬛ AB🟢 peer🟢 heat🟢 vol🟡 cat⬛ buy🟡 yΔ🔴 | mkt🟡 par🟡 chd🟢 co🟡 set🟢 flw🟢 | +0.66 | — | — | — |
-| — | sell | `PTGX` | book | `ab_and_peer` | 🔵 — ⚪ | 🟢 5/2/0 | group leader | join🟢 sect⬛ gen⬛ news⬛ dig🟢 jdg⬛ AB🟢 peer🟢 heat🟢 vol🟡 cat⬛ buy🟡 yΔ🔴 | mkt🟡 par🟡 chd🟢 co🟡 set🟢 flw🟢 | -0.83 | — | — | — |
-| — | sell | `TMO` | book | `blue_white` | 🔵 — ⚪ | 🟢 4/2/1 | group leader | join🟢 sect⬛ gen⬛ news⬛ dig🟢 jdg⬛ AB🟢 peer🔴 heat🟢 vol🟡 cat⬛ buy🟡 yΔ🔴 | mkt🟡 par🟡 chd🟢 co🟡 set🟢 flw🟢 | +0.58 | — | — | — |
-| — | sell | `YPF` | extra | `hot_ab_peer` | 🔵 🚨 ⚪ | 🟢 5/2/0 | blocked | join🟢 sect⬛ gen⬛ news⬛ dig🟢 jdg⬛ AB🟢 peer🟡 heat🟢 vol🟢 cat⬛ buy🟡 yΔ🔴 | mkt🟡 par🟡 chd🟡 co🟡 set🟡 flw🟢 | +2.26 | — | — | — |
-
-## Short overlay (SELL ∩ fade)
-
-| # | action | Ticker | src | stack | Marks | Cond | Hall-pass | cameras | coaches | 1d | 2d | 3d | 1w |
-|---:|---|---|---|---|---|---|---|---|---|---:|---:|---:|---:|
-| 1 | short | `JKS` | book | `fade` | — 🚨 — | 🟡 1/3/3 | blocked | join🟢 sect⬛ gen⬛ news⬛ dig🟡 jdg⬛ AB🔴 peer🔴 heat🔴 vol🟡 cat⬛ buy🟡 yΔ🔴 | mkt🟡 par🔴 chd🔴 co🟡 set🔴 flw🔴 | — | — | — | — |
-| 2 | short | `FICO` | book | `fade` | — 🚨 — | 🟡 1/4/2 | blocked | join🟢 sect⬛ gen⬛ news⬛ dig🟡 jdg⬛ AB🟡 peer🔴 heat🔴 vol🟡 cat⬛ buy🟡 yΔ🔴 | mkt🟡 par🔴 chd🔴 co🟡 set🔴 flw🔴 | — | — | — | — |
-| 3 | short | `CSIQ` | book | `fade` | 🔵 🚨 — | 🔴 2/2/3 | blocked | join🟢 sect⬛ gen⬛ news⬛ dig🟡 jdg⬛ AB🔴 peer🔴 heat🔴 vol🟢 cat⬛ buy🟡 yΔ🔴 | mkt🟡 par🔴 chd🔴 co🟡 set🔴 flw🟡 | — | — | — | — |
-| 4 | short | `BTDR` | book | `fade` | 🔵 🚨 — | 🟡 1/3/3 | blocked | join🟢 sect⬛ gen⬛ news⬛ dig🟡 jdg⬛ AB🔴 peer🔴 heat🔴 vol🟡 cat⬛ buy🟡 yΔ🔴 | mkt🟡 par🔴 chd🔴 co🟡 set🔴 flw🟡 | — | — | — | — |
-| 5 | short | `ALKT` | book | `fade` | 🔵 🚨 — | 🟡 1/3/3 | blocked | join🟢 sect⬛ gen⬛ news⬛ dig🟡 jdg⬛ AB🔴 peer🔴 heat🔴 vol🟡 cat⬛ buy🟡 yΔ🔴 | mkt🟡 par🔴 chd🔴 co🟡 set🔴 flw🟡 | — | — | — | — |
-| 6 | short | `GRRR` | book | `fade` | — 🚨 — | 🟡 1/3/3 | blocked | join🟢 sect⬛ gen⬛ news⬛ dig🟡 jdg⬛ AB🔴 peer🔴 heat🔴 vol🟡 cat⬛ buy🟡 yΔ🔴 | mkt🟡 par🔴 chd🔴 co🟡 set🔴 flw🔴 | — | — | — | — |
-| 7 | short | `INDI` | book | `fade` | — 🚨 — | 🟡 1/3/3 | blocked | join🟢 sect⬛ gen⬛ news⬛ dig🟡 jdg⬛ AB🔴 peer🔴 heat🔴 vol🟡 cat⬛ buy🟡 yΔ🔴 | mkt🟡 par🔴 chd🔴 co🟡 set🔴 flw🔴 | — | — | — | — |
-| 8 | short | `BNAI` | book | `fade` | — 🚨 — | 🟡 2/4/1 | blocked | join🟢 sect⬛ gen⬛ news⬛ dig🟡 jdg⬛ AB🟡 peer🟢 heat🔴 vol🟡 cat⬛ buy🟡 yΔ🟢 | mkt🟡 par🔴 chd🔴 co🟡 set🔴 flw🔴 | — | — | — | — |
+| — | sell | `ABUS` | extra | `blue_white` | 🔵 — ⚪ | 🔴 2/2/3 | blocked | join🟢 sect⬛ gen⬛ news⬛ dig🟡 jdg⬛ AB🔴 peer🔴 heat🟢 vol🔴 cat⬛ buy🟡 yΔ🟡 | mkt🟡 par🟡 chd🟢 co🟡 set🟡 flw🟡 | — | — | — | — |
+| — | sell | `DEC` | extra | `blue_white` | 🔵 — ⚪ | 🟡 3/1/3 | blocked | join🟢 sect⬛ gen⬛ news🟢 dig⬛ jdg⬛ AB🔴 peer🔴 heat🟢 vol🔴 cat⬛ buy🟡 yΔ🟢 | mkt🟡 par🟡 chd🟡 co🟡 set🟡 flw🟢 | — | — | — | — |
+| — | sell | `INSW` | extra | `blue_white` | 🔵 — ⚪ | 🟢 3/1/2 | blocked | join🟢 sect⬛ gen⬛ news⬛ dig⬛ jdg⬛ AB🟢 peer🔴 heat🟢 vol🔴 cat⬛ buy🟡 yΔ🟢 | mkt🟡 par🟡 chd🟡 co🟡 set🟡 flw🟢 | — | — | — | — |
+| — | sell | `IRON` | extra | `blue_white` | 🔵 — ⚪ | 🔴 2/2/3 | blocked | join🟢 sect⬛ gen⬛ news⬛ dig🟡 jdg⬛ AB🔴 peer🔴 heat🟢 vol🔴 cat⬛ buy🟡 yΔ🔴 | mkt🟡 par🟡 chd🟢 co🟡 set🟡 flw🟡 | — | — | — | — |
+| — | sell | `KOS` | extra | `blue_white` | 🔵 — ⚪ | 🟡 3/1/3 | blocked | join🟢 sect⬛ gen⬛ news🟢 dig⬛ jdg⬛ AB🔴 peer🔴 heat🟢 vol🔴 cat⬛ buy🟡 yΔ🔴 | mkt🟡 par🟡 chd🟡 co🟡 set🔴 flw🟡 | — | — | — | — |
 
