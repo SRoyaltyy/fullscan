@@ -1,0 +1,634 @@
+{
+  "stage": "predict",
+  "fetched_at": "2026-12-10T04:49:39.303647-05:00",
+  "fred": {
+    "DGS30": {
+      "available": true,
+      "date": "2026-12-08",
+      "current": 5.38,
+      "delta_1d": 0.01,
+      "delta_1w": -0.03,
+      "delta_1m": 0.13
+    },
+    "DGS10": {
+      "available": true,
+      "date": "2026-12-08",
+      "current": 5.01,
+      "delta_1d": 0.0,
+      "delta_1w": -0.05,
+      "delta_1m": 0.17
+    },
+    "DFII10": {
+      "available": true,
+      "date": "2026-12-08",
+      "current": 2.88,
+      "delta_1d": -0.01,
+      "delta_1w": 0.0,
+      "delta_1m": 0.28
+    },
+    "BAMLH0A0HYM2": {
+      "available": true,
+      "date": "2026-12-08",
+      "current": 3.6,
+      "delta_1d": -0.03,
+      "delta_1w": 0.09,
+      "delta_1m": 0.26
+    },
+    "SOFR": {
+      "available": true,
+      "date": "2026-12-08",
+      "current": 3.91,
+      "delta_1d": 0.0,
+      "delta_1w": -0.11,
+      "delta_1m": -0.01
+    },
+    "IORB": {
+      "available": true,
+      "date": "2026-12-10",
+      "current": 4.15,
+      "delta_1d": 0.25,
+      "delta_1w": 0.25,
+      "delta_1m": 0.25
+    },
+    "RRPONTSYD": {
+      "available": true,
+      "date": "2026-12-09",
+      "current": 0.281,
+      "delta_1d": -0.2,
+      "delta_1w": -0.595,
+      "delta_1m": 0.131
+    },
+    "USEPUINDXD": {
+      "available": true,
+      "date": "2026-12-08",
+      "current": 323.96,
+      "delta_1d": -115.3,
+      "delta_1w": 133.86,
+      "delta_1m": -348.25
+    }
+  },
+  "vix": {
+    "vix": {
+      "date": "2026-12-10",
+      "current": 21.5,
+      "delta_1d": 0.77,
+      "delta_1w": 3.04
+    },
+    "vix3m": {
+      "date": "2026-12-09",
+      "current": 22.08,
+      "source": "^VIX3M"
+    },
+    "ratio": 0.974,
+    "ratio_source": "vix/vix3m",
+    "vix_ma20": 23.77,
+    "ratio_ma20": 0.904
+  },
+  "commodities_fx": {
+    "CL=F": {
+      "available": true,
+      "date": "2026-12-10",
+      "last": 82.13,
+      "pct_1d": 0.15
+    },
+    "BZ=F": {
+      "available": true,
+      "date": "2026-12-10",
+      "last": 90.01,
+      "pct_1d": 0.35
+    },
+    "GC=F": {
+      "available": true,
+      "date": "2026-12-10",
+      "last": 3785.0,
+      "pct_1d": -0.44
+    },
+    "DXY": {
+      "available": true,
+      "date": "2026-12-10",
+      "source": "DX-Y.NYB",
+      "pct_1d": 0.15,
+      "pct_1m": 2.52
+    }
+  },
+  "futures": {
+    "ES=F": {
+      "available": true,
+      "date": "2026-12-10",
+      "last": 7209.5,
+      "pct_1d": -0.75
+    },
+    "NQ=F": {
+      "available": true,
+      "date": "2026-12-10",
+      "last": 26550.0,
+      "pct_1d": -1.24
+    }
+  },
+  "finviz_futures_tape": {
+    "available": true,
+    "source": "01_daily/map_heat/2026-12-10_map_heat.json",
+    "rows": [
+      {
+        "ticker": "ES",
+        "label": "S&P 500",
+        "last": 7671.5,
+        "change": 0.2
+      },
+      {
+        "ticker": "NQ",
+        "label": "Nasdaq 100",
+        "last": 29365.25,
+        "change": 0.41
+      },
+      {
+        "ticker": "ER2",
+        "label": "Russell 2000",
+        "last": 2896.8,
+        "change": 0.08
+      },
+      {
+        "ticker": "YM",
+        "label": "DJIA",
+        "last": 52580.0,
+        "change": 0.11
+      },
+      {
+        "ticker": "VX",
+        "label": "VIX",
+        "last": 18.4,
+        "change": -0.52
+      },
+      {
+        "ticker": "CL",
+        "label": "Crude Oil WTI",
+        "last": 104.16,
+        "change": -1.59
+      },
+      {
+        "ticker": "QA",
+        "label": "Crude Oil Brent",
+        "last": 107.67,
+        "change": -1.02
+      },
+      {
+        "ticker": "NG",
+        "label": "Natural Gas",
+        "last": 2.902,
+        "change": -0.51
+      },
+      {
+        "ticker": "HO",
+        "label": "Heating Oil",
+        "last": 5.2714,
+        "change": 0.18
+      },
+      {
+        "ticker": "RB",
+        "label": "Gasoline RBOB",
+        "last": 3.4464,
+        "change": -0.54
+      },
+      {
+        "ticker": "GC",
+        "label": "Gold",
+        "last": 4370.8,
+        "change": 0.9
+      },
+      {
+        "ticker": "SI",
+        "label": "Silver",
+        "last": 65.1,
+        "change": 1.96
+      },
+      {
+        "ticker": "HG",
+        "label": "Copper",
+        "last": 6.489,
+        "change": 0.66
+      },
+      {
+        "ticker": "PL",
+        "label": "Platinum",
+        "last": 1788.4,
+        "change": 0.61
+      },
+      {
+        "ticker": "PA",
+        "label": "Palladium",
+        "last": 1325.0,
+        "change": 1.64
+      },
+      {
+        "ticker": "DX",
+        "label": "USD",
+        "last": 99.32,
+        "change": -0.02
+      },
+      {
+        "ticker": "6E",
+        "label": "EUR",
+        "last": 1.15905,
+        "change": 0.05
+      },
+      {
+        "ticker": "6J",
+        "label": "JPY",
+        "last": 0.65,
+        "change": 0.09
+      },
+      {
+        "ticker": "6B",
+        "label": "GBP",
+        "last": 1.3479,
+        "change": -0.03
+      },
+      {
+        "ticker": "6A",
+        "label": "AUD",
+        "last": 0.7122,
+        "change": 0.0
+      },
+      {
+        "ticker": "6C",
+        "label": "CAD",
+        "last": 0.72065,
+        "change": -0.15
+      },
+      {
+        "ticker": "6S",
+        "label": "CHF",
+        "last": 1.2339,
+        "change": -0.02
+      },
+      {
+        "ticker": "6N",
+        "label": "NZD",
+        "last": 0.5765,
+        "change": -0.1
+      },
+      {
+        "ticker": "ZN",
+        "label": "10 Year Note",
+        "last": 105.90625,
+        "change": -0.03
+      },
+      {
+        "ticker": "ZF",
+        "label": "5 Year Note",
+        "last": 104.359375,
+        "change": -0.01
+      },
+      {
+        "ticker": "ZT",
+        "label": "2 Year Note",
+        "last": 102.03515625,
+        "change": 0.01
+      },
+      {
+        "ticker": "ZB",
+        "label": "30 Year Bond",
+        "last": 106.53125,
+        "change": -0.06
+      },
+      {
+        "ticker": "NKD",
+        "label": "Nikkei 225",
+        "last": 63920.0,
+        "change": 0.72
+      },
+      {
+        "ticker": "DY",
+        "label": "DAX",
+        "last": 25456.0,
+        "change": 0.11
+      },
+      {
+        "ticker": "EX",
+        "label": "Euro Stoxx 50",
+        "last": 6266.0,
+        "change": 0.35
+      },
+      {
+        "ticker": "ZC",
+        "label": "Corn",
+        "last": 538.75,
+        "change": 0.56
+      },
+      {
+        "ticker": "ZS",
+        "label": "Soybeans",
+        "last": 1327.75,
+        "change": 0.7
+      },
+      {
+        "ticker": "ZW",
+        "label": "Wheat",
+        "last": 734.75,
+        "change": 0.86
+      },
+      {
+        "ticker": "ZL",
+        "label": "Soybean oil",
+        "last": 70.11,
+        "change": 0.3
+      },
+      {
+        "ticker": "ZM",
+        "label": "Soybean Meal",
+        "last": 362.6,
+        "change": 0.75
+      },
+      {
+        "ticker": "ZO",
+        "label": "Oats",
+        "last": 395.0,
+        "change": 1.02
+      },
+      {
+        "ticker": "ZR",
+        "label": "Rough Rice",
+        "last": 15.795,
+        "change": 0.06
+      },
+      {
+        "ticker": "KC",
+        "label": "Coffee",
+        "last": 283.35,
+        "change": -2.36
+      },
+      {
+        "ticker": "SB",
+        "label": "Sugar",
+        "last": 17.72,
+        "change": -1.17
+      },
+      {
+        "ticker": "CT",
+        "label": "Cotton",
+        "last": 84.79,
+        "change": 0.37
+      },
+      {
+        "ticker": "CC",
+        "label": "Cocoa",
+        "last": 5860.0,
+        "change": -1.66
+      },
+      {
+        "ticker": "JO",
+        "label": "Orange Juice",
+        "last": 152.45,
+        "change": -0.52
+      },
+      {
+        "ticker": "LB",
+        "label": "Lumber",
+        "last": 562.0,
+        "change": -1.32
+      },
+      {
+        "ticker": "LC",
+        "label": "Live Cattle",
+        "last": 220.625,
+        "change": -0.7
+      },
+      {
+        "ticker": "LH",
+        "label": "Lean Hogs",
+        "last": 79.1,
+        "change": -0.66
+      },
+      {
+        "ticker": "FC",
+        "label": "Feeder Cattle",
+        "last": 333.675,
+        "change": -1.18
+      },
+      {
+        "ticker": "BTC",
+        "label": "Bitcoin",
+        "last": 75760.0,
+        "change": -0.53
+      },
+      {
+        "ticker": "SR3",
+        "label": "3 Month SOFR",
+        "last": 96.025,
+        "change": 0.01
+      },
+      {
+        "ticker": "ZQ",
+        "label": "30 Day Fed Funds",
+        "last": 96.2625,
+        "change": 0.0
+      },
+      {
+        "ticker": "ALI",
+        "label": "Aluminum",
+        "last": 3430.75,
+        "change": 1.1
+      },
+      {
+        "ticker": "RS",
+        "label": "Canola",
+        "last": 834.0,
+        "change": 0.57
+      },
+      {
+        "ticker": "NCF",
+        "label": "Coal Newcastle",
+        "last": 144.6,
+        "change": -1.53
+      },
+      {
+        "ticker": "ZK",
+        "label": "Ethanol",
+        "last": 2.08,
+        "change": 1.22
+      },
+      {
+        "ticker": "G",
+        "label": "Gasoil",
+        "last": 1564.75,
+        "change": -0.26
+      },
+      {
+        "ticker": "TIO",
+        "label": "Iron Ore",
+        "last": 97.41,
+        "change": -0.14
+      },
+      {
+        "ticker": "HRC",
+        "label": "Steel HRC",
+        "last": 1230.0,
+        "change": -0.16
+      },
+      {
+        "ticker": "TN",
+        "label": "Ultra 10 Year Note",
+        "last": 107.40625,
+        "change": -0.04
+      },
+      {
+        "ticker": "UB",
+        "label": "Ultra Bond",
+        "last": 108.0,
+        "change": -0.06
+      },
+      {
+        "ticker": "UX",
+        "label": "Uranium",
+        "last": 89.9,
+        "change": 0.0
+      }
+    ]
+  },
+  "global_sessions": {
+    "asia": {
+      "per_index": {
+        "Nikkei": {
+          "available": true,
+          "date": "2026-12-10",
+          "last": 59814.04,
+          "pct_1d": 0.77
+        },
+        "Hang Seng": {
+          "available": true,
+          "date": "2026-12-10",
+          "last": 22424.43,
+          "pct_1d": -0.08
+        },
+        "Shanghai": {
+          "available": true,
+          "date": "2026-12-10",
+          "last": 3652.71,
+          "pct_1d": 0.49
+        },
+        "Kospi": {
+          "available": true,
+          "date": "2026-12-10",
+          "last": 5351.09,
+          "pct_1d": 1.71
+        },
+        "ASX200": {
+          "available": true,
+          "date": "2026-12-10",
+          "last": 9096.5,
+          "pct_1d": 0.13
+        }
+      },
+      "composite_avg": 0.6
+    },
+    "europe": {
+      "per_index": {
+        "FTSE": {
+          "available": true,
+          "date": "2026-12-10",
+          "last": 10951.59,
+          "pct_1d": -0.24
+        },
+        "DAX": {
+          "available": true,
+          "date": "2026-12-10",
+          "last": 25872.75,
+          "pct_1d": -0.39
+        },
+        "CAC": {
+          "available": true,
+          "date": "2026-12-10",
+          "last": 8354.39,
+          "pct_1d": -0.26
+        },
+        "EuroStoxx50": {
+          "available": true,
+          "date": "2026-12-10",
+          "last": 6182.86,
+          "pct_1d": -0.44
+        }
+      },
+      "composite_avg": -0.33
+    }
+  },
+  "etf_premarket": {
+    "XLB": {
+      "available": false,
+      "prev_close": 51.77000045776367
+    },
+    "XLC": {
+      "available": false,
+      "prev_close": 111.33000183105469
+    },
+    "XLE": {
+      "available": true,
+      "prev_close": 62.79,
+      "last": 62.56,
+      "as_of": "2026-12-10T04:05:00-05:00",
+      "pct_vs_prev_close": -0.37
+    },
+    "XLF": {
+      "available": true,
+      "prev_close": 56.21,
+      "last": 56.03,
+      "as_of": "2026-12-10T04:28:36-05:00",
+      "pct_vs_prev_close": -0.32
+    },
+    "XLI": {
+      "available": false,
+      "prev_close": 168.55999755859375
+    },
+    "XLK": {
+      "available": true,
+      "prev_close": 160.77,
+      "last": 158.7,
+      "as_of": "2026-12-10T04:25:00-05:00",
+      "pct_vs_prev_close": -1.29
+    },
+    "XLP": {
+      "available": true,
+      "prev_close": 91.38,
+      "last": 91.5,
+      "as_of": "2026-12-10T04:05:00-05:00",
+      "pct_vs_prev_close": 0.13
+    },
+    "XLRE": {
+      "available": false,
+      "prev_close": 44.20500183105469
+    },
+    "XLU": {
+      "available": true,
+      "prev_close": 43.72,
+      "last": 43.71,
+      "as_of": "2026-12-10T04:31:37-05:00",
+      "pct_vs_prev_close": -0.02
+    },
+    "XLV": {
+      "available": false,
+      "prev_close": 183.77999877929688
+    },
+    "XLY": {
+      "available": false,
+      "prev_close": 116.72000122070312
+    }
+  },
+  "yield_spx_corr": {
+    "available": true,
+    "corr_5d": 0.422,
+    "window": "2026-12-02..2026-12-09"
+  },
+  "fear_greed": {
+    "available": false,
+    "note": "fetch failed: 418 Client Error: Unknown Error for url: https://production.dataviz.cnn.io/index/fearandgreed/graphdata; no Supabase fallback data"
+  },
+  "fedwatch": {
+    "available": false,
+    "note": "CME FedWatch not directly scrapable; CONFIDENCE low — derive via Channel 2 search"
+  },
+  "news_24h": {
+    "available": false,
+    "count": 0,
+    "items": [],
+    "skipped": "weather"
+  }
+}
