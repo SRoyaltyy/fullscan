@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T09:32:23.239276-05:00",
+ "generated_at": "2026-12-10T22:25:15.960393-05:00",
  "stance_vocabulary": [
   "favorable",
   "neutral",
@@ -14,23 +14,23 @@
   "fed_score": null,
   "dollar_oil_score": null,
   "futures_score": null,
-  "yields": "flat",
+  "yields": "falling",
   "yields_source": "fred_dgs10",
-  "dgs10_delta_1d": 0.0,
-  "dgs10_current": 5.01,
+  "dgs10_delta_1d": -0.09,
+  "dgs10_current": 4.92,
   "dollar": "strong",
   "dollar_source": "dxy",
-  "dxy_pct_1d": 0.4,
-  "vix_ratio": 1.002,
-  "vix_spot": 22.13,
-  "vix_delta_1d": 1.4,
+  "dxy_pct_1d": 0.93,
+  "vix_ratio": 1.015,
+  "vix_spot": 26.23,
+  "vix_delta_1d": 5.5,
   "vix_ratio_source": "vix/vix3m",
-  "vix": "calm",
-  "oil_pct_1d": 1.04,
-  "oil": "rising",
+  "vix": "spiking",
+  "oil_pct_1d": -2.32,
+  "oil": "falling",
   "fear_greed": null,
   "fear_greed_label": null,
-  "regime_corr": 0.255,
+  "regime_corr": -0.155,
   "sectors": {
    "Basic Materials": {
     "score": 0.64,
@@ -242,14 +242,14 @@
   },
   "beta": {
    "high": {
-    "stance": "neutral",
-    "confidence": "low",
-    "why": "risk-unknown, VIX calm"
+    "stance": "hostile",
+    "confidence": "high",
+    "why": "VIX spiking — high beta is the exit door [channel1 + general]"
    },
    "low": {
-    "stance": "neutral",
-    "confidence": "low",
-    "why": "risk-unknown, VIX calm"
+    "stance": "favorable",
+    "confidence": "medium",
+    "why": "defensive ballast bid in stress [general + channel1]"
    },
    "mid": {
     "stance": "neutral",
@@ -281,14 +281,14 @@
   },
   "vol": {
    "high": {
-    "stance": "neutral",
-    "confidence": "low",
-    "why": "calm tape — vol regime not decisive [general + channel1]"
+    "stance": "hostile",
+    "confidence": "medium",
+    "why": "stress market — high-vol names de-rate fast [general + channel1]"
    },
    "low": {
-    "stance": "neutral",
+    "stance": "favorable",
     "confidence": "low",
-    "why": "calm tape"
+    "why": "low-vol preferred in stress"
    },
    "mid": {
     "stance": "neutral",
@@ -337,14 +337,14 @@
   },
   "style": {
    "growth": {
-    "stance": "neutral",
-    "confidence": "low",
-    "why": "yields flat/unknown"
+    "stance": "favorable",
+    "confidence": "medium",
+    "why": "yields falling — duration/growth re-rates [factor: Bond yields]"
    },
    "value": {
     "stance": "neutral",
     "confidence": "low",
-    "why": "yields flat/unknown"
+    "why": "value lags duration rallies"
    },
    "blend": {
     "stance": "neutral",
