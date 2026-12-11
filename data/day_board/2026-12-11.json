@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T09:26:15.561573-05:00",
+  "generated_at": "2026-12-11T11:25:39.377651-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
@@ -334,8 +334,8 @@
           "role": "required",
           "status": "OK",
           "reason": "all_ok=False",
-          "size": 7589,
-          "said": "all_ok=False \u00b7 sectors 0/11 \u00b7 20 fail",
+          "size": 7572,
+          "said": "all_ok=False \u00b7 sectors 0/11 \u00b7 17 fail",
           "bullets": [
             "general_predict:missing",
             "events:missing",
@@ -1635,6 +1635,45 @@
         }
       ],
       "preview": "# flatten_robust card \u2014 2026-12-11\n_Generated 2026-12-11T14:26:13 \u2014 live `flatten_robust`._\n**morning S missing; no flatten (0 priced BUYs, prior book=yes); 16:00 refill robust:3d_size from leftover cash; skip names already held**\n- Score **\u2014** (\u2014) \u00b7 route **io**\n- Cash leftover **$32,506.49** (after 09:30 $32,506.49 \u00b7 after 16:00 $100,739.50)\n- Prior close **$100,800.22** \u00b7 09:30 **$100,800.22** \u00b7 overnight **$+0.00** \u00b7 session **$-60.72** \u00b7 16:00 **$100,739.50**\n- Overnight lots **7** \u00b7 priced mover BUYs **0** \u00b7 prior book yes\n- Planned buy cost **$0.00** \u2264 leftover after sells **$100,739.50** \u00b7 2026-12-10 BUY \u2014 \u00b7 SELL \u2014 \u00b7 keys: date, policy, generated, score, predict, hard_red, flatten_ok, n_priced_buys, prior_book, route, cash_open, cash_after_0930 \u00b7 [{\"date\": \"2026-08-13\", \"route\": \"io\", \"score\": 8.525, \"predict\": \"UP\", \"yday_equity\": 100000.0, \"open_cash\": 100000.0, \"open_held\": 0, \"open_equity\": 100000.0, \"overnight_delta\": 0.0, \"session_delta\": -169.94, \"equity\": 99830.06, \"cash\": 9917.52, \"overnight_names\": \"\", \"overnight\": [], \"marks\": [{\"ticker\": \"BTSG\", \"sleeve\": \"io_core\", \"shares_open\": 0, \"shares_close\": 166, \"shares\": 166, \"side\": \"BUY\", \"yday_px\": null, \"open_px\": "
+    },
+    {
+      "key": "finviz_digest",
+      "title": "Finviz digest",
+      "date": "2026-12-11",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-11T11:25:38.826488-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-12-11_finviz_digest.after-freeze-1.json",
+          "ok": true,
+          "reason": "",
+          "size": 85783,
+          "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample"
+        },
+        {
+          "path": "01_daily/news/2026-12-11_finviz_digest.after-freeze-1.md",
+          "ok": true,
+          "reason": "",
+          "size": 10157,
+          "preview": "# Finviz Daily Digest \u2014 2026-12-11\n_Generated 2026-12-11T11:25:38.711445-05:00 \u00b7 export=data/exports/finviz_2026-12-08.csv \u00b7 ticker digests=534 \u00b7 high-signal=112_"
+        },
+        {
+          "path": "data/finviz/latest.csv",
+          "ok": true,
+          "reason": "",
+          "size": 5344484,
+          "preview": "5566 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAC\", \"AACG\", \"AACI\""
+        },
+        {
+          "path": "01_daily/news/2026-12-11_finviz_digest_preopen.json",
+          "ok": true,
+          "reason": "",
+          "size": 85852,
+          "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample"
+        }
+      ],
+      "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample \u00b7 # Finviz Daily Digest \u2014 2026-12-11\n_Generated 2026-12-11T11:25:38.711445-05:00 \u00b7 export=data/exports/finviz_2026-12-08.csv \u00b7 ticker digests=534 \u00b7 high-signal=112_ \u00b7 5566 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAC\", \"AACG\", \"AACI\" \u00b7 keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample"
     }
   ],
   "href": {
@@ -1682,6 +1721,30 @@
       "commit_msg": "auto: stock book leftover sweep",
       "workflow": "Stock Book ALL (one-shot)",
       "run_id": "48797927600",
+      "manifest": "research/input_freeze/2026-12-11/manifest.json"
+    },
+    {
+      "path": "01_daily/2026-12-11_grok_review.json",
+      "at": "2026-12-11T11:25:40-05:00",
+      "commit_msg": "auto: land finviz_digest [2026-12-11]",
+      "workflow": "Finviz ALL (GH-hosted Elite)",
+      "run_id": "48823303146",
+      "manifest": "research/input_freeze/2026-12-11/manifest.json"
+    },
+    {
+      "path": "01_daily/2026-12-11_preopen_qc.json",
+      "at": "2026-12-11T11:25:40-05:00",
+      "commit_msg": "auto: land finviz_digest [2026-12-11]",
+      "workflow": "Finviz ALL (GH-hosted Elite)",
+      "run_id": "48823303146",
+      "manifest": "research/input_freeze/2026-12-11/manifest.json"
+    },
+    {
+      "path": "data/day_board/2026-12-11.json",
+      "at": "2026-12-11T11:25:40-05:00",
+      "commit_msg": "auto: land finviz_digest [2026-12-11]",
+      "workflow": "Finviz ALL (GH-hosted Elite)",
+      "run_id": "48823303146",
       "manifest": "research/input_freeze/2026-12-11/manifest.json"
     }
   ]
