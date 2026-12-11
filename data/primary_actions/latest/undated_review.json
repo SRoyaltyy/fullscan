@@ -1,11 +1,371 @@
 [
   {
-    "title": "What Stakeholders are Saying about the 6G NOW Initiative",
-    "url": "https://www.fcc.gov/edoc/428068",
-    "native_id": "428068",
+    "title": "Quince Recalls Electric Stainless-Steel Salt and Pepper Mills Due to Risk of Serious Injury from Burn and Fire Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2027/Quince-Recalls-Electric-Stainless-Steel-Salt-and-Pepper-Mills-Due-to-Risk-of-Serious-Injury-from-Burn-and-Fire-Hazards",
+    "native_id": "https://www.cpsc.gov/_afcc35aa-569a-4ea0-83f7-d4e853c70dd5",
+    "published_at": null,
+    "published_raw": "December 10, 2026",
+    "summary": "The recalled electric salt and pepper mills can overheat while in use, posing risk of serious injury from burn and fire hazards.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 15427,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "Capital Brands Recalls About 31.5 Million Nutribullet 600 and 900 Series Blenders Due to Laceration and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2027/Capital-Brands-Recalls-About-31-5-Million-Nutribullet-600-and-900-Series-Blenders-Due-to-Laceration-and-Burn-Hazards",
+    "native_id": "https://www.cpsc.gov/_1312f6f7-cbf5-4b43-a6ae-c57160937583",
+    "published_at": null,
+    "published_raw": "December 10, 2026",
+    "summary": "The recalled blenders can over-pressurize and forcibly separate, posing burn and laceration hazards when the rim of the cup is damaged.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 15428,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "Bestway Recalls Certain Bestway and Coleman Above-Ground Pools with Compression Straps Due to Drowning Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2027/Bestway-Recalls-Certain-Bestway-and-Coleman-Above-Ground-Pools-with-Compression-Straps-Due-to-Drowning-Hazard",
+    "native_id": "https://www.cpsc.gov/_7669bd8d-97f1-4824-be9c-330beabbeb38",
+    "published_at": null,
+    "published_raw": "December 10, 2026",
+    "summary": "The compression strap that runs on the inside of the vertical support legs may create a foothold in some circumstances, including if set up on inclined or uneven ground or at inadequate water levels, and may allow a child access to the pool, posing a drowning hazard.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 15429,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "SHEIN Distribution Corporation Recalls Magnetic Balls Due to Risk of Serious Injury or Death from Magnet Ingestion; Violate Mandatory Standard for Toys",
+    "url": "https://www.cpsc.gov/Recalls/2027/SHEIN-Distribution-Corporation-Recalls-Magnetic-Balls-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys",
+    "native_id": "https://www.cpsc.gov/_a3937014-5260-471f-94c3-fbaaebae9570",
+    "published_at": null,
+    "published_raw": "December 10, 2026",
+    "summary": "The sensory ball sets violate the mandatory standard for toys because they are high-powered magnets, posing a deadly ingestion hazard to children. When high-powered magnets are swallowed, the ingested magnets can attract each other or other metal objects and become lodged in the digestive system. This can result in perforations, twisting, and/or blockage of the intestines, blood poisoning and death.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 15430,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "Coleman Recalls Camping Stoves Due to Risk of Serious Injury or Death from Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2027/Coleman-Recalls-Camping-Stoves-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards",
+    "native_id": "https://www.cpsc.gov/_342d4974-1039-4506-a22c-9310381f0a63",
+    "published_at": null,
+    "published_raw": "December 10, 2026",
+    "summary": "The valve assembly within the fuel tank on the recalled stoves can fail to operate properly and enable excess fuel around the stove burners, posing a risk of serious injury or death from fire and burn hazards.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 15431,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "Trek Bicycle Recalls Marlin Bicycles Due to Risk of Serious Injury from Fall Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2027/Trek-Bicycle-Recalls-Marlin-Bicycles-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+    "native_id": "https://www.cpsc.gov/_23e67126-945c-4a7c-8749-3422b2df2e04",
+    "published_at": null,
+    "published_raw": "December 10, 2026",
+    "summary": "A crack can form in the head tube of the recalled bicycles, which can allow the fork to separate from the bicycle frame, posing a risk of serious injury from a fall hazard.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 15432,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "Min Deal Recalls FIODAY Bicycle Helmet and Pads Sets Due to Risk of Serious Injury or Death from Head Injury; Violate Mandatory Standard for Bicycle Helmets",
+    "url": "https://www.cpsc.gov/Recalls/2027/Min-Deal-Recalls-FIODAY-Bicycle-Helmet-and-Pads-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Head-Injury-Violate-Mandatory-Standard-for-Bicycle-Helmets",
+    "native_id": "https://www.cpsc.gov/_3fd6c38e-4133-45f7-bda6-7f6a0b9bd377",
+    "published_at": null,
+    "published_raw": "December 10, 2026",
+    "summary": "The bicycle helmets in the recalled sets violate the mandatory safety standard for bicycle helmets because the helmets do not comply with impact attenuation, positional stability, labeling and certification requirements. The helmets can fail to protect the user in the event of a crash, posing a serious risk of injury or death due to head injury.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 15433,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "The T-Shirt Guys Recalls Squishy Toys Due to Risk of Serious Injury or Death from Water Bead Ingestion; Violate Mandatory Standard for Toys",
+    "url": "https://www.cpsc.gov/Recalls/2027/The-T-Shirt-Guys-Recalls-Squishy-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys",
+    "native_id": "https://www.cpsc.gov/_44c7a2aa-f0ad-4012-92d0-6f4a86adc278",
+    "published_at": null,
+    "published_raw": "December 10, 2026",
+    "summary": "The mystery squishy bun toys violate the mandatory safety standard for toys because the water beads inside the buns expand larger than permitted, posing a deadly ingestion hazard. If a water bead is ingested, it can pose ingestion, choking, and intestinal obstruction hazards inside a child’s body, resulting in severe discomfort, vomiting, dehydration and a risk of death to a child.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 15434,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "OLLIEGE Recalls Halloween LED Finger Lights Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys",
+    "url": "https://www.cpsc.gov/Recalls/2027/OLLIEGE-Recalls-Halloween-LED-Finger-Lights-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys",
+    "native_id": "https://www.cpsc.gov/_32467f28-f712-46a2-94ef-670b380570c4",
+    "published_at": null,
+    "published_raw": "December 10, 2026",
+    "summary": "The recalled finger light toys violate the mandatory safety standard for children’s toys because the toys contain button cell batteries that can be easily accessed by children. If button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, including internal chemical burns, and death.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 15435,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "Oitnlaughter Recalls Video Game LED Finger Lights Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys",
+    "url": "https://www.cpsc.gov/Recalls/2027/Oitnlaughter-Recalls-Video-Game-LED-Finger-Lights-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys",
+    "native_id": "https://www.cpsc.gov/_ce678727-829a-4b6d-99aa-7b77fbcca806",
+    "published_at": null,
+    "published_raw": "December 10, 2026",
+    "summary": "The recalled finger light toys violate the mandatory safety standard for children’s toys because the toys contain button cell batteries that can be easily accessed by children. If button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, including internal chemical burns, and death.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 15436,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "Alliance Sports Group Recalls HALO Power Banks Due to Risk of Serious Injury or Death from Fire or Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2027/Alliance-Sports-Group-Recalls-HALO-Power-Banks-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-or-Burn-Hazards",
+    "native_id": "https://www.cpsc.gov/_d9cc034d-0768-4094-8d3d-60dc2cd8a53a",
+    "published_at": null,
+    "published_raw": "December 10, 2026",
+    "summary": "The power banks’ lithium-ion battery can overheat and ignite, posing a risk of serious injury or death from fire or burn hazards.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 15437,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "SRAM Recalls RockShox ZEB Bicycle Forks Due to Risk of Serious Injury or Death from Crash and Fall Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2027/SRAM-Recalls-RockShox-ZEB-Bicycle-Forks-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-and-Fall-Hazards",
+    "native_id": "https://www.cpsc.gov/_7f5dcf4e-5ef0-4456-9e5a-72fe39e09154",
+    "published_at": null,
+    "published_raw": "December 10, 2026",
+    "summary": "The recalled bicycle forks can lose air pressure, causing a rider to lose control, posing a risk of serious injury or death from crash and fall hazards.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 15438,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "Make Believe Ideas Recalls ‘I Spy a Fly!’ Board Books Due to Choking Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2027/Make-Believe-Ideas-Recalls-I-Spy-a-Fly-Board-Books-Due-to-Choking-Hazard",
+    "native_id": "https://www.cpsc.gov/_3487aa47-8570-4e90-8b8e-a849a5abf8e9",
+    "published_at": null,
+    "published_raw": "December 10, 2026",
+    "summary": "The fly’s wings on the last page of the recalled books can detach when pulled, posing a choking hazard to small children.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 15439,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "Magnicore Laboratories Recalls Magnecron Fidget Magnetic Jewelry Due to Risk of Serious Injury or Death from Magnet Ingestion; Violates Mandatory Standard for Magnets",
+    "url": "https://www.cpsc.gov/Recalls/2027/Magnicore-Laboratories-Recalls-Magnecron-Fidget-Magnetic-Jewelry-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violates-Mandatory-Standard-for-Magnets",
+    "native_id": "https://www.cpsc.gov/_40ab4798-26c8-4db1-8f72-7a24873e8f26",
+    "published_at": null,
+    "published_raw": "December 10, 2026",
+    "summary": "The recalled jewelry violates the mandatory standard for magnets because the high-powered magnets can break apart or loosen and detach, posing an ingestion hazard. When high-powered magnets are swallowed, the ingested magnets can attract each other, or other metal objects, and become lodged in the digestive system. This can result in perforations, twisting, and/or blockage of the intestines, blood poisoning and death.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 15440,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "BRIGHTZ Recalls StreamerBrightz Lighted Tassels Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Coin Batteries",
+    "url": "https://www.cpsc.gov/Recalls/2027/BRIGHTZ-Recalls-StreamerBrightz-Lighted-Tassels-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries",
+    "native_id": "https://www.cpsc.gov/_479947b2-39b8-4d44-a450-dc3e1be53660",
+    "published_at": null,
+    "published_raw": "December 10, 2026",
+    "summary": "The lighted tassels violate the mandatory safety standard for consumer products with button cell and coin batteries because the coin batteries can be accessed easily by children, posing an ingestion hazard. Additionally, the packaging and product do not have the warnings required under Reese’s Law . When button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns, and death.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 15441,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "Chairman Carr Welcomes Win in Media Ownership Case",
+    "url": "https://www.fcc.gov/edoc/428177",
+    "native_id": "428177",
     "published_at": null,
     "published_raw": "",
-    "summary": "Commissioner Trusty Announces FCC's 6G NOW Initiative",
+    "summary": "Court Order Denying Stay Request Paves Way for FCC Decision to Go Into Effect",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -16,20 +376,20 @@
       "family": "telecom_rules_and_licences"
     },
     "primary_source_id": "us-fcc-685c5e7dd2",
-    "n": 15066,
-    "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "n": 15442,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
     "source_ids": [
       "us-fcc-685c5e7dd2"
     ]
   },
   {
-    "title": "Commissioner Trusty Launches the FCC's 6G NOW Innovation Series",
-    "url": "https://www.fcc.gov/edoc/428064",
-    "native_id": "428064",
+    "title": "FCC To Hold Open Commission Meeting Thursday, December 17, 2026",
+    "url": "https://www.fcc.gov/edoc/428174",
+    "native_id": "428174",
     "published_at": null,
     "published_raw": "",
-    "summary": "Commissioner Trusty Launches the FCC's 6G NOW Innovation Series, 2027 visits will connect emerging technologies with the policies needed to bring them to market.",
+    "summary": "Sunshine Notice",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -40,161 +400,66 @@
       "family": "telecom_rules_and_licences"
     },
     "primary_source_id": "us-fcc-685c5e7dd2",
-    "n": 15067,
-    "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "n": 15443,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
     "source_ids": [
       "us-fcc-685c5e7dd2"
     ]
   },
   {
-    "title": "Office of Economics and Analytics and Broadband Data Task Force Announce Updates to the Broadband Serviceable Location Fabric Challenge Process and Provide Additional Details About How Fabric Challenges Are Evaluated",
-    "url": "https://www.fcc.gov/edoc/427679",
-    "native_id": "427679",
+    "title": "FCC Launches Proceeding to Prepare 7 GHz Band for Auction",
+    "url": "https://www.fcc.gov/edoc/428271",
+    "native_id": "428271",
     "published_at": null,
     "published_raw": "",
-    "summary": "The Office of Economics and Analytics and Broadband Data Task Force announce updates to the Broadband Serviceable Location Fabric challenge process and provide additional details about how Fabric challenges are evaluated.",
+    "summary": "The FCC announced a proposal to auction a huge 275-megahertz swath of the 7 GHz band to support data-intensive 6G applications.",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Notices",
+      "issuer": "Federal Communications Commission — News Releases",
       "jurisdiction": "US",
       "family": "telecom_rules_and_licences"
     },
-    "primary_source_id": "us-fcc-60691b9c1e",
-    "n": 15068,
-    "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "primary_source_id": "us-fcc-685c5e7dd2",
+    "n": 15444,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
     "source_ids": [
-      "us-fcc-60691b9c1e"
+      "us-fcc-685c5e7dd2"
     ]
   },
   {
-    "title": "Wireless Telecommunications Bureau Market Based Licenses Termination Pending Public Notice",
-    "url": "https://www.fcc.gov/edoc/427931",
-    "native_id": "427931",
+    "title": "In the Matter of True Wireless, Inc.",
+    "url": "https://www.fcc.gov/edoc/427721",
+    "native_id": "427721",
     "published_at": null,
     "published_raw": "",
-    "summary": ".",
+    "summary": "FCC EB settles with True Wireless resolving EB's investigation into Affordable Connectivity Program and Lifeline rule violations. True Wireless will implement a three-year compliance plan and pay a $300,000 voluntary contribution.",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
+      "issuer": "Federal Communications Commission — Orders",
       "jurisdiction": "US",
       "family": "telecom_rules_and_licences"
     },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 15069,
-    "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "primary_source_id": "us-fcc-eeb7d739be",
+    "n": 15445,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
     "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Public Safety and Homeland Security Bureau Market Based Licenses Termination Pending Public Notice",
-    "url": "https://www.fcc.gov/edoc/427935",
-    "native_id": "427935",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 15070,
-    "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-10T04:11:46.804108+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Satellite Communications Services - SES",
-    "url": "https://www.fcc.gov/edoc/428069",
-    "native_id": "428069",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 15071,
-    "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-10T04:11:46.804108+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Satellite Communications Services - SES",
-    "url": "https://www.fcc.gov/edoc/428070",
-    "native_id": "428070",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 15072,
-    "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-10T04:11:46.804108+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Wireless Telecommunications Bureau Site Based Licenses Termination Pending Public Notice",
-    "url": "https://www.fcc.gov/edoc/427933",
-    "native_id": "427933",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 15073,
-    "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-10T04:11:46.804108+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
+      "us-fcc-364d1b4932",
+      "us-fcc-eeb7d739be"
     ]
   },
   {
     "title": "Actions",
-    "url": "https://www.fcc.gov/edoc/428061",
-    "native_id": "428061",
+    "url": "https://www.fcc.gov/edoc/428154",
+    "native_id": "428154",
     "published_at": null,
     "published_raw": "",
     "summary": ".",
@@ -208,65 +473,17 @@
       "family": "telecom_rules_and_licences"
     },
     "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 15074,
-    "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-10T04:11:46.804108+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Public Safety and Homeland Security Bureau Market-Based Applications Action",
-    "url": "https://www.fcc.gov/edoc/427901",
-    "native_id": "427901",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 15075,
-    "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-10T04:11:46.804108+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Public Safety and Homeland Security Bureau Market-Based Applications Accepted for Filing",
-    "url": "https://www.fcc.gov/edoc/427897",
-    "native_id": "427897",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 15076,
-    "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "n": 15446,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
     "source_ids": [
       "us-fcc-e95ecda3bb"
     ]
   },
   {
     "title": "Applications",
-    "url": "https://www.fcc.gov/edoc/428062",
-    "native_id": "428062",
+    "url": "https://www.fcc.gov/edoc/428155",
+    "native_id": "428155",
     "published_at": null,
     "published_raw": "",
     "summary": ".",
@@ -280,17 +497,17 @@
       "family": "telecom_rules_and_licences"
     },
     "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 15077,
-    "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "n": 15447,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
     "source_ids": [
       "us-fcc-e95ecda3bb"
     ]
   },
   {
-    "title": "Wireless Telecommunications Bureau Market-Based Applications Accepted for Filing",
-    "url": "https://www.fcc.gov/edoc/427899",
-    "native_id": "427899",
+    "title": "Domestic Section 214 Application Filed for the Transfer of Control of QualStar Communications, Inc. to Pinpoint Communications, Inc.",
+    "url": "https://www.fcc.gov/edoc/428172",
+    "native_id": "428172",
     "published_at": null,
     "published_raw": "",
     "summary": ".",
@@ -304,257 +521,17 @@
       "family": "telecom_rules_and_licences"
     },
     "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 15078,
-    "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-10T04:11:46.804108+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Wireless Telecommunications Bureau Market-Based Applications Action",
-    "url": "https://www.fcc.gov/edoc/427902",
-    "native_id": "427902",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 15079,
-    "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-10T04:11:46.804108+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Wireless Telecommunications Bureau Site-By-Site Accepted for Filing",
-    "url": "https://www.fcc.gov/edoc/427912",
-    "native_id": "427912",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 15080,
-    "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-10T04:11:46.804108+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Public Safety and Homeland Security Bureau Site-By-Site Accepted for Filing",
-    "url": "https://www.fcc.gov/edoc/427914",
-    "native_id": "427914",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 15081,
-    "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-10T04:11:46.804108+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Wireless Telecommunications Bureau Site-By-Site Action",
-    "url": "https://www.fcc.gov/edoc/427919",
-    "native_id": "427919",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 15082,
-    "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-10T04:11:46.804108+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Public Safety and Homeland Security Bureau Site Based Licenses Termination Pending Public Notice",
-    "url": "https://www.fcc.gov/edoc/427937",
-    "native_id": "427937",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 15083,
-    "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-10T04:11:46.804108+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Public Safety and Homeland Security Bureau Site-By-Site Action",
-    "url": "https://www.fcc.gov/edoc/427921",
-    "native_id": "427921",
-    "published_at": null,
-    "published_raw": "",
-    "summary": ".",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 15084,
-    "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-10T04:11:46.804108+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Wireless Telecommunications Bureau Assignment of License Authorization Applications, Transfer of Control of Licensee Applications, and De Facto Transfer Lease Applications, and Designated Entity Reportable Eligibility Event Applications Accepted for",
-    "url": "https://www.fcc.gov/edoc/427923",
-    "native_id": "427923",
-    "published_at": null,
-    "published_raw": "",
-    "summary": "Filing",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 15085,
-    "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-10T04:11:46.804108+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Public Safety and Homeland Security Bureau Assignment of License Authorization Applications, Transfer of Control of Licensee Applications, and De Facto Transfer Lease Applications, and Designated Entity Reportable Eligibility Event Applications Accepted",
-    "url": "https://www.fcc.gov/edoc/427925",
-    "native_id": "427925",
-    "published_at": null,
-    "published_raw": "",
-    "summary": "For Filling",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 15086,
-    "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-10T04:11:46.804108+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Wireless Telecommunications Bureau Assignment of License Authorization Applications, Transfer of Control of Licensee Applications, De Facto Transfer Lease Applications and Spectrum Manager Lease Notifications, Designated Entity Reportable Eligibility",
-    "url": "https://www.fcc.gov/edoc/427927",
-    "native_id": "427927",
-    "published_at": null,
-    "published_raw": "",
-    "summary": "Event Applications, And Designated Entity Annual Reports Action",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 15087,
-    "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-10T04:11:46.804108+00:00",
-    "source_ids": [
-      "us-fcc-e95ecda3bb"
-    ]
-  },
-  {
-    "title": "Public Safety and Homeland Security Bureau Assignment of License authorization Applications, Transfer of Control of Licensee Applications, De Facto Transfer Lease Applications and Spectrum Manager Lease Notifications, Designated Entity Reportable",
-    "url": "https://www.fcc.gov/edoc/427929",
-    "native_id": "427929",
-    "published_at": null,
-    "published_raw": "",
-    "summary": "Eligibility Event Applications, And Designated Entity Annual Reports Action",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Public Notices",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 15088,
-    "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "n": 15448,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
     "source_ids": [
       "us-fcc-e95ecda3bb"
     ]
   },
   {
     "title": "Pleadings",
-    "url": "https://www.fcc.gov/edoc/428060",
-    "native_id": "428060",
+    "url": "https://www.fcc.gov/edoc/428153",
+    "native_id": "428153",
     "published_at": null,
     "published_raw": "",
     "summary": ".",
@@ -568,44 +545,68 @@
       "family": "telecom_rules_and_licences"
     },
     "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 15089,
-    "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "n": 15449,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
     "source_ids": [
       "us-fcc-e95ecda3bb"
     ]
   },
   {
-    "title": "In the Matter of Renda Broadcasting Corporation, Espanola, Florida",
-    "url": "https://www.fcc.gov/edoc/427943",
-    "native_id": "427943",
+    "title": "Notice of Prohibited Presentations",
+    "url": "https://www.fcc.gov/edoc/428157",
+    "native_id": "428157",
     "published_at": null,
     "published_raw": "",
-    "summary": "Notice of Violation issued for violation(s) as noted in the attached",
+    "summary": "The Office of General Counsel gives notice of prohibited Sunshine period presentations.",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Enforcement Bureau",
+      "issuer": "Federal Communications Commission — Public Notices",
       "jurisdiction": "US",
       "family": "telecom_rules_and_licences"
     },
-    "primary_source_id": "us-fcc-364d1b4932",
-    "n": 15090,
-    "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 15450,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
     "source_ids": [
-      "us-fcc-364d1b4932"
+      "us-fcc-e95ecda3bb"
     ]
   },
   {
-    "title": "New EU-wide repository brings together financial education initiatives from national financial authorities",
-    "url": "https://www.esma.europa.eu/press-news/esma-news/new-eu-wide-repository-brings-together-financial-education-initiatives",
-    "native_id": "https://www.esma.europa.eu/press-news/esma-news/new-eu-wide-repository-brings-together-financial-education-initiatives",
+    "title": "Domestic Section 214 Application Granted for the Transfer of Control of Telephone USA of Wisconsin, LLC to Connect Holding II LLC d/b/a Brightspeed",
+    "url": "https://www.fcc.gov/edoc/428175",
+    "native_id": "428175",
     "published_at": null,
     "published_raw": "",
-    "summary": "New EU-wide repository brings together financial education initiatives from national financial authorities 09 December 2026 Investor protection Joint Committee The three European Supervisory Authorities (EBA, EIOPA, and ESMA) published a repository bringing together 354 financial education initiatives carried out by national financial supervisory authorities across the EU and EEA. The repository provides a unique overview of the approaches taken by authorities to strengthen financial literacy and offers valuable information to citizens and other stakeholders interested in learning about good practices. It includes initiatives from 29 countries from the EU and EEA covering the banking, investment, insurance and pensions sectors, implemented between 2024 and 2025. While most are aimed at consumers in general, many target specific audiences, including retail investors, older people, university students, children, families, women, and migrants. The repository highlights several trends in financial education across Europe, including: a strong focus on digital and multi-channel approaches, including social media content, podcasts, and mobile applications; the growing use of games, simula",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 15451,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "ESMA identifies areas for improvement in intangible assets reporting",
+    "url": "https://www.esma.europa.eu/press-news/esma-news/esma-identifies-areas-improvement-intangible-assets-reporting",
+    "native_id": "https://www.esma.europa.eu/press-news/esma-news/esma-identifies-areas-improvement-intangible-assets-reporting",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "ESMA identifies areas for improvement in intangible assets reporting 10 December 2026 Financial reporting Issuer disclosure The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, publishes More than meets the eye : A thematic study on the accounting of intangible assets in the EEA . The study identifies recurring accounting challenges and opportunities to improve how companies report intangible assets, making information clearer and more useful for investors. Drawing on financial reports prepared under the European Single Electronic Format ( ESEF ) from 2020 to 2025, case discussions, and a review of financial statement disclosures by 60 issuers across 16 EEA countries, the study finds that the importance and composition of recognised intangible assets vary across sectors and companies. ESMA encourages issuers to provide clearer, company-specific disclosures and better connect financial statements with information on research and development, technology investments, business strategies and risks. ESMA’s recommendations aim to improve reporting under the existing accounting framework, without introducing new accounting or disclosur",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -616,17 +617,65 @@
       "family": "market_rules_and_enforcement"
     },
     "primary_source_id": "eu-esma-73e01d4013",
-    "n": 15108,
-    "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "n": 15481,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
     "source_ids": [
       "eu-esma-73e01d4013"
     ]
   },
   {
-    "title": "Vice-Minister for International Affairs ARAI Visits the Republic of Kazakhstan and the Republic of Azerbaijan",
-    "url": "https://www.meti.go.jp/english/press/2026/12/20261208001.html",
-    "native_id": "https://www.meti.go.jp/english/press/2026/12/20261208001.html",
+    "title": "Jimmy Kvarnström appointed Vice-Chair of ESMA",
+    "url": "https://www.esma.europa.eu/press-news/esma-news/jimmy-kvarnstrom-appointed-vice-chair-esma",
+    "native_id": "https://www.esma.europa.eu/press-news/esma-news/jimmy-kvarnstrom-appointed-vice-chair-esma",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "Jimmy Kvarnström appointed Vice-Chair of ESMA 10 December 2026 About ESMA Board of Supervisors Press Releases The Board of Supervisors of the European Securities and Markets Authority (ESMA) has appointed Jimmy Kvarnström as its next Vice-Chair. Mr Kvarnström is the Executive Director of Markets at the Swedish Financial Supervisory Authority (Finansinspektionen). He will serve as ESMA's Vice-Chair for a two-and-a-half-year term, from 16 December 2026 to 15 June 2029. He will be succeeding Vojtěch Belling, Executive Director of the Financial Market Regulation and International Cooperation Department at the Czech National Bank (CNB), who has completed two consecutive terms and is not eligible for reappointment. Mr. Belling will continue to serve on ESMA's Board of Supervisors as a representative of the CNB. Carlo Comporti, ESMA Chair, said: \"I am pleased to announce the appointment of Jimmy Kvarnström as ESMA's Vice-Chair. As a member of the Board of Supervisors, Jimmy has demonstrated his commitment to ESMA and brings valuable experience in financial markets and supervision. I look forward to working closely with him in his new role. I would also like to take this opportunity to als",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "European Securities and Markets Authority",
+      "jurisdiction": "EU",
+      "family": "market_rules_and_enforcement"
+    },
+    "primary_source_id": "eu-esma-73e01d4013",
+    "n": 15482,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
+    "source_ids": [
+      "eu-esma-73e01d4013"
+    ]
+  },
+  {
+    "title": "Making fca.org.uk simpler, clearer and easier to use",
+    "url": "https://www.fca.org.uk/news/blogs/making-fca-org-simpler-clearer-and-easier-use",
+    "native_id": "178401",
+    "published_at": null,
+    "published_raw": "Thursday, December 10, 2026 - 10:00",
+    "summary": "People come to fca.org.uk with a job to do, whether that’s applying for authorisation, accessing My FCA, or understanding our latest rules and guidance. So the information on fca.org.uk needs to be clear, easy to navigate, and straightforward to act on.That’s why we are constantly making changes to our site to make our information and services easier to find and understand.We're keen to better understand firms' regulatory experience, including what's working well, and where we could make improvements. It’s part of our work to become a smarter regulator and make it easier for firms to get things right.A clearer fca.org.ukIn December, we’re introducing a new look and feel for the website.We’re introducing clearer search and navigation, designed to make it easier to find important information and services, such as the Financial Services Register.We've also been improving how we organise and label our content. We are:Marking older guidance as 'historical', helping users distinguish it from information they should rely on today.Adding topic tags, making it easier to find related information and explore content on a particular subject.Introducing conversational search for our authorisati",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Financial Conduct Authority",
+      "jurisdiction": "UK",
+      "family": "financial_enforcement"
+    },
+    "primary_source_id": "uk-fca-7b9977ec8e",
+    "n": 15483,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
+    "source_ids": [
+      "uk-fca-7b9977ec8e"
+    ]
+  },
+  {
+    "title": "Minister AKAZAWA Attends the G7 Critical Minerals Ministerial Meeting (Online)",
+    "url": "https://www.meti.go.jp/english/press/2026/12/1209001.html",
+    "native_id": "https://www.meti.go.jp/english/press/2026/12/1209001.html",
     "published_at": null,
     "published_raw": null,
     "summary": "",
@@ -640,11 +689,107 @@
       "family": "trade_and_industry_policy"
     },
     "primary_source_id": "jp-meti-index",
-    "n": 15121,
-    "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-10T04:11:46.804108+00:00",
+    "n": 15520,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
     "source_ids": [
       "jp-meti-index"
+    ]
+  },
+  {
+    "title": "Parliamentary Vice-Minister ISHII Holds Meeting with Ukrainian Delegation Including Ms. Galyna MYKHAILIUK, Co-Head of the Parliamentary Group on Interparliamentary Relations with Japan",
+    "url": "https://www.meti.go.jp/english/press/2026/12/1203001.html",
+    "native_id": "https://www.meti.go.jp/english/press/2026/12/1203001.html",
+    "published_at": null,
+    "published_raw": null,
+    "summary": "",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Japan Ministry of Economy Trade and Industry",
+      "jurisdiction": "JP",
+      "family": "trade_and_industry_policy"
+    },
+    "primary_source_id": "jp-meti-index",
+    "n": 15521,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
+    "source_ids": [
+      "jp-meti-index"
+    ]
+  },
+  {
+    "title": "METI Holds ASEAN-Japan Young Business Leaders’ Summit 2026; Policy Proposal Delivered to Prime Minister TAKAICHI and Minister AKAZAWA; METI, JETRO and Other Organizations Hold Event Related to Program to Support 10,000 Food Exporters from Japan, with Attendance by State Minister MIYAMOTO",
+    "url": "https://www.meti.go.jp/english/press/2026/11/20261127007.html",
+    "native_id": "https://www.meti.go.jp/english/press/2026/11/20261127007.html",
+    "published_at": null,
+    "published_raw": null,
+    "summary": "",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Japan Ministry of Economy Trade and Industry",
+      "jurisdiction": "JP",
+      "family": "trade_and_industry_policy"
+    },
+    "primary_source_id": "jp-meti-index",
+    "n": 15522,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
+    "source_ids": [
+      "jp-meti-index"
+    ]
+  },
+  {
+    "title": "Minister AKAZAWA Holds Meeting with Netflix Co-CEO Greg Peters",
+    "url": "https://www.meti.go.jp/english/press/2026/11/20261127006.html",
+    "native_id": "https://www.meti.go.jp/english/press/2026/11/20261127006.html",
+    "published_at": null,
+    "published_raw": null,
+    "summary": "",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Japan Ministry of Economy Trade and Industry",
+      "jurisdiction": "JP",
+      "family": "trade_and_industry_policy"
+    },
+    "primary_source_id": "jp-meti-index",
+    "n": 15523,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
+    "source_ids": [
+      "jp-meti-index"
+    ]
+  },
+  {
+    "title": "Miscellaneous Order",
+    "url": "https://www.supremecourt.gov/orders/courtorders/121026zr_3d9g.pdf",
+    "native_id": "https://www.supremecourt.gov/orders/courtorders/121026zr_3d9g.pdf",
+    "published_at": null,
+    "published_raw": null,
+    "summary": "",
+    "source_metadata": {
+      "document_type": "court_order",
+      "document_stage": "judicial_order_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Supreme Court orders of the Court",
+      "jurisdiction": "US",
+      "family": "judicial_decisions"
+    },
+    "primary_source_id": "us-supreme-court-orders-index",
+    "n": 15543,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-11T06:37:48.445702+00:00",
+    "source_ids": [
+      "us-supreme-court-orders-index"
     ]
   }
 ]
