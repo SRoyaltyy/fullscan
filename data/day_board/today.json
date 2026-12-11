@@ -1,16 +1,49 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T09:15:27.256592-05:00",
+  "generated_at": "2026-12-11T09:23:02.306995-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
-    "ok": 3,
-    "partial": 3,
+    "ok": 4,
+    "partial": 2,
     "fail": 2,
     "n": 8
   },
   "buy_1d": [],
-  "sell_1d": [],
+  "sell_1d": [
+    {
+      "ticker": "ENPH",
+      "score": -0.6167126088363717
+    },
+    {
+      "ticker": "DKNG",
+      "score": -0.23364541005830947
+    },
+    {
+      "ticker": "ARRY",
+      "score": -0.6148236651922125
+    },
+    {
+      "ticker": "SECZ",
+      "score": -0.3662395650099332
+    },
+    {
+      "ticker": "BTDR",
+      "score": -0.13406607353843503
+    },
+    {
+      "ticker": "FLUT",
+      "score": -0.23106607353843506
+    },
+    {
+      "ticker": "GTM",
+      "score": -0.13317149735908285
+    },
+    {
+      "ticker": "ADEA",
+      "score": -0.12215897797305003
+    }
+  ],
   "flatten": {},
   "general": {},
   "sectors": {},
@@ -189,6 +222,59 @@
         }
       ],
       "preview": "5536 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 LLY, SUPN, TTE, REGN, QNST"
+    },
+    {
+      "key": "stock_book",
+      "title": "Stock book + green",
+      "date": "2026-12-11",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-11T09:23:01.701571-05:00",
+      "files": [
+        {
+          "path": "data/stock_book/2026-12-11_stock_book.json",
+          "ok": true,
+          "reason": "",
+          "size": 841613,
+          "preview": "1d BUY \u2014 \u00b7 SELL ENPH, DKNG, ARRY, SECZ, BTDR, FLUT, GTM, ADEA"
+        },
+        {
+          "path": "data/stock_book/2026-12-11_green.json",
+          "ok": true,
+          "reason": "",
+          "size": 633,
+          "preview": "green 0 \u00b7 "
+        },
+        {
+          "path": "data/stock_book/2026-12-11_input_health.json",
+          "ok": true,
+          "reason": "",
+          "size": 2708,
+          "preview": "keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst"
+        },
+        {
+          "path": "data/stock_book/2026-12-11_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 6420,
+          "preview": "2026-12-11 BUY \u2014 \u00b7 SELL ENPH, DKNG, ARRY, SECZ, BTDR, FLUT, GTM, ADEA"
+        },
+        {
+          "path": "data/stock_book/latest_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 6420,
+          "preview": "2026-12-11 BUY \u2014 \u00b7 SELL ENPH, DKNG, ARRY, SECZ, BTDR, FLUT, GTM, ADEA"
+        },
+        {
+          "path": "01_daily/2026-12-11_stock_book.md",
+          "ok": true,
+          "reason": "",
+          "size": 25202,
+          "preview": "# Stock book \u2014 2026-12-11\n_Generated 2026-12-11T09:15:58.284404-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+        }
+      ],
+      "preview": "1d BUY \u2014 \u00b7 SELL ENPH, DKNG, ARRY, SECZ, BTDR, FLUT, GTM, ADEA \u00b7 green 0 \u00b7  \u00b7 keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst \u00b7 2026-12-11 BUY \u2014 \u00b7 SELL ENPH, DKNG, ARRY, SECZ, BTDR, FLUT, GTM, ADEA \u00b7 2026-12-11 BUY \u2014 \u00b7 SELL ENPH, DKNG, ARRY, SECZ, BTDR, FLUT, GTM, ADEA \u00b7 # Stock book \u2014 2026-12-11\n_Generated 2026-12-11T09:15:58.284404-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
     }
   ],
   "day_board": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"
