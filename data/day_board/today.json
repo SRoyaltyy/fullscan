@@ -1,11 +1,11 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T04:48:48.837398-05:00",
+  "generated_at": "2026-12-11T04:50:52.522990-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
-    "ok": 1,
-    "partial": 3,
+    "ok": 2,
+    "partial": 2,
     "fail": 4,
     "n": 8
   },
@@ -96,6 +96,31 @@
         }
       ],
       "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample \u00b7 # Finviz Daily Digest \u2014 2026-12-11\n_Generated 2026-12-11T04:48:48.342214-05:00 \u00b7 export=data/exports/finviz_2026-12-08.csv \u00b7 ticker digests=534 \u00b7 high-signal=112_ \u00b7 5566 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAC\", \"AACG\", \"AACI\" \u00b7 keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample"
+    },
+    {
+      "key": "map_heat",
+      "title": "Map heat morning overlay",
+      "date": "2026-12-11",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-11T04:50:52.194288-05:00",
+      "files": [
+        {
+          "path": "01_daily/map_heat/2026-12-11_map_heat.json",
+          "ok": true,
+          "reason": "",
+          "size": 268712,
+          "preview": "keys: date, generated_at, phase, export, n_tickers, sectors, industries, hot, cold, overrides, themes, theme_tape"
+        },
+        {
+          "path": "01_daily/map_heat/2026-12-11_map_heat.md",
+          "ok": true,
+          "reason": "",
+          "size": 17447,
+          "preview": "# MAP HEAT \u2014 2026-12-11\nExport `finviz_2026-12-08.csv` \u00b7 11786 names \u00b7 generated 2026-12-11T04:50:52.129055-05:00"
+        }
+      ],
+      "preview": "keys: date, generated_at, phase, export, n_tickers, sectors, industries, hot, cold, overrides, themes, theme_tape \u00b7 # MAP HEAT \u2014 2026-12-11\nExport `finviz_2026-12-08.csv` \u00b7 11786 names \u00b7 generated 2026-12-11T04:50:52.129055-05:00"
     }
   ],
   "day_board": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"

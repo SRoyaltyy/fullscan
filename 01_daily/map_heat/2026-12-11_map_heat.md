@@ -1,6 +1,6 @@
-# MAP HEAT — 2026-12-10
+# MAP HEAT — 2026-12-11
 
-Export `finviz_2026-12-08.csv` · 11786 names · generated 2026-12-10T04:51:53.959816-05:00
+Export `finviz_2026-12-08.csv` · 11786 names · generated 2026-12-11T04:50:52.129055-05:00
 
 ## TAPE (live futures)
 | Contract | Last | Change |
@@ -69,14 +69,6 @@ Export `finviz_2026-12-08.csv` · 11786 names · generated 2026-12-10T04:51:53.9
 **SIZE GATE on** — high-impact print and/or mega-cap earnings today.
 
 Econ (importance ≥ 2):
-- 08:30 ET  Core Inflation Rate MoM  actual —  cons 0.2%  surprise —  prev 0.3%
-- 08:30 ET  Core Inflation Rate YoY  actual —  cons 2.9%  surprise —  prev —
-- 08:30 ET  Inflation Rate MoM  actual —  cons -0.1%  surprise —  prev 0.4%
-- 08:30 ET  Inflation Rate YoY  actual —  cons 3.7%  surprise —  prev —
-- 08:30 ET  CPI  actual —  cons 335.89  surprise —  prev 337.51
-- 08:30 ET  CPI s.a  actual —  cons —  surprise —  prev 337.476
-- 08:30 ET  Initial Jobless Claims  actual —  cons 191K  surprise —  prev 181K
-- 14:00 ET  Monthly Budget Statement  actual —  cons -$257.5B  surprise —  prev -$404B
 - 09:40 ET  Fed Goolsbee Speech  actual —  cons —  surprise —  prev —
 - 14:00 ET  Fed Waller Speech  actual —  cons —  surprise —  prev —
 - 14:15 ET  Fed Cook Speech  actual —  cons —  surprise —  prev —
@@ -95,9 +87,9 @@ Econ (importance ≥ 2):
 - 09:15 ET  Industrial Production MoM  actual —  cons —  surprise —  prev -0.4%
 - 10:00 ET  Business Inventories MoM  actual —  cons —  surprise —  prev 0.5%
 - 10:00 ET  NAHB Housing Market Index  actual —  cons —  surprise —  prev 25
-- 10:30 ET  EIA Crude Oil Stocks Change  actual —  cons —  surprise —  prev —
-- 10:30 ET  EIA Gasoline Stocks Change  actual —  cons —  surprise —  prev —
-- 11:00 ET  Atlanta Fed GDPNow  actual —  cons —  surprise —  prev —
+- 10:30 ET  EIA Crude Oil Stocks Change  actual —  cons —  surprise —  prev 2.362M
+- 10:30 ET  EIA Gasoline Stocks Change  actual —  cons —  surprise —  prev 4.42M
+- 11:00 ET  Atlanta Fed GDPNow  actual —  cons —  surprise —  prev 1.5%
 - 08:30 ET  Building Permits Prel  actual —  cons —  surprise —  prev 1.297M
 - 08:30 ET  Export Prices MoM  actual —  cons —  surprise —  prev 1.1%
 - 08:30 ET  Housing Starts  actual —  cons —  surprise —  prev 1.309M
@@ -109,36 +101,41 @@ Econ (importance ≥ 2):
 - 11:00 ET  Atlanta Fed GDPNow  actual —  cons —  surprise —  prev —
 - 08:30 ET  Current Account  actual —  cons —  surprise —  prev -$246B
 - 10:00 ET  Michigan Consumer Sentiment Final  actual —  cons 55.7  surprise —  prev 51.5
+- 08:30 ET  Chicago Fed National Activity Index  actual —  cons —  surprise —  prev -0.06
+- 08:15 ET  ADP Employment Change Weekly  actual —  cons —  surprise —  prev —
+- 10:00 ET  CB Consumer Confidence  actual —  cons —  surprise —  prev 103.3
+- 16:30 ET  API Crude Oil Stock Change  actual —  cons —  surprise —  prev —
+- 07:00 ET  MBA 30-Year Mortgage Rate  actual —  cons —  surprise —  prev —
+- 08:30 ET  Core PCE Price Index MoM  actual —  cons —  surprise —  prev 0.3%
+- 08:30 ET  Durable Goods Orders MoM  actual —  cons —  surprise —  prev 0.2%
+- 08:30 ET  GDP Growth Rate QoQ Final  actual —  cons —  surprise —  prev 2.2%
 
 Mega-cap earnings:
-- AMC **MU**  EPS est 38.285  (Micron Technology Inc)
-- AMC **COST**  EPS est 4.9468  (Costco Wholesale Corp)
-- AMC **ORCL**  EPS est 1.8878  (Oracle Corp)
+- AMC **MU**  EPS est 38.2895  (Micron Technology Inc)
+- AMC **ORCL**  EPS est 1.888  (Oracle Corp)
 - BMO **ACN**  EPS est 3.9442  (Accenture plc)
-- BMO **CTAS**  EPS est 1.3664  (Cintas Corp)
+- BMO **CTAS**  EPS est 1.367  (Cintas Corp)
 - AMC **NKE**  EPS est 0.3854  (Nike Inc)
 - AMC **HEI**  EPS est 1.6488  (Heico Corp)
 - BMO **PAYX**  EPS est 1.2735  (Paychex Inc)
 - BMO **CCL**  EPS est 0.2214  (Carnival Corp Ltd)
-- BMO **CIEN**  EPS est 2.0771  (CIENA Corp)
-- BMO **DRI**  EPS est 2.26  (Darden Restaurants Inc)
+- BMO **DRI**  EPS est 2.2581  (Darden Restaurants Inc)
 - BMO **JBL**  EPS est 4.0502  (Jabil Inc)
-- AMC **LEN**  EPS est 1.4179  (Lennar Corp)
 - BMO **SNX**  EPS est 4.7019  (TD Synnex Corp)
+- AMC **LEN**  EPS est 1.4177  (Lennar Corp)
 - AMC **NDSN**  EPS est 3.455  (Nordson Corp)
 - BMO **GIS**  EPS est 0.9361  (General Mills Inc)
-- BMO **FDS**  EPS est 5.012  (Factset Research Systems Inc)
-- BMO **TTC**  EPS est 0.9767  (Toro Co)
+- BMO **FDS**  EPS est 5.0126  (Factset Research Systems Inc)
 
 Options event-vol flags (NOT direction):
-- **MU** exp 2026-12-11 ATM IV 0.002 implied move +0.0% put/call OI 0.124
-- **COST** exp 2026-12-11 ATM IV 0.002 implied move +0.0% put/call OI 2.483
-- **ORCL** exp 2026-12-11 ATM IV 0.0078 implied move +0.0% put/call OI 0.745
-- **ACN** exp 2026-12-11 ATM IV 0.0078 implied move +0.0% put/call OI 1.806
-- **CTAS** exp 2026-12-11 ATM IV 0.0078 implied move +0.0% put/call OI 0.211
-- **NKE** exp 2026-12-11 ATM IV — implied move 0.0% put/call OI 2.37
-- **HEI** exp 2026-12-18 ATM IV 0.001 implied move +0.0% put/call OI 0.121
-- **PAYX** exp 2026-12-18 ATM IV 0.0039 implied move +0.1% put/call OI 0.3
+- **MU** exp 2026-12-11 ATM IV 0.001 implied move +0.0% put/call OI 0.421
+- **ORCL** exp 2026-12-11 ATM IV 0.0078 implied move +0.0% put/call OI 2.584
+- **ACN** exp 2026-12-11 ATM IV 0.001 implied move +0.0% put/call OI 0.801
+- **CTAS** exp 2026-12-11 ATM IV 0.0039 implied move +0.0% put/call OI 44.5
+- **NKE** exp 2026-12-11 ATM IV 0.0078 implied move +0.0% put/call OI 3.681
+- **HEI** exp 2026-12-18 ATM IV 0.0078 implied move +0.1% put/call OI 0.06
+- **PAYX** exp 2026-12-18 ATM IV 0.0156 implied move +0.2% put/call OI 0.3
+- **CCL** exp 2026-12-11 ATM IV 0.0156 implied move +0.1% put/call OI 0.285
 
 ## SECTOR RS (live groups, else export median)
 | Sector | 1d | 1w | rvol |
@@ -258,31 +255,31 @@ COLD (1w):
 - **Sector Rotation / Combinations** 0.0% 1d -2.9% 1w · FV, GRNY, SECT
 
 ## TICKER-TAGGED NEWS (Finviz v=3)
-- 7 min **AVGO** Broadcom stock climbs on strong outlook, revenue and earnings beats (Yahoo Finance)
-- 11 min **INTC,HPE** How Nvidia's chips move across the world (Yahoo Finance)
-- 20 min **ADBE,MRVL** Adobe stock sinks as 2027 revenue forecast disappoints (Yahoo Finance)
-- 21 min **ADBE,MSTR,COIN,AVGO,NVDA** Adobe's earnings can't arrest stock slide, and other early market movers (MarketWatch)
-- 21 min **AMZN** Amazon widens same-day grocery delivery to 3,000-plus US cities and towns (Retail Insight Network)
-- 22 min **GM,TM** House passes a bill to ban Chinese cars until at least 2042 (Yahoo Finance)
-- 23 min **SMCI,NVDA** Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1 (Yahoo Finance)
-- 25 min **SMCI,NVDA** Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing (Yahoo Finance)
-- 25 min **TZOO** Club Offers for Travel Enthusiasts in Germany (PR Newswire)
-- 26 min **QBTS** Kaplan Fox Encourages D-Wave Quantum Inc. (QBTS) Investors Seeking Recovery to Contact the Firm Before December 14, 2026 (Newsfile)
-- 31 min **BIOX** UBS upgrades bioMerieux to buy as it sees 2027 earnings rebound (Investing.com)
-- 37 min **SNDK,MU** More Competition For MU, SNDK, SKHY? Chinese Giant YMTC Reportedly Plans 4 New Factories (Stocktwits)
-- 44 min **ATER** Aterian secures Botswana environmental approval for copper exploration (Mining Technology)
-- 45 min **ANT** Aker shares slide after Nscale pauses $45bn Anthropic data centre project (Investing.com)
-- 46 min **TCOM** Trip.com Group Limited Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - TCOM (PR Newswire)
-- 51 min **YI** 111, Inc. Announces Third Quarter 2026 Unaudited Financial Results (PR Newswire)
-- 51 min **FUN** Six Flags Over Georgia Unwraps 25+ Reasons to Visit Holiday in the Park this Season (PR Newswire)
-- 51 min **HUIZ** Huize's Global Care Partners with Chubb Life Vietnam to Launch "CI.186" - A Customized Critical Illness Insurance Product (GlobeNewswire)
-- 51 min **NVGS** Navigator Gas and Milaha Announce Proposed 50/50 Joint Venture to Establish World's First Mid-Size Ammonia Shipping Pool (GlobeNewswire)
-- 51 min **AIRJ** AirJoule Technologies, Data4, and the Net Zero Innovation Hub Deploy First-of-a-Kind Waste-Heat-to-Water System at an Operating Commercial Data Center in France (GlobeNewswire)
-- 51 min **CAST** FreeCast to Host Earnings and Management Outlook Webcast Today at 10 AM ET, Highlighting Enterprise Expansion, AI Innovation and Commercial Growth Strategy (Business Wire)
-- 53 min **BBW** Build-A-Bear Workshop, Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - BBW (PR Newswire)
-- 56 min **SMR** NuScale Power Corporation Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - SMR (PR Newswire)
-- 58 min **LEN** Lennar Corporation Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - LEN (PR Newswire)
-- 58 min **INTC** Intel Corporation Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - INTC (PR Newswire)
+- 15 min **COST** Costco earnings beat expectations, boosted by gas sales and customers stocking up on emergency provisions (Yahoo Finance)
+- 18 min **V,MA,PG,AAPL,COST** These 9 crowded quality havens are exposed to a bond rotation: BofAs Hartnett (Investing.com)
+- 18 min **PLTR,ANT** Palantir CEO Alex Karp warns one AI model to rule them all would be 'disastrous' for the US (Yahoo Finance)
+- 19 min **BPAC** Blueport Acquisition Ltd and SINGAUTO Inc. Announce Effectiveness of Registration Statement and Extraordinary General Meeting Date to Approve Proposed Business Combination (PR Newswire)
+- 20 min **COIN** Federal Staking Rule Sinks Washingtons $4 Million Case Against Coinbase (Unchained)
+- 20 min **GIL** Kaplan Fox Encourages Gildan Activewear Inc. (GIL) Investors to Contact the Firm About Their Legal Rights Before December 14, 2026 (Newsfile)
+- 26 min **ADBE,AVGO,NVDA** Nvidias 10-Q Filing With No Retrospective Change, Strong Broadcom Report Soothed AI Investors This Week (Stocktwits)
+- 32 min **NVDA** Stock market today: Dow, S&P 500, Nasdaq futures fall as investors go risk-off amid AI, Fed worries (Yahoo Finance)
+- 41 min **STLA** Stellantis scraps sale of Canadian car factory as government steps in with cash (Euronews)
+- 43 min **BHP** BHP selects Jacobs for Minerals Australia engineering work (Mining Technology)
+- 46 min **STM,NVDA,ASML** European chip stocks slide as Fed hike fears and AI funding worries bite (Investing.com)
+- 50 min **FUN** Kings Dominion Unwraps an All-New WinterFest for 2027, Ushering in a Dazzling New Era of Holiday Magic (PR Newswire)
+- 56 min **IONQ** IonQ and Notch Compute sign multi-year quantum deal for Utah (Verdict)
+- 57 min **MSFT** Tech leads fresh rout across Asian markets as AI fears grow (AFP)
+- 59 min **ANT** Anthropic rolls out Claude Explore for workplace AI tool sharing (Verdict)
+- 59 min **RBLX,ADBE,UBER,SOFI,BIRK** Wall Street Wrap: Roblox And Ulta Win Analysts While Birkenstock, Adobe And Uber Face Doubts (Stocktwits)
+- 1 hour **NVDA** European shares slide to 2-week lows as AI financing rout hammers tech (Investing.com)
+- 1 hour **MRVL,MU,ANT,INTC,NVDA** Stock Market Today: Dow, S&P 500 and Nasdaq set for further losses as November inflation data supports more rate hikes and investors weigh AI funding doubts; Fed's Waller to speak: live updates (MarketWatch)
+- 1 hour **MRVL,MU,ANT,INTC,NVDA** Nasdaq set to slide as traders question AI buildout funding (MarketWatch)
+- 1 hour **STLA** Stellantis Scraps Sale of Canada Plant After Reaching Deal With Government (The Wall Street Journal)
+- 1 hour **BIRK** Kaplan Fox & Kilsheimer LLP Encourages Birkenstock Holding plc (BIRK) Investors to Contact the Firm Regarding Potential Securities Law Violations (Newsfile)
+- 1 hour **NET,OKTA,CRWD,FTNT,PANW** Never Seen A Threat Environment Like This Before: Palo Alto CEO Warns As Cybersecurity Stocks Rally On Rising Attacks, AI Fears (Stocktwits)
+- 1 hour **ITA** No Santa rally yet: Barclays flags more equity downside, defence bright spot (Investing.com)
+- 1 hour **SPCX,NOK** Finland's ICEYE accelerates push for European alternative to Musk's SpaceX (Reuters)
+- 1 hour **EQNR,BP,SHEL,TTE,E** Goldman Sachs outlines five key themes shaping European oil majors in 2027 (Investing.com)
 
 ## NOTES
 - Captains = top 2 by market cap. RUT needs ≥ $5m 20-day dollar volume.
