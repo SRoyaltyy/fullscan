@@ -1,46 +1,45 @@
-# Finviz homepage market digest — 2026-12-10
+# Finviz homepage market digest — 2026-12-11
 
-**Generated:** 2026-12-10T04:49:45.006931-05:00 (America/New_York)
+**Generated:** 2026-12-11T00:20:35.951089-05:00 (America/New_York)
 **Source:** `live`
-**Banner:** US futures point to lower open as Nscale AI data-center pause and Nvidia financing delays weigh ahead of CPI and jobless claims
-**Prior close:** SPX —  Nasdaq —  Dow —
-**SPX:** —  **Nasdaq:** —  **Dow:** —
+**Banner:** US stocks closed sharply lower as AI financing risks and firm inflation data reinforced expectations of further Federal Reserve tightening
+**Prior close:** SPX -2.91%  Nasdaq -3.03%  Dow -3.13%
+**SPX:** -2.91%  **Nasdaq:** -3.03%  **Dow:** -3.13%
 **Oil:** —
-**CPI/Fed:** November CPI report and initial jobless claims, both due at 8:30 AM ET, are expected to drive intraday volatility and provide fresh inflation and labor
-**Leaders:** NVDA, CIEN, BIRK, COST
+**CPI/Fed:** November CPI printed at 3
+**Leaders:** CAT, ANT, NVDA, AVGO, BIRK, COST, PL
 **Next session:** housing no · retail no · Fed yes
-**Earnings slate:** CIEN, BIRK, COST
+**Earnings slate:** COST, PL
 **Geo/grain:** —
-**Clock legal for:** 2026-12-10
+**Clock legal for:** 2026-12-11
 **Clock use:** `same_morning`
 
 ## Clock
 
-Capture is **before 09:30 ET on this date**, so it is legal for that morning's Pre-Open (`clock_legal_for` = 2026-12-10).
+Capture is **before 09:30 ET on this date**, so it is legal for that morning's Pre-Open (`clock_legal_for` = 2026-12-11).
 
 Homepage `$MARKET` prose — **not** `YYYY-MM-DD_finviz_digest.md` (quote-page headlines + ticker blurbs). Capture only. Not wired into tape_anchor / predict / #210.
 
 ## Theme Radar
 
-- **Prior close:** SPX — · Nasdaq — · Dow —
+- **Prior close:** SPX -2.91% · Nasdaq -3.03% · Dow -3.13%
 - **Oil:** —
-- **CPI / Fed-odds:** November CPI report and initial jobless claims, both due at 8:30 AM ET, are expected to drive intraday volatility and provide fresh inflation and labor
-- **Named leaders:** NVDA, CIEN, BIRK, COST
+- **CPI / Fed-odds:** November CPI printed at 3
+- **Named leaders:** CAT, ANT, NVDA, AVGO, BIRK, COST, PL
 - **Next-session calendar:** housing no · retail no · Fed yes
-  - Market participants also assess the Federal Reserve’s outlook following a recent drop in gold (@GC) prices
-- **Earnings slate:** CIEN, BIRK, COST
+  - November CPI printed at 3.7% year-over-year with core CPI at 2.9%, in line with expectations but still elevated and reinforcing market bets on further Federal Reserve rate hikes after the Fed’s December 9 move
+- **Earnings slate:** COST, PL
 - **Geo / grain:** —
 
 ## Narrative
 
-**US futures point to lower open as Nscale AI data-center pause and Nvidia financing delays weigh ahead of CPI and jobless claims**
+**US stocks closed sharply lower as AI financing risks and firm inflation data reinforced expectations of further Federal Reserve tightening**
 
-- S&P 500 futures (@ES) fall roughly 0.73%, Dow Jones futures (@YM) lose about 0.74%, Nasdaq 100 futures (@NQ) drop around 1.2%, and Russell 2000 futures (@ER2) slip 0.86% in pre-market trade
-- Nscale faces a cash crunch and pauses its major West Virginia data center project for Anthropic, pressuring AI-related infrastructure and neocloud names
-- Related financing delays involving Nvidia (NVDA) add to weakness in technology-heavy futures overnight
-- Ciena (CIEN) is scheduled to report earnings before the bell, with results and commentary eyed as a potential offset to broader sector softness
-- Birkenstock (BIRK) is set to report earnings before the open, while Costco (COST) is due to post results after the close
-- The November CPI report and initial jobless claims, both due at 8:30 AM ET, are expected to drive intraday volatility and provide fresh inflation and labor signals after the prior day’s Fed rate hike
-- Market participants also assess the Federal Reserve’s outlook following a recent drop in gold (@GC) prices
-- Asian shares trade mixed with gains in the Kospi, while European markets open cautiously amid the risk-off move signaled by US futures
-- No major additional large-cap US pre-market movers with explanatory reporting were identified by Bloomberg, Reuters, CNBC, or MarketWatch after 4 AM ET
+- The S&P 500 ($SPX) fell 2.91% to close at 7,046.57, the Dow Jones Industrial Average ($DJI) lost 3.13% or 1,586.58 points to 49,148.59 in its largest one-day decline since early November, the Nasdaq Composite ($COMP) fell 3.03% to 23,334.34, and the Russell 2000 (IWM) dropped 2.99% to 2,653.03
+- All 11 S&P 500 ($SPX) sectors declined, with materials down 3.9% and industrials down 3.6%, contributing to the third weekly drop in four for the major averages
+- November CPI printed at 3.7% year-over-year with core CPI at 2.9%, in line with expectations but still elevated and reinforcing market bets on further Federal Reserve rate hikes after the Fed’s December 9 move
+- Caterpillar (CAT) fell about 7.8% after Nscale paused construction on its West Virginia AI data center project for Anthropic (ANT), citing the need to secure additional funding
+- Nvidia (NVDA) declined 5.46% after disclosing a $400 million charge for excess H200 inventory following China sales restrictions, with its 10-Q also warning that AI customer financing delays could challenge infrastructure expansion
+- Broadcom (AVGO) rose about 2.0% after raising its fiscal 2027 AI semiconductor revenue forecast and issuing an upbeat outlook
+- Birkenstock (BIRK) dropped 23.1% after cutting 2027 growth guidance on a U.S. Boston reset, despite beating FY26 profit guidance
+- Costco (COST) reported earnings after the close, while Planet Labs (PL) initially fell about 17% in after-hours trading after forecasting FY2027 revenue below analyst expectations, with other smaller earnings reactions described as mixed and no moves exceeding 3% among widely followed names
