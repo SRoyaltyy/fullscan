@@ -8,7 +8,7 @@ status: open
 # Hypothesis — news / LOSS news
 
 ## WHEN
-[news] Global 1d close win rate 49.9% (n=6238).
+[news] Global 1d close win rate 49.8% (n=6327).
 
 ## ASK (counterfactual)
 Entry timing, side mix, or event taxonomy noise?
