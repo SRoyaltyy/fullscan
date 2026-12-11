@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T00:20:36.521884-05:00",
+  "generated_at": "2026-12-11T04:48:03.034744-05:00",
   "overall": "FAIL",
   "ranker_ready": false,
   "counts": {
@@ -39,6 +39,24 @@
         }
       ],
       "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for \u00b7 # Finviz homepage market digest \u2014 2026-12-11\n**Generated:** 2026-12-11T00:20:35.951089-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US stocks closed sharply lower as AI financing risks and firm inflation data reinforced expectations of further Federal Reserve tightening\n**Prior close:** SPX -2.91%  Nasdaq -3.03%  Dow -3.13%\n**SPX:** -2.91%  **Nasdaq:** -3.03%  **Dow:** -3.13%\n**Oil:** \u2014\n**CPI/Fed:** November CPI printed at 3\n**Leaders:** CAT, ANT, NVDA, AVGO, BIRK, COST, PL\n**Next session:** housing no \u00b7 retail no \u00b7 Fed yes\n**Earnings slate:** COST, PL\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-12-11\n**Clock use:** `same_morning`"
+    },
+    {
+      "key": "universe",
+      "title": "Universe labels",
+      "date": "2026-12-11",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-11T04:48:02.615801-05:00",
+      "files": [
+        {
+          "path": "data/universe/2026-12-11_membership.csv",
+          "ok": true,
+          "reason": "",
+          "size": 1052754,
+          "preview": "5536 rows \u00b7 Ticker,sector,industry,size,index,geo,beta,short,liq,rvol,vol,profit,lev,style,mom,ext,range,earn,earnsurp,analyst,theme \u00b7 A, AA, AAC, AACG, AACI"
+        }
+      ],
+      "preview": "5536 rows \u00b7 Ticker,sector,industry,size,index,geo,beta,short,liq,rvol,vol,profit,lev,style,mom,ext,range,earn,earnsurp,analyst,theme \u00b7 A, AA, AAC, AACG, AACI"
     }
   ],
   "day_board": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"
