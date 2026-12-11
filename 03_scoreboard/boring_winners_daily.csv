@@ -177,3 +177,5 @@ date,strat,side,rule,n_keep,n_add,n_drop,n_book_buy,mine_only_1d,n_bought,bought
 2026-12-09,boring_winners_overlay,sell,none,,,,,,0,,8,ALKT BNAI BTDR CSIQ FICO GRRR INDI JKS,0,,0,,,,,,0,0,0,0,book SELL ∩ fade
 2026-12-10,boring_winners_overlay,buy,blue+alarm_rebound,0.0,5.0,0.0,0.0,,5,PL RH SUNB GIII WOOF,5,ABUS DEC INSW IRON KOS,0,,5,,,,,,0,0,0,0,1d BUY walk × mined stacks: keep / drop fade / swap stack-less / add gated extras → baseline `blue` → rebound `alarm AND NOT white`
 2026-12-10,boring_winners_overlay,sell,none,,,,,,0,,0,,0,,0,,,,,,0,0,0,0,book SELL ∩ fade
+2026-12-11,boring_winners_overlay,buy,blue_white,0.0,5.0,0.0,0.0,,5,PTCT GBCI COLB CALM FMS,5,GIII PL RH SUNB WOOF,0,,5,,,,,,0,0,0,0,1d BUY walk × mined stacks: keep / drop fade / swap stack-less / add gated extras → swing `blue+white` (white only with blue)
+2026-12-11,boring_winners_overlay,sell,none,,,,,,0,,0,,0,,0,,,,,,0,0,0,0,book SELL ∩ fade
