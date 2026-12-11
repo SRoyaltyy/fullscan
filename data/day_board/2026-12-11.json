@@ -1,19 +1,18 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T04:50:52.522990-05:00",
+  "generated_at": "2026-12-11T05:18:46.986149-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
     "MISSING General predict MD `01_daily/general/2026-12-11_predict.md` \u2014 missing",
-    "MISSING News actions JSON `01_daily/news/2026-12-11_actions.json` \u2014 missing",
     "MISSING News judge MD `01_daily/news/2026-12-11_judge.md` \u2014 missing",
-    "MISSING Weather JSON `01_daily/weather/2026-12-11_weather.json` \u2014 missing",
+    "FAIL Weather JSON `01_daily/weather/2026-12-11_weather.json` \u2014 yields_unknown",
     "MISSING AB checklist enriched `data/ab_checklist/2026-12-11_ab_checklist_enriched.csv` \u2014 missing"
   ],
   "counts": {
     "ok": 2,
-    "partial": 2,
-    "fail": 4,
+    "partial": 3,
+    "fail": 3,
     "n": 8
   },
   "processes": [
@@ -185,7 +184,7 @@
       "inputs_ready": true,
       "n_req_ok": 2,
       "n_req": 9,
-      "n_opt_ok": 1,
+      "n_opt_ok": 2,
       "n_opt": 14,
       "files": [
         {
@@ -296,11 +295,16 @@
           "name": "News actions JSON",
           "path": "01_daily/news/2026-12-11_actions.json",
           "role": "optional",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "OK",
+          "reason": "",
+          "size": 65421,
+          "said": "89 ticker actions \u00b7 6 events \u00b7 4720 headlines \u00b7 COP BUY, EOG BUY, SM BUY, CHRD BUY, HPK BUY, KOS BUY, OXY BUY, FANG BUY",
+          "bullets": [
+            "BUY COP",
+            "BUY EOG",
+            "BUY SM",
+            "BUY CHRD"
+          ]
         },
         {
           "key": "general",
@@ -331,8 +335,8 @@
           "role": "required",
           "status": "OK",
           "reason": "all_ok=False",
-          "size": 7575,
-          "said": "all_ok=False \u00b7 sectors 0/11 \u00b7 18 fail",
+          "size": 7589,
+          "said": "all_ok=False \u00b7 sectors 0/11 \u00b7 20 fail",
           "bullets": [
             "general_predict:missing",
             "events:missing",
@@ -520,15 +524,19 @@
           "name": "Weather JSON",
           "path": "01_daily/weather/2026-12-11_weather.json",
           "role": "required",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "FAIL",
+          "reason": "yields_unknown",
+          "size": 9521,
+          "said": "yields_unknown \u00b7 hostile 5 \u00b7 neutral 6",
+          "bullets": [
+            "hostile: Consumer Cyclical, Financial, Industrials, Real Estate, Technology"
+          ]
         }
       ],
-      "said": "",
-      "bullets": []
+      "said": "hostile 5 \u00b7 neutral 6",
+      "bullets": [
+        "hostile: Consumer Cyclical, Financial, Industrials, Real Estate, Technology"
+      ]
     },
     {
       "key": "ab",
@@ -572,7 +580,7 @@
       "name": "Catalyst dossiers",
       "yaml": "catalyst_daily.yml",
       "status": "FAIL",
-      "inputs_ready": false,
+      "inputs_ready": true,
       "n_req_ok": 0,
       "n_req": 0,
       "n_opt_ok": 0,
@@ -583,11 +591,16 @@
           "name": "News actions JSON",
           "path": "01_daily/news/2026-12-11_actions.json",
           "role": "input",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "OK",
+          "reason": "",
+          "size": 65421,
+          "said": "89 ticker actions \u00b7 6 events \u00b7 4720 headlines \u00b7 COP BUY, EOG BUY, SM BUY, CHRD BUY, HPK BUY, KOS BUY, OXY BUY, FANG BUY",
+          "bullets": [
+            "BUY COP",
+            "BUY EOG",
+            "BUY SM",
+            "BUY CHRD"
+          ]
         },
         {
           "key": "in_digest",
@@ -609,23 +622,37 @@
           "name": "Catalyst dossiers JSON",
           "path": "01_daily/catalyst/2026-12-11_dossiers.json",
           "role": "optional",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "FAIL",
+          "reason": "zero usable dossiers (n=6)",
+          "size": 2069,
+          "said": "zero usable dossiers (n=6) \u00b7 0/6 usable \u00b7 Grok \u2192 DeepSeek \u00b7 ORCL, UNH, CVS, OSCR, PGNY, SGHC",
+          "bullets": [
+            "ORCL: OpenClaw and DeepSeek both returned empty for CATALYST STEP1 ORCL",
+            "UNH: OpenClaw and DeepSeek both returned empty for CATALYST STEP1 UNH",
+            "CVS: OpenClaw and DeepSeek both returned empty for CATALYST STEP1 CVS",
+            "OSCR: OpenClaw and DeepSeek both returned empty for CATALYST STEP1 OSCR"
+          ]
         }
       ],
-      "said": "",
-      "bullets": []
+      "said": "89 ticker actions \u00b7 6 events \u00b7 4720 headlines \u00b7 COP BUY, EOG BUY, SM BUY, CHRD BUY, HPK BUY, KOS BUY, OXY BUY, FANG BUY",
+      "bullets": [
+        "BUY COP",
+        "BUY EOG",
+        "BUY SM",
+        "BUY CHRD",
+        "BUY HPK",
+        "BUY KOS",
+        "BUY OXY",
+        "BUY FANG"
+      ]
     },
     {
       "key": "stock_book",
       "name": "Stock Book ALL",
       "yaml": "stock_book_all.yml",
-      "status": "FAIL",
+      "status": "PARTIAL",
       "inputs_ready": false,
-      "n_req_ok": 0,
+      "n_req_ok": 1,
       "n_req": 4,
       "n_opt_ok": 1,
       "n_opt": 4,
@@ -657,11 +684,16 @@
           "name": "News actions JSON",
           "path": "01_daily/news/2026-12-11_actions.json",
           "role": "input",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "OK",
+          "reason": "",
+          "size": 65421,
+          "said": "89 ticker actions \u00b7 6 events \u00b7 4720 headlines \u00b7 COP BUY, EOG BUY, SM BUY, CHRD BUY, HPK BUY, KOS BUY, OXY BUY, FANG BUY",
+          "bullets": [
+            "BUY COP",
+            "BUY EOG",
+            "BUY SM",
+            "BUY CHRD"
+          ]
         },
         {
           "key": "in_digest",
@@ -694,11 +726,13 @@
           "name": "Weather JSON",
           "path": "01_daily/weather/2026-12-11_weather.json",
           "role": "input",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "FAIL",
+          "reason": "yields_unknown",
+          "size": 9521,
+          "said": "yields_unknown \u00b7 hostile 5 \u00b7 neutral 6",
+          "bullets": [
+            "hostile: Consumer Cyclical, Financial, Industrials, Real Estate, Technology"
+          ]
         },
         {
           "key": "in_ab",
@@ -716,11 +750,13 @@
           "name": "Join ranked CSV",
           "path": "data/join/2026-12-11_ranked.csv",
           "role": "required",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "OK",
+          "reason": "rows=5536",
+          "size": 2154807,
+          "said": "217 rows",
+          "bullets": [
+            "LLY, SUPN, TTE, REGN, QNST, FRO, ONC, ANIP"
+          ]
         },
         {
           "key": "peers",
@@ -792,8 +828,10 @@
           "bullets": []
         }
       ],
-      "said": "",
-      "bullets": []
+      "said": "217 rows",
+      "bullets": [
+        "LLY, SUPN, TTE, REGN, QNST"
+      ]
     },
     {
       "key": "publish",
@@ -867,7 +905,12 @@
     "general": {},
     "sectors": {},
     "news": {},
-    "weather": {}
+    "weather": {
+      "said": "hostile 5 \u00b7 neutral 6",
+      "bullets": [
+        "hostile: Consumer Cyclical, Financial, Industrials, Real Estate, Technology"
+      ]
+    }
   },
   "lands": [
     {
@@ -976,6 +1019,31 @@
         }
       ],
       "preview": "keys: date, generated_at, phase, export, n_tickers, sectors, industries, hot, cold, overrides, themes, theme_tape \u00b7 # MAP HEAT \u2014 2026-12-11\nExport `finviz_2026-12-08.csv` \u00b7 11786 names \u00b7 generated 2026-12-11T04:50:52.129055-05:00"
+    },
+    {
+      "key": "news_actions",
+      "title": "News actions",
+      "date": "2026-12-11",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-11T05:18:46.601925-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-12-11_actions.json",
+          "ok": true,
+          "reason": "",
+          "size": 65421,
+          "preview": "keys: generated_at, hours, raw_headlines, news_source, news_mode, unique_events, universe_rows, interactions, reasoned_events, edge_actions, ticker_actions, judge_tickers"
+        },
+        {
+          "path": "01_daily/news/2026-12-11_actions.md",
+          "ok": true,
+          "reason": "",
+          "size": 14018,
+          "preview": "# News \u2192 Actions v4 (full framework) \u2014 2026-12-11T05:18:46.579176-05:00\nraw=4720 unique_events=6 tickers=89"
+        }
+      ],
+      "preview": "keys: generated_at, hours, raw_headlines, news_source, news_mode, unique_events, universe_rows, interactions, reasoned_events, edge_actions, ticker_actions, judge_tickers \u00b7 # News \u2192 Actions v4 (full framework) \u2014 2026-12-11T05:18:46.579176-05:00\nraw=4720 unique_events=6 tickers=89"
     }
   ],
   "href": {
