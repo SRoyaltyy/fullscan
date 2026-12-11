@@ -2,7 +2,7 @@
  "strategy": "updown_rel1_hv_v1",
  "label": "paper only \u2014 failed multiple-testing haircut (t 2.02 vs 3.37)",
  "days_locked": 46,
- "days_realized": 44,
+ "days_realized": 45,
  "days_missed": 0,
  "missed_dates": [],
  "rule": {
@@ -11,29 +11,29 @@
   "missed": "Missed days (not frozen before 09:25 ET) are recorded in MISSED.jsonl, never back-filled, and earn nothing."
  },
  "gross": {
-  "cum": 0.1226639237,
-  "mean_bp": 31.766109212,
-  "t_nw": 0.8253004322
+  "cum": 0.1282488708,
+  "mean_bp": 32.1656906577,
+  "t_nw": 0.8525094605
  },
  "net5": {
-  "cum": 0.0586057486,
-  "mean_bp": 18.416109212,
-  "t_nw": 0.4760877749
+  "cum": 0.0624956253,
+  "mean_bp": 18.8234684355,
+  "t_nw": 0.4963872407
  },
  "net10": {
-  "cum": -0.0018788564,
-  "mean_bp": 5.066109212,
-  "t_nw": 0.1303125229
+  "cum": 0.000491011,
+  "mean_bp": 5.4812462133,
+  "t_nw": 0.143812436
  },
  "net15": {
-  "cum": -0.0589846948,
-  "mean_bp": -8.283890788,
-  "t_nw": -0.2120071719
+  "cum": -0.0579739238,
+  "mean_bp": -7.8609760089,
+  "t_nw": -0.2051975122
  },
  "hedged_net10": {
-  "cum": -0.0834210674,
-  "mean_bp": -15.3697494714,
-  "t_nw": -0.3941693951
+  "cum": -0.0860685156,
+  "mean_bp": -15.6648883913,
+  "t_nw": -0.410871191
  },
  "iwm_oo1": {
   "cum": null,
@@ -41,14 +41,14 @@
   "t_nw": null
  },
  "rand_med_net10": {
-  "cum": -0.1458043611,
-  "mean_bp": -35.7520875636,
-  "t_nw": -66.0599215888
+  "cum": -0.1487785726,
+  "mean_bp": -35.7313490702,
+  "t_nw": -68.6081176095
  },
  "best_stock": "TTMI",
- "best_stock_contrib": 0.0224140006,
- "net10_ex_best_cum": -0.0232197303,
- "mean_turnover": 2.67,
- "status": "collecting (44 realized days; kill check from day 20/60, promotion review not before day 120)",
+ "best_stock_contrib": 0.0226907829,
+ "net10_ex_best_cum": -0.021170867,
+ "mean_turnover": 2.6684444444,
+ "status": "collecting (45 realized days; kill check from day 20/60, promotion review not before day 120)",
  "killed": false
 }
