@@ -1819,6 +1819,14 @@
       "workflow": "Finviz ALL (GH-hosted Elite)",
       "run_id": "48578331469",
       "manifest": "research/input_freeze/2026-12-10/manifest.json"
+    },
+    {
+      "path": "01_daily/2026-12-10_preopen_qc.json",
+      "at": "2026-12-10T22:23:04-05:00",
+      "commit_msg": "auto: pre-open leftover sweep [2026-12-11_0322]",
+      "workflow": "Pre-Open ALL (predictive one-shot)",
+      "run_id": "48701892058",
+      "manifest": "research/input_freeze/2026-12-10/manifest.json"
     }
   ]
 }
