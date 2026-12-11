@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-11T16:54:12-05:00",
+  "updated_at": "2026-12-11T17:04:00-05:00",
   "runs": [
+    {
+      "date": "2026-12-02",
+      "workflow": "preopen",
+      "file": "2026-12-02_preopen.json",
+      "updated_at": "2026-12-02T02:58:05-05:00"
+    },
     {
       "date": "2026-12-02",
       "workflow": "homepage_digest",
@@ -218,12 +224,6 @@
       "updated_at": "2026-12-11T06:15:10-05:00"
     },
     {
-      "date": "2026-12-11",
-      "workflow": "factor_mine",
-      "file": "2026-12-11_factor_mine.json",
-      "updated_at": "2026-12-11T10:05:08-05:00"
-    },
-    {
       "date": "2026-12-09",
       "workflow": "postclose",
       "file": "2026-12-09_postclose.json",
@@ -233,13 +233,13 @@
       "date": "2026-12-10",
       "workflow": "postclose",
       "file": "2026-12-10_postclose.json",
-      "updated_at": "2026-12-11T16:50:54-05:00"
+      "updated_at": "2026-12-11T15:15:00-05:00"
     },
     {
       "date": "2026-12-11",
-      "workflow": "postclose",
-      "file": "2026-12-11_postclose.json",
-      "updated_at": "2026-12-11T16:54:12-05:00"
+      "workflow": "factor_mine",
+      "file": "2026-12-11_factor_mine.json",
+      "updated_at": "2026-12-11T17:04:00-05:00"
     }
   ]
 }
