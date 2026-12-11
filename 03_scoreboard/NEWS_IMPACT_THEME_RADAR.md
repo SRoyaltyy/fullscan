@@ -21,12 +21,12 @@ Rubric hit rates count a call only when q5=impulse, direction in {up, down}, tra
 | non-weather | 35053 |
 | reaction-in-title (killed by the router) | 1462 |
 | impulse + up/down + listed | 18254 |
-| graded articles 0-1d | 2154 |
+| graded articles 0-1d | 2155 |
 | graded articles 2d | 2151 |
-| graded articles 3d | 2140 |
-| graded articles 4d | 2119 |
-| graded articles 5d | 2097 |
-| graded articles 1-4w | 12493 |
+| graded articles 3d | 2151 |
+| graded articles 4d | 2140 |
+| graded articles 5d | 2117 |
+| graded articles 1-4w | 12697 |
 
 ## Hit rates
 
@@ -34,12 +34,12 @@ Rubric column skips long-horizon classes on 0-1d and 2-5d. Broad column keeps th
 
 | horizon | rubric hits | rubric n | rubric rate | broad hits | broad n | broad rate |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 0-1d | 1932 | 3913 | 1932/3913 = 49.4% | 9757 | 19933 | 9757/19933 = 48.9% |
-| 2d | 1881 | 3907 | 1881/3907 = 48.1% | 9925 | 19920 | 9925/19920 = 49.8% |
-| 3d | 1790 | 3873 | 1790/3873 = 46.2% | 9849 | 19862 | 9849/19862 = 49.6% |
-| 4d | 1810 | 3851 | 1810/3851 = 47.0% | 9836 | 19787 | 9836/19787 = 49.7% |
-| 5d | 1818 | 3822 | 1818/3822 = 47.6% | 9746 | 19718 | 9746/19718 = 49.4% |
-| 1-4w | 8541 | 18185 | 8541/18185 = 47.0% | — | — | — |
+| 0-1d | 1932 | 3914 | 1932/3914 = 49.4% | 9756 | 19935 | 9756/19935 = 48.9% |
+| 2d | 1882 | 3907 | 1882/3907 = 48.2% | 9926 | 19921 | 9926/19921 = 49.8% |
+| 3d | 1818 | 3907 | 1818/3907 = 46.5% | 9881 | 19919 | 9881/19919 = 49.6% |
+| 4d | 1818 | 3873 | 1818/3873 = 46.9% | 9867 | 19861 | 9867/19861 = 49.7% |
+| 5d | 1831 | 3847 | 1831/3847 = 47.6% | 9772 | 19778 | 9772/19778 = 49.4% |
+| 1-4w | 8662 | 18436 | 8662/18436 = 47.0% | — | — | — |
 
 ## Convergence / clash ledger
 
@@ -59,8 +59,8 @@ Hit rates grade the entity once per session. Converge uses that side. Clash uses
 
 | bucket | 0-1d | 2d | 3d | 4d | 5d |
 | --- | --- | --- | --- | --- | --- |
-| singleton | 975/2047 = 47.6% | 1006/2047 = 49.1% | 973/2031 = 47.9% | 977/2013 = 48.5% | 987/1993 = 49.5% |
-| converge | 108/209 = 51.7% | 90/209 = 43.1% | 97/209 = 46.4% | 94/208 = 45.2% | 93/205 = 45.4% |
+| singleton | 975/2047 = 47.6% | 1007/2047 = 49.2% | 985/2047 = 48.1% | 985/2031 = 48.5% | 993/2011 = 49.4% |
+| converge | 108/209 = 51.7% | 90/209 = 43.1% | 97/209 = 46.4% | 94/209 = 45.0% | 96/208 = 46.2% |
 | clash | 6/17 = 35.3% | 8/17 = 47.1% | 11/17 = 64.7% | 6/17 = 35.3% | 6/17 = 35.3% |
 
 ### Top converge names
@@ -133,8 +133,8 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 
 ### 2d
 
-- ≥5% and <10%: **1954**
-- ≥10%: **1266**
+- ≥5% and <10%: **1955**
+- ≥10%: **1267**
 
 | threshold | ticker | date | ret | class | title |
 | --- | --- | --- | ---: | --- | --- |
@@ -163,12 +163,12 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | ≥10% | ABCL | 2026-08-06 | +61.31% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | ABCL | 2026-08-06 | +61.31% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | PMI | 2026-08-20 | +60.31% | print_vs_priced | Picard Medical Reports Second Quarter 2026 Financial Results |
-| … | | | | | 3195 more in the JSON |
+| … | | | | | 3197 more in the JSON |
 
 ### 3d
 
-- ≥5% and <10%: **2091**
-- ≥10%: **1523**
+- ≥5% and <10%: **2092**
+- ≥10%: **1545**
 
 | threshold | ticker | date | ret | class | title |
 | --- | --- | --- | ---: | --- | --- |
@@ -197,12 +197,12 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | ≥10% | ABCL | 2026-08-06 | +68.57% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | ABCL | 2026-08-06 | +68.57% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | ABCL | 2026-08-06 | +68.57% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
-| … | | | | | 3589 more in the JSON |
+| … | | | | | 3612 more in the JSON |
 
 ### 4d
 
-- ≥5% and <10%: **2216**
-- ≥10%: **1774**
+- ≥5% and <10%: **2222**
+- ≥10%: **1782**
 
 | threshold | ticker | date | ret | class | title |
 | --- | --- | --- | ---: | --- | --- |
@@ -231,12 +231,12 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | ≥10% | ABCL | 2026-08-06 | +78.84% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | ABCL | 2026-08-06 | +78.84% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | SECZ | 2026-09-18 | +77.36% | market_structure | Robinhood Rises as the SEC Clears Tokenized Stocks |
-| … | | | | | 3965 more in the JSON |
+| … | | | | | 3979 more in the JSON |
 
 ### 5d
 
-- ≥5% and <10%: **2347**
-- ≥10%: **1951**
+- ≥5% and <10%: **2352**
+- ≥10%: **1957**
 
 | threshold | ticker | date | ret | class | title |
 | --- | --- | --- | ---: | --- | --- |
@@ -265,7 +265,7 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | ≥10% | SSG | 2026-09-01 | +82.03% | print_vs_priced | Shaver Shop Group Ltd (ASX:SSG) (FY 2026) Earnings Call Highlights: Record Sales and Margins ... |
 | ≥10% | ZJYL | 2026-11-03 | +80.69% | peer_spill | Jin Medical Supports the 12th Jiangsu Provincial Games for Persons with Disabilities with Professional Wheelch |
 | ≥10% | PARA | 2026-11-04 | -77.50% | dilution | Parabolic Technologies, Inc. Announces Pricing of $13.5 Million Underwritten Public Offering |
-| … | | | | | 4273 more in the JSON |
+| … | | | | | 4284 more in the JSON |
 
 ## AMRX
 
@@ -285,7 +285,7 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | 4d | +4.27% agree=True |
 | 5d | +8.12% agree=True |
 | 1-4w | +2.11% agree=True |
-| note | window open (1-6m not elapsed; through 2026-12-09) |
+| note | window open (1-6m not elapsed; through 2026-12-10) |
 
 Friday 2026-09-18 16:01 is after the cash close. Entry is Monday 2026-09-21 open→close for 0-1d, never Friday cash. Published at/after 09:30 ET (09:30+30m included) waits for the next RTH.
 
