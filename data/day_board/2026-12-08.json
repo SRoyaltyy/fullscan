@@ -1492,6 +1492,22 @@
       "workflow": "A+B1 Checklist (liquid universe)",
       "run_id": "48516470489",
       "manifest": "research/input_freeze/2026-12-08/manifest.json"
+    },
+    {
+      "path": "data/ab_checklist/2026-12-08_ab_checklist.csv",
+      "at": "2026-12-11T04:53:55-05:00",
+      "commit_msg": "chore: ab checklist 2026-12-11",
+      "workflow": "A+B1 Checklist (liquid universe)",
+      "run_id": "48755866926",
+      "manifest": "research/input_freeze/2026-12-08/manifest.json"
+    },
+    {
+      "path": "data/ab_checklist/2026-12-08_ab_checklist_enriched.csv",
+      "at": "2026-12-11T04:53:55-05:00",
+      "commit_msg": "chore: ab checklist 2026-12-11",
+      "workflow": "A+B1 Checklist (liquid universe)",
+      "run_id": "48755866926",
+      "manifest": "research/input_freeze/2026-12-08/manifest.json"
     }
   ]
 }
