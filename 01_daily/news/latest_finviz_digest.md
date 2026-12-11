@@ -1,12 +1,12 @@
 # Finviz Daily Digest — 2026-12-11
 
-_Generated 2026-12-11T04:48:48.342214-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
+_Generated 2026-12-11T11:25:38.711445-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
 
 ## Major indices (live quote page)
 
 - **S&P 500 (SPY)**: S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes  NVDA, AFRM, HIMS, CAT In Focus
 - **Nasdaq-100 (QQQ)**: Fed Day: Higher Rates, Same AI Habit
-- **Dow Jones (DIA)**: S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes  NVDA, AFRM, HIMS, CAT In Focus
+- **Dow Jones (DIA)**: Pre-Markets Fight for Gains After Big Thursday Selloff
 - **Russell 2000 (IWM)**: Autocallable ETFs: 15% Yields, But What's the Catch?
 
 ## High-signal ticker digests (ranked)
