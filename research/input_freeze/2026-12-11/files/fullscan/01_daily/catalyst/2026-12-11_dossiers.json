@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T04:46:28.557721-05:00",
+  "max_n": 8,
+  "routing": "Grok \u2192 DeepSeek",
+  "grok": true,
+  "deepseek_fallback": true,
+  "gemini": false,
+  "n_targets": 6,
+  "n_ok": 0,
+  "status": "FAIL",
+  "targets": [
+    {
+      "ticker": "ORCL",
+      "role": "earnings",
+      "why": "earnings AMC"
+    },
+    {
+      "ticker": "UNH",
+      "role": "override_captain",
+      "why": "OVERRIDE Healthcare Plans"
+    },
+    {
+      "ticker": "CVS",
+      "role": "override_captain",
+      "why": "OVERRIDE Healthcare Plans"
+    },
+    {
+      "ticker": "OSCR",
+      "role": "override_captain",
+      "why": "OVERRIDE Healthcare Plans"
+    },
+    {
+      "ticker": "PGNY",
+      "role": "override_captain",
+      "why": "OVERRIDE Healthcare Plans"
+    },
+    {
+      "ticker": "SGHC",
+      "role": "override_captain",
+      "why": "OVERRIDE Gambling"
+    }
+  ],
+  "dossiers": [
+    {
+      "ticker": "ORCL",
+      "role": "earnings",
+      "why": "earnings AMC",
+      "error": "OpenClaw and DeepSeek both returned empty for CATALYST STEP1 ORCL"
+    },
+    {
+      "ticker": "UNH",
+      "role": "override_captain",
+      "why": "OVERRIDE Healthcare Plans",
+      "error": "OpenClaw and DeepSeek both returned empty for CATALYST STEP1 UNH"
+    },
+    {
+      "ticker": "CVS",
+      "role": "override_captain",
+      "why": "OVERRIDE Healthcare Plans",
+      "error": "OpenClaw and DeepSeek both returned empty for CATALYST STEP1 CVS"
+    },
+    {
+      "ticker": "OSCR",
+      "role": "override_captain",
+      "why": "OVERRIDE Healthcare Plans",
+      "error": "OpenClaw and DeepSeek both returned empty for CATALYST STEP1 OSCR"
+    },
+    {
+      "ticker": "PGNY",
+      "role": "override_captain",
+      "why": "OVERRIDE Healthcare Plans",
+      "error": "OpenClaw and DeepSeek both returned empty for CATALYST STEP1 PGNY"
+    },
+    {
+      "ticker": "SGHC",
+      "role": "override_captain",
+      "why": "OVERRIDE Gambling",
+      "error": "OpenClaw and DeepSeek both returned empty for CATALYST STEP2 SGHC"
+    }
+  ]
+}

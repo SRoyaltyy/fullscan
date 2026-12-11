@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T00:20:35.951089-05:00",
+  "timezone": "America/New_York",
+  "source": "live",
+  "source_url": "https://finviz.com/",
+  "archive_snapshot_ts": null,
+  "archive_snapshot_at": null,
+  "archive_url": null,
+  "clock_legal": true,
+  "clock_same_morning": true,
+  "clock_use": "same_morning",
+  "clock_legal_for": "2026-12-11",
+  "clock_rule": "Live: Generated must be before 09:30 ET on this date or leave missing. Wayback: capture before 09:30 ET that day is legal for that morning's Pre-Open. Afternoon Wayback is legal for the NEXT session open only (prior-day close recap), marked by clock_legal_for. Gaps stay gaps. Capture only — not tape_anchor / predict / #210.",
+  "kind": "finviz_homepage_market_digest",
+  "represents": "Finviz homepage market-day prose. Same-morning Pre-Open when Generated is before 09:30 ET; afternoon Wayback is a prior-day close recap legal for the next session only. Not quote-page ticker blurbs.",
+  "error": null,
+  "headline": "US stocks closed sharply lower as AI financing risks and firm inflation data reinforced expectations of further Federal Reserve tightening",
+  "raw_text": "- The S&P 500 ($SPX) fell 2.91% to close at 7,046.57, the Dow Jones Industrial Average ($DJI) lost 3.13% or 1,586.58 points to 49,148.59 in its largest one-day decline since early November, the Nasdaq Composite ($COMP) fell 3.03% to 23,334.34, and the Russell 2000 (IWM) dropped 2.99% to 2,653.03\n- All 11 S&P 500 ($SPX) sectors declined, with materials down 3.9% and industrials down 3.6%, contributing to the third weekly drop in four for the major averages\n- November CPI printed at 3.7% year-over-year with core CPI at 2.9%, in line with expectations but still elevated and reinforcing market bets on further Federal Reserve rate hikes after the Fed’s December 9 move\n- Caterpillar (CAT) fell about 7.8% after Nscale paused construction on its West Virginia AI data center project for Anthropic (ANT), citing the need to secure additional funding\n- Nvidia (NVDA) declined 5.46% after disclosing a $400 million charge for excess H200 inventory following China sales restrictions, with its 10-Q also warning that AI customer financing delays could challenge infrastructure expansion\n- Broadcom (AVGO) rose about 2.0% after raising its fiscal 2027 AI semiconductor revenue forecast and issuing an upbeat outlook\n- Birkenstock (BIRK) dropped 23.1% after cutting 2027 growth guidance on a U.S. Boston reset, despite beating FY26 profit guidance\n- Costco (COST) reported earnings after the close, while Planet Labs (PL) initially fell about 17% in after-hours trading after forecasting FY2027 revenue below analyst expectations, with other smaller earnings reactions described as mixed and no moves exceeding 3% among widely followed names",
+  "raw_summary_md": "- The **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) fell 2.91% to close at 7,046.57, the **Dow Jones Industrial Average** ([$DJI](https://finviz.com/index/DJI?p=d)) lost **3.13%** or 1,586.58 points to 49,148.59 in its largest one-day decline since early November, the **Nasdaq Composite** ([$COMP](https://finviz.com/index/COMP?p=d)) fell 3.03% to 23,334.34, and the **Russell 2000** ([IWM](https://finviz.com/quote?t=IWM)) dropped 2.99% to 2,653.03\n- **All 11** **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) sectors declined, with materials down 3.9% and industrials down 3.6%, contributing to the **third weekly drop** in four for the major averages\n- November CPI printed at **3.7%** year-over-year with core CPI at 2.9%, in line with expectations but still elevated and reinforcing market bets on **further Federal Reserve rate hikes** after the Fed’s December 9 move\n- **Caterpillar** ([CAT](https://finviz.com/quote?t=CAT)) fell about **7.8%** after Nscale **paused construction** on its West Virginia AI data center project for **Anthropic** ([ANT](https://finviz.com/quote?t=ANT)), citing the need to secure additional funding\n- **Nvidia** ([NVDA](https://finviz.com/quote?t=NVDA)) declined **5.46%** after disclosing a **$400 million charge** for excess H200 inventory following China sales restrictions, with its 10-Q also warning that AI customer financing delays could challenge infrastructure expansion\n- **Broadcom** ([AVGO](https://finviz.com/quote?t=AVGO)) rose about **2.0%** after raising its fiscal 2027 **AI semiconductor revenue forecast** and issuing an upbeat outlook\n- **Birkenstock** ([BIRK](https://finviz.com/quote?t=BIRK)) dropped **23.1%** after **cutting 2027 growth guidance** on a U.S. Boston reset, despite beating FY26 profit guidance\n- **Costco** ([COST](https://finviz.com/quote?t=COST)) reported earnings after the close, while **Planet Labs** ([PL](https://finviz.com/quote?t=PL)) initially fell about **17%** in after-hours trading after forecasting FY2027 revenue **below analyst expectations**, with other smaller earnings reactions described as mixed and no moves exceeding 3% among widely followed names",
+  "index_moves": [
+    {
+      "name": "S&P 500",
+      "code": "SPX",
+      "change_pct": -2.91,
+      "verb": "fell"
+    },
+    {
+      "name": "Dow Jones Industrial Average",
+      "code": "DJI",
+      "change_pct": -3.13,
+      "verb": "lost"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "code": "COMP",
+      "change_pct": -3.03,
+      "verb": "fell"
+    },
+    {
+      "name": "Russell 2000",
+      "code": "RUT",
+      "change_pct": -2.99,
+      "verb": "dropped"
+    }
+  ],
+  "oil": null,
+  "cpi": {
+    "text": "November CPI printed at 3",
+    "hotter": false
+  },
+  "fed_odds": null,
+  "named_tickers": [
+    "CAT",
+    "ANT",
+    "NVDA",
+    "AVGO",
+    "BIRK",
+    "COST",
+    "PL"
+  ],
+  "named_leaders": [
+    "CAT",
+    "ANT",
+    "NVDA",
+    "AVGO",
+    "BIRK",
+    "COST",
+    "PL"
+  ],
+  "calendar": [
+    "November CPI printed at 3.7% year-over-year with core CPI at 2.9%, in line with expectations but still elevated and reinforcing market bets on further Federal Reserve rate hikes after the Fed’s December 9 move"
+  ],
+  "prior_close": {
+    "spx": -2.91,
+    "nasdaq": -3.03,
+    "dow": -3.13
+  },
+  "cpi_fed": {
+    "cpi": {
+      "text": "November CPI printed at 3",
+      "hotter": false
+    },
+    "fed_odds": null
+  },
+  "next_session_calendar": {
+    "housing": false,
+    "retail": false,
+    "fed": true,
+    "bullets": [
+      "November CPI printed at 3.7% year-over-year with core CPI at 2.9%, in line with expectations but still elevated and reinforcing market bets on further Federal Reserve rate hikes after the Fed’s December 9 move"
+    ],
+    "text": "November CPI printed at 3.7% year-over-year with core CPI at 2.9%, in line with expectations but still elevated and reinforcing market bets on further Federal Reserve rate hikes after the Fed’s December 9 move"
+  },
+  "earnings_slate": {
+    "tickers": [
+      "COST",
+      "PL"
+    ],
+    "text": "Costco (COST) reported earnings after the close, while Planet Labs (PL) initially fell about 17% in after-hours trading after forecasting FY2027 revenue below analyst expectations, with other smaller earnings reactions described as mixed and no moves exceeding 3% among widely followed names"
+  },
+  "geo_grain": {
+    "geo": false,
+    "grain": false,
+    "flags": [],
+    "text": ""
+  },
+  "finviz_id": 365475,
+  "finviz_ticker": "$MARKET",
+  "finviz_published_at": "2026-12-10T20:36:33.307",
+  "finviz_source": "market_summary",
+  "finviz_sentiment": "bad"
+}

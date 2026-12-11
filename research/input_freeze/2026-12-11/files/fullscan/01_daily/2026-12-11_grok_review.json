@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T04:50:52.193593-05:00",
+  "ok": false,
+  "fails": [
+    {
+      "path": "(review)",
+      "reason": "empty_review_reply"
+    }
+  ],
+  "notes": "Grok returned an empty review",
+  "prompt_chars": 44920,
+  "reply_chars": 0,
+  "reviewer": "grok-4.6-text"
+}
