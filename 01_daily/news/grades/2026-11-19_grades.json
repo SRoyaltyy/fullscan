@@ -2602,14 +2602,14 @@
       "window_through": "2026-12-10",
       "trading_days_elapsed": 14,
       "complete": true,
-      "latest_close": 18.325,
-      "current_return_pct": 2.37,
+      "latest_close": 18.33,
+      "current_return_pct": 2.4,
       "horizon_returns_pct": {
         "1d": -6.7,
         "3d": -2.79,
         "5d": 0.56,
         "10d": 0.84,
-        "14d": 2.37
+        "14d": 2.4
       },
       "mfe_pct": 6.09,
       "mfe_day": "2026-12-03",

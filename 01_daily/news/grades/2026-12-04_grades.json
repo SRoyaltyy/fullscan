@@ -546,7 +546,7 @@
         "1d": 6.2,
         "3d": 8.51
       },
-      "mfe_pct": 14.73,
+      "mfe_pct": 14.72,
       "mfe_day": "2026-12-10",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-04"
@@ -2501,8 +2501,8 @@
       "window_through": "2026-12-10",
       "trading_days_elapsed": 4,
       "complete": false,
-      "latest_close": 18.325,
-      "current_return_pct": 3.18,
+      "latest_close": 18.33,
+      "current_return_pct": 3.21,
       "horizon_returns_pct": {
         "1d": 0.17,
         "3d": 4.5

@@ -1586,8 +1586,8 @@
       "window_through": "2026-12-10",
       "trading_days_elapsed": 7,
       "complete": false,
-      "latest_close": 18.325,
-      "current_return_pct": 2.78,
+      "latest_close": 18.33,
+      "current_return_pct": 2.8,
       "horizon_returns_pct": {
         "1d": 1.63,
         "3d": 1.23,
