@@ -24401,8 +24401,8 @@
  "summary": {
   "strategy": "updown_rel1_hv_v1",
   "label": "paper only \u2014 failed multiple-testing haircut (t 2.02 vs 3.37)",
-  "days_locked": 46,
-  "days_realized": 45,
+  "days_locked": 47,
+  "days_realized": 46,
   "days_missed": 0,
   "missed_dates": [],
   "rule": {
@@ -24411,29 +24411,29 @@
    "missed": "Missed days (not frozen before 09:25 ET) are recorded in MISSED.jsonl, never back-filled, and earn nothing."
   },
   "gross": {
-   "cum": 0.1282488708,
-   "mean_bp": 32.1656906577,
-   "t_nw": 0.8525094605
+   "cum": 0.0971717199,
+   "mean_bp": 25.478482495,
+   "t_nw": 0.6990683065
   },
   "net5": {
-   "cum": 0.0624956253,
-   "mean_bp": 18.8234684355,
-   "t_nw": 0.4963872407
+   "cum": 0.0319103677,
+   "mean_bp": 12.1567433646,
+   "t_nw": 0.3320264938
   },
   "net10": {
-   "cum": 0.000491011,
-   "mean_bp": 5.4812462133,
-   "t_nw": 0.143812436
+   "cum": -0.0295516354,
+   "mean_bp": -1.1649957658,
+   "t_nw": -0.0316712268
   },
   "net15": {
-   "cum": -0.0579739238,
-   "mean_bp": -7.8609760089,
-   "t_nw": -0.2051975122
+   "cum": -0.0874306703,
+   "mean_bp": -14.4867348963,
+   "t_nw": -0.3919878046
   },
   "hedged_net10": {
-   "cum": -0.0860685156,
-   "mean_bp": -15.6648883913,
-   "t_nw": -0.410871191
+   "cum": -0.1431253066,
+   "mean_bp": -29.067744705,
+   "t_nw": -0.7740927761
   },
   "iwm_oo1": {
    "cum": null,
@@ -24441,15 +24441,15 @@
    "t_nw": null
   },
   "rand_med_net10": {
-   "cum": -0.1487785726,
-   "mean_bp": -35.7313490702,
-   "t_nw": -68.6081176095
+   "cum": -0.1518855008,
+   "mean_bp": -35.7480512031,
+   "t_nw": -69.8857390955
   },
   "best_stock": "TTMI",
   "best_stock_contrib": 0.0226907829,
-  "net10_ex_best_cum": -0.021170867,
-  "mean_turnover": 2.6684444444,
-  "status": "collecting (45 realized days; kill check from day 20/60, promotion review not before day 120)",
+  "net10_ex_best_cum": -0.0505630527,
+  "mean_turnover": 2.6643478261,
+  "status": "collecting (46 realized days; kill check from day 20/60, promotion review not before day 120)",
   "killed": false
  },
  "realized_cols": [
@@ -25808,30 +25808,60 @@
    "2026-12-10",
    50,
    50,
-   0.0,
+   -0.027544588,
    2.6,
    -0.94645223,
-   -0.0048239462,
-   -0.0045656347,
+   -0.0039990816,
+   -0.031329528,
+   -0.0058984089,
+   -0.0029571131,
    null,
    null,
-   "AAOI;ABVX;ADBE;AEHR;ALB;AMBA;APLD;ASO;AVAV;AVT;AVTR;BG;BHP;BRKR;BSP;BZ;CBRS;CDE;CIFR;CLS;COHR;COIN;CORZ;CRCL;CRDO;CRWV;CSCO;CYTK;DAMD;DAR;DDOG;DDS;DHT;DINO;DKS;DOCN;DY;EAT;ENS;FIX;FPS;GAP;GFI;GMAB;GTLB;HNGE;INTC;IONQ;IREN;KRMN;LFST;MKSI;MOD;MPC;MTZ;MU;MXL;NTSK;NVDA;NVT;NVTS;OKLO;OKTA;ORCL;OSCR;PCVX;QBTS;QNT;QXO;RBLX;RGEN;RGTI;RMBS;RRX;RVMD;S;SEI;SITM;SLS;SMCI;SMMT;SMTC;SN;SNDK;SNOW;SPCX;STRL;TEAM;TEM;TSM;TTAN;USAR;VIAV;VICR;VLO;VSAT;WHR;ZETA;ZM;ZS",
+   -0.028844588,
+   -0.032629528,
+   -0.030144588,
+   -0.033929528,
+   -0.031444588,
+   -0.035229528,
+   -0.035727151,
+   -0.0018565763,
+   0.0080132133,
+   -0.0036499647,
+   0.0061992034,
+   -0.0054403586,
+   0.0043210632,
+   0.0,
+   -0.030144588
+  ],
+  [
+   "2026-12-10",
+   "2026-12-11",
+   50,
+   50,
+   0.0,
+   2.48,
+   -1.5548196,
+   -0.021851882,
+   -0.033975734,
    null,
-   -0.0013,
-   -0.0058656347,
-   -0.0026,
-   -0.0071656347,
-   -0.0039,
-   -0.0084656347,
+   null,
+   "AAOI;ABVX;AEHR;ALK;AMKR;APLD;ARW;ARWR;AS;ASST;ASTS;AXTI;BB;BE;BSP;CDE;CHWY;CIEN;CIFR;CMG;CNC;COGT;COHR;COIN;CRDO;CRWV;CW;DAL;DAMD;DBX;DDOG;DINO;DNTH;DUOL;DY;EAT;ENTG;FROG;FTNT;GEV;GMAB;GME;HBM;HPE;HPQ;IONQ;IREN;KKR;LITE;LPLA;LRCX;LULU;MDGL;MKSI;MOD;MOG-A;MOH;MOS;MP;MPC;MRVL;MTN;MXL;NAVN;NBIS;NKE;NU;NVTS;OKLO;ONON;PBR-A;PCVX;PWR;QLYS;QNT;QXO;RBRK;RH;RVMD;SAIL;SEI;SITM;SLS;SM;SMCI;SMMT;SMTC;SN;SNDK;SNOW;STRL;TER;TTMI;TWST;USAR;VIAV;VICR;WHR;WULF;XP",
+   null,
+   -0.00124,
+   -0.035215734,
+   -0.00248,
+   -0.036455734,
+   -0.00372,
+   -0.037695734,
    null,
    -0.00182,
-   -0.0016059534,
+   -0.0009199045,
    -0.00364,
-   -0.00336,
-   -0.0054340466,
-   -0.0051,
-   1.0,
-   -0.0026
+   -0.0026956864,
+   -0.00546,
+   -0.0044401265,
+   0.971,
+   -0.00248
   ]
  ]
 }
