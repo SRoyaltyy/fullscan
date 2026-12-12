@@ -1,6 +1,6 @@
 # Stock book — 2026-12-11
 
-_Generated 2026-12-11T09:15:58.284404-05:00_
+_Generated 2026-12-11T22:18:14.151078-05:00_
 
 This file is the **human read** of one run. CSV/JSON next to it are the machine files.
 
@@ -52,15 +52,15 @@ Decision domains: **MKT · parent · child · company · setup · flow**. Measur
 |---:|--------|---------|------|-----------------|----------|
 | 1 | **AURA** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
 | 2 | **RKT** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Mortgage Finance +0.7% d1 / +4.2% 1w / +6.7% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 3 | **PRAX** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 4 | **OPK** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Diagnostics & Research +1.1% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 5 | **MYGN** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Diagnostics & Research +1.1% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 6 | **VIR** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 7 | **MRVI** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 8 | **ZYME** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 9 | **MRNA** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 10 | **CLYM** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 11 | **ZLAB** | 🟡🟡🟢🟡🟡🟢 | blocked | digest is non-directional: Zai Lab says the FDA granted Breakthrough Therapy Designation to zocilurtatug pelitecan for extrapulmonary neuroendocrine carcinomas progressing on or after platinum-based chemotherapy; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 3 | **MYGN** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Diagnostics & Research +1.1% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 4 | **VIR** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 5 | **CLYM** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 6 | **ZLAB** | 🟡🟡🟢🟡🟡🟢 | blocked | digest is non-directional: Zai Lab says the FDA granted Breakthrough Therapy Designation to zocilurtatug pelitecan for extrapulmonary neuroendocrine carcinomas progressing on or after platinum-based chemotherapy; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 7 | **OPK** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Diagnostics & Research +1.1% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 8 | **MRVI** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 9 | **PRAX** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 10 | **ZYME** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 11 | **MRNA** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
 | 12 | **NAUT** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
 | 13 | **ANVS** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
 | 14 | **RZLT** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
@@ -83,8 +83,8 @@ Decision domains: **MKT · parent · child · company · setup · flow**. Measur
 | 11 | **CSIQ** | 🟡🔴🔴🟡🔴🟢 | Solar | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.6% |
 | 12 | **AIOT** | 🟡🔴🔴🟡🔴🟡 | Software - Application | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4% |
 | 13 | **IE** | 🟡🔴🔴🟡🔴🟡 | Copper | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -6.6% |
-| 14 | **GLOO** | 🟡🔴🔴🟡🔴🟡 | Software - Application | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4% |
-| 15 | **WRD** | 🟡🔴🔴🟡🔴🟡 | Software - Application | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4% |
+| 14 | **WRD** | 🟡🔴🔴🟡🔴🟡 | Software - Application | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4% |
+| 15 | **GLOO** | 🟡🔴🔴🟡🔴🟡 | Software - Application | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4% |
 
 ## Finviz outperform board (industry + theme)
 
@@ -195,7 +195,7 @@ If a row says **missing**, that layer scored 0 today. If it says **found**, it m
 | News judge | **found** | s_news ticker tilts |
 | Finviz daily digest | **found** | s_news company headlines |
 | General predict | **missing / not in ranker** | s_general × beta |
-| Sector LLM essays | **missing / not in ranker** | s_sector (0 if essays missing) |
+| Sector LLM essays | **found** | s_sector (0 if essays missing) |
 | AB checklist + P01–P04 | **missing / not in ranker** | s_ab |
 | Peer RS | **missing / not in ranker** | s_peer |
 | Ticker checklist (rebound) | **found** | rebound_floor (dated file, else latest — can be stale) |
@@ -205,7 +205,7 @@ If a row says **missing**, that layer scored 0 today. If it says **found**, it m
 | Catalyst overlays | **missing / not in ranker** | not in ranker — separate chart workflow |
 | Insider / politician flow | **missing / not in ranker** | no daily file in repo |
 | Industry predict | **found** | not scored (ad-hoc only) |
-| Learnings / mutable policy | **missing / not in ranker** | next predict prompt, not a ticker score |
+| Learnings / mutable policy | **found** | next predict prompt, not a ticker score |
 
 ### Sector LLM bias (1d) — 0 / empty means that essay was not run today
 
