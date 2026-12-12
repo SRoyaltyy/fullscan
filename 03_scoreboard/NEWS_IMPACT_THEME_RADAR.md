@@ -21,12 +21,12 @@ Rubric hit rates count a call only when q5=impulse, direction in {up, down}, tra
 | non-weather | 35053 |
 | reaction-in-title (killed by the router) | 1462 |
 | impulse + up/down + listed | 18254 |
-| graded articles 0-1d | 2155 |
+| graded articles 0-1d | 2154 |
 | graded articles 2d | 2151 |
 | graded articles 3d | 2151 |
-| graded articles 4d | 2140 |
-| graded articles 5d | 2117 |
-| graded articles 1-4w | 12697 |
+| graded articles 4d | 2151 |
+| graded articles 5d | 2138 |
+| graded articles 1-4w | 12786 |
 
 ## Hit rates
 
@@ -34,12 +34,12 @@ Rubric column skips long-horizon classes on 0-1d and 2-5d. Broad column keeps th
 
 | horizon | rubric hits | rubric n | rubric rate | broad hits | broad n | broad rate |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 0-1d | 1932 | 3914 | 1932/3914 = 49.4% | 9756 | 19935 | 9756/19935 = 48.9% |
+| 0-1d | 1932 | 3913 | 1932/3913 = 49.4% | 9756 | 19933 | 9756/19933 = 48.9% |
 | 2d | 1882 | 3907 | 1882/3907 = 48.2% | 9926 | 19921 | 9926/19921 = 49.8% |
-| 3d | 1818 | 3907 | 1818/3907 = 46.5% | 9881 | 19919 | 9881/19919 = 49.6% |
-| 4d | 1818 | 3873 | 1818/3873 = 46.9% | 9867 | 19861 | 9867/19861 = 49.7% |
-| 5d | 1831 | 3847 | 1831/3847 = 47.6% | 9772 | 19778 | 9772/19778 = 49.4% |
-| 1-4w | 8662 | 18436 | 8662/18436 = 47.0% | — | — | — |
+| 3d | 1818 | 3907 | 1818/3907 = 46.5% | 9881 | 19918 | 9881/19918 = 49.6% |
+| 4d | 1841 | 3907 | 1841/3907 = 47.1% | 9894 | 19916 | 9894/19916 = 49.7% |
+| 5d | 1840 | 3869 | 1840/3869 = 47.6% | 9805 | 19850 | 9805/19850 = 49.4% |
+| 1-4w | 8712 | 18568 | 8712/18568 = 46.9% | — | — | — |
 
 ## Convergence / clash ledger
 
@@ -59,8 +59,8 @@ Hit rates grade the entity once per session. Converge uses that side. Clash uses
 
 | bucket | 0-1d | 2d | 3d | 4d | 5d |
 | --- | --- | --- | --- | --- | --- |
-| singleton | 975/2047 = 47.6% | 1007/2047 = 49.2% | 985/2047 = 48.1% | 985/2031 = 48.5% | 993/2011 = 49.4% |
-| converge | 108/209 = 51.7% | 90/209 = 43.1% | 97/209 = 46.4% | 94/209 = 45.0% | 96/208 = 46.2% |
+| singleton | 975/2047 = 47.6% | 1007/2047 = 49.2% | 985/2047 = 48.1% | 992/2047 = 48.5% | 1001/2029 = 49.3% |
+| converge | 108/209 = 51.7% | 90/209 = 43.1% | 97/209 = 46.4% | 94/209 = 45.0% | 96/209 = 45.9% |
 | clash | 6/17 = 35.3% | 8/17 = 47.1% | 11/17 = 64.7% | 6/17 = 35.3% | 6/17 = 35.3% |
 
 ### Top converge names
@@ -201,8 +201,8 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 
 ### 4d
 
-- ≥5% and <10%: **2222**
-- ≥10%: **1782**
+- ≥5% and <10%: **2223**
+- ≥10%: **1801**
 
 | threshold | ticker | date | ret | class | title |
 | --- | --- | --- | ---: | --- | --- |
@@ -231,12 +231,12 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | ≥10% | ABCL | 2026-08-06 | +78.84% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | ABCL | 2026-08-06 | +78.84% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | SECZ | 2026-09-18 | +77.36% | market_structure | Robinhood Rises as the SEC Clears Tokenized Stocks |
-| … | | | | | 3979 more in the JSON |
+| … | | | | | 3999 more in the JSON |
 
 ### 5d
 
-- ≥5% and <10%: **2352**
-- ≥10%: **1957**
+- ≥5% and <10%: **2361**
+- ≥10%: **1962**
 
 | threshold | ticker | date | ret | class | title |
 | --- | --- | --- | ---: | --- | --- |
@@ -265,7 +265,7 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | ≥10% | SSG | 2026-09-01 | +82.03% | print_vs_priced | Shaver Shop Group Ltd (ASX:SSG) (FY 2026) Earnings Call Highlights: Record Sales and Margins ... |
 | ≥10% | ZJYL | 2026-11-03 | +80.69% | peer_spill | Jin Medical Supports the 12th Jiangsu Provincial Games for Persons with Disabilities with Professional Wheelch |
 | ≥10% | PARA | 2026-11-04 | -77.50% | dilution | Parabolic Technologies, Inc. Announces Pricing of $13.5 Million Underwritten Public Offering |
-| … | | | | | 4284 more in the JSON |
+| … | | | | | 4298 more in the JSON |
 
 ## AMRX
 
@@ -285,7 +285,7 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | 4d | +4.27% agree=True |
 | 5d | +8.12% agree=True |
 | 1-4w | +2.11% agree=True |
-| note | window open (1-6m not elapsed; through 2026-12-10) |
+| note | window open (1-6m not elapsed; through 2026-12-11) |
 
 Friday 2026-09-18 16:01 is after the cash close. Entry is Monday 2026-09-21 open→close for 0-1d, never Friday cash. Published at/after 09:30 ET (09:30+30m included) waits for the next RTH.
 
