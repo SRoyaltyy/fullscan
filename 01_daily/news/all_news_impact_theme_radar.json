@@ -22,11 +22,11 @@
     "impulse_updown_listed": 18254,
     "graded_articles": {
       "0-1d": 2154,
-      "2d": 2151,
-      "3d": 2151,
-      "4d": 2151,
-      "5d": 2138,
-      "1-4w": 12786
+      "2d": 2150,
+      "3d": 2150,
+      "4d": 2150,
+      "5d": 2137,
+      "1-4w": 12785
     }
   },
   "hit_rates": {
@@ -38,33 +38,33 @@
     },
     "2d": {
       "hits": 1882,
-      "n_calls": 3907,
-      "hit_rate": 0.4817,
-      "graded_articles": 2151
+      "n_calls": 3906,
+      "hit_rate": 0.4818,
+      "graded_articles": 2150
     },
     "3d": {
       "hits": 1818,
-      "n_calls": 3907,
-      "hit_rate": 0.4653,
-      "graded_articles": 2151
+      "n_calls": 3906,
+      "hit_rate": 0.4654,
+      "graded_articles": 2150
     },
     "4d": {
       "hits": 1841,
-      "n_calls": 3907,
-      "hit_rate": 0.4712,
-      "graded_articles": 2151
+      "n_calls": 3906,
+      "hit_rate": 0.4713,
+      "graded_articles": 2150
     },
     "5d": {
       "hits": 1840,
-      "n_calls": 3869,
-      "hit_rate": 0.4756,
-      "graded_articles": 2138
+      "n_calls": 3868,
+      "hit_rate": 0.4757,
+      "graded_articles": 2137
     },
     "1-4w": {
-      "hits": 8712,
-      "n_calls": 18568,
+      "hits": 8711,
+      "n_calls": 18567,
       "hit_rate": 0.4692,
-      "graded_articles": 12786
+      "graded_articles": 12785
     }
   },
   "hit_rates_broad_short": {
@@ -76,27 +76,27 @@
     },
     "2d": {
       "hits": 9926,
-      "n_calls": 19921,
+      "n_calls": 19920,
       "hit_rate": 0.4983,
-      "graded_articles": 13725
+      "graded_articles": 13724
     },
     "3d": {
       "hits": 9881,
-      "n_calls": 19918,
+      "n_calls": 19917,
       "hit_rate": 0.4961,
-      "graded_articles": 13722
+      "graded_articles": 13721
     },
     "4d": {
       "hits": 9894,
-      "n_calls": 19916,
+      "n_calls": 19915,
       "hit_rate": 0.4968,
-      "graded_articles": 13720
+      "graded_articles": 13719
     },
     "5d": {
       "hits": 9805,
-      "n_calls": 19850,
+      "n_calls": 19849,
       "hit_rate": 0.494,
-      "graded_articles": 13694
+      "graded_articles": 13693
     }
   },
   "rippers": {
@@ -384,15 +384,6 @@
           "event_class": "dilution"
         },
         {
-          "ticker": "SCNI",
-          "direction": "down",
-          "ret": -9.72,
-          "entry_date": "2026-10-16",
-          "published_at": "2026-10-16 08:00:00",
-          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
-          "event_class": "dilution"
-        },
-        {
           "ticker": "ICFI",
           "direction": "up",
           "ret": 9.71,
@@ -418,6 +409,15 @@
           "published_at": "2026-08-07 01:12:13",
           "title": "Innovate Corp (VATE) (Q2 2026) Earnings Call Highlights: Record Infrastructure Performance and ...",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "SCNI",
+          "direction": "down",
+          "ret": -9.68,
+          "entry_date": "2026-10-16",
+          "published_at": "2026-10-16 08:00:00",
+          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
+          "event_class": "dilution"
         },
         {
           "ticker": "APPN",
@@ -36124,15 +36124,6 @@
           "event_class": "flow_index"
         },
         {
-          "ticker": "SCNI",
-          "direction": "down",
-          "ret": -18.25,
-          "entry_date": "2026-10-16",
-          "published_at": "2026-10-16 08:00:00",
-          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
-          "event_class": "dilution"
-        },
-        {
           "ticker": "SERV",
           "direction": "up",
           "ret": 18.25,
@@ -36149,6 +36140,15 @@
           "published_at": "2026-11-05 21:39:58",
           "title": "Serve Robotics Beats And Lifts Its Outlook, But A Sequential Revenue Dip And Heavy Cash Burn Keep The Turnaround Unproven",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "SCNI",
+          "direction": "down",
+          "ret": -18.21,
+          "entry_date": "2026-10-16",
+          "published_at": "2026-10-16 08:00:00",
+          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
+          "event_class": "dilution"
         },
         {
           "ticker": "CCOI",
@@ -64628,7 +64628,7 @@
         {
           "ticker": "SCNI",
           "direction": "down",
-          "ret": -26.77,
+          "ret": -26.75,
           "entry_date": "2026-10-16",
           "published_at": "2026-10-16 08:00:00",
           "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
@@ -99124,7 +99124,7 @@
         {
           "ticker": "SCNI",
           "direction": "down",
-          "ret": -26.65,
+          "ret": -26.66,
           "entry_date": "2026-10-16",
           "published_at": "2026-10-16 08:00:00",
           "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
@@ -107168,15 +107168,6 @@
           "event_class": "product_harm"
         },
         {
-          "ticker": "SCNI",
-          "direction": "down",
-          "ret": -12.92,
-          "entry_date": "2026-10-14",
-          "published_at": "2026-10-14 08:00:00",
-          "title": "Scinai Immunotherapeutics Announces $4.0 Million Financing Through a Private Placement and Warrant Inducement",
-          "event_class": "dilution"
-        },
-        {
           "ticker": "VNDA",
           "direction": "down",
           "ret": -12.91,
@@ -107202,6 +107193,15 @@
           "published_at": "2026-10-01 21:00:38",
           "title": "Bassett Furniture Industries Inc (BSET) (Q3 2026) Earnings Call Highlights: Revenue Growth and ...",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "SCNI",
+          "direction": "down",
+          "ret": -12.88,
+          "entry_date": "2026-10-14",
+          "published_at": "2026-10-14 08:00:00",
+          "title": "Scinai Immunotherapeutics Announces $4.0 Million Financing Through a Private Placement and Warrant Inducement",
+          "event_class": "dilution"
         },
         {
           "ticker": "JBSS",
@@ -136068,7 +136068,7 @@
         {
           "ticker": "SCNI",
           "direction": "down",
-          "ret": -32.17,
+          "ret": -32.23,
           "entry_date": "2026-10-16",
           "published_at": "2026-10-16 08:00:00",
           "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
@@ -138390,7 +138390,7 @@
         {
           "ticker": "SCNI",
           "direction": "down",
-          "ret": -21.99,
+          "ret": -21.97,
           "entry_date": "2026-10-14",
           "published_at": "2026-10-14 08:00:00",
           "title": "Scinai Immunotherapeutics Announces $4.0 Million Financing Through a Private Placement and Warrant Inducement",
@@ -151987,28 +151987,28 @@
       "singleton": {
         "0-1d": {
           "hits": 975,
-          "n": 2047,
-          "hit_rate": 0.4763
+          "n": 2046,
+          "hit_rate": 0.4765
         },
         "2d": {
           "hits": 1007,
-          "n": 2047,
-          "hit_rate": 0.4919
+          "n": 2046,
+          "hit_rate": 0.4922
         },
         "3d": {
           "hits": 985,
-          "n": 2047,
-          "hit_rate": 0.4812
+          "n": 2046,
+          "hit_rate": 0.4814
         },
         "4d": {
           "hits": 992,
-          "n": 2047,
-          "hit_rate": 0.4846
+          "n": 2046,
+          "hit_rate": 0.4848
         },
         "5d": {
           "hits": 1001,
-          "n": 2029,
-          "hit_rate": 0.4933
+          "n": 2028,
+          "hit_rate": 0.4936
         }
       },
       "converge": {
