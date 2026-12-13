@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-12T06:34:50.833421+00:00",
-  "official_unauthenticated_gets": 134,
-  "retained_unique_documents": 15867,
+  "checked_at": "2026-12-13T05:17:16.354160+00:00",
+  "official_unauthenticated_gets": 852,
+  "retained_unique_documents": 15890,
   "sqlite_integrity": "ok",
   "llm_calls": 0,
   "paid_api_calls": 0,
-  "catalog_generated_at": "2026-12-05T21:18:27.108065+00:00",
+  "catalog_generated_at": "2026-12-13T05:14:34.793606+00:00",
   "catalog_refresh_needed": false
 }

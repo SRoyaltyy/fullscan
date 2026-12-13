@@ -1,8 +1,8 @@
 {
-  "institutions": 1991,
+  "institutions": 1993,
   "by_jurisdiction": {
-    "US": 517,
-    "UK": 1280,
+    "US": 518,
+    "UK": 1281,
     "INT": 68,
     "US-state": 59,
     "US-CA": 1,
@@ -36,20 +36,20 @@
   },
   "uk_status": {
     "closed": 603,
-    "live": 355,
+    "live": 356,
     "exempt": 302,
     "joining": 12,
     "transitioning": 1
   },
   "candidate_channels": 365,
-  "enabled_channels": 114,
+  "enabled_channels": 117,
   "channel_statuses": {
-    "ok": 289,
-    "valid_empty": 10,
-    "invalid_feed_or_network_error": 41,
-    "blocked": 20,
-    "fetch_failed": 2,
-    "selector_empty": 3
+    "ok": 298,
+    "valid_empty": 11,
+    "invalid_feed_or_network_error": 44,
+    "fetch_failed": 1,
+    "blocked": 7,
+    "selector_empty": 4
   },
   "directory_gaps": [
     {
@@ -63,14 +63,14 @@
       "status": "external_feed_host_not_approved; not requested"
     }
   ],
-  "institution_records": 1991,
+  "institution_records": 1993,
   "count_caution": "Overlapping directory identities and channel owners, including closed/historical bodies; not unique active institutions or working websites.",
   "directory_record_groups": {
-    "us-fr": 473,
-    "uk-gov": 1273,
+    "us-fr": 474,
+    "uk-gov": 1274,
     "central_banks": 63,
     "us_states": 59,
     "curated_channel_owner": 123
   },
-  "excluded_reference_channels": 198
+  "excluded_reference_channels": 197
 }
