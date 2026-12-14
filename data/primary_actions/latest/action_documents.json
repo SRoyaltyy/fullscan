@@ -1,5 +1,339 @@
 [
   {
+    "title": "Energy Conservation Program: Energy Conservation Standards for Consumer Conventional Cooking Products",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25249/energy-conservation-program-energy-conservation-standards-for-consumer-conventional-cooking-products",
+    "native_id": "2026-25249",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "published_raw": "2026-12-14",
+    "document_type": "Rule",
+    "issuer": "Energy Department",
+    "issuer_ids": [
+      "us-fr:136"
+    ],
+    "summary": "The U.S. Department of Energy (\"DOE\") is removing standards for consumer conventional cooking products issued in a direct final rule published on February 14, 2024, in compliance with a decision of the United States Court of Appeals for the Fifth Circuit.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25249.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Energy Department",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 16010,
+    "first_seen": "2026-12-14T04:25:30.584081+00:00",
+    "last_seen": "2026-12-14T04:25:30.584081+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25320/airworthiness-directives-airbus-sas-airplanes",
+    "native_id": "2026-25320",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "published_raw": "2026-12-14",
+    "document_type": "Rule",
+    "issuer": "Transportation Department; Federal Aviation Administration",
+    "issuer_ids": [
+      "us-fr:492",
+      "us-fr:159"
+    ],
+    "summary": "The FAA is superseding Airworthiness Directive (AD) 2026-18- 03, which applied to certain Airbus SAS Model A318-112; Model A319-115, -132, and -133; Model A320-214, -216, -232, -233, -251N, and -271N; and Model A321-211, -213, -231, -271N, -251NX, -253NX, and -271NX airplanes. AD 2026-18-03 required repetitive detailed visual inspections (DVIs) of the affected parts and applicable corrective actions, and provided a one-time special detailed inspection (SDI) as an optional terminating action for the repetitive inspections. Since the FAA issued AD 2026-18-03, the FAA has determined that the SDI must be required. This AD continues to require the repetitive DVIs and applicable corrective actions, and requires the SDI as terminating action for the repetitive DVIs. The FAA is issuing this AD to address the unsafe condition on these products.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25320.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Transportation Department; Federal Aviation Administration",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 15964,
+    "first_seen": "2026-12-14T04:25:30.584081+00:00",
+    "last_seen": "2026-12-14T04:25:30.584081+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Air Plan Partial Approval and Partial Conditional Approval; South Carolina; Minor Source Permit Program Revisions and Control of Oxides of Nitrogen and Source Testing Requirements; Correction",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25328/air-plan-partial-approval-and-partial-conditional-approval-south-carolina-minor-source-permit",
+    "native_id": "2026-25328",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "published_raw": "2026-12-14",
+    "document_type": "Rule",
+    "issuer": "Environmental Protection Agency",
+    "issuer_ids": [
+      "us-fr:145"
+    ],
+    "summary": "The Environmental Protection Agency (EPA or Agency) published a final rule in the Federal Register on November 16, 2026, titled \"Air Plan Partial Approval and Partial Conditional Approval; South Carolina; Minor Source Permit Program Revisions and Control of Oxides of Nitrogen and Source Testing Requirements.\" The document approved revisions to the South Carolina State Implementation Plan (SIP) revising South Carolina Department of Environmental Services (SC DES) air regulations concerning the State's source testing requirements and regulations prescribing minor source permit program requirements, including minor new source review requirements. The document also partially approved and partially conditionally approved regulations prescribing control requirements for certain stationary sources of nitrogen oxides. The EPA approved and conditionally approved those changes pursuant to the Clean Air Act. An error in the instructions amending the Code of Federal Regulations (CFR) in the document is identified and corrected in this action. This correction does not change any final action taken by the EPA in the November 16, 2026, final rule.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25328.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Environmental Protection Agency",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 15957,
+    "first_seen": "2026-12-14T04:25:30.584081+00:00",
+    "last_seen": "2026-12-14T04:25:30.584081+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Incentive Awards Program",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25349/incentive-awards-program",
+    "native_id": "2026-25349",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "published_raw": "2026-12-14",
+    "document_type": "Rule",
+    "issuer": "Justice Department",
+    "issuer_ids": [
+      "us-fr:268"
+    ],
+    "summary": "This rule amends part 0 of title 28 of the Code of Federal Regulations to raise the threshold below which certain component heads may approve employee incentive cash awards, from $7,500 to the statutory limit unless otherwise authorized. The rule also updates the functions of the Department of Justice's Incentives Awards Board and retitles it the \"Attorney General Awards Board\" to better reflect how its functions will change in light of the higher approval threshold for employee incentive cash awards.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25349.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Justice Department",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 15936,
+    "first_seen": "2026-12-14T04:25:30.584081+00:00",
+    "last_seen": "2026-12-14T04:25:30.584081+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Security Zone; VIP Visit to Vizcaya Museum, Miami, FL",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25351/security-zone-vip-visit-to-vizcaya-museum-miami-fl",
+    "native_id": "2026-25351",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "published_raw": "2026-12-14",
+    "document_type": "Rule",
+    "issuer": "Homeland Security Department; Coast Guard",
+    "issuer_ids": [
+      "us-fr:227",
+      "us-fr:53"
+    ],
+    "summary": "The Coast Guard is establishing a temporary security zone for navigable waters of Biscayne Bay in connection with a VIP visit to Vizcaya Museum and Gardens event in Miami, Florida. The security zone is needed to protect a dignitary, official party, accompanying personnel, the public, and surrounding waterways from potential terrorists' acts, sabotage, or subversive acts. Entry of vessels or persons into this zone is prohibited unless specifically authorized by the Captain of the Port (COTP) Sector Miami.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25351.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Homeland Security Department; Coast Guard",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 15934,
+    "first_seen": "2026-12-14T04:25:30.584081+00:00",
+    "last_seen": "2026-12-14T04:25:30.584081+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Temporary Modification of Enforcement; Security Zone; West Zone, Palm Beach, FL",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25352/temporary-modification-of-enforcement-security-zone-west-zone-palm-beach-fl",
+    "native_id": "2026-25352",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "published_raw": "2026-12-14",
+    "document_type": "Rule",
+    "issuer": "Homeland Security Department; Coast Guard",
+    "issuer_ids": [
+      "us-fr:227",
+      "us-fr:53"
+    ],
+    "summary": "The Coast Guard is temporarily modifying the enforcement of the West Zone of the established security zone for navigable waters that encompass all waters of Lake Worth Lagoon and certain waters of the Intracoastal Waterway and the Atlantic Ocean surrounding the Mar-A- Lago Club and the Southern Boulevard Bridge in Palm Beach, Florida (FL). This temporary modification is needed to protect the attendees of the 2026 G20 Leaders' Summit from terrorist acts, sabotage, or other subversive acts. Entry of vessels or persons into the West Zone is prohibited unless specifically authorized by the Captain of the Port, Sector Miami.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25352.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Homeland Security Department; Coast Guard",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 15933,
+    "first_seen": "2026-12-14T04:25:30.584081+00:00",
+    "last_seen": "2026-12-14T04:25:30.584081+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Drawbridge Operation Regulation; Canaveral Barge Canal, Port Canaveral, FL",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25355/drawbridge-operation-regulation-canaveral-barge-canal-port-canaveral-fl",
+    "native_id": "2026-25355",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "published_raw": "2026-12-14",
+    "document_type": "Rule",
+    "issuer": "Homeland Security Department; Coast Guard",
+    "issuer_ids": [
+      "us-fr:227",
+      "us-fr:53"
+    ],
+    "summary": "The Coast Guard has issued a temporary deviation from the operating schedule that governs the SR 401 Drawbridges, across the Canaveral Barge Canal, mile 5.5, at Port Canaveral, FL. The Canaveral Port Authority requested the Coast Guard consider placing additional opening restrictions to assist with vehicle congestion. This deviation will test a change to the drawbridge operation schedule to determine whether a permanent change to the schedule is needed. We invite your comments on this proposed change.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25355.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Homeland Security Department; Coast Guard",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 15930,
+    "first_seen": "2026-12-14T04:25:30.584081+00:00",
+    "last_seen": "2026-12-14T04:25:30.584081+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions and GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured",
+    "native_id": "2026-25361",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "published_raw": "2026-12-14",
+    "document_type": "Rule",
+    "issuer": "Federal Deposit Insurance Corporation",
+    "issuer_ids": [
+      "us-fr:164"
+    ],
+    "summary": "As authorized and directed by the Guiding and Establishing National Innovation for U.S. Stablecoins Act, the Federal Deposit Insurance Corporation (FDIC) is adopting a final rule to establish procedures for FDIC-supervised insured depository institutions (IDIs) to apply for and obtain FDIC approval to issue payment stablecoins through subsidiaries that, once approved, will be FDIC-supervised permitted payment stablecoin issuers (PPSIs); set certain prudential and risk management requirements and standards that will apply to PPSIs, as well as disclosure and reporting requirements; codify requirements for PPSIs and IDIs providing payment stablecoin-related custodial and safekeeping services; provide for adjustments to bank capital rules for IDIs consolidated with PPSI subsidiaries; clarify deposit insurance coverage rules applied to deposits that are identified as reserve assets for payment stablecoins and other stablecoins; and update certain other deposit insurance rules to clarify the treatment of tokenized deposits.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25361.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Deposit Insurance Corporation",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 15924,
+    "first_seen": "2026-12-14T04:25:30.584081+00:00",
+    "last_seen": "2026-12-14T04:25:30.584081+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "List of Approved Spent Fuel Storage Casks: GNS Gesellschaft für Nuklear-Service mBH, CASTOR geo69, Certificate of Compliance No. 1052",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25369/list-of-approved-spent-fuel-storage-casks-gns-gesellschaft-fr-nuklear-service-mbh-castor-geo69",
+    "native_id": "2026-25369",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "published_raw": "2026-12-14",
+    "document_type": "Rule",
+    "issuer": "Nuclear Regulatory Commission",
+    "issuer_ids": [
+      "us-fr:383"
+    ],
+    "summary": "The U.S. Nuclear Regulatory Commission (NRC) is amending its spent fuel storage regulations by adding the Gesellschaft f[uuml]r Nuklear-Service mbH (GNS) CASTOR geo69 Dry Storage System to the \"List of approved spent fuel storage casks\" as Certificate of Compliance No. 1052.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25369.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Nuclear Regulatory Commission",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 15917,
+    "first_seen": "2026-12-14T04:25:30.584081+00:00",
+    "last_seen": "2026-12-14T04:25:30.584081+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x",
+    "native_id": "2026-25387",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "published_raw": "2026-12-14",
+    "document_type": "Rule",
+    "issuer": "Consumer Financial Protection Bureau",
+    "issuer_ids": [
+      "us-fr:573"
+    ],
+    "summary": "The Consumer Financial Protection Bureau (Bureau or CFPB) is amending Regulation X to streamline the loss mitigation review process. This final rule amends Regulation X in five ways. First, it expands the circumstances under which servicers may evaluate incomplete loss mitigation applications. Second, it widens the coverage of procedural safeguards applicable to loss mitigation options offered to borrowers based on evaluations of incomplete loss mitigation applications. Third, it creates alternative early intervention notice requirements that apply during forbearance. Fourth, it clarifies that servicers must retain records evidencing compliance with Regulation X. Finally, it removes certain COVID-19-related language from Regulation X.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25387.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Financial Protection Bureau",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 15900,
+    "first_seen": "2026-12-14T04:25:30.584081+00:00",
+    "last_seen": "2026-12-14T04:25:30.584081+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Providing an Order of Succession Within the Department of Justice",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25444/providing-an-order-of-succession-within-the-department-of-justice",
+    "native_id": "2026-25444",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "published_raw": "2026-12-14",
+    "document_type": "Presidential Document",
+    "issuer": "Executive Office of the President",
+    "issuer_ids": [
+      "us-fr:538"
+    ],
+    "summary": "",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25444.pdf",
+    "source_metadata": {
+      "document_type": "Presidential Document",
+      "document_stage": "presidential_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Executive Office of the President",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 15891,
+    "first_seen": "2026-12-14T04:25:30.584081+00:00",
+    "last_seen": "2026-12-14T04:25:30.584081+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
     "title": "DCPD-202600736 - Remarks at a Campaign Rally for South Carolina Republican Candidates in Pendleton, South Carolina",
     "url": "https://www.govinfo.gov/app/details/DCPD-202600736",
     "native_id": "DCPD-202600736",
@@ -47,7 +381,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 15660,
     "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
+    "last_seen": "2026-12-14T04:25:30.584081+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -76,7 +410,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 9290,
     "first_seen": "2026-11-09T23:08:47.577478+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
+    "last_seen": "2026-12-14T04:25:30.584081+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -105,7 +439,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 15661,
     "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
+    "last_seen": "2026-12-14T04:25:30.584081+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -134,7 +468,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 2103,
     "first_seen": "2026-10-15T12:16:32.997656+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
+    "last_seen": "2026-12-14T04:25:30.584081+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -163,7 +497,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 3303,
     "first_seen": "2026-10-16T10:36:18.842579+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
+    "last_seen": "2026-12-14T04:25:30.584081+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -192,7 +526,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 6604,
     "first_seen": "2026-10-26T19:21:36.282284+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
+    "last_seen": "2026-12-14T04:25:30.584081+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -221,7 +555,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 15662,
     "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
+    "last_seen": "2026-12-14T04:25:30.584081+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -250,7 +584,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 15663,
     "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
+    "last_seen": "2026-12-14T04:25:30.584081+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -279,7 +613,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 15664,
     "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
+    "last_seen": "2026-12-14T04:25:30.584081+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -308,7 +642,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 15665,
     "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
+    "last_seen": "2026-12-14T04:25:30.584081+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -337,7 +671,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 15666,
     "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
+    "last_seen": "2026-12-14T04:25:30.584081+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -366,7 +700,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 15667,
     "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
+    "last_seen": "2026-12-14T04:25:30.584081+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -395,7 +729,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 15668,
     "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
+    "last_seen": "2026-12-14T04:25:30.584081+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -424,7 +758,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 15669,
     "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
+    "last_seen": "2026-12-14T04:25:30.584081+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -453,795 +787,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 15670,
     "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Reducing Federal Burden for Head Start Programs",
-    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs",
-    "native_id": "2026-25172",
-    "published_at": "2026-12-11T00:00:00+00:00",
-    "published_raw": "2026-12-11",
-    "document_type": "Rule",
-    "issuer": "Health and Human Services Department; Children and Families Administration",
-    "issuer_ids": [
-      "us-fr:221",
-      "us-fr:49"
-    ],
-    "summary": "In this final rule, the Administration for Children and Families (ACF) rescinds and replaces the Head Start Program Performance Standards (Performance Standards), last revised in 2024. This final rule significantly reduces Federal bureaucratic burden on Head Start programs; defers to State policies wherever possible; returns substantial local control to Head Start agencies; recognizes parents as the primary caregivers and decision-makers for their children; emphasizes the critical role of health, nutrition, and physical exercise for young children; and maintains the quality and scope of services required under the Act while creating conditions that may further enhance both.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25172.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Health and Human Services Department; Children and Families Administration",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 15637,
-    "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Safety Zone; Sandusky Bay, Sandusky, OH",
-    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25174/safety-zone-sandusky-bay-sandusky-oh",
-    "native_id": "2026-25174",
-    "published_at": "2026-12-11T00:00:00+00:00",
-    "published_raw": "2026-12-11",
-    "document_type": "Rule",
-    "issuer": "Homeland Security Department; Coast Guard",
-    "issuer_ids": [
-      "us-fr:227",
-      "us-fr:53"
-    ],
-    "summary": "The Coast Guard is establishing a temporary safety zone for navigable waters of the Sandusky Bay within a 100-yard radius of 41[deg]27'33.1\" N, 82[deg]42'51.9\" W in Sandusky, OH. The safety zone is needed to protect personnel, vessels, and the marine environment from potential hazards created by an over water fireworks display. Entry of vessels or persons into this zone is prohibited unless specifically authorized by the Captain of the Port, Sector Detroit, or their designated representative.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25174.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Homeland Security Department; Coast Guard",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 15636,
-    "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Procedures for Implementing the Freedom of Information Act (FOIA)",
-    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25181/procedures-for-implementing-the-freedom-of-information-act-foia",
-    "native_id": "2026-25181",
-    "published_at": "2026-12-11T00:00:00+00:00",
-    "published_raw": "2026-12-11",
-    "document_type": "Rule",
-    "issuer": "National Aeronautics and Space Administration",
-    "issuer_ids": [
-      "us-fr:301"
-    ],
-    "summary": "NASA is revising its regulations implementing the Freedom of Information Act (FOIA) to update procedural provisions, clarify existing requirements, and remove outdated, unnecessary, or duplicative regulatory text. The revisions address general policy, proactive disclosures, requirements for making and describing records requests, timing and processing of requests, responses to requests, business information procedures, administrative appeals, and the responsibilities of the General Counsel and Inspector General. These revisions streamline and improve clarity for requesters and Agency personnel, and better align NASA's FOIA regulations with current statutory requirements, government-wide guidance, and deregulatory priorities, while preserving the substantive rights and obligations established by FOIA.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25181.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "National Aeronautics and Space Administration",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 15629,
-    "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Removal of Reporting Requirements",
-    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25183/removal-of-reporting-requirements",
-    "native_id": "2026-25183",
-    "published_at": "2026-12-11T00:00:00+00:00",
-    "published_raw": "2026-12-11",
-    "document_type": "Rule",
-    "issuer": "Equal Employment Opportunity Commission",
-    "issuer_ids": [
-      "us-fr:147"
-    ],
-    "summary": "The Equal Employment Opportunity Commission (\"EEOC\" or \"Commission\") is rescinding its requirements that certain employers, labor organizations, joint labor-management committees, State and local governments, and educational institutions file the EEO-1, EEO-2, EEO-3, EEO-4, EEO-5, and EEO-6 reports (collectively \"EEO Reports\" or \"Reports\"), and is rescinding the recordkeeping and record- preservation provisions that exist only to support those reports. After considering the public comments and the testimony received at the public hearing held under section 709(c) of Title VII of the Civil Rights Act of 1964, the Commission concludes, within the discretion granted to the Commission by Title VII, the EEO Reports are not reasonable, necessary, or appropriate for enforcing Title VII. Independently, the Commission concludes the reports are unconstitutional. Moreover, even if its specific constitutional analysis is mistaken, the Commission independently would rescind the reports to avoid the serious constitutional concerns they present. The Commission would adopt this final rule on the statutory ground alone, without regard to any constitutional concern, and would independently adopt the",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25183.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Equal Employment Opportunity Commission",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 15627,
-    "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Air Plan Approval; OR; Klamath Falls PM2.5 Redesignation to Attainment and Maintenance Plan",
-    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25189/air-plan-approval-or-klamath-falls-pm25-redesignation-to-attainment-and-maintenance-plan",
-    "native_id": "2026-25189",
-    "published_at": "2026-12-11T00:00:00+00:00",
-    "published_raw": "2026-12-11",
-    "document_type": "Rule",
-    "issuer": "Environmental Protection Agency",
-    "issuer_ids": [
-      "us-fr:145"
-    ],
-    "summary": "The U.S. Environmental Protection Agency (EPA or the Agency) is approving an August 20, 2024 request by the Oregon Department of Environmental Quality (ODEQ) to revise the attainment plan for the Klamath Falls, Oregon, nonattainment area; redesignate the Klamath Falls nonattainment area to attainment for the 2006 24-hour fine particulate matter less than 2.5 [micro]m in diameter (PM 2.5 ) National Ambient Air Quality Standard (NAAQS); and approve into the Oregon state implementation plan (SIP) a maintenance plan for the area that demonstrates continued attainment through 2037. The EPA is also approving the motor vehicle emission budgets for the area and approving updated State rules and the Klamath County Clean Air Ordinance, to be incorporated by reference. The EPA is taking this action pursuant to the Clean Air Act (CAA).",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25189.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Environmental Protection Agency",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 15621,
-    "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Fisheries of the Northeastern United States; Omnibus Management Flexibility Amendment to New England Fishery Management Council Fishery Management Plans",
-    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25192/fisheries-of-the-northeastern-united-states-omnibus-management-flexibility-amendment-to-new-england",
-    "native_id": "2026-25192",
-    "published_at": "2026-12-11T00:00:00+00:00",
-    "published_raw": "2026-12-11",
-    "document_type": "Rule",
-    "issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
-    "issuer_ids": [
-      "us-fr:54",
-      "us-fr:361"
-    ],
-    "summary": "NMFS implements the Omnibus Management Flexibility Amendment (Amendment) to the New England Fishery Management Council (Council) Fishery Management Plans (FMPs), as prepared by the Council in consultation with NMFS and the Mid-Atlantic Fishery Management Council. This rule implements the regulations deemed necessary and appropriate by the Council that allow for changes to the specifications process, in-season adjustment authority, and preparation of Council reports and reviews. The purpose of this action is to address the need for increased management flexibility and consistency across all the Council's FMPs.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25192.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 15618,
-    "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Special Conditions: Teledyne Controls, LLC., Boeing Model 757-200, -200CB, -200PF, -300. Airplanes; Electronic System Security Protection From Unauthorized External Access",
-    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25193/special-conditions-teledyne-controls-llc-boeing-model-757-200--200cb--200pf--300-airplanes",
-    "native_id": "2026-25193",
-    "published_at": "2026-12-11T00:00:00+00:00",
-    "published_raw": "2026-12-11",
-    "document_type": "Rule",
-    "issuer": "Transportation Department; Federal Aviation Administration",
-    "issuer_ids": [
-      "us-fr:492",
-      "us-fr:159"
-    ],
-    "summary": "These special conditions are issued for Boeing Model 757-200, -200CB, -200PF, -300, airplanes. These airplanes, as modified by Teledyne Controls, LLC., will have a novel or unusual design feature when compared to the state of technology envisioned in the airworthiness standards for transport-category airplanes. This design feature is the installation of a digital systems architecture that will allow increased connectivity to and access from external network sources, (e.g., operator networks, wireless devices, internet connectivity, service provider satellite communications, electronic flight bags, etc.) to the airplane's previously isolated electronic assets (networks, systems, and databases). The applicable airworthiness regulations do not contain adequate or appropriate safety standards for this design feature. These special conditions contain the additional safety standards that the Administrator considers necessary to establish a level of safety equivalent to that established by the existing airworthiness standards.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25193.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Transportation Department; Federal Aviation Administration",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 15617,
-    "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Atlantic Highly Migratory Species; Atlantic Bluefin Tuna Fisheries; General Category January Through March Quota Transfer",
-    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25218/atlantic-highly-migratory-species-atlantic-bluefin-tuna-fisheries-general-category-january-through",
-    "native_id": "2026-25218",
-    "published_at": "2026-12-11T00:00:00+00:00",
-    "published_raw": "2026-12-11",
-    "document_type": "Rule",
-    "issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
-    "issuer_ids": [
-      "us-fr:54",
-      "us-fr:361"
-    ],
-    "summary": "NMFS is adjusting the Atlantic bluefin tuna (BFT) General category January through March 2027 time period subquota by transferring 26 metric tons (mt) of quota from the December 2027 time period. This action results in a total adjusted General category January through March time period subquota of 69.2 mt and an adjusted December time period subquota of 16.4 mt. This action would affect Atlantic Tunas General category (commercial) permitted vessels and Highly Migratory Species (HMS) Charter/Headboat permitted vessels with a commercial sale endorsement when fishing commercially for BFT.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25218.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Commerce Department; National Oceanic and Atmospheric Administration",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 15593,
-    "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
-    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
-    "native_id": "2026-25225",
-    "published_at": "2026-12-11T00:00:00+00:00",
-    "published_raw": "2026-12-11",
-    "document_type": "Rule",
-    "issuer": "Labor Department; Employment and Training Administration",
-    "issuer_ids": [
-      "us-fr:271",
-      "us-fr:133"
-    ],
-    "summary": "The Department of Labor (Department or DOL) is issuing this final rule to adopt amendments proposed in a Notice of Proposed Rulemaking (NPRM) to revise Employment and Training Administration (ETA) regulations governing the prevailing wages for employment opportunities that United States (U.S.) employers seek to fill with alien workers on a permanent or temporary basis through certain EB-2 and EB-3 employment-based immigrant visas via the Permanent Labor Certification (PERM) program or through H-1B, H-1B1, or E-3 nonimmigrant visas. Specifically, DOL is amending its regulations governing the PERM program and Labor Condition Applications (LCAs) to incorporate changes to the computation of wage levels under the Department's four-tier prevailing wage structure based on the Occupational Employment and Wage Statistics (OEWS) wage survey administered by the Department's Bureau of Labor Statistics (BLS). These amendments will align prevailing wages with the wages paid to similarly employed U.S. workers, strengthen program integrity by discouraging the replacement of U.S. workers, and help ensure U.S. workers' wages and working conditions will not be adversely affected by these visa program",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25225.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Labor Department; Employment and Training Administration",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 15586,
-    "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Amendments to Brake System Safety Standards Governing Operations Using an Electronic Air Brake Slip System",
-    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25227/amendments-to-brake-system-safety-standards-governing-operations-using-an-electronic-air-brake-slip",
-    "native_id": "2026-25227",
-    "published_at": "2026-12-11T00:00:00+00:00",
-    "published_raw": "2026-12-11",
-    "document_type": "Rule",
-    "issuer": "Transportation Department; Federal Railroad Administration",
-    "issuer_ids": [
-      "us-fr:492",
-      "us-fr:185"
-    ],
-    "summary": "FRA is amending the brake system safety standards to provide flexibility for operations using an electronic air brake slip (eABS) system, which tracks detailed information on individual freight car mechanical tests and inspections. The rule extends the distance certain freight cars may travel without stopping for brake tests, if they have a valid eABS record. The rule allows railroads to add or remove cars from a train without conducting additional brake tests if the train is composed solely of cars with valid eABS records. FRA's access to eABS records (detailing inspections, mileage, and time off air) will enable the agency to conduct more effective oversight of railroads' compliance with mechanical inspection requirements and enable railroads to improve compliance with those requirements.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25227.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Transportation Department; Federal Railroad Administration",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 15584,
-    "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Use of Salt Substitutes To Reduce the Sodium Content in Standardized Foods; Confirmation of Effective Date",
-    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25229/use-of-salt-substitutes-to-reduce-the-sodium-content-in-standardized-foods-confirmation-of-effective",
-    "native_id": "2026-25229",
-    "published_at": "2026-12-11T00:00:00+00:00",
-    "published_raw": "2026-12-11",
-    "document_type": "Rule",
-    "issuer": "Health and Human Services Department; Food and Drug Administration",
-    "issuer_ids": [
-      "us-fr:221",
-      "us-fr:199"
-    ],
-    "summary": "The Food and Drug Administration (FDA or we) is confirming the effective date of December 14, 2026, for the amendments to the dairy standards of identity in the final rule that appeared in the Federal Register of October 13, 2026.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25229.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Health and Human Services Department; Food and Drug Administration",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 15582,
-    "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Special Local Regulation; Protestant Cay, St. Croix, USVI",
-    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25251/special-local-regulation-protestant-cay-st-croix-usvi",
-    "native_id": "2026-25251",
-    "published_at": "2026-12-11T00:00:00+00:00",
-    "published_raw": "2026-12-11",
-    "document_type": "Rule",
-    "issuer": "Homeland Security Department; Coast Guard",
-    "issuer_ids": [
-      "us-fr:227",
-      "us-fr:53"
-    ],
-    "summary": "The Coast Guard is establishing a temporary special local regulation for certain waters of Christiansted Harbor, during a Christmas Boat Parade and Fireworks Display in St. Croix, U.S. Virgin Islands (USVI). This action is necessary to provide for the safety of life on these navigable waters near Christiansted Harbor, USVI, during a Christmas Boat Parade and Fireworks Display event on December 12, 2026, from 5:00 p.m. through 9:30 p.m. This regulation prohibits persons and vessels from entering the regulated area unless specifically authorized by the Captain of the Port Sector San Juan or their designated representative.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25251.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Homeland Security Department; Coast Guard",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 15562,
-    "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
-    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the",
-    "native_id": "2026-25257",
-    "published_at": "2026-12-11T00:00:00+00:00",
-    "published_raw": "2026-12-11",
-    "document_type": "Rule",
-    "issuer": "Homeland Security Department; Labor Department; Employment and Training Administration",
-    "issuer_ids": [
-      "us-fr:227",
-      "us-fr:271",
-      "us-fr:133"
-    ],
-    "summary": "The Secretary of Homeland Security, after consultation with the Secretary of Labor, is exercising time-limited Fiscal Year 2027 authority to issue up to, but not more than, 64,716 additional visas for the fiscal year. All of these supplemental visas will be available only to American businesses that are suffering or will suffer impending irreparable harm (i.e., permanent and severe financial loss), as attested by the employer. Additionally, they will be limited to nationals of designated countries. These supplemental visas will be distributed in three allocations based on the petitioner's start date of need through the end of the fiscal year.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25257.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Homeland Security Department; Labor Department; Employment and Training Administration",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 15556,
-    "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Partitioning, Disaggregation, and Leasing of Spectrum; Review of the Commission's Rules Governing the 896-901/935-940 MHz Band; Use of the 5.850-5.925 GHz Band; Transforming the 2.5 GHz Band",
-    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25272/partitioning-disaggregation-and-leasing-of-spectrum-review-of-the-commissions-rules-governing-the",
-    "native_id": "2026-25272",
-    "published_at": "2026-12-11T00:00:00+00:00",
-    "published_raw": "2026-12-11",
-    "document_type": "Rule",
-    "issuer": "Federal Communications Commission",
-    "issuer_ids": [
-      "us-fr:161"
-    ],
-    "summary": "In this document, the Federal Communications Commission (Commission) announces that the Office of Management and Budget has approved revised information collection requirements under OMB Control Number 3060-0798, as adopted in the Commission's Report and Orders, FCC 22-53, FCC 26-9, FCC 20-164, and FCC 19-62, and announces effective date.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25272.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 15547,
-    "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "TRICARE; Removal of Temporary Regulation Change Resulting From Coronavirus Disease 2019 (COVID-19); Permanently Establishing Freestanding End-Stage Renal Disease (ESRD) Facilities as TRICARE-Authorized Institutional Providers With Reimbursement Methodology",
-    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25273/tricare-removal-of-temporary-regulation-change-resulting-from-coronavirus-disease-2019-covid-19",
-    "native_id": "2026-25273",
-    "published_at": "2026-12-11T00:00:00+00:00",
-    "published_raw": "2026-12-11",
-    "document_type": "Rule",
-    "issuer": "Defense Department; Office of the Secretary",
-    "issuer_ids": [
-      "us-fr:103"
-    ],
-    "summary": "This rule finalizes portions of the interim final rule (IFR) published in the Federal Register on January 12, 2023, that added freestanding ESRD facilities as a category of TRICARE-authorized institutional providers and established a new reimbursement methodology for such facilities. These permanent changes aligned TRICARE coverage and reimbursement of dialysis services more closely with Medicare's ESRD Prospective Payment System (PPS), ensuring TRICARE beneficiaries with ESRD have improved access to dialysis care, consistent with TRICARE's statutory requirements to reimburse like Medicare, where practicable. In this final rule, the DoD (referred to herein as \"the Department\" or \"Department of War\") terminates the temporary adoption of Medicare's New COVID-19 Technology Add-on Payments (NCTAPs), and also adopts as final, without substantive change, the ESRD provisions promulgated in the IFR that published in the Federal Register on January 12, 2023. These edits do not alter provider eligibility, payment methodology, or beneficiary cost-sharing established in the IFR.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25273.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Defense Department; Office of the Secretary",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 15546,
-    "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity; Correction",
-    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25282/health-data-technology-and-interoperability-onc-deregulatory-actions-to-unleash-prosperity",
-    "native_id": "2026-25282",
-    "published_at": "2026-12-11T00:00:00+00:00",
-    "published_raw": "2026-12-11",
-    "document_type": "Rule",
-    "issuer": "Health and Human Services Department; Office of the Secretary",
-    "issuer_ids": [
-      "us-fr:221"
-    ],
-    "summary": "This document corrects a technical error in the regulation text of the final rule entitled, \"Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity\" that was published in the Federal Register on October 28, 2026, and has a stated effective date of December 28, 2026.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25282.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Health and Human Services Department; Office of the Secretary",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 15544,
-    "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "DCPD-202600735 - Remarks in an Exchange With Reporters Prior to Departure for Pendleton, South Carolina",
-    "url": "https://www.govinfo.gov/app/details/DCPD-202600735",
-    "native_id": "DCPD-202600735",
-    "published_at": "2026-12-10T22:12:00+00:00",
-    "published_raw": "Thu, 10 Dec 2026 22:12:00 +0000",
-    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "presidential_document",
-      "document_stage": "presidential_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Compilation of Presidential Documents",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-dcpd",
-    "n": 15374,
-    "first_seen": "2026-12-11T06:37:48.445702+00:00",
-    "last_seen": "2026-12-12T06:34:39.090446+00:00",
-    "source_ids": [
-      "us-govinfo-dcpd"
-    ]
-  },
-  {
-    "title": "DCPD-202600734 - Remarks During a Telerally for MAGA Majority Force",
-    "url": "https://www.govinfo.gov/app/details/DCPD-202600734",
-    "native_id": "DCPD-202600734",
-    "published_at": "2026-12-10T22:12:00+00:00",
-    "published_raw": "Thu, 10 Dec 2026 22:12:00 +0000",
-    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "presidential_document",
-      "document_stage": "presidential_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Compilation of Presidential Documents",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-dcpd",
-    "n": 15373,
-    "first_seen": "2026-12-11T06:37:48.445702+00:00",
-    "last_seen": "2026-12-12T06:34:39.090446+00:00",
-    "source_ids": [
-      "us-govinfo-dcpd"
-    ]
-  },
-  {
-    "title": "DCPD-202600733 - Remarks in a Roundtable Discussion on Cybercrime and an Exchange With Reporters",
-    "url": "https://www.govinfo.gov/app/details/DCPD-202600733",
-    "native_id": "DCPD-202600733",
-    "published_at": "2026-12-10T22:12:00+00:00",
-    "published_raw": "Thu, 10 Dec 2026 22:12:00 +0000",
-    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "presidential_document",
-      "document_stage": "presidential_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Compilation of Presidential Documents",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-dcpd",
-    "n": 15372,
-    "first_seen": "2026-12-11T06:37:48.445702+00:00",
-    "last_seen": "2026-12-12T06:34:39.090446+00:00",
-    "source_ids": [
-      "us-govinfo-dcpd"
-    ]
-  },
-  {
-    "title": "DCPD-202600732 - Remarks in an Exchange With Reporters Upon Arrival From Greenville, North Carolina",
-    "url": "https://www.govinfo.gov/app/details/DCPD-202600732",
-    "native_id": "DCPD-202600732",
-    "published_at": "2026-12-10T22:11:00+00:00",
-    "published_raw": "Thu, 10 Dec 2026 22:11:00 +0000",
-    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "presidential_document",
-      "document_stage": "presidential_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Compilation of Presidential Documents",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-dcpd",
-    "n": 15371,
-    "first_seen": "2026-12-11T06:37:48.445702+00:00",
-    "last_seen": "2026-12-12T06:34:39.090446+00:00",
-    "source_ids": [
-      "us-govinfo-dcpd"
-    ]
-  },
-  {
-    "title": "Coastal access: Section 52 notice for Weybourne to Hunstanton",
-    "url": "https://www.gov.uk/government/publications/coastal-access-section-52-notice-for-weybourne-to-hunstanton",
-    "native_id": "/government/publications/coastal-access-section-52-notice-for-weybourne-to-hunstanton",
-    "published_at": "2026-12-10T16:33:48+00:00",
-    "published_raw": "2026-12-10T16:33:48Z",
-    "document_type": "decision",
-    "issuer": "Department for Environment, Food & Rural Affairs; Natural England",
-    "issuer_ids": [
-      "uk-gov:department-for-environment-food-rural-affairs",
-      "uk-gov:natural-england"
-    ],
-    "summary": "This notice sets out the Secretary of State’s decision to approve the proposals for improving coastal access between Weybourne and Hunstanton.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department for Environment, Food & Rural Affairs; Natural England",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 15256,
-    "first_seen": "2026-12-11T06:37:48.445702+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Pipeline Screening Directions – 2026",
-    "url": "https://www.gov.uk/government/publications/pipeline-screening-directions-2026",
-    "native_id": "/government/publications/pipeline-screening-directions-2026",
-    "published_at": "2026-12-10T16:26:50+00:00",
-    "published_raw": "2026-12-10T16:26:50Z",
-    "document_type": "decision",
-    "issuer": "Offshore Petroleum Regulator for Environment and Decommissioning",
-    "issuer_ids": [
-      "uk-gov:offshore-petroleum-regulator-for-environment-and-decommissioning"
-    ],
-    "summary": "Screening Directions",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Offshore Petroleum Regulator for Environment and Decommissioning",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 10821,
-    "first_seen": "2026-11-17T21:46:57.732960+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Group of NGOs complaint to the UK NCP about Drax Group PLC",
-    "url": "https://www.gov.uk/government/publications/group-of-ngos-complaint-to-the-uk-ncp-about-drax-group-plc",
-    "native_id": "/government/publications/group-of-ngos-complaint-to-the-uk-ncp-about-drax-group-plc",
-    "published_at": "2026-12-10T15:43:38+00:00",
-    "published_raw": "2026-12-10T15:43:38Z",
-    "document_type": "decision",
-    "issuer": "Department for International Trade; Office for Responsible Business Conduct; UK National Contact Point",
-    "issuer_ids": [
-      "uk-gov:department-for-international-trade",
-      "uk-gov:office-for-responsible-business-conduct",
-      "uk-gov:uk-national-contact-point"
-    ],
-    "summary": "Complaint about a UK company regarding alleged breaches of the OECD Guidelines for Multinational Enterprises brought to the UK National Contact Point.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department for International Trade; Office for Responsible Business Conduct; UK National Contact Point",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 15257,
-    "first_seen": "2026-12-11T06:37:48.445702+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "CA6 4RW, North West Recycling Limited: environmental permit issued - EPR/DP3393LV/V009",
-    "url": "https://www.gov.uk/government/publications/ca6-4rw-north-west-recycling-limited-environmental-permit-issued-eprdp3393lvv009",
-    "native_id": "/government/publications/ca6-4rw-north-west-recycling-limited-environmental-permit-issued-eprdp3393lvv009",
-    "published_at": "2026-12-10T14:47:29+00:00",
-    "published_raw": "2026-12-10T14:47:29Z",
-    "document_type": "decision",
-    "issuer": "Environment Agency",
-    "issuer_ids": [
-      "uk-gov:environment-agency"
-    ],
-    "summary": "View the permit issued for Unit A, Site 6 Rockcliffe Estate, Carlisle under the Industrial Emissions Directive.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Environment Agency",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 15258,
-    "first_seen": "2026-12-11T06:37:48.445702+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Public Law 119 - 153 - Safe Cloud Storage Act",
-    "url": "https://www.govinfo.gov/app/details/PLAW-119publ153",
-    "native_id": "PLAW-119publ153",
-    "published_at": "2026-12-10T14:35:00+00:00",
-    "published_raw": "Thu, 10 Dec 2026 14:35:00 +0000",
-    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "public_law",
-      "document_stage": "law_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Public and Private Laws",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-plaw",
-    "n": 15370,
-    "first_seen": "2026-12-11T06:37:48.445702+00:00",
-    "last_seen": "2026-12-11T06:37:48.445702+00:00",
-    "source_ids": [
-      "us-govinfo-plaw"
-    ]
-  },
-  {
-    "title": "Teacher misconduct panel outcome: Mr Daniel Kedge",
-    "url": "https://www.gov.uk/government/publications/teacher-misconduct-panel-outcome-mr-daniel-kedge",
-    "native_id": "/government/publications/teacher-misconduct-panel-outcome-mr-daniel-kedge",
-    "published_at": "2026-12-10T11:21:01+00:00",
-    "published_raw": "2026-12-10T11:21:01Z",
-    "document_type": "decision",
-    "issuer": "Teaching Regulation Agency",
-    "issuer_ids": [
-      "uk-gov:teaching-regulation-agency"
-    ],
-    "summary": "Professional conduct panel outcome, including decision and reasons.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Teaching Regulation Agency",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 15259,
-    "first_seen": "2026-12-11T06:37:48.445702+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "South Derbyshire Growth Zone enabling infrastructure",
-    "url": "https://www.gov.uk/government/publications/south-derbyshire-growth-zone-enabling-infrastructure",
-    "native_id": "/government/publications/south-derbyshire-growth-zone-enabling-infrastructure",
-    "published_at": "2026-12-10T11:11:42+00:00",
-    "published_raw": "2026-12-10T11:11:42Z",
-    "document_type": "decision",
-    "issuer": "Department for Transport",
-    "issuer_ids": [
-      "uk-gov:department-for-transport"
-    ],
-    "summary": "The approval for road and land acquisition orders needed to deliver transport infrastructure supporting the South Derbyshire Growth Zone.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department for Transport",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 15260,
-    "first_seen": "2026-12-11T06:37:48.445702+00:00",
-    "last_seen": "2026-12-13T05:17:03.546954+00:00",
+    "last_seen": "2026-12-14T04:25:30.584081+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
