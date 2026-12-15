@@ -1,12 +1,12 @@
 # Finviz Daily Digest — 2026-12-15
 
-_Generated 2026-12-15T02:21:43.044834-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
+_Generated 2026-12-15T15:25:25.444411-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
 
 ## Major indices (live quote page)
 
-- **S&P 500 (SPY)**: Big Week of Data and G20 News, but Starting Quietly
-- **Nasdaq-100 (QQQ)**: Big Week of Data and G20 News, but Starting Quietly
-- **Dow Jones (DIA)**: Big Week of Data and G20 News, but Starting Quietly
+- **S&P 500 (SPY)**: Coinbase Launches U.S. Stock Perps, Taking On Traditional Exchange Operators
+- **Nasdaq-100 (QQQ)**: Coinbase Launches U.S. Stock Perps, Taking On Traditional Exchange Operators
+- **Dow Jones (DIA)**: PPI Advances Slower, Empire State Stronger
 - **Russell 2000 (IWM)**: Autocallable ETFs: 15% Yields, But What's the Catch?
 
 ## High-signal ticker digests (ranked)
