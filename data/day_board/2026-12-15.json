@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T06:51:40.523395-05:00",
+  "generated_at": "2026-12-15T15:25:26.092825-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
@@ -9,8 +9,8 @@
     "MISSING AB checklist enriched `data/ab_checklist/2026-12-15_ab_checklist_enriched.csv` \u2014 missing"
   ],
   "counts": {
-    "ok": 3,
-    "partial": 4,
+    "ok": 4,
+    "partial": 3,
     "fail": 1,
     "n": 8
   },
@@ -19,11 +19,11 @@
       "key": "postclose",
       "name": "Post-close research",
       "yaml": "map_heat_postclose.yml",
-      "status": "PARTIAL",
+      "status": "OK",
       "inputs_ready": true,
-      "n_req_ok": 1,
+      "n_req_ok": 2,
       "n_req": 2,
-      "n_opt_ok": 1,
+      "n_opt_ok": 2,
       "n_opt": 2,
       "files": [
         {
@@ -31,10 +31,10 @@
           "name": "Captain baseline JSON",
           "path": "01_daily/map_heat/2026-12-15_research_baseline.json",
           "role": "required",
-          "status": "MISSING",
-          "reason": "postclose_baseline_missing",
-          "size": 0,
-          "said": "postclose_baseline_missing",
+          "status": "OK",
+          "reason": "",
+          "size": 188000,
+          "said": "postclose_baseline \u00b7 141 cards \u00b7 HEAT=128 SPLIT=9 OVERRIDE=4 \u00b7 err Basic Materials:coverage:0/8<required:1",
           "bullets": []
         },
         {
@@ -42,11 +42,14 @@
           "name": "Captain baseline MD",
           "path": "01_daily/map_heat/2026-12-15_research_baseline.md",
           "role": "optional",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "OK",
+          "reason": "",
+          "size": 25397,
+          "said": "MAP HEAT RESEARCH \u2014 2026-12-15",
+          "bullets": [
+            "141 captain cards \u00b7 size_gate=False set by pre-open refresh",
+            "CAPTAIN CARDS"
+          ]
         },
         {
           "key": "heat_json",
@@ -177,7 +180,7 @@
       "name": "Pre-Open ALL",
       "yaml": "preopen_all.yml",
       "status": "PARTIAL",
-      "inputs_ready": false,
+      "inputs_ready": true,
       "n_req_ok": 2,
       "n_req": 9,
       "n_opt_ok": 2,
@@ -214,10 +217,10 @@
           "name": "Captain baseline JSON",
           "path": "01_daily/map_heat/2026-12-15_research_baseline.json",
           "role": "input",
-          "status": "MISSING",
-          "reason": "postclose_baseline_missing",
-          "size": 0,
-          "said": "postclose_baseline_missing",
+          "status": "OK",
+          "reason": "",
+          "size": 188000,
+          "said": "postclose_baseline \u00b7 141 cards \u00b7 HEAT=128 SPLIT=9 OVERRIDE=4 \u00b7 err Basic Materials:coverage:0/8<required:1",
           "bullets": []
         },
         {
@@ -331,8 +334,8 @@
           "role": "required",
           "status": "OK",
           "reason": "all_ok=False",
-          "size": 7603,
-          "said": "all_ok=False \u00b7 sectors 0/11 \u00b7 22 fail",
+          "size": 7572,
+          "said": "all_ok=False \u00b7 sectors 0/11 \u00b7 17 fail",
           "bullets": [
             "general_predict:missing",
             "events:missing",
@@ -1673,6 +1676,45 @@
         }
       ],
       "preview": "# flatten_robust card \u2014 2026-12-15\n_Generated 2026-12-15T11:51:38 \u2014 live `flatten_robust`._\n**morning S missing; no flatten (0 priced BUYs, prior book=yes); 16:00 refill robust:3d_size from leftover cash; skip names already held**\n- Score **\u2014** (\u2014) \u00b7 route **io**\n- Cash leftover **$98,848.04** (after 09:30 $98,848.04 \u00b7 after 16:00 $98,848.04)\n- Prior close **$98,848.04** \u00b7 09:30 **$98,848.04** \u00b7 overnight **$+0.00** \u00b7 session **$+0.00** \u00b7 16:00 **$98,848.04**\n- Overnight lots **0** \u00b7 priced mover BUYs **0** \u00b7 prior book yes\n- Planned buy cost **$0.00** \u2264 leftover after sells **$98,848.04** \u00b7 2026-12-10 BUY \u2014 \u00b7 SELL \u2014 \u00b7 keys: date, policy, generated, score, predict, hard_red, flatten_ok, n_priced_buys, prior_book, route, cash_open, cash_after_0930 \u00b7 [{\"date\": \"2026-08-13\", \"route\": \"io\", \"score\": 8.525, \"predict\": \"UP\", \"yday_equity\": 100000.0, \"open_cash\": 100000.0, \"open_held\": 0, \"open_equity\": 100000.0, \"overnight_delta\": 0.0, \"session_delta\": -169.94, \"equity\": 99830.06, \"cash\": 9917.52, \"overnight_names\": \"\", \"overnight\": [], \"marks\": [{\"ticker\": \"BTSG\", \"sleeve\": \"io_core\", \"shares_open\": 0, \"shares_close\": 166, \"shares\": 166, \"side\": \"BUY\", \"yday_px\": null, \"open_px\": 59.8, "
+    },
+    {
+      "key": "finviz_digest",
+      "title": "Finviz digest",
+      "date": "2026-12-15",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-15T15:25:25.555503-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-12-15_finviz_digest.after-freeze-1.json",
+          "ok": true,
+          "reason": "",
+          "size": 85764,
+          "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample"
+        },
+        {
+          "path": "01_daily/news/2026-12-15_finviz_digest.after-freeze-1.md",
+          "ok": true,
+          "reason": "",
+          "size": 10138,
+          "preview": "# Finviz Daily Digest \u2014 2026-12-15\n_Generated 2026-12-15T15:25:25.444411-05:00 \u00b7 export=data/exports/finviz_2026-12-08.csv \u00b7 ticker digests=534 \u00b7 high-signal=112_"
+        },
+        {
+          "path": "data/finviz/latest.csv",
+          "ok": true,
+          "reason": "",
+          "size": 5344484,
+          "preview": "5566 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAC\", \"AACG\", \"AACI\""
+        },
+        {
+          "path": "01_daily/news/2026-12-15_finviz_digest_preopen.json",
+          "ok": true,
+          "reason": "",
+          "size": 85723,
+          "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample"
+        }
+      ],
+      "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample \u00b7 # Finviz Daily Digest \u2014 2026-12-15\n_Generated 2026-12-15T15:25:25.444411-05:00 \u00b7 export=data/exports/finviz_2026-12-08.csv \u00b7 ticker digests=534 \u00b7 high-signal=112_ \u00b7 5566 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAC\", \"AACG\", \"AACI\" \u00b7 keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample"
     }
   ],
   "href": {
@@ -1680,5 +1722,31 @@
     "readiness_action": "https://github.com/SRoyaltyy/fullscan/actions/workflows/stock_book_diag.yml",
     "factor_mine": "https://sroyaltyy.github.io/fullscan/dashboard/factor-mine/",
     "paper": "https://sroyaltyy.github.io/fullscan/dashboard/"
-  }
+  },
+  "frozen_write_skips": [
+    {
+      "path": "01_daily/2026-12-15_grok_review.json",
+      "at": "2026-12-15T15:25:26-05:00",
+      "commit_msg": "auto: land finviz_digest [2026-12-15]",
+      "workflow": "Finviz ALL (GH-hosted Elite)",
+      "run_id": "49636884238",
+      "manifest": "research/input_freeze/2026-12-15/manifest.json"
+    },
+    {
+      "path": "01_daily/2026-12-15_preopen_qc.json",
+      "at": "2026-12-15T15:25:26-05:00",
+      "commit_msg": "auto: land finviz_digest [2026-12-15]",
+      "workflow": "Finviz ALL (GH-hosted Elite)",
+      "run_id": "49636884238",
+      "manifest": "research/input_freeze/2026-12-15/manifest.json"
+    },
+    {
+      "path": "data/day_board/2026-12-15.json",
+      "at": "2026-12-15T15:25:26-05:00",
+      "commit_msg": "auto: land finviz_digest [2026-12-15]",
+      "workflow": "Finviz ALL (GH-hosted Elite)",
+      "run_id": "49636884238",
+      "manifest": "research/input_freeze/2026-12-15/manifest.json"
+    }
+  ]
 }
