@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T06:40:18.579085-05:00",
+  "generated_at": "2026-12-15T06:47:10.800866-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
@@ -9,8 +9,8 @@
     "MISSING AB checklist enriched `data/ab_checklist/2026-12-15_ab_checklist_enriched.csv` \u2014 missing"
   ],
   "counts": {
-    "ok": 2,
-    "partial": 5,
+    "ok": 3,
+    "partial": 4,
     "fail": 1,
     "n": 8
   },
@@ -643,9 +643,9 @@
       "yaml": "stock_book_all.yml",
       "status": "PARTIAL",
       "inputs_ready": false,
-      "n_req_ok": 1,
+      "n_req_ok": 3,
       "n_req": 4,
-      "n_opt_ok": 1,
+      "n_opt_ok": 3,
       "n_opt": 4,
       "files": [
         {
@@ -765,10 +765,10 @@
           "name": "Stock book JSON",
           "path": "data/stock_book/2026-12-15_stock_book.json",
           "role": "required",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
+          "status": "OK",
+          "reason": "horizons=5 names=108",
+          "size": 826980,
+          "said": "1d BUY \u2014 \u00b7 SELL ENPH, SECZ, FLUT, GTM, PEGA, DKNG",
           "bullets": []
         },
         {
@@ -776,21 +776,24 @@
           "name": "Stock book MD",
           "path": "01_daily/2026-12-15_stock_book.md",
           "role": "required",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "OK",
+          "reason": "",
+          "size": 23915,
+          "said": "Stock book \u2014 2026-12-15",
+          "bullets": [
+            "_Generated 2026-12-15T06:40:43.520877-05:00_",
+            "This file is the **human read** of one run. CSV/JSON next to it are the machine files."
+          ]
         },
         {
           "key": "green",
           "name": "Green-pile JSON",
           "path": "data/stock_book/2026-12-15_green.json",
           "role": "optional",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
+          "status": "OK",
+          "reason": "",
+          "size": 633,
+          "said": "0 green \u00b7",
           "bullets": []
         },
         {
@@ -812,10 +815,10 @@
           "name": "Dashboard HTML",
           "path": "dashboard/index.html",
           "role": "optional",
-          "status": "FAIL",
-          "reason": "session 2026-12-15 not in dashboard dates (last=2026-12-11)",
-          "size": 18672434,
-          "said": "session 2026-12-15 not in dashboard dates (last=2026-12-11)",
+          "status": "OK",
+          "reason": "live-book poller + today.json (2026-12-15)",
+          "size": 18672450,
+          "said": "live-book poller + today.json (2026-12-15)",
           "bullets": []
         }
       ],
@@ -828,9 +831,9 @@
       "key": "publish",
       "name": "Dashboard / .io",
       "yaml": "deploy-dashboard.yml",
-      "status": "PARTIAL",
-      "inputs_ready": false,
-      "n_req_ok": 1,
+      "status": "OK",
+      "inputs_ready": true,
+      "n_req_ok": 2,
       "n_req": 2,
       "n_opt_ok": 0,
       "n_opt": 1,
@@ -840,10 +843,10 @@
           "name": "Stock book JSON",
           "path": "data/stock_book/2026-12-15_stock_book.json",
           "role": "input",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
+          "status": "OK",
+          "reason": "horizons=5 names=108",
+          "size": 826980,
+          "said": "1d BUY \u2014 \u00b7 SELL ENPH, SECZ, FLUT, GTM, PEGA, DKNG",
           "bullets": []
         },
         {
@@ -851,10 +854,10 @@
           "name": "Dashboard HTML (repo)",
           "path": "dashboard/index.html",
           "role": "required",
-          "status": "FAIL",
-          "reason": "session 2026-12-15 not in dashboard dates (last=2026-12-11)",
-          "size": 18672434,
-          "said": "session 2026-12-15 not in dashboard dates (last=2026-12-11)",
+          "status": "OK",
+          "reason": "live-book poller + today.json (2026-12-15)",
+          "size": 18672450,
+          "said": "live-book poller + today.json (2026-12-15)",
           "bullets": []
         },
         {
@@ -891,7 +894,40 @@
   "news_mode_reason": "",
   "selections": {
     "buy_1d": [],
-    "sell_1d": [],
+    "sell_1d": [
+      {
+        "ticker": "ENPH",
+        "score": -0.13847440556140328
+      },
+      {
+        "ticker": "SECZ",
+        "score": 0.03131372980164922
+      },
+      {
+        "ticker": "FLUT",
+        "score": -0.23206621986657472
+      },
+      {
+        "ticker": "GTM",
+        "score": -0.13412265129771844
+      },
+      {
+        "ticker": "PEGA",
+        "score": -0.13184621110980027
+      },
+      {
+        "ticker": "DKNG",
+        "score": -0.2221976514200787
+      },
+      {
+        "ticker": "ARRY",
+        "score": -0.12315897797305003
+      },
+      {
+        "ticker": "BTDR",
+        "score": -0.11551550968087626
+      }
+    ],
     "flatten": {},
     "general": {},
     "sectors": {},
@@ -1103,6 +1139,59 @@
         }
       ],
       "preview": "5536 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 CDNA, LLY, SUPN, TMDX, REGN"
+    },
+    {
+      "key": "stock_book",
+      "title": "Stock book + green",
+      "date": "2026-12-15",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-15T06:47:10.356436-05:00",
+      "files": [
+        {
+          "path": "data/stock_book/2026-12-15_stock_book.json",
+          "ok": true,
+          "reason": "",
+          "size": 826980,
+          "preview": "1d BUY \u2014 \u00b7 SELL ENPH, SECZ, FLUT, GTM, PEGA, DKNG, ARRY, BTDR"
+        },
+        {
+          "path": "data/stock_book/2026-12-15_green.json",
+          "ok": true,
+          "reason": "",
+          "size": 633,
+          "preview": "green 0 \u00b7 "
+        },
+        {
+          "path": "data/stock_book/2026-12-15_input_health.json",
+          "ok": true,
+          "reason": "",
+          "size": 2708,
+          "preview": "keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst"
+        },
+        {
+          "path": "data/stock_book/2026-12-15_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 6425,
+          "preview": "2026-12-15 BUY \u2014 \u00b7 SELL ENPH, SECZ, FLUT, GTM, PEGA, DKNG, ARRY, BTDR"
+        },
+        {
+          "path": "data/stock_book/latest_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 6425,
+          "preview": "2026-12-15 BUY \u2014 \u00b7 SELL ENPH, SECZ, FLUT, GTM, PEGA, DKNG, ARRY, BTDR"
+        },
+        {
+          "path": "01_daily/2026-12-15_stock_book.md",
+          "ok": true,
+          "reason": "",
+          "size": 24765,
+          "preview": "# Stock book \u2014 2026-12-15\n_Generated 2026-12-15T06:40:43.520877-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+        }
+      ],
+      "preview": "1d BUY \u2014 \u00b7 SELL ENPH, SECZ, FLUT, GTM, PEGA, DKNG, ARRY, BTDR \u00b7 green 0 \u00b7  \u00b7 keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst \u00b7 2026-12-15 BUY \u2014 \u00b7 SELL ENPH, SECZ, FLUT, GTM, PEGA, DKNG, ARRY, BTDR \u00b7 2026-12-15 BUY \u2014 \u00b7 SELL ENPH, SECZ, FLUT, GTM, PEGA, DKNG, ARRY, BTDR \u00b7 # Stock book \u2014 2026-12-15\n_Generated 2026-12-15T06:40:43.520877-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
     }
   ],
   "href": {
