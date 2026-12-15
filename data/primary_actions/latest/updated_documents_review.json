@@ -1,58 +1,283 @@
 [
   {
-    "title": "Que no lo dejen colgado esta temporada festiva con regalos inseguros: Compre de fuentes confiables",
-    "url": "https://www.cpsc.gov/es/Newsroom/News-Releases/2026/Dont-Be-Left-Out-in-the-Cold-This-Holiday-Season-with-Unsafe-Presents-Buy-from-Trusted-Sources",
-    "native_id": "https://www.cpsc.gov/_6d039050-7fba-4cdf-8361-f7db2f5e3963",
-    "published_at": null,
-    "published_raw": "Tue, 12/09/2025 - 12:00",
-    "summary": "La CPSC les recuerda a los consumidores comprar de manera segura esta temporada festiva",
+    "title": "CAC Outcome: Unite the Union & Kingdom Cleaning Limited",
+    "url": "https://www.gov.uk/government/publications/cac-outcome-unite-the-union-kingdom-cleaning-limited",
+    "native_id": "/government/publications/cac-outcome-unite-the-union-kingdom-cleaning-limited",
+    "published_at": "2026-12-14T16:56:02+00:00",
+    "published_raw": "2026-12-14T16:56:02Z",
+    "document_type": "decision",
+    "issuer": "Central Arbitration Committee",
+    "issuer_ids": [
+      "uk-gov:central-arbitration-committee"
+    ],
+    "summary": "Outcome(s) by the Central Arbitration Committee on an application from Unite the Union.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Central Arbitration Committee",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 20,
+    "first_seen": "2026-10-15T10:17:11.133023+00:00",
+    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Deep Drilling Screening Directions – 2026",
+    "url": "https://www.gov.uk/government/publications/deep-drilling-screening-directions-2026",
+    "native_id": "/government/publications/deep-drilling-screening-directions-2026",
+    "published_at": "2026-12-14T16:13:11+00:00",
+    "published_raw": "2026-12-14T16:13:11Z",
+    "document_type": "decision",
+    "issuer": "Offshore Petroleum Regulator for Environment and Decommissioning",
+    "issuer_ids": [
+      "uk-gov:offshore-petroleum-regulator-for-environment-and-decommissioning"
+    ],
+    "summary": "Screening Directions",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Offshore Petroleum Regulator for Environment and Decommissioning",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 3303,
+    "first_seen": "2026-10-16T10:36:18.842579+00:00",
+    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Carbon Border Adjustment Mechanism: force of law notices and reference document",
+    "url": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-force-of-law-notice-and-reference-document",
+    "native_id": "/government/publications/carbon-border-adjustment-mechanism-force-of-law-notice-and-reference-document",
+    "published_at": "2026-12-15T08:41:30+00:00",
+    "published_raw": "2026-12-15T08:41:30Z",
+    "document_type": "regulation",
+    "issuer": "HM Revenue & Customs; HM Treasury",
+    "issuer_ids": [
+      "uk-gov:hm-revenue-customs",
+      "uk-gov:hm-treasury"
+    ],
+    "summary": "Find out about the force of law notice for the Carbon Border Adjustment Mechanism and reference document.",
+    "source_metadata": {
+      "document_type": "regulation",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "HM Revenue & Customs; HM Treasury",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-regulation",
+    "n": 3306,
+    "first_seen": "2026-10-16T10:36:18.842579+00:00",
+    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "source_ids": [
+      "uk-govuk-regulation"
+    ]
+  },
+  {
+    "title": "H.R. 2252 (IH) - Coastal Economies Protection Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-115hr2252ih",
+    "native_id": "BILLS-115hr2252ih",
+    "published_at": "2026-12-14T17:57:01+00:00",
+    "published_raw": "Mon, 14 Dec 2026 17:57:01 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 5834,
+    "first_seen": "2026-10-21T18:05:07.789957+00:00",
+    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "Withdrawn MAA regulatory instructions (RI)",
+    "url": "https://www.gov.uk/government/publications/withdrawn-maa-regulatory-instructions-ri",
+    "native_id": "/government/publications/withdrawn-maa-regulatory-instructions-ri",
+    "published_at": "2026-12-14T10:13:19+00:00",
+    "published_raw": "2026-12-14T10:13:19Z",
+    "document_type": "regulation",
+    "issuer": "Ministry of Defence; Military Aviation Authority",
+    "issuer_ids": [
+      "uk-gov:ministry-of-defence",
+      "uk-gov:military-aviation-authority"
+    ],
+    "summary": "RIs will be issued by the MAA to provide direction, and have the same authority as MAA regulation.",
+    "source_metadata": {
+      "document_type": "regulation",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Ministry of Defence; Military Aviation Authority",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-regulation",
+    "n": 9556,
+    "first_seen": "2026-11-10T20:28:57.994479+00:00",
+    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "source_ids": [
+      "uk-govuk-regulation"
+    ]
+  },
+  {
+    "title": "MAA regulatory instructions (RI)",
+    "url": "https://www.gov.uk/government/publications/maa-regulatory-instructions-ri",
+    "native_id": "/government/publications/maa-regulatory-instructions-ri",
+    "published_at": "2026-12-14T10:13:09+00:00",
+    "published_raw": "2026-12-14T10:13:09Z",
+    "document_type": "regulation",
+    "issuer": "Ministry of Defence; Military Aviation Authority",
+    "issuer_ids": [
+      "uk-gov:ministry-of-defence",
+      "uk-gov:military-aviation-authority"
+    ],
+    "summary": "RIs will be issued by the MAA to provide direction, and have the same authority as MAA regulation",
+    "source_metadata": {
+      "document_type": "regulation",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Ministry of Defence; Military Aviation Authority",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-regulation",
+    "n": 9557,
+    "first_seen": "2026-11-10T20:28:57.994479+00:00",
+    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "source_ids": [
+      "uk-govuk-regulation"
+    ]
+  },
+  {
+    "title": "Product Recall: Next Baby Sleep Bags (2611-0216)",
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-next-baby-sleep-bags-2611-0216",
+    "native_id": "/product-safety-alerts-reports-recalls/product-recall-next-baby-sleep-bags-2611-0216",
+    "published_at": "2026-12-15T10:35:34+00:00",
+    "published_raw": "2026-12-15T10:35:34Z",
+    "document_type": "product_safety_alert_report_recall",
+    "issuer": "Office for Product Safety and Standards",
+    "issuer_ids": [
+      "uk-gov:office-for-product-safety-and-standards"
+    ],
+    "summary": "Product Recall for Next Baby Sleep Bags presenting a risk of suffocation.",
+    "source_metadata": {
+      "document_type": "product_safety_alert_report_recall",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Office for Product Safety and Standards",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-product_safety_alert_report_recall",
+    "n": 12961,
+    "first_seen": "2026-11-27T21:58:58.067934+00:00",
+    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "source_ids": [
+      "uk-govuk-product_safety_alert_report_recall"
+    ]
+  },
+  {
+    "title": "Compounding Quality Center of Excellence | Annual Conference",
+    "url": "http://www.fda.gov/drugs/compounding-quality-center-excellence/compounding-quality-center-excellence-annual-conference",
+    "native_id": "http://www.fda.gov/drugs/compounding-quality-center-excellence/compounding-quality-center-excellence-annual-conference",
+    "published_at": "2026-12-14T00:36:09+00:00",
+    "published_raw": "Sun, 13 Dec 2026 19:36:09 EST",
+    "summary": "Compounding Quality Center of Excellence Virtual Conference",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Consumer Product Safety Commission",
+      "issuer": "Food and Drug Administration — What's New: Drugs",
       "jurisdiction": "US",
-      "family": "product_safety"
+      "family": "product_permissions_and_safety"
     },
-    "primary_source_id": "us-cpsc-08fe06e2e6",
-    "n": 3537,
-    "first_seen": "2026-10-16T10:36:18.842579+00:00",
-    "last_seen": "2026-12-14T04:25:30.584081+00:00",
+    "primary_source_id": "us-fda-5696b24295",
+    "n": 15063,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-15T10:50:38.172011+00:00",
     "source_ids": [
-      "us-cpsc-08fe06e2e6"
+      "us-fda-5696b24295"
     ]
   },
   {
-    "title": "Put Safety on the Menu: Consumer Product Safety Commission Offers Safe Cooking Tips for a Joyful Holiday Season",
-    "url": "https://www.cpsc.gov/Newsroom/News-Releases/2026/Put-Safety-on-the-Menu-Consumer-Product-Safety-Commission-Offers-Safe-Cooking-Tips-for-a-Joyful-Holiday-Season",
-    "native_id": "https://www.cpsc.gov/_59de4207-4ace-44ca-ace0-3cde0cfb8ddb",
-    "published_at": null,
-    "published_raw": "Wed, 11/19/2025 - 12:00",
-    "summary": "WASHINGTON, D.C. – As families across America prepare to gather for Thanksgiving, the U.S. Consumer Product Safety Commission (CPSC) is issuing an urgent reminder that the holiday season marks the most dangerous time of year for cooking-related fires and",
+    "title": "FDA Drug Competition Action Plan | Closing loopholes that allow brand-name drug companies to “game” FDA rules in ways that delay the generic competition Congress intended",
+    "url": "http://www.fda.gov/drugs/guidance-compliance-regulatory-information/fda-drug-competition-action-plan-closing-loopholes-allow-brand-name-drug-companies-game-fda-rules",
+    "native_id": "http://www.fda.gov/drugs/guidance-compliance-regulatory-information/fda-drug-competition-action-plan-closing-loopholes-allow-brand-name-drug-companies-game-fda-rules",
+    "published_at": "2026-12-14T00:37:56+00:00",
+    "published_raw": "Sun, 13 Dec 2026 19:37:56 EST",
+    "summary": "FDA aims to reduce the so-called “gaming” that frustrates and delays generic drug approvals and extends brand monopolies beyond what Congress intended with the Hatch-Waxman Amendments of 1984.",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Consumer Product Safety Commission",
+      "issuer": "Food and Drug Administration — What's New: Drugs",
       "jurisdiction": "US",
-      "family": "product_safety"
+      "family": "product_permissions_and_safety"
     },
-    "primary_source_id": "us-cpsc-08fe06e2e6",
-    "n": 3538,
-    "first_seen": "2026-10-16T10:36:18.842579+00:00",
-    "last_seen": "2026-12-14T04:25:30.584081+00:00",
+    "primary_source_id": "us-fda-5696b24295",
+    "n": 15064,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-15T10:50:38.172011+00:00",
     "source_ids": [
-      "us-cpsc-08fe06e2e6"
+      "us-fda-5696b24295"
     ]
   },
   {
-    "title": "2026-12-14 - Web-TV - Web TV: SNB events",
+    "title": "CDER Data Standards Program",
+    "url": "http://www.fda.gov/drugs/electronic-regulatory-submission-and-review/cder-data-standards-program",
+    "native_id": "http://www.fda.gov/drugs/electronic-regulatory-submission-and-review/cder-data-standards-program",
+    "published_at": "2026-12-14T00:25:38+00:00",
+    "published_raw": "Sun, 13 Dec 2026 19:25:38 EST",
+    "summary": "CDER Data Standards Program",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Food and Drug Administration — What's New: Drugs",
+      "jurisdiction": "US",
+      "family": "product_permissions_and_safety"
+    },
+    "primary_source_id": "us-fda-5696b24295",
+    "n": 15425,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "source_ids": [
+      "us-fda-5696b24295"
+    ]
+  },
+  {
+    "title": "2026-12-15 - Web-TV - Web TV: SNB events",
     "url": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
     "native_id": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-    "published_at": "2026-12-14T04:20:00+00:00",
-    "published_raw": "2026-12-14T04:20:00Z",
+    "published_at": "2026-12-15T10:49:00+00:00",
+    "published_raw": "2026-12-15T10:49:00Z",
     "summary": "",
     "source_metadata": {
       "document_type": "official_announcement",
@@ -66,9 +291,81 @@
     "primary_source_id": "ch-snb-b0f42db828",
     "n": 15525,
     "first_seen": "2026-12-11T06:37:48.445702+00:00",
-    "last_seen": "2026-12-14T04:25:30.584081+00:00",
+    "last_seen": "2026-12-15T10:50:38.172011+00:00",
     "source_ids": [
       "ch-snb-b0f42db828"
+    ]
+  },
+  {
+    "title": "H.R. 8463 (ENR) - Pre-Payment Fraud Prevention and Treasury Data Access Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr8463enr",
+    "native_id": "BILLS-119hr8463enr",
+    "published_at": "2026-12-14T14:17:00+00:00",
+    "published_raw": "Mon, 14 Dec 2026 14:17:00 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 15747,
+    "first_seen": "2026-12-12T06:34:39.090446+00:00",
+    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 6504 (EAS) - An Act to extend duty-free treatment provided with respect to imports from Haiti under the Caribbean Basin Economic Recovery Act, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr6504eas",
+    "native_id": "BILLS-119hr6504eas",
+    "published_at": "2026-12-15T06:12:03+00:00",
+    "published_raw": "Tue, 15 Dec 2026 06:12:03 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 15877,
+    "first_seen": "2026-12-13T05:17:03.546954+00:00",
+    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "Joint read-out from President Ursula von der Leyen and President António Costa following their meeting with President Xi Jinping, Miami, 13 December 2026",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2818",
+    "native_id": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2818",
+    "published_at": "2026-12-13T23:09:55+00:00",
+    "published_raw": "Sun, 13 Dec 2026 23:09:55 GMT",
+    "summary": "European Commission Read-out Miami, 14 Dec 2026 In the margins of the G20 Summit in Miami, European Commission President Ursula von der Leyen and European Council President António Costa and met President of ...",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "European Commission press and decisions",
+      "jurisdiction": "EU",
+      "family": "executive_and_regulatory"
+    },
+    "primary_source_id": "eu-commission-07d4f58ccf",
+    "n": 16012,
+    "first_seen": "2026-12-14T04:25:30.584081+00:00",
+    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "source_ids": [
+      "eu-commission-07d4f58ccf"
     ]
   }
 ]
