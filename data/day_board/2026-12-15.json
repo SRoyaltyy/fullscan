@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T03:00:25.714443-05:00",
+  "generated_at": "2026-12-15T03:13:06.579199-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
@@ -294,7 +294,7 @@
           "status": "OK",
           "reason": "",
           "size": 51912,
-          "said": "69 ticker actions \u00b7 5 events \u00b7 4729 headlines \u00b7 COP BUY, EOG BUY, SM BUY, CHRD BUY, HPK BUY, KOS BUY, OXY BUY, FANG BUY",
+          "said": "69 ticker actions \u00b7 5 events \u00b7 4728 headlines \u00b7 COP BUY, EOG BUY, SM BUY, CHRD BUY, HPK BUY, KOS BUY, OXY BUY, FANG BUY",
           "bullets": [
             "BUY COP",
             "BUY EOG",
@@ -590,7 +590,7 @@
           "status": "OK",
           "reason": "",
           "size": 51912,
-          "said": "69 ticker actions \u00b7 5 events \u00b7 4729 headlines \u00b7 COP BUY, EOG BUY, SM BUY, CHRD BUY, HPK BUY, KOS BUY, OXY BUY, FANG BUY",
+          "said": "69 ticker actions \u00b7 5 events \u00b7 4728 headlines \u00b7 COP BUY, EOG BUY, SM BUY, CHRD BUY, HPK BUY, KOS BUY, OXY BUY, FANG BUY",
           "bullets": [
             "BUY COP",
             "BUY EOG",
@@ -625,7 +625,7 @@
           "bullets": []
         }
       ],
-      "said": "69 ticker actions \u00b7 5 events \u00b7 4729 headlines \u00b7 COP BUY, EOG BUY, SM BUY, CHRD BUY, HPK BUY, KOS BUY, OXY BUY, FANG BUY",
+      "said": "69 ticker actions \u00b7 5 events \u00b7 4728 headlines \u00b7 COP BUY, EOG BUY, SM BUY, CHRD BUY, HPK BUY, KOS BUY, OXY BUY, FANG BUY",
       "bullets": [
         "BUY COP",
         "BUY EOG",
@@ -678,7 +678,7 @@
           "status": "OK",
           "reason": "",
           "size": 51912,
-          "said": "69 ticker actions \u00b7 5 events \u00b7 4729 headlines \u00b7 COP BUY, EOG BUY, SM BUY, CHRD BUY, HPK BUY, KOS BUY, OXY BUY, FANG BUY",
+          "said": "69 ticker actions \u00b7 5 events \u00b7 4728 headlines \u00b7 COP BUY, EOG BUY, SM BUY, CHRD BUY, HPK BUY, KOS BUY, OXY BUY, FANG BUY",
           "bullets": [
             "BUY COP",
             "BUY EOG",
@@ -1031,6 +1031,31 @@
         }
       ],
       "preview": "keys: generated_at, hours, raw_headlines, news_source, news_mode, unique_events, universe_rows, interactions, reasoned_events, edge_actions, ticker_actions, judge_tickers \u00b7 # News \u2192 Actions v4 (full framework) \u2014 2026-12-15T03:00:25.276528-05:00\nraw=4729 unique_events=5 tickers=69"
+    },
+    {
+      "key": "news_actions",
+      "title": "News actions",
+      "date": "2026-12-15",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-15T03:13:06.130903-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-12-15_actions.json",
+          "ok": true,
+          "reason": "",
+          "size": 51912,
+          "preview": "keys: generated_at, hours, raw_headlines, news_source, news_mode, unique_events, universe_rows, interactions, reasoned_events, edge_actions, ticker_actions, judge_tickers"
+        },
+        {
+          "path": "01_daily/news/2026-12-15_actions.md",
+          "ok": true,
+          "reason": "",
+          "size": 12282,
+          "preview": "# News \u2192 Actions v4 (full framework) \u2014 2026-12-15T03:13:06.105693-05:00\nraw=4728 unique_events=5 tickers=69"
+        }
+      ],
+      "preview": "keys: generated_at, hours, raw_headlines, news_source, news_mode, unique_events, universe_rows, interactions, reasoned_events, edge_actions, ticker_actions, judge_tickers \u00b7 # News \u2192 Actions v4 (full framework) \u2014 2026-12-15T03:13:06.105693-05:00\nraw=4728 unique_events=5 tickers=69"
     }
   ],
   "href": {
