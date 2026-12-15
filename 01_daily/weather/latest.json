@@ -1,6 +1,6 @@
 {
- "date": "2026-12-11",
- "generated_at": "2026-12-11T23:17:20.293167-05:00",
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T02:48:58.479389-05:00",
  "stance_vocabulary": [
   "favorable",
   "neutral",
@@ -8,29 +8,29 @@
   "unknown"
  ],
  "signals": {
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "risk": "unknown",
   "yields_score": null,
   "fed_score": null,
   "dollar_oil_score": null,
   "futures_score": null,
-  "yields": "flat",
+  "yields": "falling",
   "yields_source": "fred_dgs10",
-  "dgs10_delta_1d": 0.01,
-  "dgs10_current": 4.93,
-  "dollar": "soft",
+  "dgs10_delta_1d": -0.05,
+  "dgs10_current": 4.88,
+  "dollar": "flat",
   "dollar_source": "dxy",
-  "dxy_pct_1d": -0.15,
-  "vix_ratio": 0.96,
-  "vix_spot": 23.25,
-  "vix_delta_1d": -2.98,
+  "dxy_pct_1d": 0.06,
+  "vix_ratio": 0.982,
+  "vix_spot": 24.61,
+  "vix_delta_1d": 1.36,
   "vix_ratio_source": "vix/vix3m",
-  "vix": "falling",
-  "oil_pct_1d": -6.06,
-  "oil": "falling",
+  "vix": "calm",
+  "oil_pct_1d": 0.31,
+  "oil": "flat",
   "fear_greed": null,
   "fear_greed_label": null,
-  "regime_corr": -0.383,
+  "regime_corr": -0.375,
   "sectors": {
    "Basic Materials": {
     "score": 0.64,
@@ -244,12 +244,12 @@
    "high": {
     "stance": "neutral",
     "confidence": "low",
-    "why": "risk-unknown, VIX falling"
+    "why": "risk-unknown, VIX calm"
    },
    "low": {
     "stance": "neutral",
     "confidence": "low",
-    "why": "risk-unknown, VIX falling"
+    "why": "risk-unknown, VIX calm"
    },
    "mid": {
     "stance": "neutral",
@@ -337,14 +337,14 @@
   },
   "style": {
    "growth": {
-    "stance": "neutral",
-    "confidence": "low",
-    "why": "yields flat/unknown"
+    "stance": "favorable",
+    "confidence": "medium",
+    "why": "yields falling — duration/growth re-rates [factor: Bond yields]"
    },
    "value": {
     "stance": "neutral",
     "confidence": "low",
-    "why": "yields flat/unknown"
+    "why": "value lags duration rallies"
    },
    "blend": {
     "stance": "neutral",
