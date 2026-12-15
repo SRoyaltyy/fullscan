@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T02:21:51.892530-05:00",
+  "timezone": "America/New_York",
+  "source": "live",
+  "source_url": "https://finviz.com/",
+  "archive_snapshot_ts": null,
+  "archive_snapshot_at": null,
+  "archive_url": null,
+  "clock_legal": true,
+  "clock_same_morning": true,
+  "clock_use": "same_morning",
+  "clock_legal_for": "2026-12-15",
+  "clock_rule": "Live: Generated must be before 09:30 ET on this date or leave missing. Wayback: capture before 09:30 ET that day is legal for that morning's Pre-Open. Afternoon Wayback is legal for the NEXT session open only (prior-day close recap), marked by clock_legal_for. Gaps stay gaps. Capture only — not tape_anchor / predict / #210.",
+  "kind": "finviz_homepage_market_digest",
+  "represents": "Finviz homepage market-day prose. Same-morning Pre-Open when Generated is before 09:30 ET; afternoon Wayback is a prior-day close recap legal for the next session only. Not quote-page ticker blurbs.",
+  "error": null,
+  "headline": "US stocks closed lower as AI chip weakness and Fed rate hike expectations pressured tech while utilities outperformed ahead of PPI data",
+  "raw_text": "- The S&P 500 ($SPX) fell 1.15% to 6,984.58, the Dow Jones Industrial Average ($DJI) lost 1.01% to 48,499.55, and the Nasdaq Composite ($COMP) declined 1.18% to 23,308.75.\n- Nvidia (NVDA) dropped 3.1% to $123.62 to lead S&P 500 ($SPX) decliners after Evercore and BofA cut price targets, citing neocloud financing and execution risks, management and reporting scrutiny, and custom-chip competition.\n- Meta Platforms (META) slid 4.1% to $659.14 after Wells Fargo cut its price target to $900 from $995, and Microsoft (MSFT) fell 2.7% following an Azure Storage outage as large-cap tech names came under pressure.\n- The S&P 500 ($SPX) bank index declined 2.3% as financials lagged, adding to the market’s downside pressure.\n- Tesla (TSLA) gained 3.84% to $362.57 after opening two Austin Supercharger hubs exclusively for robotaxis.\n- Anthropic (ANT) rose 1.3% after receiving buy ratings from Morgan Stanley (MS) and Jefferies (JEF).\n- Utilities rose about 0.8%–0.86% to lead sector performance, while technology fell nearly 2% and financials weakened alongside bank shares.\n- Oracle (ORCL) advanced 1.46% to $98.60 in regular trading ahead of earnings, then reported after the bell adjusted EPS of $2.04 versus $1.89 expected and revenue of about $22.1 billion versus $21.32 billion estimated.\n- Oracle (ORCL) said cloud infrastructure revenue grew 146% to $10.04 billion on roughly $42 billion in new deals with Google (GOOGL), Meta and others, while free cash flow was negative $24.4 billion due to heavy capex, and its shares rose about 1.4% in extended trading.\n- Traders looked ahead to Tuesday’s November PPI wholesale inflation report as the next key macro catalyst.",
+  "raw_summary_md": "- The **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) **fell 1.15%** to 6,984.58, the **Dow Jones Industrial Average** ([$DJI](https://finviz.com/index/DJI?p=d)) lost 1.01% to 48,499.55, and the **Nasdaq Composite** ([$COMP](https://finviz.com/index/COMP?p=d)) declined 1.18% to 23,308.75.\n- **Nvidia** ([NVDA](https://finviz.com/quote?t=NVDA)) **dropped 3.1%** to $123.62 to lead **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) decliners after Evercore and BofA cut price targets, citing neocloud financing and execution risks, management and reporting scrutiny, and custom-chip competition.\n- **Meta Platforms** ([META](https://finviz.com/quote?t=META)) **slid 4.1%** to $659.14 after Wells Fargo cut its price target to $900 from $995, and **Microsoft** ([MSFT](https://finviz.com/quote?t=MSFT)) fell 2.7% following an **Azure Storage outage** as large-cap tech names came under pressure.\n- The **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) bank index **declined 2.3%** as financials lagged, adding to the market’s downside pressure.\n- **Tesla** ([TSLA](https://finviz.com/quote?t=TSLA)) **gained 3.84%** to $362.57 after opening two Austin Supercharger hubs exclusively for **robotaxis**.\n- **Anthropic** ([ANT](https://finviz.com/quote?t=ANT)) **rose 1.3%** after receiving **buy ratings** from **Morgan Stanley** ([MS](https://finviz.com/quote?t=MS)) and **Jefferies** ([JEF](https://finviz.com/quote?t=JEF)).\n- Utilities rose about 0.8%–0.86% to **lead sector performance**, while technology fell nearly 2% and financials weakened alongside bank shares.\n- **Oracle** ([ORCL](https://finviz.com/quote?t=ORCL)) advanced 1.46% to $98.60 in regular trading ahead of earnings, then reported after the bell **adjusted EPS of $2.04** versus $1.89 expected and revenue of about $22.1 billion versus $21.32 billion estimated.\n- **Oracle** ([ORCL](https://finviz.com/quote?t=ORCL)) said cloud infrastructure revenue **grew 146%** to $10.04 billion on roughly $42 billion in new deals with **Google** ([GOOGL](https://finviz.com/quote?t=GOOGL)), Meta and others, while free cash flow was **negative $24.4 billion** due to heavy capex, and its shares rose about 1.4% in extended trading.\n- Traders looked ahead to Tuesday’s **November PPI wholesale inflation report** as the next key macro catalyst.",
+  "index_moves": [
+    {
+      "name": "S&P 500",
+      "code": "SPX",
+      "change_pct": -1.15,
+      "verb": "fell"
+    },
+    {
+      "name": "Dow Jones Industrial Average",
+      "code": "DJI",
+      "change_pct": -1.01,
+      "verb": "lost"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "code": "COMP",
+      "change_pct": -1.18,
+      "verb": "declined"
+    }
+  ],
+  "oil": null,
+  "cpi": null,
+  "fed_odds": {
+    "pct": 2.7,
+    "action": "cut",
+    "text": "cut its price target to $900 from $995, and Microsoft (MSFT) fell 2.7%"
+  },
+  "named_tickers": [
+    "NVDA",
+    "META",
+    "MSFT",
+    "TSLA",
+    "ANT",
+    "MS",
+    "JEF",
+    "ORCL",
+    "GOOGL"
+  ],
+  "named_leaders": [
+    "NVDA",
+    "META",
+    "MSFT",
+    "TSLA",
+    "ANT",
+    "MS",
+    "JEF",
+    "ORCL",
+    "GOOGL"
+  ],
+  "calendar": [
+    "Traders looked ahead to Tuesday’s November PPI wholesale inflation report as the next key macro catalyst."
+  ],
+  "prior_close": {
+    "spx": -1.15,
+    "nasdaq": -1.18,
+    "dow": -1.01
+  },
+  "cpi_fed": {
+    "cpi": null,
+    "fed_odds": {
+      "pct": 2.7,
+      "action": "cut",
+      "text": "cut its price target to $900 from $995, and Microsoft (MSFT) fell 2.7%"
+    }
+  },
+  "next_session_calendar": {
+    "housing": false,
+    "retail": false,
+    "fed": false,
+    "bullets": [
+      "Traders looked ahead to Tuesday’s November PPI wholesale inflation report as the next key macro catalyst."
+    ],
+    "text": "Traders looked ahead to Tuesday’s November PPI wholesale inflation report as the next key macro catalyst."
+  },
+  "earnings_slate": {
+    "tickers": [],
+    "text": ""
+  },
+  "geo_grain": {
+    "geo": false,
+    "grain": false,
+    "flags": [],
+    "text": ""
+  },
+  "finviz_id": 367679,
+  "finviz_ticker": "$MARKET",
+  "finviz_published_at": "2026-12-14T20:36:45.967",
+  "finviz_source": "market_summary",
+  "finviz_sentiment": "neutral"
+}
