@@ -17103,3 +17103,4 @@
 {"date":"2026-12-11","kind":"day","name":"","record":"strategy_tickets","sha256":"e4fa7dd6817158c48ee9606f9ac433434520b387ecf07a18d17c028e4c986fd0"}
 {"date":"2026-12-08","kind":"day","name":"","record":"paper_equity","sha256":"a493807ff423a80ece71449e31a778c26b634e6498e0b10bc7d927690ec3259a"}
 {"date":"2026-12-08","kind":"day","name":"","record":"paper_trades","sha256":"d0acce91191c9ab5633a5a4d3d0ea774555a81e8eed08f22a692323fd38cb91e"}
+{"date":"2026-12-11","kind":"day","name":"","record":"flatten_robust","sealed_at":"2026-12-15T11:51:38Z","sha256":"786cdb6f8e5264682e98d103d54660e4e739ecb286f07259ed6309756090681c"}
