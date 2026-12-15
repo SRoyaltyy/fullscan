@@ -25,8 +25,8 @@
       "2d": 2150,
       "3d": 2150,
       "4d": 2150,
-      "5d": 2137,
-      "1-4w": 12785
+      "5d": 2148,
+      "1-4w": 13030
     }
   },
   "hit_rates": {
@@ -55,16 +55,16 @@
       "graded_articles": 2150
     },
     "5d": {
-      "hits": 1840,
-      "n_calls": 3868,
-      "hit_rate": 0.4757,
-      "graded_articles": 2137
+      "hits": 1864,
+      "n_calls": 3902,
+      "hit_rate": 0.4777,
+      "graded_articles": 2148
     },
     "1-4w": {
-      "hits": 8711,
-      "n_calls": 18567,
+      "hits": 8848,
+      "n_calls": 18856,
       "hit_rate": 0.4692,
-      "graded_articles": 12785
+      "graded_articles": 13030
     }
   },
   "hit_rates_broad_short": {
@@ -82,21 +82,21 @@
     },
     "3d": {
       "hits": 9881,
-      "n_calls": 19917,
+      "n_calls": 19918,
       "hit_rate": 0.4961,
-      "graded_articles": 13721
+      "graded_articles": 13722
     },
     "4d": {
       "hits": 9894,
-      "n_calls": 19915,
+      "n_calls": 19914,
       "hit_rate": 0.4968,
-      "graded_articles": 13719
+      "graded_articles": 13718
     },
     "5d": {
-      "hits": 9805,
-      "n_calls": 19849,
-      "hit_rate": 0.494,
-      "graded_articles": 13693
+      "hits": 9834,
+      "n_calls": 19904,
+      "hit_rate": 0.4941,
+      "graded_articles": 13714
     }
   },
   "rippers": {
@@ -113021,7 +113021,7 @@
     },
     "5d": {
       "ge_5_n": 2361,
-      "ge_10_n": 1962,
+      "ge_10_n": 1982,
       "ge_5": [
         {
           "ticker": "NE",
@@ -134887,6 +134887,24 @@
           "event_class": "guidance"
         },
         {
+          "ticker": "FRHC",
+          "direction": "up",
+          "ret": 47.79,
+          "entry_date": "2026-12-07",
+          "published_at": "2026-12-04 13:58:00",
+          "title": "Brokerage Promising Access to Hot IPO Shares Was a $4 Billion Fraud, SEC Says",
+          "event_class": "listing_flow"
+        },
+        {
+          "ticker": "FRHC",
+          "direction": "up",
+          "ret": 47.79,
+          "entry_date": "2026-12-07",
+          "published_at": "2026-12-04 13:58:00",
+          "title": "Brokerage Promising Access to Hot IPO Shares Was a $4 Billion Fraud, SEC Says",
+          "event_class": "listing_flow"
+        },
+        {
           "ticker": "SDGR",
           "direction": "up",
           "ret": 47.74,
@@ -135407,6 +135425,15 @@
           "published_at": "2026-09-03 16:01:00",
           "title": "Frequency Electronics Announces First Quarter Fiscal 2027 Financial Results Conference Call: Thursday, September 10, 2026, at 4:30 PM ET",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "GOVX",
+          "direction": "down",
+          "ret": -37.5,
+          "entry_date": "2026-12-07",
+          "published_at": "2026-12-04 15:49:00",
+          "title": "GeoVax Announces Pricing of Upsized $5.92 Million Underwritten Public Offering",
+          "event_class": "dilution"
         },
         {
           "ticker": "BZAI",
@@ -136136,6 +136163,15 @@
           "published_at": "2026-11-10 16:05:00",
           "title": "Velo3D Announces Third Quarter 2026 Financial Results",
           "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "QNTM",
+          "direction": "down",
+          "ret": -31.58,
+          "entry_date": "2026-12-07",
+          "published_at": "2026-12-04 20:44:00",
+          "title": "Quantum BioPharma Announces Private Placement of Secured Convertible Debenture Units for Gross Proceeds of up to US$3 Million and Closing of Initial Tranche",
+          "event_class": "dilution"
         },
         {
           "ticker": "ACR",
@@ -142454,6 +142490,141 @@
           "published_at": "2026-08-07 12:36:00",
           "title": "Replimune Wins FDA Skin Cancer Drug Approval on Third Try. Why the Stock Is Tumbling.",
           "event_class": "gate"
+        },
+        {
+          "ticker": "WHR",
+          "direction": "down",
+          "ret": -15.74,
+          "entry_date": "2026-12-07",
+          "published_at": "2026-12-04 17:59:00",
+          "title": "Cheniere Energy and Roivant Sciences Set to Join S&P 500; Others to Join S&P MidCap 400 and S&P SmallCap 600",
+          "event_class": "flow_index"
+        },
+        {
+          "ticker": "WHR",
+          "direction": "down",
+          "ret": -15.74,
+          "entry_date": "2026-12-07",
+          "published_at": "2026-12-04 17:59:00",
+          "title": "Cheniere Energy and Roivant Sciences Set to Join S&P 500; Others to Join S&P MidCap 400 and S&P SmallCap 600",
+          "event_class": "flow_index"
+        },
+        {
+          "ticker": "WHR",
+          "direction": "down",
+          "ret": -15.74,
+          "entry_date": "2026-12-07",
+          "published_at": "2026-12-04 17:59:00",
+          "title": "Cheniere Energy and Roivant Sciences Set to Join S&P 500; Others to Join S&P MidCap 400 and S&P SmallCap 600",
+          "event_class": "flow_index"
+        },
+        {
+          "ticker": "WHR",
+          "direction": "down",
+          "ret": -15.74,
+          "entry_date": "2026-12-07",
+          "published_at": "2026-12-04 17:59:00",
+          "title": "Cheniere Energy and Roivant Sciences Set to Join S&P 500; Others to Join S&P MidCap 400 and S&P SmallCap 600",
+          "event_class": "flow_index"
+        },
+        {
+          "ticker": "WHR",
+          "direction": "down",
+          "ret": -15.74,
+          "entry_date": "2026-12-07",
+          "published_at": "2026-12-04 17:59:00",
+          "title": "Cheniere Energy and Roivant Sciences Set to Join S&P 500; Others to Join S&P MidCap 400 and S&P SmallCap 600",
+          "event_class": "flow_index"
+        },
+        {
+          "ticker": "WHR",
+          "direction": "down",
+          "ret": -15.74,
+          "entry_date": "2026-12-07",
+          "published_at": "2026-12-04 17:59:00",
+          "title": "Cheniere Energy and Roivant Sciences Set to Join S&P 500; Others to Join S&P MidCap 400 and S&P SmallCap 600",
+          "event_class": "flow_index"
+        },
+        {
+          "ticker": "WHR",
+          "direction": "down",
+          "ret": -15.74,
+          "entry_date": "2026-12-07",
+          "published_at": "2026-12-04 17:59:00",
+          "title": "Cheniere Energy and Roivant Sciences Set to Join S&P 500; Others to Join S&P MidCap 400 and S&P SmallCap 600",
+          "event_class": "flow_index"
+        },
+        {
+          "ticker": "WHR",
+          "direction": "down",
+          "ret": -15.74,
+          "entry_date": "2026-12-07",
+          "published_at": "2026-12-04 17:59:00",
+          "title": "Cheniere Energy and Roivant Sciences Set to Join S&P 500; Others to Join S&P MidCap 400 and S&P SmallCap 600",
+          "event_class": "flow_index"
+        },
+        {
+          "ticker": "WHR",
+          "direction": "down",
+          "ret": -15.74,
+          "entry_date": "2026-12-07",
+          "published_at": "2026-12-04 17:59:00",
+          "title": "Cheniere Energy and Roivant Sciences Set to Join S&P 500; Others to Join S&P MidCap 400 and S&P SmallCap 600",
+          "event_class": "flow_index"
+        },
+        {
+          "ticker": "WHR",
+          "direction": "down",
+          "ret": -15.74,
+          "entry_date": "2026-12-07",
+          "published_at": "2026-12-04 17:59:00",
+          "title": "Cheniere Energy and Roivant Sciences Set to Join S&P 500; Others to Join S&P MidCap 400 and S&P SmallCap 600",
+          "event_class": "flow_index"
+        },
+        {
+          "ticker": "WHR",
+          "direction": "down",
+          "ret": -15.74,
+          "entry_date": "2026-12-07",
+          "published_at": "2026-12-04 17:59:00",
+          "title": "Cheniere Energy and Roivant Sciences Set to Join S&P 500; Others to Join S&P MidCap 400 and S&P SmallCap 600",
+          "event_class": "flow_index"
+        },
+        {
+          "ticker": "WHR",
+          "direction": "down",
+          "ret": -15.74,
+          "entry_date": "2026-12-07",
+          "published_at": "2026-12-04 17:59:00",
+          "title": "Cheniere Energy and Roivant Sciences Set to Join S&P 500; Others to Join S&P MidCap 400 and S&P SmallCap 600",
+          "event_class": "flow_index"
+        },
+        {
+          "ticker": "WHR",
+          "direction": "down",
+          "ret": -15.74,
+          "entry_date": "2026-12-07",
+          "published_at": "2026-12-04 17:59:00",
+          "title": "Cheniere Energy and Roivant Sciences Set to Join S&P 500; Others to Join S&P MidCap 400 and S&P SmallCap 600",
+          "event_class": "flow_index"
+        },
+        {
+          "ticker": "WHR",
+          "direction": "down",
+          "ret": -15.74,
+          "entry_date": "2026-12-07",
+          "published_at": "2026-12-04 17:59:00",
+          "title": "Cheniere Energy and Roivant Sciences Set to Join S&P 500; Others to Join S&P MidCap 400 and S&P SmallCap 600",
+          "event_class": "flow_index"
+        },
+        {
+          "ticker": "WHR",
+          "direction": "down",
+          "ret": -15.74,
+          "entry_date": "2026-12-07",
+          "published_at": "2026-12-04 17:59:00",
+          "title": "Cheniere Energy and Roivant Sciences Set to Join S&P 500; Others to Join S&P MidCap 400 and S&P SmallCap 600",
+          "event_class": "flow_index"
         },
         {
           "ticker": "WSHP",
@@ -150682,6 +150853,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "LUV",
+          "direction": "down",
+          "ret": -10.52,
+          "entry_date": "2026-12-07",
+          "published_at": "2026-12-04 12:57:00",
+          "title": "Frank Talk: Cheaper jet fuel could give airlines a lift in 2027",
+          "event_class": "input_cost"
+        },
+        {
           "ticker": "SNDK",
           "direction": "up",
           "ret": 10.51,
@@ -151964,7 +152144,7 @@
     "agree_5d": true,
     "ret_20d": 2.11,
     "agree_20d": true,
-    "note": "window open (1-6m not elapsed; through 2026-12-11)",
+    "note": "window open (1-6m not elapsed; through 2026-12-15)",
     "clock_rule": "Friday 2026-09-18 16:01 is after the cash close. Entry is Monday 2026-09-21 open→close for 0-1d, never Friday cash. Published at/after 09:30 ET (09:30+30m included) waits for the next RTH."
   },
   "harvest_source_mix": {
@@ -152006,8 +152186,8 @@
           "hit_rate": 0.4848
         },
         "5d": {
-          "hits": 1001,
-          "n": 2028,
+          "hits": 1009,
+          "n": 2044,
           "hit_rate": 0.4936
         }
       },
