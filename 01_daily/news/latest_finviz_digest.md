@@ -1,12 +1,12 @@
-# Finviz Daily Digest — 2026-12-12
+# Finviz Daily Digest — 2026-12-15
 
-_Generated 2026-12-12T10:41:53.330315-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
+_Generated 2026-12-15T02:21:43.044834-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
 
 ## Major indices (live quote page)
 
-- **S&P 500 (SPY)**: Pre-Markets Fight for Gains After Big Thursday Selloff
-- **Nasdaq-100 (QQQ)**: Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle
-- **Dow Jones (DIA)**: Pre-Markets Fight for Gains After Big Thursday Selloff
+- **S&P 500 (SPY)**: Big Week of Data and G20 News, but Starting Quietly
+- **Nasdaq-100 (QQQ)**: Big Week of Data and G20 News, but Starting Quietly
+- **Dow Jones (DIA)**: Big Week of Data and G20 News, but Starting Quietly
 - **Russell 2000 (IWM)**: Autocallable ETFs: 15% Yields, But What's the Catch?
 
 ## High-signal ticker digests (ranked)

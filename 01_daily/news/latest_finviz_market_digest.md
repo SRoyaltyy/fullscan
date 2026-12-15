@@ -1,45 +1,47 @@
-# Finviz homepage market digest — 2026-12-11
+# Finviz homepage market digest — 2026-12-15
 
-**Generated:** 2026-12-11T00:20:35.951089-05:00 (America/New_York)
+**Generated:** 2026-12-15T02:21:51.892530-05:00 (America/New_York)
 **Source:** `live`
-**Banner:** US stocks closed sharply lower as AI financing risks and firm inflation data reinforced expectations of further Federal Reserve tightening
-**Prior close:** SPX -2.91%  Nasdaq -3.03%  Dow -3.13%
-**SPX:** -2.91%  **Nasdaq:** -3.03%  **Dow:** -3.13%
+**Banner:** US stocks closed lower as AI chip weakness and Fed rate hike expectations pressured tech while utilities outperformed ahead of PPI data
+**Prior close:** SPX -1.15%  Nasdaq -1.18%  Dow -1.01%
+**SPX:** -1.15%  **Nasdaq:** -1.18%  **Dow:** -1.01%
 **Oil:** —
-**CPI/Fed:** November CPI printed at 3
-**Leaders:** CAT, ANT, NVDA, AVGO, BIRK, COST, PL
-**Next session:** housing no · retail no · Fed yes
-**Earnings slate:** COST, PL
+**CPI/Fed:** 2.7% cut (cut its price target to $900 from $995, and Microsoft (MSFT) fell 2.7%)
+**Leaders:** NVDA, META, MSFT, TSLA, ANT, MS, JEF, ORCL, GOOGL
+**Next session:** housing no · retail no · Fed no
+**Earnings slate:** —
 **Geo/grain:** —
-**Clock legal for:** 2026-12-11
+**Clock legal for:** 2026-12-15
 **Clock use:** `same_morning`
 
 ## Clock
 
-Capture is **before 09:30 ET on this date**, so it is legal for that morning's Pre-Open (`clock_legal_for` = 2026-12-11).
+Capture is **before 09:30 ET on this date**, so it is legal for that morning's Pre-Open (`clock_legal_for` = 2026-12-15).
 
 Homepage `$MARKET` prose — **not** `YYYY-MM-DD_finviz_digest.md` (quote-page headlines + ticker blurbs). Capture only. Not wired into tape_anchor / predict / #210.
 
 ## Theme Radar
 
-- **Prior close:** SPX -2.91% · Nasdaq -3.03% · Dow -3.13%
+- **Prior close:** SPX -1.15% · Nasdaq -1.18% · Dow -1.01%
 - **Oil:** —
-- **CPI / Fed-odds:** November CPI printed at 3
-- **Named leaders:** CAT, ANT, NVDA, AVGO, BIRK, COST, PL
-- **Next-session calendar:** housing no · retail no · Fed yes
-  - November CPI printed at 3.7% year-over-year with core CPI at 2.9%, in line with expectations but still elevated and reinforcing market bets on further Federal Reserve rate hikes after the Fed’s December 9 move
-- **Earnings slate:** COST, PL
+- **CPI / Fed-odds:** 2.7% cut (cut its price target to $900 from $995, and Microsoft (MSFT) fell 2.7%)
+- **Named leaders:** NVDA, META, MSFT, TSLA, ANT, MS, JEF, ORCL, GOOGL
+- **Next-session calendar:** housing no · retail no · Fed no
+  - Traders looked ahead to Tuesday’s November PPI wholesale inflation report as the next key macro catalyst.
+- **Earnings slate:** —
 - **Geo / grain:** —
 
 ## Narrative
 
-**US stocks closed sharply lower as AI financing risks and firm inflation data reinforced expectations of further Federal Reserve tightening**
+**US stocks closed lower as AI chip weakness and Fed rate hike expectations pressured tech while utilities outperformed ahead of PPI data**
 
-- The S&P 500 ($SPX) fell 2.91% to close at 7,046.57, the Dow Jones Industrial Average ($DJI) lost 3.13% or 1,586.58 points to 49,148.59 in its largest one-day decline since early November, the Nasdaq Composite ($COMP) fell 3.03% to 23,334.34, and the Russell 2000 (IWM) dropped 2.99% to 2,653.03
-- All 11 S&P 500 ($SPX) sectors declined, with materials down 3.9% and industrials down 3.6%, contributing to the third weekly drop in four for the major averages
-- November CPI printed at 3.7% year-over-year with core CPI at 2.9%, in line with expectations but still elevated and reinforcing market bets on further Federal Reserve rate hikes after the Fed’s December 9 move
-- Caterpillar (CAT) fell about 7.8% after Nscale paused construction on its West Virginia AI data center project for Anthropic (ANT), citing the need to secure additional funding
-- Nvidia (NVDA) declined 5.46% after disclosing a $400 million charge for excess H200 inventory following China sales restrictions, with its 10-Q also warning that AI customer financing delays could challenge infrastructure expansion
-- Broadcom (AVGO) rose about 2.0% after raising its fiscal 2027 AI semiconductor revenue forecast and issuing an upbeat outlook
-- Birkenstock (BIRK) dropped 23.1% after cutting 2027 growth guidance on a U.S. Boston reset, despite beating FY26 profit guidance
-- Costco (COST) reported earnings after the close, while Planet Labs (PL) initially fell about 17% in after-hours trading after forecasting FY2027 revenue below analyst expectations, with other smaller earnings reactions described as mixed and no moves exceeding 3% among widely followed names
+- The S&P 500 ($SPX) fell 1.15% to 6,984.58, the Dow Jones Industrial Average ($DJI) lost 1.01% to 48,499.55, and the Nasdaq Composite ($COMP) declined 1.18% to 23,308.75.
+- Nvidia (NVDA) dropped 3.1% to $123.62 to lead S&P 500 ($SPX) decliners after Evercore and BofA cut price targets, citing neocloud financing and execution risks, management and reporting scrutiny, and custom-chip competition.
+- Meta Platforms (META) slid 4.1% to $659.14 after Wells Fargo cut its price target to $900 from $995, and Microsoft (MSFT) fell 2.7% following an Azure Storage outage as large-cap tech names came under pressure.
+- The S&P 500 ($SPX) bank index declined 2.3% as financials lagged, adding to the market’s downside pressure.
+- Tesla (TSLA) gained 3.84% to $362.57 after opening two Austin Supercharger hubs exclusively for robotaxis.
+- Anthropic (ANT) rose 1.3% after receiving buy ratings from Morgan Stanley (MS) and Jefferies (JEF).
+- Utilities rose about 0.8%–0.86% to lead sector performance, while technology fell nearly 2% and financials weakened alongside bank shares.
+- Oracle (ORCL) advanced 1.46% to $98.60 in regular trading ahead of earnings, then reported after the bell adjusted EPS of $2.04 versus $1.89 expected and revenue of about $22.1 billion versus $21.32 billion estimated.
+- Oracle (ORCL) said cloud infrastructure revenue grew 146% to $10.04 billion on roughly $42 billion in new deals with Google (GOOGL), Meta and others, while free cash flow was negative $24.4 billion due to heavy capex, and its shares rose about 1.4% in extended trading.
+- Traders looked ahead to Tuesday’s November PPI wholesale inflation report as the next key macro catalyst.

@@ -1,6 +1,6 @@
-# MAP HEAT — 2026-12-11
+# MAP HEAT — 2026-12-15
 
-Export `finviz_2026-12-08.csv` · 11786 names · generated 2026-12-11T04:50:52.129055-05:00
+Export `finviz_2026-12-08.csv` · 11786 names · generated 2026-12-15T02:24:03.009022-05:00
 
 ## TAPE (live futures)
 | Contract | Last | Change |
@@ -69,38 +69,38 @@ Export `finviz_2026-12-08.csv` · 11786 names · generated 2026-12-11T04:50:52.1
 **SIZE GATE on** — high-impact print and/or mega-cap earnings today.
 
 Econ (importance ≥ 2):
-- 09:40 ET  Fed Goolsbee Speech  actual —  cons —  surprise —  prev —
-- 14:00 ET  Fed Waller Speech  actual —  cons —  surprise —  prev —
-- 14:15 ET  Fed Cook Speech  actual —  cons —  surprise —  prev —
-- 19:00 ET  G20 Summit  actual —  cons —  surprise —  prev —
-- 19:00 ET  G20 Summit  actual —  cons —  surprise —  prev —
+- 07:00 ET  Fed Bowman Speech  actual —  cons —  surprise —  prev —
 - 08:15 ET  ADP Employment Change Weekly  actual —  cons —  surprise —  prev 9.0K
-- 08:30 ET  PPI MoM  actual —  cons —  surprise —  prev 0.3%
-- 08:30 ET  Core PPI MoM  actual —  cons —  surprise —  prev 0.3%
-- 08:30 ET  NY Empire State Manufacturing Index  actual —  cons —  surprise —  prev 7.80
+- 08:30 ET  PPI MoM  actual —  cons -0.2%  surprise —  prev 0.3%
+- 08:30 ET  Core PPI MoM  actual —  cons 0.2%  surprise —  prev 0.3%
+- 08:30 ET  NY Empire State Manufacturing Index  actual —  cons 9.5  surprise —  prev 7.80
+- 10:00 ET  Fed Bowman Speech  actual —  cons —  surprise —  prev —
+- 13:15 ET  Fed Williams Speech  actual —  cons —  surprise —  prev —
 - 16:00 ET  Net Long-term TIC Flows  actual —  cons —  surprise —  prev $155.3B
 - 16:30 ET  API Crude Oil Stock Change  actual —  cons —  surprise —  prev 2.231M
+- 19:00 ET  G20 Summit  actual —  cons —  surprise —  prev —
 - 07:00 ET  MBA 30-Year Mortgage Rate  actual —  cons —  surprise —  prev 7.35%
-- 08:30 ET  Retail Sales MoM  actual —  cons —  surprise —  prev 0.2%
-- 08:30 ET  Retail Sales Control Group MoM  actual —  cons —  surprise —  prev 0.6%
-- 08:30 ET  Retail Sales Ex Autos MoM  actual —  cons —  surprise —  prev 0.6%
-- 09:15 ET  Industrial Production MoM  actual —  cons —  surprise —  prev -0.4%
-- 10:00 ET  Business Inventories MoM  actual —  cons —  surprise —  prev 0.5%
-- 10:00 ET  NAHB Housing Market Index  actual —  cons —  surprise —  prev 25
+- 08:30 ET  Retail Sales MoM  actual —  cons 0%  surprise —  prev 0.2%
+- 08:30 ET  Retail Sales Control Group MoM  actual —  cons 0.4%  surprise —  prev 0.6%
+- 08:30 ET  Retail Sales Ex Autos MoM  actual —  cons -0.1%  surprise —  prev 0.6%
+- 09:00 ET  Fed Bowman Speech  actual —  cons —  surprise —  prev —
+- 09:15 ET  Industrial Production MoM  actual —  cons 0.1%  surprise —  prev -0.4%
+- 10:00 ET  Business Inventories MoM  actual —  cons 0.7%  surprise —  prev 0.5%
+- 10:00 ET  NAHB Housing Market Index  actual —  cons 26  surprise —  prev 25
 - 10:30 ET  EIA Crude Oil Stocks Change  actual —  cons —  surprise —  prev 2.362M
 - 10:30 ET  EIA Gasoline Stocks Change  actual —  cons —  surprise —  prev 4.42M
 - 11:00 ET  Atlanta Fed GDPNow  actual —  cons —  surprise —  prev 1.5%
-- 08:30 ET  Building Permits Prel  actual —  cons —  surprise —  prev 1.297M
-- 08:30 ET  Export Prices MoM  actual —  cons —  surprise —  prev 1.1%
-- 08:30 ET  Housing Starts  actual —  cons —  surprise —  prev 1.309M
-- 08:30 ET  Import Prices MoM  actual —  cons —  surprise —  prev 1.1%
-- 08:30 ET  Initial Jobless Claims  actual —  cons —  surprise —  prev —
-- 08:30 ET  Philadelphia Fed Manufacturing Index  actual —  cons —  surprise —  prev 6.3
-- 10:00 ET  Pending Home Sales MoM  actual —  cons —  surprise —  prev -4.7%
+- 08:30 ET  Building Permits Prel  actual —  cons 1.32M  surprise —  prev 1.297M
+- 08:30 ET  Export Prices MoM  actual —  cons -0.8%  surprise —  prev 1.1%
+- 08:30 ET  Housing Starts  actual —  cons 1.25M  surprise —  prev 1.309M
+- 08:30 ET  Import Prices MoM  actual —  cons -0.4%  surprise —  prev 1.1%
+- 08:30 ET  Initial Jobless Claims  actual —  cons 194K  surprise —  prev 193K
+- 08:30 ET  Philadelphia Fed Manufacturing Index  actual —  cons 12  surprise —  prev 6.3
+- 10:00 ET  Pending Home Sales MoM  actual —  cons 0.3%  surprise —  prev -4.7%
 - 10:00 ET  Pending Home Sales YoY  actual —  cons —  surprise —  prev -16.7%
 - 11:00 ET  Atlanta Fed GDPNow  actual —  cons —  surprise —  prev —
-- 08:30 ET  Current Account  actual —  cons —  surprise —  prev -$246B
-- 10:00 ET  Michigan Consumer Sentiment Final  actual —  cons 55.7  surprise —  prev 51.5
+- 08:30 ET  Current Account  actual —  cons -$325.0B  surprise —  prev -$246B
+- 10:00 ET  Michigan Consumer Sentiment Final  actual —  cons 55.8  surprise —  prev 51.5
 - 08:30 ET  Chicago Fed National Activity Index  actual —  cons —  surprise —  prev -0.06
 - 08:15 ET  ADP Employment Change Weekly  actual —  cons —  surprise —  prev —
 - 10:00 ET  CB Consumer Confidence  actual —  cons —  surprise —  prev 103.3
@@ -111,31 +111,29 @@ Econ (importance ≥ 2):
 - 08:30 ET  GDP Growth Rate QoQ Final  actual —  cons —  surprise —  prev 2.2%
 
 Mega-cap earnings:
-- AMC **MU**  EPS est 38.2895  (Micron Technology Inc)
-- AMC **ORCL**  EPS est 1.888  (Oracle Corp)
-- BMO **ACN**  EPS est 3.9442  (Accenture plc)
+- AMC **MU**  EPS est 38.4927  (Micron Technology Inc)
+- BMO **ACN**  EPS est 3.9424  (Accenture plc)
 - BMO **CTAS**  EPS est 1.367  (Cintas Corp)
-- AMC **NKE**  EPS est 0.3854  (Nike Inc)
+- AMC **NKE**  EPS est 0.3861  (Nike Inc)
 - AMC **HEI**  EPS est 1.6488  (Heico Corp)
-- BMO **PAYX**  EPS est 1.2735  (Paychex Inc)
-- BMO **CCL**  EPS est 0.2214  (Carnival Corp Ltd)
-- BMO **DRI**  EPS est 2.2581  (Darden Restaurants Inc)
-- BMO **JBL**  EPS est 4.0502  (Jabil Inc)
-- BMO **SNX**  EPS est 4.7019  (TD Synnex Corp)
-- AMC **LEN**  EPS est 1.4177  (Lennar Corp)
-- AMC **NDSN**  EPS est 3.455  (Nordson Corp)
-- BMO **GIS**  EPS est 0.9361  (General Mills Inc)
-- BMO **FDS**  EPS est 5.0126  (Factset Research Systems Inc)
+- BMO **PAYX**  EPS est 1.2757  (Paychex Inc)
+- BMO **CCL**  EPS est 0.222  (Carnival Corp Ltd)
+- BMO **DRI**  EPS est 2.2591  (Darden Restaurants Inc)
+- BMO **JBL**  EPS est 4.05  (Jabil Inc)
+- AMC **NDSN**  EPS est 3.4586  (Nordson Corp)
+- AMC **LEN**  EPS est 1.4151  (Lennar Corp)
+- BMO **GIS**  EPS est 0.9349  (General Mills Inc)
+- BMO **FDS**  EPS est 5.0113  (Factset Research Systems Inc)
 
 Options event-vol flags (NOT direction):
-- **MU** exp 2026-12-11 ATM IV 0.001 implied move +0.0% put/call OI 0.421
-- **ORCL** exp 2026-12-11 ATM IV 0.0078 implied move +0.0% put/call OI 2.584
-- **ACN** exp 2026-12-11 ATM IV 0.001 implied move +0.0% put/call OI 0.801
-- **CTAS** exp 2026-12-11 ATM IV 0.0039 implied move +0.0% put/call OI 44.5
-- **NKE** exp 2026-12-11 ATM IV 0.0078 implied move +0.0% put/call OI 3.681
-- **HEI** exp 2026-12-18 ATM IV 0.0078 implied move +0.1% put/call OI 0.06
-- **PAYX** exp 2026-12-18 ATM IV 0.0156 implied move +0.2% put/call OI 0.3
-- **CCL** exp 2026-12-11 ATM IV 0.0156 implied move +0.1% put/call OI 0.285
+- **MU** exp 2026-12-16 ATM IV 0.001 implied move +0.0% put/call OI 1.498
+- **ACN** exp 2026-12-18 ATM IV 0.0078 implied move +0.1% put/call OI 0.276
+- **CTAS** exp 2026-12-18 ATM IV 0.0039 implied move +0.0% put/call OI 1.42
+- **NKE** exp 2026-12-18 ATM IV 0.002 implied move +0.0% put/call OI 0.382
+- **HEI** exp 2026-12-18 ATM IV 0.0156 implied move +0.1% put/call OI 0.121
+- **PAYX** exp 2026-12-18 ATM IV 0.0078 implied move +0.1% put/call OI 1.459
+- **CCL** exp 2026-12-18 ATM IV 0.0078 implied move +0.1% put/call OI 0.403
+- **DRI** exp 2026-12-18 ATM IV 0.0156 implied move +0.1% put/call OI 2.685
 
 ## SECTOR RS (live groups, else export median)
 | Sector | 1d | 1w | rvol |
@@ -255,31 +253,31 @@ COLD (1w):
 - **Sector Rotation / Combinations** 0.0% 1d -2.9% 1w · FV, GRNY, SECT
 
 ## TICKER-TAGGED NEWS (Finviz v=3)
-- 15 min **COST** Costco earnings beat expectations, boosted by gas sales and customers stocking up on emergency provisions (Yahoo Finance)
-- 18 min **V,MA,PG,AAPL,COST** These 9 crowded quality havens are exposed to a bond rotation: BofAs Hartnett (Investing.com)
-- 18 min **PLTR,ANT** Palantir CEO Alex Karp warns one AI model to rule them all would be 'disastrous' for the US (Yahoo Finance)
-- 19 min **BPAC** Blueport Acquisition Ltd and SINGAUTO Inc. Announce Effectiveness of Registration Statement and Extraordinary General Meeting Date to Approve Proposed Business Combination (PR Newswire)
-- 20 min **COIN** Federal Staking Rule Sinks Washingtons $4 Million Case Against Coinbase (Unchained)
-- 20 min **GIL** Kaplan Fox Encourages Gildan Activewear Inc. (GIL) Investors to Contact the Firm About Their Legal Rights Before December 14, 2026 (Newsfile)
-- 26 min **ADBE,AVGO,NVDA** Nvidias 10-Q Filing With No Retrospective Change, Strong Broadcom Report Soothed AI Investors This Week (Stocktwits)
-- 32 min **NVDA** Stock market today: Dow, S&P 500, Nasdaq futures fall as investors go risk-off amid AI, Fed worries (Yahoo Finance)
-- 41 min **STLA** Stellantis scraps sale of Canadian car factory as government steps in with cash (Euronews)
-- 43 min **BHP** BHP selects Jacobs for Minerals Australia engineering work (Mining Technology)
-- 46 min **STM,NVDA,ASML** European chip stocks slide as Fed hike fears and AI funding worries bite (Investing.com)
-- 50 min **FUN** Kings Dominion Unwraps an All-New WinterFest for 2027, Ushering in a Dazzling New Era of Holiday Magic (PR Newswire)
-- 56 min **IONQ** IonQ and Notch Compute sign multi-year quantum deal for Utah (Verdict)
-- 57 min **MSFT** Tech leads fresh rout across Asian markets as AI fears grow (AFP)
-- 59 min **ANT** Anthropic rolls out Claude Explore for workplace AI tool sharing (Verdict)
-- 59 min **RBLX,ADBE,UBER,SOFI,BIRK** Wall Street Wrap: Roblox And Ulta Win Analysts While Birkenstock, Adobe And Uber Face Doubts (Stocktwits)
-- 1 hour **NVDA** European shares slide to 2-week lows as AI financing rout hammers tech (Investing.com)
-- 1 hour **MRVL,MU,ANT,INTC,NVDA** Stock Market Today: Dow, S&P 500 and Nasdaq set for further losses as November inflation data supports more rate hikes and investors weigh AI funding doubts; Fed's Waller to speak: live updates (MarketWatch)
-- 1 hour **MRVL,MU,ANT,INTC,NVDA** Nasdaq set to slide as traders question AI buildout funding (MarketWatch)
-- 1 hour **STLA** Stellantis Scraps Sale of Canada Plant After Reaching Deal With Government (The Wall Street Journal)
-- 1 hour **BIRK** Kaplan Fox & Kilsheimer LLP Encourages Birkenstock Holding plc (BIRK) Investors to Contact the Firm Regarding Potential Securities Law Violations (Newsfile)
-- 1 hour **NET,OKTA,CRWD,FTNT,PANW** Never Seen A Threat Environment Like This Before: Palo Alto CEO Warns As Cybersecurity Stocks Rally On Rising Attacks, AI Fears (Stocktwits)
-- 1 hour **ITA** No Santa rally yet: Barclays flags more equity downside, defence bright spot (Investing.com)
-- 1 hour **SPCX,NOK** Finland's ICEYE accelerates push for European alternative to Musk's SpaceX (Reuters)
-- 1 hour **EQNR,BP,SHEL,TTE,E** Goldman Sachs outlines five key themes shaping European oil majors in 2027 (Investing.com)
+- 7 min **RYTM** AstraZeneca  to Buy Rhythm for Up to $11.2 Billion (The Wall Street Journal)
+- 14 min **LPLA** Flattening Treasury Curve Could Make Headlines Around Recession More Frequent (The Wall Street Journal)
+- 16 min **NVDA,ORCL,SKHY** Asia stocks hit three-week low as Nvidia, Oracle add to AI worries (Reuters)
+- 23 min **RTX** NSPA awards COMLOG a 2.42 billion contract for Patriot GEM-T interceptors (PR Newswire)
+- 23 min **RYTM** AstraZeneca to acquire Rhythm Pharmaceuticals, expanding its rare disease platform to rare obesity (GlobeNewswire)
+- 23 min **EL** The Estee Lauder Companies' Nadine Graf Elected Vice-President of Cosmetics Europe (Business Wire)
+- 23 min **TTE** TotalEnergies SE UK Regulatory Announcement: Transaction in Own Shares (Business Wire)
+- 23 min **TTE** TotalEnergies SE: Disclosure of Transactions in Own Shares (Business Wire)
+- 23 min **EL** The Este Lauder Companies Nadine Graf Elected Vice-President of Cosmetics Europe (Business Wire)
+- 26 min **RICK** RCI Hospitality's Swing To Profit Rests On An Easy Comparison As Nightclub Margins Slip And Buybacks Are Pushed Out (Earnings Whispers)
+- 38 min **AAPL,MSFT,NVDA** Warren Buffetts Wife Could Own Nearly 11 Times More Of NVDA, AAPL And MSFT Than Berkshire Through One Index Fund (Stocktwits)
+- 41 min **ORCL** Oracle's Q2 Earnings Beat Estimates. One Number Went the Wrong Way (BeInCrypto)
+- 54 min **NVDA** Jefferies cuts 2027 S&P 500 target as market risks mount (Reuters)
+- 56 min **AMZN,META,NVDA** Nvidia offers Amazon one-year payment window for AI chips, FT reports (Investing.com)
+- 58 min **CRWV,INTC,MSTR,NBIS,SNDK** NBIS, CRWV, SNDK, INTC Tumble Over 50% In Q4  Retail Traders Say AI Pullback Is A Buying Opportunity (Stocktwits)
+- 1 hour **JPM** Top European utility stocks for 2027, according to JP Morgan (Investing.com)
+- 1 hour **INFQ** INFQ Stock Heads For Best Month Since August: Rosenblatt Sees 88% Upside For Infleqtion As Quantum Roadmap Drives Growth (Stocktwits)
+- 1 hour **JEF** Jefferies names top European catering and hotels stocks (Investing.com)
+- 1 hour **AVGO,IOND,NVDA** Nscale Reportedly Eyes Arrangements With Google, Nvidia After Delaying IPO Amid Financing Strain (Stocktwits)
+- 1 hour **CMCSA,NFLX** NFLX Vs DIS Vs CMCSA: Which Streaming Service Is Poised To Win In 2026? (Stocktwits)
+- 1 hour **NVDA** Nvidia halts China shipments of AI chips that comply with U.S. rules- Reuters (Investing.com)
+- 1 hour **NVDA** China's DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips (The Wall Street Journal)
+- 1 hour **ORCL** Forecast-topping revenue from Oracle unable to ease AI concerns (Euronews)
+- 1 hour **NVCT** Chinese drugmaker Haisco weighs Hong Kong listing, Bloomberg reports (Investing.com)
+- 2 hours **NVDA** Exclusive-Nvidia halts China shipments of AI chips that comply with US export rules, sources say (Reuters)
 
 ## NOTES
 - Captains = top 2 by market cap. RUT needs ≥ $5m 20-day dollar volume.
