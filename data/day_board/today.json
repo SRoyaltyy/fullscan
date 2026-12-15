@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T02:21:43.434794-05:00",
+  "generated_at": "2026-12-15T02:21:52.152876-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
@@ -53,6 +53,31 @@
         }
       ],
       "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample \u00b7 # Finviz Daily Digest \u2014 2026-12-15\n_Generated 2026-12-15T02:21:43.044834-05:00 \u00b7 export=data/exports/finviz_2026-12-08.csv \u00b7 ticker digests=534 \u00b7 high-signal=112_ \u00b7 5566 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAC\", \"AACG\", \"AACI\" \u00b7 keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample"
+    },
+    {
+      "key": "finviz_market_digest",
+      "title": "Finviz homepage market digest",
+      "date": "2026-12-15",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-15T02:21:51.904374-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-12-15_finviz_market_digest.json",
+          "ok": true,
+          "reason": "",
+          "size": 7118,
+          "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for"
+        },
+        {
+          "path": "01_daily/news/2026-12-15_finviz_market_digest.md",
+          "ok": true,
+          "reason": "",
+          "size": 3346,
+          "preview": "# Finviz homepage market digest \u2014 2026-12-15\n**Generated:** 2026-12-15T02:21:51.892530-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US stocks closed lower as AI chip weakness and Fed rate hike expectations pressured tech while utilities outperformed ahead of PPI data\n**Prior close:** SPX -1.15%  Nasdaq -1.18%  Dow -1.01%\n**SPX:** -1.15%  **Nasdaq:** -1.18%  **Dow:** -1.01%\n**Oil:** \u2014\n**CPI/Fed:** 2.7% cut (cut its price target to $900 from $995, and Microsoft (MSFT) fell 2.7%)\n**Leaders:** NVDA, META, MSFT, TSLA, ANT, MS, JEF, ORCL, GOOGL\n**Next session:** housing no \u00b7 retail no \u00b7 Fed no\n**Earnings slate:** \u2014\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-12-15\n**Clock use:** `same_morning`"
+        }
+      ],
+      "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for \u00b7 # Finviz homepage market digest \u2014 2026-12-15\n**Generated:** 2026-12-15T02:21:51.892530-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US stocks closed lower as AI chip weakness and Fed rate hike expectations pressured tech while utilities outperformed ahead of PPI data\n**Prior close:** SPX -1.15%  Nasdaq -1.18%  Dow -1.01%\n**SPX:** -1.15%  **Nasdaq:** -1.18%  **Dow:** -1.01%\n**Oil:** \u2014\n**CPI/Fed:** 2.7% cut (cut its price target to $900 from $995, and Microsoft (MSFT) fell 2.7%)\n**Leaders:** NVDA, META, MSFT, TSLA, ANT, MS, JEF, ORCL, GOOGL\n**Next session:** housing no \u00b7 retail no \u00b7 Fed no\n**Earnings slate:** \u2014\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-12-15\n**Clock use:** `same_morning`"
     }
   ],
   "day_board": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"
