@@ -762,6 +762,30 @@
       "parsed": true,
       "digest": true,
       "judge": true
+    },
+    {
+      "date": "2026-12-12",
+      "parsed": true,
+      "digest": true,
+      "judge": false
+    },
+    {
+      "date": "2026-12-13",
+      "parsed": true,
+      "digest": false,
+      "judge": false
+    },
+    {
+      "date": "2026-12-14",
+      "parsed": true,
+      "digest": false,
+      "judge": false
+    },
+    {
+      "date": "2026-12-15",
+      "parsed": true,
+      "digest": true,
+      "judge": true
     }
   ]
 }
