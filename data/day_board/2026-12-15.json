@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T03:13:06.579199-05:00",
+  "generated_at": "2026-12-15T06:39:57.078219-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
@@ -521,8 +521,8 @@
           "path": "01_daily/weather/2026-12-15_weather.json",
           "role": "required",
           "status": "OK",
-          "reason": "sectors=11 bytes=9457 vix=calm yields=falling",
-          "size": 9457,
+          "reason": "sectors=11 bytes=9459 vix=calm yields=falling",
+          "size": 9459,
           "said": "hostile 5 \u00b7 neutral 6",
           "bullets": [
             "hostile: Consumer Cyclical, Financial, Industrials, Real Estate, Technology"
@@ -718,8 +718,8 @@
           "path": "01_daily/weather/2026-12-15_weather.json",
           "role": "input",
           "status": "OK",
-          "reason": "sectors=11 bytes=9457 vix=calm yields=falling",
-          "size": 9457,
+          "reason": "sectors=11 bytes=9459 vix=calm yields=falling",
+          "size": 9459,
           "said": "hostile 5 \u00b7 neutral 6",
           "bullets": [
             "hostile: Consumer Cyclical, Financial, Industrials, Real Estate, Technology"
@@ -1056,6 +1056,31 @@
         }
       ],
       "preview": "keys: generated_at, hours, raw_headlines, news_source, news_mode, unique_events, universe_rows, interactions, reasoned_events, edge_actions, ticker_actions, judge_tickers \u00b7 # News \u2192 Actions v4 (full framework) \u2014 2026-12-15T03:13:06.105693-05:00\nraw=4728 unique_events=5 tickers=69"
+    },
+    {
+      "key": "weather",
+      "title": "Weather / regime",
+      "date": "2026-12-15",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-15T06:39:56.417360-05:00",
+      "files": [
+        {
+          "path": "01_daily/weather/2026-12-15_weather.json",
+          "ok": true,
+          "reason": "",
+          "size": 9459,
+          "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 0.64, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': -0.2, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -2.455, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.545, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': -0.96, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': -1.82, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': -0.495, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': -1.04, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}"
+        },
+        {
+          "path": "01_daily/weather/2026-12-15_weather.md",
+          "ok": true,
+          "reason": "",
+          "size": 5070,
+          "preview": "# Weather report \u2014 2026-12-15\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
+        }
+      ],
+      "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 0.64, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': -0.2, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -2.455, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.545, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': -0.96, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': -1.82, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': -0.495, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': -1.04, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'} \u00b7 # Weather report \u2014 2026-12-15\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
     }
   ],
   "href": {
