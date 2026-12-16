@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T23:57:55.868738-05:00",
+  "generated_at": "2026-12-15T23:58:21.016679-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
@@ -70,24 +70,6 @@
     ]
   },
   "lands": [
-    {
-      "key": "join",
-      "title": "Join / match rank",
-      "date": "2026-12-15",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-12-15T06:40:18.229341-05:00",
-      "files": [
-        {
-          "path": "data/join/2026-12-15_ranked.csv",
-          "ok": true,
-          "reason": "",
-          "size": 2131324,
-          "preview": "5536 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 CDNA, LLY, SUPN, TMDX, REGN"
-        }
-      ],
-      "preview": "5536 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 CDNA, LLY, SUPN, TMDX, REGN"
-    },
     {
       "key": "stock_book",
       "title": "Stock book + green",
@@ -703,6 +685,59 @@
         }
       ],
       "preview": "5536 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 CDNA, LLY, SUPN, TMDX, REGN"
+    },
+    {
+      "key": "stock_book",
+      "title": "Stock book + green",
+      "date": "2026-12-15",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-15T23:58:20.694308-05:00",
+      "files": [
+        {
+          "path": "data/stock_book/2026-12-15_stock_book.after-freeze-1.json",
+          "ok": true,
+          "reason": "",
+          "size": 826978,
+          "preview": "1d BUY \u2014 \u00b7 SELL ENPH, SECZ, FLUT, GTM, PEGA, DKNG, ARRY, BTDR"
+        },
+        {
+          "path": "data/stock_book/2026-12-15_green.json",
+          "ok": true,
+          "reason": "",
+          "size": 633,
+          "preview": "green 0 \u00b7 "
+        },
+        {
+          "path": "data/stock_book/2026-12-15_input_health.after-freeze-1.json",
+          "ok": true,
+          "reason": "",
+          "size": 2708,
+          "preview": "keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst"
+        },
+        {
+          "path": "data/stock_book/2026-12-15_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 6425,
+          "preview": "2026-12-15 BUY \u2014 \u00b7 SELL ENPH, SECZ, FLUT, GTM, PEGA, DKNG, ARRY, BTDR"
+        },
+        {
+          "path": "data/stock_book/latest_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 6425,
+          "preview": "2026-12-15 BUY \u2014 \u00b7 SELL ENPH, SECZ, FLUT, GTM, PEGA, DKNG, ARRY, BTDR"
+        },
+        {
+          "path": "01_daily/2026-12-15_stock_book.after-freeze-1.md",
+          "ok": true,
+          "reason": "",
+          "size": 24729,
+          "preview": "# Stock book \u2014 2026-12-15\n_Generated 2026-12-15T23:58:13.685089-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+        }
+      ],
+      "preview": "1d BUY \u2014 \u00b7 SELL ENPH, SECZ, FLUT, GTM, PEGA, DKNG, ARRY, BTDR \u00b7 green 0 \u00b7  \u00b7 keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst \u00b7 2026-12-15 BUY \u2014 \u00b7 SELL ENPH, SECZ, FLUT, GTM, PEGA, DKNG, ARRY, BTDR \u00b7 2026-12-15 BUY \u2014 \u00b7 SELL ENPH, SECZ, FLUT, GTM, PEGA, DKNG, ARRY, BTDR \u00b7 # Stock book \u2014 2026-12-15\n_Generated 2026-12-15T23:58:13.685089-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
     }
   ],
   "day_board": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"
