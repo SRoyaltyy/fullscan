@@ -21,37 +21,37 @@
     "reaction_in_title": 1462,
     "impulse_updown_listed": 18254,
     "graded_articles": {
-      "0-1d": 2154,
+      "0-1d": 2153,
       "2d": 2150,
       "3d": 2150,
       "4d": 2150,
       "5d": 2148,
-      "1-4w": 13030
+      "1-4w": 12958
     }
   },
   "hit_rates": {
     "0-1d": {
-      "hits": 1932,
-      "n_calls": 3913,
-      "hit_rate": 0.4937,
-      "graded_articles": 2154
+      "hits": 1931,
+      "n_calls": 3912,
+      "hit_rate": 0.4936,
+      "graded_articles": 2153
     },
     "2d": {
-      "hits": 1882,
+      "hits": 1881,
       "n_calls": 3906,
-      "hit_rate": 0.4818,
+      "hit_rate": 0.4816,
       "graded_articles": 2150
     },
     "3d": {
-      "hits": 1818,
+      "hits": 1817,
       "n_calls": 3906,
-      "hit_rate": 0.4654,
+      "hit_rate": 0.4652,
       "graded_articles": 2150
     },
     "4d": {
-      "hits": 1841,
+      "hits": 1840,
       "n_calls": 3906,
-      "hit_rate": 0.4713,
+      "hit_rate": 0.4711,
       "graded_articles": 2150
     },
     "5d": {
@@ -61,48 +61,48 @@
       "graded_articles": 2148
     },
     "1-4w": {
-      "hits": 8848,
-      "n_calls": 18856,
-      "hit_rate": 0.4692,
-      "graded_articles": 13030
+      "hits": 8816,
+      "n_calls": 18766,
+      "hit_rate": 0.4698,
+      "graded_articles": 12958
     }
   },
   "hit_rates_broad_short": {
     "0-1d": {
-      "hits": 9756,
+      "hits": 9757,
       "n_calls": 19933,
-      "hit_rate": 0.4894,
+      "hit_rate": 0.4895,
       "graded_articles": 13733
     },
     "2d": {
-      "hits": 9926,
-      "n_calls": 19920,
+      "hits": 9927,
+      "n_calls": 19921,
       "hit_rate": 0.4983,
-      "graded_articles": 13724
+      "graded_articles": 13725
     },
     "3d": {
-      "hits": 9881,
-      "n_calls": 19918,
+      "hits": 9882,
+      "n_calls": 19919,
       "hit_rate": 0.4961,
-      "graded_articles": 13722
+      "graded_articles": 13723
     },
     "4d": {
-      "hits": 9894,
-      "n_calls": 19914,
-      "hit_rate": 0.4968,
-      "graded_articles": 13718
+      "hits": 9895,
+      "n_calls": 19915,
+      "hit_rate": 0.4969,
+      "graded_articles": 13719
     },
     "5d": {
-      "hits": 9834,
-      "n_calls": 19904,
+      "hits": 9836,
+      "n_calls": 19905,
       "hit_rate": 0.4941,
-      "graded_articles": 13714
+      "graded_articles": 13715
     }
   },
   "rippers": {
     "0-1d": {
       "ge_5_n": 1075,
-      "ge_10_n": 585,
+      "ge_10_n": 587,
       "ge_5": [
         {
           "ticker": "ADMA",
@@ -384,6 +384,15 @@
           "event_class": "dilution"
         },
         {
+          "ticker": "SCNI",
+          "direction": "down",
+          "ret": -9.72,
+          "entry_date": "2026-10-16",
+          "published_at": "2026-10-16 08:00:00",
+          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
+          "event_class": "dilution"
+        },
+        {
           "ticker": "ICFI",
           "direction": "up",
           "ret": 9.71,
@@ -409,15 +418,6 @@
           "published_at": "2026-08-07 01:12:13",
           "title": "Innovate Corp (VATE) (Q2 2026) Earnings Call Highlights: Record Infrastructure Performance and ...",
           "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "SCNI",
-          "direction": "down",
-          "ret": -9.68,
-          "entry_date": "2026-10-16",
-          "published_at": "2026-10-16 08:00:00",
-          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
-          "event_class": "dilution"
         },
         {
           "ticker": "APPN",
@@ -11366,6 +11366,24 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "ACH",
+          "direction": "down",
+          "ret": -16.83,
+          "entry_date": "2026-11-06",
+          "published_at": "2026-11-05 15:01:00",
+          "title": "Accendra Health Reports Third Quarter 2026 Financial Results",
+          "event_class": "guidance"
+        },
+        {
+          "ticker": "ACH",
+          "direction": "down",
+          "ret": -16.83,
+          "entry_date": "2026-11-06",
+          "published_at": "2026-11-05 21:11:48",
+          "title": "Accendra Health Misses Badly, Cuts Guidance A Third Time As New CEO Admits Lost Share And Leverage Takes Center Stage",
+          "event_class": "guidance"
+        },
+        {
           "ticker": "PRAX",
           "direction": "up",
           "ret": 16.83,
@@ -15050,7 +15068,7 @@
     },
     "2d": {
       "ge_5_n": 1955,
-      "ge_10_n": 1267,
+      "ge_10_n": 1269,
       "ge_5": [
         {
           "ticker": "BBDC",
@@ -33262,6 +33280,24 @@
           "event_class": "peer_spill"
         },
         {
+          "ticker": "ACH",
+          "direction": "down",
+          "ret": -37.88,
+          "entry_date": "2026-11-06",
+          "published_at": "2026-11-05 15:01:00",
+          "title": "Accendra Health Reports Third Quarter 2026 Financial Results",
+          "event_class": "guidance"
+        },
+        {
+          "ticker": "ACH",
+          "direction": "down",
+          "ret": -37.88,
+          "entry_date": "2026-11-06",
+          "published_at": "2026-11-05 21:11:48",
+          "title": "Accendra Health Misses Badly, Cuts Guidance A Third Time As New CEO Admits Lost Share And Leverage Takes Center Stage",
+          "event_class": "guidance"
+        },
+        {
           "ticker": "FNKO",
           "direction": "up",
           "ret": 37.51,
@@ -36124,6 +36160,15 @@
           "event_class": "flow_index"
         },
         {
+          "ticker": "SCNI",
+          "direction": "down",
+          "ret": -18.25,
+          "entry_date": "2026-10-16",
+          "published_at": "2026-10-16 08:00:00",
+          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
+          "event_class": "dilution"
+        },
+        {
           "ticker": "SERV",
           "direction": "up",
           "ret": 18.25,
@@ -36140,15 +36185,6 @@
           "published_at": "2026-11-05 21:39:58",
           "title": "Serve Robotics Beats And Lifts Its Outlook, But A Sequential Revenue Dip And Heavy Cash Burn Keep The Turnaround Unproven",
           "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "SCNI",
-          "direction": "down",
-          "ret": -18.21,
-          "entry_date": "2026-10-16",
-          "published_at": "2026-10-16 08:00:00",
-          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
-          "event_class": "dilution"
         },
         {
           "ticker": "CCOI",
@@ -44056,7 +44092,7 @@
     },
     "3d": {
       "ge_5_n": 2092,
-      "ge_10_n": 1545,
+      "ge_10_n": 1547,
       "ge_5": [
         {
           "ticker": "HOOD",
@@ -63573,6 +63609,24 @@
           "event_class": "capital_return"
         },
         {
+          "ticker": "ACH",
+          "direction": "down",
+          "ret": -40.54,
+          "entry_date": "2026-11-06",
+          "published_at": "2026-11-05 15:01:00",
+          "title": "Accendra Health Reports Third Quarter 2026 Financial Results",
+          "event_class": "guidance"
+        },
+        {
+          "ticker": "ACH",
+          "direction": "down",
+          "ret": -40.54,
+          "entry_date": "2026-11-06",
+          "published_at": "2026-11-05 21:11:48",
+          "title": "Accendra Health Misses Badly, Cuts Guidance A Third Time As New CEO Admits Lost Share And Leverage Takes Center Stage",
+          "event_class": "guidance"
+        },
+        {
           "ticker": "CYCU",
           "direction": "up",
           "ret": 40.46,
@@ -64628,7 +64682,7 @@
         {
           "ticker": "SCNI",
           "direction": "down",
-          "ret": -26.75,
+          "ret": -26.77,
           "entry_date": "2026-10-16",
           "published_at": "2026-10-16 08:00:00",
           "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
@@ -76797,7 +76851,7 @@
     },
     "4d": {
       "ge_5_n": 2223,
-      "ge_10_n": 1801,
+      "ge_10_n": 1803,
       "ge_5": [
         {
           "ticker": "NVDA",
@@ -97565,6 +97619,24 @@
           "event_class": "capacity"
         },
         {
+          "ticker": "ACH",
+          "direction": "down",
+          "ret": -40.21,
+          "entry_date": "2026-11-06",
+          "published_at": "2026-11-05 15:01:00",
+          "title": "Accendra Health Reports Third Quarter 2026 Financial Results",
+          "event_class": "guidance"
+        },
+        {
+          "ticker": "ACH",
+          "direction": "down",
+          "ret": -40.21,
+          "entry_date": "2026-11-06",
+          "published_at": "2026-11-05 21:11:48",
+          "title": "Accendra Health Misses Badly, Cuts Guidance A Third Time As New CEO Admits Lost Share And Leverage Takes Center Stage",
+          "event_class": "guidance"
+        },
+        {
           "ticker": "IHRT",
           "direction": "down",
           "ret": -40.21,
@@ -99124,7 +99196,7 @@
         {
           "ticker": "SCNI",
           "direction": "down",
-          "ret": -26.66,
+          "ret": -26.65,
           "entry_date": "2026-10-16",
           "published_at": "2026-10-16 08:00:00",
           "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
@@ -107168,6 +107240,15 @@
           "event_class": "product_harm"
         },
         {
+          "ticker": "SCNI",
+          "direction": "down",
+          "ret": -12.92,
+          "entry_date": "2026-10-14",
+          "published_at": "2026-10-14 08:00:00",
+          "title": "Scinai Immunotherapeutics Announces $4.0 Million Financing Through a Private Placement and Warrant Inducement",
+          "event_class": "dilution"
+        },
+        {
           "ticker": "VNDA",
           "direction": "down",
           "ret": -12.91,
@@ -107193,15 +107274,6 @@
           "published_at": "2026-10-01 21:00:38",
           "title": "Bassett Furniture Industries Inc (BSET) (Q3 2026) Earnings Call Highlights: Revenue Growth and ...",
           "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "SCNI",
-          "direction": "down",
-          "ret": -12.88,
-          "entry_date": "2026-10-14",
-          "published_at": "2026-10-14 08:00:00",
-          "title": "Scinai Immunotherapeutics Announces $4.0 Million Financing Through a Private Placement and Warrant Inducement",
-          "event_class": "dilution"
         },
         {
           "ticker": "JBSS",
@@ -113021,7 +113093,7 @@
     },
     "5d": {
       "ge_5_n": 2361,
-      "ge_10_n": 1982,
+      "ge_10_n": 1984,
       "ge_5": [
         {
           "ticker": "NE",
@@ -134959,6 +135031,24 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "ACH",
+          "direction": "down",
+          "ret": -45.95,
+          "entry_date": "2026-11-06",
+          "published_at": "2026-11-05 15:01:00",
+          "title": "Accendra Health Reports Third Quarter 2026 Financial Results",
+          "event_class": "guidance"
+        },
+        {
+          "ticker": "ACH",
+          "direction": "down",
+          "ret": -45.95,
+          "entry_date": "2026-11-06",
+          "published_at": "2026-11-05 21:11:48",
+          "title": "Accendra Health Misses Badly, Cuts Guidance A Third Time As New CEO Admits Lost Share And Leverage Takes Center Stage",
+          "event_class": "guidance"
+        },
+        {
           "ticker": "SBFM",
           "direction": "down",
           "ret": -44.64,
@@ -136095,7 +136185,7 @@
         {
           "ticker": "SCNI",
           "direction": "down",
-          "ret": -32.23,
+          "ret": -32.17,
           "entry_date": "2026-10-16",
           "published_at": "2026-10-16 08:00:00",
           "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
@@ -138426,7 +138516,7 @@
         {
           "ticker": "SCNI",
           "direction": "down",
-          "ret": -21.97,
+          "ret": -21.99,
           "entry_date": "2026-10-14",
           "published_at": "2026-10-14 08:00:00",
           "title": "Scinai Immunotherapeutics Announces $4.0 Million Financing Through a Private Placement and Warrant Inducement",
@@ -152144,7 +152234,7 @@
     "agree_5d": true,
     "ret_20d": 2.11,
     "agree_20d": true,
-    "note": "window open (1-6m not elapsed; through 2026-12-15)",
+    "note": "window open (1-6m not elapsed; through 2026-12-14)",
     "clock_rule": "Friday 2026-09-18 16:01 is after the cash close. Entry is Monday 2026-09-21 open→close for 0-1d, never Friday cash. Published at/after 09:30 ET (09:30+30m included) waits for the next RTH."
   },
   "harvest_source_mix": {
@@ -152166,24 +152256,24 @@
     "hit_rates": {
       "singleton": {
         "0-1d": {
-          "hits": 975,
+          "hits": 974,
           "n": 2046,
-          "hit_rate": 0.4765
+          "hit_rate": 0.4761
         },
         "2d": {
-          "hits": 1007,
+          "hits": 1006,
           "n": 2046,
-          "hit_rate": 0.4922
+          "hit_rate": 0.4917
         },
         "3d": {
-          "hits": 985,
+          "hits": 984,
           "n": 2046,
-          "hit_rate": 0.4814
+          "hit_rate": 0.4809
         },
         "4d": {
-          "hits": 992,
+          "hits": 991,
           "n": 2046,
-          "hit_rate": 0.4848
+          "hit_rate": 0.4844
         },
         "5d": {
           "hits": 1009,
