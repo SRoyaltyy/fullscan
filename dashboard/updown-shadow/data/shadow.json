@@ -25435,59 +25435,67 @@
    }
   }
  ],
- "missed": [],
+ "missed": [
+  {
+   "date": "2026-12-16",
+   "reason": "not frozen before 09:25 ET",
+   "recorded_at_utc": "2026-12-16T19:18:21+00:00"
+  }
+ ],
  "summary": {
   "strategy": "updown_rel1_hv_v1",
   "label": "paper only \u2014 failed multiple-testing haircut (t 2.02 vs 3.37)",
   "days_locked": 49,
-  "days_realized": 48,
-  "days_missed": 0,
-  "missed_dates": [],
+  "days_realized": 49,
+  "days_missed": 1,
+  "missed_dates": [
+   "2026-12-16"
+  ],
   "rule": {
    "kill": "KILL if, after >= 60 realized locked days, cumulative net return at 10bp/side is negative; early KILL if after >= 20 days the Newey-West t of daily net at 10bp/side is <= -2.5. A killed strategy stops freezing new days; its record stays untouched.",
    "promote": "PROMOTION REVIEW (by Cyrus; never automatic) only after >= 120 realized locked days AND the live Newey-West t of daily net at 10bp/side >= 3.37 (the cumulative multiple-testing bar) AND it beats the RANDOM4 median and IWM over the same days, also without its single best stock.",
    "missed": "Missed days (not frozen before 09:25 ET) are recorded in MISSED.jsonl, never back-filled, and earn nothing."
   },
   "gross": {
-   "cum": 0.1153133299,
-   "mean_bp": 27.854323252,
-   "t_nw": 0.7983951187
+   "cum": 0.1424901624,
+   "mean_bp": 32.2310278802,
+   "t_nw": 0.9397381793
   },
   "net5": {
-   "cum": 0.0457505337,
-   "mean_bp": 14.441823252,
-   "t_nw": 0.4119872272
+   "cum": 0.0700011286,
+   "mean_bp": 18.8514360434,
+   "t_nw": 0.5470895479
   },
   "net10": {
-   "cum": -0.0195615881,
-   "mean_bp": 1.029323252,
-   "t_nw": 0.029223174
+   "cum": 0.0020201418,
+   "mean_bp": 5.4718442067,
+   "t_nw": 0.1580543468
   },
   "net15": {
-   "cum": -0.0808773914,
-   "mean_bp": -12.383176748,
-   "t_nw": -0.3498644268
+   "cum": -0.0617274682,
+   "mean_bp": -7.90774763,
+   "t_nw": -0.2273330328
   },
   "hedged_net10": {
-   "cum": -0.1397888151,
-   "mean_bp": -27.0613189965,
-   "t_nw": -0.759644408
+   "cum": -0.1274121057,
+   "mean_bp": -23.5837197739,
+   "t_nw": -0.681995322
   },
   "iwm_oo1": {
-   "cum": null,
-   "mean_bp": null,
-   "t_nw": null
+   "cum": -0.0755435364,
+   "mean_bp": -15.1849037815,
+   "t_nw": -0.8746716767
   },
   "rand_med_net10": {
-   "cum": -0.1583231225,
-   "mean_bp": -35.8429158132,
-   "t_nw": -70.9436038859
+   "cum": -0.1617232696,
+   "mean_bp": -35.9358684394,
+   "t_nw": -70.206392939
   },
   "best_stock": "TTMI",
-  "best_stock_contrib": 0.0232947877,
-  "net10_ex_best_cum": -0.0413686508,
-  "mean_turnover": 2.6825,
-  "status": "collecting (48 realized days; kill check from day 20/60, promotion review not before day 120)",
+  "best_stock_contrib": 0.0234388135,
+  "net10_ex_best_cum": -0.0204072289,
+  "mean_turnover": 2.6759183673,
+  "status": "collecting (49 realized days; kill check from day 20/60, promotion review not before day 120)",
   "killed": false
  },
  "realized_cols": [
@@ -26936,30 +26944,60 @@
    "2026-12-15",
    50,
    50,
-   0.0,
+   0.0087869194,
    2.92,
    -1.2276893,
-   -0.0061009341,
-   -0.0074900512,
+   -0.011315643,
+   -0.0051051739,
+   -0.0090452456,
+   -0.014977746,
    null,
    null,
-   "AAOI;ABVX;AEHR;AMKR;ASST;ASTS;ATI;AU;AVAV;AVGO;BB;BBWI;BBY;BEN;CAKE;CARR;CDE;CF;COHR;COIN;CORZ;CRL;CRWV;CSCO;DAMD;DELL;DHT;DINO;DKS;DUOL;DY;ELF;ENPH;EQX;FICO;FIG;FPS;FRO;FROG;GEV;GKOS;GLXY;HBM;HIMS;HNGE;INTC;IREN;JHX;KLAR;KRMN;KTOS;KYMR;LITE;LSCC;LTH;LUNR;MOD;MPC;MRNA;MRVL;MSTR;MU;MXL;NXT;OKLO;OKTA;PAYC;PBF;PBR-A;PL;PLTR;PSX;PURR;QLYS;RH;RNG;ROIV;RVTY;SITM;SKHY;SLS;SMCI;SN;SNOW;SNX;STRL;TEAM;TGTX;TSM;TTMI;TWST;USAR;VG;VIAV;VKTX;VLO;VSXY;WHR;WULF;ZETA",
+   0.0073269194,
+   -0.0065651739,
+   0.0058669194,
+   -0.0080251739,
+   0.0044069194,
+   -0.0094851739,
+   -0.0052378314,
+   -0.0019000483,
+   0.0073510969,
+   -0.0037379792,
+   0.0055264041,
+   -0.0055583036,
+   0.00371267,
+   0.955,
+   0.0057228936
+  ],
+  [
+   "2026-12-15",
+   "2026-12-16",
+   50,
+   50,
+   0.015444366,
+   2.36,
+   -0.090562353,
+   -0.012534333,
+   0.014309227,
+   -0.013192612,
+   -0.014784118,
    null,
-   -0.00146,
-   -0.0089500512,
-   -0.00292,
-   -0.010410051,
-   -0.00438,
-   -0.011870051,
    null,
-   -0.00182,
-   -0.0016469572,
-   -0.00364,
-   -0.0033993979,
-   -0.00546,
-   -0.00516,
-   1.0,
-   -0.00292
+   0.014264366,
+   0.013129227,
+   0.013084366,
+   0.011949227,
+   0.011904366,
+   0.010769227,
+   0.011889612,
+   -0.0021421432,
+   0.01161008,
+   -0.0039417802,
+   0.0097680798,
+   -0.0056987905,
+   0.0079789535,
+   0.982,
+   0.013084366
   ]
  ]
 }
