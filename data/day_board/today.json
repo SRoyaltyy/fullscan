@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T15:23:35.318373-05:00",
+  "generated_at": "2026-12-16T15:23:42.450318-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
@@ -44,42 +44,10 @@
       "score": -0.1282467392297627
     }
   ],
-  "flatten": {
-    "said": "0 priced buys \u00b7 cash $98,848.04 \u00b7 morning S missing",
-    "bullets": [
-      "0 priced buys",
-      "cash $98,848.04",
-      "morning S missing"
-    ]
-  },
+  "flatten": {},
   "general": {},
   "sectors": {},
   "lands": [
-    {
-      "key": "finviz_market_digest",
-      "title": "Finviz homepage market digest",
-      "date": "2026-12-16",
-      "ok": true,
-      "pushed": true,
-      "at": "2026-12-16T00:40:44.529205-05:00",
-      "files": [
-        {
-          "path": "01_daily/news/2026-12-16_finviz_market_digest.json",
-          "ok": true,
-          "reason": "",
-          "size": 7399,
-          "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for"
-        },
-        {
-          "path": "01_daily/news/2026-12-16_finviz_market_digest.md",
-          "ok": true,
-          "reason": "",
-          "size": 3387,
-          "preview": "# Finviz homepage market digest \u2014 2026-12-16\n**Generated:** 2026-12-16T00:40:44.508659-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US stocks closed sharply lower as hotter core producer prices and Fed rate concerns pressured all sectors while oil weakness weighed on energy\n**Prior close:** SPX -1.30%  Nasdaq -0.87%  Dow -1.62%\n**SPX:** -1.30%  **Nasdaq:** -0.87%  **Dow:** -1.62%\n**Oil:** \u2014\n**CPI/Fed:** \u2014\n**Leaders:** ORCL, GOOGL, META, NVDA, TSLA, WOR, NXL, LEN, NKE\n**Next session:** housing no \u00b7 retail no \u00b7 Fed yes\n**Earnings slate:** \u2014\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-12-16\n**Clock use:** `same_morning`"
-        }
-      ],
-      "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for \u00b7 # Finviz homepage market digest \u2014 2026-12-16\n**Generated:** 2026-12-16T00:40:44.508659-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US stocks closed sharply lower as hotter core producer prices and Fed rate concerns pressured all sectors while oil weakness weighed on energy\n**Prior close:** SPX -1.30%  Nasdaq -0.87%  Dow -1.62%\n**SPX:** -1.30%  **Nasdaq:** -0.87%  **Dow:** -1.62%\n**Oil:** \u2014\n**CPI/Fed:** \u2014\n**Leaders:** ORCL, GOOGL, META, NVDA, TSLA, WOR, NXL, LEN, NKE\n**Next session:** housing no \u00b7 retail no \u00b7 Fed yes\n**Earnings slate:** \u2014\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-12-16\n**Clock use:** `same_morning`"
-    },
     {
       "key": "finviz_digest",
       "title": "Finviz digest",
@@ -688,6 +656,31 @@
         }
       ],
       "preview": "# flatten_robust card \u2014 2026-12-16\n_Generated 2026-12-16T20:23:33 \u2014 live `flatten_robust`._\n**morning S missing; no flatten (0 priced BUYs, prior book=yes); 16:00 refill robust:3d_size from leftover cash; skip names already held**\n- Score **\u2014** (\u2014) \u00b7 route **io**\n- Cash leftover **$98,848.04** (after 09:30 $98,848.04 \u00b7 after 16:00 $98,848.04)\n- Prior close **$98,848.04** \u00b7 09:30 **$98,848.04** \u00b7 overnight **$+0.00** \u00b7 session **$+0.00** \u00b7 16:00 **$98,848.04**\n- Overnight lots **0** \u00b7 priced mover BUYs **0** \u00b7 prior book yes\n- Planned buy cost **$0.00** \u2264 leftover after sells **$98,848.04** \u00b7 2026-12-16 BUY \u2014 \u00b7 SELL \u2014 \u00b7 keys: date, policy, generated, score, predict, hard_red, flatten_ok, n_priced_buys, prior_book, route, cash_open, cash_after_0930 \u00b7 [{\"date\": \"2026-08-13\", \"route\": \"io\", \"score\": 8.525, \"predict\": \"UP\", \"yday_equity\": 100000.0, \"open_cash\": 100000.0, \"open_held\": 0, \"open_equity\": 100000.0, \"overnight_delta\": 0.0, \"session_delta\": -169.94, \"equity\": 99830.06, \"cash\": 9917.52, \"overnight_names\": \"\", \"overnight\": [], \"marks\": [{\"ticker\": \"BTSG\", \"sleeve\": \"io_core\", \"shares_open\": 0, \"shares_close\": 166, \"shares\": 166, \"side\": \"BUY\", \"yday_px\": null, \"open_px\": 59.8, "
+    },
+    {
+      "key": "weather",
+      "title": "Weather / regime",
+      "date": "2026-12-16",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-16T15:23:42.093831-05:00",
+      "files": [
+        {
+          "path": "01_daily/weather/2026-12-16_weather.json",
+          "ok": true,
+          "reason": "",
+          "size": 9408,
+          "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 0.64, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': -0.2, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -2.455, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.545, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': -0.96, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': -1.82, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': -0.495, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': -1.04, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}"
+        },
+        {
+          "path": "01_daily/weather/2026-12-16_weather.md",
+          "ok": true,
+          "reason": "",
+          "size": 5017,
+          "preview": "# Weather report \u2014 2026-12-16\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
+        }
+      ],
+      "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 0.64, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': -0.2, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -2.455, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.545, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': -0.96, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': -1.82, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': -0.495, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': -1.04, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'} \u00b7 # Weather report \u2014 2026-12-16\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
     }
   ],
   "day_board": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"
