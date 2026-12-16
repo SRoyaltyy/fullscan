@@ -1,6 +1,6 @@
 {
   "stage": "predict",
-  "fetched_at": "2026-12-16T15:23:41.929132-05:00",
+  "fetched_at": "2026-12-16T15:47:25.190037-05:00",
   "fred": {
     "DGS30": {
       "available": true,
@@ -70,26 +70,26 @@
   "vix": {
     "vix": {
       "date": "2026-12-16",
-      "current": 23.39,
-      "delta_1d": -2.01,
-      "delta_1w": 2.66
+      "current": 23.45,
+      "delta_1d": -1.95,
+      "delta_1w": 2.72
     },
     "vix3m": {
       "date": "2026-12-16",
-      "current": 24.3,
+      "current": 24.31,
       "source": "^VIX3M"
     },
-    "ratio": 0.963,
+    "ratio": 0.965,
     "ratio_source": "vix/vix3m",
     "vix_ma20": 24.23,
-    "ratio_ma20": 0.965
+    "ratio_ma20": 0.968
   },
   "commodities_fx": {
     "CL=F": {
       "available": true,
       "date": "2026-12-16",
-      "last": 78.78,
-      "pct_1d": 3.55
+      "last": 78.9,
+      "pct_1d": 3.71
     },
     "BZ=F": {
       "available": true,
@@ -100,29 +100,29 @@
     "GC=F": {
       "available": true,
       "date": "2026-12-16",
-      "last": 3663.2,
-      "pct_1d": -2.0
+      "last": 3671.2,
+      "pct_1d": -1.79
     },
     "DXY": {
       "available": true,
       "date": "2026-12-16",
       "source": "DX-Y.NYB",
-      "pct_1d": 0.84,
-      "pct_1m": 2.96
+      "pct_1d": 0.8,
+      "pct_1m": 2.91
     }
   },
   "futures": {
     "ES=F": {
       "available": true,
       "date": "2026-12-16",
-      "last": 7045.25,
-      "pct_1d": 2.12
+      "last": 7048.75,
+      "pct_1d": 2.17
     },
     "NQ=F": {
       "available": true,
       "date": "2026-12-16",
-      "last": 26570.0,
-      "pct_1d": 3.19
+      "last": 26614.0,
+      "pct_1d": 3.36
     }
   },
   "finviz_futures_tape": {
@@ -629,7 +629,7 @@
   },
   "yield_spx_corr": {
     "available": true,
-    "corr_5d": 0.434,
+    "corr_5d": 0.408,
     "window": "2026-12-09..2026-12-16"
   },
   "fear_greed": {
