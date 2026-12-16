@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T00:40:44.508659-05:00",
+  "timezone": "America/New_York",
+  "source": "live",
+  "source_url": "https://finviz.com/",
+  "archive_snapshot_ts": null,
+  "archive_snapshot_at": null,
+  "archive_url": null,
+  "clock_legal": true,
+  "clock_same_morning": true,
+  "clock_use": "same_morning",
+  "clock_legal_for": "2026-12-16",
+  "clock_rule": "Live: Generated must be before 09:30 ET on this date or leave missing. Wayback: capture before 09:30 ET that day is legal for that morning's Pre-Open. Afternoon Wayback is legal for the NEXT session open only (prior-day close recap), marked by clock_legal_for. Gaps stay gaps. Capture only — not tape_anchor / predict / #210.",
+  "kind": "finviz_homepage_market_digest",
+  "represents": "Finviz homepage market-day prose. Same-morning Pre-Open when Generated is before 09:30 ET; afternoon Wayback is a prior-day close recap legal for the next session only. Not quote-page ticker blurbs.",
+  "error": null,
+  "headline": "US stocks closed sharply lower as hotter core producer prices and Fed rate concerns pressured all sectors while oil weakness weighed on energy",
+  "raw_text": "- The Dow Jones Industrial Average ($DJI) fell 786.04 points, or 1.62%, to 47,713.51, the S&P 500 ($SPX) lost 91.12 points, or 1.30%, to 6,893.46, and the Nasdaq Composite ($COMP) declined 202.32 points, or 0.87%, to 23,106.43, with the Dow and S&P marking their lowest closes since April and the Dow erasing its 2026 gains\n- All 11 S&P 500 ($SPX) sectors ended lower, led by a 2.4% drop in energy as oil (@CL) settled near a four-month low and a 1.6% decline in financials, which logged a fifth straight down session\n- November wholesale inflation data showed underlying producer prices rising hotter than expected even as the headline PPI eased slightly, adding to concerns about the Fed’s rate path\n- New York Fed President John Williams cited the economic impact of AI and said any additional interest rate hikes in 2027 would be data-dependent, reinforcing uncertainty around the longer-term policy outlook\n- Oracle (ORCL) jumped 9.9% after beating fiscal second-quarter estimates, raising FY27 EPS guidance, and announcing $42 billion in new cloud contracts with Alphabet (GOOGL)’s Google and Meta Platforms (META)\n- Nvidia (NVDA) fell 3.56% to $119.22 and is now down about 50% from its early October peak after suspending shipments of several AI chips to China and reports of an alleged $2.5 billion scheme to smuggle restricted NVIDIA servers into the country\n- Tesla (TSLA) gained about 1% after the European Union approved its assisted-driving system for use across the bloc\n- In after-hours trading, Worthington Enterprises (WOR) rose more than 10% after beating fiscal second-quarter EPS and revenue estimates\n- Small-cap NXL (NXL) surged 43% after-hours on positive clinical data for its brain-stimulation technology\n- Investors are looking ahead to earnings reports from Lennar (LEN) scheduled for tomorrow and Nike (NKE) on Thursday",
+  "raw_summary_md": "- The **Dow Jones Industrial Average** ([$DJI](https://finviz.com/index/DJI?p=d)) fell 786.04 points, or 1.62%, to 47,713.51, the **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) lost 91.12 points, or 1.30%, to 6,893.46, and the **Nasdaq Composite** ([$COMP](https://finviz.com/index/COMP?p=d)) declined 202.32 points, or 0.87%, to 23,106.43, with the Dow and S&P marking their **lowest closes since April** and the Dow **erasing its 2026 gains**\n- All 11 **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) sectors ended lower, led by a **2.4% drop** in energy as **oil** ([@CL](https://finviz.com/futures_charts?t=CL)) settled near a four-month low and a 1.6% decline in financials, which logged a **fifth straight down session**\n- November wholesale inflation data showed underlying producer prices **rising hotter than expected** even as the headline PPI eased slightly, adding to concerns about the Fed’s rate path\n- New York Fed President John Williams cited the economic impact of AI and said any additional interest rate hikes in 2027 would be **data-dependent**, reinforcing uncertainty around the **longer-term policy outlook**\n- **Oracle** ([ORCL](https://finviz.com/quote?t=ORCL)) jumped **9.9%** after beating fiscal second-quarter estimates, raising FY27 EPS guidance, and announcing $42 billion in **new cloud contracts** with **Alphabet** ([GOOGL](https://finviz.com/quote?t=GOOGL))’s Google and **Meta Platforms** ([META](https://finviz.com/quote?t=META))\n- **Nvidia** ([NVDA](https://finviz.com/quote?t=NVDA)) fell 3.56% to $119.22 and is now **down about 50%** from its early October peak after suspending shipments of several **AI chips to China** and reports of an alleged $2.5 billion scheme to smuggle restricted NVIDIA servers into the country\n- **Tesla** ([TSLA](https://finviz.com/quote?t=TSLA)) gained about 1% after the European Union **approved its assisted-driving system** for use across the bloc\n- In after-hours trading, **Worthington Enterprises** ([WOR](https://finviz.com/quote?t=WOR)) rose **more than 10%** after beating fiscal second-quarter EPS and revenue estimates\n- Small-cap **NXL** ([NXL](https://finviz.com/quote?t=NXL)) **surged 43%** after-hours on positive clinical data for its brain-stimulation technology\n- Investors are looking ahead to earnings reports from **Lennar** ([LEN](https://finviz.com/quote?t=LEN)) scheduled for **tomorrow** and **Nike** ([NKE](https://finviz.com/quote?t=NKE)) on **Thursday**",
+  "index_moves": [
+    {
+      "name": "Dow Jones Industrial Average",
+      "code": "DJI",
+      "change_pct": -1.62,
+      "verb": "fell"
+    },
+    {
+      "name": "S&P 500",
+      "code": "SPX",
+      "change_pct": -1.3,
+      "verb": "lost"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "code": "COMP",
+      "change_pct": -0.87,
+      "verb": "declined"
+    }
+  ],
+  "oil": null,
+  "cpi": null,
+  "fed_odds": null,
+  "named_tickers": [
+    "ORCL",
+    "GOOGL",
+    "META",
+    "NVDA",
+    "TSLA",
+    "WOR",
+    "NXL",
+    "LEN",
+    "NKE"
+  ],
+  "named_leaders": [
+    "ORCL",
+    "GOOGL",
+    "META",
+    "NVDA",
+    "TSLA",
+    "WOR",
+    "NXL",
+    "LEN",
+    "NKE"
+  ],
+  "calendar": [
+    "November wholesale inflation data showed underlying producer prices rising hotter than expected even as the headline PPI eased slightly, adding to concerns about the Fed’s rate path",
+    "Investors are looking ahead to earnings reports from Lennar (LEN) scheduled for tomorrow and Nike (NKE) on Thursday"
+  ],
+  "prior_close": {
+    "spx": -1.3,
+    "nasdaq": -0.87,
+    "dow": -1.62
+  },
+  "cpi_fed": {
+    "cpi": null,
+    "fed_odds": null
+  },
+  "next_session_calendar": {
+    "housing": false,
+    "retail": false,
+    "fed": true,
+    "bullets": [
+      "Investors are looking ahead to earnings reports from Lennar (LEN) scheduled for tomorrow and Nike (NKE) on Thursday"
+    ],
+    "text": "Investors are looking ahead to earnings reports from Lennar (LEN) scheduled for tomorrow and Nike (NKE) on Thursday"
+  },
+  "earnings_slate": {
+    "tickers": [],
+    "text": ""
+  },
+  "geo_grain": {
+    "geo": false,
+    "grain": false,
+    "flags": [],
+    "text": ""
+  },
+  "finviz_id": 368766,
+  "finviz_ticker": "$MARKET",
+  "finviz_published_at": "2026-12-15T20:36:45.38",
+  "finviz_source": "market_summary",
+  "finviz_sentiment": "bad"
+}

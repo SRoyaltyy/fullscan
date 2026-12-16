@@ -1,19 +1,18 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T00:13:53.118466-05:00",
-  "overall": "FAIL",
+  "generated_at": "2026-12-16T00:40:44.945187-05:00",
+  "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
     "MISSING General predict MD `01_daily/general/2026-12-16_predict.md` \u2014 missing",
     "MISSING Quote-page digest JSON (*_finviz_digest) `01_daily/news/2026-12-16_finviz_digest.json` \u2014 missing",
     "MISSING News judge MD `01_daily/news/2026-12-16_judge.md` \u2014 missing",
-    "MISSING Weather JSON `01_daily/weather/2026-12-16_weather.json` \u2014 missing",
     "MISSING AB checklist enriched `data/ab_checklist/2026-12-16_ab_checklist_enriched.csv` \u2014 missing"
   ],
   "counts": {
-    "ok": 0,
+    "ok": 1,
     "partial": 2,
-    "fail": 6,
+    "fail": 5,
     "n": 8
   },
   "processes": [
@@ -90,7 +89,7 @@
       "inputs_ready": true,
       "n_req_ok": 0,
       "n_req": 1,
-      "n_opt_ok": 0,
+      "n_opt_ok": 2,
       "n_opt": 5,
       "files": [
         {
@@ -120,10 +119,10 @@
           "name": "Homepage warm-up JSON (*_finviz_market_digest)",
           "path": "01_daily/news/2026-12-16_finviz_market_digest.json",
           "role": "optional",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
+          "status": "OK",
+          "reason": "",
+          "size": 7399,
+          "said": "US stocks closed sharply lower as hotter core producer prices and Fed rate concerns pressured all sectors while oil weakness weighed on energy \u00b7 leaders ORCL, GOOGL, META, NVDA, TSLA, WOR \u00b7 bad",
           "bullets": []
         },
         {
@@ -131,11 +130,14 @@
           "name": "Homepage warm-up MD (*_finviz_market_digest)",
           "path": "01_daily/news/2026-12-16_finviz_market_digest.md",
           "role": "optional",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "OK",
+          "reason": "",
+          "size": 3387,
+          "said": "Finviz homepage market digest \u2014 2026-12-16",
+          "bullets": [
+            "Generated:** 2026-12-16T00:40:44.508659-05:00 (America/New_York)",
+            "Source:** `live`"
+          ]
         },
         {
           "key": "market_digest_close_json",
@@ -171,7 +173,7 @@
       "inputs_ready": false,
       "n_req_ok": 0,
       "n_req": 9,
-      "n_opt_ok": 1,
+      "n_opt_ok": 2,
       "n_opt": 14,
       "files": [
         {
@@ -190,10 +192,10 @@
           "name": "Homepage warm-up JSON (*_finviz_market_digest)",
           "path": "01_daily/news/2026-12-16_finviz_market_digest.json",
           "role": "optional",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
+          "status": "OK",
+          "reason": "",
+          "size": 7399,
+          "said": "US stocks closed sharply lower as hotter core producer prices and Fed rate concerns pressured all sectors while oil weakness weighed on energy \u00b7 leaders ORCL, GOOGL, META, NVDA, TSLA, WOR \u00b7 bad",
           "bullets": []
         },
         {
@@ -473,9 +475,9 @@
       "key": "weather",
       "name": "Label + weather",
       "yaml": "label_weather.yml",
-      "status": "FAIL",
+      "status": "OK",
       "inputs_ready": false,
-      "n_req_ok": 0,
+      "n_req_ok": 1,
       "n_req": 1,
       "n_opt_ok": 0,
       "n_opt": 0,
@@ -496,15 +498,19 @@
           "name": "Weather JSON",
           "path": "01_daily/weather/2026-12-16_weather.json",
           "role": "required",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "OK",
+          "reason": "sectors=11 bytes=9505 vix=spiking yields=flat",
+          "size": 9505,
+          "said": "hostile 5 \u00b7 neutral 6",
+          "bullets": [
+            "hostile: Consumer Cyclical, Financial, Industrials, Real Estate, Technology"
+          ]
         }
       ],
-      "said": "",
-      "bullets": []
+      "said": "hostile 5 \u00b7 neutral 6",
+      "bullets": [
+        "hostile: Consumer Cyclical, Financial, Industrials, Real Estate, Technology"
+      ]
     },
     {
       "key": "ab",
@@ -681,11 +687,13 @@
           "name": "Weather JSON",
           "path": "01_daily/weather/2026-12-16_weather.json",
           "role": "input",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "OK",
+          "reason": "sectors=11 bytes=9505 vix=spiking yields=flat",
+          "size": 9505,
+          "said": "hostile 5 \u00b7 neutral 6",
+          "bullets": [
+            "hostile: Consumer Cyclical, Financial, Industrials, Real Estate, Technology"
+          ]
         },
         {
           "key": "in_ab",
@@ -773,9 +781,9 @@
           "path": "dashboard/index.html",
           "role": "optional",
           "status": "FAIL",
-          "reason": "session 2026-12-16 not in dashboard dates (last=2026-12-15)",
-          "size": 18755896,
-          "said": "session 2026-12-16 not in dashboard dates (last=2026-12-15)",
+          "reason": "session 2026-12-16 not in dashboard dates (last=2026-12-11)",
+          "size": 18672434,
+          "said": "session 2026-12-16 not in dashboard dates (last=2026-12-11)",
           "bullets": []
         }
       ],
@@ -810,9 +818,9 @@
           "path": "dashboard/index.html",
           "role": "required",
           "status": "FAIL",
-          "reason": "session 2026-12-16 not in dashboard dates (last=2026-12-15)",
-          "size": 18755896,
-          "said": "session 2026-12-16 not in dashboard dates (last=2026-12-15)",
+          "reason": "session 2026-12-16 not in dashboard dates (last=2026-12-11)",
+          "size": 18672434,
+          "said": "session 2026-12-16 not in dashboard dates (last=2026-12-11)",
           "bullets": []
         },
         {
@@ -854,7 +862,12 @@
     "general": {},
     "sectors": {},
     "news": {},
-    "weather": {}
+    "weather": {
+      "said": "hostile 5 \u00b7 neutral 6",
+      "bullets": [
+        "hostile: Consumer Cyclical, Financial, Industrials, Real Estate, Technology"
+      ]
+    }
   },
   "lands": [
     {
@@ -924,6 +937,31 @@
         }
       ],
       "preview": "keys: generated_at, hours, raw_headlines, news_source, news_mode, unique_events, universe_rows, interactions, reasoned_events, edge_actions, ticker_actions, judge_tickers \u00b7 # News \u2192 Actions v4 (full framework) \u2014 2026-12-16T00:13:52.714743-05:00\nraw=5267 unique_events=5 tickers=83"
+    },
+    {
+      "key": "finviz_market_digest",
+      "title": "Finviz homepage market digest",
+      "date": "2026-12-16",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-16T00:40:44.529205-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-12-16_finviz_market_digest.json",
+          "ok": true,
+          "reason": "",
+          "size": 7399,
+          "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for"
+        },
+        {
+          "path": "01_daily/news/2026-12-16_finviz_market_digest.md",
+          "ok": true,
+          "reason": "",
+          "size": 3387,
+          "preview": "# Finviz homepage market digest \u2014 2026-12-16\n**Generated:** 2026-12-16T00:40:44.508659-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US stocks closed sharply lower as hotter core producer prices and Fed rate concerns pressured all sectors while oil weakness weighed on energy\n**Prior close:** SPX -1.30%  Nasdaq -0.87%  Dow -1.62%\n**SPX:** -1.30%  **Nasdaq:** -0.87%  **Dow:** -1.62%\n**Oil:** \u2014\n**CPI/Fed:** \u2014\n**Leaders:** ORCL, GOOGL, META, NVDA, TSLA, WOR, NXL, LEN, NKE\n**Next session:** housing no \u00b7 retail no \u00b7 Fed yes\n**Earnings slate:** \u2014\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-12-16\n**Clock use:** `same_morning`"
+        }
+      ],
+      "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for \u00b7 # Finviz homepage market digest \u2014 2026-12-16\n**Generated:** 2026-12-16T00:40:44.508659-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US stocks closed sharply lower as hotter core producer prices and Fed rate concerns pressured all sectors while oil weakness weighed on energy\n**Prior close:** SPX -1.30%  Nasdaq -0.87%  Dow -1.62%\n**SPX:** -1.30%  **Nasdaq:** -0.87%  **Dow:** -1.62%\n**Oil:** \u2014\n**CPI/Fed:** \u2014\n**Leaders:** ORCL, GOOGL, META, NVDA, TSLA, WOR, NXL, LEN, NKE\n**Next session:** housing no \u00b7 retail no \u00b7 Fed yes\n**Earnings slate:** \u2014\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-12-16\n**Clock use:** `same_morning`"
     }
   ],
   "href": {
