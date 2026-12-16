@@ -1,11 +1,11 @@
-# Finviz Daily Digest — 2026-12-15
+# Finviz Daily Digest — 2026-12-16
 
-_Generated 2026-12-15T15:25:25.444411-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
+_Generated 2026-12-16T07:26:26.387302-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
 
 ## Major indices (live quote page)
 
-- **S&P 500 (SPY)**: Coinbase Launches U.S. Stock Perps, Taking On Traditional Exchange Operators
-- **Nasdaq-100 (QQQ)**: Coinbase Launches U.S. Stock Perps, Taking On Traditional Exchange Operators
+- **S&P 500 (SPY)**: US Traders Can Now Bet on Apple, Nvidia and 55 More Stocks and ETFs Through Coinbase Perps
+- **Nasdaq-100 (QQQ)**: US Traders Can Now Bet on Apple, Nvidia and 55 More Stocks and ETFs Through Coinbase Perps
 - **Dow Jones (DIA)**: PPI Advances Slower, Empire State Stronger
 - **Russell 2000 (IWM)**: Autocallable ETFs: 15% Yields, But What's the Catch?
 
