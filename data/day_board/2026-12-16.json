@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T00:02:09.829751-05:00",
+  "generated_at": "2026-12-16T00:12:01.176072-05:00",
   "overall": "FAIL",
   "ranker_ready": false,
   "blockers": [
@@ -760,11 +760,11 @@
           "role": "optional",
           "status": "OK",
           "reason": "",
-          "size": 1820,
+          "size": 1812,
           "said": "Paper trading \u2014 Futubull-fee simulation",
           "bullets": [
-            "As of **2026-12-11** \u00b7 $10,000 starting capital per sleeve \u00b7 fees per `00_grounding/futubull_fees.json`",
-            "Latest book **2026-12-11** ranker: **weighted** (green pile liquid=0, need 8)."
+            "As of **2026-12-15** \u00b7 $10,000 starting capital per sleeve \u00b7 fees per `00_grounding/futubull_fees.json`",
+            "Latest book **2026-12-15** ranker: **weighted** (green pile liquid=0, need 8)."
           ]
         },
         {
@@ -773,9 +773,9 @@
           "path": "dashboard/index.html",
           "role": "optional",
           "status": "FAIL",
-          "reason": "session 2026-12-16 not in dashboard dates (last=2026-12-11)",
-          "size": 18672434,
-          "said": "session 2026-12-16 not in dashboard dates (last=2026-12-11)",
+          "reason": "session 2026-12-16 not in dashboard dates (last=2026-12-15)",
+          "size": 18755896,
+          "said": "session 2026-12-16 not in dashboard dates (last=2026-12-15)",
           "bullets": []
         }
       ],
@@ -810,9 +810,9 @@
           "path": "dashboard/index.html",
           "role": "required",
           "status": "FAIL",
-          "reason": "session 2026-12-16 not in dashboard dates (last=2026-12-11)",
-          "size": 18672434,
-          "said": "session 2026-12-16 not in dashboard dates (last=2026-12-11)",
+          "reason": "session 2026-12-16 not in dashboard dates (last=2026-12-15)",
+          "size": 18755896,
+          "said": "session 2026-12-16 not in dashboard dates (last=2026-12-15)",
           "bullets": []
         },
         {
@@ -822,11 +822,11 @@
           "role": "required",
           "status": "OK",
           "reason": "",
-          "size": 1820,
+          "size": 1812,
           "said": "Paper trading \u2014 Futubull-fee simulation",
           "bullets": [
-            "As of **2026-12-11** \u00b7 $10,000 starting capital per sleeve \u00b7 fees per `00_grounding/futubull_fees.json`",
-            "Latest book **2026-12-11** ranker: **weighted** (green pile liquid=0, need 8)."
+            "As of **2026-12-15** \u00b7 $10,000 starting capital per sleeve \u00b7 fees per `00_grounding/futubull_fees.json`",
+            "Latest book **2026-12-15** ranker: **weighted** (green pile liquid=0, need 8)."
           ]
         },
         {
@@ -881,6 +881,24 @@
         }
       ],
       "preview": "keys: generated_at, hours, raw_headlines, news_source, news_mode, unique_events, universe_rows, interactions, reasoned_events, edge_actions, ticker_actions, judge_tickers \u00b7 # News \u2192 Actions v4 (full framework) \u2014 2026-12-16T00:02:09.471000-05:00\nraw=5276 unique_events=5 tickers=83"
+    },
+    {
+      "key": "universe",
+      "title": "Universe labels",
+      "date": "2026-12-16",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-16T00:12:00.721150-05:00",
+      "files": [
+        {
+          "path": "data/universe/2026-12-16_membership.csv",
+          "ok": true,
+          "reason": "",
+          "size": 1052653,
+          "preview": "5536 rows \u00b7 Ticker,sector,industry,size,index,geo,beta,short,liq,rvol,vol,profit,lev,style,mom,ext,range,earn,earnsurp,analyst,theme \u00b7 A, AA, AAC, AACG, AACI"
+        }
+      ],
+      "preview": "5536 rows \u00b7 Ticker,sector,industry,size,index,geo,beta,short,liq,rvol,vol,profit,lev,style,mom,ext,range,earn,earnsurp,analyst,theme \u00b7 A, AA, AAC, AACG, AACI"
     }
   ],
   "href": {
