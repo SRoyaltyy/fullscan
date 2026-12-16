@@ -179,3 +179,7 @@ date,strat,side,rule,n_keep,n_add,n_drop,n_book_buy,mine_only_1d,n_bought,bought
 2026-12-10,boring_winners_overlay,sell,none,,,,,,0,,0,,0,,0,,,,,,0,0,0,0,book SELL ∩ fade
 2026-12-11,boring_winners_overlay,buy,blue_white,0.0,5.0,0.0,0.0,,5,PTCT GBCI COLB CALM FMS,5,GIII PL RH SUNB WOOF,0,,5,,,,,,0,0,0,0,1d BUY walk × mined stacks: keep / drop fade / swap stack-less / add gated extras → swing `blue+white` (white only with blue)
 2026-12-11,boring_winners_overlay,sell,none,,,,,,0,,0,,0,,0,,,,,,0,0,0,0,book SELL ∩ fade
+2026-12-15,boring_winners_overlay,buy,blue_white,0.0,5.0,0.0,0.0,,5,OBX PACB HNST BFLY IMNM,5,CALM COLB FMS GBCI PTCT,0,,5,,,,,,0,0,0,0,1d BUY walk × mined stacks: keep / drop fade / swap stack-less / add gated extras → swing `blue+white` (white only with blue)
+2026-12-15,boring_winners_overlay,sell,none,,,,,,0,,0,,0,,0,,,,,,0,0,0,0,book SELL ∩ fade
+2026-12-16,boring_winners_overlay,buy,blue_white,0.0,5.0,0.0,0.0,,5,VVVV DNTH IDYA DOLE TAP,5,BFLY HNST IMNM OBX PACB,0,,5,,,,,,0,0,0,0,1d BUY walk × mined stacks: keep / drop fade / swap stack-less / add gated extras → swing `blue+white` (white only with blue)
+2026-12-16,boring_winners_overlay,sell,fade,,,,,,1,SECZ,0,,0,,1,,,,,,0,0,0,0,book SELL ∩ fade
