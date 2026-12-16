@@ -1,12 +1,6 @@
 {
-  "updated_at": "2026-12-16T00:25:28-05:00",
+  "updated_at": "2026-12-16T02:28:06-05:00",
   "runs": [
-    {
-      "date": "2026-12-02",
-      "workflow": "postclose",
-      "file": "2026-12-02_postclose.json",
-      "updated_at": "2026-12-04T00:01:18-05:00"
-    },
     {
       "date": "2026-12-04",
       "workflow": "finviz_scrape",
@@ -240,6 +234,12 @@
       "workflow": "factor_mine",
       "file": "2026-12-16_factor_mine.json",
       "updated_at": "2026-12-16T00:25:28-05:00"
+    },
+    {
+      "date": "2026-12-16",
+      "workflow": "webull_sim",
+      "file": "2026-12-16_webull_sim.json",
+      "updated_at": "2026-12-16T02:28:06-05:00"
     }
   ]
 }
