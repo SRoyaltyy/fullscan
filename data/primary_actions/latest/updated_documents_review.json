@@ -1,212 +1,292 @@
 [
   {
-    "title": "CAC Outcome: Unite the Union & Kingdom Cleaning Limited",
-    "url": "https://www.gov.uk/government/publications/cac-outcome-unite-the-union-kingdom-cleaning-limited",
-    "native_id": "/government/publications/cac-outcome-unite-the-union-kingdom-cleaning-limited",
-    "published_at": "2026-12-14T16:56:02+00:00",
-    "published_raw": "2026-12-14T16:56:02Z",
-    "document_type": "decision",
-    "issuer": "Central Arbitration Committee",
-    "issuer_ids": [
-      "uk-gov:central-arbitration-committee"
-    ],
-    "summary": "Outcome(s) by the Central Arbitration Committee on an application from Unite the Union.",
+    "title": "Rare Disease Framework",
+    "url": "http://www.fda.gov/industry/fda-rare-disease-innovation-hub/rare-disease-framework",
+    "native_id": "http://www.fda.gov/industry/fda-rare-disease-innovation-hub/rare-disease-framework",
+    "published_at": "2026-12-14T18:14:17+00:00",
+    "published_raw": "Mon, 14 Dec 2026 13:14:17 EST",
+    "summary": "Through the Rare Disease Framework Initiative, FDA will develop a framework for rare disease drug development and review where advice and decision-making are consistently tailored to what evidence is reasonably attainable ...",
     "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Central Arbitration Committee",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
+      "issuer": "Food and Drug Administration — What's New: Drugs",
+      "jurisdiction": "US",
+      "family": "product_permissions_and_safety"
     },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 20,
+    "primary_source_id": "us-fda-5696b24295",
+    "n": 1391,
     "first_seen": "2026-10-15T10:17:11.133023+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
-      "uk-govuk-decision"
+      "us-fda-03f7703006",
+      "us-fda-5696b24295"
     ]
   },
   {
-    "title": "Deep Drilling Screening Directions – 2026",
-    "url": "https://www.gov.uk/government/publications/deep-drilling-screening-directions-2026",
-    "native_id": "/government/publications/deep-drilling-screening-directions-2026",
-    "published_at": "2026-12-14T16:13:11+00:00",
-    "published_raw": "2026-12-14T16:13:11Z",
+    "title": "FDA Rare Disease Framework Initiative Public Meeting - 10/28/2026",
+    "url": "http://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/fda-rare-disease-framework-initiative-public-meeting-10282026",
+    "native_id": "http://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/fda-rare-disease-framework-initiative-public-meeting-10282026",
+    "published_at": "2026-12-14T18:14:22+00:00",
+    "published_raw": "Mon, 14 Dec 2026 13:14:22 EST",
+    "summary": "FDA, in partnership with the Reagan-Udall Foundation for the FDA, convened a hybrid public meeting on 10/28/2026 to seek input related to the FDA’s Rare Disease Framework Initiative to reimagine the agency’s approach to rare disease development.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Food and Drug Administration — What's New: Drugs",
+      "jurisdiction": "US",
+      "family": "product_permissions_and_safety"
+    },
+    "primary_source_id": "us-fda-5696b24295",
+    "n": 1392,
+    "first_seen": "2026-10-15T10:17:11.133023+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "us-fda-5696b24295"
+    ]
+  },
+  {
+    "title": "What's New Related to Drugs",
+    "url": "http://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
+    "native_id": "http://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
+    "published_at": "2026-12-15T15:03:12+00:00",
+    "published_raw": "Tue, 15 Dec 2026 10:03:12 EST",
+    "summary": "Want to know what's new on drugs from FDA? This page provides quick links to the latest on a variety of topics including: drug approvals, safety warnings, drug shortages, etc.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Food and Drug Administration — What's New: Drugs",
+      "jurisdiction": "US",
+      "family": "product_permissions_and_safety"
+    },
+    "primary_source_id": "us-fda-5696b24295",
+    "n": 1394,
+    "first_seen": "2026-10-15T10:17:11.133023+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "us-fda-5696b24295"
+    ]
+  },
+  {
+    "title": "Drugs@FDA Data Files",
+    "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
+    "native_id": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
+    "published_at": "2026-12-15T13:11:47+00:00",
+    "published_raw": "Tue, 15 Dec 2026 08:11:47 EST",
+    "summary": "Drugs@FDA Downloadable Data File in ZIP format, Data Definitions, and Entity Relationship Diagram (ERD)",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Food and Drug Administration — What's New: Drugs",
+      "jurisdiction": "US",
+      "family": "product_permissions_and_safety"
+    },
+    "primary_source_id": "us-fda-5696b24295",
+    "n": 1398,
+    "first_seen": "2026-10-15T10:17:11.133023+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "us-fda-03f7703006",
+      "us-fda-5696b24295"
+    ]
+  },
+  {
+    "title": "What’s New for Biologics",
+    "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
+    "native_id": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
+    "published_at": "2026-12-15T13:39:56+00:00",
+    "published_raw": "Tue, 15 Dec 2026 08:39:56 EST",
+    "summary": "Latest news from the Center for Biologics Evaluation and Research",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
+      "jurisdiction": "US",
+      "family": "product_permissions_and_safety"
+    },
+    "primary_source_id": "us-fda-03f7703006",
+    "n": 1413,
+    "first_seen": "2026-10-15T10:17:11.133023+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "us-fda-03f7703006"
+    ]
+  },
+  {
+    "title": "Company Names Tribunal undefended decisions and orders",
+    "url": "https://www.gov.uk/government/publications/company-names-tribunal-undefended-decisions-and-orders",
+    "native_id": "/government/publications/company-names-tribunal-undefended-decisions-and-orders",
+    "published_at": "2026-12-15T14:41:57+00:00",
+    "published_raw": "2026-12-15T14:41:57Z",
     "document_type": "decision",
-    "issuer": "Offshore Petroleum Regulator for Environment and Decommissioning",
+    "issuer": "Company Names Tribunal",
     "issuer_ids": [
-      "uk-gov:offshore-petroleum-regulator-for-environment-and-decommissioning"
+      "uk-gov:company-names-tribunal"
     ],
-    "summary": "Screening Directions",
+    "summary": "Decisions and orders of the Company Names Tribunal - undefended.",
     "source_metadata": {
       "document_type": "decision",
       "document_stage": "decision_published",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Offshore Petroleum Regulator for Environment and Decommissioning",
+      "issuer": "Company Names Tribunal",
       "jurisdiction": "UK",
       "family": "typed_government_documents"
     },
     "primary_source_id": "uk-govuk-decision",
-    "n": 3303,
-    "first_seen": "2026-10-16T10:36:18.842579+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "n": 2103,
+    "first_seen": "2026-10-15T12:16:32.997656+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
   },
   {
-    "title": "Carbon Border Adjustment Mechanism: force of law notices and reference document",
-    "url": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-force-of-law-notice-and-reference-document",
-    "native_id": "/government/publications/carbon-border-adjustment-mechanism-force-of-law-notice-and-reference-document",
-    "published_at": "2026-12-15T08:41:30+00:00",
-    "published_raw": "2026-12-15T08:41:30Z",
-    "document_type": "regulation",
-    "issuer": "HM Revenue & Customs; HM Treasury",
-    "issuer_ids": [
-      "uk-gov:hm-revenue-customs",
-      "uk-gov:hm-treasury"
-    ],
-    "summary": "Find out about the force of law notice for the Carbon Border Adjustment Mechanism and reference document.",
+    "title": "CDER Small Business & Industry Assistance (SBIA)",
+    "url": "http://www.fda.gov/drugs/development-approval-process-drugs/cder-small-business-industry-assistance-sbia",
+    "native_id": "http://www.fda.gov/drugs/development-approval-process-drugs/cder-small-business-industry-assistance-sbia",
+    "published_at": "2026-12-14T19:58:17+00:00",
+    "published_raw": "Mon, 14 Dec 2026 14:58:17 EST",
+    "summary": "A Comprehensive Resource for Information on Human Drug Development in Regulation",
     "source_metadata": {
-      "document_type": "regulation",
+      "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "HM Revenue & Customs; HM Treasury",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
+      "issuer": "Food and Drug Administration — What's New: Drugs",
+      "jurisdiction": "US",
+      "family": "product_permissions_and_safety"
     },
-    "primary_source_id": "uk-govuk-regulation",
-    "n": 3306,
+    "primary_source_id": "us-fda-5696b24295",
+    "n": 3279,
+    "first_seen": "2026-10-16T05:53:15.995133+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "us-fda-5696b24295"
+    ]
+  },
+  {
+    "title": "Que no lo dejen colgado esta temporada festiva con regalos inseguros: Compre de fuentes confiables",
+    "url": "https://www.cpsc.gov/es/Newsroom/News-Releases/2026/Dont-Be-Left-Out-in-the-Cold-This-Holiday-Season-with-Unsafe-Presents-Buy-from-Trusted-Sources",
+    "native_id": "https://www.cpsc.gov/_6d039050-7fba-4cdf-8361-f7db2f5e3963",
+    "published_at": null,
+    "published_raw": "Tue, 12/09/2025 - 12:00",
+    "summary": "La CPSC les recuerda a los consumidores comprar de manera segura esta temporada festiva",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-08fe06e2e6",
+    "n": 3537,
     "first_seen": "2026-10-16T10:36:18.842579+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
-      "uk-govuk-regulation"
+      "us-cpsc-08fe06e2e6"
     ]
   },
   {
-    "title": "H.R. 2252 (IH) - Coastal Economies Protection Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-115hr2252ih",
-    "native_id": "BILLS-115hr2252ih",
-    "published_at": "2026-12-14T17:57:01+00:00",
-    "published_raw": "Mon, 14 Dec 2026 17:57:01 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "title": "Ponga la seguridad en el menú para unas felices fiestas: la Comisión de Seguridad de Productos del Consumidor ofrece consejos para cocinar con seguridad",
+    "url": "https://www.cpsc.gov/es/Newsroom/News-Releases/2026/Put-Safety-on-the-Menu-Consumer-Product-Safety-Commission-Offers-Safe-Cooking-Tips-for-a-Joyful-Holiday-Season",
+    "native_id": "https://www.cpsc.gov/_59de4207-4ace-44ca-ace0-3cde0cfb8ddb",
+    "published_at": null,
+    "published_raw": "Wed, 11/19/2025 - 12:00",
+    "summary": "WASHINGTON, D.C. – A medida que las familias de todo Estados Unidos se preparan para reunirse en Acción de Gracias, la Comisión de Seguridad de Productos del Consumidor de Estados Unidos (CPSC, por sus siglas en inglés) emite un recordatorio urgente: la",
     "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
+      "issuer": "Consumer Product Safety Commission",
       "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
+      "family": "product_safety"
     },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 5834,
-    "first_seen": "2026-10-21T18:05:07.789957+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "primary_source_id": "us-cpsc-08fe06e2e6",
+    "n": 3538,
+    "first_seen": "2026-10-16T10:36:18.842579+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
-      "us-govinfo-bills"
+      "us-cpsc-08fe06e2e6"
     ]
   },
   {
-    "title": "Withdrawn MAA regulatory instructions (RI)",
-    "url": "https://www.gov.uk/government/publications/withdrawn-maa-regulatory-instructions-ri",
-    "native_id": "/government/publications/withdrawn-maa-regulatory-instructions-ri",
-    "published_at": "2026-12-14T10:13:19+00:00",
-    "published_raw": "2026-12-14T10:13:19Z",
-    "document_type": "regulation",
-    "issuer": "Ministry of Defence; Military Aviation Authority",
+    "title": "Trade mark disputes: unpaid costs orders",
+    "url": "https://www.gov.uk/government/publications/trade-mark-disputes-unpaid-costs-orders",
+    "native_id": "/government/publications/trade-mark-disputes-unpaid-costs-orders",
+    "published_at": "2026-12-15T14:33:25+00:00",
+    "published_raw": "2026-12-15T14:33:25Z",
+    "document_type": "decision",
+    "issuer": "Intellectual Property Office",
     "issuer_ids": [
-      "uk-gov:ministry-of-defence",
-      "uk-gov:military-aviation-authority"
+      "uk-gov:intellectual-property-office"
     ],
-    "summary": "RIs will be issued by the MAA to provide direction, and have the same authority as MAA regulation.",
+    "summary": "A list of unpaid costs following inter parte hearings about intellectual property.",
     "source_metadata": {
-      "document_type": "regulation",
-      "document_stage": "requires_semantic_review",
+      "document_type": "decision",
+      "document_stage": "decision_published",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Ministry of Defence; Military Aviation Authority",
+      "issuer": "Intellectual Property Office",
       "jurisdiction": "UK",
       "family": "typed_government_documents"
     },
-    "primary_source_id": "uk-govuk-regulation",
-    "n": 9556,
-    "first_seen": "2026-11-10T20:28:57.994479+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "primary_source_id": "uk-govuk-decision",
+    "n": 5623,
+    "first_seen": "2026-10-20T18:00:04.951908+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
-      "uk-govuk-regulation"
+      "uk-govuk-decision"
     ]
   },
   {
-    "title": "MAA regulatory instructions (RI)",
-    "url": "https://www.gov.uk/government/publications/maa-regulatory-instructions-ri",
-    "native_id": "/government/publications/maa-regulatory-instructions-ri",
-    "published_at": "2026-12-14T10:13:09+00:00",
-    "published_raw": "2026-12-14T10:13:09Z",
-    "document_type": "regulation",
-    "issuer": "Ministry of Defence; Military Aviation Authority",
+    "title": "Company Names Tribunal decision: Justwise Ltd",
+    "url": "https://www.gov.uk/government/publications/company-names-tribunal-decision-justwise-ltd",
+    "native_id": "/government/publications/company-names-tribunal-decision-justwise-ltd",
+    "published_at": "2026-12-15T14:41:19+00:00",
+    "published_raw": "2026-12-15T14:41:19Z",
+    "document_type": "decision",
+    "issuer": "Company Names Tribunal",
     "issuer_ids": [
-      "uk-gov:ministry-of-defence",
-      "uk-gov:military-aviation-authority"
+      "uk-gov:company-names-tribunal"
     ],
-    "summary": "RIs will be issued by the MAA to provide direction, and have the same authority as MAA regulation",
+    "summary": "Decision for applicant Justwise Group Limited registration number 17116601 applicant successful.",
     "source_metadata": {
-      "document_type": "regulation",
-      "document_stage": "requires_semantic_review",
+      "document_type": "decision",
+      "document_stage": "decision_published",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Ministry of Defence; Military Aviation Authority",
+      "issuer": "Company Names Tribunal",
       "jurisdiction": "UK",
       "family": "typed_government_documents"
     },
-    "primary_source_id": "uk-govuk-regulation",
-    "n": 9557,
-    "first_seen": "2026-11-10T20:28:57.994479+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "primary_source_id": "uk-govuk-decision",
+    "n": 6606,
+    "first_seen": "2026-10-26T19:21:36.282284+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
-      "uk-govuk-regulation"
+      "uk-govuk-decision"
     ]
   },
   {
-    "title": "Product Recall: Next Baby Sleep Bags (2611-0216)",
-    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-next-baby-sleep-bags-2611-0216",
-    "native_id": "/product-safety-alerts-reports-recalls/product-recall-next-baby-sleep-bags-2611-0216",
-    "published_at": "2026-12-15T10:35:34+00:00",
-    "published_raw": "2026-12-15T10:35:34Z",
-    "document_type": "product_safety_alert_report_recall",
-    "issuer": "Office for Product Safety and Standards",
-    "issuer_ids": [
-      "uk-gov:office-for-product-safety-and-standards"
-    ],
-    "summary": "Product Recall for Next Baby Sleep Bags presenting a risk of suffocation.",
-    "source_metadata": {
-      "document_type": "product_safety_alert_report_recall",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Office for Product Safety and Standards",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-product_safety_alert_report_recall",
-    "n": 12961,
-    "first_seen": "2026-11-27T21:58:58.067934+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
-    "source_ids": [
-      "uk-govuk-product_safety_alert_report_recall"
-    ]
-  },
-  {
-    "title": "Compounding Quality Center of Excellence | Annual Conference",
-    "url": "http://www.fda.gov/drugs/compounding-quality-center-excellence/compounding-quality-center-excellence-annual-conference",
-    "native_id": "http://www.fda.gov/drugs/compounding-quality-center-excellence/compounding-quality-center-excellence-annual-conference",
-    "published_at": "2026-12-14T00:36:09+00:00",
-    "published_raw": "Sun, 13 Dec 2026 19:36:09 EST",
-    "summary": "Compounding Quality Center of Excellence Virtual Conference",
+    "title": "Generic Drug Facilities, Sites and Organization Lists",
+    "url": "http://www.fda.gov/industry/generic-drug-user-fee-amendments/generic-drug-facilities-sites-and-organization-lists",
+    "native_id": "http://www.fda.gov/industry/generic-drug-user-fee-amendments/generic-drug-facilities-sites-and-organization-lists",
+    "published_at": "2026-12-14T17:58:13+00:00",
+    "published_raw": "Mon, 14 Dec 2026 12:58:13 EST",
+    "summary": "Generic Drug Facilities, Sites and Organization Lists",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -217,20 +297,73 @@
       "family": "product_permissions_and_safety"
     },
     "primary_source_id": "us-fda-5696b24295",
-    "n": 15063,
-    "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "n": 6652,
+    "first_seen": "2026-10-26T19:21:36.282284+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-fda-5696b24295"
     ]
   },
   {
-    "title": "FDA Drug Competition Action Plan | Closing loopholes that allow brand-name drug companies to “game” FDA rules in ways that delay the generic competition Congress intended",
-    "url": "http://www.fda.gov/drugs/guidance-compliance-regulatory-information/fda-drug-competition-action-plan-closing-loopholes-allow-brand-name-drug-companies-game-fda-rules",
-    "native_id": "http://www.fda.gov/drugs/guidance-compliance-regulatory-information/fda-drug-competition-action-plan-closing-loopholes-allow-brand-name-drug-companies-game-fda-rules",
-    "published_at": "2026-12-14T00:37:56+00:00",
-    "published_raw": "Sun, 13 Dec 2026 19:37:56 EST",
-    "summary": "FDA aims to reduce the so-called “gaming” that frustrates and delays generic drug approvals and extends brand monopolies beyond what Congress intended with the Hatch-Waxman Amendments of 1984.",
+    "title": "Medical devices given exceptional use authorisations",
+    "url": "https://www.gov.uk/government/publications/medical-devices-given-exceptional-use-authorisations",
+    "native_id": "/government/publications/medical-devices-given-exceptional-use-authorisations",
+    "published_at": "2026-12-15T13:00:33+00:00",
+    "published_raw": "2026-12-15T13:00:33Z",
+    "document_type": "decision",
+    "issuer": "Medicines and Healthcare products Regulatory Agency",
+    "issuer_ids": [
+      "uk-gov:medicines-and-healthcare-products-regulatory-agency"
+    ],
+    "summary": "List of manufacturers and their medical devices granted an exemption by MHRA. The list also includes manufacturers whose exemption expired or was cancelled.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Medicines and Healthcare products Regulatory Agency",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 6834,
+    "first_seen": "2026-10-27T18:43:32.673853+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "OTP Guidance Webinar: Potency Assurance for Cellular and Gene Therapy Products - 12/10/2026",
+    "url": "http://www.fda.gov/vaccines-blood-biologics/office-therapeutic-products-otp-events-meetings-and-workshops/otp-guidance-webinar-potency-assurance-cellular-and-gene-therapy-products-12102026",
+    "native_id": "http://www.fda.gov/vaccines-blood-biologics/office-therapeutic-products-otp-events-meetings-and-workshops/otp-guidance-webinar-potency-assurance-cellular-and-gene-therapy-products-12102026",
+    "published_at": "2026-12-14T16:30:46+00:00",
+    "published_raw": "Mon, 14 Dec 2026 11:30:46 EST",
+    "summary": "The FDA Center for Biologics Evaluation and Research (CBER), Office of Therapeutic Products (OTP) will host a virtual public webinar on Thursday, December 3, 2026 at 1:00 p.m. ET to discuss the recently finalized guidance document, “Potency Assurance for Cellular and Gene Therapy Products",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
+      "jurisdiction": "US",
+      "family": "product_permissions_and_safety"
+    },
+    "primary_source_id": "us-fda-03f7703006",
+    "n": 8816,
+    "first_seen": "2026-11-05T20:41:39.999913+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "us-fda-03f7703006"
+    ]
+  },
+  {
+    "title": "Newly Added Guidance Documents | Drugs",
+    "url": "http://www.fda.gov/drugs/guidances-drugs/newly-added-guidance-documents-drugs",
+    "native_id": "http://www.fda.gov/drugs/guidances-drugs/newly-added-guidance-documents-drugs",
+    "published_at": "2026-12-15T13:46:01+00:00",
+    "published_raw": "Tue, 15 Dec 2026 08:46:01 EST",
+    "summary": "Guidance documents represent the FDA's current thinking on a particular subject. New guidance documents are listed here for three months.",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -241,20 +374,20 @@
       "family": "product_permissions_and_safety"
     },
     "primary_source_id": "us-fda-5696b24295",
-    "n": 15064,
-    "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "n": 9423,
+    "first_seen": "2026-11-10T08:27:24.121930+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-fda-5696b24295"
     ]
   },
   {
-    "title": "CDER Data Standards Program",
-    "url": "http://www.fda.gov/drugs/electronic-regulatory-submission-and-review/cder-data-standards-program",
-    "native_id": "http://www.fda.gov/drugs/electronic-regulatory-submission-and-review/cder-data-standards-program",
-    "published_at": "2026-12-14T00:25:38+00:00",
-    "published_raw": "Sun, 13 Dec 2026 19:25:38 EST",
-    "summary": "CDER Data Standards Program",
+    "title": "Ongoing | Cancer Accelerated Approvals",
+    "url": "http://www.fda.gov/drugs/cancer-approvals/ongoing-cancer-accelerated-approvals",
+    "native_id": "http://www.fda.gov/drugs/cancer-approvals/ongoing-cancer-accelerated-approvals",
+    "published_at": "2026-12-14T17:38:19+00:00",
+    "published_raw": "Mon, 14 Dec 2026 12:38:19 EST",
+    "summary": "This listing includes accelerated approvals (AAs) for malignant hematology and oncology indications that have postmarketing requirement(s) for ongoing clinical trial(s) to verify clinical benefit.",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -265,19 +398,115 @@
       "family": "product_permissions_and_safety"
     },
     "primary_source_id": "us-fda-5696b24295",
-    "n": 15425,
-    "first_seen": "2026-12-11T06:37:48.445702+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "n": 10884,
+    "first_seen": "2026-11-17T21:46:57.732960+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-fda-5696b24295"
     ]
   },
   {
-    "title": "2026-12-15 - Web-TV - Web TV: SNB events",
+    "title": "Biologics Procedures (SOPPs)",
+    "url": "http://www.fda.gov/vaccines-blood-biologics/guidance-compliance-regulatory-information-biologics/biologics-procedures-sopps",
+    "native_id": "http://www.fda.gov/vaccines-blood-biologics/guidance-compliance-regulatory-information-biologics/biologics-procedures-sopps",
+    "published_at": "2026-12-15T13:33:37+00:00",
+    "published_raw": "Tue, 15 Dec 2026 08:33:37 EST",
+    "summary": "These Standard Operating Procedures and Policies (SOPPs) are used by staff in FDA's Center for Biologics Research and Review (CBER) in the performance of their duties. They are made available here to the public because CBER is committed to being as transparent as possible in how it operates.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
+      "jurisdiction": "US",
+      "family": "product_permissions_and_safety"
+    },
+    "primary_source_id": "us-fda-03f7703006",
+    "n": 11422,
+    "first_seen": "2026-11-19T21:37:53.975841+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "us-fda-03f7703006"
+    ]
+  },
+  {
+    "title": "FDA Grand Rounds - Real-World Evidence Series: Reducing Uncertainty in Regulatory Decisions with Real-World Evidence at the Center for Biologics Evaluation and Research - 01/28/2027",
+    "url": "http://www.fda.gov/science-research/fda-grand-rounds/fda-grand-rounds-real-world-evidence-series-reducing-uncertainty-regulatory-decisions-real-world",
+    "native_id": "http://www.fda.gov/science-research/fda-grand-rounds/fda-grand-rounds-real-world-evidence-series-reducing-uncertainty-regulatory-decisions-real-world",
+    "published_at": "2026-12-15T18:57:49+00:00",
+    "published_raw": "Tue, 15 Dec 2026 13:57:49 EST",
+    "summary": "This session will feature the Real-World Evidence (RWE) Program at the FDA’s Center for Biologics Evaluation and Research (CBER), with RWE case studies illustrating statistical and epidemiological aspects of the use of real-world data (RWD)",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
+      "jurisdiction": "US",
+      "family": "product_permissions_and_safety"
+    },
+    "primary_source_id": "us-fda-03f7703006",
+    "n": 13261,
+    "first_seen": "2026-12-01T03:54:14.315486+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "us-fda-03f7703006"
+    ]
+  },
+  {
+    "title": "CDER Small Business and Industry Assistance (SBIA) Learn",
+    "url": "http://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/cder-small-business-and-industry-assistance-sbia-learn",
+    "native_id": "http://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/cder-small-business-and-industry-assistance-sbia-learn",
+    "published_at": "2026-12-14T19:58:38+00:00",
+    "published_raw": "Mon, 14 Dec 2026 14:58:38 EST",
+    "summary": "SBIA Learn offers a variety of multimedia resources to provide information that is comprehensive, interactive, and easily accessible to small pharmaceutical business and industry.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Food and Drug Administration — What's New: Drugs",
+      "jurisdiction": "US",
+      "family": "product_permissions_and_safety"
+    },
+    "primary_source_id": "us-fda-5696b24295",
+    "n": 14539,
+    "first_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "us-fda-5696b24295"
+    ]
+  },
+  {
+    "title": "FDA Drug Competition Action Plan",
+    "url": "http://www.fda.gov/drugs/guidance-compliance-regulatory-information/fda-drug-competition-action-plan",
+    "native_id": "http://www.fda.gov/drugs/guidance-compliance-regulatory-information/fda-drug-competition-action-plan",
+    "published_at": "2026-12-15T16:40:00+00:00",
+    "published_raw": "Tue, 15 Dec 2026 11:40:00 EST",
+    "summary": "FDA's Drug Competition Action Plan (DCAP) encourages robust and timely market competition for generic drugs and helps bring greater efficiency and transparency to the generic drug review process, without sacrificing the scientific rigor underlying our generic drug program.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Food and Drug Administration — What's New: Drugs",
+      "jurisdiction": "US",
+      "family": "product_permissions_and_safety"
+    },
+    "primary_source_id": "us-fda-5696b24295",
+    "n": 14764,
+    "first_seen": "2026-12-09T00:08:04.100343+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "us-fda-5696b24295"
+    ]
+  },
+  {
+    "title": "2026-12-16 - Web-TV - Web TV: SNB events",
     "url": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
     "native_id": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-    "published_at": "2026-12-15T10:49:00+00:00",
-    "published_raw": "2026-12-15T10:49:00Z",
+    "published_at": "2026-12-16T06:28:59+00:00",
+    "published_raw": "2026-12-16T06:28:59Z",
     "summary": "",
     "source_metadata": {
       "document_type": "official_announcement",
@@ -291,81 +520,57 @@
     "primary_source_id": "ch-snb-b0f42db828",
     "n": 15525,
     "first_seen": "2026-12-11T06:37:48.445702+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "ch-snb-b0f42db828"
     ]
   },
   {
-    "title": "H.R. 8463 (ENR) - Pre-Payment Fraud Prevention and Treasury Data Access Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr8463enr",
-    "native_id": "BILLS-119hr8463enr",
-    "published_at": "2026-12-14T14:17:00+00:00",
-    "published_raw": "Mon, 14 Dec 2026 14:17:00 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 15747,
-    "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 6504 (EAS) - An Act to extend duty-free treatment provided with respect to imports from Haiti under the Caribbean Basin Economic Recovery Act, and for other purposes.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr6504eas",
-    "native_id": "BILLS-119hr6504eas",
-    "published_at": "2026-12-15T06:12:03+00:00",
-    "published_raw": "Tue, 15 Dec 2026 06:12:03 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 15877,
-    "first_seen": "2026-12-13T05:17:03.546954+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "Joint read-out from President Ursula von der Leyen and President António Costa following their meeting with President Xi Jinping, Miami, 13 December 2026",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2818",
-    "native_id": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2818",
-    "published_at": "2026-12-13T23:09:55+00:00",
-    "published_raw": "Sun, 13 Dec 2026 23:09:55 GMT",
-    "summary": "European Commission Read-out Miami, 14 Dec 2026 In the margins of the G20 Summit in Miami, European Commission President Ursula von der Leyen and European Council President António Costa and met President of ...",
+    "title": "Verified Clinical Benefit | Cancer Accelerated Approvals",
+    "url": "http://www.fda.gov/drugs/cancer-approvals/verified-clinical-benefit-cancer-accelerated-approvals",
+    "native_id": "http://www.fda.gov/drugs/cancer-approvals/verified-clinical-benefit-cancer-accelerated-approvals",
+    "published_at": "2026-12-14T17:38:20+00:00",
+    "published_raw": "Mon, 14 Dec 2026 12:38:20 EST",
+    "summary": "This listing includes accelerated approvals (AAs) for malignant hematology and oncology indications with postmarketing trials that have verified clinical benefit and for which traditional approval has been subsequently granted for the specific indication.",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "European Commission press and decisions",
-      "jurisdiction": "EU",
-      "family": "executive_and_regulatory"
+      "issuer": "Food and Drug Administration — What's New: Drugs",
+      "jurisdiction": "US",
+      "family": "product_permissions_and_safety"
     },
-    "primary_source_id": "eu-commission-07d4f58ccf",
-    "n": 16012,
-    "first_seen": "2026-12-14T04:25:30.584081+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "primary_source_id": "us-fda-5696b24295",
+    "n": 15795,
+    "first_seen": "2026-12-12T06:34:39.090446+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
-      "eu-commission-07d4f58ccf"
+      "us-fda-5696b24295"
+    ]
+  },
+  {
+    "title": "Fugitive Physician Extradited from Spain to Serve Sentence for Medicare Fraud Scheme",
+    "url": "https://www.justice.gov/opa/pr/fugitive-physician-extradited-spain-serve-sentence-medicare-fraud-scheme",
+    "native_id": "https://www.justice.gov/opa/pr/fugitive-physician-extradited-spain-serve-sentence-medicare-fraud-scheme",
+    "published_at": "2026-12-14T12:00:00+00:00",
+    "published_raw": "Mon, 14 Dec 2026 12:00:00 +0000",
+    "summary": "Lilit Gagikovna Baltaian, 61, a California physician who spent two years as a fugitive in Spain after pleading guilty to a health care fraud scheme, was extradited to the United States and made her initial appearance in Los Angeles federal court on Friday, where she was detained.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Department of Justice — RSS Feed",
+      "jurisdiction": "US",
+      "family": "judicial_and_enforcement"
+    },
+    "primary_source_id": "us-doj-e05071794d",
+    "n": 16237,
+    "first_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "us-doj-e05071794d"
     ]
   }
 ]

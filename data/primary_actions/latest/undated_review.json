@@ -1,8 +1,8 @@
 [
   {
-    "title": "USITC Makes Determination In Five-Year (Sunset) Review Concerning Cut-to-Length Carbon Steel Plate from China, Russia, and Ukraine",
-    "url": "https://www.usitc.gov/press_room/news_release/2026/er1214_69669.htm",
-    "native_id": "https://www.usitc.gov/press_room/news_release/2026/er1214_69669.htm",
+    "title": "USITC Institutes Section 337 Investigation of Certain Organ Preservation Systems and Components Thereof",
+    "url": "https://www.usitc.gov/press_room/news_release/2026/er1215_69676.htm",
+    "native_id": "https://www.usitc.gov/press_room/news_release/2026/er1215_69676.htm",
     "published_at": null,
     "published_raw": null,
     "summary": "",
@@ -16,20 +16,116 @@
       "family": "trade_and_judicial"
     },
     "primary_source_id": "us-itc-index",
-    "n": 16242,
-    "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "n": 16395,
+    "first_seen": "2026-12-16T06:35:10.522088+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-itc-index"
     ]
   },
   {
-    "title": "Chairman Carr's Response to Senator Blumenthal Regarding Media Broadcasters",
-    "url": "https://www.fcc.gov/edoc/428330",
-    "native_id": "428330",
+    "title": "USITC Institutes Section 337 Investigation of Certain Handheld Three-Dimensional (\"3D\") Drawing Devices",
+    "url": "https://www.usitc.gov/press_room/news_release/2026/er1215_69674.htm",
+    "native_id": "https://www.usitc.gov/press_room/news_release/2026/er1215_69674.htm",
+    "published_at": null,
+    "published_raw": null,
+    "summary": "",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "United States International Trade Commission",
+      "jurisdiction": "US",
+      "family": "trade_and_judicial"
+    },
+    "primary_source_id": "us-itc-index",
+    "n": 16396,
+    "first_seen": "2026-12-16T06:35:10.522088+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "us-itc-index"
+    ]
+  },
+  {
+    "title": "FCC Begins Implementation of Bipartisan Permitting Reform Law",
+    "url": "https://www.fcc.gov/edoc/428365",
+    "native_id": "428365",
     "published_at": null,
     "published_raw": "",
-    "summary": ".",
+    "summary": "The FCC has begun implementation of BAAJA. The historic legislation brings significant regulatory relief to the buildout of broadband infrastructure projects.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — News Releases",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-685c5e7dd2",
+    "n": 16415,
+    "first_seen": "2026-12-16T06:35:10.522088+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "us-fcc-685c5e7dd2"
+    ]
+  },
+  {
+    "title": "FCC Approves RL Space's $8 Billion Acquisition of Iridium",
+    "url": "https://www.fcc.gov/edoc/428394",
+    "native_id": "428394",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "The FCC approved Rocket Lab's application to acquire Iridium, including Iridium's FCC licenses covering 8 megahertz of L-band spectrum for D2D, its constellation of 66 communications satellites, and its associated ground facilities.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — News Releases",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-685c5e7dd2",
+    "n": 16416,
+    "first_seen": "2026-12-16T06:35:10.522088+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "us-fcc-685c5e7dd2"
+    ]
+  },
+  {
+    "title": "FCC Implements Lulu's Law, Advancing Public Safety",
+    "url": "https://www.fcc.gov/edoc/428353",
+    "native_id": "428353",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "Today's Declaratory Ruling authorizes new event code for Wireless Emergency Alerts",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — News Releases",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-685c5e7dd2",
+    "n": 16417,
+    "first_seen": "2026-12-16T06:35:10.522088+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "us-fcc-685c5e7dd2"
+    ]
+  },
+  {
+    "title": "In the Matter of SECURE Mass, LLC",
+    "url": "https://www.fcc.gov/edoc/428080",
+    "native_id": "428080",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "FCC EB Settles with SECURE Mass, LLC resolving EB's investigation into SECURE Mass, LLC's compliance with Robocall Mitigation Database certification requirements. SECURE Mass, LLC agrees to implement a Compliance Plan and shall be reinstated to the RMD.",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -40,17 +136,91 @@
       "family": "telecom_rules_and_licences"
     },
     "primary_source_id": "us-fcc-eeb7d739be",
-    "n": 16245,
-    "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "n": 16418,
+    "first_seen": "2026-12-16T06:35:10.522088+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "us-fcc-364d1b4932",
+      "us-fcc-eeb7d739be"
+    ]
+  },
+  {
+    "title": "In the Matter of Inatech Solutions Inc.",
+    "url": "https://www.fcc.gov/edoc/428079",
+    "native_id": "428079",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "FCC EB settles with Inatech Solutions Inc., resolving EB's investigation into Inatech's compliance with Robocall Mitigation Database certification requirements. Inatech agrees to implement a Compliance Plan and shall be reinstated to the RMD.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Orders",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-eeb7d739be",
+    "n": 16419,
+    "first_seen": "2026-12-16T06:35:10.522088+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "us-fcc-364d1b4932",
+      "us-fcc-eeb7d739be"
+    ]
+  },
+  {
+    "title": "Wireless Emergency Alerts",
+    "url": "https://www.fcc.gov/edoc/428348",
+    "native_id": "428348",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "In this Declaratory Ruling, the Public Safety and Homeland Security Bureau implements Lulu's Law by concluding that a shark attack is an event for which a Wireless Emergency Alert (WEA) may be transmitted.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Orders",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-eeb7d739be",
+    "n": 16420,
+    "first_seen": "2026-12-16T06:35:10.522088+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-fcc-eeb7d739be"
     ]
   },
   {
+    "title": "Wireless Telecommunications Bureau Refreshes the Record on Potential NHPA Reforms Following the Enactment of Bipartisan Infrastructure Legislation",
+    "url": "https://www.fcc.gov/edoc/428158",
+    "native_id": "428158",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "Public Notice refreshing the record on whether and how the revised definition of \"undertaking\" informs the Commission's FNPRM seeking comment on the Commission's National Historic Preservation Act framework.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 16421,
+    "first_seen": "2026-12-16T06:35:10.522088+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
     "title": "Pleadings",
-    "url": "https://www.fcc.gov/edoc/428325",
-    "native_id": "428325",
+    "url": "https://www.fcc.gov/edoc/428345",
+    "native_id": "428345",
     "published_at": null,
     "published_raw": "",
     "summary": ".",
@@ -64,17 +234,17 @@
       "family": "telecom_rules_and_licences"
     },
     "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 16246,
-    "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "n": 16422,
+    "first_seen": "2026-12-16T06:35:10.522088+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-fcc-e95ecda3bb"
     ]
   },
   {
     "title": "Applications",
-    "url": "https://www.fcc.gov/edoc/428327",
-    "native_id": "428327",
+    "url": "https://www.fcc.gov/edoc/428347",
+    "native_id": "428347",
     "published_at": null,
     "published_raw": "",
     "summary": ".",
@@ -88,17 +258,17 @@
       "family": "telecom_rules_and_licences"
     },
     "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 16247,
-    "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "n": 16423,
+    "first_seen": "2026-12-16T06:35:10.522088+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-fcc-e95ecda3bb"
     ]
   },
   {
     "title": "Actions",
-    "url": "https://www.fcc.gov/edoc/428326",
-    "native_id": "428326",
+    "url": "https://www.fcc.gov/edoc/428346",
+    "native_id": "428346",
     "published_at": null,
     "published_raw": "",
     "summary": ".",
@@ -112,20 +282,68 @@
       "family": "telecom_rules_and_licences"
     },
     "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 16248,
-    "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "n": 16424,
+    "first_seen": "2026-12-16T06:35:10.522088+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-fcc-e95ecda3bb"
     ]
   },
   {
-    "title": "Emmanuel M. Noel, Pawtucket, Rhode Island",
-    "url": "https://www.fcc.gov/edoc/428333",
-    "native_id": "428333",
+    "title": "Domestic Section 214 Application Granted For The Transfer Of Control Of Visionary Communications, LLC To Point Broadband Holdings, LLC",
+    "url": "https://www.fcc.gov/edoc/428351",
+    "native_id": "428351",
     "published_at": null,
     "published_raw": "",
-    "summary": "Notice of Illegal Pirate Radio Broadcasting issued following investigation of a complaint about an unlicensed FM broadcast station operating on frequency 87.9 MHz in Pawtucket, Rhode Island",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 16425,
+    "first_seen": "2026-12-16T06:35:10.522088+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Grant of Certification for Mezmo Corporation d/b/a InnoCaption to Provide Internet Protocol Relay Service",
+    "url": "https://www.fcc.gov/edoc/428396",
+    "native_id": "428396",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "In this Public Notice, the Consumer and Governmental Affairs Bureau grants full five-year certification to Mezmo Corporation d/b/a InnoCaption to provide Internet Protocol Relay Service.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 16426,
+    "first_seen": "2026-12-16T06:35:10.522088+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "In the Matter of SDK Franco LLC, Licensee of Station K287BQ, Houston, Texas",
+    "url": "https://www.fcc.gov/edoc/428337",
+    "native_id": "428337",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "Notice of Violation for unauthorized antenna system",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -136,44 +354,20 @@
       "family": "telecom_rules_and_licences"
     },
     "primary_source_id": "us-fcc-364d1b4932",
-    "n": 16249,
-    "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "n": 16427,
+    "first_seen": "2026-12-16T06:35:10.522088+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-fcc-364d1b4932"
     ]
   },
   {
-    "title": "John Martinez, Dormont, Pennsylvania",
-    "url": "https://www.fcc.gov/edoc/428336",
-    "native_id": "428336",
+    "title": "ESMA authorises fairCT as the Consolidated Tape Provider for bonds",
+    "url": "https://www.esma.europa.eu/press-news/esma-news/esma-authorises-fairct-consolidated-tape-provider-bonds",
+    "native_id": "https://www.esma.europa.eu/press-news/esma-news/esma-authorises-fairct-consolidated-tape-provider-bonds",
     "published_at": null,
     "published_raw": "",
-    "summary": "Notice of Harmful Interference/Notice of Unauthorized Operation issued for harmful interference to Allegheny County Emergency Services radio communications on reserved public safety pool frequency",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Enforcement Bureau",
-      "jurisdiction": "US",
-      "family": "telecom_rules_and_licences"
-    },
-    "primary_source_id": "us-fcc-364d1b4932",
-    "n": 16250,
-    "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
-    "source_ids": [
-      "us-fcc-364d1b4932"
-    ]
-  },
-  {
-    "title": "ESMA calls on investors to check the status of their crypto providers",
-    "url": "https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers",
-    "native_id": "https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers",
-    "published_at": null,
-    "published_raw": "",
-    "summary": "ESMA calls on investors to check the status of their crypto providers 15 December 2026 Digital Finance and Innovation Warnings and publications for investors The European Securities and Markets Authority (ESMA), the EU regulator and supervisor, is calling on consumers to verify whether their crypto-asset service provider is authorised in the European Union and to take action if it is not. Under the Markets in Crypto-Assets Regulation (MiCA), only authorised providers can offer crypto-asset services in the EU. Consumers using unauthorised providers may face significant risks, including limited protection if their provider fails, freezes withdrawals or mishandles their assets. ESMA encourages consumers to: Check the exact legal entity providing services in the ESMA Register . Act if their provider is unauthorised, consider their options and any applicable deadlines. Stay vigilant against scams, particularly when transferring crypto-assets or closing accounts. ESMA also reminds consumers that crypto-assets remain risky, even when using an authorised provider. The full statement is available here . Further information: Cristina Bonillo Olivares Senior Communications Officer Contact for",
+    "summary": "ESMA authorises fairCT as the Consolidated Tape Provider for bonds 15 December 2026 Press Releases Trading The European Securities and Markets Authority (ESMA) has authorised fairCT B.V. (fairCT) to start operating as the Consolidated Tape Provider (CTP) for bonds. The tape will bring together post-trade information from trading venues and approved publication arrangements (APAs) into a single, continuous electronic data stream. This will provide a consolidated view of bond trading activity across the EU. Natasha Cazenave, ESMA’s Executive Director, said: “The authorisation of fairCT to operate the European consolidated tape for bonds is an important step in the establishment of the EU’s consolidated tapes across different asset classes. By bringing together trading information that is currently dispersed across different sources, the bond consolidated tape will make market data easier to access and use. It will support greater transparency, better price discovery and more informed investment decisions. This is another concrete step towards more efficient and integrated EU capital markets, supporting the objectives of the Savings and Investments Union.” ESMA has granted a transitio",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -184,44 +378,20 @@
       "family": "market_rules_and_enforcement"
     },
     "primary_source_id": "eu-esma-73e01d4013",
-    "n": 16276,
-    "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "n": 16444,
+    "first_seen": "2026-12-16T06:35:10.522088+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "eu-esma-73e01d4013"
     ]
   },
   {
-    "title": "ESMA publishes its data-based assessment of the structure of EU equity markets",
-    "url": "https://www.esma.europa.eu/press-news/esma-news/esma-publishes-its-data-based-assessment-structure-eu-equity-markets",
-    "native_id": "https://www.esma.europa.eu/press-news/esma-news/esma-publishes-its-data-based-assessment-structure-eu-equity-markets",
+    "title": "Medway Credit Union Limited enters administration",
+    "url": "https://www.fca.org.uk/news/news-stories/medway-credit-union-limited-enters-administration",
+    "native_id": "179296",
     "published_at": null,
-    "published_raw": "",
-    "summary": "ESMA publishes its data-based assessment of the structure of EU equity markets 14 December 2026 Press Releases Trading The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has published its report on the structure of European equity markets . The main trends identified in the call for evidence from April 2026 are persisting, while some areas of the market are showing signs of stabilisation. Carlo Comporti, ESMA Chair, said: “ European equity markets have evolved in recent years, with changes in how and where trading takes place. Our data-based analysis shows that at this stage no major urgent regulatory changes are needed, though attention should be given to ensure a level playing field across execution venues. Considering that certain trends are persisting, ESMA will continue to monitor how the markets function, particularly with regard to the price formation process. This analysis will allow us to better understand how the quality of price formation evolves over time and help ensure that EU financial markets remain effective, competitive and well-functioning.” The report combines the stakeholders' feedback to the call for evid",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "European Securities and Markets Authority",
-      "jurisdiction": "EU",
-      "family": "market_rules_and_enforcement"
-    },
-    "primary_source_id": "eu-esma-73e01d4013",
-    "n": 16277,
-    "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
-    "source_ids": [
-      "eu-esma-73e01d4013"
-    ]
-  },
-  {
-    "title": "FCA will not defend motor finance scheme legal challenges and sets out no scheme plans",
-    "url": "https://www.fca.org.uk/news/statements/fca-not-defend-motor-finance-scheme-legal-challenges-sets-out-no-scheme-plans",
-    "native_id": "179076",
-    "published_at": null,
-    "published_raw": "Tuesday, December 15, 2026 - 07:01",
-    "summary": "We have decided it is no longer in the public interest to continue to defend the legal challenges to the motor finance compensation scheme. We previously disclosed errors in how data used to calculate compensation was categorised. As we continued to prepare our response to the legal challenges, we identified a further data categorisation inconsistency.We do not think it likely that combined they would have a significant impact, if any, on the average compensation individual consumers would have received under the scheme. However, we recognise their impact on the ongoing and heavily contested litigation.We have therefore asked the court and those challenging to stay litigation until 16 February 2027. This is when the court hearing would have begun and would allow an orderly transition to complaints handling without a scheme.",
+    "published_raw": "Tuesday, December 15, 2026 - 14:33",
+    "summary": "Medway Credit Union Limited was placed into administration on 15 December 2026 and has now stopped trading. James Sleight and Stratford Hamilton of PKF Littlejohn Advisory LLP have been appointed as joint administrators. Medway Credit Union is a financial co-operative owned by its members. It is regulated by the Prudential Regulation Authority (PRA) and the FCA under Firm Reference Number (FRN) 213130.The Financial Services Compensation Scheme (FSCS) is stepping in to protect members and will return members’ money by 24 December 2026.Members who want more information from the FSCS about receiving their money can: email enquiries@fscs.org.ukcall 0800 678 1100 or 020 7741 4100, lines are open Monday to Friday from 9.00am to 5.00pm. view the FAQs on their websiteMembers who make or receive regular payments from their account (e.g., salary, rent or benefits) or want to discuss their accounts can contact the administrators by:emailing mcul@pkf-l.comcalling 01634 212980 or 01634 403335, or alternatively 0113 541 7890Guidance is also available on their website.",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -232,35 +402,35 @@
       "family": "financial_enforcement"
     },
     "primary_source_id": "uk-fca-7b9977ec8e",
-    "n": 16281,
-    "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "n": 16445,
+    "first_seen": "2026-12-16T06:35:10.522088+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "uk-fca-7b9977ec8e"
     ]
   },
   {
-    "title": "FCA makes investment costs clearer and simpler",
-    "url": "https://www.fca.org.uk/news/press-releases/fca-makes-investment-costs-clearer-and-simpler",
-    "native_id": "178761",
+    "title": "China issues regulation on identification, rectification of work safety hazards",
+    "url": "https://english.www.gov.cn/policies/latestreleases/202612/15/content_WS6b214338c6d00ca5f9a0ef3b.html",
+    "native_id": "https://english.www.gov.cn/policies/latestreleases/202612/15/content_WS6b214338c6d00ca5f9a0ef3b.html",
     "published_at": null,
-    "published_raw": "Monday, December 14, 2026 - 09:34",
-    "summary": "People will get clear information about the cost of investing to help them better compare options and invest more confidently. This is part of a simplification of the rules by the FCA. Firms will have more freedom over how they present information, so they can communicate in ways that work for their customers. This means people will have a better idea of the costs they pay upfront and over time, as well as any charges and interest rates that apply to cash they hold.Lucy Castledine, director of consumer investments at the FCA, said:'Investing shouldn’t be harder to understand than it needs to be. People should be able to see what they’re paying, compare their options, make informed decisions about their money and, ultimately, better navigate their financial lives. 'We’ve listened to feedback and cut complexity, while keeping the information and protections that matter for people – all while giving industry more flexibility too.'Firms remain responsible under the Consumer Duty for helping customers understand what they are getting and whether it’s good value for them.The FCA has also listened to feedback on the proposals it consulted on in July and simplified its approach in a few ar",
+    "published_raw": null,
+    "summary": "",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Financial Conduct Authority",
-      "jurisdiction": "UK",
-      "family": "financial_enforcement"
+      "issuer": "State Council of China policies",
+      "jurisdiction": "CN",
+      "family": "executive_instruments"
     },
-    "primary_source_id": "uk-fca-7b9977ec8e",
-    "n": 16282,
-    "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "primary_source_id": "cn-state-council-index",
+    "n": 16463,
+    "first_seen": "2026-12-16T06:35:10.522088+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
-      "uk-fca-7b9977ec8e"
+      "cn-state-council-index"
     ]
   }
 ]

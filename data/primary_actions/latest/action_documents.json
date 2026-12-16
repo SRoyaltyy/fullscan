@@ -1,5 +1,401 @@
 [
   {
+    "title": "Acquisition of Orrell Energy Storage Limited by Equinox BESS Holdings 1 Limited",
+    "url": "https://www.gov.uk/government/publications/acquisition-of-orrell-energy-storage-limited-by-equinox-bess-holdings-1-limited",
+    "native_id": "/government/publications/acquisition-of-orrell-energy-storage-limited-by-equinox-bess-holdings-1-limited",
+    "published_at": "2026-12-15T18:45:38+00:00",
+    "published_raw": "2026-12-15T18:45:38Z",
+    "document_type": "decision",
+    "issuer": "Cabinet Office",
+    "issuer_ids": [
+      "uk-gov:cabinet-office"
+    ],
+    "summary": "Acquisition of Orrell Energy Storage Limited by Equinox BESS Holdings 1 Limited: notice of final order",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Cabinet Office",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 16316,
+    "first_seen": "2026-12-16T06:35:10.522088+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Acquisition of Cockenzie Storage B Limited by Cockenzie B HoldCo UK Limited",
+    "url": "https://www.gov.uk/government/publications/acquisition-of-cockenzie-storage-b-limited-by-cockenzie-b-holdco-uk-limited",
+    "native_id": "/government/publications/acquisition-of-cockenzie-storage-b-limited-by-cockenzie-b-holdco-uk-limited",
+    "published_at": "2026-12-15T18:44:53+00:00",
+    "published_raw": "2026-12-15T18:44:53Z",
+    "document_type": "decision",
+    "issuer": "Cabinet Office",
+    "issuer_ids": [
+      "uk-gov:cabinet-office"
+    ],
+    "summary": "Acquisition of Cockenzie Storage B Limited by Cockenzie B HoldCo UK Limited: notice of final order",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Cabinet Office",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 16317,
+    "first_seen": "2026-12-16T06:35:10.522088+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "DCPD-202600744 - Remarks in an Exchange With Reporters Prior to Departure for Fort Myers, Florida",
+    "url": "https://www.govinfo.gov/app/details/DCPD-202600744",
+    "native_id": "DCPD-202600744",
+    "published_at": "2026-12-15T17:44:00+00:00",
+    "published_raw": "Tue, 15 Dec 2026 17:44:00 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "presidential_document",
+      "document_stage": "presidential_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Compilation of Presidential Documents",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-dcpd",
+    "n": 16362,
+    "first_seen": "2026-12-16T06:35:10.522088+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "us-govinfo-dcpd"
+    ]
+  },
+  {
+    "title": "DCPD-202600745 - Remarks in an Exchange With Reporters Upon Arrival in Fort Myers, Florida",
+    "url": "https://www.govinfo.gov/app/details/DCPD-202600745",
+    "native_id": "DCPD-202600745",
+    "published_at": "2026-12-15T17:44:00+00:00",
+    "published_raw": "Tue, 15 Dec 2026 17:44:00 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "presidential_document",
+      "document_stage": "presidential_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Compilation of Presidential Documents",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-dcpd",
+    "n": 16361,
+    "first_seen": "2026-12-16T06:35:10.522088+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "us-govinfo-dcpd"
+    ]
+  },
+  {
+    "title": "CAC Outcome: Equality for Workers Union & Applelec Sign",
+    "url": "https://www.gov.uk/government/publications/cac-outcome-equality-for-workers-union-applelec-sign",
+    "native_id": "/government/publications/cac-outcome-equality-for-workers-union-applelec-sign",
+    "published_at": "2026-12-15T16:18:00+00:00",
+    "published_raw": "2026-12-15T16:18:00Z",
+    "document_type": "decision",
+    "issuer": "Central Arbitration Committee",
+    "issuer_ids": [
+      "uk-gov:central-arbitration-committee"
+    ],
+    "summary": "Outcome(s) by the Central Arbitration Committee on an application from Equality for Workers Union.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Central Arbitration Committee",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 16318,
+    "first_seen": "2026-12-16T06:35:10.522088+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Company Names Tribunal undefended decisions and orders",
+    "url": "https://www.gov.uk/government/publications/company-names-tribunal-undefended-decisions-and-orders",
+    "native_id": "/government/publications/company-names-tribunal-undefended-decisions-and-orders",
+    "published_at": "2026-12-15T14:41:57+00:00",
+    "published_raw": "2026-12-15T14:41:57Z",
+    "document_type": "decision",
+    "issuer": "Company Names Tribunal",
+    "issuer_ids": [
+      "uk-gov:company-names-tribunal"
+    ],
+    "summary": "Decisions and orders of the Company Names Tribunal - undefended.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Company Names Tribunal",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 2103,
+    "first_seen": "2026-10-15T12:16:32.997656+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Company Names Tribunal decision: Justwise Ltd",
+    "url": "https://www.gov.uk/government/publications/company-names-tribunal-decision-justwise-ltd",
+    "native_id": "/government/publications/company-names-tribunal-decision-justwise-ltd",
+    "published_at": "2026-12-15T14:41:19+00:00",
+    "published_raw": "2026-12-15T14:41:19Z",
+    "document_type": "decision",
+    "issuer": "Company Names Tribunal",
+    "issuer_ids": [
+      "uk-gov:company-names-tribunal"
+    ],
+    "summary": "Decision for applicant Justwise Group Limited registration number 17116601 applicant successful.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Company Names Tribunal",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 6606,
+    "first_seen": "2026-10-26T19:21:36.282284+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Trade mark disputes: unpaid costs orders",
+    "url": "https://www.gov.uk/government/publications/trade-mark-disputes-unpaid-costs-orders",
+    "native_id": "/government/publications/trade-mark-disputes-unpaid-costs-orders",
+    "published_at": "2026-12-15T14:33:25+00:00",
+    "published_raw": "2026-12-15T14:33:25Z",
+    "document_type": "decision",
+    "issuer": "Intellectual Property Office",
+    "issuer_ids": [
+      "uk-gov:intellectual-property-office"
+    ],
+    "summary": "A list of unpaid costs following inter parte hearings about intellectual property.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Intellectual Property Office",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 5623,
+    "first_seen": "2026-10-20T18:00:04.951908+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Teacher misconduct panel outcome: Mr Martin Wynne",
+    "url": "https://www.gov.uk/government/publications/teacher-misconduct-panel-outcome-mr-martin-wynne",
+    "native_id": "/government/publications/teacher-misconduct-panel-outcome-mr-martin-wynne",
+    "published_at": "2026-12-15T14:13:02+00:00",
+    "published_raw": "2026-12-15T14:13:02Z",
+    "document_type": "decision",
+    "issuer": "Teaching Regulation Agency",
+    "issuer_ids": [
+      "uk-gov:teaching-regulation-agency"
+    ],
+    "summary": "Professional conduct panel outcome, including decision and reasons.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Teaching Regulation Agency",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 16319,
+    "first_seen": "2026-12-16T06:35:10.522088+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Company Names Tribunal decision: Aldermoor UK Trading Ltd",
+    "url": "https://www.gov.uk/government/publications/company-names-tribunal-decision-aldermoor-uk-trading-ltd",
+    "native_id": "/government/publications/company-names-tribunal-decision-aldermoor-uk-trading-ltd",
+    "published_at": "2026-12-15T14:01:06+00:00",
+    "published_raw": "2026-12-15T14:01:06Z",
+    "document_type": "decision",
+    "issuer": "Company Names Tribunal",
+    "issuer_ids": [
+      "uk-gov:company-names-tribunal"
+    ],
+    "summary": "Decision for applicant Aldermore Bank Plc registration number 15011689, applicant successful.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Company Names Tribunal",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 16320,
+    "first_seen": "2026-12-16T06:35:10.522088+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Medical devices given exceptional use authorisations",
+    "url": "https://www.gov.uk/government/publications/medical-devices-given-exceptional-use-authorisations",
+    "native_id": "/government/publications/medical-devices-given-exceptional-use-authorisations",
+    "published_at": "2026-12-15T13:00:33+00:00",
+    "published_raw": "2026-12-15T13:00:33Z",
+    "document_type": "decision",
+    "issuer": "Medicines and Healthcare products Regulatory Agency",
+    "issuer_ids": [
+      "uk-gov:medicines-and-healthcare-products-regulatory-agency"
+    ],
+    "summary": "List of manufacturers and their medical devices granted an exemption by MHRA. The list also includes manufacturers whose exemption expired or was cancelled.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Medicines and Healthcare products Regulatory Agency",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 6834,
+    "first_seen": "2026-10-27T18:43:32.673853+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Dean Moor Solar Farm: Correction of errors, Planning Act 2008",
+    "url": "https://www.gov.uk/government/publications/dean-moor-solar-farm-correction-of-errors-planning-act-2008",
+    "native_id": "/government/publications/dean-moor-solar-farm-correction-of-errors-planning-act-2008",
+    "published_at": "2026-12-15T12:41:27+00:00",
+    "published_raw": "2026-12-15T12:41:27Z",
+    "document_type": "decision",
+    "issuer": "Department for Energy Security and Net Zero",
+    "issuer_ids": [
+      "uk-gov:department-for-energy-security-and-net-zero"
+    ],
+    "summary": "Decision by the Secretary of State to make corrections to the Dean Moor Solar Farm Development Consent Order.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Department for Energy Security and Net Zero",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 16321,
+    "first_seen": "2026-12-16T06:35:10.522088+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "RH9 8BP, Ringway Infrastructure Services Limited: environmental permit issued - EPR/SP3726SY/A001",
+    "url": "https://www.gov.uk/government/publications/rh9-8bp-ringway-infrastructure-services-limited-environmental-permit-issued-eprsp3726sya001",
+    "native_id": "/government/publications/rh9-8bp-ringway-infrastructure-services-limited-environmental-permit-issued-eprsp3726sya001",
+    "published_at": "2026-12-15T12:13:04+00:00",
+    "published_raw": "2026-12-15T12:13:04Z",
+    "document_type": "decision",
+    "issuer": "Environment Agency",
+    "issuer_ids": [
+      "uk-gov:environment-agency"
+    ],
+    "summary": "View the permit issued for Godstone Highways Depot, Tandridge under the Industrial Emissions Directive.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Environment Agency",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 16322,
+    "first_seen": "2026-12-16T06:35:10.522088+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "IP22 5TF, Mr Karl Calton and Mr William Calton: environmental permit issued - EPR/TP3130QY/V003",
+    "url": "https://www.gov.uk/government/publications/ip22-5tf-mr-karl-calton-and-mr-william-calton-environmental-permit-issued-eprtp3130qyv003",
+    "native_id": "/government/publications/ip22-5tf-mr-karl-calton-and-mr-william-calton-environmental-permit-issued-eprtp3130qyv003",
+    "published_at": "2026-12-15T12:11:57+00:00",
+    "published_raw": "2026-12-15T12:11:57Z",
+    "document_type": "decision",
+    "issuer": "Environment Agency",
+    "issuer_ids": [
+      "uk-gov:environment-agency"
+    ],
+    "summary": "View the permit issued for Old Hall Farm, Diss under the Industrial Emissions Directive.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Environment Agency",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 16323,
+    "first_seen": "2026-12-16T06:35:10.522088+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
     "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
     "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
     "native_id": "2026-25447",
@@ -25,7 +421,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16110,
     "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -56,7 +452,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16108,
     "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -87,7 +483,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16106,
     "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -118,7 +514,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16089,
     "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -149,7 +545,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16088,
     "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -180,7 +576,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16080,
     "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -210,7 +606,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16079,
     "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -240,7 +636,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16071,
     "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -270,7 +666,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16070,
     "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -301,7 +697,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16050,
     "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -331,7 +727,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16035,
     "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -362,7 +758,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16028,
     "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -392,7 +788,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16026,
     "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -416,7 +812,7 @@
     "primary_source_id": "us-govinfo-dcpd",
     "n": 16212,
     "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-govinfo-dcpd"
     ]
@@ -440,7 +836,7 @@
     "primary_source_id": "us-govinfo-dcpd",
     "n": 16211,
     "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-govinfo-dcpd"
     ]
@@ -464,7 +860,7 @@
     "primary_source_id": "us-govinfo-dcpd",
     "n": 16210,
     "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-govinfo-dcpd"
     ]
@@ -488,7 +884,7 @@
     "primary_source_id": "us-govinfo-dcpd",
     "n": 16209,
     "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-govinfo-dcpd"
     ]
@@ -512,7 +908,7 @@
     "primary_source_id": "us-govinfo-dcpd",
     "n": 16208,
     "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-govinfo-dcpd"
     ]
@@ -536,7 +932,7 @@
     "primary_source_id": "us-govinfo-dcpd",
     "n": 16207,
     "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-govinfo-dcpd"
     ]
@@ -565,7 +961,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 20,
     "first_seen": "2026-10-15T10:17:11.133023+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -594,7 +990,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 3303,
     "first_seen": "2026-10-16T10:36:18.842579+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -623,7 +1019,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16159,
     "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -700,7 +1096,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16162,
     "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -729,7 +1125,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16161,
     "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -758,7 +1154,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16160,
     "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -788,7 +1184,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16010,
     "first_seen": "2026-12-14T04:25:30.584081+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -819,7 +1215,7 @@
     "primary_source_id": "us-federal-register",
     "n": 15964,
     "first_seen": "2026-12-14T04:25:30.584081+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -849,7 +1245,7 @@
     "primary_source_id": "us-federal-register",
     "n": 15957,
     "first_seen": "2026-12-14T04:25:30.584081+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -879,7 +1275,7 @@
     "primary_source_id": "us-federal-register",
     "n": 15936,
     "first_seen": "2026-12-14T04:25:30.584081+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -910,7 +1306,7 @@
     "primary_source_id": "us-federal-register",
     "n": 15934,
     "first_seen": "2026-12-14T04:25:30.584081+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -941,7 +1337,7 @@
     "primary_source_id": "us-federal-register",
     "n": 15933,
     "first_seen": "2026-12-14T04:25:30.584081+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -972,7 +1368,7 @@
     "primary_source_id": "us-federal-register",
     "n": 15930,
     "first_seen": "2026-12-14T04:25:30.584081+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1002,7 +1398,7 @@
     "primary_source_id": "us-federal-register",
     "n": 15924,
     "first_seen": "2026-12-14T04:25:30.584081+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1032,7 +1428,7 @@
     "primary_source_id": "us-federal-register",
     "n": 15917,
     "first_seen": "2026-12-14T04:25:30.584081+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1062,7 +1458,7 @@
     "primary_source_id": "us-federal-register",
     "n": 15900,
     "first_seen": "2026-12-14T04:25:30.584081+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1092,7 +1488,7 @@
     "primary_source_id": "us-federal-register",
     "n": 15891,
     "first_seen": "2026-12-14T04:25:30.584081+00:00",
-    "last_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2026-12-16T06:35:10.522088+00:00",
     "source_ids": [
       "us-federal-register"
     ]
