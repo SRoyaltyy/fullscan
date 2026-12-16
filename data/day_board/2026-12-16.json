@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T00:12:01.176072-05:00",
+  "generated_at": "2026-12-16T00:13:53.118466-05:00",
   "overall": "FAIL",
   "ranker_ready": false,
   "blockers": [
@@ -281,7 +281,7 @@
           "status": "OK",
           "reason": "",
           "size": 63895,
-          "said": "83 ticker actions \u00b7 5 events \u00b7 5276 headlines \u00b7 COP BUY, EOG BUY, SM BUY, CHRD BUY, HPK BUY, KOS BUY, OXY BUY, FANG BUY",
+          "said": "83 ticker actions \u00b7 5 events \u00b7 5267 headlines \u00b7 COP BUY, EOG BUY, SM BUY, CHRD BUY, HPK BUY, KOS BUY, OXY BUY, FANG BUY",
           "bullets": [
             "BUY COP",
             "BUY EOG",
@@ -562,7 +562,7 @@
           "status": "OK",
           "reason": "",
           "size": 63895,
-          "said": "83 ticker actions \u00b7 5 events \u00b7 5276 headlines \u00b7 COP BUY, EOG BUY, SM BUY, CHRD BUY, HPK BUY, KOS BUY, OXY BUY, FANG BUY",
+          "said": "83 ticker actions \u00b7 5 events \u00b7 5267 headlines \u00b7 COP BUY, EOG BUY, SM BUY, CHRD BUY, HPK BUY, KOS BUY, OXY BUY, FANG BUY",
           "bullets": [
             "BUY COP",
             "BUY EOG",
@@ -593,7 +593,7 @@
           "bullets": []
         }
       ],
-      "said": "83 ticker actions \u00b7 5 events \u00b7 5276 headlines \u00b7 COP BUY, EOG BUY, SM BUY, CHRD BUY, HPK BUY, KOS BUY, OXY BUY, FANG BUY",
+      "said": "83 ticker actions \u00b7 5 events \u00b7 5267 headlines \u00b7 COP BUY, EOG BUY, SM BUY, CHRD BUY, HPK BUY, KOS BUY, OXY BUY, FANG BUY",
       "bullets": [
         "BUY COP",
         "BUY EOG",
@@ -646,7 +646,7 @@
           "status": "OK",
           "reason": "",
           "size": 63895,
-          "said": "83 ticker actions \u00b7 5 events \u00b7 5276 headlines \u00b7 COP BUY, EOG BUY, SM BUY, CHRD BUY, HPK BUY, KOS BUY, OXY BUY, FANG BUY",
+          "said": "83 ticker actions \u00b7 5 events \u00b7 5267 headlines \u00b7 COP BUY, EOG BUY, SM BUY, CHRD BUY, HPK BUY, KOS BUY, OXY BUY, FANG BUY",
           "bullets": [
             "BUY COP",
             "BUY EOG",
@@ -899,6 +899,31 @@
         }
       ],
       "preview": "5536 rows \u00b7 Ticker,sector,industry,size,index,geo,beta,short,liq,rvol,vol,profit,lev,style,mom,ext,range,earn,earnsurp,analyst,theme \u00b7 A, AA, AAC, AACG, AACI"
+    },
+    {
+      "key": "news_actions",
+      "title": "News actions",
+      "date": "2026-12-16",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-16T00:13:52.734392-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-12-16_actions.json",
+          "ok": true,
+          "reason": "",
+          "size": 63895,
+          "preview": "keys: generated_at, hours, raw_headlines, news_source, news_mode, unique_events, universe_rows, interactions, reasoned_events, edge_actions, ticker_actions, judge_tickers"
+        },
+        {
+          "path": "01_daily/news/2026-12-16_actions.md",
+          "ok": true,
+          "reason": "",
+          "size": 12628,
+          "preview": "# News \u2192 Actions v4 (full framework) \u2014 2026-12-16T00:13:52.714743-05:00\nraw=5267 unique_events=5 tickers=83"
+        }
+      ],
+      "preview": "keys: generated_at, hours, raw_headlines, news_source, news_mode, unique_events, universe_rows, interactions, reasoned_events, edge_actions, ticker_actions, judge_tickers \u00b7 # News \u2192 Actions v4 (full framework) \u2014 2026-12-16T00:13:52.714743-05:00\nraw=5267 unique_events=5 tickers=83"
     }
   ],
   "href": {
