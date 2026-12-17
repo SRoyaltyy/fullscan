@@ -5,8 +5,8 @@
   "run_id": "49727016859",
   "model": "",
   "started_at": "2026-12-16T00:40:43-05:00",
-  "updated_at": "2026-12-16T20:53:05-05:00",
-  "heartbeat_at": "2026-12-16T20:53:05-05:00",
+  "updated_at": "2026-12-16T20:53:20-05:00",
+  "heartbeat_at": "2026-12-16T20:53:20-05:00",
   "stages": [
     {
       "name": "morning",
@@ -21,11 +21,11 @@
     },
     {
       "name": "close",
-      "state": "running",
+      "state": "ok",
       "started_at": "2026-12-16T20:53:05-05:00",
-      "ended_at": "",
+      "ended_at": "2026-12-16T20:53:20-05:00",
       "heartbeat_at": "2026-12-16T20:53:05-05:00",
-      "done": 0,
+      "done": 1,
       "total": 1,
       "model": "",
       "error": ""
