@@ -1,48 +1,46 @@
-# Finviz homepage market digest (close) — 2026-12-09
+# Finviz homepage market digest (close) — 2026-12-16
 
-**Generated:** 2026-12-09T21:25:36.860934-05:00 (America/New_York)
+**Generated:** 2026-12-16T20:53:06.225490-05:00 (America/New_York)
 **Source:** `live`
-**Banner:** US stocks closed little changed as Fed delivered second 25 bp hike with hawkish 2027 dot plot while 10-year yield eased into the close
-**Prior close:** SPX -0.01%  Nasdaq +0.16%  Dow —
-**SPX:** -0.01%  **Nasdaq:** +0.16%  **Dow:** —
+**Banner:** US stocks rose as a tech-led rebound lifted all major indexes on chip optimism tied to Apple-Micron deal and reported US-China export shift
+**Prior close:** SPX +1.17%  Nasdaq +1.48%  Dow +0.43%
+**SPX:** +1.17%  **Nasdaq:** +1.48%  **Dow:** +0.43%
 **Oil:** —
-**CPI/Fed:** 4.25% hike (4.25%, its second such hike)
-**Leaders:** MU, AVAV, CHWY, SNPS, NVDA, MSFT, MOD, AVGO, ADBE
-**Next session:** housing no · retail no · Fed yes
+**CPI/Fed:** —
+**Leaders:** MU, AAPL, AMD, NVDA, JBL, WOR, XENE, STLA, LEN, MLKN
+**Next session:** housing no · retail no · Fed no
 **Earnings slate:** —
 **Geo/grain:** —
-**Clock legal for:** 2026-12-10
+**Clock legal for:** 2026-12-17
 **Clock use:** `next_open`
 
 ## Clock
 
-Live post-close answer-key (~16:05 ET). **Legal for the NEXT session open only** (`clock_legal_for` = 2026-12-10) — **NOT** the same morning. `clock_use` is always `next_open`. File is `*_finviz_market_digest_close.*`; the same_morning warm-up file is left untouched.
+Live post-close answer-key (~16:05 ET). **Legal for the NEXT session open only** (`clock_legal_for` = 2026-12-17) — **NOT** the same morning. `clock_use` is always `next_open`. File is `*_finviz_market_digest_close.*`; the same_morning warm-up file is left untouched.
 
 Homepage `$MARKET` prose — **not** `YYYY-MM-DD_finviz_digest.md` (quote-page headlines + ticker blurbs). Capture only. Not wired into tape_anchor / predict / #210.
 
 ## Theme Radar
 
-- **Prior close:** SPX -0.01% · Nasdaq +0.16% · Dow —
+- **Prior close:** SPX +1.17% · Nasdaq +1.48% · Dow +0.43%
 - **Oil:** —
-- **CPI / Fed-odds:** 4.25% hike (4.25%, its second such hike)
-- **Named leaders:** MU, AVAV, CHWY, SNPS, NVDA, MSFT, MOD, AVGO, ADBE
-- **Next-session calendar:** housing no · retail no · Fed yes
-  - The Federal Reserve unanimously raised its target range by 25 basis points to 4.00%-4.25%, its second such hike this year, and signaled at least two more increases in 2027 via a hawkish dot-plot outlook.
-  - Modexus Solutions (MOD) advanced about 23% following Samsung’s announced acquisition, Broadcom (AVGO) rose after raising its fiscal 2027 AI revenue target to $125 billion, and Adobe (ADBE) fell about 4% after the bell despite beating Q4 estimates with adjusted EPS of $6.38 on $6.9 billion in revenue as it projected FY27 ARR growth of about 3% and roughly flat Creativity subscription revenue, with S&P 500 futures (@SPX) trading modestly lower ahead of Thursday’s economic data and additional earnings reports.
+- **CPI / Fed-odds:** —
+- **Named leaders:** MU, AAPL, AMD, NVDA, JBL, WOR, XENE, STLA, LEN, MLKN
+- **Next-session calendar:** housing no · retail no · Fed no
 - **Earnings slate:** —
 - **Geo / grain:** —
 
 ## Narrative
 
-**US stocks closed little changed as Fed delivered second 25 bp hike with hawkish 2027 dot plot while 10-year yield eased into the close**
+**US stocks rose as a tech-led rebound lifted all major indexes on chip optimism tied to Apple-Micron deal and reported US-China export shift**
 
-- The S&P 500 (@ES) inched up 0.01% to 7,258.07, the Dow ($DJI) slipped 0.01% to 50,735.17, and the Nasdaq Composite ($COMP) rose 0.16% to 24,063.38 after being down as much as 1.4% intraday, as the 10-year Treasury yield (@10Y) eased to around 4.96%.
-- The Federal Reserve unanimously raised its target range by 25 basis points to 4.00%-4.25%, its second such hike this year, and signaled at least two more increases in 2027 via a hawkish dot-plot outlook.
-- Fed Chair Kevin Warsh said inflation was high but not deteriorating and remained elevated amid strong growth.
-- Six of 11 S&P 500 (@ES) sectors advanced, led by materials up 1.3% and industrials up 1.0%, while consumer discretionary lagged with a 0.9% decline.
-- Micron Technology (MU) gained about 11% after CHIPS Act stock repurchase restrictions expired.
-- AeroVironment (AVAV) jumped 34% after raising its fiscal 2027 adjusted EPS guidance to $3.50–$3.82 from a prior midpoint expectation of $3.26.
-- Chewy (CHWY) surged 28.3% on its quarterly results, while Synopsys (SNPS) climbed 8.9% after issuing above-consensus 2027 profit and revenue forecasts.
-- Nvidia (NVDA) added 2.3% in regular trading and extended gains after hours following its delayed 10-Q filing, which disclosed a $400 million charge for excess H200 inventory after China sales restrictions, cut CEO Jensen Huang’s salary to $1, and identified multiple securities lawsuits.
-- Microsoft (MSFT) fell 4% after the European Commission designated its Azure cloud platform a gatekeeper.
-- Modexus Solutions (MOD) advanced about 23% following Samsung’s announced acquisition, Broadcom (AVGO) rose after raising its fiscal 2027 AI revenue target to $125 billion, and Adobe (ADBE) fell about 4% after the bell despite beating Q4 estimates with adjusted EPS of $6.38 on $6.9 billion in revenue as it projected FY27 ARR growth of about 3% and roughly flat Creativity subscription revenue, with S&P 500 futures (@SPX) trading modestly lower ahead of Thursday’s economic data and additional earnings reports.
+- The S&P 500 rose 1.17% to 6,974.07, the Nasdaq Composite ($COMP) gained 1.48% to 23,448.50, the Dow Jones Industrial Average ($DJI) added 0.43% to 47,916.42, and the Russell 2000 (IWM) climbed 0.82% to 2,606.77, snapping a two-day losing streak with the biggest one-day advances since November 27.
+- The S&P 500 technology index ($SPX) climbed about 2.5% to lead the market, with nine of the 11 S&P 500 sectors finishing higher and consumer staples lagging.
+- Micron Technology (MU) jumped 7.9% after securing an $8.5 billion deal with Apple (AAPL) for US-made memory chips, with Micron also scheduled to report results before the open on December 17.
+- Advanced Micro Devices (AMD) rose 9.2% after a Chinese readout said President Trump offered more U.S. chip exports to China, while Nvidia (NVDA) gained 3.4% even as it canceled plans for 256-card RTX Pro 5500 systems for China and halted shipments of several AI chips.
+- Jabil (JBL) surged 21.0% after beating Q1 FY2027 earnings estimates by roughly 22%, reporting adjusted EPS of $4.96 on $12.55 billion in revenue and raising its 2027 outlook.
+- Worthington Enterprises (WOR) advanced 19.6% following a quarterly earnings beat.
+- Xenon Pharmaceuticals (XENE) soared 24.9% after positive Phase 3 trial results for its depression treatment candidate.
+- Stellantis (STLA) slid 9.6% after Bloomberg reported it is delaying year-end payments to at least four suppliers until 2027.
+- Lennar (LEN) missed Q4 estimates after the close, posting adjusted EPS of $0.79, 44.9% below consensus, on $7.65 billion in revenue, a 12.8% miss, sending its shares down about 7% in extended trading.
+- MillerKnoll (MLKN) dropped 18.4% after hours after cutting FY27 adjusted EPS guidance to $1.65–$1.85 as sales lagged.
