@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T20:53:06.225490-05:00",
+  "timezone": "America/New_York",
+  "source": "live",
+  "source_url": "https://finviz.com/",
+  "archive_snapshot_ts": null,
+  "archive_snapshot_at": null,
+  "archive_url": null,
+  "clock_legal": true,
+  "clock_same_morning": false,
+  "clock_use": "next_open",
+  "clock_legal_for": "2026-12-17",
+  "capture_slot": "close",
+  "clock_rule": "Live post-close answer-key (~16:05 ET). Always next_open for the NEXT session (2026-12-17) — never same_morning. Writes *_finviz_market_digest_close.* only. Capture only — not tape_anchor / predict / #210.",
+  "kind": "finviz_homepage_market_digest_close",
+  "represents": "Finviz homepage post-close answer-key. clock_use is always next_open; clock_legal_for is the next NYSE session. Lives at *_finviz_market_digest_close.*. Does not replace the same_morning warm-up file. Not quote-page ticker blurbs.",
+  "error": null,
+  "headline": "US stocks rose as a tech-led rebound lifted all major indexes on chip optimism tied to Apple-Micron deal and reported US-China export shift",
+  "raw_text": "- The S&P 500 rose 1.17% to 6,974.07, the Nasdaq Composite ($COMP) gained 1.48% to 23,448.50, the Dow Jones Industrial Average ($DJI) added 0.43% to 47,916.42, and the Russell 2000 (IWM) climbed 0.82% to 2,606.77, snapping a two-day losing streak with the biggest one-day advances since November 27.\n- The S&P 500 technology index ($SPX) climbed about 2.5% to lead the market, with nine of the 11 S&P 500 sectors finishing higher and consumer staples lagging.\n- Micron Technology (MU) jumped 7.9% after securing an $8.5 billion deal with Apple (AAPL) for US-made memory chips, with Micron also scheduled to report results before the open on December 17.\n- Advanced Micro Devices (AMD) rose 9.2% after a Chinese readout said President Trump offered more U.S. chip exports to China, while Nvidia (NVDA) gained 3.4% even as it canceled plans for 256-card RTX Pro 5500 systems for China and halted shipments of several AI chips.\n- Jabil (JBL) surged 21.0% after beating Q1 FY2027 earnings estimates by roughly 22%, reporting adjusted EPS of $4.96 on $12.55 billion in revenue and raising its 2027 outlook.\n- Worthington Enterprises (WOR) advanced 19.6% following a quarterly earnings beat.\n- Xenon Pharmaceuticals (XENE) soared 24.9% after positive Phase 3 trial results for its depression treatment candidate.\n- Stellantis (STLA) slid 9.6% after Bloomberg reported it is delaying year-end payments to at least four suppliers until 2027.\n- Lennar (LEN) missed Q4 estimates after the close, posting adjusted EPS of $0.79, 44.9% below consensus, on $7.65 billion in revenue, a 12.8% miss, sending its shares down about 7% in extended trading.\n- MillerKnoll (MLKN) dropped 18.4% after hours after cutting FY27 adjusted EPS guidance to $1.65–$1.85 as sales lagged.",
+  "raw_summary_md": "- The S&P 500 rose 1.17% to 6,974.07, the **Nasdaq Composite** ([$COMP](https://finviz.com/index/COMP?p=d)) gained 1.48% to 23,448.50, the **Dow Jones Industrial Average** ([$DJI](https://finviz.com/index/DJI?p=d)) added 0.43% to 47,916.42, and the **Russell 2000** ([IWM](https://finviz.com/quote?t=IWM)) climbed 0.82% to 2,606.77, snapping a two-day losing streak with the **biggest one-day advances** since November 27.\n- The **S&P 500 technology index** ([$SPX](https://finviz.com/index/SPX?p=d)) climbed **about 2.5%** to lead the market, with nine of the 11 S&P 500 sectors finishing higher and consumer staples lagging.\n- **Micron Technology** ([MU](https://finviz.com/quote?t=MU)) jumped **7.9%** after securing an **$8.5 billion deal** with **Apple** ([AAPL](https://finviz.com/quote?t=AAPL)) for US-made memory chips, with Micron also scheduled to report results before the open on December 17.\n- **Advanced Micro Devices** ([AMD](https://finviz.com/quote?t=AMD)) rose **9.2%** after a Chinese readout said President Trump offered more U.S. **chip exports to China**, while **Nvidia** ([NVDA](https://finviz.com/quote?t=NVDA)) gained 3.4% even as it canceled plans for 256-card RTX Pro 5500 systems for China and halted shipments of several AI chips.\n- **Jabil** ([JBL](https://finviz.com/quote?t=JBL)) surged **21.0%** after beating **Q1 FY2027 earnings estimates** by roughly 22%, reporting adjusted EPS of $4.96 on $12.55 billion in revenue and raising its 2027 outlook.\n- **Worthington Enterprises** ([WOR](https://finviz.com/quote?t=WOR)) advanced **19.6%** following a quarterly earnings beat.\n- **Xenon Pharmaceuticals** ([XENE](https://finviz.com/quote?t=XENE)) soared **24.9%** after positive **Phase 3 trial results** for its depression treatment candidate.\n- **Stellantis** ([STLA](https://finviz.com/quote?t=STLA)) slid **9.6%** after Bloomberg reported it is **delaying year-end payments** to at least four suppliers until 2027.\n- **Lennar** ([LEN](https://finviz.com/quote?t=LEN)) missed Q4 estimates after the close, posting adjusted EPS of $0.79, **44.9% below consensus**, on $7.65 billion in revenue, a 12.8% miss, sending its shares **down about 7%** in extended trading.\n- **MillerKnoll** ([MLKN](https://finviz.com/quote?t=MLKN)) dropped **18.4%** after hours after cutting **FY27 adjusted EPS guidance** to $1.65–$1.85 as sales lagged.",
+  "index_moves": [
+    {
+      "name": "S&P 500",
+      "code": "SPX",
+      "change_pct": 1.17,
+      "verb": "rose"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "code": "COMP",
+      "change_pct": 1.48,
+      "verb": "gained"
+    },
+    {
+      "name": "Dow Jones Industrial Average",
+      "code": "DJI",
+      "change_pct": 0.43,
+      "verb": "added"
+    },
+    {
+      "name": "Russell 2000",
+      "code": "RUT",
+      "change_pct": 0.82,
+      "verb": "climbed"
+    }
+  ],
+  "oil": null,
+  "cpi": null,
+  "fed_odds": null,
+  "named_tickers": [
+    "MU",
+    "AAPL",
+    "AMD",
+    "NVDA",
+    "JBL",
+    "WOR",
+    "XENE",
+    "STLA",
+    "LEN",
+    "MLKN"
+  ],
+  "named_leaders": [
+    "MU",
+    "AAPL",
+    "AMD",
+    "NVDA",
+    "JBL",
+    "WOR",
+    "XENE",
+    "STLA",
+    "LEN",
+    "MLKN"
+  ],
+  "calendar": [],
+  "prior_close": {
+    "spx": 1.17,
+    "nasdaq": 1.48,
+    "dow": 0.43
+  },
+  "cpi_fed": {
+    "cpi": null,
+    "fed_odds": null
+  },
+  "next_session_calendar": {
+    "housing": false,
+    "retail": false,
+    "fed": false,
+    "bullets": [],
+    "text": ""
+  },
+  "earnings_slate": {
+    "tickers": [],
+    "text": ""
+  },
+  "geo_grain": {
+    "geo": false,
+    "grain": false,
+    "flags": [],
+    "text": ""
+  },
+  "finviz_id": 369931,
+  "finviz_ticker": "$MARKET",
+  "finviz_published_at": "2026-12-16T20:37:19.003",
+  "finviz_source": "market_summary",
+  "finviz_sentiment": "neutral"
+}
