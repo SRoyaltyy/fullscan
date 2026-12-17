@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T14:13:27.792253-05:00",
+  "generated_at": "2026-12-17T14:13:37.366505-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
@@ -695,7 +695,7 @@
           "size": 2106875,
           "said": "217 rows",
           "bullets": [
-            "CDNA, LLY, SUPN, TMDX, REGN, QNST, ONC, FRO"
+            "LLY, CDNA, TMDX, SUPN, REGN, QNST, FRO, ONC"
           ]
         },
         {
@@ -773,7 +773,7 @@
       ],
       "said": "217 rows",
       "bullets": [
-        "CDNA, LLY, SUPN, TMDX, REGN"
+        "LLY, CDNA, TMDX, SUPN, REGN"
       ]
     },
     {
@@ -2500,6 +2500,24 @@
         }
       ],
       "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 0.64, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': -0.2, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -2.455, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.545, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': -0.96, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': -1.82, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': -0.495, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': -1.04, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'} \u00b7 # Weather report \u2014 2026-12-17\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
+    },
+    {
+      "key": "join",
+      "title": "Join / match rank",
+      "date": "2026-12-17",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-17T14:13:36.910664-05:00",
+      "files": [
+        {
+          "path": "data/join/2026-12-17_ranked.csv",
+          "ok": true,
+          "reason": "",
+          "size": 2106875,
+          "preview": "5536 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 LLY, CDNA, TMDX, SUPN, REGN"
+        }
+      ],
+      "preview": "5536 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 LLY, CDNA, TMDX, SUPN, REGN"
     }
   ],
   "href": {
