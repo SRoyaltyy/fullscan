@@ -1,6 +1,6 @@
 {
   "stage": "outcome",
-  "fetched_at": "2026-12-16T21:15:43.904901-05:00",
+  "fetched_at": "2026-12-17T15:20:43.191260-05:00",
   "fred": {
     "DGS30": {
       "available": true,
@@ -28,19 +28,19 @@
     },
     "BAMLH0A0HYM2": {
       "available": true,
-      "date": "2026-12-15",
-      "current": 3.91,
-      "delta_1d": 0.06,
-      "delta_1w": 0.31,
-      "delta_1m": 0.57
+      "date": "2026-12-16",
+      "current": 3.89,
+      "delta_1d": -0.02,
+      "delta_1w": 0.24,
+      "delta_1m": 0.46
     },
     "SOFR": {
       "available": true,
-      "date": "2026-12-15",
-      "current": 4.2,
-      "delta_1d": 0.06,
-      "delta_1w": 0.29,
-      "delta_1m": 0.3
+      "date": "2026-12-16",
+      "current": 4.18,
+      "delta_1d": -0.02,
+      "delta_1w": 0.27,
+      "delta_1m": 0.25
     },
     "IORB": {
       "available": true,
@@ -52,77 +52,77 @@
     },
     "RRPONTSYD": {
       "available": true,
-      "date": "2026-12-16",
-      "current": 9.871,
-      "delta_1d": 9.539,
-      "delta_1w": 9.59,
-      "delta_1m": 9.689
+      "date": "2026-12-17",
+      "current": 19.502,
+      "delta_1d": 9.631,
+      "delta_1w": 16.857,
+      "delta_1m": 19.151
     },
     "USEPUINDXD": {
       "available": true,
-      "date": "2026-12-15",
-      "current": 339.9,
-      "delta_1d": -44.15,
-      "delta_1w": -198.89,
-      "delta_1m": 3.0
+      "date": "2026-12-16",
+      "current": 467.67,
+      "delta_1d": 152.07,
+      "delta_1w": 145.13,
+      "delta_1m": 22.6
     }
   },
   "vix": {
     "vix": {
-      "date": "2026-12-16",
-      "current": 23.77,
-      "delta_1d": -1.63,
-      "delta_1w": 3.04
+      "date": "2026-12-17",
+      "current": 20.16,
+      "delta_1d": -3.61,
+      "delta_1w": -6.07
     },
     "vix3m": {
-      "date": "2026-12-16",
-      "current": 24.51,
+      "date": "2026-12-17",
+      "current": 22.03,
       "source": "^VIX3M"
     },
-    "ratio": 0.97,
+    "ratio": 0.915,
     "ratio_source": "vix/vix3m",
-    "vix_ma20": 24.25,
-    "ratio_ma20": 0.98
+    "vix_ma20": 23.84,
+    "ratio_ma20": 0.846
   },
   "commodities_fx": {
     "CL=F": {
       "available": true,
-      "date": "2026-12-16",
-      "last": 79.2,
-      "pct_1d": 4.1
+      "date": "2026-12-17",
+      "last": 80.62,
+      "pct_1d": 2.91
     },
     "BZ=F": {
       "available": true,
-      "date": "2026-12-16",
-      "last": 85.46,
-      "pct_1d": 2.75
+      "date": "2026-12-17",
+      "last": 87.4,
+      "pct_1d": 1.42
     },
     "GC=F": {
       "available": true,
-      "date": "2026-12-16",
-      "last": 3694.1,
-      "pct_1d": -1.18
+      "date": "2026-12-17",
+      "last": 3728.5,
+      "pct_1d": 2.47
     },
     "DXY": {
       "available": true,
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "source": "DX-Y.NYB",
-      "pct_1d": 0.73,
-      "pct_1m": 2.84
+      "pct_1d": -0.55,
+      "pct_1m": 2.46
     }
   },
   "futures": {
     "ES=F": {
       "available": true,
-      "date": "2026-12-16",
-      "last": 7063.75,
-      "pct_1d": 2.39
+      "date": "2026-12-17",
+      "last": 7257.5,
+      "pct_1d": 4.09
     },
     "NQ=F": {
       "available": true,
-      "date": "2026-12-16",
-      "last": 26702.75,
-      "pct_1d": 3.71
+      "date": "2026-12-17",
+      "last": 27649.25,
+      "pct_1d": 5.33
     }
   },
   "finviz_futures_tape": {
@@ -490,72 +490,72 @@
       "per_index": {
         "Nikkei": {
           "available": true,
-          "date": "2026-12-17",
-          "last": 59344.31,
-          "pct_1d": 1.97
+          "date": "2026-12-16",
+          "last": 58033.11,
+          "pct_1d": -0.28
         },
         "Hang Seng": {
           "available": true,
-          "date": "2026-12-17",
-          "last": 21774.58,
-          "pct_1d": -1.59
+          "date": "2026-12-16",
+          "last": 21956.81,
+          "pct_1d": -0.77
         },
         "Shanghai": {
           "available": true,
-          "date": "2026-12-17",
-          "last": 3626.08,
-          "pct_1d": -0.04
+          "date": "2026-12-16",
+          "last": 3622.14,
+          "pct_1d": -0.15
         },
         "Kospi": {
           "available": true,
-          "date": "2026-12-17",
-          "last": 5146.96,
-          "pct_1d": 2.73
+          "date": "2026-12-16",
+          "last": 5039.69,
+          "pct_1d": 0.59
         },
         "ASX200": {
           "available": true,
           "date": "2026-12-17",
-          "last": 8750.1,
-          "pct_1d": -1.0
+          "last": 8724.4,
+          "pct_1d": 0.03
         }
       },
-      "composite_avg": 0.41
+      "composite_avg": -0.12
     },
     "europe": {
       "per_index": {
         "FTSE": {
           "available": true,
-          "date": "2026-12-15",
-          "last": 10604.9,
-          "pct_1d": -1.42
+          "date": "2026-12-17",
+          "last": 10596.25,
+          "pct_1d": 0.95
         },
         "DAX": {
           "available": true,
-          "date": "2026-12-15",
-          "last": 25141.77,
-          "pct_1d": -0.85
+          "date": "2026-12-17",
+          "last": 25175.51,
+          "pct_1d": 1.42
         },
         "CAC": {
           "available": true,
-          "date": "2026-12-15",
-          "last": 8124.02,
-          "pct_1d": -1.12
+          "date": "2026-12-17",
+          "last": 8074.45,
+          "pct_1d": 0.77
         },
         "EuroStoxx50": {
           "available": true,
-          "date": "2026-12-15",
-          "last": 6008.3,
-          "pct_1d": -1.1
+          "date": "2026-12-17",
+          "last": 6051.28,
+          "pct_1d": 1.72
         }
       },
-      "composite_avg": -1.12
+      "composite_avg": 1.22
     }
   },
   "etf_premarket": {},
   "yield_spx_corr": {
     "available": true,
-    "corr_5d": 0.4,
-    "window": "2026-12-09..2026-12-16"
+    "corr_5d": 0.827,
+    "window": "2026-12-10..2026-12-17"
   },
   "fear_greed": {
     "available": false,
@@ -605,7 +605,7 @@
     },
     "NDX": {
       "date": "2026-12-16",
-      "open": 23349.54,
+      "open": 23349.53,
       "high": 23543.52,
       "low": 23045.12,
       "close": 23448.5,
