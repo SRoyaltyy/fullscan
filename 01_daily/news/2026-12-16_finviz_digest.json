@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T07:26:26.387302-05:00",
+  "generated_at": "2026-12-17T02:27:57.179276-05:00",
   "export_used": "data/exports/finviz_2026-12-08.csv",
   "ticker_digest_count": 534,
   "signal_count": 112,
@@ -8,21 +8,21 @@
     {
       "ticker": "SPY",
       "index": "S&P 500",
-      "digest": "US Traders Can Now Bet on Apple, Nvidia and 55 More Stocks and ETFs Through Coinbase Perps",
+      "digest": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks  META, ANT, NVDA, AVGO In Focus",
       "source": "finviz_elite_news",
       "error": null
     },
     {
       "ticker": "QQQ",
       "index": "Nasdaq-100",
-      "digest": "US Traders Can Now Bet on Apple, Nvidia and 55 More Stocks and ETFs Through Coinbase Perps",
+      "digest": "2026 Market Rout: Prolonged Bear or Brief Pullback?",
       "source": "finviz_elite_news",
       "error": null
     },
     {
       "ticker": "DIA",
       "index": "Dow Jones",
-      "digest": "PPI Advances Slower, Empire State Stronger",
+      "digest": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks  META, ANT, NVDA, AVGO In Focus",
       "source": "finviz_elite_news",
       "error": null
     },

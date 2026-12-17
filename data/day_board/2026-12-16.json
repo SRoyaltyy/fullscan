@@ -1,8 +1,8 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T20:53:06.749730-05:00",
+  "generated_at": "2026-12-17T02:27:57.837203-05:00",
   "overall": "PARTIAL",
-  "ranker_ready": false,
+  "ranker_ready": true,
   "blockers": [
     "MISSING General predict MD `01_daily/general/2026-12-16_predict.md` \u2014 missing",
     "MISSING News judge MD `01_daily/news/2026-12-16_judge.md` \u2014 missing",
@@ -98,7 +98,7 @@
           "role": "required",
           "status": "OK",
           "reason": "",
-          "size": 85792,
+          "size": 85805,
           "said": "534 tickers \u00b7 112 signals \u00b7 top AON, AZO, BA, BSX, GEV, INTC, LHX, MU",
           "bullets": [
             "Aon Provides Update to Full-Year 2026 Guidance Following USI Acquisition",
@@ -113,10 +113,10 @@
           "role": "optional",
           "status": "OK",
           "reason": "",
-          "size": 10110,
+          "size": 10123,
           "said": "Finviz Daily Digest \u2014 2026-12-16",
           "bullets": [
-            "_Generated 2026-12-16T07:26:26.387302-05:00 \u00b7 export=data/exports/finviz_2026-12-08.csv \u00b7 ticker digests=534 \u00b7 high-signal=112_",
+            "_Generated 2026-12-17T02:27:57.179276-05:00 \u00b7 export=data/exports/finviz_2026-12-08.csv \u00b7 ticker digests=534 \u00b7 high-signal=112_",
             "Major indices (live quote page)"
           ]
         },
@@ -196,7 +196,7 @@
           "role": "input",
           "status": "OK",
           "reason": "",
-          "size": 85792,
+          "size": 85805,
           "said": "534 tickers \u00b7 112 signals \u00b7 top AON, AZO, BA, BSX, GEV, INTC, LHX, MU",
           "bullets": [
             "Aon Provides Update to Full-Year 2026 Guidance Following USI Acquisition",
@@ -342,8 +342,8 @@
           "role": "required",
           "status": "OK",
           "reason": "all_ok=False",
-          "size": 7585,
-          "said": "all_ok=False \u00b7 sectors 0/11 \u00b7 18 fail",
+          "size": 7581,
+          "said": "all_ok=False \u00b7 sectors 0/11 \u00b7 17 fail",
           "bullets": [
             "general_predict:missing",
             "events:missing",
@@ -525,7 +525,7 @@
           "role": "input",
           "status": "OK",
           "reason": "",
-          "size": 85792,
+          "size": 85805,
           "said": "534 tickers \u00b7 112 signals \u00b7 top AON, AZO, BA, BSX, GEV, INTC, LHX, MU",
           "bullets": [
             "Aon Provides Update to Full-Year 2026 Guidance Following USI Acquisition",
@@ -623,7 +623,7 @@
           "role": "input",
           "status": "OK",
           "reason": "",
-          "size": 85792,
+          "size": 85805,
           "said": "534 tickers \u00b7 112 signals \u00b7 top AON, AZO, BA, BSX, GEV, INTC, LHX, MU",
           "bullets": [
             "Aon Provides Update to Full-Year 2026 Guidance Following USI Acquisition",
@@ -716,7 +716,7 @@
           "role": "input",
           "status": "OK",
           "reason": "",
-          "size": 85792,
+          "size": 85805,
           "said": "534 tickers \u00b7 112 signals \u00b7 top AON, AZO, BA, BSX, GEV, INTC, LHX, MU",
           "bullets": [
             "Aon Provides Update to Full-Year 2026 Guidance Following USI Acquisition",
@@ -3273,6 +3273,45 @@
         }
       ],
       "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for \u00b7 # Finviz homepage market digest (close) \u2014 2026-12-16\n**Generated:** 2026-12-16T20:53:06.225490-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US stocks rose as a tech-led rebound lifted all major indexes on chip optimism tied to Apple-Micron deal and reported US-China export shift\n**Prior close:** SPX +1.17%  Nasdaq +1.48%  Dow +0.43%\n**SPX:** +1.17%  **Nasdaq:** +1.48%  **Dow:** +0.43%\n**Oil:** \u2014\n**CPI/Fed:** \u2014\n**Leaders:** MU, AAPL, AMD, NVDA, JBL, WOR, XENE, STLA, LEN, MLKN\n**Next session:** housing no \u00b7 retail no \u00b7 Fed no\n**Earnings slate:** \u2014\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-12-17\n**Clock use:** `next_open`"
+    },
+    {
+      "key": "finviz_digest",
+      "title": "Finviz digest",
+      "date": "2026-12-16",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-17T02:27:57.395751-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-12-16_finviz_digest.json",
+          "ok": true,
+          "reason": "",
+          "size": 85805,
+          "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample"
+        },
+        {
+          "path": "01_daily/news/2026-12-16_finviz_digest.md",
+          "ok": true,
+          "reason": "",
+          "size": 10179,
+          "preview": "# Finviz Daily Digest \u2014 2026-12-16\n_Generated 2026-12-17T02:27:57.179276-05:00 \u00b7 export=data/exports/finviz_2026-12-08.csv \u00b7 ticker digests=534 \u00b7 high-signal=112_"
+        },
+        {
+          "path": "data/finviz/latest.csv",
+          "ok": true,
+          "reason": "",
+          "size": 5344484,
+          "preview": "5566 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAC\", \"AACG\", \"AACI\""
+        },
+        {
+          "path": "01_daily/news/2026-12-16_finviz_digest_preopen.json",
+          "ok": true,
+          "reason": "",
+          "size": 85792,
+          "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample"
+        }
+      ],
+      "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample \u00b7 # Finviz Daily Digest \u2014 2026-12-16\n_Generated 2026-12-17T02:27:57.179276-05:00 \u00b7 export=data/exports/finviz_2026-12-08.csv \u00b7 ticker digests=534 \u00b7 high-signal=112_ \u00b7 5566 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAC\", \"AACG\", \"AACI\" \u00b7 keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample"
     }
   ],
   "href": {
