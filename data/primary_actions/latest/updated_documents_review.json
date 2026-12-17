@@ -1,195 +1,10 @@
 [
   {
-    "title": "Regulatory judgements and enforcement notices - 16 December 2026",
-    "url": "https://www.gov.uk/government/publications/regulatory-judgements-and-enforcement-notices",
-    "native_id": "/government/publications/regulatory-judgements-and-enforcement-notices",
-    "published_at": "2026-12-16T09:30:05+00:00",
-    "published_raw": "2026-12-16T09:30:05Z",
-    "document_type": "decision",
-    "issuer": "Regulator of Social Housing",
-    "issuer_ids": [
-      "uk-gov:regulator-of-social-housing"
-    ],
-    "summary": "The judgements we publish on how well registered landlords are meeting our standards.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Regulator of Social Housing",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 5,
-    "first_seen": "2026-10-15T10:17:11.133023+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Notice of proposed amendments (NPA) reference table",
-    "url": "https://www.gov.uk/government/publications/notice-of-proposed-amendments-npa-reference-table",
-    "native_id": "/government/publications/notice-of-proposed-amendments-npa-reference-table",
-    "published_at": "2026-12-16T11:34:12+00:00",
-    "published_raw": "2026-12-16T11:34:12Z",
-    "document_type": "regulation",
-    "issuer": "Ministry of Defence; Military Aviation Authority",
-    "issuer_ids": [
-      "uk-gov:ministry-of-defence",
-      "uk-gov:military-aviation-authority"
-    ],
-    "summary": "The Military Aviation Authority (MAA) NPA table provides information of proposed changes in regulations and release date.",
-    "source_metadata": {
-      "document_type": "regulation",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Ministry of Defence; Military Aviation Authority",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-regulation",
-    "n": 22,
-    "first_seen": "2026-10-15T10:17:11.133023+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
-    "source_ids": [
-      "uk-govuk-regulation"
-    ]
-  },
-  {
-    "title": "Drugs@FDA Data Files",
-    "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
-    "native_id": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
-    "published_at": "2026-12-16T15:28:10+00:00",
-    "published_raw": "Wed, 16 Dec 2026 10:28:10 EST",
-    "summary": "Drugs@FDA Downloadable Data File in ZIP format, Data Definitions, and Entity Relationship Diagram (ERD)",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 1398,
-    "first_seen": "2026-10-15T10:17:11.133023+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
-    "source_ids": [
-      "us-fda-03f7703006",
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "What’s New for Biologics",
-    "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
-    "native_id": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
-    "published_at": "2026-12-16T12:58:43+00:00",
-    "published_raw": "Wed, 16 Dec 2026 07:58:43 EST",
-    "summary": "Latest news from the Center for Biologics Evaluation and Research",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-03f7703006",
-    "n": 1413,
-    "first_seen": "2026-10-15T10:17:11.133023+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
-    "source_ids": [
-      "us-fda-03f7703006"
-    ]
-  },
-  {
-    "title": "DCPD-2026ACTSAPPROVED - Acts Approved by the President",
-    "url": "https://www.govinfo.gov/app/details/DCPD-2026ACTSAPPROVED",
-    "native_id": "DCPD-2026ACTSAPPROVED",
-    "published_at": "2026-12-16T21:35:00+00:00",
-    "published_raw": "Wed, 16 Dec 2026 21:35:00 +0000",
-    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "presidential_document",
-      "document_stage": "presidential_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Compilation of Presidential Documents",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-dcpd",
-    "n": 2475,
-    "first_seen": "2026-10-16T05:53:15.995133+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
-    "source_ids": [
-      "us-govinfo-dcpd"
-    ]
-  },
-  {
-    "title": "DCPD-2026CHECKLIST - Checklist of White House Press Releases",
-    "url": "https://www.govinfo.gov/app/details/DCPD-2026CHECKLIST",
-    "native_id": "DCPD-2026CHECKLIST",
-    "published_at": "2026-12-16T21:35:00+00:00",
-    "published_raw": "Wed, 16 Dec 2026 21:35:00 +0000",
-    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "presidential_document",
-      "document_stage": "presidential_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Compilation of Presidential Documents",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-dcpd",
-    "n": 2477,
-    "first_seen": "2026-10-16T05:53:15.995133+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
-    "source_ids": [
-      "us-govinfo-dcpd"
-    ]
-  },
-  {
-    "title": "Deep Drilling Screening Directions – 2026",
-    "url": "https://www.gov.uk/government/publications/deep-drilling-screening-directions-2026",
-    "native_id": "/government/publications/deep-drilling-screening-directions-2026",
-    "published_at": "2026-12-16T14:11:22+00:00",
-    "published_raw": "2026-12-16T14:11:22Z",
-    "document_type": "decision",
-    "issuer": "Offshore Petroleum Regulator for Environment and Decommissioning",
-    "issuer_ids": [
-      "uk-gov:offshore-petroleum-regulator-for-environment-and-decommissioning"
-    ],
-    "summary": "Screening Directions",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Offshore Petroleum Regulator for Environment and Decommissioning",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 3303,
-    "first_seen": "2026-10-16T10:36:18.842579+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "BOJ Current Account Balances by Sector (Nov.)",
-    "url": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
-    "native_id": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
-    "published_at": "2026-12-16T08:00:00+00:00",
-    "published_raw": "Wed, 16 Dec 2026 17:00:00 +0900",
+    "title": "Developments in Real Exports and Real Imports",
+    "url": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
+    "native_id": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
+    "published_at": "2026-12-17T07:00:00+00:00",
+    "published_raw": "Thu, 17 Dec 2026 16:00:00 +0900",
     "summary": "",
     "source_metadata": {
       "document_type": "official_announcement",
@@ -201,416 +16,115 @@
       "family": "monetary_operations"
     },
     "primary_source_id": "jp-boj-d488538690",
-    "n": 3701,
-    "first_seen": "2026-10-16T10:36:18.842579+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
+    "n": 6153,
+    "first_seen": "2026-10-22T17:59:58.860252+00:00",
+    "last_seen": "2026-12-17T07:20:07.792642+00:00",
     "source_ids": [
       "jp-boj-d488538690"
     ]
   },
   {
-    "title": "Parallel import licences granted in 2026",
-    "url": "https://www.gov.uk/government/publications/parallel-import-licences-granted-in-2026",
-    "native_id": "/government/publications/parallel-import-licences-granted-in-2026",
-    "published_at": "2026-12-16T13:49:55+00:00",
-    "published_raw": "2026-12-16T13:49:55Z",
-    "document_type": "decision",
-    "issuer": "Medicines and Healthcare products Regulatory Agency",
-    "issuer_ids": [
-      "uk-gov:medicines-and-healthcare-products-regulatory-agency"
-    ],
-    "summary": "Parallel import licences granted in 2026.",
+    "title": "Public Law 118 - 1 - Joint resolution disapproving the action of the District of Columbia Council in approving the Revised Criminal Code Act of 2022.",
+    "url": "https://www.govinfo.gov/app/details/PLAW-118publ1",
+    "native_id": "PLAW-118publ1",
+    "published_at": "2026-12-17T00:57:00+00:00",
+    "published_raw": "Thu, 17 Dec 2026 00:57:00 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
     "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
+      "document_type": "public_law",
+      "document_stage": "law_published",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Medicines and Healthcare products Regulatory Agency",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 5609,
-    "first_seen": "2026-10-20T18:00:04.951908+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Marketing authorisations granted in 2026",
-    "url": "https://www.gov.uk/government/publications/marketing-authorisations-granted-in-2026",
-    "native_id": "/government/publications/marketing-authorisations-granted-in-2026",
-    "published_at": "2026-12-16T13:49:56+00:00",
-    "published_raw": "2026-12-16T13:49:56Z",
-    "document_type": "decision",
-    "issuer": "Medicines and Healthcare products Regulatory Agency",
-    "issuer_ids": [
-      "uk-gov:medicines-and-healthcare-products-regulatory-agency"
-    ],
-    "summary": "Marketing authorisations granted in 2026.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Medicines and Healthcare products Regulatory Agency",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 5610,
-    "first_seen": "2026-10-20T18:00:04.951908+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Novel Drug Approvals for 2026",
-    "url": "http://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
-    "native_id": "http://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
-    "published_at": "2026-12-16T13:23:17+00:00",
-    "published_raw": "Wed, 16 Dec 2026 08:23:17 EST",
-    "summary": "FDA Novel Drug Therapy Approvals for 2026",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
+      "issuer": "Public and Private Laws",
       "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
+      "family": "legislative_and_presidential_documents"
     },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 5806,
-    "first_seen": "2026-10-21T06:03:26.053264+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "Competitive Generic Therapy Approvals",
-    "url": "http://www.fda.gov/drugs/generic-drugs/competitive-generic-therapy-approvals",
-    "native_id": "http://www.fda.gov/drugs/generic-drugs/competitive-generic-therapy-approvals",
-    "published_at": "2026-12-16T15:38:59+00:00",
-    "published_raw": "Wed, 16 Dec 2026 10:38:59 EST",
-    "summary": "Explore the FDA’s Competitive Generic Therapy Approvals page, offering insights into the program designed to encourage generic drug competition. Access information about approved CGT products and find resources, including a downloadable CGT approvals spreadsheet.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 6126,
-    "first_seen": "2026-10-22T17:59:58.860252+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "2026 Safety and Availability Communications",
-    "url": "http://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/2026-safety-and-availability-communications",
-    "native_id": "http://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/2026-safety-and-availability-communications",
-    "published_at": "2026-12-16T12:56:27+00:00",
-    "published_raw": "Wed, 16 Dec 2026 07:56:27 EST",
-    "summary": "Listing of 2026 Safety and Availability Communications",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-03f7703006",
-    "n": 6129,
-    "first_seen": "2026-10-22T17:59:58.860252+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
-    "source_ids": [
-      "us-fda-03f7703006"
-    ]
-  },
-  {
-    "title": "Fisheries: agreed records of consultations and distribution reports for North-East Atlantic mackerel, blue whiting and Norwegian spring spawning herring for 2027",
-    "url": "https://www.gov.uk/government/publications/fisheries-agreed-records-of-consultations-and-distribution-reports-for-north-east-atlantic-mackerel-blue-whiting-and-norwegian-spring-spawning-herring",
-    "native_id": "/government/publications/fisheries-agreed-records-of-consultations-and-distribution-reports-for-north-east-atlantic-mackerel-blue-whiting-and-norwegian-spring-spawning-herring",
-    "published_at": "2026-12-16T15:33:38+00:00",
-    "published_raw": "2026-12-16T15:33:38Z",
-    "document_type": "decision",
-    "issuer": "Department for Environment, Food & Rural Affairs",
-    "issuer_ids": [
-      "uk-gov:department-for-environment-food-rural-affairs"
-    ],
-    "summary": "Reports from stock distribution working groups and agreed records of annual consultations on the management of Norwegian spring spawning herring, blue whiting and mackerel in the North-East Atlantic.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department for Environment, Food & Rural Affairs",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 6307,
-    "first_seen": "2026-10-23T17:53:51.765604+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "FDA Rare Disease Day 2027 - 03/05/2027",
-    "url": "http://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/fda-rare-disease-day-2027-03052027",
-    "native_id": "http://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/fda-rare-disease-day-2027-03052027",
-    "published_at": "2026-12-16T16:49:55+00:00",
-    "published_raw": "Wed, 16 Dec 2026 11:49:55 EST",
-    "summary": "The FDA will host Rare Disease Day (RDD), a hybrid public meeting, on Friday, March 5, 2027 in global observance of Rare Disease Week. The theme is: “Your stories. Our stories. An Event for Patients.”",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 6464,
-    "first_seen": "2026-10-24T05:56:48.534199+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "Generic Drug Facilities, Sites and Organization Lists",
-    "url": "http://www.fda.gov/industry/generic-drug-user-fee-amendments/generic-drug-facilities-sites-and-organization-lists",
-    "native_id": "http://www.fda.gov/industry/generic-drug-user-fee-amendments/generic-drug-facilities-sites-and-organization-lists",
-    "published_at": "2026-12-16T15:07:53+00:00",
-    "published_raw": "Wed, 16 Dec 2026 10:07:53 EST",
-    "summary": "Generic Drug Facilities, Sites and Organization Lists",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 6652,
-    "first_seen": "2026-10-26T19:21:36.282284+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "Cellular & Gene Therapy Guidances",
-    "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/cellular-gene-therapy-guidances",
-    "native_id": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/cellular-gene-therapy-guidances",
-    "published_at": "2026-12-16T20:07:43+00:00",
-    "published_raw": "Wed, 16 Dec 2026 15:07:43 EST",
-    "summary": "This page contains a listing of cellular and gene therapy guidances.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-03f7703006",
-    "n": 6882,
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 6844,
     "first_seen": "2026-10-27T18:43:32.673853+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
+    "last_seen": "2026-12-17T07:20:07.792642+00:00",
     "source_ids": [
-      "us-fda-03f7703006"
+      "us-govinfo-plaw"
     ]
   },
   {
-    "title": "Karbon Homes Limited",
-    "url": "https://www.gov.uk/government/publications/regulatory-judgement-karbon-homes-limited",
-    "native_id": "/government/publications/regulatory-judgement-karbon-homes-limited",
-    "published_at": "2026-12-16T09:30:02+00:00",
-    "published_raw": "2026-12-16T09:30:02Z",
-    "document_type": "decision",
-    "issuer": "Regulator of Social Housing",
-    "issuer_ids": [
-      "uk-gov:regulator-of-social-housing"
-    ],
-    "summary": "The Regulator of Social Housing's view of how well Karbon Homes Limited is meeting regulatory standards.",
+    "title": "Public Law 118 - 7 - Changing Age-Determined Eligibility To Student Incentive Payments Act\" or the \"CADETS Act",
+    "url": "https://www.govinfo.gov/app/details/PLAW-118publ7",
+    "native_id": "PLAW-118publ7",
+    "published_at": "2026-12-17T00:57:00+00:00",
+    "published_raw": "Thu, 17 Dec 2026 00:57:00 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
     "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
+      "document_type": "public_law",
+      "document_stage": "law_published",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Regulator of Social Housing",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 7114,
-    "first_seen": "2026-10-28T19:21:07.640451+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Biosimilar Product Information",
-    "url": "http://www.fda.gov/drugs/biosimilars/biosimilar-product-information",
-    "native_id": "http://www.fda.gov/drugs/biosimilars/biosimilar-product-information",
-    "published_at": "2026-12-16T21:16:01+00:00",
-    "published_raw": "Wed, 16 Dec 2026 16:16:01 EST",
-    "summary": "This page includes a chart of the approved biosimilar and interchangeable products. The approval of biosimilar products can improve access to care for patients by increasing the number of medication options and potentially lower costs.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
+      "issuer": "Public and Private Laws",
       "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
+      "family": "legislative_and_presidential_documents"
     },
-    "primary_source_id": "us-fda-03f7703006",
-    "n": 7186,
-    "first_seen": "2026-10-28T19:21:07.640451+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 6845,
+    "first_seen": "2026-10-27T18:43:32.673853+00:00",
+    "last_seen": "2026-12-17T07:20:07.792642+00:00",
     "source_ids": [
-      "us-fda-03f7703006",
-      "us-fda-5696b24295"
+      "us-govinfo-plaw"
     ]
   },
   {
-    "title": "Generic Drug User Fee Amendments",
-    "url": "http://www.fda.gov/industry/fda-user-fee-programs/generic-drug-user-fee-amendments",
-    "native_id": "http://www.fda.gov/industry/fda-user-fee-programs/generic-drug-user-fee-amendments",
-    "published_at": "2026-12-15T20:08:31+00:00",
-    "published_raw": "Tue, 15 Dec 2026 15:08:31 EST",
-    "summary": "This page features news and information for industry and stakeholders about GDUFA, its fee structure, payment methods, and related information.",
+    "title": "S. 233 (ENR) - Donna M. Doss Memorial Act of 2021",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117s233enr",
+    "native_id": "BILLS-117s233enr",
+    "published_at": "2026-12-17T00:57:00+00:00",
+    "published_raw": "Thu, 17 Dec 2026 00:57:00 +0000",
+    "summary": "Content Files PDF XML TEXT USLM XHTML Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
     "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
+      "issuer": "Congressional Bills (Enrolled)",
       "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
+      "family": "legislative_and_presidential_documents"
     },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 7920,
-    "first_seen": "2026-10-31T07:20:30.145427+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 14498,
+    "first_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-17T07:20:07.792642+00:00",
     "source_ids": [
-      "us-fda-5696b24295"
+      "us-govinfo-bills-enr"
     ]
   },
   {
-    "title": "CAC Outcome: RMT & GE Energy (UK) Limited",
-    "url": "https://www.gov.uk/government/publications/cac-outcome-rmt-ge-energy-uk-limited",
-    "native_id": "/government/publications/cac-outcome-rmt-ge-energy-uk-limited",
-    "published_at": "2026-12-16T09:11:53+00:00",
-    "published_raw": "2026-12-16T09:11:53Z",
-    "document_type": "decision",
-    "issuer": "Central Arbitration Committee",
-    "issuer_ids": [
-      "uk-gov:central-arbitration-committee"
-    ],
-    "summary": "Outcome(s) by the Central Arbitration Committee on an application from RMT.",
+    "title": "S. 2126 (ENR) - An Act To designate the Federal Office Building located at 308 W. 21st Street in Cheyenne, Wyoming, as the \"Louisa Swain Federal Office Building\", and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117s2126enr",
+    "native_id": "BILLS-117s2126enr",
+    "published_at": "2026-12-17T00:57:00+00:00",
+    "published_raw": "Thu, 17 Dec 2026 00:57:00 +0000",
+    "summary": "Content Files PDF XML TEXT USLM XHTML Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
     "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Central Arbitration Committee",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
     },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 8073,
-    "first_seen": "2026-11-02T22:20:55.750782+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 14499,
+    "first_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2026-12-17T07:20:07.792642+00:00",
     "source_ids": [
-      "uk-govuk-decision"
+      "us-govinfo-bills-enr"
     ]
   },
   {
-    "title": "Notice of proposed amendments (NPA) documents",
-    "url": "https://www.gov.uk/government/publications/notice-of-proposed-amendments-npa-documents",
-    "native_id": "/government/publications/notice-of-proposed-amendments-npa-documents",
-    "published_at": "2026-12-16T11:33:12+00:00",
-    "published_raw": "2026-12-16T11:33:12Z",
-    "document_type": "regulation",
-    "issuer": "Ministry of Defence; Military Aviation Authority",
-    "issuer_ids": [
-      "uk-gov:ministry-of-defence",
-      "uk-gov:military-aviation-authority"
-    ],
-    "summary": "MAA issuing of an NPA allows a consultation period to be undertaken on a proposed amendment or the implementation of new regulation.",
-    "source_metadata": {
-      "document_type": "regulation",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Ministry of Defence; Military Aviation Authority",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-regulation",
-    "n": 11618,
-    "first_seen": "2026-11-20T08:35:54.872966+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
-    "source_ids": [
-      "uk-govuk-regulation"
-    ]
-  },
-  {
-    "title": "Baroness Gustafsson - former Minister of State (Minister for Investment), jointly in the Department for Business and Trade and HM Treasury - advice under the Business Appointment Rules",
-    "url": "https://www.gov.uk/government/publications/poppy-gustafsson-minister-of-state-minister-for-investment-jointly-in-the-department-for-business-and-trade-and-hm-treasury-advice-under-the-b",
-    "native_id": "/government/publications/poppy-gustafsson-minister-of-state-minister-for-investment-jointly-in-the-department-for-business-and-trade-and-hm-treasury-advice-under-the-b",
-    "published_at": "2026-12-16T12:39:14+00:00",
-    "published_raw": "2026-12-16T12:39:14Z",
-    "document_type": "decision",
-    "issuer": "Independent Adviser on Ministerial Standards",
-    "issuer_ids": [
-      "uk-gov:independent-adviser-on-ministers-interests"
-    ],
-    "summary": "Advice provided to Baroness Gustafsson CBE, former Minister of State (Minister for Investment), jointly in the Department for Business and Trade and HM Treasury, on appointments and employment taken up within two years of leaving office",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Independent Adviser on Ministerial Standards",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 13201,
-    "first_seen": "2026-12-01T03:54:14.315486+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "2026-12-16 - Web-TV - Web TV: SNB events",
+    "title": "2026-12-17 - Web-TV - Web TV: SNB events",
     "url": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
     "native_id": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-    "published_at": "2026-12-16T21:42:03+00:00",
-    "published_raw": "2026-12-16T21:42:03Z",
+    "published_at": "2026-12-17T07:14:59+00:00",
+    "published_raw": "2026-12-17T07:14:59Z",
     "summary": "",
     "source_metadata": {
       "document_type": "official_announcement",
@@ -624,201 +138,9 @@
     "primary_source_id": "ch-snb-b0f42db828",
     "n": 15525,
     "first_seen": "2026-12-11T06:37:48.445702+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
+    "last_seen": "2026-12-17T07:20:07.792642+00:00",
     "source_ids": [
       "ch-snb-b0f42db828"
-    ]
-  },
-  {
-    "title": "Verified Clinical Benefit | Cancer Accelerated Approvals",
-    "url": "http://www.fda.gov/drugs/cancer-approvals/verified-clinical-benefit-cancer-accelerated-approvals",
-    "native_id": "http://www.fda.gov/drugs/cancer-approvals/verified-clinical-benefit-cancer-accelerated-approvals",
-    "published_at": "2026-12-16T15:52:24+00:00",
-    "published_raw": "Wed, 16 Dec 2026 10:52:24 EST",
-    "summary": "This listing includes accelerated approvals (AAs) for malignant hematology and oncology indications with postmarketing trials that have verified clinical benefit and for which traditional approval has been subsequently granted for the specific indication.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 15795,
-    "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "USITC Makes Determination in Five-Year (Sunset) Review Concerning Cut-to-Length Carbon Steel Plate from China, Russia, and Ukraine",
-    "url": "https://www.usitc.gov/press_room/news_release/2026/er1214_69669.htm",
-    "native_id": "https://www.usitc.gov/press_room/news_release/2026/er1214_69669.htm",
-    "published_at": null,
-    "published_raw": null,
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "United States International Trade Commission",
-      "jurisdiction": "US",
-      "family": "trade_and_judicial"
-    },
-    "primary_source_id": "us-itc-index",
-    "n": 16242,
-    "first_seen": "2026-12-15T10:50:38.172011+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
-    "source_ids": [
-      "us-itc-index"
-    ]
-  },
-  {
-    "title": "Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
-    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13793&Mode=0",
-    "native_id": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13793&Mode=0",
-    "published_at": "2026-12-15T19:20:00+00:00",
-    "published_raw": "Tue, 15 Dec 2026 19:20:00",
-    "summary": "RBI/2026-27/338 DOR.LIC.REC.No.282/07-01-000/2026-27 December 15, 2026 Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Rural Co-operative Banks – Branch Authorisation) Directions, 2025 dated December 04, 2025 (hereinafter referred to as ‘the Directions’). 2. On a review, it has been decided to permit Rural Co-operative Banks to engage Business Correspondents (BCs). In exercise of the powers conferred by Section 35A and Section 23 read with Section 56 of the Banking Regulation Act, 1949 and all other laws enabling the Reserve Bank of India (RBI) in this regard, RBI being satisfied that it is necessary and expedient in public interest to do so, hereby issues the Amendment Directions hereinafter specified. 3. These Directions shall be called the Reserve Bank of India (Rural Co-operative Banks – Branch Authorisation) Amendment Directions, 2026. 4. The above amendments shall come into effect from April 01, 2027. 5. The Amendment Directions shall modify the aforesaid ‘Directions’ as under: (1) In paragraph 4, following definitions shall be inserted after sub-paragraph 3, namely: “(4) ‘Branch’ wi",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-738b09bded",
-    "n": 16455,
-    "first_seen": "2026-12-16T06:35:10.522088+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
-    "source_ids": [
-      "in-rbi-738b09bded"
-    ]
-  },
-  {
-    "title": "Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
-    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13792&Mode=0",
-    "native_id": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13792&Mode=0",
-    "published_at": "2026-12-15T19:20:00+00:00",
-    "published_raw": "Tue, 15 Dec 2026 19:20:00",
-    "summary": "RBI/2026-27/337 DOR.LIC.REC.No.281/07-01-000/2026-27 December 15, 2026 Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Urban Co-operative Banks – Branch Authorisation) Directions, 2025 dated December 04, 2025 (hereinafter referred to as ‘the Directions’). 2. On a review of extant instructions on ‘Business Facilitator (BF) / Business Correspondent (BC) Model’ as contained in Chapter IV of the aforesaid directions, and in exercise of the powers conferred by Section 35A and Section 23 read with Section 56 of the Banking Regulation Act, 1949 and all other laws enabling the Reserve Bank of India (RBI) in this regard, RBI being satisfied that it is necessary and expedient in public interest to do so, hereby issues the Amendment Directions hereinafter specified. 3. These Directions shall be called the Reserve Bank of India (Urban Co-operative Banks – Branch Authorisation) Amendment Directions, 2026. 4. The above amendments shall come into effect from April 01, 2027. 5. The Amendment Directions shall modify the aforesaid ‘Directions’ as under: (1) In paragraph 4, following definitions shall be ins",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-738b09bded",
-    "n": 16456,
-    "first_seen": "2026-12-16T06:35:10.522088+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
-    "source_ids": [
-      "in-rbi-738b09bded"
-    ]
-  },
-  {
-    "title": "Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026",
-    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13791&Mode=0",
-    "native_id": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13791&Mode=0",
-    "published_at": "2026-12-15T19:20:00+00:00",
-    "published_raw": "Tue, 15 Dec 2026 19:20:00",
-    "summary": "RBI/2026-27/336 DOR.LIC.REC.No.280/22.01.001/2026-27 December 15, 2026 Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Regional Rural Banks – Branch Authorisation) Directions, 2025 dated November 28, 2025 (hereinafter referred to as ‘the Directions’). 2. On a review of extant instructions on ‘Business Facilitators / Business Correspondents Model’ as contained in Chapter IV of the aforesaid directions, and in exercise of the powers conferred by Section 23 and Section 35A read with Section 51 of the Banking Regulation Act, 1949 and all other laws enabling the Reserve Bank of India (RBI) in this regard, RBI being satisfied that it is necessary and expedient in public interest to do so, hereby issues the Amendment Directions hereinafter specified. 3. These Directions shall be called the Reserve Bank of India (Regional Rural Banks – Branch Authorisation) Amendment Directions, 2026. 4. The Amendment Directions shall come into effect from April 01, 2027. 5. The Amendment Directions shall modify the aforesaid ‘Directions’ as under: (1) In paragraph 4, sub-paragraph (3) shall be substituted with the fo",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-738b09bded",
-    "n": 16457,
-    "first_seen": "2026-12-16T06:35:10.522088+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
-    "source_ids": [
-      "in-rbi-738b09bded"
-    ]
-  },
-  {
-    "title": "Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026",
-    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13790&Mode=0",
-    "native_id": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13790&Mode=0",
-    "published_at": "2026-12-15T19:20:00+00:00",
-    "published_raw": "Tue, 15 Dec 2026 19:20:00",
-    "summary": "RBI/2026-27/335 DOR.LIC.REC.No.279/22.01.001/2026-27 December 15, 2026 Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Local Area Banks – Branch Authorisation) Directions, 2025 dated November 28, 2025 (Updated as on October 01, 2026) (hereinafter referred to as ‘the Directions’). 2. On a review of extant instructions on ‘Business Facilitators / Business Correspondents Model’ as contained in Chapter IV of the aforesaid directions, and in exercise of the powers conferred by Section 23 and Section 35 A of the Banking Regulation Act, 1949 and all other laws enabling the Reserve Bank of India (RBI) in this regard, RBI being satisfied that it is necessary and expedient in public interest to do so, hereby issues the Amendment Directions hereinafter specified. 3. These Directions shall be called the Reserve Bank of India (Local Area Banks – Branch Authorisation) Amendment Directions, 2026. 4. The Amendment Directions shall come into effect from April 01, 2027. 5. The Amendment Directions shall modify the aforesaid ‘Directions’ as under (1) In paragraph 4, sub-paragraph (3) shall be substituted with the fo",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-738b09bded",
-    "n": 16458,
-    "first_seen": "2026-12-16T06:35:10.522088+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
-    "source_ids": [
-      "in-rbi-738b09bded"
-    ]
-  },
-  {
-    "title": "Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026",
-    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0",
-    "native_id": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0",
-    "published_at": "2026-12-15T19:20:00+00:00",
-    "published_raw": "Tue, 15 Dec 2026 19:20:00",
-    "summary": "RBI/2026-27/333 DOR.LIC.REC.No.277/22.01.001/2026-27 December 15, 2026 Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Small Finance Banks – Branch Authorisation) Directions, 2025 dated November 28, 2025 (Updated as on October 01, 2026) (hereinafter referred to as ‘the Directions’). 2. On a review of extant instructions on ‘Business Facilitators / Business Correspondents Model’ as contained in Chapter V of the aforesaid directions, and in exercise of the powers conferred by section 23 and Section 35 A of the Banking Regulation Act, 1949 and all other laws enabling the Reserve Bank of India (RBI) in this regard, RBI being satisfied that it is necessary and expedient in public interest to do so, hereby issues the Amendment Directions hereinafter specified. 3. The Reserve Bank of India (Small Finance Banks – Branch Authorisation) Amendment Directions, 2026. 4. The Amendment Directions shall come into effect from April 01, 2027. 5. The Amendment Directions shall modify the aforesaid ‘Directions’ as under: (1) In paragraph 4, sub-paragraph (3) shall be substituted with the following: “(3) ‘Banking O",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-738b09bded",
-    "n": 16460,
-    "first_seen": "2026-12-16T06:35:10.522088+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
-    "source_ids": [
-      "in-rbi-738b09bded"
-    ]
-  },
-  {
-    "title": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026",
-    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0",
-    "native_id": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0",
-    "published_at": "2026-12-15T19:20:00+00:00",
-    "published_raw": "Tue, 15 Dec 2026 19:20:00",
-    "summary": "RBI/2026-27/332 DOR.LIC.REC.No.276/22.01.001/2026-27 December 15, 2026 Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Commercial Banks – Branch Authorisation) Directions, 2025 dated November 28, 2025 (Updated as on October 01, 2026) (hereinafter referred to as ‘Directions’). 2. On a review of extant instructions on ‘Business Facilitators / Business Correspondents Model’ as contained in Chapter V of the aforesaid directions, and in exercise of the powers conferred by Section 23 and Section 35A read with Section 51 of the Banking Regulation Act, 1949 and all other laws enabling the Reserve Bank of India (RBI) in this regard, RBI, being satisfied that it is necessary and expedient in the public interest to do so, hereby issues the Amendment Directions hereinafter specified. 3. These Directions shall be called the Reserve Bank of India (Commercial Banks – Branch Authorisation) Amendment Directions, 2026. 4. The Amendment Directions shall come into effect from April 01, 2027. 5. The Amendment Directions shall modify the aforesaid ‘Directions’ as under: (1) In paragraph 3, the last para shall be substi",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-738b09bded",
-    "n": 16461,
-    "first_seen": "2026-12-16T06:35:10.522088+00:00",
-    "last_seen": "2026-12-16T21:46:31.955574+00:00",
-    "source_ids": [
-      "in-rbi-738b09bded"
     ]
   }
 ]
