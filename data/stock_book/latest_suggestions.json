@@ -5,12 +5,12 @@
       "buy": [],
       "sell": [
         {
-          "ticker": "SECZ",
-          "score": -0.1377090168905088
-        },
-        {
           "ticker": "FLUT",
           "score": -0.23470901689050883
+        },
+        {
+          "ticker": "SECZ",
+          "score": -0.1377090168905088
         },
         {
           "ticker": "ENPH",
@@ -273,11 +273,11 @@
           "score": -0.9325869800912908
         },
         {
-          "ticker": "FISV",
+          "ticker": "UNM",
           "score": -0.9236213134036846
         },
         {
-          "ticker": "UNM",
+          "ticker": "FISV",
           "score": -0.9236213134036846
         },
         {
@@ -301,8 +301,8 @@
   },
   "buy_1d": [],
   "sell_1d": [
-    "SECZ",
     "FLUT",
+    "SECZ",
     "ENPH",
     "DKNG",
     "GTM",
