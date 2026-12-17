@@ -1,12 +1,12 @@
 # Finviz Daily Digest — 2026-12-16
 
-_Generated 2026-12-16T07:26:26.387302-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
+_Generated 2026-12-17T02:27:57.179276-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
 
 ## Major indices (live quote page)
 
-- **S&P 500 (SPY)**: US Traders Can Now Bet on Apple, Nvidia and 55 More Stocks and ETFs Through Coinbase Perps
-- **Nasdaq-100 (QQQ)**: US Traders Can Now Bet on Apple, Nvidia and 55 More Stocks and ETFs Through Coinbase Perps
-- **Dow Jones (DIA)**: PPI Advances Slower, Empire State Stronger
+- **S&P 500 (SPY)**: S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks  META, ANT, NVDA, AVGO In Focus
+- **Nasdaq-100 (QQQ)**: 2026 Market Rout: Prolonged Bear or Brief Pullback?
+- **Dow Jones (DIA)**: S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks  META, ANT, NVDA, AVGO In Focus
 - **Russell 2000 (IWM)**: Autocallable ETFs: 15% Yields, But What's the Catch?
 
 ## High-signal ticker digests (ranked)
