@@ -4,6 +4,702 @@
     {
       "signal_date": "2026-12-16",
       "generated_at": "2026-12-16 00:13",
+      "ticker": "COP",
+      "side": "buy",
+      "net": 7.36,
+      "events": [
+        "hormuz_energy_risk"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 123.23,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 127.16,
+      "current_return_pct": 3.19,
+      "horizon_returns_pct": {
+        "1d": 3.19
+      },
+      "mfe_pct": 3.36,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "EOG",
+      "side": "buy",
+      "net": 7.36,
+      "events": [
+        "hormuz_energy_risk"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 135.27,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 138.05,
+      "current_return_pct": 2.06,
+      "horizon_returns_pct": {
+        "1d": 2.06
+      },
+      "mfe_pct": 2.23,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "SM",
+      "side": "buy",
+      "net": 7.36,
+      "events": [
+        "hormuz_energy_risk"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 26.56,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 28.045,
+      "current_return_pct": 5.59,
+      "horizon_returns_pct": {
+        "1d": 5.59
+      },
+      "mfe_pct": 6.61,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "CHRD",
+      "side": "buy",
+      "net": 7.36,
+      "events": [
+        "hormuz_energy_risk"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 114.02,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 117.095,
+      "current_return_pct": 2.7,
+      "horizon_returns_pct": {
+        "1d": 2.7
+      },
+      "mfe_pct": 3.46,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "HPK",
+      "side": "buy",
+      "net": 7.36,
+      "events": [
+        "hormuz_energy_risk"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 6.4,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 6.37,
+      "current_return_pct": -0.47,
+      "horizon_returns_pct": {
+        "1d": -0.47
+      },
+      "mfe_pct": 2.66,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "KOS",
+      "side": "buy",
+      "net": 7.36,
+      "events": [
+        "hormuz_energy_risk"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 1.34,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 1.51,
+      "current_return_pct": 12.69,
+      "horizon_returns_pct": {
+        "1d": 12.69
+      },
+      "mfe_pct": 13.43,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "OXY",
+      "side": "buy",
+      "net": 7.36,
+      "events": [
+        "hormuz_energy_risk"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 48.0,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 49.265,
+      "current_return_pct": 2.64,
+      "horizon_returns_pct": {
+        "1d": 2.64
+      },
+      "mfe_pct": 3.04,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "FANG",
+      "side": "buy",
+      "net": 7.36,
+      "events": [
+        "hormuz_energy_risk"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 163.57,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 166.96,
+      "current_return_pct": 2.07,
+      "horizon_returns_pct": {
+        "1d": 2.07
+      },
+      "mfe_pct": 2.22,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "XOM",
+      "side": "buy",
+      "net": 5.15,
+      "events": [
+        "hormuz_energy_risk"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 146.98,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 150.24,
+      "current_return_pct": 2.22,
+      "horizon_returns_pct": {
+        "1d": 2.22
+      },
+      "mfe_pct": 2.32,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "CVX",
+      "side": "buy",
+      "net": 5.15,
+      "events": [
+        "hormuz_energy_risk"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 191.3,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 197.075,
+      "current_return_pct": 3.02,
+      "horizon_returns_pct": {
+        "1d": 3.02
+      },
+      "mfe_pct": 3.19,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "NFG",
+      "side": "buy",
+      "net": 5.15,
+      "events": [
+        "hormuz_energy_risk"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 68.06,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 67.92,
+      "current_return_pct": -0.21,
+      "horizon_returns_pct": {
+        "1d": -0.21
+      },
+      "mfe_pct": 0.59,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "DEC",
+      "side": "buy",
+      "net": 5.15,
+      "events": [
+        "hormuz_energy_risk"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 12.1,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 12.055,
+      "current_return_pct": -0.37,
+      "horizon_returns_pct": {
+        "1d": -0.37
+      },
+      "mfe_pct": 1.82,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "DAL",
+      "side": "sell",
+      "net": -5.15,
+      "events": [
+        "hormuz_energy_risk"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 79.76,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 79.765,
+      "current_return_pct": -0.01,
+      "horizon_returns_pct": {
+        "1d": -0.01
+      },
+      "mfe_pct": 1.3,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "UAL",
+      "side": "sell",
+      "net": -5.15,
+      "events": [
+        "hormuz_energy_risk"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 107.18,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 104.81,
+      "current_return_pct": 2.26,
+      "horizon_returns_pct": {
+        "1d": 2.26
+      },
+      "mfe_pct": 3.34,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "AAL",
+      "side": "sell",
+      "net": -5.15,
+      "events": [
+        "hormuz_energy_risk"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 12.38,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 11.93,
+      "current_return_pct": 3.77,
+      "horizon_returns_pct": {
+        "1d": 3.77
+      },
+      "mfe_pct": 4.92,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "ALK",
+      "side": "sell",
+      "net": -5.15,
+      "events": [
+        "hormuz_energy_risk"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 37.75,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 36.695,
+      "current_return_pct": 2.88,
+      "horizon_returns_pct": {
+        "1d": 2.88
+      },
+      "mfe_pct": 4.2,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "RJET",
+      "side": "sell",
+      "net": -5.15,
+      "events": [
+        "hormuz_energy_risk"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 20.1,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 19.72,
+      "current_return_pct": 1.93,
+      "horizon_returns_pct": {
+        "1d": 1.93
+      },
+      "mfe_pct": 8.18,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "LUV",
+      "side": "sell",
+      "net": -5.15,
+      "events": [
+        "hormuz_energy_risk"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 42.0,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 40.95,
+      "current_return_pct": 2.56,
+      "horizon_returns_pct": {
+        "1d": 2.56
+      },
+      "mfe_pct": 3.45,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "SKYW",
+      "side": "sell",
+      "net": -5.15,
+      "events": [
+        "hormuz_energy_risk"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 77.28,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 76.62,
+      "current_return_pct": 0.86,
+      "horizon_returns_pct": {
+        "1d": 0.86
+      },
+      "mfe_pct": 2.36,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "ALGT",
+      "side": "sell",
+      "net": -5.15,
+      "events": [
+        "hormuz_energy_risk"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 84.33,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 86.73,
+      "current_return_pct": -2.77,
+      "horizon_returns_pct": {
+        "1d": -2.77
+      },
+      "mfe_pct": 0.07,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-17"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "FSLR",
+      "side": "sell",
+      "net": -4.41,
+      "events": [
+        "tariff_semis_solar"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 139.18,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 147.87,
+      "current_return_pct": -5.88,
+      "horizon_returns_pct": {
+        "1d": -5.88
+      },
+      "mfe_pct": 3.44,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "ENPH",
+      "side": "sell",
+      "net": -4.41,
+      "events": [
+        "tariff_semis_solar"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 19.91,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 21.18,
+      "current_return_pct": -6.0,
+      "horizon_returns_pct": {
+        "1d": -6.0
+      },
+      "mfe_pct": 2.0,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "NXT",
+      "side": "sell",
+      "net": -4.41,
+      "events": [
+        "tariff_semis_solar"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 71.54,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 74.79,
+      "current_return_pct": -4.35,
+      "horizon_returns_pct": {
+        "1d": -4.35
+      },
+      "mfe_pct": 2.92,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "RUN",
+      "side": "sell",
+      "net": -4.41,
+      "events": [
+        "tariff_semis_solar"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 7.11,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 7.6498,
+      "current_return_pct": -7.06,
+      "horizon_returns_pct": {
+        "1d": -7.06
+      },
+      "mfe_pct": 4.33,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "ARRY",
+      "side": "sell",
+      "net": -4.41,
+      "events": [
+        "tariff_semis_solar"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 3.88,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 4.04,
+      "current_return_pct": -3.96,
+      "horizon_returns_pct": {
+        "1d": -3.96
+      },
+      "mfe_pct": 8.68,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "SHLS",
+      "side": "sell",
+      "net": -4.41,
+      "events": [
+        "tariff_semis_solar"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 6.665,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 7.045,
+      "current_return_pct": -5.39,
+      "horizon_returns_pct": {
+        "1d": -5.39
+      },
+      "mfe_pct": 7.76,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "CEG",
+      "side": "buy",
+      "net": 4.05,
+      "events": [
+        "ai_power_demand"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 245.025,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 265.62,
+      "current_return_pct": 8.41,
+      "horizon_returns_pct": {
+        "1d": 8.41
+      },
+      "mfe_pct": 8.81,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "VST",
+      "side": "buy",
+      "net": 4.05,
+      "events": [
+        "ai_power_demand"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 130.69,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 135.76,
+      "current_return_pct": 3.88,
+      "horizon_returns_pct": {
+        "1d": 3.88
+      },
+      "mfe_pct": 4.55,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "NEE",
+      "side": "buy",
+      "net": 4.05,
+      "events": [
+        "ai_power_demand"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 78.64,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 81.04,
+      "current_return_pct": 3.05,
+      "horizon_returns_pct": {
+        "1d": 3.05
+      },
+      "mfe_pct": 3.12,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
       "ticker": "SONN",
       "side": "buy",
       "net": 4.05,
@@ -12,43 +708,1350 @@
       ],
       "entry_date": "2026-12-16",
       "entry_open": 50.5,
-      "window_through": "2026-12-16",
-      "trading_days_elapsed": 0,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
       "complete": false,
-      "latest_close": 50.15,
-      "current_return_pct": -0.69,
-      "horizon_returns_pct": {},
-      "mfe_pct": 0.08,
+      "latest_close": 50.48,
+      "current_return_pct": -0.04,
+      "horizon_returns_pct": {
+        "1d": -0.04
+      },
+      "mfe_pct": 0.59,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "IDA",
+      "side": "buy",
+      "net": 4.05,
+      "events": [
+        "ai_power_demand"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 132.04,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 135.735,
+      "current_return_pct": 2.8,
+      "horizon_returns_pct": {
+        "1d": 2.8
+      },
+      "mfe_pct": 3.19,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "TXNM",
+      "side": "buy",
+      "net": 4.05,
+      "events": [
+        "ai_power_demand"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 59.0,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 59.285,
+      "current_return_pct": 0.48,
+      "horizon_returns_pct": {
+        "1d": 0.48
+      },
+      "mfe_pct": 0.67,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "GNE",
+      "side": "buy",
+      "net": 4.05,
+      "events": [
+        "ai_power_demand"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 19.4,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 19.81,
+      "current_return_pct": 2.11,
+      "horizon_returns_pct": {
+        "1d": 2.11
+      },
+      "mfe_pct": 2.11,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "HNRG",
+      "side": "buy",
+      "net": 4.05,
+      "events": [
+        "ai_power_demand"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 9.14,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 9.74,
+      "current_return_pct": 6.56,
+      "horizon_returns_pct": {
+        "1d": 6.56
+      },
+      "mfe_pct": 7.22,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "XLI",
+      "side": "sell",
+      "net": -4.0,
+      "events": [
+        "news_judge"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 159.5,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 163.585,
+      "current_return_pct": -2.5,
+      "horizon_returns_pct": {
+        "1d": -2.5
+      },
+      "mfe_pct": 0.75,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "BXP",
+      "side": "sell",
+      "net": -3.65,
+      "events": [
+        "fed_rate_path"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 61.83,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 62.94,
+      "current_return_pct": -1.76,
+      "horizon_returns_pct": {
+        "1d": -1.76
+      },
+      "mfe_pct": 2.58,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "VNO",
+      "side": "sell",
+      "net": -3.65,
+      "events": [
+        "fed_rate_path"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 36.9,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 37.25,
+      "current_return_pct": -0.94,
+      "horizon_returns_pct": {
+        "1d": -0.94
+      },
+      "mfe_pct": 2.24,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "CDP",
+      "side": "sell",
+      "net": -3.65,
+      "events": [
+        "fed_rate_path"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 31.22,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 31.46,
+      "current_return_pct": -0.76,
+      "horizon_returns_pct": {
+        "1d": -0.76
+      },
+      "mfe_pct": 2.04,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "CUZ",
+      "side": "sell",
+      "net": -3.65,
+      "events": [
+        "fed_rate_path"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 29.02,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 29.355,
+      "current_return_pct": -1.14,
+      "horizon_returns_pct": {
+        "1d": -1.14
+      },
+      "mfe_pct": 1.36,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "DEA",
+      "side": "sell",
+      "net": -3.65,
+      "events": [
+        "fed_rate_path"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 20.5,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 20.5,
+      "current_return_pct": 0.0,
+      "horizon_returns_pct": {
+        "1d": 0.0
+      },
+      "mfe_pct": 1.23,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "PSTL",
+      "side": "sell",
+      "net": -3.65,
+      "events": [
+        "fed_rate_path"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 21.87,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 22.12,
+      "current_return_pct": -1.13,
+      "horizon_returns_pct": {
+        "1d": -1.13
+      },
+      "mfe_pct": 0.92,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "KRC",
+      "side": "sell",
+      "net": -3.65,
+      "events": [
+        "fed_rate_path"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 33.23,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 33.325,
+      "current_return_pct": -0.29,
+      "horizon_returns_pct": {
+        "1d": -0.29
+      },
+      "mfe_pct": 2.58,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "SLG",
+      "side": "sell",
+      "net": -3.65,
+      "events": [
+        "fed_rate_path"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 48.72,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 50.02,
+      "current_return_pct": -2.6,
+      "horizon_returns_pct": {
+        "1d": -2.6
+      },
+      "mfe_pct": 2.65,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "NVDA",
+      "side": "sell",
+      "net": -2.45,
+      "events": [
+        "tariff_semis_solar"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 121.57,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 138.3,
+      "current_return_pct": -12.1,
+      "horizon_returns_pct": {
+        "1d": -12.1
+      },
+      "mfe_pct": 2.81,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "AVGO",
+      "side": "sell",
+      "net": -2.45,
+      "events": [
+        "tariff_semis_solar"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 362.94,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 385.855,
+      "current_return_pct": -5.94,
+      "horizon_returns_pct": {
+        "1d": -5.94
+      },
+      "mfe_pct": 3.09,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "SMTC",
+      "side": "sell",
+      "net": -2.45,
+      "events": [
+        "tariff_semis_solar"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 115.34,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 125.09,
+      "current_return_pct": -7.79,
+      "horizon_returns_pct": {
+        "1d": -7.79
+      },
+      "mfe_pct": 4.15,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "RMBS",
+      "side": "sell",
+      "net": -2.45,
+      "events": [
+        "tariff_semis_solar"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 86.93,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 95.555,
+      "current_return_pct": -9.03,
+      "horizon_returns_pct": {
+        "1d": -9.03
+      },
+      "mfe_pct": 3.76,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "AIP",
+      "side": "sell",
+      "net": -2.45,
+      "events": [
+        "tariff_semis_solar"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 19.74,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 19.995,
+      "current_return_pct": -1.28,
+      "horizon_returns_pct": {
+        "1d": -1.28
+      },
+      "mfe_pct": 5.11,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "AOSL",
+      "side": "sell",
+      "net": -2.45,
+      "events": [
+        "tariff_semis_solar"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 24.1,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 27.815,
+      "current_return_pct": -13.36,
+      "horizon_returns_pct": {
+        "1d": -13.36
+      },
+      "mfe_pct": 1.01,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "MU",
+      "side": "sell",
+      "net": -2.45,
+      "events": [
+        "tariff_semis_solar"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 788.44,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 844.62,
+      "current_return_pct": -6.65,
+      "horizon_returns_pct": {
+        "1d": -6.65
+      },
+      "mfe_pct": 1.38,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "AMD",
+      "side": "sell",
+      "net": -2.45,
+      "events": [
+        "tariff_semis_solar"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 444.71,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 504.06,
+      "current_return_pct": -11.77,
+      "horizon_returns_pct": {
+        "1d": -11.77
+      },
+      "mfe_pct": 3.49,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "ASML",
+      "side": "sell",
+      "net": -1.96,
+      "events": [
+        "tariff_semis_solar"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 1323.76,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 1396.735,
+      "current_return_pct": -5.22,
+      "horizon_returns_pct": {
+        "1d": -5.22
+      },
+      "mfe_pct": 1.42,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "AMAT",
+      "side": "sell",
+      "net": -1.96,
+      "events": [
+        "tariff_semis_solar"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 306.0,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 324.26,
+      "current_return_pct": -5.63,
+      "horizon_returns_pct": {
+        "1d": -5.63
+      },
+      "mfe_pct": 2.77,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "LRCX",
+      "side": "sell",
+      "net": -1.96,
+      "events": [
+        "tariff_semis_solar"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 180.95,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 198.18,
+      "current_return_pct": -8.69,
+      "horizon_returns_pct": {
+        "1d": -8.69
+      },
+      "mfe_pct": 1.14,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "ONTO",
+      "side": "sell",
+      "net": -1.96,
+      "events": [
+        "tariff_semis_solar"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 175.3,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 194.7,
+      "current_return_pct": -9.96,
+      "horizon_returns_pct": {
+        "1d": -9.96
+      },
+      "mfe_pct": 3.58,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "AMKR",
+      "side": "sell",
+      "net": -1.96,
+      "events": [
+        "tariff_semis_solar"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 30.8,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 33.33,
+      "current_return_pct": -7.59,
+      "horizon_returns_pct": {
+        "1d": -7.59
+      },
+      "mfe_pct": 2.84,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "NANO",
+      "side": "sell",
+      "net": -1.96,
+      "events": [
+        "tariff_semis_solar"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 4.89,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 5.98,
+      "current_return_pct": -18.23,
+      "horizon_returns_pct": {
+        "1d": -18.23
+      },
+      "mfe_pct": 0.0,
+      "mfe_day": null,
+      "ever_profitable": false,
+      "first_profitable_day": null
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "KLAC",
+      "side": "sell",
+      "net": -1.96,
+      "events": [
+        "tariff_semis_solar"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 141.24,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 150.1,
+      "current_return_pct": -5.9,
+      "horizon_returns_pct": {
+        "1d": -5.9
+      },
+      "mfe_pct": 2.85,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "TER",
+      "side": "sell",
+      "net": -1.96,
+      "events": [
+        "tariff_semis_solar"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 231.86,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 254.15,
+      "current_return_pct": -8.77,
+      "horizon_returns_pct": {
+        "1d": -8.77
+      },
+      "mfe_pct": 2.04,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "XLK",
+      "side": "buy",
+      "net": 1.5,
+      "events": [
+        "news_judge"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 155.55,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 165.185,
+      "current_return_pct": 6.19,
+      "horizon_returns_pct": {
+        "1d": 6.19
+      },
+      "mfe_pct": 6.27,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "CRM",
+      "side": "sell",
+      "net": -1.26,
+      "events": [
+        "fed_rate_path",
+        "weak_labor_print"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 158.85,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 159.155,
+      "current_return_pct": -0.19,
+      "horizon_returns_pct": {
+        "1d": -0.19
+      },
+      "mfe_pct": 3.47,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "NOW",
+      "side": "sell",
+      "net": -1.26,
+      "events": [
+        "fed_rate_path",
+        "weak_labor_print"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 76.7,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 78.8,
+      "current_return_pct": -2.66,
+      "horizon_returns_pct": {
+        "1d": -2.66
+      },
+      "mfe_pct": 3.31,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "ANT",
+      "side": "sell",
+      "net": -1.26,
+      "events": [
+        "fed_rate_path",
+        "weak_labor_print"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 132.76,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 138.91,
+      "current_return_pct": -4.43,
+      "horizon_returns_pct": {
+        "1d": -4.43
+      },
+      "mfe_pct": 5.9,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "PCTY",
+      "side": "sell",
+      "net": -1.26,
+      "events": [
+        "fed_rate_path",
+        "weak_labor_print"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 168.63,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 174.06,
+      "current_return_pct": -3.12,
+      "horizon_returns_pct": {
+        "1d": -3.12
+      },
+      "mfe_pct": 1.16,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "FIG",
+      "side": "sell",
+      "net": -1.26,
+      "events": [
+        "fed_rate_path",
+        "weak_labor_print"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 14.475,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 14.985,
+      "current_return_pct": -3.4,
+      "horizon_returns_pct": {
+        "1d": -3.4
+      },
+      "mfe_pct": 1.29,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "PAR",
+      "side": "sell",
+      "net": -1.26,
+      "events": [
+        "fed_rate_path",
+        "weak_labor_print"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 20.31,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 20.35,
+      "current_return_pct": -0.2,
+      "horizon_returns_pct": {
+        "1d": -0.2
+      },
+      "mfe_pct": 2.06,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "SECZ",
+      "side": "sell",
+      "net": -1.26,
+      "events": [
+        "fed_rate_path",
+        "weak_labor_print"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 4.89,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 5.125,
+      "current_return_pct": -4.59,
+      "horizon_returns_pct": {
+        "1d": -4.59
+      },
+      "mfe_pct": 10.63,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "UBER",
+      "side": "sell",
+      "net": -1.26,
+      "events": [
+        "fed_rate_path",
+        "weak_labor_print"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 57.22,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 58.965,
+      "current_return_pct": -2.96,
+      "horizon_returns_pct": {
+        "1d": -2.96
+      },
+      "mfe_pct": 1.94,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "JPM",
+      "side": "buy",
+      "net": 0.94,
+      "events": [
+        "fed_rate_path",
+        "weak_labor_print"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 290.01,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 301.0,
+      "current_return_pct": 3.79,
+      "horizon_returns_pct": {
+        "1d": 3.79
+      },
+      "mfe_pct": 3.98,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "BAC",
+      "side": "buy",
+      "net": 0.94,
+      "events": [
+        "fed_rate_path",
+        "weak_labor_print"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 44.17,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 46.12,
+      "current_return_pct": 4.41,
+      "horizon_returns_pct": {
+        "1d": 4.41
+      },
+      "mfe_pct": 4.57,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "FRBT",
+      "side": "buy",
+      "net": 0.94,
+      "events": [
+        "fed_rate_path",
+        "weak_labor_print"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 17.68,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 18.395,
+      "current_return_pct": 4.04,
+      "horizon_returns_pct": {
+        "1d": 4.04
+      },
+      "mfe_pct": 4.47,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "WFC",
+      "side": "buy",
+      "net": 0.94,
+      "events": [
+        "fed_rate_path",
+        "weak_labor_print"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 73.48,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 76.8,
+      "current_return_pct": 4.52,
+      "horizon_returns_pct": {
+        "1d": 4.52
+      },
+      "mfe_pct": 4.89,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "C",
+      "side": "buy",
+      "net": 0.94,
+      "events": [
+        "fed_rate_path",
+        "weak_labor_print"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 104.51,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 108.3369,
+      "current_return_pct": 3.66,
+      "horizon_returns_pct": {
+        "1d": 3.66
+      },
+      "mfe_pct": 4.01,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "BMO",
+      "side": "buy",
+      "net": 0.94,
+      "events": [
+        "fed_rate_path",
+        "weak_labor_print"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 145.01,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 146.1868,
+      "current_return_pct": 0.81,
+      "horizon_returns_pct": {
+        "1d": 0.81
+      },
+      "mfe_pct": 0.85,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-17"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "BNY",
+      "side": "buy",
+      "net": 0.94,
+      "events": [
+        "fed_rate_path",
+        "weak_labor_print"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 133.86,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 138.9,
+      "current_return_pct": 3.77,
+      "horizon_returns_pct": {
+        "1d": 3.77
+      },
+      "mfe_pct": 4.09,
+      "mfe_day": "2026-12-17",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "NEM",
+      "side": "sell",
+      "net": -0.31,
+      "events": [
+        "fed_rate_path",
+        "weak_labor_print"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 100.8,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 104.55,
+      "current_return_pct": -3.59,
+      "horizon_returns_pct": {
+        "1d": -3.59
+      },
+      "mfe_pct": 0.38,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "GOLD",
+      "side": "sell",
+      "net": -0.31,
+      "events": [
+        "fed_rate_path",
+        "weak_labor_print"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 37.33,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 37.64,
+      "current_return_pct": -0.82,
+      "horizon_returns_pct": {
+        "1d": -0.82
+      },
+      "mfe_pct": 0.48,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "AU",
+      "side": "sell",
+      "net": -0.31,
+      "events": [
+        "fed_rate_path",
+        "weak_labor_print"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 72.97,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 76.18,
+      "current_return_pct": -4.21,
+      "horizon_returns_pct": {
+        "1d": -4.21
+      },
+      "mfe_pct": 0.9,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "AUGO",
+      "side": "sell",
+      "net": -0.31,
+      "events": [
+        "fed_rate_path",
+        "weak_labor_print"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 63.7,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 67.16,
+      "current_return_pct": -5.15,
+      "horizon_returns_pct": {
+        "1d": -5.15
+      },
+      "mfe_pct": 1.26,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "SSRM",
+      "side": "sell",
+      "net": -0.31,
+      "events": [
+        "fed_rate_path",
+        "weak_labor_print"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 23.88,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 24.625,
+      "current_return_pct": -3.03,
+      "horizon_returns_pct": {
+        "1d": -3.03
+      },
+      "mfe_pct": 1.23,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "CNL",
+      "side": "sell",
+      "net": -0.31,
+      "events": [
+        "fed_rate_path",
+        "weak_labor_print"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 10.06,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 9.91,
+      "current_return_pct": 1.51,
+      "horizon_returns_pct": {
+        "1d": 1.51
+      },
+      "mfe_pct": 11.34,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "DC",
+      "side": "sell",
+      "net": -0.31,
+      "events": [
+        "fed_rate_path",
+        "weak_labor_print"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 4.0,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 4.15,
+      "current_return_pct": -3.61,
+      "horizon_returns_pct": {
+        "1d": -3.61
+      },
+      "mfe_pct": 4.44,
+      "mfe_day": "2026-12-16",
+      "ever_profitable": true,
+      "first_profitable_day": "2026-12-16"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "generated_at": "2026-12-16 00:13",
+      "ticker": "RGLD",
+      "side": "sell",
+      "net": -0.31,
+      "events": [
+        "fed_rate_path",
+        "weak_labor_print"
+      ],
+      "entry_date": "2026-12-16",
+      "entry_open": 249.42,
+      "window_through": "2026-12-17",
+      "trading_days_elapsed": 1,
+      "complete": false,
+      "latest_close": 255.64,
+      "current_return_pct": -2.43,
+      "horizon_returns_pct": {
+        "1d": -2.43
+      },
+      "mfe_pct": 1.78,
       "mfe_day": "2026-12-16",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-16"
     }
   ],
   "summary": {
-    "n_suggestions": 1,
+    "n_suggestions": 83,
     "ever_profitable": {
-      "n": 1,
-      "wins": 1,
-      "win_rate": 100.0
+      "n": 83,
+      "wins": 82,
+      "win_rate": 98.8
     },
-    "close_1d": null,
+    "close_1d": {
+      "n": 83,
+      "wins": 31,
+      "win_rate": 37.3,
+      "avg": -1.44
+    },
     "close_3d": null,
     "close_5d": null,
     "close_10d": null,
     "close_14d": null,
     "side_buy": {
-      "n": 1,
+      "n": 28,
       "ever_profitable": {
-        "n": 1,
-        "wins": 1,
+        "n": 28,
+        "wins": 28,
         "win_rate": 100.0,
-        "avg": 0.08
+        "avg": 3.87
       },
       "close_5d": null
     },
     "side_sell": {
-      "n": 0,
-      "ever_profitable": null,
+      "n": 55,
+      "ever_profitable": {
+        "n": 54,
+        "wins": 54,
+        "win_rate": 100.0,
+        "avg": 3.08
+      },
       "close_5d": null
     }
   }
