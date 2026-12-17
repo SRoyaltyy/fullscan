@@ -1,26 +1,794 @@
 [
   {
-    "title": "In the Matter of Rochester Radio Inc., Licensee of Station WPRG603, Rochester, New York",
-    "url": "https://www.fcc.gov/edoc/428343",
-    "native_id": "428343",
+    "title": "USITC Institutes Section 337 Investigation of Certain Mammography Systems with Focal Spot Compensation Technology and Components Thereof, Including X-Ray Tubes",
+    "url": "https://www.usitc.gov/press_room/news_release/2026/er1217_69681.htm",
+    "native_id": "https://www.usitc.gov/press_room/news_release/2026/er1217_69681.htm",
     "published_at": null,
-    "published_raw": "",
-    "summary": "Notice of Violation for operating in excess of licensed power levels and operating from unauthorized location.",
+    "published_raw": null,
+    "summary": "",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Communications Commission — Enforcement Bureau",
+      "issuer": "United States International Trade Commission",
+      "jurisdiction": "US",
+      "family": "trade_and_judicial"
+    },
+    "primary_source_id": "us-itc-index",
+    "n": 17007,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-itc-index"
+    ]
+  },
+  {
+    "title": "American Play Recalls Vuly Play Children’s Playground Equipment Due to Risk of Serious Injury from Fall Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2027/American-Play-Recalls-Vuly-Play-Childrens-Playground-Equipment-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+    "native_id": "https://www.cpsc.gov/_68db9882-cb0a-4dfe-afe6-d35226468a4c",
+    "published_at": null,
+    "published_raw": "December 17, 2026",
+    "summary": "The swing’s seats in the playground equipment can detach, posing a risk of serious injury from fall hazard.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 17023,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "Arbor Scientific Recalls Digital Timers and Calipers Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Button Cell Batteries",
+    "url": "https://www.cpsc.gov/Recalls/2027/Arbor-Scientific-Recalls-Digital-Timers-and-Calipers-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Button-Cell-Batteries",
+    "native_id": "https://www.cpsc.gov/_f2603b4d-ead7-4f45-91c6-9d6e09d2122e",
+    "published_at": null,
+    "published_raw": "December 17, 2026",
+    "summary": "The recalled products violate the mandatory safety standard for consumer products with button cell and coin batteries because the button batteries can be accessed easily by children, posing an ingestion hazard. Additionally, the packaging and product do not have the warnings required under Reese’s Law . When button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns and death.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 17024,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "BAYUE-AC Recalls Roll-up Blinds Due to Risk of Serious Injury or Death from Strangulation and Entanglement Hazards; Violate Federal Regulations for Window Coverings",
+    "url": "https://www.cpsc.gov/Recalls/2027/BAYUE-AC-Recalls-Roll-up-Blinds-Due-to-Risk-of-Serious-Injury-or-Death-from-Strangulation-and-Entanglement-Hazards-Violate-Federal-Regulations-for-Window-Coverings",
+    "native_id": "https://www.cpsc.gov/_f5ad3ecd-3654-4970-93e7-d2c80f5e76db",
+    "published_at": null,
+    "published_raw": "December 17, 2026",
+    "summary": "The recalled blinds have long operating cords and accessible inner cords that pose a risk of serious injury or death to children from strangulation and entanglement hazards, which present a substantial product hazard to consumers. The blinds are in violation of the federal regulations for window coverings .",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 17025,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "Bashert Recalls Greaton, Treaton and Nutan Mattresses Due to Risk of Serious Injury or Death from Fire Hazard; Violate Mandatory Standard for Mattress Flammability",
+    "url": "https://www.cpsc.gov/Recalls/2027/Bashert-Recalls-Greaton-Treaton-and-Nutan-Mattresses-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Mattress-Flammability",
+    "native_id": "https://www.cpsc.gov/_b7d2cd98-5502-44e2-89a4-fa5d6a37b585",
+    "published_at": null,
+    "published_raw": "December 17, 2026",
+    "summary": "The mattresses violate the mandatory flammability standard for mattresses , posing a risk of serious injury or death from fire.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 17026,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "Black & Decker Recalls Over One Million of Certain DEWALT 10” Circular Saw Blades Due to Risk of Serious Injury from Puncture and Laceration Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2027/Black-Decker-Recalls-Over-One-Million-of-Certain-DEWALT-10-Circular-Saw-Blades-Due-to-Risk-of-Serious-Injury-from-Puncture-and-Laceration-Hazards",
+    "native_id": "https://www.cpsc.gov/_4d975e5f-6db8-4364-ac26-000764d0ad13",
+    "published_at": null,
+    "published_raw": "December 17, 2026",
+    "summary": "The saw blade teeth can detach during use, posing a risk of puncture and laceration hazards from impacts by detached pieces.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 17027,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "CompoCloset Recalls Dry Flush Toilets and Adapter Kits Due to Risk of Serious Injury or Death from Fire Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2027/CompoCloset-Recalls-Dry-Flush-Toilets-and-Adapter-Kits-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard",
+    "native_id": "https://www.cpsc.gov/_1ad35da2-743a-4dc2-a4b6-0e72f303137a",
+    "published_at": null,
+    "published_raw": "December 17, 2026",
+    "summary": "The lithium-ion batteries in the recalled S1 Dry Flush Sealing Toilets and S1 Adapter Kits do not prevent charging below zero degrees Celsius (32 degrees Fahrenheit), which can cause battery damage, an internal short circuit and a thermal event, posing a risk of serious injury or death from a fire hazard.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 17028,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "Forney Recalls Pressure Washer Hoses Due to Risk of Serious Injury from Impact and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2027/Forney-Recalls-Pressure-Washer-Hoses-Due-to-Risk-of-Serious-Injury-from-Impact-and-Burn-Hazards",
+    "native_id": "https://www.cpsc.gov/_0c3c773a-9c02-483c-9e65-273df9a14cc5",
+    "published_at": null,
+    "published_raw": "December 17, 2026",
+    "summary": "The recalled pressure washer hose’s fittings can leak cold or hot water or forcibly separate from the hose when pressurized, posing risk of serious injury from impact and burn hazards.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 17029,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "Guangdong Global Lihua Technology Group Recalls Anrli Youth All-Terrain Vehicles (ATVs) Due to Risk of Serious Injury or Death from Crash Hazard; Violate Mandatory Standard for ATVs",
+    "url": "https://www.cpsc.gov/Recalls/2027/Guangdong-Global-Lihua-Technology-Group-Recalls-Anrli-Youth-All-Terrain-Vehicles-ATVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Mandatory-Standard-for-ATVs",
+    "native_id": "https://www.cpsc.gov/_b1aa5fdf-f83d-4205-bd59-014c1658d310",
+    "published_at": null,
+    "published_raw": "December 17, 2026",
+    "summary": "The recalled youth ATVs violate the federal mandatory ATV safety standard posing a risk of serious injury or death. The youth ATVs fail to meet mechanical suspension requirements, and are missing brake lights, reducing visibility of the youth ATVs to other vehicles, all posing a deadly crash hazard. Additionally, the youth ATVs lack a mandated CPSC-approved ATV action plan , which is required for any manufacturer or distributor to manufacture, import, sell, or distribute any newly assembled or unassembled ATV in the United States. ATV action plans are required to promote ATV safety, and include free rider training, dissemination of safety information, age recommendations and other safety measures.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 17030,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "LiCB Expands Recall of Button Cell and Coin Batteries Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Federal Statute for Child-Resistant Packaging of Button Cell and Coin Batteries",
+    "url": "https://www.cpsc.gov/Recalls/2027/LiCB-Expands-Recall-of-Button-Cell-and-Coin-Batteries-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Federal-Statute-for-Child-Resistant-Packaging-of-Button-Cell-and-Coin-Batteries",
+    "native_id": "https://www.cpsc.gov/_49c53674-a55d-4ddd-91a1-40d168562a26",
+    "published_at": null,
+    "published_raw": "December 17, 2026",
+    "summary": "The lithium button cell and coin batteries are not in child-resistant packaging and do not bear the warning labels required under Reese’s Law . When button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns, and death.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 17031,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "NIOIIKIT Recalls Rocking Chairs Due to Risk of Serious Injury or Death from Fall Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2027/NIOIIKIT-Recalls-Rocking-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard",
+    "native_id": "https://www.cpsc.gov/_659f1700-324d-40d9-bc32-487d2254f904",
+    "published_at": null,
+    "published_raw": "December 17, 2026",
+    "summary": "The chairs can collapse during use, posing a risk of serious injury or death from a fall.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 17032,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "Preppy Goose Recalls Children’s Pajama Sets Due to Risk of Serious Injury or Death from Burn Hazard; Violate Mandatory Standard for Children’s Sleepwear",
+    "url": "https://www.cpsc.gov/Recalls/2027/Preppy-Goose-Recalls-Childrens-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standard-for-Childrens-Sleepwear",
+    "native_id": "https://www.cpsc.gov/_d37211a1-1699-4d30-9902-8bea35221b22",
+    "published_at": null,
+    "published_raw": "December 17, 2026",
+    "summary": "The recalled children’s pajamas violate the mandatory flammability safety standard for children’s sleepwear , posing a risk of serious burn injuries or death.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 17033,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "Right Way Light Recalls Funride Youth All-Terrain Vehicles (ATVs) Due to Risk of Serious Injury or Death from Crash Hazard; Violate Mandatory Standard for ATVs",
+    "url": "https://www.cpsc.gov/Recalls/2027/Right-Way-Light-Recalls-Funride-Youth-All-Terrain-Vehicles-ATVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Mandatory-Standard-for-ATVs",
+    "native_id": "https://www.cpsc.gov/_cb6f2498-37b9-470d-af11-257b167bc52c",
+    "published_at": null,
+    "published_raw": "December 17, 2026",
+    "summary": "The recalled youth ATVs violate the federal mandatory ATV safety standard , posing a risk of serious injury or death. The youth ATVs fail to meet mechanical suspension requirements, and are missing brake lights, reducing visibility of the youth ATVs to other vehicles, all posing a deadly crash hazard. Additionally, the youth ATVs lack a mandated CPSC-approved ATV action plan , which is required for any manufacturer or distributor to manufacture, import, sell, or distribute any newly assembled or unassembled ATV in the United States. ATV action plans are required to promote ATV safety and include free rider training, dissemination of safety information, age recommendations and other safety measures.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 17034,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "There For You Recalls Light-Up Party Banners Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Coin Batteries",
+    "url": "https://www.cpsc.gov/Recalls/2027/There-For-You-Recalls-Light-Up-Party-Banners-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries",
+    "native_id": "https://www.cpsc.gov/_2258a081-9ed7-4065-980f-d6a203f0010f",
+    "published_at": null,
+    "published_raw": "December 17, 2026",
+    "summary": "The banners violate the mandatory safety standard for consumer products with button cell and coin batteries because the lithium coin batteries for the LED light strips can be accessed easily by children, posing an ingestion hazard. Additionally, the packaging and product do not have the warnings required under Reese’s Law . When button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns and death.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 17035,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "Vanderhall Expands Recall of Brawley GTS Electric Recreational Off-road Vehicles (ROVs) Due to Risk of Serious Injury or Death from Injury and Crash Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2027/Vanderhall-Expands-Recall-of-Brawley-GTS-Electric-Recreational-Off-road-Vehicles-ROVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Injury-and-Crash-Hazard",
+    "native_id": "https://www.cpsc.gov/_9efd9897-52fb-4b4a-8988-1ee4b60f91d0",
+    "published_at": null,
+    "published_raw": "December 17, 2026",
+    "summary": "The recalled vehicles’ steering shaft can loosen or disconnect, causing loss of steering control, posing a risk of serious injury or death from injury or crash hazards.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 17036,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "ZZZTLI Recalls IMSGVIFO Roll-Up Bamboo Blinds Due to Risk of Serious Injury or Death from Strangulation and Entanglement Hazards; Violate Federal Regulations for Window Coverings",
+    "url": "https://www.cpsc.gov/Recalls/2027/ZZZTLI-Recalls-IMSGVIFO-Roll-Up-Bamboo-Blinds-Due-to-Risk-of-Serious-Injury-or-Death-from-Strangulation-and-Entanglement-Hazards-Violate-Federal-Regulations-for-Window-Coverings",
+    "native_id": "https://www.cpsc.gov/_61356dfe-bc51-430a-9c1c-db743ec047e2",
+    "published_at": null,
+    "published_raw": "December 17, 2026",
+    "summary": "The recalled blinds have long operating cords and accessible inner cords that pose a risk of serious injury or death to children from strangulation and entanglement hazards, which present a substantial product hazard to consumers. The blinds are in violation of the federal regulations for window coverings .",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 17037,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "iGarden Recalls Swim Jets Due to Entrapment and Drowning Hazards; Violate Virginia Graeme Baker Pool & Spa Safety Act",
+    "url": "https://www.cpsc.gov/Recalls/2027/iGarden-Recalls-Swim-Jets-Due-to-Entrapment-and-Drowning-Hazards-Violate-Virginia-Graeme-Baker-Pool-Spa-Safety-Act",
+    "native_id": "https://www.cpsc.gov/_94b6ace6-47d1-488f-9b52-0779322ae655",
+    "published_at": null,
+    "published_raw": "December 17, 2026",
+    "summary": "The swim jets violate the entrapment protection standards of the Virginia Graeme Baker Pool and Spa Safety Act (VGBA) , posing an entrapment hazard to swimmers and bathers. The swim jets also do not bear the required product markings, statements regarding the service life of the swim jets, and do not include installation and maintenance instructions.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 17038,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "CLAM Outdoors Recalls Rechargeable Hand Warmers Due to Risk of Serious Injury or Death from Fire and Burn Hazards",
+    "url": "https://www.cpsc.gov/Recalls/2027/CLAM-Outdoors-Recalls-Rechargeable-Hand-Warmers-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards",
+    "native_id": "https://www.cpsc.gov/_d98911f4-6015-4971-9cdc-b6aa2ff1212e",
+    "published_at": null,
+    "published_raw": "December 17, 2026",
+    "summary": "The lithium-ion battery and electrical components in the recalled hand warmers can overheat and ignite, posing a risk of serious injury or death from fire and burn hazards.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 17039,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "Propain Recalls Spindrift 5 AL Mountain Bicycles Due to Risk of Serious Injury or Death from Fall Hazard",
+    "url": "https://www.cpsc.gov/Recalls/2027/Propain-Recalls-Spindrift-5-AL-Mountain-Bicycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard%25E2%2580%25AF",
+    "native_id": "https://www.cpsc.gov/_d342f236-0c6f-4f2e-8e86-67cd6b29e6c6",
+    "published_at": null,
+    "published_raw": "December 17, 2026",
+    "summary": "The recalled bicycles’ frame can develop a hairline fracture near a weld, causing the head tube to separate, posing a risk of serious injury or death from a fall hazard.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-99343b5112",
+    "n": 17040,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-cpsc-99343b5112"
+    ]
+  },
+  {
+    "title": "FCC to Modernize Radio and TV Broadcast Ownership Rules",
+    "url": "https://www.fcc.gov/edoc/428428",
+    "native_id": "428428",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — News Releases",
       "jurisdiction": "US",
       "family": "telecom_rules_and_licences"
     },
-    "primary_source_id": "us-fcc-364d1b4932",
-    "n": 16834,
-    "first_seen": "2026-12-17T07:20:07.792642+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
+    "primary_source_id": "us-fcc-685c5e7dd2",
+    "n": 17042,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
     "source_ids": [
-      "us-fcc-364d1b4932"
+      "us-fcc-685c5e7dd2"
+    ]
+  },
+  {
+    "title": "FCC Launches Proceeding to Prepare 7 GHz Band for Auction",
+    "url": "https://www.fcc.gov/edoc/428422",
+    "native_id": "428422",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — News Releases",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-685c5e7dd2",
+    "n": 17043,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-fcc-685c5e7dd2"
+    ]
+  },
+  {
+    "title": "FCC Reviews Framework for Foreign Satellite Systems Operating in America",
+    "url": "https://www.fcc.gov/edoc/428424",
+    "native_id": "428424",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — News Releases",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-685c5e7dd2",
+    "n": 17044,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-fcc-685c5e7dd2"
+    ]
+  },
+  {
+    "title": "FCC Establishes 'Light Licensing' Framework for Spectrum Sharing",
+    "url": "https://www.fcc.gov/edoc/428426",
+    "native_id": "428426",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — News Releases",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-685c5e7dd2",
+    "n": 17045,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-fcc-685c5e7dd2"
+    ]
+  },
+  {
+    "title": "FCC Proposes Stronger Robocall Blocking Rules to Prevent More Scam Calls from Reaching Consumers",
+    "url": "https://www.fcc.gov/edoc/428430",
+    "native_id": "428430",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — News Releases",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-685c5e7dd2",
+    "n": 17046,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-fcc-685c5e7dd2"
+    ]
+  },
+  {
+    "title": "FCC Votes to Modernize Intercarrier Compensation Framework for Voice Telecommunications Services",
+    "url": "https://www.fcc.gov/edoc/428432",
+    "native_id": "428432",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — News Releases",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-685c5e7dd2",
+    "n": 17047,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-fcc-685c5e7dd2"
+    ]
+  },
+  {
+    "title": "FCC Streamlines Telecommunications Relay Services Requirements",
+    "url": "https://www.fcc.gov/edoc/428434",
+    "native_id": "428434",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — News Releases",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-685c5e7dd2",
+    "n": 17048,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-fcc-685c5e7dd2"
+    ]
+  },
+  {
+    "title": "Pleadings",
+    "url": "https://www.fcc.gov/edoc/428415",
+    "native_id": "428415",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 17049,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Applications",
+    "url": "https://www.fcc.gov/edoc/428417",
+    "native_id": "428417",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 17050,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Actions",
+    "url": "https://www.fcc.gov/edoc/428416",
+    "native_id": "428416",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 17051,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Office of Economics and Analytics and Broadband Data Task Force Announce Opening of Broadband Data Collection Filing Window",
+    "url": "https://www.fcc.gov/edoc/428418",
+    "native_id": "428418",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "The Broadband Data Task Force and OEA announce the opening of the BDC filing window on January 4, 2027, for data as-of December 31, 2026 and the deadline for Fabric challenges to be reviewed ahead of the June 2027 Fabric update.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 17052,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Comments Invited On CenturyLink's Section 214 Applications To Discontinue Domestic Legacy Voice Service As Part Of A Technology Transition",
+    "url": "https://www.fcc.gov/edoc/428439",
+    "native_id": "428439",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 17053,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Making mortgages fit real lives, for all of life",
+    "url": "https://www.fca.org.uk/news/blogs/making-mortgages-fit-real-lives-all-life",
+    "native_id": "178731",
+    "published_at": null,
+    "published_raw": "Thursday, December 17, 2026 - 09:06",
+    "summary": "For many people, their home will become one of their biggest assets. As they approach retirement, they should be able to understand their options for using some of that wealth, where it's right for them.Around 4 million older homeowner households don't have enough for a moderate standard of living in retirement, according to our estimates. We predict this could rise to 4.85 million by 2040. Meanwhile, households of over-55s hold more than £3 trillion in housing wealth. For some, this wealth could help support a more secure and comfortable retirement.But making sense of the available options and deciding what's right for you isn’t always easy. Understanding of specialist later life mortgage products (lifetime and retirement interest-only mortgages) is low, and people may not consider them as part of a wider retirement plan.We want that to change.Making housing wealth work harder in later lifeInterim findings from our later life mortgages market study look at how stronger competition could improve support, widen choice and drive innovation to meet a broader range of consumer needs.A future market should help homeowners understand their options better, so they can consider housing wea",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Financial Conduct Authority",
+      "jurisdiction": "UK",
+      "family": "financial_enforcement"
+    },
+    "primary_source_id": "uk-fca-7b9977ec8e",
+    "n": 17079,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "uk-fca-7b9977ec8e"
+    ]
+  },
+  {
+    "title": "FCA confirms changes to help widen access to home ownership",
+    "url": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership",
+    "native_id": "178841",
+    "published_at": null,
+    "published_raw": "Thursday, December 17, 2026 - 09:06",
+    "summary": "Lenders will have more flexibility to help first time buyers, older borrowers and the self-employed get on the housing ladder, as part of a raft of changes confirmed by the FCA. The regulator is making 6 changes to widen access to mortgages. It will:Make it easier for interest-only borrowers to show how they plan to repay the mortgage.Give lenders more flexibility on how they assess joint applications for retirement interest-only mortgages.Remind lenders of flexibility over repayment schedules, which could help people, such as first-time buyers and the self-employed, that have variable incomes or who aren’t paid monthly.Make it easier for firms to lend to people with a mortgage or income in foreign currency, such as people working in the Republic of Ireland.Clarify that previous credit issues shouldn't automatically prevent someone from being considered for a mortgage.Allow longer terms for regulated bridging loans. The changes take effect immediately. Lenders can choose whether to offer them and must still follow the FCA's affordable lending rules. The changes give lenders more room to compete and to serve people whose circumstances do not fit traditional lending models.The FCA ha",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Financial Conduct Authority",
+      "jurisdiction": "UK",
+      "family": "financial_enforcement"
+    },
+    "primary_source_id": "uk-fca-7b9977ec8e",
+    "n": 17080,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "uk-fca-7b9977ec8e"
     ]
   }
 ]

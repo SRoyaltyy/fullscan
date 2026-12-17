@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generated_at": "2026-12-17T07:20:20.348071+00:00",
+ "generated_at": "2026-12-17T18:28:40.028450+00:00",
  "catalog": {
   "generated_at": "2026-12-13T05:14:34.793606+00:00",
   "channels": 365,
@@ -34,53 +34,73 @@
   }
  },
  "collect": {
-  "generated_at": "2026-12-17T07:20:07.792642+00:00",
+  "generated_at": "2026-12-17T18:28:15.897960+00:00",
   "enabled_sources": 117,
-  "sources_ok": 117,
-  "sources_failed": 0,
+  "sources_ok": 116,
+  "sources_failed": 1,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 2191,
-   "old": 1337,
-   "future": 9,
-   "undated": 187,
-   "new": 83,
-   "duplicates": 762
+   "observed": 2063,
+   "old": 1067,
+   "future": 0,
+   "undated": 214,
+   "new": 253,
+   "duplicates": 743
   },
-  "current_dated_documents": 807
+  "current_dated_documents": 953
  },
  "new_today": {
-  "count": 83,
+  "count": 253,
   "by_source": {
-   "us-govinfo-bills": 23,
-   "us-doj-b3d27e1dc3": 16,
-   "us-govinfo-bills-enr": 15,
-   "us-ftc-df73e297e1": 15,
+   "us-federal-register": 113,
+   "us-doj-b3d27e1dc3": 24,
+   "us-cpsc-99343b5112": 18,
+   "eu-commission-07d4f58ccf": 10,
+   "us-fda-03f7703006": 8,
+   "us-govinfo-bills": 7,
+   "us-fcc-685c5e7dd2": 7,
+   "io-bis-140216a5b6": 7,
+   "eu-court-1433471e58": 6,
+   "uk-govuk-decision": 5,
+   "uk-govuk-product_safety_alert_report_recall": 5,
+   "us-fcc-e95ecda3bb": 5,
+   "us-sec-2476f14c28": 4,
+   "uk-boe-4feb372611": 4,
    "in-rbi-cc71120b98": 4,
    "eu-council-9d9e9444da": 3,
-   "us-ustr-index": 2,
-   "us-govinfo-crpt": 1,
-   "us-sec-2476f14c28": 1,
-   "us-fcc-364d1b4932": 1,
-   "eu-commission-07d4f58ccf": 1,
-   "jp-boj-d488538690": 1
+   "uk-govuk-consultation_outcome": 2,
+   "us-fed-7cfba7c4ca": 2,
+   "us-occ-6f63126133": 2,
+   "us-fda-2cdcdcca63": 2,
+   "eu-ecb-991c113079": 2,
+   "uk-fca-7b9977ec8e": 2,
+   "io-wto-497f28e20d": 2,
+   "uk-govuk-medical_safety_alert": 1,
+   "us-ftc-58b0383166": 1,
+   "us-ftc-df73e297e1": 1,
+   "us-itc-index": 1,
+   "us-fda-5696b24295": 1,
+   "us-hhs-6f995a5754": 1,
+   "ca-boc-a5cb9e38c1": 1,
+   "no-norges-5079edc79e": 1,
+   "de-bundesbank-fe89ad3ac9": 1
   },
   "by_class": {
-   "high": 9,
-   "routine": 40,
-   "watch": 29,
+   "routine": 148,
+   "high": 45,
+   "watch": 55,
    "docket": 5
   }
  },
  "parsed_today": {
-  "count": 49,
+  "count": 162,
   "by_class": {
-   "high": 6,
-   "routine": 37,
-   "watch": 6
+   "high": 54,
+   "routine": 72,
+   "watch": 44
   }
  },
- "n_failures": 0,
+ "n_failures": 1,
  "dates": [
   "2026-12-17"
  ],

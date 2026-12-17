@@ -1,130 +1,246 @@
 [
   {
-    "title": "Developments in Real Exports and Real Imports",
-    "url": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
-    "native_id": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
-    "published_at": "2026-12-17T07:00:00+00:00",
-    "published_raw": "Thu, 17 Dec 2026 16:00:00 +0900",
-    "summary": "",
+    "title": "Orphan registered medicinal products",
+    "url": "https://www.gov.uk/government/publications/orphan-registered-medicinal-products",
+    "native_id": "/government/publications/orphan-registered-medicinal-products",
+    "published_at": "2026-12-17T12:15:13+00:00",
+    "published_raw": "2026-12-17T12:15:13Z",
+    "document_type": "decision",
+    "issuer": "Medicines and Healthcare products Regulatory Agency",
+    "issuer_ids": [
+      "uk-gov:medicines-and-healthcare-products-regulatory-agency"
+    ],
+    "summary": "A list of authorised orphan medicinal products registered by the UK licensing authority.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Medicines and Healthcare products Regulatory Agency",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 4,
+    "first_seen": "2026-10-15T10:17:11.133023+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "What’s New for Biologics",
+    "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
+    "native_id": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
+    "published_at": "2026-12-17T13:06:48+00:00",
+    "published_raw": "Thu, 17 Dec 2026 08:06:48 EST",
+    "summary": "Latest news from the Center for Biologics Evaluation and Research",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Bank of Japan",
-      "jurisdiction": "JP",
-      "family": "monetary_operations"
+      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
+      "jurisdiction": "US",
+      "family": "product_permissions_and_safety"
     },
-    "primary_source_id": "jp-boj-d488538690",
-    "n": 6153,
-    "first_seen": "2026-10-22T17:59:58.860252+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
+    "primary_source_id": "us-fda-03f7703006",
+    "n": 1413,
+    "first_seen": "2026-10-15T10:17:11.133023+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
     "source_ids": [
-      "jp-boj-d488538690"
+      "us-fda-03f7703006"
     ]
   },
   {
-    "title": "Public Law 118 - 1 - Joint resolution disapproving the action of the District of Columbia Council in approving the Revised Criminal Code Act of 2022.",
-    "url": "https://www.govinfo.gov/app/details/PLAW-118publ1",
-    "native_id": "PLAW-118publ1",
-    "published_at": "2026-12-17T00:57:00+00:00",
-    "published_raw": "Thu, 17 Dec 2026 00:57:00 +0000",
-    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "title": "Que no lo dejen colgado esta temporada festiva con regalos inseguros: Compre de fuentes confiables",
+    "url": "https://www.cpsc.gov/es/Newsroom/News-Releases/2026/Dont-Be-Left-Out-in-the-Cold-This-Holiday-Season-with-Unsafe-Presents-Buy-from-Trusted-Sources",
+    "native_id": "https://www.cpsc.gov/_6d039050-7fba-4cdf-8361-f7db2f5e3963",
+    "published_at": null,
+    "published_raw": "Tue, 12/09/2025 - 12:00",
+    "summary": "La CPSC les recuerda a los consumidores comprar de manera segura esta temporada festiva",
     "source_metadata": {
-      "document_type": "public_law",
-      "document_stage": "law_published",
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Public and Private Laws",
+      "issuer": "Consumer Product Safety Commission",
       "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
+      "family": "product_safety"
     },
-    "primary_source_id": "us-govinfo-plaw",
-    "n": 6844,
-    "first_seen": "2026-10-27T18:43:32.673853+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
+    "primary_source_id": "us-cpsc-08fe06e2e6",
+    "n": 3537,
+    "first_seen": "2026-10-16T10:36:18.842579+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
     "source_ids": [
-      "us-govinfo-plaw"
+      "us-cpsc-08fe06e2e6"
     ]
   },
   {
-    "title": "Public Law 118 - 7 - Changing Age-Determined Eligibility To Student Incentive Payments Act\" or the \"CADETS Act",
-    "url": "https://www.govinfo.gov/app/details/PLAW-118publ7",
-    "native_id": "PLAW-118publ7",
-    "published_at": "2026-12-17T00:57:00+00:00",
-    "published_raw": "Thu, 17 Dec 2026 00:57:00 +0000",
-    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "title": "Put Safety on the Menu: Consumer Product Safety Commission Offers Safe Cooking Tips for a Joyful Holiday Season",
+    "url": "https://www.cpsc.gov/Newsroom/News-Releases/2026/Put-Safety-on-the-Menu-Consumer-Product-Safety-Commission-Offers-Safe-Cooking-Tips-for-a-Joyful-Holiday-Season",
+    "native_id": "https://www.cpsc.gov/_59de4207-4ace-44ca-ace0-3cde0cfb8ddb",
+    "published_at": null,
+    "published_raw": "Wed, 11/19/2025 - 12:00",
+    "summary": "WASHINGTON, D.C. – As families across America prepare to gather for Thanksgiving, the U.S. Consumer Product Safety Commission (CPSC) is issuing an urgent reminder that the holiday season marks the most dangerous time of year for cooking-related fires and",
     "source_metadata": {
-      "document_type": "public_law",
-      "document_stage": "law_published",
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Public and Private Laws",
+      "issuer": "Consumer Product Safety Commission",
       "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
+      "family": "product_safety"
     },
-    "primary_source_id": "us-govinfo-plaw",
-    "n": 6845,
-    "first_seen": "2026-10-27T18:43:32.673853+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
+    "primary_source_id": "us-cpsc-08fe06e2e6",
+    "n": 3538,
+    "first_seen": "2026-10-16T10:36:18.842579+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
     "source_ids": [
-      "us-govinfo-plaw"
+      "us-cpsc-08fe06e2e6"
     ]
   },
   {
-    "title": "S. 233 (ENR) - Donna M. Doss Memorial Act of 2021",
-    "url": "https://www.govinfo.gov/app/details/BILLS-117s233enr",
-    "native_id": "BILLS-117s233enr",
-    "published_at": "2026-12-17T00:57:00+00:00",
-    "published_raw": "Thu, 17 Dec 2026 00:57:00 +0000",
-    "summary": "Content Files PDF XML TEXT USLM XHTML Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "title": "Trade mark disputes: unpaid costs orders",
+    "url": "https://www.gov.uk/government/publications/trade-mark-disputes-unpaid-costs-orders",
+    "native_id": "/government/publications/trade-mark-disputes-unpaid-costs-orders",
+    "published_at": "2026-12-17T12:47:01+00:00",
+    "published_raw": "2026-12-17T12:47:01Z",
+    "document_type": "decision",
+    "issuer": "Intellectual Property Office",
+    "issuer_ids": [
+      "uk-gov:intellectual-property-office"
+    ],
+    "summary": "A list of unpaid costs following inter parte hearings about intellectual property.",
     "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
+      "document_type": "decision",
+      "document_stage": "decision_published",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
+      "issuer": "Intellectual Property Office",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
     },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 14498,
-    "first_seen": "2026-12-08T02:59:53.668577+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
+    "primary_source_id": "uk-govuk-decision",
+    "n": 5623,
+    "first_seen": "2026-10-20T18:00:04.951908+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
     "source_ids": [
-      "us-govinfo-bills-enr"
+      "uk-govuk-decision"
     ]
   },
   {
-    "title": "S. 2126 (ENR) - An Act To designate the Federal Office Building located at 308 W. 21st Street in Cheyenne, Wyoming, as the \"Louisa Swain Federal Office Building\", and for other purposes.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-117s2126enr",
-    "native_id": "BILLS-117s2126enr",
-    "published_at": "2026-12-17T00:57:00+00:00",
-    "published_raw": "Thu, 17 Dec 2026 00:57:00 +0000",
-    "summary": "Content Files PDF XML TEXT USLM XHTML Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "title": "Infectious Disease Tests",
+    "url": "http://www.fda.gov/vaccines-blood-biologics/infectious-disease-tests",
+    "native_id": "http://www.fda.gov/vaccines-blood-biologics/infectious-disease-tests",
+    "published_at": "2026-12-17T13:15:35+00:00",
+    "published_raw": "Thu, 17 Dec 2026 08:15:35 EST",
+    "summary": "Donor Screening Assays for Infectious Agents and HIV Diagnostic Assays",
     "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
+      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
       "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
+      "family": "product_permissions_and_safety"
     },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 14499,
-    "first_seen": "2026-12-08T02:59:53.668577+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
+    "primary_source_id": "us-fda-03f7703006",
+    "n": 7668,
+    "first_seen": "2026-10-30T07:10:37.492075+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
     "source_ids": [
-      "us-govinfo-bills-enr"
+      "us-fda-03f7703006"
+    ]
+  },
+  {
+    "title": "Coastal access: Section 52 notices for Kimmeridge Bay to Highcliffe",
+    "url": "https://www.gov.uk/government/publications/coastal-access-section-52-notices-for-kimmeridge-bay-to-highcliffe",
+    "native_id": "/government/publications/coastal-access-section-52-notices-for-kimmeridge-bay-to-highcliffe",
+    "published_at": "2026-12-17T15:49:18+00:00",
+    "published_raw": "2026-12-17T15:49:18Z",
+    "document_type": "decision",
+    "issuer": "Department for Environment, Food & Rural Affairs",
+    "issuer_ids": [
+      "uk-gov:department-for-environment-food-rural-affairs"
+    ],
+    "summary": "These notices set out the Secretary of State’s decision to approve proposals for improving coastal access between Kimmeridge Bay and Highcliffe.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Department for Environment, Food & Rural Affairs",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 8512,
+    "first_seen": "2026-11-04T20:26:55.940049+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "CBER-Regulated Products with Supporting Documents",
+    "url": "http://www.fda.gov/vaccines-blood-biologics/cber-regulated-products-supporting-documents",
+    "native_id": "http://www.fda.gov/vaccines-blood-biologics/cber-regulated-products-supporting-documents",
+    "published_at": "2026-12-17T13:16:51+00:00",
+    "published_raw": "Thu, 17 Dec 2026 08:16:51 EST",
+    "summary": "CBER-Regulated Products with Supporting Documents",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
+      "jurisdiction": "US",
+      "family": "product_permissions_and_safety"
+    },
+    "primary_source_id": "us-fda-03f7703006",
+    "n": 10362,
+    "first_seen": "2026-11-13T20:30:06.658433+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "us-fda-03f7703006"
+    ]
+  },
+  {
+    "title": "Key stage 4 performance measures and targeted RISE extension",
+    "url": "https://www.gov.uk/government/consultations/key-stage-4-performance-measures-and-targeted-rise-extension",
+    "native_id": "/government/consultations/key-stage-4-performance-measures-and-targeted-rise-extension",
+    "published_at": "2026-12-17T11:08:37+00:00",
+    "published_raw": "2026-12-17T11:08:37Z",
+    "document_type": "consultation_outcome",
+    "issuer": "Department for Education",
+    "issuer_ids": [
+      "uk-gov:department-for-education"
+    ],
+    "summary": "We are seeking views on proposals to improve key stage 4 academic performance measures and extend targeted RISE to low-attaining schools.",
+    "source_metadata": {
+      "document_type": "consultation_outcome",
+      "document_stage": "consultation_response_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Department for Education",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-consultation_outcome",
+    "n": 13228,
+    "first_seen": "2026-12-01T03:54:14.315486+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "uk-govuk-consultation_outcome"
     ]
   },
   {
     "title": "2026-12-17 - Web-TV - Web TV: SNB events",
     "url": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
     "native_id": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-    "published_at": "2026-12-17T07:14:59+00:00",
-    "published_raw": "2026-12-17T07:14:59Z",
+    "published_at": "2026-12-17T18:25:00+00:00",
+    "published_raw": "2026-12-17T18:25:00Z",
     "summary": "",
     "source_metadata": {
       "document_type": "official_announcement",
@@ -138,9 +254,33 @@
     "primary_source_id": "ch-snb-b0f42db828",
     "n": 15525,
     "first_seen": "2026-12-11T06:37:48.445702+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
     "source_ids": [
       "ch-snb-b0f42db828"
+    ]
+  },
+  {
+    "title": "Pablo Hernández de Cos appointed President of the European Central Bank",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/pablo-hernandez-de-cos-appointed-president-of-the-european-central-bank/",
+    "native_id": "153562",
+    "published_at": "2026-12-16T21:45:00+00:00",
+    "published_raw": "2026-12-16T22:45:00+01:00",
+    "summary": "The European Council appointed Pablo Hernández de Cos as the next President of the ECB. Laurence Boone and Markus Brunnermeier were appointed members of the ECB’s Executive Board.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Council of the European Union",
+      "jurisdiction": "EU",
+      "family": "sanctions_and_legislation"
+    },
+    "primary_source_id": "eu-council-9d9e9444da",
+    "n": 16838,
+    "first_seen": "2026-12-17T07:20:07.792642+00:00",
+    "last_seen": "2026-12-17T18:28:15.897960+00:00",
+    "source_ids": [
+      "eu-council-9d9e9444da"
     ]
   }
 ]
