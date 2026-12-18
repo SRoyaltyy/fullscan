@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T11:17:24.832269-05:00",
+  "generated_at": "2026-12-18T11:26:09.617887-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
@@ -11,8 +11,8 @@
     "MISSING AB checklist enriched `data/ab_checklist/2026-12-18_ab_checklist_enriched.csv` \u2014 missing"
   ],
   "counts": {
-    "ok": 1,
-    "partial": 3,
+    "ok": 2,
+    "partial": 2,
     "fail": 4,
     "n": 8
   },
@@ -596,9 +596,9 @@
       "yaml": "stock_book_all.yml",
       "status": "PARTIAL",
       "inputs_ready": false,
-      "n_req_ok": 1,
+      "n_req_ok": 3,
       "n_req": 4,
-      "n_opt_ok": 1,
+      "n_opt_ok": 3,
       "n_opt": 4,
       "files": [
         {
@@ -709,10 +709,10 @@
           "name": "Stock book JSON",
           "path": "data/stock_book/2026-12-18_stock_book.json",
           "role": "required",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
+          "status": "OK",
+          "reason": "horizons=5 names=108",
+          "size": 819235,
+          "said": "1d BUY \u2014 \u00b7 SELL BTDR, DKNG, ARRY, ALKT, SECZ, FLUT",
           "bullets": []
         },
         {
@@ -720,21 +720,24 @@
           "name": "Stock book MD",
           "path": "01_daily/2026-12-18_stock_book.md",
           "role": "required",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "OK",
+          "reason": "",
+          "size": 23821,
+          "said": "Stock book \u2014 2026-12-18",
+          "bullets": [
+            "_Generated 2026-12-18T11:20:05.516218-05:00_",
+            "This file is the **human read** of one run. CSV/JSON next to it are the machine files."
+          ]
         },
         {
           "key": "green",
           "name": "Green-pile JSON",
           "path": "data/stock_book/2026-12-18_green.json",
           "role": "optional",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
+          "status": "OK",
+          "reason": "",
+          "size": 633,
+          "said": "0 green \u00b7",
           "bullets": []
         },
         {
@@ -756,10 +759,10 @@
           "name": "Dashboard HTML",
           "path": "dashboard/index.html",
           "role": "optional",
-          "status": "FAIL",
-          "reason": "session 2026-12-18 not in dashboard dates (last=2026-12-15)",
-          "size": 18679719,
-          "said": "session 2026-12-18 not in dashboard dates (last=2026-12-15)",
+          "status": "OK",
+          "reason": "live-book poller + today.json (2026-12-18)",
+          "size": 18679735,
+          "said": "live-book poller + today.json (2026-12-18)",
           "bullets": []
         }
       ],
@@ -772,9 +775,9 @@
       "key": "publish",
       "name": "Dashboard / .io",
       "yaml": "deploy-dashboard.yml",
-      "status": "PARTIAL",
-      "inputs_ready": false,
-      "n_req_ok": 1,
+      "status": "OK",
+      "inputs_ready": true,
+      "n_req_ok": 2,
       "n_req": 2,
       "n_opt_ok": 0,
       "n_opt": 1,
@@ -784,10 +787,10 @@
           "name": "Stock book JSON",
           "path": "data/stock_book/2026-12-18_stock_book.json",
           "role": "input",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
+          "status": "OK",
+          "reason": "horizons=5 names=108",
+          "size": 819235,
+          "said": "1d BUY \u2014 \u00b7 SELL BTDR, DKNG, ARRY, ALKT, SECZ, FLUT",
           "bullets": []
         },
         {
@@ -795,10 +798,10 @@
           "name": "Dashboard HTML (repo)",
           "path": "dashboard/index.html",
           "role": "required",
-          "status": "FAIL",
-          "reason": "session 2026-12-18 not in dashboard dates (last=2026-12-15)",
-          "size": 18679719,
-          "said": "session 2026-12-18 not in dashboard dates (last=2026-12-15)",
+          "status": "OK",
+          "reason": "live-book poller + today.json (2026-12-18)",
+          "size": 18679735,
+          "said": "live-book poller + today.json (2026-12-18)",
           "bullets": []
         },
         {
@@ -835,7 +838,40 @@
   "news_mode_reason": "",
   "selections": {
     "buy_1d": [],
-    "sell_1d": [],
+    "sell_1d": [
+      {
+        "ticker": "BTDR",
+        "score": -0.1377090168905088
+      },
+      {
+        "ticker": "DKNG",
+        "score": -0.23470901689050883
+      },
+      {
+        "ticker": "ARRY",
+        "score": -0.1387090168905088
+      },
+      {
+        "ticker": "ALKT",
+        "score": -0.1377090168905088
+      },
+      {
+        "ticker": "SECZ",
+        "score": -0.1377090168905088
+      },
+      {
+        "ticker": "FLUT",
+        "score": -0.23470901689050883
+      },
+      {
+        "ticker": "ENPH",
+        "score": -0.13531145798753214
+      },
+      {
+        "ticker": "GTM",
+        "score": -0.12887018504952485
+      }
+    ],
     "flatten": {},
     "general": {},
     "sectors": {},
@@ -908,6 +944,59 @@
         }
       ],
       "preview": "5536 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 CDNA, REGN, ADMA, FOX, FOXA"
+    },
+    {
+      "key": "stock_book",
+      "title": "Stock book + green",
+      "date": "2026-12-18",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-18T11:26:09.224419-05:00",
+      "files": [
+        {
+          "path": "data/stock_book/2026-12-18_stock_book.json",
+          "ok": true,
+          "reason": "",
+          "size": 819235,
+          "preview": "1d BUY \u2014 \u00b7 SELL BTDR, DKNG, ARRY, ALKT, SECZ, FLUT, ENPH, GTM"
+        },
+        {
+          "path": "data/stock_book/2026-12-18_green.json",
+          "ok": true,
+          "reason": "",
+          "size": 633,
+          "preview": "green 0 \u00b7 "
+        },
+        {
+          "path": "data/stock_book/2026-12-18_input_health.json",
+          "ok": true,
+          "reason": "",
+          "size": 2691,
+          "preview": "keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst"
+        },
+        {
+          "path": "data/stock_book/2026-12-18_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 6401,
+          "preview": "2026-12-18 BUY \u2014 \u00b7 SELL BTDR, DKNG, ARRY, ALKT, SECZ, FLUT, ENPH, GTM"
+        },
+        {
+          "path": "data/stock_book/latest_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 6401,
+          "preview": "2026-12-18 BUY \u2014 \u00b7 SELL BTDR, DKNG, ARRY, ALKT, SECZ, FLUT, ENPH, GTM"
+        },
+        {
+          "path": "01_daily/2026-12-18_stock_book.md",
+          "ok": true,
+          "reason": "",
+          "size": 24668,
+          "preview": "# Stock book \u2014 2026-12-18\n_Generated 2026-12-18T11:20:05.516218-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+        }
+      ],
+      "preview": "1d BUY \u2014 \u00b7 SELL BTDR, DKNG, ARRY, ALKT, SECZ, FLUT, ENPH, GTM \u00b7 green 0 \u00b7  \u00b7 keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst \u00b7 2026-12-18 BUY \u2014 \u00b7 SELL BTDR, DKNG, ARRY, ALKT, SECZ, FLUT, ENPH, GTM \u00b7 2026-12-18 BUY \u2014 \u00b7 SELL BTDR, DKNG, ARRY, ALKT, SECZ, FLUT, ENPH, GTM \u00b7 # Stock book \u2014 2026-12-18\n_Generated 2026-12-18T11:20:05.516218-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
     }
   ],
   "href": {
