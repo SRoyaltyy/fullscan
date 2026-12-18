@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-18T06:40:26.095576+00:00",
+ "generated_at": "2026-12-18T18:09:00.411479+00:00",
  "catalog": {
   "generated_at": "2026-12-13T05:14:34.793606+00:00",
   "channels": 365,
@@ -34,60 +34,78 @@
   }
  },
  "collect": {
-  "generated_at": "2026-12-18T06:39:36.260164+00:00",
+  "generated_at": "2026-12-18T18:08:48.148788+00:00",
   "enabled_sources": 117,
-  "sources_ok": 117,
-  "sources_failed": 0,
+  "sources_ok": 116,
+  "sources_failed": 1,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 2173,
-   "old": 1293,
-   "future": 9,
-   "undated": 215,
-   "new": 70,
-   "duplicates": 801
+   "observed": 2025,
+   "old": 1117,
+   "future": 1,
+   "undated": 160,
+   "new": 209,
+   "duplicates": 698
   },
-  "current_dated_documents": 836
+  "current_dated_documents": 941
  },
  "new_today": {
-  "count": 70,
+  "count": 209,
   "by_source": {
-   "us-govinfo-bills": 21,
-   "us-doj-b3d27e1dc3": 16,
-   "us-doj-e05071794d": 10,
-   "us-dol-99f477805a": 3,
-   "jp-boj-d488538690": 3,
-   "us-fda-5696b24295": 2,
-   "eu-eba-60bdc59843": 2,
-   "in-rbi-cc71120b98": 2,
-   "us-govinfo-dcpd": 1,
-   "us-ftc-58b0383166": 1,
+   "us-federal-register": 104,
+   "us-doj-b3d27e1dc3": 25,
+   "us-fda-03f7703006": 11,
+   "in-rbi-cc71120b98": 8,
+   "us-govinfo-bills": 7,
+   "eu-council-9d9e9444da": 6,
+   "uk-govuk-decision": 5,
+   "eu-commission-07d4f58ccf": 5,
+   "hk-hkma-public-press": 4,
+   "uk-fca-7b9977ec8e": 3,
+   "io-bis-140216a5b6": 3,
+   "uk-govuk-consultation_outcome": 2,
+   "us-fda-00e9311ef2": 2,
+   "eu-ecb-991c113079": 2,
+   "eu-esma-73e01d4013": 2,
+   "jp-jftc-gnews": 2,
+   "uk-govuk-medical_safety_alert": 1,
+   "us-sec-8940dd7737": 1,
    "us-ofac-index": 1,
-   "us-fed-a383ca0d09": 1,
-   "us-cftc-fda5c3631d": 1,
-   "us-fda-03f7703006": 1,
-   "us-fsis-2f49ece915": 1,
+   "us-itc-index": 1,
+   "us-fda-5696b24295": 1,
    "us-hhs-6f995a5754": 1,
+   "us-fcc-685c5e7dd2": 1,
+   "us-fcc-3f3ed2ec7c": 1,
    "us-fcc-e95ecda3bb": 1,
-   "ca-boc-1f26bb2971": 1,
-   "nz-rbnz-gnews": 1
+   "us-osha-21c4745f76": 1,
+   "eu-ecb-fb5fd59aed": 1,
+   "eu-eba-60bdc59843": 1,
+   "uk-boe-4feb372611": 1,
+   "ca-boc-30d6d14378": 1,
+   "nz-rbnz-gnews": 1,
+   "ch-snb-b0f42db828": 1,
+   "de-bundesbank-027ac4024f": 1,
+   "io-bis-8d1fbea6ca": 1
   },
   "by_class": {
-   "high": 17,
-   "routine": 22,
-   "watch": 22,
-   "docket": 9
+   "routine": 126,
+   "high": 23,
+   "watch": 41,
+   "docket": 18,
+   "noise": 1
   }
  },
  "parsed_today": {
-  "count": 28,
+  "count": 120,
   "by_class": {
-   "high": 7,
-   "routine": 15,
-   "watch": 6
+   "high": 28,
+   "watch": 53,
+   "routine": 41,
+   "docket": 2,
+   "noise": 1
   }
  },
- "n_failures": 0,
+ "n_failures": 1,
  "dates": [
   "2026-12-18"
  ],

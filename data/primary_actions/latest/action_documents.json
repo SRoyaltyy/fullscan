@@ -1,5 +1,696 @@
 [
   {
+    "title": "UK-Singapore trade agreement documents",
+    "url": "https://www.gov.uk/government/publications/uk-singapore-trade-agreement-documents",
+    "native_id": "/government/publications/uk-singapore-trade-agreement-documents",
+    "published_at": "2026-12-18T16:51:32+00:00",
+    "published_raw": "2026-12-18T16:51:32Z",
+    "document_type": "decision",
+    "issuer": "Department for Business, Innovation, Science and Trade",
+    "issuer_ids": [
+      "uk-gov:department-for-business-innovation-science-and-trade"
+    ],
+    "summary": "Decisions and other documents from the UK-Singapore trade agreement.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Department for Business, Innovation, Science and Trade",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 17275,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Fisheries: bilateral agreement with the Faroe Islands for 2027",
+    "url": "https://www.gov.uk/government/publications/fisheries-bilateral-agreement-with-the-faroe-islands-for-2027",
+    "native_id": "/government/publications/fisheries-bilateral-agreement-with-the-faroe-islands-for-2027",
+    "published_at": "2026-12-18T16:45:25+00:00",
+    "published_raw": "2026-12-18T16:45:25Z",
+    "document_type": "decision",
+    "issuer": "Department for Environment, Food & Rural Affairs",
+    "issuer_ids": [
+      "uk-gov:department-for-environment-food-rural-affairs"
+    ],
+    "summary": "Agreed record of the annual consultations held between the Faroe Islands and the UK for fishing opportunities in 2027.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Department for Environment, Food & Rural Affairs",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 16958,
+    "first_seen": "2026-12-17T18:28:15.897960+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Teacher misconduct panel outcome: Mr Paul Collins",
+    "url": "https://www.gov.uk/government/publications/teacher-misconduct-panel-outcome-mr-paul-collins",
+    "native_id": "/government/publications/teacher-misconduct-panel-outcome-mr-paul-collins",
+    "published_at": "2026-12-18T16:26:21+00:00",
+    "published_raw": "2026-12-18T16:26:21Z",
+    "document_type": "decision",
+    "issuer": "Teaching Regulation Agency",
+    "issuer_ids": [
+      "uk-gov:teaching-regulation-agency"
+    ],
+    "summary": "Professional conduct panel outcome, including decision and reasons.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Teaching Regulation Agency",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 17276,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Fisheries: consultations between the UK and the EU for 2027",
+    "url": "https://www.gov.uk/government/publications/fisheries-consultations-between-the-uk-and-the-eu-for-2027",
+    "native_id": "/government/publications/fisheries-consultations-between-the-uk-and-the-eu-for-2027",
+    "published_at": "2026-12-18T15:17:00+00:00",
+    "published_raw": "2026-12-18T15:17:00Z",
+    "document_type": "decision",
+    "issuer": "Department for Environment, Food & Rural Affairs",
+    "issuer_ids": [
+      "uk-gov:department-for-environment-food-rural-affairs"
+    ],
+    "summary": "Written records of annual fisheries consultations between the UK and the EU.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Department for Environment, Food & Rural Affairs",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 17277,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "BAE Systems merger undertakings release",
+    "url": "https://www.gov.uk/government/publications/bae-systems-merger-undertakings-release",
+    "native_id": "/government/publications/bae-systems-merger-undertakings-release",
+    "published_at": "2026-12-18T14:58:42+00:00",
+    "published_raw": "2026-12-18T14:58:42Z",
+    "document_type": "decision",
+    "issuer": "Department for Business, Innovation, Science and Trade; Competition and Markets Authority",
+    "issuer_ids": [
+      "uk-gov:department-for-business-innovation-science-and-trade",
+      "uk-gov:competition-and-markets-authority"
+    ],
+    "summary": "Department for Business, Innovation, Science and Trade accepts Competition and Markets Authority advice to release BAE Systems plc from undertakings under the Fair Trading Act 1973.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Department for Business, Innovation, Science and Trade; Competition and Markets Authority",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 17278,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Fisheries: bilateral agreement with Norway for 2027",
+    "url": "https://www.gov.uk/government/publications/fisheries-bilateral-agreement-with-norway-for-2027",
+    "native_id": "/government/publications/fisheries-bilateral-agreement-with-norway-for-2027",
+    "published_at": "2026-12-18T14:58:37+00:00",
+    "published_raw": "2026-12-18T14:58:37Z",
+    "document_type": "decision",
+    "issuer": "Department for Environment, Food & Rural Affairs",
+    "issuer_ids": [
+      "uk-gov:department-for-environment-food-rural-affairs"
+    ],
+    "summary": "Agreed record of the annual consultations between the UK and Norway for fishing opportunities in 2027.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Department for Environment, Food & Rural Affairs",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 16563,
+    "first_seen": "2026-12-16T21:46:31.955574+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Teacher misconduct panel outcome: Mr Nicolas Rousseau",
+    "url": "https://www.gov.uk/government/publications/teacher-misconduct-panel-outcome-mr-nicolas-rousseau",
+    "native_id": "/government/publications/teacher-misconduct-panel-outcome-mr-nicolas-rousseau",
+    "published_at": "2026-12-18T14:05:34+00:00",
+    "published_raw": "2026-12-18T14:05:34Z",
+    "document_type": "decision",
+    "issuer": "Teaching Regulation Agency",
+    "issuer_ids": [
+      "uk-gov:teaching-regulation-agency"
+    ],
+    "summary": "Professional conduct panel outcome, including decision and reasons.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Teaching Regulation Agency",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 17279,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Unleashing American Drone Dominance; Spectrum Rules and Policies for the Operation of Unmanned Aircraft Systems; Facilitating Opportunities for Advanced Air Mobility",
+    "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25770/unleashing-american-drone-dominance-spectrum-rules-and-policies-for-the-operation-of-unmanned",
+    "native_id": "2026-25770",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "published_raw": "2026-12-18",
+    "document_type": "Rule",
+    "issuer": "Federal Communications Commission",
+    "issuer_ids": [
+      "us-fr:161"
+    ],
+    "summary": "In this document, the Federal Communications Commission (FCC or Commission) enables the 800 MHz Radiotelephone Service Cellular band to be used for unmanned aircraft systems (UAS or drones). Specifically, the Commission permits UAS airborne operations in the 800 MHz Cellular band, 824-849 MHz and 869-894 MHz spectrum range, by adopting rules modifying the Commission's existing rules prohibiting airborne operations in the band. The Commission also adds a footnote to the U.S. Table of Frequency Allocations permitting UAS to operate under the mobile service on a primary basis in the 800 MHz Cellular band.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25770.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 17245,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Upper C-Band (3.98-4.2 GHz); Expanding Flexible Use of the 3.7 to 4.2 GHz Band",
+    "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25772/upper-c-band-398-42-ghz-expanding-flexible-use-of-the-37-to-42-ghz-band",
+    "native_id": "2026-25772",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "published_raw": "2026-12-18",
+    "document_type": "Rule",
+    "issuer": "Federal Communications Commission",
+    "issuer_ids": [
+      "us-fr:161"
+    ],
+    "summary": "The Federal Communications Commission (Commission) announces that the Office of Management and Budget (OMB) has approved the information collection requirements under OMB Control Number 3060-1338, as adopted in the Commission's Report and Order, Order of Proposed Modification, and Order on Reconsideration, FCC 26-46.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25772.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 17243,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Modernizing Suspension and Debarment Rules",
+    "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25777/modernizing-suspension-and-debarment-rules",
+    "native_id": "2026-25777",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "published_raw": "2026-12-18",
+    "document_type": "Rule",
+    "issuer": "Federal Communications Commission",
+    "issuer_ids": [
+      "us-fr:161"
+    ],
+    "summary": "In this document, the Federal Communications Commission (Commission) announces that the Office of Management and Budget (OMB) has approved, for a period of three years, the information collection associated with the Commission's modernized suspension and debarment rules adopted in the Commission's Modernizing Suspension and Debarment Rules Report and Order (Order), GN Docket No. 19-309, FCC 26-18. This document is consistent with the Order, which stated that the Commission would publish a document in the Federal Register announcing the effective date of those rules.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25777.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 17238,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "National Institute of Food and Agriculture Student Trainee Grants",
+    "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25780/national-institute-of-food-and-agriculture-student-trainee-grants",
+    "native_id": "2026-25780",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "published_raw": "2026-12-18",
+    "document_type": "Rule",
+    "issuer": "Agriculture Department; National Institute of Food and Agriculture",
+    "issuer_ids": [
+      "us-fr:12",
+      "us-fr:350"
+    ],
+    "summary": "This final rule establishes eligibility requirements for federally funded trainee support under programs administered by National Institute of Food and Agriculture (NIFA). Under this rule, student stipends and related trainee expenses funded throughout competitive NIFA grant programs and cooperative agreements may be awarded only to U.S. citizens, U.S. nationals, and lawful permanent residents. This action strengthens the U.S. agricultural research workforce by aligning federal trainee support with domestic workforce needs. It imposes no restrictions on the enrollment of foreign students and is not intended to disrupt ongoing research activities and active grants, as this action will only impact grants awarded after this rule. By supporting students who can remain in the United States after graduation, USDA ensures that federal investments in agricultural research and education advance long-term national interests.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25780.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Agriculture Department; National Institute of Food and Agriculture",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 17235,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Airworthiness Directives; Airbus Helicopters",
+    "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25783/airworthiness-directives-airbus-helicopters",
+    "native_id": "2026-25783",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "published_raw": "2026-12-18",
+    "document_type": "Rule",
+    "issuer": "Transportation Department; Federal Aviation Administration",
+    "issuer_ids": [
+      "us-fr:492",
+      "us-fr:159"
+    ],
+    "summary": "The FAA is adopting a new airworthiness directive (AD) for all Airbus Helicopters (AH) Model H160-B helicopters. This AD was prompted by a report of the direct visual indicator (DVI) of the jettisonable system of the cockpit window showing the red warning flag. This AD requires inspecting the cockpit windows and depending on the results, corrective actions. This AD also prohibits installing certain cockpit windows on any helicopter unless certain requirements are met. The FAA is issuing this AD to address the unsafe condition on these products.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25783.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Transportation Department; Federal Aviation Administration",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 17232,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Interstate Transport Plan Review for the 2015 Ozone NAAQS",
+    "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25784/interstate-transport-plan-review-for-the-2015-ozone-naaqs",
+    "native_id": "2026-25784",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "published_raw": "2026-12-18",
+    "document_type": "Rule",
+    "issuer": "Environmental Protection Agency",
+    "issuer_ids": [
+      "us-fr:145"
+    ],
+    "summary": "Pursuant to the Clean Air Act (CAA), the U.S. Environmental Protection Agency (EPA) is approving State Implementation Plan (SIP) submissions regarding interstate transport for the 2015 8-hour ozone National Ambient Air Quality Standards (NAAQS) from Alabama, Arizona, Kentucky, Minnesota, Mississippi, Nevada, New Mexico, and Tennessee. This action also withdraws previously proposed error-correction actions related to interstate transport obligations for Iowa and Kansas and SIP disapproval actions for Tennessee, New Mexico, and Arizona. The \"good neighbor\" or \"interstate transport\" provision requires that each SIP contain adequate provisions to prohibit emissions from within the State from significantly contributing to nonattainment or interfering with maintenance of the NAAQS in other States. This action resolves these 10 States' obligations to eliminate significant contribution to nonattainment or interference with maintenance of the 2015 8-hour ozone NAAQS in other States.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25784.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Environmental Protection Agency",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 17231,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Safety Zone; Lake Michigan, Chicago, IL",
+    "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25787/safety-zone-lake-michigan-chicago-il",
+    "native_id": "2026-25787",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "published_raw": "2026-12-18",
+    "document_type": "Rule",
+    "issuer": "Homeland Security Department; Coast Guard",
+    "issuer_ids": [
+      "us-fr:227",
+      "us-fr:53"
+    ],
+    "summary": "The Coast Guard is establishing a temporary safety zone for navigable waters within an area of Lake Michigan. The safety zone is needed to protect personnel, vessels, and the marine environment from potential hazards associated with an over water fireworks display and drone show. Entry of vessels or persons into this zone is prohibited unless specifically authorized by the Captain of the Port, Sector Lake Michigan, or their designated representative.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25787.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Homeland Security Department; Coast Guard",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 17228,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Establishment of United States Area Navigation Routes T-583 and T-585 in Texas",
+    "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25794/establishment-of-united-states-area-navigation-routes-t-583-and-t-585-in-texas",
+    "native_id": "2026-25794",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "published_raw": "2026-12-18",
+    "document_type": "Rule",
+    "issuer": "Transportation Department; Federal Aviation Administration",
+    "issuer_ids": [
+      "us-fr:492",
+      "us-fr:159"
+    ],
+    "summary": "This action establishes United States Area Navigation (RNAV) Routes T-583 and T-585 in Texas. The FAA is taking this action in support of new air traffic procedures scheduled for implementation at Austin-Bergstrom International Airport (AUS).",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25794.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Transportation Department; Federal Aviation Administration",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 17222,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Safety Zone; Fireworks Display, Ohio River Mile Marker 73 to 74, Wellsburg, WV",
+    "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25816/safety-zone-fireworks-display-ohio-river-mile-marker-73-to-74-wellsburg-wv",
+    "native_id": "2026-25816",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "published_raw": "2026-12-18",
+    "document_type": "Rule",
+    "issuer": "Homeland Security Department; Coast Guard",
+    "issuer_ids": [
+      "us-fr:227",
+      "us-fr:53"
+    ],
+    "summary": "The Coast Guard is establishing a temporary safety zone for navigable waters of the Ohio River from Mile Marker 73 to Mile Marker 74 in Wellsburg, WV. This action is necessary to provide for the safety of life on these navigable waters from potential hazards during the Wellsburg New Years Eve Celebration Fireworks Display. Entry of vessels or persons into this zone is prohibited unless specifically authorized by the Captain of the Port Pittsburgh or a designated representative.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25816.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Homeland Security Department; Coast Guard",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 17200,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Hazardous Waste Management System; Identification and Listing of Hazardous Waste",
+    "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25823/hazardous-waste-management-system-identification-and-listing-of-hazardous-waste",
+    "native_id": "2026-25823",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "published_raw": "2026-12-18",
+    "document_type": "Rule",
+    "issuer": "Environmental Protection Agency",
+    "issuer_ids": [
+      "us-fr:145"
+    ],
+    "summary": "The Environmental Protection Agency (EPA) is granting a petition submitted by WRB Refining in Borger, Texas to exclude (or \"delist\") up to 700 cubic yards of F037 (petroleum refinery sludge) solids to be removed from their stormwater storage tanks annually for a continuous delisting. This determination is based on information the petitioner provided to the Agency, completion of sampling, and risk assessment using the Delisting Risk Assessment Software (DRAS). After careful analysis of the petition and evaluation of comments submitted by the public, the EPA has concluded that the petitioned waste is not a hazardous waste when disposed of in Subtitle D landfill. This exclusion applies to the stormwater solids generated at the WRB Refining Borger, Texas facility. Accordingly, this final rule excludes the petitioned waste from the requirements of hazardous waste regulations under the Resource Conservation and Recovery Act (RCRA) when disposed of in a Subtitle D landfill and imposes testing conditions to ensure that the future-generated waste remains qualified for delisting.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25823.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Environmental Protection Agency",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 17194,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Treatment of Certain Emergency Amendments in the Capital Adequacy Rule",
+    "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25860/treatment-of-certain-emergency-amendments-in-the-capital-adequacy-rule",
+    "native_id": "2026-25860",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "published_raw": "2026-12-18",
+    "document_type": "Rule",
+    "issuer": "National Credit Union Administration",
+    "issuer_ids": [
+      "us-fr:335"
+    ],
+    "summary": "The NCUA Board (Board) is issuing a final rule adopting as final the revisions to the capital adequacy rule, initially made under three interim final rules (IFRs) published in the Federal Register on May 28, 2020, April 19, 2021, and February 28, 2022. The Board is removing obsolete provisions from the NCUA's regulations that have lapsed under the terms of the IFRs.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25860.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "National Credit Union Administration",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 17173,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Regular Reserve Accounts",
+    "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25861/regular-reserve-accounts",
+    "native_id": "2026-25861",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "published_raw": "2026-12-18",
+    "document_type": "Rule",
+    "issuer": "National Credit Union Administration",
+    "issuer_ids": [
+      "us-fr:335"
+    ],
+    "summary": "The NCUA Board (Board) is issuing a final rule to correct various provisions of the NCUA's regulations. These technical amendments improve clarity by removing obsolete references to regular reserve accounts no longer required under the NCUA's regulations.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25861.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "National Credit Union Administration",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 17172,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Current Expected Credit Losses",
+    "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25862/current-expected-credit-losses",
+    "native_id": "2026-25862",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "published_raw": "2026-12-18",
+    "document_type": "Rule",
+    "issuer": "National Credit Union Administration",
+    "issuer_ids": [
+      "us-fr:335"
+    ],
+    "summary": "The NCUA Board (Board) is issuing a final rule to correct technical problems and improve clarity regarding the NCUA's current executive expected credit losses (CECL) accounting methodology.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25862.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "National Credit Union Administration",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 17171,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Allowance for Loan and Lease Losses Methodologies and Documentation for Federally Insured Credit Unions",
+    "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25863/allowance-for-loan-and-lease-losses-methodologies-and-documentation-for-federally-insured-credit",
+    "native_id": "2026-25863",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "published_raw": "2026-12-18",
+    "document_type": "Rule",
+    "issuer": "National Credit Union Administration",
+    "issuer_ids": [
+      "us-fr:335"
+    ],
+    "summary": "The NCUA Board (Board) is rescinding its Interpretive Ruling and Policy Statement (IRPS) 02-3 regarding allowance for loan and lease losses (ALLL) methodologies and documentation for federally insured credit unions (FICUs). IRPS 02-3 has been fully preempted and replaced by the Interagency Policy Statement on Allowances for Credit Losses (Interagency Policy Statement), which provided that the NCUA would rescind IRPS 02-3 when the Interagency Policy Statement became effective. The Interagency Policy Statement became effective upon each FICU's adoption of the Financial Accounting Standards Board's (FASB's) Accounting Standards Codification (ASC) Topic 326, Financial Instruments--Credit Losses (FASB ASC Topic 326).",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25863.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "National Credit Union Administration",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 17170,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Management of Federal Agency Disbursements",
+    "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25864/management-of-federal-agency-disbursements",
+    "native_id": "2026-25864",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "published_raw": "2026-12-18",
+    "document_type": "Rule",
+    "issuer": "Treasury Department; Fiscal Service",
+    "issuer_ids": [
+      "us-fr:497",
+      "us-fr:585"
+    ],
+    "summary": "Executive Order (E.O.) 14247, \"Modernizing Payments To and From America's Bank Account,\" directs the Secretary of the Treasury to cease issuing paper checks for all Federal disbursements to the extent permitted by law and to review and, as appropriate, revise procedures for granting limited exceptions where electronic payment methods are not feasible. In accordance with the E.O., the Department of the Treasury (Treasury), Bureau of the Fiscal Service (Fiscal Service or we), is amending its regulation that sets forth the limited circumstances under which paper check disbursements may be made by Federal agencies.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25864.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Treasury Department; Fiscal Service",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 17169,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
+    "title": "Trump Accounts; Correction",
+    "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25926/trump-accounts-correction",
+    "native_id": "2026-25926",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "published_raw": "2026-12-18",
+    "document_type": "Rule",
+    "issuer": "Treasury Department; Internal Revenue Service",
+    "issuer_ids": [
+      "us-fr:497",
+      "us-fr:254"
+    ],
+    "summary": "This document contains corrections to Treasury Decision 10056 published in the Federal Register on Wednesday, September 30, 2026. Treasury Decision 10056 contains temporary regulations regarding general requirements for Trump accounts, the establishment of an initial Trump account (including automatic enrollment by the Secretary of the Treasury), and qualified general contributions (including qualified stock contributions), which are a special type of contribution made to Trump accounts.",
+    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25926.pdf",
+    "source_metadata": {
+      "document_type": "Rule",
+      "document_stage": "final_rule_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Treasury Department; Internal Revenue Service",
+      "jurisdiction": "US",
+      "family": "rules_notices_and_presidential_documents"
+    },
+    "primary_source_id": "us-federal-register",
+    "n": 17168,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "source_ids": [
+      "us-federal-register"
+    ]
+  },
+  {
     "title": "Public Law 119 - 150 - Shingle Springs Band of Miwok Indians Land Transfer Act of 2025",
     "url": "https://www.govinfo.gov/app/details/PLAW-119publ150",
     "native_id": "PLAW-119publ150",
@@ -119,7 +810,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 8512,
     "first_seen": "2026-11-04T20:26:55.940049+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -148,36 +839,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16957,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Fisheries: bilateral agreement with the Faroe Islands for 2027",
-    "url": "https://www.gov.uk/government/publications/fisheries-bilateral-agreement-with-the-faroe-islands-for-2027",
-    "native_id": "/government/publications/fisheries-bilateral-agreement-with-the-faroe-islands-for-2027",
-    "published_at": "2026-12-17T13:40:40+00:00",
-    "published_raw": "2026-12-17T13:40:40Z",
-    "document_type": "decision",
-    "issuer": "Department for Environment, Food & Rural Affairs",
-    "issuer_ids": [
-      "uk-gov:department-for-environment-food-rural-affairs"
-    ],
-    "summary": "Agreed record of the annual consultations held between the Faroe Islands and the UK for fishing opportunities in 2027.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department for Environment, Food & Rural Affairs",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 16958,
-    "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -206,7 +868,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 5623,
     "first_seen": "2026-10-20T18:00:04.951908+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -235,7 +897,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16959,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -264,7 +926,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 4,
     "first_seen": "2026-10-15T10:17:11.133023+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -293,7 +955,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16960,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -322,7 +984,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16961,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -401,7 +1063,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16956,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -432,7 +1094,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16925,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -462,7 +1124,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16901,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -492,7 +1154,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16898,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -522,7 +1184,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16891,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -553,7 +1215,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16890,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -583,7 +1245,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16870,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -613,7 +1275,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16869,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -643,7 +1305,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16868,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -674,7 +1336,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16846,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -704,7 +1366,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16845,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -877,7 +1539,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16561,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -906,36 +1568,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16562,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Fisheries: bilateral agreement with Norway for 2027",
-    "url": "https://www.gov.uk/government/publications/fisheries-bilateral-agreement-with-norway-for-2027",
-    "native_id": "/government/publications/fisheries-bilateral-agreement-with-norway-for-2027",
-    "published_at": "2026-12-16T15:54:14+00:00",
-    "published_raw": "2026-12-16T15:54:14Z",
-    "document_type": "decision",
-    "issuer": "Department for Environment, Food & Rural Affairs",
-    "issuer_ids": [
-      "uk-gov:department-for-environment-food-rural-affairs"
-    ],
-    "summary": "Agreed record of the annual consultations between the UK and Norway for fishing opportunities in 2027.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department for Environment, Food & Rural Affairs",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 16563,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -964,7 +1597,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 6307,
     "first_seen": "2026-10-23T17:53:51.765604+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -993,7 +1626,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16564,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1022,7 +1655,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 3303,
     "first_seen": "2026-10-16T10:36:18.842579+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1051,7 +1684,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 5610,
     "first_seen": "2026-10-20T18:00:04.951908+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1080,7 +1713,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 5609,
     "first_seen": "2026-10-20T18:00:04.951908+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1109,7 +1742,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16565,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1138,7 +1771,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 13201,
     "first_seen": "2026-12-01T03:54:14.315486+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1167,7 +1800,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16566,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1196,7 +1829,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16573,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1225,7 +1858,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16572,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1254,7 +1887,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16571,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1283,7 +1916,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16570,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1312,7 +1945,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16569,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1341,7 +1974,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16568,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1370,7 +2003,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16567,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1399,7 +2032,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 5,
     "first_seen": "2026-10-15T10:17:11.133023+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1428,7 +2061,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16588,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1457,7 +2090,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16587,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1486,7 +2119,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16586,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1515,7 +2148,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16585,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1544,7 +2177,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16584,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1573,7 +2206,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16583,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1602,7 +2235,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16582,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1631,7 +2264,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16581,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1660,7 +2293,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16580,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1689,7 +2322,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16579,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1718,7 +2351,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16578,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1747,7 +2380,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16577,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1776,7 +2409,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16576,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1805,7 +2438,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16575,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1834,7 +2467,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16574,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1863,7 +2496,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16596,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1892,7 +2525,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16595,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1921,7 +2554,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16594,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1950,7 +2583,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16593,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1979,7 +2612,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16592,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2008,7 +2641,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16591,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2037,7 +2670,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16590,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2066,7 +2699,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16589,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2095,7 +2728,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16605,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2124,7 +2757,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16604,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2153,7 +2786,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16603,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2182,7 +2815,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16602,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2211,7 +2844,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16601,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2240,7 +2873,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16600,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2269,7 +2902,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16599,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2298,7 +2931,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16598,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2327,7 +2960,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16597,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2356,7 +2989,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 7114,
     "first_seen": "2026-10-28T19:21:07.640451+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2385,7 +3018,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16609,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2414,7 +3047,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16608,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2443,7 +3076,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16607,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2472,7 +3105,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16606,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2501,7 +3134,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 8073,
     "first_seen": "2026-11-02T22:20:55.750782+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2530,7 +3163,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16610,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2561,7 +3194,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16533,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2592,7 +3225,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16532,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2623,7 +3256,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16506,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2654,7 +3287,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16470,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2684,7 +3317,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16467,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2714,7 +3347,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16466,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2743,7 +3376,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16316,
     "first_seen": "2026-12-16T06:35:10.522088+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2772,316 +3405,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16317,
     "first_seen": "2026-12-16T06:35:10.522088+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "DCPD-202600744 - Remarks in an Exchange With Reporters Prior to Departure for Fort Myers, Florida",
-    "url": "https://www.govinfo.gov/app/details/DCPD-202600744",
-    "native_id": "DCPD-202600744",
-    "published_at": "2026-12-15T17:44:00+00:00",
-    "published_raw": "Tue, 15 Dec 2026 17:44:00 +0000",
-    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "presidential_document",
-      "document_stage": "presidential_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Compilation of Presidential Documents",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-dcpd",
-    "n": 16362,
-    "first_seen": "2026-12-16T06:35:10.522088+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
-    "source_ids": [
-      "us-govinfo-dcpd"
-    ]
-  },
-  {
-    "title": "DCPD-202600745 - Remarks in an Exchange With Reporters Upon Arrival in Fort Myers, Florida",
-    "url": "https://www.govinfo.gov/app/details/DCPD-202600745",
-    "native_id": "DCPD-202600745",
-    "published_at": "2026-12-15T17:44:00+00:00",
-    "published_raw": "Tue, 15 Dec 2026 17:44:00 +0000",
-    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "presidential_document",
-      "document_stage": "presidential_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Compilation of Presidential Documents",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-dcpd",
-    "n": 16361,
-    "first_seen": "2026-12-16T06:35:10.522088+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
-    "source_ids": [
-      "us-govinfo-dcpd"
-    ]
-  },
-  {
-    "title": "CAC Outcome: Equality for Workers Union & Applelec Sign",
-    "url": "https://www.gov.uk/government/publications/cac-outcome-equality-for-workers-union-applelec-sign",
-    "native_id": "/government/publications/cac-outcome-equality-for-workers-union-applelec-sign",
-    "published_at": "2026-12-15T16:18:00+00:00",
-    "published_raw": "2026-12-15T16:18:00Z",
-    "document_type": "decision",
-    "issuer": "Central Arbitration Committee",
-    "issuer_ids": [
-      "uk-gov:central-arbitration-committee"
-    ],
-    "summary": "Outcome(s) by the Central Arbitration Committee on an application from Equality for Workers Union.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Central Arbitration Committee",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 16318,
-    "first_seen": "2026-12-16T06:35:10.522088+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Company Names Tribunal undefended decisions and orders",
-    "url": "https://www.gov.uk/government/publications/company-names-tribunal-undefended-decisions-and-orders",
-    "native_id": "/government/publications/company-names-tribunal-undefended-decisions-and-orders",
-    "published_at": "2026-12-15T14:41:57+00:00",
-    "published_raw": "2026-12-15T14:41:57Z",
-    "document_type": "decision",
-    "issuer": "Company Names Tribunal",
-    "issuer_ids": [
-      "uk-gov:company-names-tribunal"
-    ],
-    "summary": "Decisions and orders of the Company Names Tribunal - undefended.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Company Names Tribunal",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 2103,
-    "first_seen": "2026-10-15T12:16:32.997656+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Company Names Tribunal decision: Justwise Ltd",
-    "url": "https://www.gov.uk/government/publications/company-names-tribunal-decision-justwise-ltd",
-    "native_id": "/government/publications/company-names-tribunal-decision-justwise-ltd",
-    "published_at": "2026-12-15T14:41:19+00:00",
-    "published_raw": "2026-12-15T14:41:19Z",
-    "document_type": "decision",
-    "issuer": "Company Names Tribunal",
-    "issuer_ids": [
-      "uk-gov:company-names-tribunal"
-    ],
-    "summary": "Decision for applicant Justwise Group Limited registration number 17116601 applicant successful.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Company Names Tribunal",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 6606,
-    "first_seen": "2026-10-26T19:21:36.282284+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Teacher misconduct panel outcome: Mr Martin Wynne",
-    "url": "https://www.gov.uk/government/publications/teacher-misconduct-panel-outcome-mr-martin-wynne",
-    "native_id": "/government/publications/teacher-misconduct-panel-outcome-mr-martin-wynne",
-    "published_at": "2026-12-15T14:13:02+00:00",
-    "published_raw": "2026-12-15T14:13:02Z",
-    "document_type": "decision",
-    "issuer": "Teaching Regulation Agency",
-    "issuer_ids": [
-      "uk-gov:teaching-regulation-agency"
-    ],
-    "summary": "Professional conduct panel outcome, including decision and reasons.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Teaching Regulation Agency",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 16319,
-    "first_seen": "2026-12-16T06:35:10.522088+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Company Names Tribunal decision: Aldermoor UK Trading Ltd",
-    "url": "https://www.gov.uk/government/publications/company-names-tribunal-decision-aldermoor-uk-trading-ltd",
-    "native_id": "/government/publications/company-names-tribunal-decision-aldermoor-uk-trading-ltd",
-    "published_at": "2026-12-15T14:01:06+00:00",
-    "published_raw": "2026-12-15T14:01:06Z",
-    "document_type": "decision",
-    "issuer": "Company Names Tribunal",
-    "issuer_ids": [
-      "uk-gov:company-names-tribunal"
-    ],
-    "summary": "Decision for applicant Aldermore Bank Plc registration number 15011689, applicant successful.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Company Names Tribunal",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 16320,
-    "first_seen": "2026-12-16T06:35:10.522088+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Medical devices given exceptional use authorisations",
-    "url": "https://www.gov.uk/government/publications/medical-devices-given-exceptional-use-authorisations",
-    "native_id": "/government/publications/medical-devices-given-exceptional-use-authorisations",
-    "published_at": "2026-12-15T13:00:33+00:00",
-    "published_raw": "2026-12-15T13:00:33Z",
-    "document_type": "decision",
-    "issuer": "Medicines and Healthcare products Regulatory Agency",
-    "issuer_ids": [
-      "uk-gov:medicines-and-healthcare-products-regulatory-agency"
-    ],
-    "summary": "List of manufacturers and their medical devices granted an exemption by MHRA. The list also includes manufacturers whose exemption expired or was cancelled.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Medicines and Healthcare products Regulatory Agency",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 6834,
-    "first_seen": "2026-10-27T18:43:32.673853+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Dean Moor Solar Farm: Correction of errors, Planning Act 2008",
-    "url": "https://www.gov.uk/government/publications/dean-moor-solar-farm-correction-of-errors-planning-act-2008",
-    "native_id": "/government/publications/dean-moor-solar-farm-correction-of-errors-planning-act-2008",
-    "published_at": "2026-12-15T12:41:27+00:00",
-    "published_raw": "2026-12-15T12:41:27Z",
-    "document_type": "decision",
-    "issuer": "Department for Energy Security and Net Zero",
-    "issuer_ids": [
-      "uk-gov:department-for-energy-security-and-net-zero"
-    ],
-    "summary": "Decision by the Secretary of State to make corrections to the Dean Moor Solar Farm Development Consent Order.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department for Energy Security and Net Zero",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 16321,
-    "first_seen": "2026-12-16T06:35:10.522088+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "RH9 8BP, Ringway Infrastructure Services Limited: environmental permit issued - EPR/SP3726SY/A001",
-    "url": "https://www.gov.uk/government/publications/rh9-8bp-ringway-infrastructure-services-limited-environmental-permit-issued-eprsp3726sya001",
-    "native_id": "/government/publications/rh9-8bp-ringway-infrastructure-services-limited-environmental-permit-issued-eprsp3726sya001",
-    "published_at": "2026-12-15T12:13:04+00:00",
-    "published_raw": "2026-12-15T12:13:04Z",
-    "document_type": "decision",
-    "issuer": "Environment Agency",
-    "issuer_ids": [
-      "uk-gov:environment-agency"
-    ],
-    "summary": "View the permit issued for Godstone Highways Depot, Tandridge under the Industrial Emissions Directive.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Environment Agency",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 16322,
-    "first_seen": "2026-12-16T06:35:10.522088+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "IP22 5TF, Mr Karl Calton and Mr William Calton: environmental permit issued - EPR/TP3130QY/V003",
-    "url": "https://www.gov.uk/government/publications/ip22-5tf-mr-karl-calton-and-mr-william-calton-environmental-permit-issued-eprtp3130qyv003",
-    "native_id": "/government/publications/ip22-5tf-mr-karl-calton-and-mr-william-calton-environmental-permit-issued-eprtp3130qyv003",
-    "published_at": "2026-12-15T12:11:57+00:00",
-    "published_raw": "2026-12-15T12:11:57Z",
-    "document_type": "decision",
-    "issuer": "Environment Agency",
-    "issuer_ids": [
-      "uk-gov:environment-agency"
-    ],
-    "summary": "View the permit issued for Old Hall Farm, Diss under the Industrial Emissions Directive.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Environment Agency",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 16323,
-    "first_seen": "2026-12-16T06:35:10.522088+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]

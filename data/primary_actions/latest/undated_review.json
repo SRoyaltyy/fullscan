@@ -1,35 +1,83 @@
 [
   {
-    "title": "Constituent Update - December 11, 2026",
-    "url": "http://www.fsis.usda.gov/news-events/news-press-releases/constituent-update-december-11-2026",
-    "native_id": "11c9b460-34ac-41a1-bbd4-fc065a3612d0",
+    "title": "Fresh Mushrooms from Canada Injure U.S. Industry, Says USITC",
+    "url": "https://www.usitc.gov/press_room/news_release/2026/er1218_69685.htm",
+    "native_id": "https://www.usitc.gov/press_room/news_release/2026/er1218_69685.htm",
     "published_at": null,
-    "published_raw": "Fri, 12/11/2026 - 12:00",
-    "summary": "<p>Stakeholder Engagement On Dec. 10, USDA Under Secretary for Food Safety Dr. Mindy Brashears visited Mississippi State University (MSU) to speak with faculty, staff, and catfish industry leaders about the</p>",
+    "published_raw": null,
+    "summary": "",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "USDA Food Safety and Inspection Service — News & Events",
+      "issuer": "United States International Trade Commission",
       "jurisdiction": "US",
-      "family": "product_safety"
+      "family": "trade_and_judicial"
     },
-    "primary_source_id": "us-fsis-2f49ece915",
-    "n": 17152,
-    "first_seen": "2026-12-18T06:39:36.260164+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "primary_source_id": "us-itc-index",
+    "n": 17317,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
-      "us-fsis-2f49ece915"
+      "us-itc-index"
     ]
   },
   {
-    "title": "Wireless Telecommunications Bureau Seeks Comment on Whether Proposed Upper C-Band Clearinghouse Selectee Satisfies Selection Criteria",
-    "url": "https://www.fcc.gov/edoc/428433",
-    "native_id": "428433",
+    "title": "FCC Proposes Over $1.3 Million Fine in the First Enforcement of Its 'Know Your Upstream Provider' Rules",
+    "url": "https://www.fcc.gov/edoc/428477",
+    "native_id": "428477",
     "published_at": null,
     "published_raw": "",
-    "summary": "WTB seeks comment on whether the Upper C-band Clearinghouse selected by a committee of stakeholders satisfies the requisite criteria.",
+    "summary": "Peerless Networks apparently allowed high volume of illegal robocalls onto the U.S. networks; Commission begins company's removal from Robocall Mitigation Database and may revoke Section 214 licenses",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — News Releases",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-685c5e7dd2",
+    "n": 17333,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "source_ids": [
+      "us-fcc-685c5e7dd2"
+    ]
+  },
+  {
+    "title": "In the Matter of Infobip Voice, Inc. f/k/a Peerless Network, Inc.",
+    "url": "https://www.fcc.gov/edoc/428438",
+    "native_id": "428438",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "EB proposes a penalty of $1,379,946 against Infobip Voice, Inc. f/k/a Peerless Networks, Inc. for apparently failing to take reasonable and effective steps to ensure that its upstream customers are not transmitting illegal traffic onto the U.S. network.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Notices of Apparent Liability",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-3f3ed2ec7c",
+    "n": 17334,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "source_ids": [
+      "us-fcc-3f3ed2ec7c"
+    ]
+  },
+  {
+    "title": "OGC Announces OMB Approval of Modernized Suspension and Debarment Rules",
+    "url": "https://www.fcc.gov/edoc/428449",
+    "native_id": "428449",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -40,11 +88,131 @@
       "family": "telecom_rules_and_licences"
     },
     "primary_source_id": "us-fcc-e95ecda3bb",
-    "n": 17154,
-    "first_seen": "2026-12-18T06:39:36.260164+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "n": 17335,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
     "source_ids": [
       "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "ESMA consults on strengthening CSD default management",
+    "url": "https://www.esma.europa.eu/press-news/esma-news/esma-consults-strengthening-csd-default-management",
+    "native_id": "https://www.esma.europa.eu/press-news/esma-news/esma-consults-strengthening-csd-default-management",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "ESMA consults on strengthening CSD default management 18 December 2026 Post Trading The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has launched a consultation on proposed revisions to its guidelines on central securities depository (CSD) participant default rules and procedures under the Central Securities Depositories Regulation (CSDR). Default management procedures are an important safeguard for the resilience of EU securities markets. They help CSDs respond to a participant default in a predictable way, limiting potential disruptions to securities settlement. In the review, ESMA proposes to clarify the circumstances that may constitute a participant default, improve notification and communication arrangements, and strengthen the testing of default procedures, with an aim to ensure that CSDs have clear, effective and proportionate arrangements to manage participant defaults. The document also considers the application of the guidelines to Distributed Ledger Technology (DLT) settlement infrastructures. As part of ESMA’s efforts to simplify requirements and reduce unnecessary administrative burden, the consultation also se",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "European Securities and Markets Authority",
+      "jurisdiction": "EU",
+      "family": "market_rules_and_enforcement"
+    },
+    "primary_source_id": "eu-esma-73e01d4013",
+    "n": 17351,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "source_ids": [
+      "eu-esma-73e01d4013"
+    ]
+  },
+  {
+    "title": "New Q&As available",
+    "url": "https://www.esma.europa.eu/press-news/esma-news/new-qas-available-28",
+    "native_id": "https://www.esma.europa.eu/press-news/esma-news/new-qas-available-28",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "New Q&As available 18 December 2026 MiFID - Secondary Markets Trade Repositories The European Securities and Markets Authority (ESMA), the EU's securities markets regulator, has published or updated the following questions and answer: European Market Infrastructure Regulation (EMIR) FIRDS fields 8 to 11 (1700) EMIR Trade Repositories access to authorities under points (r) and (t) of Article 81(3) (3004) EMIR reporting to TRs: how to report fields 2.14 and 2.18 of Table 2 of COMMISSION DELEGATED REGULATION (EU) 2022/1855 when ISIN is not available (3120) Deleted Q&As Markets in Financial Instruments Regulation (MiFIR) - Secondary Markets Transparency - fees (1553) Transparency - data (pre- and/or post-trade data) available free of charge 15 minutes after publication (1554) Questions and Answers section",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "European Securities and Markets Authority",
+      "jurisdiction": "EU",
+      "family": "market_rules_and_enforcement"
+    },
+    "primary_source_id": "eu-esma-73e01d4013",
+    "n": 17352,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "source_ids": [
+      "eu-esma-73e01d4013"
+    ]
+  },
+  {
+    "title": "FCA secures court order to shut down Beauforce Corporation Limited",
+    "url": "https://www.fca.org.uk/news/news-stories/fca-secures-court-order-shut-down-beauforce-corporation-limited",
+    "native_id": "179746",
+    "published_at": null,
+    "published_raw": "Friday, December 18, 2026 - 16:19",
+    "summary": "We applied to the Court to shut down Beauforce Corporation Limited (Beauforce) following evidence that it had continued providing debt management services despite restrictions put in place to protect consumers. Beauforce arranged debt management plans where customers made regular payments to the firm. It was then responsible for passing this money on to the companies they owed.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Financial Conduct Authority",
+      "jurisdiction": "UK",
+      "family": "financial_enforcement"
+    },
+    "primary_source_id": "uk-fca-7b9977ec8e",
+    "n": 17355,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "source_ids": [
+      "uk-fca-7b9977ec8e"
+    ]
+  },
+  {
+    "title": "FCA fines Equifax £781,000 over failures to protect consumer credit data",
+    "url": "https://www.fca.org.uk/news/press-releases/fca-fines-equifax-failures-protect-consumer-credit-data",
+    "native_id": "179771",
+    "published_at": null,
+    "published_raw": "Friday, December 18, 2026 - 11:27",
+    "summary": "The FCA has fined Equifax Limited (Equifax) £781,000 after it gave an unregulated overseas firm access to UK consumers’ data when it should not have had access. Equifax is a credit reference agency that holds consumer credit data relating to most UK adults.In April 2025, Equifax entered into an agreement with an FCA-authorised claims management company (CMC) and an unregulated Middle East incorporated technology firm claiming to provide technology services. Equifax only intended to share consumer credit data with the CMC, acting on behalf of consumers pursuing motor finance claims. However, Equifax dealt only with an unregulated Middle East incorporated technology firm. It had no direct contact with the authorised CMC, which was unaware of the agreement.Equifax did not check that the authorised CMC knew about, had approved or had signed the agreement. It also failed to spot inconsistencies with what access had been agreed and how access was being provided in practice.As a result, the unregulated overseas firm was given direct access to Equifax systems and carried out more than 61,000 searches of consumers' credit records, related to specific information on historical motor finance ",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Financial Conduct Authority",
+      "jurisdiction": "UK",
+      "family": "financial_enforcement"
+    },
+    "primary_source_id": "uk-fca-7b9977ec8e",
+    "n": 17356,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "source_ids": [
+      "uk-fca-7b9977ec8e"
+    ]
+  },
+  {
+    "title": "FCA acts to support consumers affected by invalid latent defects insurance",
+    "url": "https://www.fca.org.uk/news/statements/fca-acts-support-consumers-affected-invalid-latent-defects-insurance",
+    "native_id": "179756",
+    "published_at": null,
+    "published_raw": "Friday, December 18, 2026 - 10:24",
+    "summary": "We have taken action to protect customers affected by invalid latent defects insurance policies following the administration of BCR Legal Group. BCR Latent Defects Ltd (BCR), previously known as BCR Legal Group, has entered administration.BCR was responsible for arranging latent defects insurance (LDI), which covers serious structural defects in a building that were not apparent when construction was completed. It is important for many people buying a new-build home.BCR was one of several firms involved in a complex arrangement to provide this insurance cover and although money was paid by the building developers, the insurance they thought they had arranged was not actually in place.We have identified around 4,000 properties that should have LDI provided by BCR that are not protected. We estimate that the affected owners include 500 residential mortgage holders. The administrators are writing directly to affected customers.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Financial Conduct Authority",
+      "jurisdiction": "UK",
+      "family": "financial_enforcement"
+    },
+    "primary_source_id": "uk-fca-7b9977ec8e",
+    "n": 17357,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "source_ids": [
+      "uk-fca-7b9977ec8e"
     ]
   }
 ]
