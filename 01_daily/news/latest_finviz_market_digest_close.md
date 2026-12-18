@@ -1,46 +1,46 @@
-# Finviz homepage market digest (close) — 2026-12-16
+# Finviz homepage market digest (close) — 2026-12-17
 
-**Generated:** 2026-12-16T20:53:06.225490-05:00 (America/New_York)
+**Generated:** 2026-12-17T19:36:45.017289-05:00 (America/New_York)
 **Source:** `live`
-**Banner:** US stocks rose as a tech-led rebound lifted all major indexes on chip optimism tied to Apple-Micron deal and reported US-China export shift
-**Prior close:** SPX +1.17%  Nasdaq +1.48%  Dow +0.43%
-**SPX:** +1.17%  **Nasdaq:** +1.48%  **Dow:** +0.43%
+**Banner:** US stocks closed sharply higher in tech-led rebound as jobless claims fell ahead of $9T options expiration
+**Prior close:** SPX +3.19%  Nasdaq +4.14%  Dow +2.21%
+**SPX:** +3.19%  **Nasdaq:** +4.14%  **Dow:** +2.21%
 **Oil:** —
-**CPI/Fed:** —
-**Leaders:** MU, AAPL, AMD, NVDA, JBL, WOR, XENE, STLA, LEN, MLKN
+**CPI/Fed:** 21.5% cut (21.5% after the company cut)
+**Leaders:** NVDA, ANT, ARM, WOLF, MU, MRNA, MRK, KMX, MLKN
 **Next session:** housing no · retail no · Fed no
 **Earnings slate:** —
 **Geo/grain:** —
-**Clock legal for:** 2026-12-17
+**Clock legal for:** 2026-12-18
 **Clock use:** `next_open`
 
 ## Clock
 
-Live post-close answer-key (~16:05 ET). **Legal for the NEXT session open only** (`clock_legal_for` = 2026-12-17) — **NOT** the same morning. `clock_use` is always `next_open`. File is `*_finviz_market_digest_close.*`; the same_morning warm-up file is left untouched.
+Live post-close answer-key (~16:05 ET). **Legal for the NEXT session open only** (`clock_legal_for` = 2026-12-18) — **NOT** the same morning. `clock_use` is always `next_open`. File is `*_finviz_market_digest_close.*`; the same_morning warm-up file is left untouched.
 
 Homepage `$MARKET` prose — **not** `YYYY-MM-DD_finviz_digest.md` (quote-page headlines + ticker blurbs). Capture only. Not wired into tape_anchor / predict / #210.
 
 ## Theme Radar
 
-- **Prior close:** SPX +1.17% · Nasdaq +1.48% · Dow +0.43%
+- **Prior close:** SPX +3.19% · Nasdaq +4.14% · Dow +2.21%
 - **Oil:** —
-- **CPI / Fed-odds:** —
-- **Named leaders:** MU, AAPL, AMD, NVDA, JBL, WOR, XENE, STLA, LEN, MLKN
+- **CPI / Fed-odds:** 21.5% cut (21.5% after the company cut)
+- **Named leaders:** NVDA, ANT, ARM, WOLF, MU, MRNA, MRK, KMX, MLKN
 - **Next-session calendar:** housing no · retail no · Fed no
 - **Earnings slate:** —
 - **Geo / grain:** —
 
 ## Narrative
 
-**US stocks rose as a tech-led rebound lifted all major indexes on chip optimism tied to Apple-Micron deal and reported US-China export shift**
+**US stocks closed sharply higher in tech-led rebound as jobless claims fell ahead of $9T options expiration**
 
-- The S&P 500 rose 1.17% to 6,974.07, the Nasdaq Composite ($COMP) gained 1.48% to 23,448.50, the Dow Jones Industrial Average ($DJI) added 0.43% to 47,916.42, and the Russell 2000 (IWM) climbed 0.82% to 2,606.77, snapping a two-day losing streak with the biggest one-day advances since November 27.
-- The S&P 500 technology index ($SPX) climbed about 2.5% to lead the market, with nine of the 11 S&P 500 sectors finishing higher and consumer staples lagging.
-- Micron Technology (MU) jumped 7.9% after securing an $8.5 billion deal with Apple (AAPL) for US-made memory chips, with Micron also scheduled to report results before the open on December 17.
-- Advanced Micro Devices (AMD) rose 9.2% after a Chinese readout said President Trump offered more U.S. chip exports to China, while Nvidia (NVDA) gained 3.4% even as it canceled plans for 256-card RTX Pro 5500 systems for China and halted shipments of several AI chips.
-- Jabil (JBL) surged 21.0% after beating Q1 FY2027 earnings estimates by roughly 22%, reporting adjusted EPS of $4.96 on $12.55 billion in revenue and raising its 2027 outlook.
-- Worthington Enterprises (WOR) advanced 19.6% following a quarterly earnings beat.
-- Xenon Pharmaceuticals (XENE) soared 24.9% after positive Phase 3 trial results for its depression treatment candidate.
-- Stellantis (STLA) slid 9.6% after Bloomberg reported it is delaying year-end payments to at least four suppliers until 2027.
-- Lennar (LEN) missed Q4 estimates after the close, posting adjusted EPS of $0.79, 44.9% below consensus, on $7.65 billion in revenue, a 12.8% miss, sending its shares down about 7% in extended trading.
-- MillerKnoll (MLKN) dropped 18.4% after hours after cutting FY27 adjusted EPS guidance to $1.65–$1.85 as sales lagged.
+- S&P 500 ($SPX) rose 3.19% to 7,196.60, Nasdaq Composite ($COMP) climbed 4.14% to 24,420.18, Dow Jones Industrial Average ($DJI) gained 2.21% to 48,973.79, and Russell 2000 (IWM) added 2.34% to 2,667.86 in a broad advance
+- Technology led all sectors with a gain of more than 5.7% while consumer staples lagged with a 0.3% rise, and all 16 S&P sectors finished higher
+- Nvidia (NVDA) jumped 11.75% on reports Anthropic (ANT) is considering roughly $17 billion in chip purchases and after President Trump’s comments on expanding certain AI chip sales to China, alongside Senate Banking Committee testimony from Howard Lutnick on Nvidia (NVDA) export controls
+- Arm Holdings (ARM) rose 12.8% after announcing an AI agent collaboration with Anthropic (ANT)
+- Wolfspeed (WOLF) surged 36.7% on news of a strategic semiconductor development deal with Micron (MU)
+- Moderna (MRNA) climbed about 9.6% after it and Merck (MRK) said Phase 2 INTerpath-005 met its interim disease-free-survival threshold, supporting clinical program expansion
+- CarMax (KMX) advanced 13.9% after beating quarterly earnings estimates on pricing and inventory gains
+- MillerKnoll (MLKN) sank 21.5% after the company cut its fiscal-year guidance
+- Micron (MU) reported fiscal Q1 revenue of $63.61 billion, adjusted EPS of $39.93, and Q2 revenue guidance of $68 billion, all above expectations, but its shares fell roughly 8% in after-hours trading
+- Initial jobless claims fell to 181,000 for the week ended December 12, below the 194,000 consensus forecast, as traders looked ahead to Friday’s $9 trillion quarterly triple-witching options expiration
