@@ -1,6 +1,6 @@
 {
   "stage": "outcome",
-  "fetched_at": "2026-12-17T19:39:38.277849-05:00",
+  "fetched_at": "2026-12-17T20:08:32.620392-05:00",
   "fred": {
     "DGS30": {
       "available": true,
@@ -88,41 +88,41 @@
     "CL=F": {
       "available": true,
       "date": "2026-12-17",
-      "last": 80.53,
-      "pct_1d": 2.8
+      "last": 80.61,
+      "pct_1d": 2.9
     },
     "BZ=F": {
       "available": true,
       "date": "2026-12-17",
-      "last": 87.3,
-      "pct_1d": 1.3
+      "last": 87.31,
+      "pct_1d": 1.31
     },
     "GC=F": {
       "available": true,
       "date": "2026-12-17",
-      "last": 3706.3,
-      "pct_1d": 1.86
+      "last": 3718.2,
+      "pct_1d": 2.18
     },
     "DXY": {
       "available": true,
       "date": "2026-12-17",
       "source": "DX-Y.NYB",
-      "pct_1d": -0.55,
-      "pct_1m": 2.46
+      "pct_1d": -0.59,
+      "pct_1m": 2.42
     }
   },
   "futures": {
     "ES=F": {
       "available": true,
       "date": "2026-12-17",
-      "last": 7237.5,
-      "pct_1d": 3.8
+      "last": 7240.5,
+      "pct_1d": 3.85
     },
     "NQ=F": {
       "available": true,
       "date": "2026-12-17",
-      "last": 27469.5,
-      "pct_1d": 4.65
+      "last": 27505.5,
+      "pct_1d": 4.79
     }
   },
   "finviz_futures_tape": {
@@ -491,8 +491,8 @@
         "Nikkei": {
           "available": true,
           "date": "2026-12-18",
-          "last": 60577.12,
-          "pct_1d": 4.38
+          "last": 60711.61,
+          "pct_1d": 4.62
         },
         "Hang Seng": {
           "available": true,
@@ -509,17 +509,17 @@
         "Kospi": {
           "available": true,
           "date": "2026-12-18",
-          "last": 5174.8,
-          "pct_1d": 2.68
+          "last": 5205.35,
+          "pct_1d": 3.29
         },
         "ASX200": {
           "available": true,
           "date": "2026-12-18",
-          "last": 8769.0,
-          "pct_1d": 0.54
+          "last": 8776.5,
+          "pct_1d": 0.63
         }
       },
-      "composite_avg": 1.34
+      "composite_avg": 1.52
     },
     "europe": {
       "per_index": {
