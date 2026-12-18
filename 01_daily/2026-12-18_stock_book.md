@@ -1,6 +1,6 @@
 # Stock book — 2026-12-18
 
-_Generated 2026-12-18T11:48:56.087485-05:00_
+_Generated 2026-12-18T12:06:59.968004-05:00_
 
 This file is the **human read** of one run. CSV/JSON next to it are the machine files.
 
