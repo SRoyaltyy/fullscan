@@ -5,28 +5,28 @@
       "buy": [],
       "sell": [
         {
-          "ticker": "BTDR",
-          "score": -0.1377090168905088
-        },
-        {
           "ticker": "DKNG",
           "score": -0.23470901689050883
-        },
-        {
-          "ticker": "ARRY",
-          "score": -0.1387090168905088
-        },
-        {
-          "ticker": "ALKT",
-          "score": -0.1377090168905088
         },
         {
           "ticker": "SECZ",
           "score": -0.1377090168905088
         },
         {
+          "ticker": "ARRY",
+          "score": -0.1387090168905088
+        },
+        {
           "ticker": "FLUT",
           "score": -0.23470901689050883
+        },
+        {
+          "ticker": "BTDR",
+          "score": -0.1377090168905088
+        },
+        {
+          "ticker": "ALKT",
+          "score": -0.1377090168905088
         },
         {
           "ticker": "ENPH",
@@ -301,12 +301,12 @@
   },
   "buy_1d": [],
   "sell_1d": [
-    "BTDR",
     "DKNG",
-    "ARRY",
-    "ALKT",
     "SECZ",
+    "ARRY",
     "FLUT",
+    "BTDR",
+    "ALKT",
     "ENPH",
     "GTM"
   ]
