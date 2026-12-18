@@ -3,5 +3,15 @@
   "status": "missed_deadline",
   "observed_at": "2026-12-18T11:31:33.735940-05:00",
   "submit": false,
-  "standing": false
+  "standing": false,
+  "events": [
+    {
+      "at": "2026-12-18T13:11:02.135706-05:00",
+      "status": "missed_deadline",
+      "submit": false,
+      "standing": false,
+      "source": "run",
+      "note": "day record kept; no order sent"
+    }
+  ]
 }
