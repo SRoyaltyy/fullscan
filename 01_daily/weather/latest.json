@@ -1,6 +1,6 @@
 {
- "date": "2026-12-17",
- "generated_at": "2026-12-17T14:13:27.110826-05:00",
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T11:17:16.138693-05:00",
  "stance_vocabulary": [
   "favorable",
   "neutral",
@@ -8,29 +8,29 @@
   "unknown"
  ],
  "signals": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "risk": "unknown",
   "yields_score": null,
   "fed_score": null,
   "dollar_oil_score": null,
   "futures_score": null,
-  "yields": "flat",
+  "yields": "rising",
   "yields_source": "fred_dgs10",
-  "dgs10_delta_1d": -0.02,
-  "dgs10_current": 4.84,
-  "dollar": "soft",
+  "dgs10_delta_1d": 0.06,
+  "dgs10_current": 4.9,
+  "dollar": "strong",
   "dollar_source": "dxy",
-  "dxy_pct_1d": -0.44,
-  "vix_ratio": 0.916,
-  "vix_spot": 20.43,
-  "vix_delta_1d": -3.34,
+  "dxy_pct_1d": 0.31,
+  "vix_ratio": 0.874,
+  "vix_spot": 18.39,
+  "vix_delta_1d": -1.99,
   "vix_ratio_source": "vix/vix3m",
   "vix": "falling",
-  "oil_pct_1d": 3.01,
-  "oil": "rising",
+  "oil_pct_1d": -0.29,
+  "oil": "flat",
   "fear_greed": null,
   "fear_greed_label": null,
-  "regime_corr": 0.839,
+  "regime_corr": 0.933,
   "sectors": {
    "Basic Materials": {
     "score": 0.64,
@@ -315,14 +315,14 @@
   },
   "lev": {
    "high": {
-    "stance": "neutral",
-    "confidence": "low",
-    "why": "—"
+    "stance": "hostile",
+    "confidence": "medium",
+    "why": "yields rising — leverage amplifies the downside [factors + general]"
    },
    "low": {
-    "stance": "neutral",
+    "stance": "favorable",
     "confidence": "low",
-    "why": "—"
+    "why": "balance-sheet strength preferred in stress"
    },
    "mid": {
     "stance": "neutral",
@@ -337,14 +337,14 @@
   },
   "style": {
    "growth": {
-    "stance": "neutral",
-    "confidence": "low",
-    "why": "yields flat/unknown"
+    "stance": "hostile",
+    "confidence": "medium",
+    "why": "yields rising — long-duration growth de-rates [factor: Bond yields]"
    },
    "value": {
-    "stance": "neutral",
-    "confidence": "low",
-    "why": "yields flat/unknown"
+    "stance": "favorable",
+    "confidence": "medium",
+    "why": "rising yields/reflation favors value & cyclicals [factor: Bond yields]"
    },
    "blend": {
     "stance": "neutral",
