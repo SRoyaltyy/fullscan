@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T19:36:45.017289-05:00",
+  "timezone": "America/New_York",
+  "source": "live",
+  "source_url": "https://finviz.com/",
+  "archive_snapshot_ts": null,
+  "archive_snapshot_at": null,
+  "archive_url": null,
+  "clock_legal": true,
+  "clock_same_morning": false,
+  "clock_use": "next_open",
+  "clock_legal_for": "2026-12-18",
+  "capture_slot": "close",
+  "clock_rule": "Live post-close answer-key (~16:05 ET). Always next_open for the NEXT session (2026-12-18) — never same_morning. Writes *_finviz_market_digest_close.* only. Capture only — not tape_anchor / predict / #210.",
+  "kind": "finviz_homepage_market_digest_close",
+  "represents": "Finviz homepage post-close answer-key. clock_use is always next_open; clock_legal_for is the next NYSE session. Lives at *_finviz_market_digest_close.*. Does not replace the same_morning warm-up file. Not quote-page ticker blurbs.",
+  "error": null,
+  "headline": "US stocks closed sharply higher in tech-led rebound as jobless claims fell ahead of $9T options expiration",
+  "raw_text": "- S&P 500 ($SPX) rose 3.19% to 7,196.60, Nasdaq Composite ($COMP) climbed 4.14% to 24,420.18, Dow Jones Industrial Average ($DJI) gained 2.21% to 48,973.79, and Russell 2000 (IWM) added 2.34% to 2,667.86 in a broad advance\n- Technology led all sectors with a gain of more than 5.7% while consumer staples lagged with a 0.3% rise, and all 16 S&P sectors finished higher\n- Nvidia (NVDA) jumped 11.75% on reports Anthropic (ANT) is considering roughly $17 billion in chip purchases and after President Trump’s comments on expanding certain AI chip sales to China, alongside Senate Banking Committee testimony from Howard Lutnick on Nvidia (NVDA) export controls\n- Arm Holdings (ARM) rose 12.8% after announcing an AI agent collaboration with Anthropic (ANT)\n- Wolfspeed (WOLF) surged 36.7% on news of a strategic semiconductor development deal with Micron (MU)\n- Moderna (MRNA) climbed about 9.6% after it and Merck (MRK) said Phase 2 INTerpath-005 met its interim disease-free-survival threshold, supporting clinical program expansion\n- CarMax (KMX) advanced 13.9% after beating quarterly earnings estimates on pricing and inventory gains\n- MillerKnoll (MLKN) sank 21.5% after the company cut its fiscal-year guidance\n- Micron (MU) reported fiscal Q1 revenue of $63.61 billion, adjusted EPS of $39.93, and Q2 revenue guidance of $68 billion, all above expectations, but its shares fell roughly 8% in after-hours trading\n- Initial jobless claims fell to 181,000 for the week ended December 12, below the 194,000 consensus forecast, as traders looked ahead to Friday’s $9 trillion quarterly triple-witching options expiration",
+  "raw_summary_md": "- **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) rose **3.19%** to 7,196.60, **Nasdaq Composite** ([$COMP](https://finviz.com/index/COMP?p=d)) climbed 4.14% to 24,420.18, **Dow Jones Industrial Average** ([$DJI](https://finviz.com/index/DJI?p=d)) gained 2.21% to 48,973.79, and **Russell 2000** ([IWM](https://finviz.com/quote?t=IWM)) added 2.34% to 2,667.86 in a broad advance\n- Technology led all sectors with a gain of **more than 5.7%** while consumer staples lagged with a 0.3% rise, and all 16 S&P sectors finished higher\n- **Nvidia** ([NVDA](https://finviz.com/quote?t=NVDA)) jumped **11.75%** on reports **Anthropic** ([ANT](https://finviz.com/quote?t=ANT)) is considering **roughly $17 billion** in chip purchases and after President Trump’s comments on expanding certain **AI chip sales to China**, alongside Senate Banking Committee testimony from Howard Lutnick on **Nvidia** ([NVDA](https://finviz.com/quote?t=NVDA)) export controls\n- **Arm Holdings** ([ARM](https://finviz.com/quote?t=ARM)) rose **12.8%** after announcing an **AI agent collaboration** with **Anthropic** ([ANT](https://finviz.com/quote?t=ANT))\n- **Wolfspeed** ([WOLF](https://finviz.com/quote?t=WOLF)) surged **36.7%** on news of a strategic semiconductor development deal with **Micron** ([MU](https://finviz.com/quote?t=MU))\n- **Moderna** ([MRNA](https://finviz.com/quote?t=MRNA)) climbed **about 9.6%** after it and **Merck** ([MRK](https://finviz.com/quote?t=MRK)) said Phase 2 INTerpath-005 **met its interim disease-free-survival threshold**, supporting clinical program expansion\n- **CarMax** ([KMX](https://finviz.com/quote?t=KMX)) advanced **13.9%** after beating quarterly earnings estimates on pricing and inventory gains\n- **MillerKnoll** ([MLKN](https://finviz.com/quote?t=MLKN)) sank **21.5%** after the company cut its fiscal-year guidance\n- **Micron** ([MU](https://finviz.com/quote?t=MU)) reported fiscal Q1 revenue of $63.61 billion, adjusted EPS of $39.93, and Q2 revenue guidance of $68 billion, all above expectations, but its shares **fell roughly 8%** in after-hours trading\n- Initial jobless claims fell to **181,000** for the week ended December 12, below the 194,000 consensus forecast, as traders looked ahead to Friday’s $9 trillion quarterly triple-witching options expiration",
+  "index_moves": [
+    {
+      "name": "S&P 500",
+      "code": "SPX",
+      "change_pct": 3.19,
+      "verb": "rose"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "code": "COMP",
+      "change_pct": 4.14,
+      "verb": "climbed"
+    },
+    {
+      "name": "Dow Jones Industrial Average",
+      "code": "DJI",
+      "change_pct": 2.21,
+      "verb": "gained"
+    },
+    {
+      "name": "Russell 2000",
+      "code": "RUT",
+      "change_pct": 2.34,
+      "verb": "added"
+    }
+  ],
+  "oil": null,
+  "cpi": null,
+  "fed_odds": {
+    "pct": 21.5,
+    "action": "cut",
+    "text": "21.5% after the company cut"
+  },
+  "named_tickers": [
+    "NVDA",
+    "ANT",
+    "ARM",
+    "WOLF",
+    "MU",
+    "MRNA",
+    "MRK",
+    "KMX",
+    "MLKN"
+  ],
+  "named_leaders": [
+    "NVDA",
+    "ANT",
+    "ARM",
+    "WOLF",
+    "MU",
+    "MRNA",
+    "MRK",
+    "KMX",
+    "MLKN"
+  ],
+  "calendar": [
+    "Initial jobless claims fell to 181,000 for the week ended December 12, below the 194,000 consensus forecast, as traders looked ahead to Friday’s $9 trillion quarterly triple-witching options expiration"
+  ],
+  "prior_close": {
+    "spx": 3.19,
+    "nasdaq": 4.14,
+    "dow": 2.21
+  },
+  "cpi_fed": {
+    "cpi": null,
+    "fed_odds": {
+      "pct": 21.5,
+      "action": "cut",
+      "text": "21.5% after the company cut"
+    }
+  },
+  "next_session_calendar": {
+    "housing": false,
+    "retail": false,
+    "fed": false,
+    "bullets": [],
+    "text": ""
+  },
+  "earnings_slate": {
+    "tickers": [],
+    "text": ""
+  },
+  "geo_grain": {
+    "geo": false,
+    "grain": false,
+    "flags": [],
+    "text": ""
+  },
+  "finviz_id": 371132,
+  "finviz_ticker": "$MARKET",
+  "finviz_published_at": "2026-12-17T19:07:11.51",
+  "finviz_source": "market_summary",
+  "finviz_sentiment": "bad"
+}
