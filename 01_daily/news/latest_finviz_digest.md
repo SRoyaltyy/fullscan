@@ -1,12 +1,12 @@
-# Finviz Daily Digest — 2026-12-17
+# Finviz Daily Digest — 2026-12-18
 
-_Generated 2026-12-18T01:37:07.887412-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
+_Generated 2026-12-19T01:13:29.828099-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
 
 ## Major indices (live quote page)
 
-- **S&P 500 (SPY)**: Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce  NVDA, MU, MRNA, GOOG In Focus
-- **Nasdaq-100 (QQQ)**: Balchunas Likens Bitcoin ETF Slump to QQQ in 2002 as Fed Rattles Stocks
-- **Dow Jones (DIA)**: Pre-Markets Up Amid Plethora of Economic Data
+- **S&P 500 (SPY)**: US Stock Indices End Week Higher Amid Rebound In AI Trade ANT, BB, MSFT, NKE In Focus
+- **Nasdaq-100 (QQQ)**: US Stock Indices End Week Higher Amid Rebound In AI Trade ANT, BB, MSFT, NKE In Focus
+- **Dow Jones (DIA)**: US Stock Indices End Week Higher Amid Rebound In AI Trade ANT, BB, MSFT, NKE In Focus
 - **Russell 2000 (IWM)**: Autocallable ETFs: 15% Yields, But What's the Catch?
 
 ## High-signal ticker digests (ranked)
