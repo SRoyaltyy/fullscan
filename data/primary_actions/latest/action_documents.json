@@ -1,5 +1,125 @@
 [
   {
+    "title": "DCPD-202600750 - Remarks in an Exchange With Reporters After Voting in West Palm Beach, Florida",
+    "url": "https://www.govinfo.gov/app/details/DCPD-202600750",
+    "native_id": "DCPD-202600750",
+    "published_at": "2026-12-18T21:05:00+00:00",
+    "published_raw": "Fri, 18 Dec 2026 21:05:00 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "presidential_document",
+      "document_stage": "presidential_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Compilation of Presidential Documents",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-dcpd",
+    "n": 17380,
+    "first_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "source_ids": [
+      "us-govinfo-dcpd"
+    ]
+  },
+  {
+    "title": "DCPD-202600752 - Remarks and an Exchange With Reporters Prior to Departure From Joint Base Andrews, Maryland",
+    "url": "https://www.govinfo.gov/app/details/DCPD-202600752",
+    "native_id": "DCPD-202600752",
+    "published_at": "2026-12-18T21:00:02+00:00",
+    "published_raw": "Fri, 18 Dec 2026 21:00:02 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "presidential_document",
+      "document_stage": "presidential_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Compilation of Presidential Documents",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-dcpd",
+    "n": 17379,
+    "first_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "source_ids": [
+      "us-govinfo-dcpd"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 160 - Skills-Based Federal Contracting Act of 2025",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ160",
+    "native_id": "PLAW-119publ160",
+    "published_at": "2026-12-18T20:26:00+00:00",
+    "published_raw": "Fri, 18 Dec 2026 20:26:00 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 17378,
+    "first_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 157 - Recovery of Stolen Checks Act",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ157",
+    "native_id": "PLAW-119publ157",
+    "published_at": "2026-12-18T20:26:00+00:00",
+    "published_raw": "Fri, 18 Dec 2026 20:26:00 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 17377,
+    "first_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 158 - Expanding Access to Capital for Rural Job Creators Act",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ158",
+    "native_id": "PLAW-119publ158",
+    "published_at": "2026-12-18T20:26:00+00:00",
+    "published_raw": "Fri, 18 Dec 2026 20:26:00 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 17376,
+    "first_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
     "title": "UK-Singapore trade agreement documents",
     "url": "https://www.gov.uk/government/publications/uk-singapore-trade-agreement-documents",
     "native_id": "/government/publications/uk-singapore-trade-agreement-documents",
@@ -23,7 +143,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 17275,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -52,7 +172,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16958,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -81,7 +201,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 17276,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -110,7 +230,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 17277,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -140,7 +260,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 17278,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -169,7 +289,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16563,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -198,7 +318,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 17279,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -228,7 +348,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17245,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -258,7 +378,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17243,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -288,7 +408,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17238,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -319,7 +439,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17235,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -350,7 +470,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17232,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -380,7 +500,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17231,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -411,7 +531,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17228,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -442,7 +562,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17222,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -473,7 +593,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17200,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -503,7 +623,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17194,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -533,7 +653,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17173,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -563,7 +683,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17172,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -593,7 +713,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17171,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -623,7 +743,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17170,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -654,7 +774,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17169,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -685,7 +805,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17168,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -709,7 +829,7 @@
     "primary_source_id": "us-govinfo-plaw",
     "n": 15021,
     "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-govinfo-plaw"
     ]
@@ -733,7 +853,7 @@
     "primary_source_id": "us-govinfo-plaw",
     "n": 15020,
     "first_seen": "2026-12-10T04:11:46.804108+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-govinfo-plaw"
     ]
@@ -757,7 +877,7 @@
     "primary_source_id": "us-govinfo-dcpd",
     "n": 17118,
     "first_seen": "2026-12-18T06:39:36.260164+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-govinfo-dcpd"
     ]
@@ -781,7 +901,7 @@
     "primary_source_id": "us-govinfo-dcpd",
     "n": 2481,
     "first_seen": "2026-10-16T05:53:15.995133+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-govinfo-dcpd"
     ]
@@ -810,7 +930,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 8512,
     "first_seen": "2026-11-04T20:26:55.940049+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -839,7 +959,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16957,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -868,7 +988,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 5623,
     "first_seen": "2026-10-20T18:00:04.951908+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -897,7 +1017,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16959,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -926,7 +1046,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 4,
     "first_seen": "2026-10-15T10:17:11.133023+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -955,7 +1075,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16960,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -984,7 +1104,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16961,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1008,7 +1128,7 @@
     "primary_source_id": "us-govinfo-plaw",
     "n": 6845,
     "first_seen": "2026-10-27T18:43:32.673853+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-govinfo-plaw"
     ]
@@ -1032,7 +1152,7 @@
     "primary_source_id": "us-govinfo-plaw",
     "n": 6844,
     "first_seen": "2026-10-27T18:43:32.673853+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-govinfo-plaw"
     ]
@@ -1063,7 +1183,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16956,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1094,7 +1214,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16925,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1124,7 +1244,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16901,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1154,7 +1274,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16898,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1184,7 +1304,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16891,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1215,7 +1335,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16890,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1245,7 +1365,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16870,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1275,7 +1395,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16869,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1305,7 +1425,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16868,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1336,7 +1456,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16846,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1366,7 +1486,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16845,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1390,7 +1510,7 @@
     "primary_source_id": "us-govinfo-dcpd",
     "n": 16652,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-govinfo-dcpd"
     ]
@@ -1414,7 +1534,7 @@
     "primary_source_id": "us-govinfo-dcpd",
     "n": 16651,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-govinfo-dcpd"
     ]
@@ -1438,7 +1558,7 @@
     "primary_source_id": "us-govinfo-dcpd",
     "n": 16650,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-govinfo-dcpd"
     ]
@@ -1462,7 +1582,7 @@
     "primary_source_id": "us-govinfo-dcpd",
     "n": 16649,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-govinfo-dcpd"
     ]
@@ -1486,7 +1606,7 @@
     "primary_source_id": "us-govinfo-dcpd",
     "n": 2477,
     "first_seen": "2026-10-16T05:53:15.995133+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-govinfo-dcpd"
     ]
@@ -1510,7 +1630,7 @@
     "primary_source_id": "us-govinfo-dcpd",
     "n": 2475,
     "first_seen": "2026-10-16T05:53:15.995133+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "us-govinfo-dcpd"
     ]
@@ -1539,7 +1659,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16561,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1568,7 +1688,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16562,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1597,7 +1717,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 6307,
     "first_seen": "2026-10-23T17:53:51.765604+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1626,7 +1746,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16564,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1655,7 +1775,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 3303,
     "first_seen": "2026-10-16T10:36:18.842579+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1684,7 +1804,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 5610,
     "first_seen": "2026-10-20T18:00:04.951908+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1713,7 +1833,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 5609,
     "first_seen": "2026-10-20T18:00:04.951908+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1742,7 +1862,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16565,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1771,7 +1891,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 13201,
     "first_seen": "2026-12-01T03:54:14.315486+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1800,7 +1920,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16566,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1829,7 +1949,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16573,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1858,7 +1978,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16572,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1887,7 +2007,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16571,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1916,7 +2036,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16570,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1945,7 +2065,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16569,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1974,7 +2094,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16568,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2003,7 +2123,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16567,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2032,7 +2152,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 5,
     "first_seen": "2026-10-15T10:17:11.133023+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2061,7 +2181,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16588,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2090,7 +2210,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16587,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2119,7 +2239,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16586,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2148,7 +2268,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16585,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2177,7 +2297,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16584,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2206,7 +2326,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16583,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2235,7 +2355,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16582,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2264,7 +2384,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16581,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2293,7 +2413,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16580,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2322,7 +2442,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16579,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2351,7 +2471,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16578,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2380,7 +2500,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16577,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2409,7 +2529,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16576,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2438,7 +2558,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16575,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2467,7 +2587,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16574,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2496,7 +2616,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16596,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2525,7 +2645,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16595,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2554,7 +2674,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16594,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2583,7 +2703,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16593,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2612,7 +2732,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16592,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2641,7 +2761,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16591,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2670,7 +2790,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16590,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2699,7 +2819,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16589,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2728,7 +2848,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16605,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2757,7 +2877,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16604,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2786,7 +2906,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16603,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2815,7 +2935,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16602,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2844,7 +2964,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16601,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2873,7 +2993,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16600,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2902,7 +3022,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16599,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2931,7 +3051,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16598,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2960,7 +3080,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16597,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2989,7 +3109,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 7114,
     "first_seen": "2026-10-28T19:21:07.640451+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -3018,7 +3138,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16609,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -3047,7 +3167,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16608,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -3076,7 +3196,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16607,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -3105,7 +3225,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16606,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -3134,7 +3254,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 8073,
     "first_seen": "2026-11-02T22:20:55.750782+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -3163,249 +3283,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 16610,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Safety Zones; Annual Events in the Captain of the Port Eastern Great Lakes Zone",
-    "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25560/safety-zones-annual-events-in-the-captain-of-the-port-eastern-great-lakes-zone",
-    "native_id": "2026-25560",
-    "published_at": "2026-12-16T00:00:00+00:00",
-    "published_raw": "2026-12-16",
-    "document_type": "Rule",
-    "issuer": "Homeland Security Department; Coast Guard",
-    "issuer_ids": [
-      "us-fr:227",
-      "us-fr:53"
-    ],
-    "summary": "The Coast Guard will enforce the safety zone for the City of North Tonawanda NYE Fireworks held on December 31, 2026, on the Erie Canal, North Tonawanda, NY. This action is necessary and intended to protect the safety of life and property on navigable waters prior to, during, and immediately after the event. During the enforcement period, no person or vessel may enter the safety zone without the permission of the Captain of the Port (COTP) Eastern Great Lakes or their designated representative.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25560.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Homeland Security Department; Coast Guard",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 16533,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Amendment of Restricted Area R-5801 and Revocation of R-5803; Chambersburg, PA",
-    "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25561/amendment-of-restricted-area-r-5801-and-revocation-of-r-5803-chambersburg-pa",
-    "native_id": "2026-25561",
-    "published_at": "2026-12-16T00:00:00+00:00",
-    "published_raw": "2026-12-16",
-    "document_type": "Rule",
-    "issuer": "Transportation Department; Federal Aviation Administration",
-    "issuer_ids": [
-      "us-fr:492",
-      "us-fr:159"
-    ],
-    "summary": "This action amends restricted area R-5801 at United States (U.S.) Army, Letterkenny Army Depot (LEAD), Chambersburg, PA by expanding the time of designation for R-5801 to include Saturdays from 0800-1600 local time. This action also adds a controlling agency description to both R-5801 and R-5803. This action does not revoke restricted area R-5803 as proposed in the notice of proposed rulemaking (NPRM).",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25561.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Transportation Department; Federal Aviation Administration",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 16532,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Safety Zone; Southern California Annual Firework Events for the Los Angeles-Long Beach Captain of the Port Zone",
-    "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25587/safety-zone-southern-california-annual-firework-events-for-the-los-angeles-long-beach-captain-of-the",
-    "native_id": "2026-25587",
-    "published_at": "2026-12-16T00:00:00+00:00",
-    "published_raw": "2026-12-16",
-    "document_type": "Rule",
-    "issuer": "Homeland Security Department; Coast Guard",
-    "issuer_ids": [
-      "us-fr:227",
-      "us-fr:53"
-    ],
-    "summary": "The Coast Guard is amending the regulations for the Southern California Firework Events for Los Angeles-Long Beach Captain of the Port Zone Annual Safety Zones. This amendment will add eight new events, update thirteen events, and remove two events. The safety zones are needed to protect waterways users during annually occurring fireworks displays and keep them clear of potentially harmful debris within the fallout zone. This rulemaking would prohibit persons and vessels from entering, transiting through, or loitering within the safety zones unless specifically authorized by the Captain of the Port Los Angeles-Long Beach.",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25587.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Homeland Security Department; Coast Guard",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 16506,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Lake America Technical Amendment",
-    "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25631/lake-america-technical-amendment",
-    "native_id": "2026-25631",
-    "published_at": "2026-12-16T00:00:00+00:00",
-    "published_raw": "2026-12-16",
-    "document_type": "Rule",
-    "issuer": "Homeland Security Department; Coast Guard",
-    "issuer_ids": [
-      "us-fr:227",
-      "us-fr:53"
-    ],
-    "summary": "In keeping with the Executive Order titled \"Honoring the American History of the Great Lakes and Renaming Lake Ontario as Lake America,\" the Coast Guard is amending its regulations to update the name of \"Lake Ontario\" to \"Lake America.\"",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25631.pdf",
-    "source_metadata": {
-      "document_type": "Rule",
-      "document_stage": "final_rule_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Homeland Security Department; Coast Guard",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 16470,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Establishing the National Compact To Defeat Violent Crime",
-    "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25680/establishing-the-national-compact-to-defeat-violent-crime",
-    "native_id": "2026-25680",
-    "published_at": "2026-12-16T00:00:00+00:00",
-    "published_raw": "2026-12-16",
-    "document_type": "Presidential Document",
-    "issuer": "Executive Office of the President",
-    "issuer_ids": [
-      "us-fr:538"
-    ],
-    "summary": "",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25680.pdf",
-    "source_metadata": {
-      "document_type": "Presidential Document",
-      "document_stage": "presidential_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Executive Office of the President",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 16467,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Authorizing the General Services Administration To Construct, Maintain, and Operate the Douglas Commercial Land Port of Entry",
-    "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25681/authorizing-the-general-services-administration-to-construct-maintain-and-operate-the-douglas",
-    "native_id": "2026-25681",
-    "published_at": "2026-12-16T00:00:00+00:00",
-    "published_raw": "2026-12-16",
-    "document_type": "Presidential Document",
-    "issuer": "Executive Office of the President",
-    "issuer_ids": [
-      "us-fr:538"
-    ],
-    "summary": "",
-    "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25681.pdf",
-    "source_metadata": {
-      "document_type": "Presidential Document",
-      "document_stage": "presidential_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Executive Office of the President",
-      "jurisdiction": "US",
-      "family": "rules_notices_and_presidential_documents"
-    },
-    "primary_source_id": "us-federal-register",
-    "n": 16466,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
-    "source_ids": [
-      "us-federal-register"
-    ]
-  },
-  {
-    "title": "Acquisition of Orrell Energy Storage Limited by Equinox BESS Holdings 1 Limited",
-    "url": "https://www.gov.uk/government/publications/acquisition-of-orrell-energy-storage-limited-by-equinox-bess-holdings-1-limited",
-    "native_id": "/government/publications/acquisition-of-orrell-energy-storage-limited-by-equinox-bess-holdings-1-limited",
-    "published_at": "2026-12-15T18:45:38+00:00",
-    "published_raw": "2026-12-15T18:45:38Z",
-    "document_type": "decision",
-    "issuer": "Cabinet Office",
-    "issuer_ids": [
-      "uk-gov:cabinet-office"
-    ],
-    "summary": "Acquisition of Orrell Energy Storage Limited by Equinox BESS Holdings 1 Limited: notice of final order",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Cabinet Office",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 16316,
-    "first_seen": "2026-12-16T06:35:10.522088+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Acquisition of Cockenzie Storage B Limited by Cockenzie B HoldCo UK Limited",
-    "url": "https://www.gov.uk/government/publications/acquisition-of-cockenzie-storage-b-limited-by-cockenzie-b-holdco-uk-limited",
-    "native_id": "/government/publications/acquisition-of-cockenzie-storage-b-limited-by-cockenzie-b-holdco-uk-limited",
-    "published_at": "2026-12-15T18:44:53+00:00",
-    "published_raw": "2026-12-15T18:44:53Z",
-    "document_type": "decision",
-    "issuer": "Cabinet Office",
-    "issuer_ids": [
-      "uk-gov:cabinet-office"
-    ],
-    "summary": "Acquisition of Cockenzie Storage B Limited by Cockenzie B HoldCo UK Limited: notice of final order",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Cabinet Office",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 16317,
-    "first_seen": "2026-12-16T06:35:10.522088+00:00",
-    "last_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-19T06:15:45.059255+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
