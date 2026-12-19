@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T19:34:01.569948-05:00",
+  "timezone": "America/New_York",
+  "source": "live",
+  "source_url": "https://finviz.com/",
+  "archive_snapshot_ts": null,
+  "archive_snapshot_at": null,
+  "archive_url": null,
+  "clock_legal": true,
+  "clock_same_morning": false,
+  "clock_use": "next_open",
+  "clock_legal_for": "2026-12-21",
+  "capture_slot": "close",
+  "clock_rule": "Live post-close answer-key (~16:05 ET). Always next_open for the NEXT session (2026-12-21) — never same_morning. Writes *_finviz_market_digest_close.* only. Capture only — not tape_anchor / predict / #210.",
+  "kind": "finviz_homepage_market_digest_close",
+  "represents": "Finviz homepage post-close answer-key. clock_use is always next_open; clock_legal_for is the next NYSE session. Lives at *_finviz_market_digest_close.*. Does not replace the same_morning warm-up file. Not quote-page ticker blurbs.",
+  "error": null,
+  "headline": "US stocks closed higher for a third session as consumer confidence hit a 10‑month high and all S&P sectors advanced into triple‑witching expiration",
+  "raw_text": "- The S&P 500 ($SPX) rose 1.46% to 7,301.33, the Dow Jones ($DJI) gained 1.23% (600.84 points) to 49,574.63, and the Nasdaq ($COMP) climbed 1.92% to 24,888.18, marking the best three-day advance for the S&P and Nasdaq ($COMP) since April 2025 and lifting them 5.9% and 7.7% from Tuesday’s close, with the Nasdaq ($COMP) exiting correction territory.\n- Triple‑witching options expiration coincided with improving risk appetite after US consumer confidence hit a 10‑month high, beating forecasts.\n- All 11 S&P 500 ($SPX) sectors advanced, led by communication services up about 3.8%, with technology buoyed by Apple (AAPL) rising roughly 2.8% and Microsoft (MSFT) up 3.0%.\n- Micron Technology (MU) fell 6.22% to $806.37 despite a record quarterly revenue beat of $63.61 billion, as management’s warnings on US export curbs, weaker China demand, and data‑center limits overshadowed results and dragged Sandisk (SNDK) down 4.38%.\n- Nike (NKE) slid 6.65% after its CFO warned of a $4 billion revenue loss over the next 12 months and quarterly revenue fell 11%, with China softness and planned cost cuts cited.\n- Anthropic (ANT) jumped 12.8% to $155.07, pushing its market value above $2 trillion in its final session before joining the Nasdaq ($COMP)‑100.\n- CrowdStrike (CRWD) gained 5.8% after Wells Fargo raised its price target in a 2027 software-sector outlook, while BlackBerry (BB) rallied about 8.6% after reporting fiscal Q3 revenue of $163.7 million and raising its FY2027 outlook.\n- New York Fed President John Williams said AI‑driven inflation pressures would likely require higher interest rates.\n- Carnival (CCL)’s earnings beat lifted Norwegian Cruise Line Holdings (NCLH) by about 7.0%.\n- Small-cap ATPC (ATPC) surged more than 40% after hours after seeking to withdraw its $200 million S-3 shelf registration, while Progress Software (PRGS) dropped about 22% on weak preliminary results.",
+  "raw_summary_md": "- The **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) rose 1.46% to 7,301.33, the **Dow Jones** ([$DJI](https://finviz.com/index/DJI?p=d)) gained 1.23% (600.84 points) to 49,574.63, and the **Nasdaq** ([$COMP](https://finviz.com/index/COMP?p=d)) climbed 1.92% to 24,888.18, marking the **best three-day advance** for the S&P and **Nasdaq** ([$COMP](https://finviz.com/index/COMP?p=d)) since April 2025 and lifting them 5.9% and 7.7% from Tuesday’s close, with the **Nasdaq** ([$COMP](https://finviz.com/index/COMP?p=d)) **exiting correction territory**.\n- Triple‑witching options expiration coincided with improving risk appetite after US consumer confidence hit a 10‑month high, **beating forecasts**.\n- All 11 **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) sectors advanced, led by communication services up about **3.8%**, with technology buoyed by **Apple** ([AAPL](https://finviz.com/quote?t=AAPL)) rising roughly 2.8% and **Microsoft** ([MSFT](https://finviz.com/quote?t=MSFT)) up 3.0%.\n- **Micron Technology** ([MU](https://finviz.com/quote?t=MU)) **fell 6.22%** to $806.37 despite a record quarterly revenue beat of $63.61 billion, as management’s warnings on **US export curbs**, weaker China demand, and data‑center limits overshadowed results and dragged **Sandisk** ([SNDK](https://finviz.com/quote?t=SNDK)) down 4.38%.\n- **Nike** ([NKE](https://finviz.com/quote?t=NKE)) **slid 6.65%** after its CFO warned of a **$4 billion revenue loss** over the next 12 months and quarterly revenue fell 11%, with China softness and planned cost cuts cited.\n- **Anthropic** ([ANT](https://finviz.com/quote?t=ANT)) **jumped 12.8%** to $155.07, pushing its market value **above $2 trillion** in its final session before joining the **Nasdaq** ([$COMP](https://finviz.com/index/COMP?p=d))‑100.\n- **CrowdStrike** ([CRWD](https://finviz.com/quote?t=CRWD)) gained 5.8% after Wells Fargo **raised its price target** in a 2027 software-sector outlook, while **BlackBerry** ([BB](https://finviz.com/quote?t=BB)) rallied about 8.6% after reporting fiscal Q3 revenue of $163.7 million and **raising its FY2027 outlook**.\n- New York Fed President John Williams said AI‑driven inflation pressures would likely require **higher interest rates**.\n- **Carnival** ([CCL](https://finviz.com/quote?t=CCL))’s **earnings beat** lifted **Norwegian Cruise Line Holdings** ([NCLH](https://finviz.com/quote?t=NCLH)) by **about 7.0%**.\n- Small-cap **ATPC** ([ATPC](https://finviz.com/quote?t=ATPC)) surged **more than 40%** after hours after seeking to withdraw its $200 million S-3 shelf registration, while **Progress Software** ([PRGS](https://finviz.com/quote?t=PRGS)) **dropped about 22%** on **weak preliminary results**.",
+  "index_moves": [
+    {
+      "name": "S&P 500",
+      "code": "SPX",
+      "change_pct": 1.46,
+      "verb": "rose"
+    },
+    {
+      "name": "Dow Jones",
+      "code": "DJI",
+      "change_pct": 1.23,
+      "verb": "gained"
+    },
+    {
+      "name": "Nasdaq",
+      "code": "COMP",
+      "change_pct": 1.92,
+      "verb": "climbed"
+    }
+  ],
+  "oil": null,
+  "cpi": null,
+  "fed_odds": null,
+  "named_tickers": [
+    "AAPL",
+    "MSFT",
+    "MU",
+    "SNDK",
+    "NKE",
+    "ANT",
+    "CRWD",
+    "BB",
+    "CCL",
+    "NCLH",
+    "ATPC",
+    "PRGS"
+  ],
+  "named_leaders": [
+    "AAPL",
+    "MSFT",
+    "MU",
+    "SNDK",
+    "NKE",
+    "ANT",
+    "CRWD",
+    "BB",
+    "CCL",
+    "NCLH",
+    "ATPC",
+    "PRGS"
+  ],
+  "calendar": [
+    "The S&P 500 ($SPX) rose 1.46% to 7,301.33, the Dow Jones ($DJI) gained 1.23% (600.84 points) to 49,574.63, and the Nasdaq ($COMP) climbed 1.92% to 24,888.18, marking the best three-day advance for the S&P and Nasdaq ($COMP) since April 2025 and lifting them 5.9% and 7.7% from Tuesday’s close, with the Nasdaq ($COMP) exiting correction territory."
+  ],
+  "prior_close": {
+    "spx": 1.46,
+    "nasdaq": 1.92,
+    "dow": 1.23
+  },
+  "cpi_fed": {
+    "cpi": null,
+    "fed_odds": null
+  },
+  "next_session_calendar": {
+    "housing": false,
+    "retail": false,
+    "fed": true,
+    "bullets": [
+      "The S&P 500 ($SPX) rose 1.46% to 7,301.33, the Dow Jones ($DJI) gained 1.23% (600.84 points) to 49,574.63, and the Nasdaq ($COMP) climbed 1.92% to 24,888.18, marking the best three-day advance for the S&P and Nasdaq ($COMP) since April 2025 and lifting them 5.9% and 7.7% from Tuesday’s close, with the Nasdaq ($COMP) exiting correction territory."
+    ],
+    "text": "The S&P 500 ($SPX) rose 1.46% to 7,301.33, the Dow Jones ($DJI) gained 1.23% (600.84 points) to 49,574.63, and the Nasdaq ($COMP) climbed 1.92% to 24,888.18, marking the best three-day advance for the S&P and Nasdaq ($COMP) since April 2025 and lifting them 5.9% and 7.7% from Tuesday’s close, with the Nasdaq ($COMP) exiting correction territory."
+  },
+  "earnings_slate": {
+    "tickers": [],
+    "text": ""
+  },
+  "geo_grain": {
+    "geo": false,
+    "grain": false,
+    "flags": [],
+    "text": ""
+  },
+  "finviz_id": 372135,
+  "finviz_ticker": "$MARKET",
+  "finviz_published_at": "2026-12-18T19:07:35.607",
+  "finviz_source": "market_summary",
+  "finviz_sentiment": "good"
+}
