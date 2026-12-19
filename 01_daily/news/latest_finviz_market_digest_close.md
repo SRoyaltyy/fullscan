@@ -1,46 +1,47 @@
-# Finviz homepage market digest (close) — 2026-12-17
+# Finviz homepage market digest (close) — 2026-12-18
 
-**Generated:** 2026-12-17T19:36:45.017289-05:00 (America/New_York)
+**Generated:** 2026-12-18T19:34:01.569948-05:00 (America/New_York)
 **Source:** `live`
-**Banner:** US stocks closed sharply higher in tech-led rebound as jobless claims fell ahead of $9T options expiration
-**Prior close:** SPX +3.19%  Nasdaq +4.14%  Dow +2.21%
-**SPX:** +3.19%  **Nasdaq:** +4.14%  **Dow:** +2.21%
+**Banner:** US stocks closed higher for a third session as consumer confidence hit a 10‑month high and all S&P sectors advanced into triple‑witching expiration
+**Prior close:** SPX +1.46%  Nasdaq +1.92%  Dow +1.23%
+**SPX:** +1.46%  **Nasdaq:** +1.92%  **Dow:** +1.23%
 **Oil:** —
-**CPI/Fed:** 21.5% cut (21.5% after the company cut)
-**Leaders:** NVDA, ANT, ARM, WOLF, MU, MRNA, MRK, KMX, MLKN
-**Next session:** housing no · retail no · Fed no
+**CPI/Fed:** —
+**Leaders:** AAPL, MSFT, MU, SNDK, NKE, ANT, CRWD, BB, CCL, NCLH, ATPC, PRGS
+**Next session:** housing no · retail no · Fed yes
 **Earnings slate:** —
 **Geo/grain:** —
-**Clock legal for:** 2026-12-18
+**Clock legal for:** 2026-12-21
 **Clock use:** `next_open`
 
 ## Clock
 
-Live post-close answer-key (~16:05 ET). **Legal for the NEXT session open only** (`clock_legal_for` = 2026-12-18) — **NOT** the same morning. `clock_use` is always `next_open`. File is `*_finviz_market_digest_close.*`; the same_morning warm-up file is left untouched.
+Live post-close answer-key (~16:05 ET). **Legal for the NEXT session open only** (`clock_legal_for` = 2026-12-21) — **NOT** the same morning. `clock_use` is always `next_open`. File is `*_finviz_market_digest_close.*`; the same_morning warm-up file is left untouched.
 
 Homepage `$MARKET` prose — **not** `YYYY-MM-DD_finviz_digest.md` (quote-page headlines + ticker blurbs). Capture only. Not wired into tape_anchor / predict / #210.
 
 ## Theme Radar
 
-- **Prior close:** SPX +3.19% · Nasdaq +4.14% · Dow +2.21%
+- **Prior close:** SPX +1.46% · Nasdaq +1.92% · Dow +1.23%
 - **Oil:** —
-- **CPI / Fed-odds:** 21.5% cut (21.5% after the company cut)
-- **Named leaders:** NVDA, ANT, ARM, WOLF, MU, MRNA, MRK, KMX, MLKN
-- **Next-session calendar:** housing no · retail no · Fed no
+- **CPI / Fed-odds:** —
+- **Named leaders:** AAPL, MSFT, MU, SNDK, NKE, ANT, CRWD, BB, CCL, NCLH, ATPC, PRGS
+- **Next-session calendar:** housing no · retail no · Fed yes
+  - The S&P 500 ($SPX) rose 1.46% to 7,301.33, the Dow Jones ($DJI) gained 1.23% (600.84 points) to 49,574.63, and the Nasdaq ($COMP) climbed 1.92% to 24,888.18, marking the best three-day advance for the S&P and Nasdaq ($COMP) since April 2025 and lifting them 5.9% and 7.7% from Tuesday’s close, with the Nasdaq ($COMP) exiting correction territory.
 - **Earnings slate:** —
 - **Geo / grain:** —
 
 ## Narrative
 
-**US stocks closed sharply higher in tech-led rebound as jobless claims fell ahead of $9T options expiration**
+**US stocks closed higher for a third session as consumer confidence hit a 10‑month high and all S&P sectors advanced into triple‑witching expiration**
 
-- S&P 500 ($SPX) rose 3.19% to 7,196.60, Nasdaq Composite ($COMP) climbed 4.14% to 24,420.18, Dow Jones Industrial Average ($DJI) gained 2.21% to 48,973.79, and Russell 2000 (IWM) added 2.34% to 2,667.86 in a broad advance
-- Technology led all sectors with a gain of more than 5.7% while consumer staples lagged with a 0.3% rise, and all 16 S&P sectors finished higher
-- Nvidia (NVDA) jumped 11.75% on reports Anthropic (ANT) is considering roughly $17 billion in chip purchases and after President Trump’s comments on expanding certain AI chip sales to China, alongside Senate Banking Committee testimony from Howard Lutnick on Nvidia (NVDA) export controls
-- Arm Holdings (ARM) rose 12.8% after announcing an AI agent collaboration with Anthropic (ANT)
-- Wolfspeed (WOLF) surged 36.7% on news of a strategic semiconductor development deal with Micron (MU)
-- Moderna (MRNA) climbed about 9.6% after it and Merck (MRK) said Phase 2 INTerpath-005 met its interim disease-free-survival threshold, supporting clinical program expansion
-- CarMax (KMX) advanced 13.9% after beating quarterly earnings estimates on pricing and inventory gains
-- MillerKnoll (MLKN) sank 21.5% after the company cut its fiscal-year guidance
-- Micron (MU) reported fiscal Q1 revenue of $63.61 billion, adjusted EPS of $39.93, and Q2 revenue guidance of $68 billion, all above expectations, but its shares fell roughly 8% in after-hours trading
-- Initial jobless claims fell to 181,000 for the week ended December 12, below the 194,000 consensus forecast, as traders looked ahead to Friday’s $9 trillion quarterly triple-witching options expiration
+- The S&P 500 ($SPX) rose 1.46% to 7,301.33, the Dow Jones ($DJI) gained 1.23% (600.84 points) to 49,574.63, and the Nasdaq ($COMP) climbed 1.92% to 24,888.18, marking the best three-day advance for the S&P and Nasdaq ($COMP) since April 2025 and lifting them 5.9% and 7.7% from Tuesday’s close, with the Nasdaq ($COMP) exiting correction territory.
+- Triple‑witching options expiration coincided with improving risk appetite after US consumer confidence hit a 10‑month high, beating forecasts.
+- All 11 S&P 500 ($SPX) sectors advanced, led by communication services up about 3.8%, with technology buoyed by Apple (AAPL) rising roughly 2.8% and Microsoft (MSFT) up 3.0%.
+- Micron Technology (MU) fell 6.22% to $806.37 despite a record quarterly revenue beat of $63.61 billion, as management’s warnings on US export curbs, weaker China demand, and data‑center limits overshadowed results and dragged Sandisk (SNDK) down 4.38%.
+- Nike (NKE) slid 6.65% after its CFO warned of a $4 billion revenue loss over the next 12 months and quarterly revenue fell 11%, with China softness and planned cost cuts cited.
+- Anthropic (ANT) jumped 12.8% to $155.07, pushing its market value above $2 trillion in its final session before joining the Nasdaq ($COMP)‑100.
+- CrowdStrike (CRWD) gained 5.8% after Wells Fargo raised its price target in a 2027 software-sector outlook, while BlackBerry (BB) rallied about 8.6% after reporting fiscal Q3 revenue of $163.7 million and raising its FY2027 outlook.
+- New York Fed President John Williams said AI‑driven inflation pressures would likely require higher interest rates.
+- Carnival (CCL)’s earnings beat lifted Norwegian Cruise Line Holdings (NCLH) by about 7.0%.
+- Small-cap ATPC (ATPC) surged more than 40% after hours after seeking to withdraw its $200 million S-3 shelf registration, while Progress Software (PRGS) dropped about 22% on weak preliminary results.
