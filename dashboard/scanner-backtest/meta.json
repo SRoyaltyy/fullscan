@@ -2194,5 +2194,6 @@
   "fill_forward": true,
   "sealed_snapshot_ids": [
     "635ed486ab96fe0988a99c663331049172532c1cd1f8561dd0375ce3bedf0673"
-  ]
+  ],
+  "asset_base_url": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/8b6229baecbe2d63131b87abe6f6b557f442125c/dashboard/scanner-backtest/"
 }
