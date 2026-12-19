@@ -1,400 +1,506 @@
 [
   {
-    "n": 17376,
-    "title": "Public Law 119 - 158 - Expanding Access to Capital for Rural Job Creators Act",
-    "url": "https://www.govinfo.gov/app/details/PLAW-119publ158",
-    "published_at": "2026-12-18T20:26:00+00:00",
-    "official_issuer": "Public and Private Laws",
-    "document_type": "public_law",
-    "document_stage": "law_published",
+    "n": 17421,
+    "title": "H.R. 11380 (IH) - Delivering Americans Affordable Homes Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11380ih",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
     "source_ids": [
-      "us-govinfo-plaw"
+      "us-govinfo-bills"
     ]
   },
   {
-    "n": 17377,
-    "title": "Public Law 119 - 157 - Recovery of Stolen Checks Act",
-    "url": "https://www.govinfo.gov/app/details/PLAW-119publ157",
-    "published_at": "2026-12-18T20:26:00+00:00",
-    "official_issuer": "Public and Private Laws",
-    "document_type": "public_law",
-    "document_stage": "law_published",
+    "n": 17422,
+    "title": "H.R. 9342 (RDS) - GPO Modernization Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr9342rds",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
     "source_ids": [
-      "us-govinfo-plaw"
+      "us-govinfo-bills"
     ]
   },
   {
-    "n": 17378,
-    "title": "Public Law 119 - 160 - Skills-Based Federal Contracting Act of 2025",
-    "url": "https://www.govinfo.gov/app/details/PLAW-119publ160",
-    "published_at": "2026-12-18T20:26:00+00:00",
-    "official_issuer": "Public and Private Laws",
-    "document_type": "public_law",
-    "document_stage": "law_published",
+    "n": 17423,
+    "title": "H.R. 11395 (IH) - To amend title 10, United States Code, to authorize the extension of the course of instruction of a cadet or midshipman at a military service academy, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11395ih",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
     "source_ids": [
-      "us-govinfo-plaw"
+      "us-govinfo-bills"
     ]
   },
   {
-    "n": 17379,
-    "title": "DCPD-202600752 - Remarks and an Exchange With Reporters Prior to Departure From Joint Base Andrews, Maryland",
-    "url": "https://www.govinfo.gov/app/details/DCPD-202600752",
-    "published_at": "2026-12-18T21:00:02+00:00",
-    "official_issuer": "Compilation of Presidential Documents",
-    "document_type": "presidential_document",
-    "document_stage": "presidential_document_published",
+    "n": 17424,
+    "title": "H.R. 11367 (IH) - Protecting Postal Service in Disaster-Impacted Communities Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11367ih",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
     "source_ids": [
-      "us-govinfo-dcpd"
+      "us-govinfo-bills"
     ]
   },
   {
-    "n": 17380,
-    "title": "DCPD-202600750 - Remarks in an Exchange With Reporters After Voting in West Palm Beach, Florida",
-    "url": "https://www.govinfo.gov/app/details/DCPD-202600750",
-    "published_at": "2026-12-18T21:05:00+00:00",
-    "official_issuer": "Compilation of Presidential Documents",
-    "document_type": "presidential_document",
-    "document_stage": "presidential_document_published",
+    "n": 17425,
+    "title": "H.R. 11369 (IH) - Puerto Rico Self-Determination Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11369ih",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
     "source_ids": [
-      "us-govinfo-dcpd"
+      "us-govinfo-bills"
     ]
   },
   {
-    "n": 17381,
-    "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
-    "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-    "published_at": "2026-12-18T21:12:39+00:00",
-    "official_issuer": "Securities and Exchange Commission",
+    "n": 17426,
+    "title": "H.R. 11372 (IH) - Investment and Workforce for a Modernized Electrical Grid Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11372ih",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 17427,
+    "title": "H.R. 11350 (IH) - Protection from Abusive Passengers Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11350ih",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 17428,
+    "title": "H.R. 11348 (IH) - Biotechnology Scholarship-for-Service Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11348ih",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 17429,
+    "title": "H.R. 11351 (IH) - Fiscal Analysis by Income and Race Scoring Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11351ih",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 17430,
+    "title": "H.R. 11344 (IH) - Voting Overseas Treated Equally for Servicemembers Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11344ih",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 17431,
+    "title": "H.R. 11360 (IH) - Humane Enforcement and Legal Protections for Separated Children Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11360ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 17432,
+    "title": "H.R. 11339 (IH) - Data Center Tax Abuse Prevention Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11339ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 17433,
+    "title": "H.R. 11373 (RDS) - An Act To amend the Internal Revenue Code of 1986 to make corrections and clarifications relating to the SECURE 2.0 Act of 2022.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11373rds",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 17434,
+    "title": "H.R. 11349 (IH) - Disclosure of Supply Chain Vulnerabilities Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11349ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 17435,
+    "title": "H.R. 11347 (IH) - To amend the National and Community Service Act of 1990 to permit the reduction of service requirements with corresponding reductions in award amounts.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11347ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 17436,
+    "title": "H.R. 11341 (IH) - Home by 30 Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11341ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 17437,
+    "title": "H.R. 11353 (IH) - Summer Meals Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11353ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 17438,
+    "title": "H.R. 11346 (IH) - D.C. Violent Crime Accountability Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11346ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 17439,
+    "title": "H.R. 11343 (IH) - Work Permit Reform Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11343ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 17440,
+    "title": "H.R. 11225 (IH) - _______ Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11225ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 17441,
+    "title": "H.R. 11361 (IH) - Protecting Foster Youth Resources Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11361ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 17442,
+    "title": "H.R. 11345 (IH) - Plug-In Solar Pathway Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11345ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 17443,
+    "title": "H.R. 11336 (IH) - Pets Over Profits Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11336ih",
+    "published_at": "2026-12-19T06:47:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 17444,
+    "title": "H.R. 11095 (IH) - Developing Innovative Partnerships and Learning Opportunities that Motivate Achievement Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11095ih",
+    "published_at": "2026-12-19T06:47:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 17445,
+    "title": "H.R. 1829 (EAS) - Apache County and Navajo County Conveyance Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr1829eas",
+    "published_at": "2026-12-19T09:15:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 17446,
+    "title": "H.R. 3937 (EAS) - An Act to provide for the conveyance of certain Federal land in Chequamegon-Nicolet National Forest, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr3937eas",
+    "published_at": "2026-12-19T09:15:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 17447,
+    "title": "H.R. 2252 (EAS) - North Dakota Trust Lands Completion Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr2252eas",
+    "published_at": "2026-12-19T09:15:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 17448,
+    "title": "S. 6019 (ENR) - James T. Woods Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s6019enr",
+    "published_at": "2026-12-19T06:33:05+00:00",
+    "official_issuer": "Congressional Bills (Enrolled)",
+    "document_type": "enrolled_bill",
+    "document_stage": "bill_enrolled_not_yet_law",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "n": 17449,
+    "title": "S. 5985 (ENR) - An Act To extend the authority of the Export-Import Bank of the United States, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s5985enr",
+    "published_at": "2026-12-19T06:33:05+00:00",
+    "official_issuer": "Congressional Bills (Enrolled)",
+    "document_type": "enrolled_bill",
+    "document_stage": "bill_enrolled_not_yet_law",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "n": 17450,
+    "title": "S. 2437 (ENR) - Snow Water Supply Forecasting Program Reauthorization Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s2437enr",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "official_issuer": "Congressional Bills (Enrolled)",
+    "document_type": "enrolled_bill",
+    "document_stage": "bill_enrolled_not_yet_law",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "n": 17451,
+    "title": "S. 432 (ENR) - Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s432enr",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "official_issuer": "Congressional Bills (Enrolled)",
+    "document_type": "enrolled_bill",
+    "document_stage": "bill_enrolled_not_yet_law",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "n": 17452,
+    "title": "S. 3798 (ENR) - Safe Access to Cash Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s3798enr",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "official_issuer": "Congressional Bills (Enrolled)",
+    "document_type": "enrolled_bill",
+    "document_stage": "bill_enrolled_not_yet_law",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "n": 17453,
+    "title": "S. 3219 (ENR) - Albuquerque Indian School Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s3219enr",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "official_issuer": "Congressional Bills (Enrolled)",
+    "document_type": "enrolled_bill",
+    "document_stage": "bill_enrolled_not_yet_law",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "n": 17454,
+    "title": "S. 4009 (ENR) - Falun Gong and Victims of Forced Organ Harvesting Protection Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s4009enr",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "official_issuer": "Congressional Bills (Enrolled)",
+    "document_type": "enrolled_bill",
+    "document_stage": "bill_enrolled_not_yet_law",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "n": 17455,
+    "title": "S. 2933 (ENR) - An Act To redesignate a playground in the New River Gorge National Park and Preserve in the State of West Virginia as the \"Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer\".",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s2933enr",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "official_issuer": "Congressional Bills (Enrolled)",
+    "document_type": "enrolled_bill",
+    "document_stage": "bill_enrolled_not_yet_law",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "n": 17456,
+    "title": "S. 1744 (ENR) - Providing Our Regional Companions Upgraded Protection in Nefarious Environments Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s1744enr",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "official_issuer": "Congressional Bills (Enrolled)",
+    "document_type": "enrolled_bill",
+    "document_stage": "bill_enrolled_not_yet_law",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "n": 17457,
+    "title": "S. 1939 (ENR) - Bring Animals Relief and Kibble Act of 2025",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s1939enr",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "official_issuer": "Congressional Bills (Enrolled)",
+    "document_type": "enrolled_bill",
+    "document_stage": "bill_enrolled_not_yet_law",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "n": 17458,
+    "title": "S. 2273 (ENR) - Wyoming Education Trust Modernization Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s2273enr",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "official_issuer": "Congressional Bills (Enrolled)",
+    "document_type": "enrolled_bill",
+    "document_stage": "bill_enrolled_not_yet_law",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "n": 17459,
+    "title": "S. 1135 (ENR) - An Act To amend the National Trails System Act to direct the Secretary of Agriculture to conduct a study on the feasibility of designating the Bonneville Shoreline Trail.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s1135enr",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "official_issuer": "Congressional Bills (Enrolled)",
+    "document_type": "enrolled_bill",
+    "document_stage": "bill_enrolled_not_yet_law",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "n": 17460,
+    "title": "H.R. 11270 (ENR) - Farm, Food, and National Security Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11270enr",
+    "published_at": "2026-12-19T06:47:00+00:00",
+    "official_issuer": "Congressional Bills (Enrolled)",
+    "document_type": "enrolled_bill",
+    "document_stage": "bill_enrolled_not_yet_law",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "n": 17561,
+    "title": "Statement by President von der Leyen on the attacks by Russia on commercial vessels in the Black sea",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887",
+    "published_at": "2026-12-19T14:10:22+00:00",
+    "official_issuer": "European Commission press and decisions",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-sec-8940dd7737"
+      "eu-commission-07d4f58ccf"
     ]
   },
   {
-    "n": 17382,
-    "title": "Jaime Castle and Patricia Mentas",
-    "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26726",
-    "published_at": "2026-12-18T20:34:28+00:00",
-    "official_issuer": "Securities and Exchange Commission",
+    "n": 17562,
+    "title": "171 st Special SLBC Meeting for the State of Rajasthan",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64225",
+    "published_at": "2026-12-19T17:25:00+00:00",
+    "official_issuer": "Reserve Bank of India",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-sec-2476f14c28"
-    ]
-  },
-  {
-    "n": 17383,
-    "title": "Kenneth Thom",
-    "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26725",
-    "published_at": "2026-12-18T20:29:36+00:00",
-    "official_issuer": "Securities and Exchange Commission",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-sec-2476f14c28"
-    ]
-  },
-  {
-    "n": 17384,
-    "title": "Los Angeles Woman Pleads Guilty to $9M Laboratory Testing Fraud Targeting Medicare",
-    "url": "https://www.justice.gov/opa/pr/los-angeles-woman-pleads-guilty-9m-laboratory-testing-fraud-targeting-medicare",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3",
-      "us-doj-e05071794d"
-    ]
-  },
-  {
-    "n": 17385,
-    "title": "District of Arizona Charges 369 Individuals for Immigration-Related Criminal Conduct this Week",
-    "url": "https://www.justice.gov/usao-az/pr/district-arizona-charges-369-individuals-immigration-related-criminal-conduct-week",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 17386,
-    "title": "Passenger indicted for interfering with flight crew after Delta flight diverted to DFW",
-    "url": "https://www.justice.gov/usao-ndtx/pr/passenger-indicted-interfering-flight-crew-after-delta-flight-diverted-dfw",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 17387,
-    "title": "D.C. Man Handed 35 Years in Prison for Stabbing Death",
-    "url": "https://www.justice.gov/usao-dc/pr/dc-man-handed-35-years-prison-stabbing-death",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 17388,
-    "title": "Mexican National Pled Guilty to Conspiring to Possess With Intent to Distribute Cocaine",
-    "url": "https://www.justice.gov/usao-sdms/pr/mexican-national-pled-guilty-conspiring-possess-intent-distribute-cocaine",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 17389,
-    "title": "Virginia Woman Convicted Of Defrauding Multiple Victims Of Approximately $15 Million Including Idaho Springs Cable Car Company",
-    "url": "https://www.justice.gov/usao-co/pr/virginia-woman-convicted-defrauding-multiple-victims-approximately-15-million-including",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 17390,
-    "title": "D.C. Man Sentenced to 35 Years for Shooting Toddler to Death in Southeast",
-    "url": "https://www.justice.gov/usao-dc/pr/dc-man-sentenced-35-years-shooting-toddler-death-southeast",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 17391,
-    "title": "Former New Franklin Middle School Teacher Charged with Enticement of a Minor",
-    "url": "https://www.justice.gov/usao-wdmo/pr/former-new-franklin-middle-school-teacher-charged-enticement-minor",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 17392,
-    "title": "Marshalltown Man Sentenced to 30 years in Federal Prison for Methamphetamine Trafficking and Firearm Charges",
-    "url": "https://www.justice.gov/usao-sdia/pr/marshalltown-man-sentenced-30-years-federal-prison-methamphetamine-trafficking-and",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 17393,
-    "title": "Another Week of Over 300 New Federal Immigration Cases in Western District of Texas",
-    "url": "https://www.justice.gov/usao-wdtx/pr/another-week-over-300-new-federal-immigration-cases-western-district-texas",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 17394,
-    "title": "West Richland Man Sentenced for Involvement in Website Featuring the Sexual Abuse of Minors",
-    "url": "https://www.justice.gov/usao-edwa/pr/west-richland-man-sentenced-involvement-website-featuring-sexual-abuse-minors",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 17395,
-    "title": "U.S. Attorney’s Office Filed 107 Border-Related Cases This Week",
-    "url": "https://www.justice.gov/usao-sdca/pr/us-attorneys-office-filed-107-border-related-cases-week-0",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 17396,
-    "title": "Two Charged in $21M Tax Refund Fraud Scheme",
-    "url": "https://www.justice.gov/opa/pr/two-charged-21m-tax-refund-fraud-scheme",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3",
-      "us-doj-e05071794d"
-    ]
-  },
-  {
-    "n": 17397,
-    "title": "Middletown Woman Who Ran School-Transportation Business Pleads Guilty to Federal Tax Evasion",
-    "url": "https://www.justice.gov/usao-de/pr/middletown-woman-who-ran-school-transportation-business-pleads-guilty-federal-tax",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 17398,
-    "title": "Justice Department and Education Department Secure Agreement Reforming Special School District of St. Louis’s Seclusion and Restraint Practices",
-    "url": "https://www.justice.gov/opa/pr/justice-department-and-education-department-secure-agreement-reforming-special-school",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "official_issuer": "Department of Justice — RSS Feed",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-e05071794d"
-    ]
-  },
-  {
-    "n": 17399,
-    "title": "Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions",
-    "url": "https://ofac.treasury.gov/recent-actions/20261218/",
-    "published_at": "2026-12-18T00:00:00+00:00",
-    "official_issuer": "Treasury Office of Foreign Assets Control",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-ofac-index"
-    ]
-  },
-  {
-    "n": 17400,
-    "title": "Venezuela-related Designation Removal",
-    "url": "https://ofac.treasury.gov/recent-actions/20261217/",
-    "published_at": "2026-12-17T00:00:00+00:00",
-    "official_issuer": "Treasury Office of Foreign Assets Control",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-ofac-index"
-    ]
-  },
-  {
-    "n": 17402,
-    "title": "GoMacro Voluntarily Recalls Select Lots of Cherries + Berries MacroBar and Breakfast Variety Pack Due to Potential Health Risk From Cherry Pits and Fragments",
-    "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
-    "published_at": "2026-12-17T19:57:00+00:00",
-    "official_issuer": "Food and Drug Administration — Food Safety Recalls",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-fda-2cdcdcca63"
-    ]
-  },
-  {
-    "n": 17403,
-    "title": "FDA Grants First Authorizations for Xylazine Detection Tests for Human Use",
-    "url": "http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use",
-    "published_at": "2026-12-18T22:34:36+00:00",
-    "official_issuer": "Food and Drug Administration — Press Releases",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-fda-00e9311ef2"
-    ]
-  },
-  {
-    "n": 17404,
-    "title": "Nonprescription (Over-the-Counter) Drugs | Consumer Information",
-    "url": "http://www.fda.gov/drugs/buying-using-medicine-safely/nonprescription-over-counter-drugs-consumer-information",
-    "published_at": "2026-12-18T20:07:38+00:00",
-    "official_issuer": "Food and Drug Administration — What's New: Drugs",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "n": 17405,
-    "title": "Compounding Quality Center of Excellence | Instructor-Led Trainings",
-    "url": "http://www.fda.gov/drugs/compounding-quality-center-excellence/compounding-quality-center-excellence-instructor-led-trainings",
-    "published_at": "2026-12-18T19:50:26+00:00",
-    "official_issuer": "Food and Drug Administration — What's New: Drugs",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "n": 17406,
-    "title": "Regulatory and Information Exchange with Strategic International Partners",
-    "url": "http://www.fda.gov/vaccines-blood-biologics/international-activities/regulatory-and-information-exchange-strategic-international-partners-0",
-    "published_at": "2026-12-18T18:14:16+00:00",
-    "official_issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-fda-03f7703006"
-    ]
-  },
-  {
-    "n": 17408,
-    "title": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
-    "url": "https://www.hhs.gov/press-room/fda-proposes-first-major-clinical-trial-regulatory-overhaul-in-40-years-operation-trialblazer.html",
-    "published_at": "2026-12-18T18:06:37+00:00",
-    "official_issuer": "Health and Human Services",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-hhs-6f995a5754"
-    ]
-  },
-  {
-    "n": 17409,
-    "title": "FCC Record: Volume 41, No. 5, Pages 4029 to 5068, May 13-June 23,2026",
-    "url": "https://www.govinfo.gov/app/details/GPO-FCC-Rcd-V41No5",
-    "published_at": "2026-12-18T20:05:00+00:00",
-    "official_issuer": "Federal Communications Commission — Federal Communications Commission Record",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-fcc-1ad902e468"
-    ]
-  },
-  {
-    "n": 17420,
-    "title": "US Department of Labor applauds federal court decision striking down Biden-era OSHA ‘Walkaround Rule’",
-    "url": "http://www.dol.gov/newsroom/releases/osha/osha20261217",
-    "published_at": "2026-12-17T12:00:00+00:00",
-    "official_issuer": "Department of Labor",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-dol-99f477805a"
+      "in-rbi-cc71120b98"
     ]
   }
 ]

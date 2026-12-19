@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "generated_at": "2026-12-19T06:15:55.417074+00:00",
+ "generated_at": "2026-12-19T17:39:59.598208+00:00",
  "catalog": {
   "generated_at": "2026-12-13T05:14:34.793606+00:00",
   "channels": 365,
@@ -34,56 +34,45 @@
   }
  },
  "collect": {
-  "generated_at": "2026-12-19T06:15:45.059255+00:00",
+  "generated_at": "2026-12-19T17:39:28.104210+00:00",
   "enabled_sources": 117,
-  "sources_ok": 115,
-  "sources_failed": 2,
+  "sources_ok": 114,
+  "sources_failed": 3,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 2128,
-   "old": 1306,
-   "future": 12,
-   "undated": 168,
-   "new": 45,
-   "duplicates": 765
+   "observed": 1640,
+   "old": 996,
+   "future": 0,
+   "undated": 210,
+   "new": 142,
+   "duplicates": 502
   },
-  "current_dated_documents": 809
+  "current_dated_documents": 659
  },
  "new_today": {
-  "count": 45,
+  "count": 142,
   "by_source": {
-   "us-doj-b3d27e1dc3": 14,
-   "us-fcc-e95ecda3bb": 10,
-   "us-govinfo-plaw": 3,
-   "us-govinfo-dcpd": 2,
-   "us-sec-2476f14c28": 2,
-   "us-ofac-index": 2,
-   "us-fda-5696b24295": 2,
-   "us-sec-8940dd7737": 1,
-   "us-doj-e05071794d": 1,
-   "us-itc-index": 1,
-   "us-fda-2cdcdcca63": 1,
-   "us-fda-00e9311ef2": 1,
-   "us-fda-03f7703006": 1,
-   "us-fsis-2f49ece915": 1,
-   "us-hhs-6f995a5754": 1,
-   "us-fcc-1ad902e468": 1,
-   "us-dol-99f477805a": 1
+   "us-congress-76128ee9ff": 100,
+   "us-govinfo-bills": 27,
+   "us-govinfo-bills-enr": 13,
+   "eu-commission-07d4f58ccf": 1,
+   "in-rbi-cc71120b98": 1
   },
   "by_class": {
-   "routine": 9,
-   "watch": 26,
-   "high": 6,
-   "docket": 4
-  }
- },
- "parsed_today": {
-  "count": 1,
-  "by_class": {
+   "routine": 139,
+   "high": 2,
    "watch": 1
   }
  },
- "n_failures": 2,
+ "parsed_today": {
+  "count": 36,
+  "by_class": {
+   "high": 2,
+   "routine": 32,
+   "watch": 2
+  }
+ },
+ "n_failures": 3,
  "dates": [
   "2026-12-19"
  ],

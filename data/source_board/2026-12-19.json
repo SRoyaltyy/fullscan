@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "generated_at": "2026-12-19T06:15:55.417074+00:00",
+ "generated_at": "2026-12-19T17:39:59.598208+00:00",
  "catalog": {
   "generated_at": "2026-12-13T05:14:34.793606+00:00",
   "channels": 365,
@@ -34,22 +34,33 @@
   }
  },
  "collect": {
-  "generated_at": "2026-12-19T06:15:45.059255+00:00",
+  "generated_at": "2026-12-19T17:39:28.104210+00:00",
   "enabled_sources": 117,
-  "sources_ok": 115,
-  "sources_failed": 2,
+  "sources_ok": 114,
+  "sources_failed": 3,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 2128,
-   "old": 1306,
-   "future": 12,
-   "undated": 168,
-   "new": 45,
-   "duplicates": 765
+   "observed": 1640,
+   "old": 996,
+   "future": 0,
+   "undated": 210,
+   "new": 142,
+   "duplicates": 502
   },
-  "current_dated_documents": 809
+  "current_dated_documents": 659
  },
  "failures": [
+  {
+   "source_id": "us-ofac-index",
+   "status": "selector_empty",
+   "http_status": 200,
+   "warnings": [
+    "tier3_reader_zero_matches",
+    "tier3_reader_zero_matches",
+    "HTML selector matched no publication links; not healthy zero activity"
+   ],
+   "exception": ""
+  },
   {
    "source_id": "us-fcc-eeb7d739be",
    "status": "parse_or_network_error",
@@ -444,40 +455,13 @@
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
     "today": 0,
-    "window": 71,
+    "window": 14,
     "by_class": {},
     "items": [
      {
       "title": "BAE Systems merger undertakings release",
       "url": "https://www.gov.uk/government/publications/bae-systems-merger-undertakings-release",
       "published_at": "2026-12-18T14:58:42+00:00",
-      "document_type": "decision",
-      "stage": "decision_published",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "Marketing authorisations granted in 2026",
-      "url": "https://www.gov.uk/government/publications/marketing-authorisations-granted-in-2026",
-      "published_at": "2026-12-16T13:49:56+00:00",
-      "document_type": "decision",
-      "stage": "decision_published",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "Regulatory judgements and enforcement notices - 16 December 2026",
-      "url": "https://www.gov.uk/government/publications/regulatory-judgements-and-enforcement-notices",
-      "published_at": "2026-12-16T09:30:05+00:00",
-      "document_type": "decision",
-      "stage": "decision_published",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "UK REACH authorisation for ACF Howell, 8 December 2026",
-      "url": "https://www.gov.uk/government/publications/uk-reach-authorisation-for-acf-howell-8-december-2026",
-      "published_at": "2026-12-16T09:04:01+00:00",
       "document_type": "decision",
       "stage": "decision_published",
       "new": false,
@@ -599,123 +583,6 @@
       "stage": "decision_published",
       "new": false,
       "cls": "routine"
-     },
-     {
-      "title": "FE Commissioner intervention: Kingston Upon Hull City Council 2026",
-      "url": "https://www.gov.uk/government/publications/fe-commissioner-intervention-kingston-upon-hull-city-council-2026",
-      "published_at": "2026-12-16T17:14:57+00:00",
-      "document_type": "decision",
-      "stage": "decision_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "FE Commissioner intervention: TEC Partnership 2026",
-      "url": "https://www.gov.uk/government/publications/fe-commissioner-intervention-tec-partnership-2026",
-      "published_at": "2026-12-16T16:00:01+00:00",
-      "document_type": "decision",
-      "stage": "decision_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Fisheries: agreed records of consultations and distribution reports for North-East Atlantic mackerel, blue whiting and Norwegian spring spawning herring for 2027",
-      "url": "https://www.gov.uk/government/publications/fisheries-agreed-records-of-consultations-and-distribution-reports-for-north-east-atlantic-mackerel-blue-whiting-and-norwegian-spring-spawning-herring",
-      "published_at": "2026-12-16T15:33:38+00:00",
-      "document_type": "decision",
-      "stage": "decision_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Edradour Royal Sovereign and Spinnaker Development",
-      "url": "https://www.gov.uk/government/publications/edradour-royal-sovereign-and-spinnaker-development",
-      "published_at": "2026-12-16T14:43:49+00:00",
-      "document_type": "decision",
-      "stage": "decision_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Deep Drilling Screening Directions – 2026",
-      "url": "https://www.gov.uk/government/publications/deep-drilling-screening-directions-2026",
-      "published_at": "2026-12-16T14:11:22+00:00",
-      "document_type": "decision",
-      "stage": "decision_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Parallel import licences granted in 2026",
-      "url": "https://www.gov.uk/government/publications/parallel-import-licences-granted-in-2026",
-      "published_at": "2026-12-16T13:49:55+00:00",
-      "document_type": "decision",
-      "stage": "decision_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "NG12 2JU, Moy Park Limited: environmental permit issued - EPR/DP3235QW/V003",
-      "url": "https://www.gov.uk/government/publications/ng12-2ju-moy-park-limited-environmental-permit-issued-eprdp3235qwv003",
-      "published_at": "2026-12-16T13:30:42+00:00",
-      "document_type": "decision",
-      "stage": "decision_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Baroness Gustafsson - former Minister of State (Minister for Investment), jointly in the Department for Business and Trade and HM Treasury - advice under the Business Appointment Rules",
-      "url": "https://www.gov.uk/government/publications/poppy-gustafsson-minister-of-state-minister-for-investment-jointly-in-the-department-for-business-and-trade-and-hm-treasury-advice-under-the-b",
-      "published_at": "2026-12-16T12:39:14+00:00",
-      "document_type": "decision",
-      "stage": "decision_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "CAC Outcome: Unite the Union & Great Bear",
-      "url": "https://www.gov.uk/government/publications/cac-outcome-unite-the-union-great-bear",
-      "published_at": "2026-12-16T11:03:33+00:00",
-      "document_type": "decision",
-      "stage": "decision_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Eastlight Community Homes Limited",
-      "url": "https://www.gov.uk/government/publications/regulatory-judgement-eastlight-community-homes-limited",
-      "published_at": "2026-12-16T09:30:05+00:00",
-      "document_type": "decision",
-      "stage": "decision_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Page withdrawn:Keystage C.I.C.",
-      "url": "https://www.gov.uk/government/publications/keystage-cic",
-      "published_at": "2026-12-16T09:30:05+00:00",
-      "document_type": "decision",
-      "stage": "decision_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Golding Homes Limited",
-      "url": "https://www.gov.uk/government/publications/regulatory-judgement-golding-homes",
-      "published_at": "2026-12-16T09:30:05+00:00",
-      "document_type": "decision",
-      "stage": "decision_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Page withdrawn: Encircle Housing",
-      "url": "https://www.gov.uk/government/publications/regulatory-judgement-encircle-housing-limited",
-      "published_at": "2026-12-16T09:30:05+00:00",
-      "document_type": "decision",
-      "stage": "decision_published",
-      "new": false,
-      "cls": "routine"
      }
     ]
    }
@@ -737,7 +604,7 @@
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
     "today": 0,
-    "window": 5,
+    "window": 3,
     "by_class": {},
     "items": [
      {
@@ -762,24 +629,6 @@
       "title": "MAA regulatory notices (RN)",
       "url": "https://www.gov.uk/government/publications/maa-regulatory-notices-rn",
       "published_at": "2026-12-18T09:44:53+00:00",
-      "document_type": "regulation",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Notice of proposed amendments (NPA) reference table",
-      "url": "https://www.gov.uk/government/publications/notice-of-proposed-amendments-npa-reference-table",
-      "published_at": "2026-12-16T11:34:12+00:00",
-      "document_type": "regulation",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Notice of proposed amendments (NPA) documents",
-      "url": "https://www.gov.uk/government/publications/notice-of-proposed-amendments-npa-documents",
-      "published_at": "2026-12-16T11:33:12+00:00",
       "document_type": "regulation",
       "stage": "requires_semantic_review",
       "new": false,
@@ -829,7 +678,7 @@
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
     "today": 0,
-    "window": 9,
+    "window": 6,
     "by_class": {},
     "items": [
      {
@@ -885,33 +734,6 @@
       "stage": "consultation_response_published",
       "new": false,
       "cls": "routine"
-     },
-     {
-      "title": "Home Energy Model: Energy Performance Certificates",
-      "url": "https://www.gov.uk/government/consultations/home-energy-model-energy-performance-certificates",
-      "published_at": "2026-12-16T16:40:07+00:00",
-      "document_type": "consultation_outcome",
-      "stage": "consultation_response_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Reforms to the Energy Performance of Buildings regime",
-      "url": "https://www.gov.uk/government/consultations/reforms-to-the-energy-performance-of-buildings-regime",
-      "published_at": "2026-12-16T16:00:01+00:00",
-      "document_type": "consultation_outcome",
-      "stage": "consultation_response_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Britain’s Story: The Next Chapter - the BBC Royal Charter Review, Green Paper and public consultation",
-      "url": "https://www.gov.uk/government/consultations/britains-story-the-next-chapter-the-bbc-royal-charter-review-green-paper-and-public-consultation",
-      "published_at": "2026-12-16T12:48:15+00:00",
-      "document_type": "consultation_outcome",
-      "stage": "consultation_response_published",
-      "new": false,
-      "cls": "routine"
      }
     ]
    }
@@ -957,7 +779,7 @@
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
     "today": 0,
-    "window": 4,
+    "window": 2,
     "by_class": {},
     "items": [
      {
@@ -970,27 +792,9 @@
       "cls": "high"
      },
      {
-      "title": "Class 3 Medicines Recall: Ascend Laboratories (UK) Limited, Varenicline film-coated tablets, Various Products, EL(26)A/55",
-      "url": "https://www.gov.uk/drug-device-alerts/class-3-medicines-recall-ascend-laboratories-uk-limited-varenicline-film-coated-tablets-various-products-el-26-a-slash-55",
-      "published_at": "2026-12-16T10:00:06+00:00",
-      "document_type": "medical_safety_alert",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
       "title": "Class 4 Medicines Defect Notification: Thornton & Ross Ltd (trading as STADA), Bortezomib STADA 2.5 mg/ml Solution for Injection, EL(26)A/57",
       "url": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-thornton-and-ross-ltd-trading-as-stada-bortezomib-stada-2-dot-5-mg-slash-ml-solution-for-injection-el-26-a-slash-57",
       "published_at": "2026-12-17T14:00:06+00:00",
-      "document_type": "medical_safety_alert",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Class 4 Medicines Defect Notification: Xeal Pharma, Ketamine Oral Solution, Various Products, EL(26)A/56",
-      "url": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-xeal-pharma-ketamine-oral-solution-various-products-el-26-a-slash-56",
-      "published_at": "2026-12-16T15:44:50+00:00",
       "document_type": "medical_safety_alert",
       "stage": "requires_semantic_review",
       "new": false,
@@ -1041,7 +845,7 @@
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
     "today": 0,
-    "window": 11,
+    "window": 5,
     "by_class": {},
     "items": [
      {
@@ -1057,15 +861,6 @@
       "title": "Product Recall: Tesco F&F Home Gingerbread House (2612-0118)",
       "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-tesco-f-and-f-home-gingerbread-house-2612-0118",
       "published_at": "2026-12-17T15:03:31+00:00",
-      "document_type": "product_safety_alert_report_recall",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "Product Recall: Bakfiets.nl Electric Cargo Bike (2612-0109)",
-      "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-bakfiets-dot-nl-electric-cargo-bike-2612-0109",
-      "published_at": "2026-12-16T09:26:43+00:00",
       "document_type": "product_safety_alert_report_recall",
       "stage": "requires_semantic_review",
       "new": false,
@@ -1093,51 +888,6 @@
       "title": "Product Safety Report: Crazy Monsters PU Squishy Toys (2608-0241)",
       "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-crazy-monsters-pu-squishy-toys-2608-0241",
       "published_at": "2026-12-17T15:05:28+00:00",
-      "document_type": "product_safety_alert_report_recall",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Product Safety Report: Forgevio Induction Grill sold via JoyBuy (2611-0194)",
-      "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-forgevio-induction-grill-sold-via-joybuy-2611-0194",
-      "published_at": "2026-12-16T09:31:58+00:00",
-      "document_type": "product_safety_alert_report_recall",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Product Safety Report: Electric Shoe Dryer, HXQ-01 / HXQ-02 (2611-0123)",
-      "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-electric-shoe-dryer-hxq-01-slash-hxq-02-2611-0123",
-      "published_at": "2026-12-16T09:24:30+00:00",
-      "document_type": "product_safety_alert_report_recall",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Product Safety Report: Vacuum Cleaner sold via eBay (2612-0050)",
-      "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-vacuum-cleaner-sold-via-ebay-2612-0050",
-      "published_at": "2026-12-16T09:21:00+00:00",
-      "document_type": "product_safety_alert_report_recall",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Product Safety Report: USB-C 20W Power Adapter sold via eBay (2612-0043)",
-      "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-usb-c-20w-power-adapter-2612-0043",
-      "published_at": "2026-12-16T09:18:32+00:00",
-      "document_type": "product_safety_alert_report_recall",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Product Safety Report: Battery Charger, RH-PBA-CH (2612-0097)",
-      "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-battery-charger-rh-pba-ch-2612-0097",
-      "published_at": "2026-12-16T09:16:59+00:00",
       "document_type": "product_safety_alert_report_recall",
       "stage": "requires_semantic_review",
       "new": false,
@@ -1189,10 +939,22 @@
    "exception": "",
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
-    "today": 0,
-    "window": 75,
-    "by_class": {},
+    "today": 27,
+    "window": 85,
+    "by_class": {
+     "routine": 26,
+     "high": 1
+    },
     "items": [
+     {
+      "title": "H.R. 11360 (IH) - Humane Enforcement and Legal Protections for Separated Children Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11360ih",
+      "published_at": "2026-12-19T06:46:00+00:00",
+      "document_type": "bill",
+      "stage": "legislative_document_published",
+      "new": true,
+      "cls": "high"
+     },
      {
       "title": "H.R. 11477 (IH) - Russian Satellite Threat Assessment and Sanctions Act of 2026",
       "url": "https://www.govinfo.gov/app/details/BILLS-119hr11477ih",
@@ -1284,183 +1046,174 @@
       "cls": "high"
      },
      {
-      "title": "H.R. 11389 (IH) - To amend section 232 and section 242 of the National Housing Act to prohibit the Secretary of Housing and Urban Development from insuring mortgages for hospitals if the mortgagor is foreign owned, and for other purposes.",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11389ih",
-      "published_at": "2026-12-16T08:01:06+00:00",
+      "title": "H.R. 2252 (EAS) - North Dakota Trust Lands Completion Act of 2026",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr2252eas",
+      "published_at": "2026-12-19T09:15:00+00:00",
       "document_type": "bill",
       "stage": "legislative_document_published",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "H.R. 11555 (IH) - Heart Event Avoidance, Research, and Treatment Foundation Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11555ih",
-      "published_at": "2026-12-18T11:01:03+00:00",
-      "document_type": "bill",
-      "stage": "legislative_document_published",
-      "new": false,
+      "new": true,
       "cls": "routine"
      },
      {
-      "title": "H.R. 11540 (IH) - Creating Access to Residency Education Act of 2026",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11540ih",
-      "published_at": "2026-12-18T11:01:03+00:00",
+      "title": "H.R. 3937 (EAS) - An Act to provide for the conveyance of certain Federal land in Chequamegon-Nicolet National Forest, and for other purposes.",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr3937eas",
+      "published_at": "2026-12-19T09:15:00+00:00",
       "document_type": "bill",
       "stage": "legislative_document_published",
-      "new": false,
+      "new": true,
       "cls": "routine"
      },
      {
-      "title": "H.R. 11556 (IH) - Stopping Widespread Illegal Network Deception and Limiting Exploitation Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11556ih",
-      "published_at": "2026-12-18T11:01:03+00:00",
+      "title": "H.R. 1829 (EAS) - Apache County and Navajo County Conveyance Act of 2026",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr1829eas",
+      "published_at": "2026-12-19T09:15:00+00:00",
       "document_type": "bill",
       "stage": "legislative_document_published",
-      "new": false,
+      "new": true,
       "cls": "routine"
      },
      {
-      "title": "H.R. 11564 (IH) - Panama Canal Zone Veterans Act of 2026",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11564ih",
-      "published_at": "2026-12-18T11:01:03+00:00",
+      "title": "H.R. 11095 (IH) - Developing Innovative Partnerships and Learning Opportunities that Motivate Achievement Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11095ih",
+      "published_at": "2026-12-19T06:47:00+00:00",
       "document_type": "bill",
       "stage": "legislative_document_published",
-      "new": false,
+      "new": true,
       "cls": "routine"
      },
      {
-      "title": "H.R. 11551 (IH) - Commission on the American Workforce Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11551ih",
-      "published_at": "2026-12-18T11:01:03+00:00",
+      "title": "H.R. 11336 (IH) - Pets Over Profits Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11336ih",
+      "published_at": "2026-12-19T06:47:00+00:00",
       "document_type": "bill",
       "stage": "legislative_document_published",
-      "new": false,
+      "new": true,
       "cls": "routine"
      },
      {
-      "title": "H.R. 11560 (IH) - Safer Sports for Athletes Act of 2026",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11560ih",
-      "published_at": "2026-12-18T11:01:02+00:00",
+      "title": "H.R. 11345 (IH) - Plug-In Solar Pathway Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11345ih",
+      "published_at": "2026-12-19T06:46:00+00:00",
       "document_type": "bill",
       "stage": "legislative_document_published",
-      "new": false,
+      "new": true,
       "cls": "routine"
      },
      {
-      "title": "H.R. 9606 (RH) - Less Bureaucracy, Better Child Care for Student Parents Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr9606rh",
-      "published_at": "2026-12-18T06:42:00+00:00",
+      "title": "H.R. 11361 (IH) - Protecting Foster Youth Resources Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11361ih",
+      "published_at": "2026-12-19T06:46:00+00:00",
       "document_type": "bill",
       "stage": "legislative_document_published",
-      "new": false,
+      "new": true,
       "cls": "routine"
      },
      {
-      "title": "H.R. 11424 (EH) - Sam Graves Water Resources Development Act of 2026",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11424eh",
-      "published_at": "2026-12-18T06:37:01+00:00",
+      "title": "H.R. 11225 (IH) - _______ Act of 2026",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11225ih",
+      "published_at": "2026-12-19T06:46:00+00:00",
       "document_type": "bill",
       "stage": "legislative_document_published",
-      "new": false,
+      "new": true,
       "cls": "routine"
      },
      {
-      "title": "H.R. 11467 (IH) - To extend the authority of the Export-Import Bank of the United States, and for other purposes.",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11467ih",
-      "published_at": "2026-12-18T06:37:01+00:00",
+      "title": "H.R. 11343 (IH) - Work Permit Reform Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11343ih",
+      "published_at": "2026-12-19T06:46:00+00:00",
       "document_type": "bill",
       "stage": "legislative_document_published",
-      "new": false,
+      "new": true,
       "cls": "routine"
      },
      {
-      "title": "H.R. 11482 (IH) - Wildfire Investment and Next Generation Stewardship Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11482ih",
-      "published_at": "2026-12-18T06:36:00+00:00",
+      "title": "H.R. 11346 (IH) - D.C. Violent Crime Accountability Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11346ih",
+      "published_at": "2026-12-19T06:46:00+00:00",
       "document_type": "bill",
       "stage": "legislative_document_published",
-      "new": false,
+      "new": true,
       "cls": "routine"
      },
      {
-      "title": "H.R. 3334 (EH) - USCP Empowerment Act of 2026",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr3334eh",
-      "published_at": "2026-12-18T06:35:00+00:00",
+      "title": "H.R. 11353 (IH) - Summer Meals Act of 2026",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11353ih",
+      "published_at": "2026-12-19T06:46:00+00:00",
       "document_type": "bill",
       "stage": "legislative_document_published",
-      "new": false,
+      "new": true,
       "cls": "routine"
      },
      {
-      "title": "H.R. 11506 (IH) - Preventing Abuse Upon Separation by Executives Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11506ih",
-      "published_at": "2026-12-18T06:35:00+00:00",
+      "title": "H.R. 11341 (IH) - Home by 30 Act of 2026",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11341ih",
+      "published_at": "2026-12-19T06:46:00+00:00",
       "document_type": "bill",
       "stage": "legislative_document_published",
-      "new": false,
+      "new": true,
       "cls": "routine"
      },
      {
-      "title": "H.R. 11510 (IH) - Empowering Independent Workers Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11510ih",
-      "published_at": "2026-12-18T06:33:05+00:00",
+      "title": "H.R. 11347 (IH) - To amend the National and Community Service Act of 1990 to permit the reduction of service requirements with corresponding reductions in award amounts.",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11347ih",
+      "published_at": "2026-12-19T06:46:00+00:00",
       "document_type": "bill",
       "stage": "legislative_document_published",
-      "new": false,
+      "new": true,
       "cls": "routine"
      },
      {
-      "title": "H.R. 11493 (IH) - Buy Green Act of 2026",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11493ih",
-      "published_at": "2026-12-18T06:33:05+00:00",
+      "title": "H.R. 11349 (IH) - Disclosure of Supply Chain Vulnerabilities Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11349ih",
+      "published_at": "2026-12-19T06:46:00+00:00",
       "document_type": "bill",
       "stage": "legislative_document_published",
-      "new": false,
+      "new": true,
       "cls": "routine"
      },
      {
-      "title": "H.R. 11496 (IH) - Residence-Based Taxation for Americans Abroad Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11496ih",
-      "published_at": "2026-12-18T06:33:05+00:00",
+      "title": "H.R. 11373 (RDS) - An Act To amend the Internal Revenue Code of 1986 to make corrections and clarifications relating to the SECURE 2.0 Act of 2022.",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11373rds",
+      "published_at": "2026-12-19T06:46:00+00:00",
       "document_type": "bill",
       "stage": "legislative_document_published",
-      "new": false,
+      "new": true,
       "cls": "routine"
      },
      {
-      "title": "H.R. 11492 (IH) - Travel Without Fear Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11492ih",
-      "published_at": "2026-12-18T06:33:05+00:00",
+      "title": "H.R. 11339 (IH) - Data Center Tax Abuse Prevention Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11339ih",
+      "published_at": "2026-12-19T06:46:00+00:00",
       "document_type": "bill",
       "stage": "legislative_document_published",
-      "new": false,
+      "new": true,
       "cls": "routine"
      },
      {
-      "title": "H.R. 11491 (IH) - Prosperity for American Workers Act of 2026",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11491ih",
-      "published_at": "2026-12-18T06:33:05+00:00",
+      "title": "H.R. 11344 (IH) - Voting Overseas Treated Equally for Servicemembers Act of 2026",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11344ih",
+      "published_at": "2026-12-19T06:44:05+00:00",
       "document_type": "bill",
       "stage": "legislative_document_published",
-      "new": false,
+      "new": true,
       "cls": "routine"
      },
      {
-      "title": "H.R. 2317 (EAH) - An Act to provide for transfer of ownership of certain Federal lands in northern Nevada, to authorize the disposal of certain Federal lands in northern Nevada for economic development, to promote conservation in northern Nevada, and for other purposes.",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr2317eah",
-      "published_at": "2026-12-18T06:33:05+00:00",
+      "title": "H.R. 11351 (IH) - Fiscal Analysis by Income and Race Scoring Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11351ih",
+      "published_at": "2026-12-19T06:44:05+00:00",
       "document_type": "bill",
       "stage": "legislative_document_published",
-      "new": false,
+      "new": true,
       "cls": "routine"
      },
      {
-      "title": "H.R. 11392 (IH) - Sexual Assault Kit Accountability and Backlog Reduction Act of 2026",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11392ih",
-      "published_at": "2026-12-18T02:01:00+00:00",
+      "title": "H.R. 11348 (IH) - Biotechnology Scholarship-for-Service Act of 2026",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11348ih",
+      "published_at": "2026-12-19T06:44:05+00:00",
       "document_type": "bill",
       "stage": "legislative_document_published",
-      "new": false,
+      "new": true,
       "cls": "routine"
      }
     ]
@@ -1485,10 +1238,22 @@
    "exception": "",
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
-    "today": 0,
-    "window": 25,
-    "by_class": {},
+    "today": 13,
+    "window": 30,
+    "by_class": {
+     "routine": 12,
+     "high": 1
+    },
     "items": [
+     {
+      "title": "S. 2437 (ENR) - Snow Water Supply Forecasting Program Reauthorization Act of 2026",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s2437enr",
+      "published_at": "2026-12-19T06:43:09+00:00",
+      "document_type": "enrolled_bill",
+      "stage": "bill_enrolled_not_yet_law",
+      "new": true,
+      "cls": "high"
+     },
      {
       "title": "S. 1510 (ENR) - Civil Rights Cold Case Records Collection Reauthorization Act",
       "url": "https://www.govinfo.gov/app/details/BILLS-119s1510enr",
@@ -1499,31 +1264,112 @@
       "cls": "high"
      },
      {
-      "title": "H.R. 2916 (ENR) - An Act To authorize, ratify, and confirm the Agreement of Settlement and Compromise to Resolve the Akwesasne Mohawk Land Claim in the State of New York, and for other purposes.",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr2916enr",
-      "published_at": "2026-12-16T08:02:02+00:00",
+      "title": "H.R. 11270 (ENR) - Farm, Food, and National Security Act of 2026",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11270enr",
+      "published_at": "2026-12-19T06:47:00+00:00",
       "document_type": "enrolled_bill",
       "stage": "bill_enrolled_not_yet_law",
-      "new": false,
-      "cls": "high"
+      "new": true,
+      "cls": "routine"
      },
      {
-      "title": "H.R. 7934 (ENR) - Settlement Agreement Information Database Act of 2026",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr7934enr",
-      "published_at": "2026-12-16T08:01:06+00:00",
+      "title": "S. 1135 (ENR) - An Act To amend the National Trails System Act to direct the Secretary of Agriculture to conduct a study on the feasibility of designating the Bonneville Shoreline Trail.",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s1135enr",
+      "published_at": "2026-12-19T06:44:05+00:00",
       "document_type": "enrolled_bill",
       "stage": "bill_enrolled_not_yet_law",
-      "new": false,
-      "cls": "high"
+      "new": true,
+      "cls": "routine"
      },
      {
-      "title": "H.R. 2493 (ENR) - Improving Care in Rural America Reauthorization Act of 2025",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr2493enr",
-      "published_at": "2026-12-16T08:01:05+00:00",
+      "title": "S. 2273 (ENR) - Wyoming Education Trust Modernization Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s2273enr",
+      "published_at": "2026-12-19T06:44:05+00:00",
       "document_type": "enrolled_bill",
       "stage": "bill_enrolled_not_yet_law",
-      "new": false,
-      "cls": "high"
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "S. 1939 (ENR) - Bring Animals Relief and Kibble Act of 2025",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s1939enr",
+      "published_at": "2026-12-19T06:44:05+00:00",
+      "document_type": "enrolled_bill",
+      "stage": "bill_enrolled_not_yet_law",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "S. 1744 (ENR) - Providing Our Regional Companions Upgraded Protection in Nefarious Environments Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s1744enr",
+      "published_at": "2026-12-19T06:44:05+00:00",
+      "document_type": "enrolled_bill",
+      "stage": "bill_enrolled_not_yet_law",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "S. 2933 (ENR) - An Act To redesignate a playground in the New River Gorge National Park and Preserve in the State of West Virginia as the \"Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer\".",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s2933enr",
+      "published_at": "2026-12-19T06:43:09+00:00",
+      "document_type": "enrolled_bill",
+      "stage": "bill_enrolled_not_yet_law",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "S. 4009 (ENR) - Falun Gong and Victims of Forced Organ Harvesting Protection Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s4009enr",
+      "published_at": "2026-12-19T06:43:09+00:00",
+      "document_type": "enrolled_bill",
+      "stage": "bill_enrolled_not_yet_law",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "S. 3219 (ENR) - Albuquerque Indian School Act of 2026",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s3219enr",
+      "published_at": "2026-12-19T06:43:09+00:00",
+      "document_type": "enrolled_bill",
+      "stage": "bill_enrolled_not_yet_law",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "S. 3798 (ENR) - Safe Access to Cash Act of 2026",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s3798enr",
+      "published_at": "2026-12-19T06:43:09+00:00",
+      "document_type": "enrolled_bill",
+      "stage": "bill_enrolled_not_yet_law",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "S. 432 (ENR) - Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s432enr",
+      "published_at": "2026-12-19T06:43:09+00:00",
+      "document_type": "enrolled_bill",
+      "stage": "bill_enrolled_not_yet_law",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "S. 5985 (ENR) - An Act To extend the authority of the Export-Import Bank of the United States, and for other purposes.",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s5985enr",
+      "published_at": "2026-12-19T06:33:05+00:00",
+      "document_type": "enrolled_bill",
+      "stage": "bill_enrolled_not_yet_law",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "S. 6019 (ENR) - James T. Woods Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s6019enr",
+      "published_at": "2026-12-19T06:33:05+00:00",
+      "document_type": "enrolled_bill",
+      "stage": "bill_enrolled_not_yet_law",
+      "new": true,
+      "cls": "routine"
      },
      {
       "title": "H.R. 9327 (ENR) - Providing Emotional Assistance with Relief and Love Act",
@@ -1664,51 +1510,6 @@
       "title": "S. 233 (ENR) - Donna M. Doss Memorial Act of 2021",
       "url": "https://www.govinfo.gov/app/details/BILLS-117s233enr",
       "published_at": "2026-12-17T00:57:00+00:00",
-      "document_type": "enrolled_bill",
-      "stage": "bill_enrolled_not_yet_law",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "H.R. 1681 (ENR) - Expediting Federal Broadband Deployment Reviews Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr1681enr",
-      "published_at": "2026-12-16T08:02:01+00:00",
-      "document_type": "enrolled_bill",
-      "stage": "bill_enrolled_not_yet_law",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "H.R. 5682 (ENR) - An Act To take certain land in the State of California into trust for the benefit of the Pechanga Band of Indians, and for other purposes.",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr5682enr",
-      "published_at": "2026-12-16T08:01:06+00:00",
-      "document_type": "enrolled_bill",
-      "stage": "bill_enrolled_not_yet_law",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "H.R. 8658 (ENR) - Indian Health Service Emergency Claims Parity Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr8658enr",
-      "published_at": "2026-12-16T08:01:05+00:00",
-      "document_type": "enrolled_bill",
-      "stage": "bill_enrolled_not_yet_law",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "H.R. 2480 (ENR) - Securing Semiconductor Supply Chains Act of 2025",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr2480enr",
-      "published_at": "2026-12-16T08:01:05+00:00",
-      "document_type": "enrolled_bill",
-      "stage": "bill_enrolled_not_yet_law",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "H.R. 7432 (ENR) - Fostering the Future Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr7432enr",
-      "published_at": "2026-12-16T08:01:05+00:00",
       "document_type": "enrolled_bill",
       "stage": "bill_enrolled_not_yet_law",
       "new": false,
@@ -2079,7 +1880,7 @@
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
     "today": 0,
-    "window": 3,
+    "window": 2,
     "by_class": {},
     "items": [
      {
@@ -2095,15 +1896,6 @@
       "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
       "published_at": "2026-12-18T13:50:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
-      "published_at": "2026-12-16T14:30:24+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -2274,31 +2066,13 @@
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
     "today": 0,
-    "window": 4,
+    "window": 2,
     "by_class": {},
     "items": [
      {
       "title": "FTC, DOJ Issue Antitrust Policy Statement on ‘Reverse Acquihires’",
       "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires",
       "published_at": "2026-12-17T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
-      "published_at": "2026-12-16T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "Statements on the Closing of the FTC’s Investigation of Sysco’s Proposed Acquisition of Restaurant Depot",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/statements-closing-ftcs-investigation-syscos-proposed-acquisition-restaurant-depot",
-      "published_at": "2026-12-16T12:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -2338,22 +2112,13 @@
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
     "today": 0,
-    "window": 2,
+    "window": 1,
     "by_class": {},
     "items": [
      {
       "title": "FTC, DOJ Issue Antitrust Policy Statement on ‘Reverse Acquihires’",
       "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires",
       "published_at": "2026-12-17T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "Statements on the Closing of the FTC’s Investigation of Sysco’s Proposed Acquisition of Restaurant Depot",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/statements-closing-ftcs-investigation-syscos-proposed-acquisition-restaurant-depot",
-      "published_at": "2026-12-16T12:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -2382,18 +2147,9 @@
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
     "today": 0,
-    "window": 2,
+    "window": 1,
     "by_class": {},
     "items": [
-     {
-      "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
-      "published_at": "2026-12-16T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
      {
       "title": "FTC Announces Claims Process for Companies Harmed by accessiBe’s Deceptive Promises About its Automated Web Accessibility Tool",
       "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-announces-claims-process-companies-harmed-accessibes-deceptive-promises-about-its-automated-web",
@@ -2426,148 +2182,13 @@
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
     "today": 0,
-    "window": 16,
+    "window": 1,
     "by_class": {},
     "items": [
      {
       "title": "20270178: EnerSys; Ultralife Corporation",
       "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270178",
       "published_at": "2026-12-17T14:55:48+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "20270467: Fabrizio Di Amato; Baker Hughes Company",
-      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270467",
-      "published_at": "2026-12-16T17:13:21+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "20270447: WP Deluxe Apexco L.P.; Rodeo Topco, LLC",
-      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270447",
-      "published_at": "2026-12-16T17:13:21+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "20270480: Bending Spoons S.p.A.; Intuit Inc.",
-      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270480",
-      "published_at": "2026-12-16T17:13:21+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "20270441: QUIKRETE Holdings, Inc.; SCF-IX, L.P.",
-      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270441",
-      "published_at": "2026-12-16T17:13:20+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "20270431: Bayer AG; Zhong Huijuan",
-      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270431",
-      "published_at": "2026-12-16T17:13:20+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "20270445: Troi Investment Holdings, L.P.; Taylor Holdings 2021, L.P.",
-      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270445",
-      "published_at": "2026-12-16T17:13:20+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "20270427: Abrams Capital Partners II, L.P.; ContextLogic Holdings Inc.",
-      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270427",
-      "published_at": "2026-12-16T17:13:19+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "20270428: ContextLogic Holdings Inc.; ContextLogic Holdings, LLC",
-      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270428",
-      "published_at": "2026-12-16T17:13:19+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "20270415: GI SPV II L.P.; Fortune Brands Innovations, Inc.",
-      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270415",
-      "published_at": "2026-12-16T17:13:17+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "20270413: ICG Strategic Equity V (USD Feeder) SCSp; Silver Lake Partners VI Cayman, L.P.",
-      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270413",
-      "published_at": "2026-12-16T17:13:17+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "20270424: One Rock Capital Partners IV, LP; The Kraft Heinz Company",
-      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270424",
-      "published_at": "2026-12-16T17:13:17+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "20270402: Sheridan Capital Partners Pearl Fund A, LP; Oral Surgery Partners Holdings, LLC",
-      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270402",
-      "published_at": "2026-12-16T17:13:16+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "20270380: Emera Incorporated; The Sentgraf Spousal Trust",
-      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270380",
-      "published_at": "2026-12-16T17:13:16+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "20270411: Sentinel Capital Partners VII, L.P.; Propelled Brands Holdings, Inc.",
-      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270411",
-      "published_at": "2026-12-16T17:13:16+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "20270379: CVC Catalyst III (A) L.P.; Adi Blum",
-      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20270379",
-      "published_at": "2026-12-16T17:13:14+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -2724,7 +2345,7 @@
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
     "today": 0,
-    "window": 111,
+    "window": 80,
     "by_class": {},
     "items": [
      {
@@ -2908,94 +2529,94 @@
       "cls": "high"
      },
      {
-      "title": "New York Woman Pleads Guilty to Bank Fraud, Passport Fraud and Identity Theft",
-      "url": "https://www.justice.gov/usao-me/pr/new-york-woman-pleads-guilty-bank-fraud-passport-fraud-and-identity-theft",
-      "published_at": "2026-12-16T12:00:00+00:00",
+      "title": "U.S. Attorney’s Office Filed 107 Border-Related Cases This Week",
+      "url": "https://www.justice.gov/usao-sdca/pr/us-attorneys-office-filed-107-border-related-cases-week-0",
+      "published_at": "2026-12-18T12:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
+      "new": true,
+      "cls": "watch"
      },
      {
-      "title": "Former Rhode Island Department of Human Services Supervisor Sentenced to Prison for SNAP Fraud Scheme",
-      "url": "https://www.justice.gov/usao-ri/pr/former-rhode-island-department-human-services-supervisor-sentenced-prison-snap-fraud",
-      "published_at": "2026-12-16T12:00:00+00:00",
+      "title": "West Richland Man Sentenced for Involvement in Website Featuring the Sexual Abuse of Minors",
+      "url": "https://www.justice.gov/usao-edwa/pr/west-richland-man-sentenced-involvement-website-featuring-sexual-abuse-minors",
+      "published_at": "2026-12-18T12:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
+      "new": true,
+      "cls": "watch"
      },
      {
-      "title": "Providence Man Charged with Health Care Fraud and Aggravated Identity Theft",
-      "url": "https://www.justice.gov/usao-ri/pr/providence-man-charged-health-care-fraud-and-aggravated-identity-theft",
-      "published_at": "2026-12-16T12:00:00+00:00",
+      "title": "Former New Franklin Middle School Teacher Charged with Enticement of a Minor",
+      "url": "https://www.justice.gov/usao-wdmo/pr/former-new-franklin-middle-school-teacher-charged-enticement-minor",
+      "published_at": "2026-12-18T12:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
+      "new": true,
+      "cls": "watch"
      },
      {
-      "title": "Guatemalan National Charged in Federal Benefits Fraud Scheme",
-      "url": "https://www.justice.gov/usao-ri/pr/guatemalan-national-charged-federal-benefits-fraud-scheme",
-      "published_at": "2026-12-16T12:00:00+00:00",
+      "title": "D.C. Man Sentenced to 35 Years for Shooting Toddler to Death in Southeast",
+      "url": "https://www.justice.gov/usao-dc/pr/dc-man-sentenced-35-years-shooting-toddler-death-southeast",
+      "published_at": "2026-12-18T12:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
+      "new": true,
+      "cls": "watch"
      },
      {
-      "title": "Massachusetts Man Pleads Guilty to Making Threats",
-      "url": "https://www.justice.gov/usao-ma/pr/massachusetts-man-pleads-guilty-making-threats",
-      "published_at": "2026-12-16T12:00:00+00:00",
+      "title": "D.C. Man Handed 35 Years in Prison for Stabbing Death",
+      "url": "https://www.justice.gov/usao-dc/pr/dc-man-handed-35-years-prison-stabbing-death",
+      "published_at": "2026-12-18T12:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
+      "new": true,
+      "cls": "watch"
      },
      {
-      "title": "Postal Employee Indicted for Delay and Destruction of U.S. Mail",
-      "url": "https://www.justice.gov/usao-edla/pr/postal-employee-indicted-delay-and-destruction-us-mail-0",
-      "published_at": "2026-12-16T12:00:00+00:00",
+      "title": "LaPorte Woman Sentenced to 36 Months in Prison for Controlled Substance Offense",
+      "url": "https://www.justice.gov/usao-ndin/pr/laporte-woman-sentenced-36-months-prison-controlled-substance-offense",
+      "published_at": "2026-12-17T12:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
-      "cls": "high"
+      "cls": "watch"
      },
      {
-      "title": "Federal Jury Convicts Pair Behind Multimillion Dollar COVID Fraud Scheme",
-      "url": "https://www.justice.gov/usao-edmi/pr/federal-jury-convicts-pair-behind-multimillion-dollar-covid-fraud-scheme",
-      "published_at": "2026-12-16T12:00:00+00:00",
+      "title": "Huntington Man Sentenced to Prison for Federal Drug Crime and Supervised Release Violation",
+      "url": "https://www.justice.gov/usao-sdwv/pr/huntington-man-sentenced-prison-federal-drug-crime-and-supervised-release-violation-0",
+      "published_at": "2026-12-17T12:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
-      "cls": "high"
+      "cls": "watch"
      },
      {
-      "title": "Texas Man Indicted for Sex Trafficking and Transportation for Prostitution",
-      "url": "https://www.justice.gov/usao-edla/pr/texas-man-indicted-sex-trafficking-and-transportation-prostitution-0",
-      "published_at": "2026-12-16T12:00:00+00:00",
+      "title": "Honolulu Nightclub Owner Sentenced to Over 7 Years in Federal Prison for Drug-Trafficking Conspiracy Involving Drug-Filled Vending Machines",
+      "url": "https://www.justice.gov/usao-hi/pr/honolulu-nightclub-owner-sentenced-over-7-years-federal-prison-drug-trafficking",
+      "published_at": "2026-12-17T12:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
-      "cls": "high"
+      "cls": "watch"
      },
      {
-      "title": "Licensed Psychotherapist Pleads Guilty to Making False Statements in Connection with Medicaid Fraud Scheme",
-      "url": "https://www.justice.gov/opa/pr/licensed-psychotherapist-pleads-guilty-making-false-statements-connection-medicaid-fraud",
-      "published_at": "2026-12-16T12:00:00+00:00",
+      "title": "Corrections officer sentenced to federal prison for arranging and allowing a prisoner beating in Henderson County",
+      "url": "https://www.justice.gov/usao-edtx/pr/corrections-officer-sentenced-federal-prison-arranging-and-allowing-prisoner-beating",
+      "published_at": "2026-12-17T12:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
-      "cls": "high"
+      "cls": "watch"
      },
      {
-      "title": "Texas Man Indicted for Sex Trafficking and Transportation for Prostitution",
-      "url": "https://www.justice.gov/usao-edla/pr/texas-man-indicted-sex-trafficking-and-transportation-prostitution-1",
-      "published_at": "2026-12-16T12:00:00+00:00",
+      "title": "Klamath Falls Man Sentenced for Manufacturing and Selling Homemade Explosive Devices",
+      "url": "https://www.justice.gov/usao-or/pr/klamath-falls-man-sentenced-manufacturing-and-selling-homemade-explosive-devices",
+      "published_at": "2026-12-17T12:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
-      "cls": "high"
+      "cls": "watch"
      }
     ]
    }
@@ -3020,7 +2641,7 @@
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
     "today": 0,
-    "window": 29,
+    "window": 18,
     "by_class": {},
     "items": [
      {
@@ -3105,24 +2726,6 @@
       "cls": "high"
      },
      {
-      "title": "Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme",
-      "url": "https://www.justice.gov/opa/pr/nevada-man-charged-56m-medicare-wound-care-fraud-scheme",
-      "published_at": "2026-12-16T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "Licensed Psychotherapist Pleads Guilty to Making False Statements in Connection with Medicaid Fraud Scheme",
-      "url": "https://www.justice.gov/opa/pr/licensed-psychotherapist-pleads-guilty-making-false-statements-connection-medicaid-fraud",
-      "published_at": "2026-12-16T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
       "title": "Justice Department and Education Department Secure Agreement Reforming Special School District of St. Louis’s Seclusion and Restraint Practices",
       "url": "https://www.justice.gov/opa/pr/justice-department-and-education-department-secure-agreement-reforming-special-school",
       "published_at": "2026-12-18T12:00:00+00:00",
@@ -3186,60 +2789,6 @@
       "cls": "watch"
      },
      {
-      "title": "Mississippi Man Sentenced to Prison for Tax Evasion",
-      "url": "https://www.justice.gov/opa/pr/mississippi-man-sentenced-prison-tax-evasion",
-      "published_at": "2026-12-16T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Justice Department Opens Investigations of Passaic and Paterson Police Departments Regarding Alleged Unconstitutional Permit Delays",
-      "url": "https://www.justice.gov/opa/pr/justice-department-opens-investigations-passaic-and-paterson-police-departments-regarding",
-      "published_at": "2026-12-16T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Indian National Charged with Smuggling 5 Aliens Across Northern Border into United States",
-      "url": "https://www.justice.gov/opa/pr/indian-national-charged-smuggling-5-aliens-across-northern-border-united-states",
-      "published_at": "2026-12-16T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "3 Illegal Alien MS-13 Members Sentenced to Life in Prison for Murder Spree Across California and Nevada Following Homeland Security Task Force Investigation",
-      "url": "https://www.justice.gov/opa/pr/3-illegal-alien-ms-13-members-sentenced-life-prison-murder-spree-across-california-and",
-      "published_at": "2026-12-16T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "MacDill Air Force Base Bomber Arrested",
-      "url": "https://www.justice.gov/opa/pr/macdill-air-force-base-bomber-arrested",
-      "published_at": "2026-12-16T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Cuban National Sentenced for International Alien Smuggling and Money Laundering Conspiracy",
-      "url": "https://www.justice.gov/opa/pr/cuban-national-sentenced-international-alien-smuggling-and-money-laundering-conspiracy",
-      "published_at": "2026-12-16T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
       "title": "Minnesota Man Pleads Guilty to Receipt and Possession of Child Sexual Abuse Material",
       "url": "https://www.justice.gov/opa/pr/minnesota-man-pleads-guilty-receipt-and-possession-child-sexual-abuse-material",
       "published_at": "2026-12-18T12:00:00+00:00",
@@ -3252,33 +2801,6 @@
       "title": "Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material",
       "url": "https://www.justice.gov/opa/pr/washington-state-man-sentenced-receipt-and-distribution-child-sexual-abuse-material",
       "published_at": "2026-12-18T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "docket"
-     },
-     {
-      "title": "Justice Department Sues the City of Houston for Refusing to Notify Federal Immigration Enforcement About Illegal Aliens",
-      "url": "https://www.justice.gov/opa/pr/justice-department-sues-city-houston-refusing-notify-federal-immigration-enforcement-about",
-      "published_at": "2026-12-16T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "docket"
-     },
-     {
-      "title": "Justice Department, SDTX Announce Civil Action Related to Immigration Enforcement and Compliance in Texas",
-      "url": "https://www.justice.gov/opa/video/justice-department-sdtx-announce-civil-action-related-immigration-enforcement-and",
-      "published_at": "2026-12-16T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "docket"
-     },
-     {
-      "title": "Former Army Soldier Sentenced to 15 Years in Prison for Child Exploitation Crimes",
-      "url": "https://www.justice.gov/opa/pr/former-army-soldier-sentenced-15-years-prison-child-exploitation-crimes",
-      "published_at": "2026-12-16T12:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -5278,7 +4800,7 @@
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
     "today": 0,
-    "window": 23,
+    "window": 19,
     "by_class": {},
     "items": [
      {
@@ -5312,33 +4834,6 @@
       "title": "FDA Approves New Fixed-Dose Combination Therapy for Weight Reduction and Long-Term Maintenance",
       "url": "http://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-fixed-dose-combination-therapy-weight-reduction-and-long-term-maintenance",
       "published_at": "2026-12-17T21:58:53+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "List of Off-Patent, Off-Exclusivity Drugs without an Approved Generic",
-      "url": "http://www.fda.gov/drugs/abbreviated-new-drug-application-anda/list-patent-exclusivity-drugs-without-approved-generic",
-      "published_at": "2026-12-16T17:02:22+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "Verified Clinical Benefit | Cancer Accelerated Approvals",
-      "url": "http://www.fda.gov/drugs/cancer-approvals/verified-clinical-benefit-cancer-accelerated-approvals",
-      "published_at": "2026-12-16T15:52:24+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "Competitive Generic Therapy Approvals",
-      "url": "http://www.fda.gov/drugs/generic-drugs/competitive-generic-therapy-approvals",
-      "published_at": "2026-12-16T15:38:59+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -5478,15 +4973,6 @@
       "stage": "requires_semantic_review",
       "new": false,
       "cls": "watch"
-     },
-     {
-      "title": "FDA Rare Disease Day 2027 - 03/05/2027",
-      "url": "http://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/fda-rare-disease-day-2027-03052027",
-      "published_at": "2026-12-16T16:49:55+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
      }
     ]
    }
@@ -5511,7 +4997,7 @@
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
     "today": 0,
-    "window": 36,
+    "window": 33,
     "by_class": {},
     "items": [
      {
@@ -5954,7 +5440,7 @@
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
     "today": 0,
-    "window": 5,
+    "window": 4,
     "by_class": {},
     "items": [
      {
@@ -5988,15 +5474,6 @@
       "title": "HHS Reports $42 Billion in Medicare Savings from Recovering Funds and Stopping Improper Payments",
       "url": "https://www.hhs.gov/press-room/hhs-reports-42-billion-medicare-savings-improper-payments.html",
       "published_at": "2026-12-18T13:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "White House Senior Advisor for Addiction Recovery Kathryn Burgum Introduces ‘Strong Families. Healthy Futures.’ at White House Roundtable",
-      "url": "https://www.hhs.gov/press-room/usha-vance-kathryn-burgum-strong-families-healthy-futures-addiction-prevention.html",
-      "published_at": "2026-12-16T17:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -7260,7 +6737,7 @@
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
     "today": 0,
-    "window": 5,
+    "window": 4,
     "by_class": {},
     "items": [
      {
@@ -7294,15 +6771,6 @@
       "title": "US Department of Labor recovers $394K in back wages for 98 workers denied overtime pay by Guam mechanical contractor",
       "url": "http://www.dol.gov/newsroom/releases/whd/whd20261217",
       "published_at": "2026-12-17T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "US Department of Labor, White House Super Intelligence Force launch SI Workforce Hub",
-      "url": "http://www.dol.gov/newsroom/releases/osec/osec20261216",
-      "published_at": "2026-12-16T12:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -7939,9 +7407,11 @@
    "exception": "",
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
-    "today": 0,
-    "window": 26,
-    "by_class": {},
+    "today": 1,
+    "window": 17,
+    "by_class": {
+     "routine": 1
+    },
     "items": [
      {
       "title": "Commission approves Boston Scientific's acquisition of Penumbra, subject to conditions",
@@ -7969,6 +7439,15 @@
       "stage": "requires_semantic_review",
       "new": false,
       "cls": "high"
+     },
+     {
+      "title": "Statement by President von der Leyen on the attacks by Russia on commercial vessels in the Black sea",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887",
+      "published_at": "2026-12-19T14:10:22+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "routine"
      },
      {
       "title": "EU and United Kingdom agree 2027 fishing opportunities worth more than €1.55 billion for EU fishers",
@@ -8086,96 +7565,6 @@
       "stage": "requires_semantic_review",
       "new": false,
       "cls": "routine"
-     },
-     {
-      "title": "Statement by President von der Leyen with President Costa and Taoiseach Martin following the European Council meeting of December 2026",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2865",
-      "published_at": "2026-12-16T17:38:26+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "EU priorities for 2027: competitiveness, resilience and affordability",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2864",
-      "published_at": "2026-12-16T16:02:59+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Statement by President von der Leyen with President Costa and Indian Prime Minister Modi",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2861",
-      "published_at": "2026-12-16T13:51:12+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Joint press release following the EU-India Leaders' Meeting",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2859",
-      "published_at": "2026-12-16T13:24:51+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "President von der Leyen participates in the G20 Summit in Miami strengthening the EU's geopolitical position",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2856",
-      "published_at": "2026-12-16T13:15:44+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Daily News 16 / 12 / 2026",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2853",
-      "published_at": "2026-12-16T11:05:11+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "European Commission welcomes Switzerland's vote to rejoin Erasmus+ programme in 2027",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2851",
-      "published_at": "2026-12-16T10:25:46+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Remarks by Commissioner Serafin during the European Parliament debate \"Preparation of the upcoming European Council meetings\" in Strasbourg",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2850",
-      "published_at": "2026-12-16T09:15:41+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Commission publishes guidelines on trusted flaggers under Digital Services Act",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2849",
-      "published_at": "2026-12-16T08:59:54+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Commission adopts first list of non-OECD countries that can receive certain non-hazardous waste from the EU under Waste Shipment Regulation",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2848",
-      "published_at": "2026-12-16T07:55:34+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
      }
     ]
    }
@@ -8200,7 +7589,7 @@
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
     "today": 0,
-    "window": 18,
+    "window": 14,
     "by_class": {},
     "items": [
      {
@@ -8328,42 +7717,6 @@
       "stage": "requires_semantic_review",
       "new": false,
       "cls": "routine"
-     },
-     {
-      "title": "Press remarks by President António Costa ahead of the EU-India Leaders’ meeting",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/press-remarks-by-president-antonio-costa-ahead-of-the-eu-india-leaders-meeting/",
-      "published_at": "2026-12-16T15:35:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "EUSM Lebanon: Council appoints the Heads of civilian and military pillars of newly established EU support mission",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/eusm-lebanon-council-appoints-the-heads-of-civilian-and-military-pillars-of-newly-established-eu-support-mission/",
-      "published_at": "2026-12-16T12:03:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Council and Parliament agree on updated rules for weights and dimensions of heavy-duty vehicles",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/council-and-parliament-agree-on-updated-rules-for-weights-and-dimensions-of-heavy-duty-vehicles/",
-      "published_at": "2026-12-16T11:25:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Fair labour mobility: Council agrees position on strengthening the European Labour Authority",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/fair-labour-mobility-council-agrees-position-on-strengthening-the-european-labour-authority/",
-      "published_at": "2026-12-16T11:02:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
      }
     ]
    }
@@ -8388,7 +7741,7 @@
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
     "today": 0,
-    "window": 7,
+    "window": 6,
     "by_class": {},
     "items": [
      {
@@ -8440,15 +7793,6 @@
       "title": "184/2026 : 17 December 2026 - Judgment of the Court in Case C-291/25 P",
       "url": "https://curia.europa.eu/site/jcms/p1_1000091273",
       "published_at": "2026-12-17T08:47:52+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "182/2026 : 16 December 2026 - Judgment of the General Court in Case T-15/25",
-      "url": "https://curia.europa.eu/site/jcms/p1_1000091168",
-      "published_at": "2026-12-16T08:39:01+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -10173,7 +9517,7 @@
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
     "today": 0,
-    "window": 5,
+    "window": 3,
     "by_class": {},
     "items": [
      {
@@ -10198,24 +9542,6 @@
       "title": "The EBA finds evidence that environmental and social factors affect credit risk, but supports using supervisory tools rather than introducing specific capital requirements at this stage",
       "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-finds-evidence-environmental-and-social-factors-affect-credit-risk-supports-using-supervisory",
       "published_at": "2026-12-17T09:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process",
-      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation",
-      "published_at": "2026-12-16T10:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "The EBA proposes targeted enhancements to strengthen the efficiency of EU authorities’ cooperation and public action",
-      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-enhancements-strengthen-efficiency-eu-authorities-cooperation-and-public",
-      "published_at": "2026-12-16T09:25:51+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -10369,7 +9695,7 @@
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
     "today": 0,
-    "window": 7,
+    "window": 5,
     "by_class": {},
     "items": [
      {
@@ -10412,24 +9738,6 @@
       "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
       "url": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
       "published_at": "2026-12-17T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Index-linked Treasury Stock",
-      "url": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
-      "published_at": "2026-12-16T14:30:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Announcement of the publication of the Governor's interview transcript",
-      "url": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
-      "published_at": "2026-12-16T10:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -10660,22 +9968,13 @@
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
     "today": 0,
-    "window": 2,
+    "window": 1,
     "by_class": {},
     "items": [
      {
       "title": "Letter to industry—Preparing for threats to widely used cryptographic methods",
       "url": "https://www.bankofcanada.ca/2026/12/letter-to-industry-preparing-for-threats-to-widely-used-cryptographic-methods/",
       "published_at": "2026-12-17T13:53:34+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Fee bulletin: Regulatory oversight",
-      "url": "https://www.bankofcanada.ca/2026/12/fee-bulletin-regulatory-oversight/",
-      "published_at": "2026-12-16T13:56:38+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -12018,9 +11317,11 @@
    "exception": "",
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
-    "today": 0,
-    "window": 23,
-    "by_class": {},
+    "today": 1,
+    "window": 20,
+    "by_class": {
+     "watch": 1
+    },
     "items": [
      {
       "title": "RBI imposes monetary penalty on Sai Sanjivani Co-operative Bank Ltd",
@@ -12030,6 +11331,15 @@
       "stage": "requires_semantic_review",
       "new": false,
       "cls": "high"
+     },
+     {
+      "title": "171 st Special SLBC Meeting for the State of Rajasthan",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64225",
+      "published_at": "2026-12-19T17:25:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
      },
      {
       "title": "RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 21, 2026",
@@ -12179,42 +11489,6 @@
       "title": "Conversion/Switch of Government of India Dated Securities",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64206",
       "published_at": "2026-12-16T17:40:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Treasury Bills: Full Auction Result",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64205",
-      "published_at": "2026-12-16T14:35:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64204",
-      "published_at": "2026-12-16T13:10:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 16, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64203",
-      "published_at": "2026-12-16T10:30:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Money Market Operations as on December 15, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64202",
-      "published_at": "2026-12-16T09:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -12461,7 +11735,7 @@
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
     "today": 0,
-    "window": 6,
+    "window": 5,
     "by_class": {},
     "items": [
      {
@@ -12504,15 +11778,6 @@
       "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
       "url": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
       "published_at": "2026-12-16T23:50:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "BOJ Current Account Balances by Sector (Nov.)",
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
-      "published_at": "2026-12-16T08:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -12569,31 +11834,13 @@
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
     "today": 0,
-    "window": 3,
+    "window": 1,
     "by_class": {},
     "items": [
      {
       "title": "Publication of MSCA Annual Report 2026: Progress and Challenges - 公正取引委員会",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zYWdxaC1FRmdKS2VXVWJlVnVXdHBYbjJQRGM0VV9qdmdRZTU5LVRJMzZwWlU2ZG0zRkRrOWswdWRSVGdGWF9sNzRTWVgwYTVhc3FWbkJkeHN1MktGSDlHQlU4dmtNS3oxQ0cxcmdGVURiTmJTUzB0NC1JdUI",
       "published_at": "2026-12-18T08:25:41+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "JFTC Issues Recommendation Against Mitsubishi Heavy Industries, Ltd. Under the Former Subcontract Act - 公正取引委員会",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKZ3V4czF0a0Zfb29OR0FJRW5HQ05sMGp1dnJhR3ZFcmxrYkk1TUZjckN0X05RdWszejZkRHRsaDAwRExqQmpaVWt1QU8xWi1Hbk5qLXU2U0JLb0R0YlZLNU0xeUN5V2huamVVR1h5YkNuM0QwOTVDcDQ4bWc",
-      "published_at": "2026-12-16T09:50:23+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "【G7 Competition Authorities and Policymakers’ Summit, etc.】Statement by the Secretary General at a regular press conference (December 16, 2026) | Japan Fair Trade Commission - 公正取引委員会",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oY1BROGgySDlkeC1MSUV2bVBDaHRZd25LdFhQbDVnbnF1LVJQcUtxcS1XbEJDbUJSeV85OHZSMk9yUU8xX2xKYlNWZkxCa3JNdVozaVdmUWFlaWhVY2Y0LVQ5M3lqZEU",
-      "published_at": "2026-12-16T08:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -12897,7 +12144,7 @@
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
     "today": 1,
-    "window": 4,
+    "window": 2,
     "by_class": {
      "watch": 1
     },
@@ -12905,7 +12152,7 @@
      {
       "title": "2026-12-19 - Web-TV - Web TV: SNB events",
       "url": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "published_at": "2026-12-19T06:06:00+00:00",
+      "published_at": "2026-12-19T17:30:59+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -12915,24 +12162,6 @@
       "title": "2026-12-18 - SNB Economic Notes - Bedeutung von Bargeld für vulnerable Gruppen",
       "url": "https://www.snb.ch/en/publications/research/economic-notes/2026/economic_note_2026_09",
       "published_at": "2026-12-17T23:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "2026-12-16 - Data portal - Selected data from the Quarterly Bulletin 4/2026",
-      "url": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261216_qh",
-      "published_at": "2026-12-16T14:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "2026-12-16 - Publications - Quarterly Bulletin 4/2026",
-      "url": "https://www.snb.ch/en/publications/quarterly-bulletin/2026/quartbul_2026_4_komplett",
-      "published_at": "2026-12-16T14:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -12963,28 +12192,9 @@
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
     "today": 0,
-    "window": 2,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "Policy rate unchanged at 2 per cent",
-      "url": "https://www.riksbank.se/en-gb/press-and-published/notices-and-press-releases/press-releases/2026/policy-rate-unchanged-at-2-per-cent/",
-      "published_at": "2026-12-16T08:30:15+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "The Riksbank plans to finance part of the foreign currency reserve with foreign currency loans via the Swedish National Debt Office",
-      "url": "https://www.riksbank.se/en-gb/press-and-published/notices-and-press-releases/press-releases/2026/the-riksbank-plans-to-finance-part-of-the-foreign-currency-reserve-with-foreign-currency-loans-via-the-swedish-national-debt-office2/",
-      "published_at": "2026-12-16T08:29:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -13128,19 +12338,9 @@
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
     "today": 0,
-    "window": 1,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "FX Liquidity providing operation – Allotment | Tender-ID: 20260111 | Reverse transaction | USD",
-      "url": "https://www.bundesbank.de/en/tasks/monetary-policy/open-market-operations/outstanding-open-market-operations/fx-liquidity-providing-operation-allotment-1018894",
-      "published_at": "2026-12-16T09:51:26+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "noise"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -13192,22 +12392,13 @@
    "checked_at": "2026-12-13T05:14:34.793606+00:00",
    "parsed": {
     "today": 0,
-    "window": 2,
+    "window": 1,
     "by_class": {},
     "items": [
      {
       "title": "ECB raises interest rates",
       "url": "https://www.bundesbank.de/en/tasks/topics/ecb-raises-interest-rates-1019404",
       "published_at": "2026-12-17T13:15:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Monthly Report: A funded pension component based on the Swedish model",
-      "url": "https://www.bundesbank.de/en/tasks/topics/monthly-report-a-funded-pension-component-based-on-the-swedish-model-1018994",
-      "published_at": "2026-12-16T11:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -13556,413 +12747,1532 @@
   }
  ],
  "parsed_today": {
-  "count": 1,
+  "count": 36,
   "by_source": {
+   "us-govinfo-bills": 20,
+   "us-govinfo-bills-enr": 13,
+   "eu-commission-07d4f58ccf": 1,
+   "in-rbi-cc71120b98": 1,
    "ch-snb-b0f42db828": 1
   },
   "by_class": {
-   "watch": 1
+   "high": 2,
+   "routine": 32,
+   "watch": 2
   },
   "items": [
    {
+    "title": "H.R. 11360 (IH) - Humane Enforcement and Legal Protections for Separated Children Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11360ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "high",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "S. 2437 (ENR) - Snow Water Supply Forecasting Program Reauthorization Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s2437enr",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "document_type": "enrolled_bill",
+    "stage": "bill_enrolled_not_yet_law",
+    "new": true,
+    "cls": "high",
+    "source": "us-govinfo-bills-enr"
+   },
+   {
     "title": "2026-12-19 - Web-TV - Web TV: SNB events",
     "url": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-    "published_at": "2026-12-19T06:06:00+00:00",
+    "published_at": "2026-12-19T17:30:59+00:00",
     "document_type": "official_announcement",
     "stage": "requires_semantic_review",
     "new": false,
     "cls": "watch",
     "source": "ch-snb-b0f42db828"
+   },
+   {
+    "title": "171 st Special SLBC Meeting for the State of Rajasthan",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64225",
+    "published_at": "2026-12-19T17:25:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "in-rbi-cc71120b98"
+   },
+   {
+    "title": "Statement by President von der Leyen on the attacks by Russia on commercial vessels in the Black sea",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887",
+    "published_at": "2026-12-19T14:10:22+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "routine",
+    "source": "eu-commission-07d4f58ccf"
+   },
+   {
+    "title": "H.R. 2252 (EAS) - North Dakota Trust Lands Completion Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr2252eas",
+    "published_at": "2026-12-19T09:15:00+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 3937 (EAS) - An Act to provide for the conveyance of certain Federal land in Chequamegon-Nicolet National Forest, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr3937eas",
+    "published_at": "2026-12-19T09:15:00+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 1829 (EAS) - Apache County and Navajo County Conveyance Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr1829eas",
+    "published_at": "2026-12-19T09:15:00+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11095 (IH) - Developing Innovative Partnerships and Learning Opportunities that Motivate Achievement Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11095ih",
+    "published_at": "2026-12-19T06:47:00+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11336 (IH) - Pets Over Profits Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11336ih",
+    "published_at": "2026-12-19T06:47:00+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11270 (ENR) - Farm, Food, and National Security Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11270enr",
+    "published_at": "2026-12-19T06:47:00+00:00",
+    "document_type": "enrolled_bill",
+    "stage": "bill_enrolled_not_yet_law",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills-enr"
+   },
+   {
+    "title": "H.R. 11345 (IH) - Plug-In Solar Pathway Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11345ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11361 (IH) - Protecting Foster Youth Resources Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11361ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11225 (IH) - _______ Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11225ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11343 (IH) - Work Permit Reform Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11343ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11346 (IH) - D.C. Violent Crime Accountability Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11346ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11353 (IH) - Summer Meals Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11353ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11341 (IH) - Home by 30 Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11341ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11347 (IH) - To amend the National and Community Service Act of 1990 to permit the reduction of service requirements with corresponding reductions in award amounts.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11347ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11349 (IH) - Disclosure of Supply Chain Vulnerabilities Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11349ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11373 (RDS) - An Act To amend the Internal Revenue Code of 1986 to make corrections and clarifications relating to the SECURE 2.0 Act of 2022.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11373rds",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11339 (IH) - Data Center Tax Abuse Prevention Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11339ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11344 (IH) - Voting Overseas Treated Equally for Servicemembers Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11344ih",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11351 (IH) - Fiscal Analysis by Income and Race Scoring Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11351ih",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11348 (IH) - Biotechnology Scholarship-for-Service Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11348ih",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "S. 1135 (ENR) - An Act To amend the National Trails System Act to direct the Secretary of Agriculture to conduct a study on the feasibility of designating the Bonneville Shoreline Trail.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s1135enr",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "document_type": "enrolled_bill",
+    "stage": "bill_enrolled_not_yet_law",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills-enr"
+   },
+   {
+    "title": "S. 2273 (ENR) - Wyoming Education Trust Modernization Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s2273enr",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "document_type": "enrolled_bill",
+    "stage": "bill_enrolled_not_yet_law",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills-enr"
+   },
+   {
+    "title": "S. 1939 (ENR) - Bring Animals Relief and Kibble Act of 2025",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s1939enr",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "document_type": "enrolled_bill",
+    "stage": "bill_enrolled_not_yet_law",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills-enr"
+   },
+   {
+    "title": "S. 1744 (ENR) - Providing Our Regional Companions Upgraded Protection in Nefarious Environments Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s1744enr",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "document_type": "enrolled_bill",
+    "stage": "bill_enrolled_not_yet_law",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills-enr"
+   },
+   {
+    "title": "S. 2933 (ENR) - An Act To redesignate a playground in the New River Gorge National Park and Preserve in the State of West Virginia as the \"Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer\".",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s2933enr",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "document_type": "enrolled_bill",
+    "stage": "bill_enrolled_not_yet_law",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills-enr"
+   },
+   {
+    "title": "S. 4009 (ENR) - Falun Gong and Victims of Forced Organ Harvesting Protection Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s4009enr",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "document_type": "enrolled_bill",
+    "stage": "bill_enrolled_not_yet_law",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills-enr"
+   },
+   {
+    "title": "S. 3219 (ENR) - Albuquerque Indian School Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s3219enr",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "document_type": "enrolled_bill",
+    "stage": "bill_enrolled_not_yet_law",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills-enr"
+   },
+   {
+    "title": "S. 3798 (ENR) - Safe Access to Cash Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s3798enr",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "document_type": "enrolled_bill",
+    "stage": "bill_enrolled_not_yet_law",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills-enr"
+   },
+   {
+    "title": "S. 432 (ENR) - Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s432enr",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "document_type": "enrolled_bill",
+    "stage": "bill_enrolled_not_yet_law",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills-enr"
+   },
+   {
+    "title": "S. 5985 (ENR) - An Act To extend the authority of the Export-Import Bank of the United States, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s5985enr",
+    "published_at": "2026-12-19T06:33:05+00:00",
+    "document_type": "enrolled_bill",
+    "stage": "bill_enrolled_not_yet_law",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills-enr"
+   },
+   {
+    "title": "S. 6019 (ENR) - James T. Woods Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s6019enr",
+    "published_at": "2026-12-19T06:33:05+00:00",
+    "document_type": "enrolled_bill",
+    "stage": "bill_enrolled_not_yet_law",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills-enr"
    }
   ]
  },
  "new_today": {
-  "count": 45,
+  "count": 142,
   "by_source": {
-   "us-doj-b3d27e1dc3": 14,
-   "us-fcc-e95ecda3bb": 10,
-   "us-govinfo-plaw": 3,
-   "us-govinfo-dcpd": 2,
-   "us-sec-2476f14c28": 2,
-   "us-ofac-index": 2,
-   "us-fda-5696b24295": 2,
-   "us-sec-8940dd7737": 1,
-   "us-doj-e05071794d": 1,
-   "us-itc-index": 1,
-   "us-fda-2cdcdcca63": 1,
-   "us-fda-00e9311ef2": 1,
-   "us-fda-03f7703006": 1,
-   "us-fsis-2f49ece915": 1,
-   "us-hhs-6f995a5754": 1,
-   "us-fcc-1ad902e468": 1,
-   "us-dol-99f477805a": 1
+   "us-congress-76128ee9ff": 100,
+   "us-govinfo-bills": 27,
+   "us-govinfo-bills-enr": 13,
+   "eu-commission-07d4f58ccf": 1,
+   "in-rbi-cc71120b98": 1
   },
   "by_class": {
-   "routine": 9,
-   "watch": 26,
-   "high": 6,
-   "docket": 4
+   "routine": 139,
+   "high": 2,
+   "watch": 1
   },
   "headlines": [
    {
-    "title": "FDA Grants First Authorizations for Xylazine Detection Tests for Human Use",
-    "url": "http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use",
-    "published_at": "2026-12-18T22:34:36+00:00",
-    "source": "us-fda-00e9311ef2",
-    "issuer": "Food and Drug Administration — Press Releases",
+    "title": "H.R. 11360 (IH) - Humane Enforcement and Legal Protections for Separated Children Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11360ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
     "cls": "high"
    },
    {
-    "title": "Los Angeles Woman Pleads Guilty to $9M Laboratory Testing Fraud Targeting Medicare",
-    "url": "https://www.justice.gov/opa/pr/los-angeles-woman-pleads-guilty-9m-laboratory-testing-fraud-targeting-medicare",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "source": "us-doj-b3d27e1dc3",
-    "issuer": "Department of Justice",
+    "title": "S. 2437 (ENR) - Snow Water Supply Forecasting Program Reauthorization Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s2437enr",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "source": "us-govinfo-bills-enr",
+    "issuer": "Congressional Bills (Enrolled)",
     "cls": "high"
    },
    {
-    "title": "Passenger indicted for interfering with flight crew after Delta flight diverted to DFW",
-    "url": "https://www.justice.gov/usao-ndtx/pr/passenger-indicted-interfering-flight-crew-after-delta-flight-diverted-dfw",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "source": "us-doj-b3d27e1dc3",
-    "issuer": "Department of Justice",
-    "cls": "high"
-   },
-   {
-    "title": "Virginia Woman Convicted Of Defrauding Multiple Victims Of Approximately $15 Million Including Idaho Springs Cable Car Company",
-    "url": "https://www.justice.gov/usao-co/pr/virginia-woman-convicted-defrauding-multiple-victims-approximately-15-million-including",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "source": "us-doj-b3d27e1dc3",
-    "issuer": "Department of Justice",
-    "cls": "high"
-   },
-   {
-    "title": "Two Charged in $21M Tax Refund Fraud Scheme",
-    "url": "https://www.justice.gov/opa/pr/two-charged-21m-tax-refund-fraud-scheme",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "source": "us-doj-b3d27e1dc3",
-    "issuer": "Department of Justice",
-    "cls": "high"
-   },
-   {
-    "title": "Middletown Woman Who Ran School-Transportation Business Pleads Guilty to Federal Tax Evasion",
-    "url": "https://www.justice.gov/usao-de/pr/middletown-woman-who-ran-school-transportation-business-pleads-guilty-federal-tax",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "source": "us-doj-b3d27e1dc3",
-    "issuer": "Department of Justice",
-    "cls": "high"
-   },
-   {
-    "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
-    "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-    "published_at": "2026-12-18T21:12:39+00:00",
-    "source": "us-sec-8940dd7737",
-    "issuer": "Securities and Exchange Commission",
+    "title": "171 st Special SLBC Meeting for the State of Rajasthan",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64225",
+    "published_at": "2026-12-19T17:25:00+00:00",
+    "source": "in-rbi-cc71120b98",
+    "issuer": "Reserve Bank of India",
     "cls": "watch"
    },
    {
-    "title": "Jaime Castle and Patricia Mentas",
-    "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26726",
-    "published_at": "2026-12-18T20:34:28+00:00",
-    "source": "us-sec-2476f14c28",
-    "issuer": "Securities and Exchange Commission",
-    "cls": "watch"
-   },
-   {
-    "title": "Kenneth Thom",
-    "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26725",
-    "published_at": "2026-12-18T20:29:36+00:00",
-    "source": "us-sec-2476f14c28",
-    "issuer": "Securities and Exchange Commission",
-    "cls": "watch"
-   },
-   {
-    "title": "Nonprescription (Over-the-Counter) Drugs | Consumer Information",
-    "url": "http://www.fda.gov/drugs/buying-using-medicine-safely/nonprescription-over-counter-drugs-consumer-information",
-    "published_at": "2026-12-18T20:07:38+00:00",
-    "source": "us-fda-5696b24295",
-    "issuer": "Food and Drug Administration — What's New: Drugs",
-    "cls": "watch"
-   },
-   {
-    "title": "FCC Record: Volume 41, No. 5, Pages 4029 to 5068, May 13-June 23,2026",
-    "url": "https://www.govinfo.gov/app/details/GPO-FCC-Rcd-V41No5",
-    "published_at": "2026-12-18T20:05:00+00:00",
-    "source": "us-fcc-1ad902e468",
-    "issuer": "Federal Communications Commission — Federal Communications Commission Record",
-    "cls": "watch"
-   },
-   {
-    "title": "Compounding Quality Center of Excellence | Instructor-Led Trainings",
-    "url": "http://www.fda.gov/drugs/compounding-quality-center-excellence/compounding-quality-center-excellence-instructor-led-trainings",
-    "published_at": "2026-12-18T19:50:26+00:00",
-    "source": "us-fda-5696b24295",
-    "issuer": "Food and Drug Administration — What's New: Drugs",
-    "cls": "watch"
-   },
-   {
-    "title": "Regulatory and Information Exchange with Strategic International Partners",
-    "url": "http://www.fda.gov/vaccines-blood-biologics/international-activities/regulatory-and-information-exchange-strategic-international-partners-0",
-    "published_at": "2026-12-18T18:14:16+00:00",
-    "source": "us-fda-03f7703006",
-    "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
-    "cls": "watch"
-   },
-   {
-    "title": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
-    "url": "https://www.hhs.gov/press-room/fda-proposes-first-major-clinical-trial-regulatory-overhaul-in-40-years-operation-trialblazer.html",
-    "published_at": "2026-12-18T18:06:37+00:00",
-    "source": "us-hhs-6f995a5754",
-    "issuer": "Health and Human Services",
-    "cls": "watch"
-   },
-   {
-    "title": "D.C. Man Handed 35 Years in Prison for Stabbing Death",
-    "url": "https://www.justice.gov/usao-dc/pr/dc-man-handed-35-years-prison-stabbing-death",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "source": "us-doj-b3d27e1dc3",
-    "issuer": "Department of Justice",
-    "cls": "watch"
-   },
-   {
-    "title": "D.C. Man Sentenced to 35 Years for Shooting Toddler to Death in Southeast",
-    "url": "https://www.justice.gov/usao-dc/pr/dc-man-sentenced-35-years-shooting-toddler-death-southeast",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "source": "us-doj-b3d27e1dc3",
-    "issuer": "Department of Justice",
-    "cls": "watch"
-   },
-   {
-    "title": "Former New Franklin Middle School Teacher Charged with Enticement of a Minor",
-    "url": "https://www.justice.gov/usao-wdmo/pr/former-new-franklin-middle-school-teacher-charged-enticement-minor",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "source": "us-doj-b3d27e1dc3",
-    "issuer": "Department of Justice",
-    "cls": "watch"
-   },
-   {
-    "title": "West Richland Man Sentenced for Involvement in Website Featuring the Sexual Abuse of Minors",
-    "url": "https://www.justice.gov/usao-edwa/pr/west-richland-man-sentenced-involvement-website-featuring-sexual-abuse-minors",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "source": "us-doj-b3d27e1dc3",
-    "issuer": "Department of Justice",
-    "cls": "watch"
-   },
-   {
-    "title": "U.S. Attorney’s Office Filed 107 Border-Related Cases This Week",
-    "url": "https://www.justice.gov/usao-sdca/pr/us-attorneys-office-filed-107-border-related-cases-week-0",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "source": "us-doj-b3d27e1dc3",
-    "issuer": "Department of Justice",
-    "cls": "watch"
-   },
-   {
-    "title": "Justice Department and Education Department Secure Agreement Reforming Special School District of St. Louis’s Seclusion and Restraint Practices",
-    "url": "https://www.justice.gov/opa/pr/justice-department-and-education-department-secure-agreement-reforming-special-school",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "source": "us-doj-e05071794d",
-    "issuer": "Department of Justice — RSS Feed",
-    "cls": "watch"
-   },
-   {
-    "title": "GoMacro Voluntarily Recalls Select Lots of Cherries + Berries MacroBar and Breakfast Variety Pack Due to Potential Health Risk From Cherry Pits and Fragments",
-    "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
-    "published_at": "2026-12-17T19:57:00+00:00",
-    "source": "us-fda-2cdcdcca63",
-    "issuer": "Food and Drug Administration — Food Safety Recalls",
-    "cls": "watch"
-   },
-   {
-    "title": "Constituent Update - December 18, 2026",
-    "url": "http://www.fsis.usda.gov/news-events/news-press-releases/constituent-update-december-18-2026",
-    "published_at": "",
-    "source": "us-fsis-2f49ece915",
-    "issuer": "USDA Food Safety and Inspection Service — News & Events",
-    "cls": "watch"
-   },
-   {
-    "title": "Application of Verizon to Discontinue Domestic Legacy Voice Service as Part of a Technology Transition is not Automatically Granted",
-    "url": "https://www.fcc.gov/edoc/428493",
-    "published_at": "",
-    "source": "us-fcc-e95ecda3bb",
-    "issuer": "Federal Communications Commission — Public Notices",
-    "cls": "watch"
-   },
-   {
-    "title": "Satellite Licensing Division and Satellite Programs and Policy Division Information - SAT - Actions Taken",
-    "url": "https://www.fcc.gov/edoc/428459",
-    "published_at": "",
-    "source": "us-fcc-e95ecda3bb",
-    "issuer": "Federal Communications Commission — Public Notices",
-    "cls": "watch"
-   },
-   {
-    "title": "Streamlined International Applications Accepted For Filing - ITC",
-    "url": "https://www.fcc.gov/edoc/428461",
-    "published_at": "",
-    "source": "us-fcc-e95ecda3bb",
-    "issuer": "Federal Communications Commission — Public Notices",
-    "cls": "watch"
-   },
-   {
-    "title": "Actions",
-    "url": "https://www.fcc.gov/edoc/428447",
-    "published_at": "",
-    "source": "us-fcc-e95ecda3bb",
-    "issuer": "Federal Communications Commission — Public Notices",
-    "cls": "watch"
-   },
-   {
-    "title": "Pleadings",
-    "url": "https://www.fcc.gov/edoc/428446",
-    "published_at": "",
-    "source": "us-fcc-e95ecda3bb",
-    "issuer": "Federal Communications Commission — Public Notices",
-    "cls": "watch"
-   },
-   {
-    "title": "Applications",
-    "url": "https://www.fcc.gov/edoc/428448",
-    "published_at": "",
-    "source": "us-fcc-e95ecda3bb",
-    "issuer": "Federal Communications Commission — Public Notices",
-    "cls": "watch"
-   },
-   {
-    "title": "Streamlined Submarine Cable Landing License Applications - SCL",
-    "url": "https://www.fcc.gov/edoc/428454",
-    "published_at": "",
-    "source": "us-fcc-e95ecda3bb",
-    "issuer": "Federal Communications Commission — Public Notices",
-    "cls": "watch"
-   },
-   {
-    "title": "Section 310(b) Petitions for Declaratory Ruling - ISP",
-    "url": "https://www.fcc.gov/edoc/428451",
-    "published_at": "",
-    "source": "us-fcc-e95ecda3bb",
-    "issuer": "Federal Communications Commission — Public Notices",
-    "cls": "watch"
-   },
-   {
-    "title": "Non-Streamlined Submarine Cable Landing License Applications - SCL",
-    "url": "https://www.fcc.gov/edoc/428453",
-    "published_at": "",
-    "source": "us-fcc-e95ecda3bb",
-    "issuer": "Federal Communications Commission — Public Notices",
-    "cls": "watch"
-   },
-   {
-    "title": "Non Streamlined International Applications/Petitions Accepted For Filing - ITC",
-    "url": "https://www.fcc.gov/edoc/428456",
-    "published_at": "",
-    "source": "us-fcc-e95ecda3bb",
-    "issuer": "Federal Communications Commission — Public Notices",
-    "cls": "watch"
-   },
-   {
-    "title": "DCPD-202600750 - Remarks in an Exchange With Reporters After Voting in West Palm Beach, Florida",
-    "url": "https://www.govinfo.gov/app/details/DCPD-202600750",
-    "published_at": "2026-12-18T21:05:00+00:00",
-    "source": "us-govinfo-dcpd",
-    "issuer": "Compilation of Presidential Documents",
+    "title": "Statement by President von der Leyen on the attacks by Russia on commercial vessels in the Black sea",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887",
+    "published_at": "2026-12-19T14:10:22+00:00",
+    "source": "eu-commission-07d4f58ccf",
+    "issuer": "European Commission press and decisions",
     "cls": "routine"
    },
    {
-    "title": "DCPD-202600752 - Remarks and an Exchange With Reporters Prior to Departure From Joint Base Andrews, Maryland",
-    "url": "https://www.govinfo.gov/app/details/DCPD-202600752",
-    "published_at": "2026-12-18T21:00:02+00:00",
-    "source": "us-govinfo-dcpd",
-    "issuer": "Compilation of Presidential Documents",
+    "title": "H.R. 1829 (EAS) - Apache County and Navajo County Conveyance Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr1829eas",
+    "published_at": "2026-12-19T09:15:00+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
     "cls": "routine"
    },
    {
-    "title": "Public Law 119 - 158 - Expanding Access to Capital for Rural Job Creators Act",
-    "url": "https://www.govinfo.gov/app/details/PLAW-119publ158",
-    "published_at": "2026-12-18T20:26:00+00:00",
-    "source": "us-govinfo-plaw",
-    "issuer": "Public and Private Laws",
+    "title": "H.R. 3937 (EAS) - An Act to provide for the conveyance of certain Federal land in Chequamegon-Nicolet National Forest, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr3937eas",
+    "published_at": "2026-12-19T09:15:00+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
     "cls": "routine"
    },
    {
-    "title": "Public Law 119 - 157 - Recovery of Stolen Checks Act",
-    "url": "https://www.govinfo.gov/app/details/PLAW-119publ157",
-    "published_at": "2026-12-18T20:26:00+00:00",
-    "source": "us-govinfo-plaw",
-    "issuer": "Public and Private Laws",
+    "title": "H.R. 2252 (EAS) - North Dakota Trust Lands Completion Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr2252eas",
+    "published_at": "2026-12-19T09:15:00+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
     "cls": "routine"
    },
    {
-    "title": "Public Law 119 - 160 - Skills-Based Federal Contracting Act of 2025",
-    "url": "https://www.govinfo.gov/app/details/PLAW-119publ160",
-    "published_at": "2026-12-18T20:26:00+00:00",
-    "source": "us-govinfo-plaw",
-    "issuer": "Public and Private Laws",
+    "title": "H.R. 11336 (IH) - Pets Over Profits Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11336ih",
+    "published_at": "2026-12-19T06:47:00+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
     "cls": "routine"
    },
    {
-    "title": "Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions",
-    "url": "https://ofac.treasury.gov/recent-actions/20261218/",
-    "published_at": "2026-12-18T00:00:00+00:00",
-    "source": "us-ofac-index",
-    "issuer": "Treasury Office of Foreign Assets Control",
+    "title": "H.R. 11095 (IH) - Developing Innovative Partnerships and Learning Opportunities that Motivate Achievement Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11095ih",
+    "published_at": "2026-12-19T06:47:00+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
     "cls": "routine"
    },
    {
-    "title": "US Department of Labor applauds federal court decision striking down Biden-era OSHA ‘Walkaround Rule’",
-    "url": "http://www.dol.gov/newsroom/releases/osha/osha20261217",
-    "published_at": "2026-12-17T12:00:00+00:00",
-    "source": "us-dol-99f477805a",
-    "issuer": "Department of Labor",
+    "title": "H.R. 11270 (ENR) - Farm, Food, and National Security Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11270enr",
+    "published_at": "2026-12-19T06:47:00+00:00",
+    "source": "us-govinfo-bills-enr",
+    "issuer": "Congressional Bills (Enrolled)",
     "cls": "routine"
    },
    {
-    "title": "Venezuela-related Designation Removal",
-    "url": "https://ofac.treasury.gov/recent-actions/20261217/",
-    "published_at": "2026-12-17T00:00:00+00:00",
-    "source": "us-ofac-index",
-    "issuer": "Treasury Office of Foreign Assets Control",
+    "title": "H.R. 11339 (IH) - Data Center Tax Abuse Prevention Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11339ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
     "cls": "routine"
    },
    {
-    "title": "USITC Institutes Section 337 Investigation of Certain Athletic Footwear",
-    "url": "https://www.usitc.gov/press_room/news_release/2026/er1218_69690.htm",
+    "title": "H.R. 11373 (RDS) - An Act To amend the Internal Revenue Code of 1986 to make corrections and clarifications relating to the SECURE 2.0 Act of 2022.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11373rds",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11349 (IH) - Disclosure of Supply Chain Vulnerabilities Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11349ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11347 (IH) - To amend the National and Community Service Act of 1990 to permit the reduction of service requirements with corresponding reductions in award amounts.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11347ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11341 (IH) - Home by 30 Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11341ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11353 (IH) - Summer Meals Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11353ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11346 (IH) - D.C. Violent Crime Accountability Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11346ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11343 (IH) - Work Permit Reform Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11343ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11225 (IH) - _______ Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11225ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11361 (IH) - Protecting Foster Youth Resources Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11361ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11345 (IH) - Plug-In Solar Pathway Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11345ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11367 (IH) - Protecting Postal Service in Disaster-Impacted Communities Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11367ih",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11369 (IH) - Puerto Rico Self-Determination Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11369ih",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11372 (IH) - Investment and Workforce for a Modernized Electrical Grid Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11372ih",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11350 (IH) - Protection from Abusive Passengers Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11350ih",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11348 (IH) - Biotechnology Scholarship-for-Service Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11348ih",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11351 (IH) - Fiscal Analysis by Income and Race Scoring Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11351ih",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11344 (IH) - Voting Overseas Treated Equally for Servicemembers Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11344ih",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "S. 1744 (ENR) - Providing Our Regional Companions Upgraded Protection in Nefarious Environments Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s1744enr",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "source": "us-govinfo-bills-enr",
+    "issuer": "Congressional Bills (Enrolled)",
+    "cls": "routine"
+   },
+   {
+    "title": "S. 1939 (ENR) - Bring Animals Relief and Kibble Act of 2025",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s1939enr",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "source": "us-govinfo-bills-enr",
+    "issuer": "Congressional Bills (Enrolled)",
+    "cls": "routine"
+   },
+   {
+    "title": "S. 2273 (ENR) - Wyoming Education Trust Modernization Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s2273enr",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "source": "us-govinfo-bills-enr",
+    "issuer": "Congressional Bills (Enrolled)",
+    "cls": "routine"
+   },
+   {
+    "title": "S. 1135 (ENR) - An Act To amend the National Trails System Act to direct the Secretary of Agriculture to conduct a study on the feasibility of designating the Bonneville Shoreline Trail.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s1135enr",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "source": "us-govinfo-bills-enr",
+    "issuer": "Congressional Bills (Enrolled)",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11380 (IH) - Delivering Americans Affordable Homes Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11380ih",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 9342 (RDS) - GPO Modernization Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr9342rds",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11395 (IH) - To amend title 10, United States Code, to authorize the extension of the course of instruction of a cadet or midshipman at a military service academy, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11395ih",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "S. 432 (ENR) - Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s432enr",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "source": "us-govinfo-bills-enr",
+    "issuer": "Congressional Bills (Enrolled)",
+    "cls": "routine"
+   },
+   {
+    "title": "S. 3798 (ENR) - Safe Access to Cash Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s3798enr",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "source": "us-govinfo-bills-enr",
+    "issuer": "Congressional Bills (Enrolled)",
+    "cls": "routine"
+   },
+   {
+    "title": "S. 3219 (ENR) - Albuquerque Indian School Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s3219enr",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "source": "us-govinfo-bills-enr",
+    "issuer": "Congressional Bills (Enrolled)",
+    "cls": "routine"
+   },
+   {
+    "title": "S. 4009 (ENR) - Falun Gong and Victims of Forced Organ Harvesting Protection Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s4009enr",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "source": "us-govinfo-bills-enr",
+    "issuer": "Congressional Bills (Enrolled)",
+    "cls": "routine"
+   },
+   {
+    "title": "S. 2933 (ENR) - An Act To redesignate a playground in the New River Gorge National Park and Preserve in the State of West Virginia as the \"Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer\".",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s2933enr",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "source": "us-govinfo-bills-enr",
+    "issuer": "Congressional Bills (Enrolled)",
+    "cls": "routine"
+   },
+   {
+    "title": "S. 6019 (ENR) - James T. Woods Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s6019enr",
+    "published_at": "2026-12-19T06:33:05+00:00",
+    "source": "us-govinfo-bills-enr",
+    "issuer": "Congressional Bills (Enrolled)",
+    "cls": "routine"
+   },
+   {
+    "title": "S. 5985 (ENR) - An Act To extend the authority of the Export-Import Bank of the United States, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s5985enr",
+    "published_at": "2026-12-19T06:33:05+00:00",
+    "source": "us-govinfo-bills-enr",
+    "issuer": "Congressional Bills (Enrolled)",
+    "cls": "routine"
+   },
+   {
+    "title": "S.6019",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6019",
     "published_at": "",
-    "source": "us-itc-index",
-    "issuer": "United States International Trade Commission",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
     "cls": "routine"
    },
    {
-    "title": "District of Arizona Charges 369 Individuals for Immigration-Related Criminal Conduct this Week",
-    "url": "https://www.justice.gov/usao-az/pr/district-arizona-charges-369-individuals-immigration-related-criminal-conduct-week",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "source": "us-doj-b3d27e1dc3",
-    "issuer": "Department of Justice",
-    "cls": "docket"
+    "title": "S.5985",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5985",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
    },
    {
-    "title": "Mexican National Pled Guilty to Conspiring to Possess With Intent to Distribute Cocaine",
-    "url": "https://www.justice.gov/usao-sdms/pr/mexican-national-pled-guilty-conspiring-possess-intent-distribute-cocaine",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "source": "us-doj-b3d27e1dc3",
-    "issuer": "Department of Justice",
-    "cls": "docket"
+    "title": "S.5948",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5948",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
    },
    {
-    "title": "Marshalltown Man Sentenced to 30 years in Federal Prison for Methamphetamine Trafficking and Firearm Charges",
-    "url": "https://www.justice.gov/usao-sdia/pr/marshalltown-man-sentenced-30-years-federal-prison-methamphetamine-trafficking-and",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "source": "us-doj-b3d27e1dc3",
-    "issuer": "Department of Justice",
-    "cls": "docket"
+    "title": "H.R.11270",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
    },
    {
-    "title": "Another Week of Over 300 New Federal Immigration Cases in Western District of Texas",
-    "url": "https://www.justice.gov/usao-wdtx/pr/another-week-over-300-new-federal-immigration-cases-western-district-texas",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "source": "us-doj-b3d27e1dc3",
-    "issuer": "Department of Justice",
-    "cls": "docket"
+    "title": "S.5848",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5848",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.J.Res.213",
+    "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/213",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.J.Res.210",
+    "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.9489",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9489",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.9416",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9416",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.4850",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4850",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.9327",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9327",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.4631",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4631",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.8658",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8658",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.4460",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4460",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.4395",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4395",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.4394",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4394",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.8463",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8463",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.7954",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7954",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.7934",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7934",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.4009",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4009",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.7809",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7809",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.3897",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3897",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.7618",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7618",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.3798",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3798",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.6995",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6995",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.6869",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6869",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.6808",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6808",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.6392",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6392",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.3321",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3321",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.3296",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3296",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.6310",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6310",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.6317",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6317",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.6247",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6247",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.3257",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3257",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.3258",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3258",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.3219",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3219",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.3175",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3175",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.6020",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6020",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.6007",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6007",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.5831",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5831",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.5773",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5773",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.5682",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5682",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.2934",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2934",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.2933",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2933",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.5517",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5517",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.2887",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2887",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.5362",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5362",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.2754",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2754",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.5058",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5058",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.2682",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2682",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.2666",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2666",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.2563",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2563",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.2437",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2437",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.4635",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4635",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.4662",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4662",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.4707",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4707",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.2339",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2339",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.4463",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4463",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.2273",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2273",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.4382",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4382",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.2245",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2245",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.4284",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4284",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.1939",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1939",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.3491",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3491",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.1759",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1759",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.3393",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3393",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.3350",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3350",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.1744",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1744",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.1510",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1510",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.2916",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2916",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.1377",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1377",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.2785",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2785",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.2493",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2493",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.2466",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2466",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.1157",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1157",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.1135",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1135",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.1112",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1112",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.1092",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1092",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.2247",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2247",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.2280",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2280",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.2175",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2175",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.1051",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1051",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.921",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/921",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.1993",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1993",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.861",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/861",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.1830",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1830",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.1706",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1706",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.1681",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1681",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.1612",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1612",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.1493",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1493",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.645",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/645",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.675",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/675",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.1431",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1431",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.1372",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1372",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.494",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/494",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.432",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/432",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.1009",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1009",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R.1008",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1008",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.388",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/388",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
+   },
+   {
+    "title": "S.380",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/380",
+    "published_at": "",
+    "source": "us-congress-76128ee9ff",
+    "issuer": "Congress.gov legislative status",
+    "cls": "routine"
    }
   ]
  },

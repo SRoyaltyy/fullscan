@@ -1,59 +1,10 @@
 [
   {
-    "title": "FDA Expedited Investigational New Drug (IND) Pilot Program",
-    "url": "http://www.fda.gov/industry/fda-actions-accelerate-and-modernize-early-and-late-stage-clinical-development/fda-expedited-investigational-new-drug-ind-pilot-program",
-    "native_id": "http://www.fda.gov/industry/fda-actions-accelerate-and-modernize-early-and-late-stage-clinical-development/fda-expedited-investigational-new-drug-ind-pilot-program",
-    "published_at": "2026-12-18T18:22:35+00:00",
-    "published_raw": "Fri, 18 Dec 2026 13:22:35 EST",
-    "summary": "The FDA Expedited IND Pilot Program is an initiative under HHS Operation TrialBlazer designed to evaluate new approaches for accelerating first-in-human (FIH) clinical trials in the United States while maintaining FDA's rigorous standards for participant safety and scientific oversight.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-03f7703006",
-    "n": 5137,
-    "first_seen": "2026-10-17T05:37:40.086992+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
-    "source_ids": [
-      "us-fda-03f7703006",
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "Novel Drug Approvals for 2026",
-    "url": "http://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
-    "native_id": "http://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
-    "published_at": "2026-12-18T19:51:13+00:00",
-    "published_raw": "Fri, 18 Dec 2026 14:51:13 EST",
-    "summary": "FDA Novel Drug Therapy Approvals for 2026",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 5806,
-    "first_seen": "2026-10-21T06:03:26.053264+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
     "title": "2026-12-19 - Web-TV - Web TV: SNB events",
     "url": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
     "native_id": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-    "published_at": "2026-12-19T06:06:00+00:00",
-    "published_raw": "2026-12-19T06:06:00Z",
+    "published_at": "2026-12-19T17:30:59+00:00",
+    "published_raw": "2026-12-19T17:30:59Z",
     "summary": "",
     "source_metadata": {
       "document_type": "official_announcement",
@@ -67,33 +18,9 @@
     "primary_source_id": "ch-snb-b0f42db828",
     "n": 15525,
     "first_seen": "2026-12-11T06:37:48.445702+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "ch-snb-b0f42db828"
-    ]
-  },
-  {
-    "title": "Michael Senzaki",
-    "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26723",
-    "native_id": "7cf4ab65-4fca-472b-8c5f-5665769a9ff7",
-    "published_at": "2026-12-17T15:57:55+00:00",
-    "published_raw": "Thu, 17 Dec 2026 10:57:55 -0500",
-    "summary": "Michael Senzaki",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Securities and Exchange Commission",
-      "jurisdiction": "US",
-      "family": "enforcement_and_market_rules"
-    },
-    "primary_source_id": "us-sec-2476f14c28",
-    "n": 16977,
-    "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
-    "source_ids": [
-      "us-sec-2476f14c28"
     ]
   }
 ]

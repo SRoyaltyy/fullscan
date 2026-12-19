@@ -1,5 +1,965 @@
 [
   {
+    "title": "H.R. 2252 (EAS) - North Dakota Trust Lands Completion Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr2252eas",
+    "native_id": "BILLS-119hr2252eas",
+    "published_at": "2026-12-19T09:15:00+00:00",
+    "published_raw": "Sat, 19 Dec 2026 09:15:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 17447,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 3937 (EAS) - An Act to provide for the conveyance of certain Federal land in Chequamegon-Nicolet National Forest, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr3937eas",
+    "native_id": "BILLS-119hr3937eas",
+    "published_at": "2026-12-19T09:15:00+00:00",
+    "published_raw": "Sat, 19 Dec 2026 09:15:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 17446,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 1829 (EAS) - Apache County and Navajo County Conveyance Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr1829eas",
+    "native_id": "BILLS-119hr1829eas",
+    "published_at": "2026-12-19T09:15:00+00:00",
+    "published_raw": "Sat, 19 Dec 2026 09:15:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 17445,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 11270 (ENR) - Farm, Food, and National Security Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11270enr",
+    "native_id": "BILLS-119hr11270enr",
+    "published_at": "2026-12-19T06:47:00+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:47:00 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 17460,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 11095 (IH) - Developing Innovative Partnerships and Learning Opportunities that Motivate Achievement Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11095ih",
+    "native_id": "BILLS-119hr11095ih",
+    "published_at": "2026-12-19T06:47:00+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:47:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 17444,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 11336 (IH) - Pets Over Profits Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11336ih",
+    "native_id": "BILLS-119hr11336ih",
+    "published_at": "2026-12-19T06:47:00+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:47:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 17443,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 11345 (IH) - Plug-In Solar Pathway Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11345ih",
+    "native_id": "BILLS-119hr11345ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:46:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 17442,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 11361 (IH) - Protecting Foster Youth Resources Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11361ih",
+    "native_id": "BILLS-119hr11361ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:46:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 17441,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 11225 (IH) - _______ Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11225ih",
+    "native_id": "BILLS-119hr11225ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:46:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 17440,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 11343 (IH) - Work Permit Reform Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11343ih",
+    "native_id": "BILLS-119hr11343ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:46:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 17439,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 11346 (IH) - D.C. Violent Crime Accountability Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11346ih",
+    "native_id": "BILLS-119hr11346ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:46:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 17438,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 11353 (IH) - Summer Meals Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11353ih",
+    "native_id": "BILLS-119hr11353ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:46:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 17437,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 11341 (IH) - Home by 30 Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11341ih",
+    "native_id": "BILLS-119hr11341ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:46:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 17436,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 11347 (IH) - To amend the National and Community Service Act of 1990 to permit the reduction of service requirements with corresponding reductions in award amounts.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11347ih",
+    "native_id": "BILLS-119hr11347ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:46:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 17435,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 11349 (IH) - Disclosure of Supply Chain Vulnerabilities Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11349ih",
+    "native_id": "BILLS-119hr11349ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:46:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 17434,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 11373 (RDS) - An Act To amend the Internal Revenue Code of 1986 to make corrections and clarifications relating to the SECURE 2.0 Act of 2022.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11373rds",
+    "native_id": "BILLS-119hr11373rds",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:46:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 17433,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 11339 (IH) - Data Center Tax Abuse Prevention Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11339ih",
+    "native_id": "BILLS-119hr11339ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:46:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 17432,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 11360 (IH) - Humane Enforcement and Legal Protections for Separated Children Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11360ih",
+    "native_id": "BILLS-119hr11360ih",
+    "published_at": "2026-12-19T06:46:00+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:46:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 17431,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "S. 1135 (ENR) - An Act To amend the National Trails System Act to direct the Secretary of Agriculture to conduct a study on the feasibility of designating the Bonneville Shoreline Trail.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s1135enr",
+    "native_id": "BILLS-119s1135enr",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:44:05 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 17459,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 2273 (ENR) - Wyoming Education Trust Modernization Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s2273enr",
+    "native_id": "BILLS-119s2273enr",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:44:05 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 17458,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 1939 (ENR) - Bring Animals Relief and Kibble Act of 2025",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s1939enr",
+    "native_id": "BILLS-119s1939enr",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:44:05 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 17457,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 1744 (ENR) - Providing Our Regional Companions Upgraded Protection in Nefarious Environments Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s1744enr",
+    "native_id": "BILLS-119s1744enr",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:44:05 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 17456,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 11344 (IH) - Voting Overseas Treated Equally for Servicemembers Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11344ih",
+    "native_id": "BILLS-119hr11344ih",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:44:05 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 17430,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 11351 (IH) - Fiscal Analysis by Income and Race Scoring Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11351ih",
+    "native_id": "BILLS-119hr11351ih",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:44:05 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 17429,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 11348 (IH) - Biotechnology Scholarship-for-Service Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11348ih",
+    "native_id": "BILLS-119hr11348ih",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:44:05 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 17428,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 11350 (IH) - Protection from Abusive Passengers Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11350ih",
+    "native_id": "BILLS-119hr11350ih",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:44:05 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 17427,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 11372 (IH) - Investment and Workforce for a Modernized Electrical Grid Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11372ih",
+    "native_id": "BILLS-119hr11372ih",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:44:05 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 17426,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 11369 (IH) - Puerto Rico Self-Determination Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11369ih",
+    "native_id": "BILLS-119hr11369ih",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:44:05 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 17425,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 11367 (IH) - Protecting Postal Service in Disaster-Impacted Communities Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11367ih",
+    "native_id": "BILLS-119hr11367ih",
+    "published_at": "2026-12-19T06:44:05+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:44:05 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 17424,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "S. 2933 (ENR) - An Act To redesignate a playground in the New River Gorge National Park and Preserve in the State of West Virginia as the \"Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer\".",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s2933enr",
+    "native_id": "BILLS-119s2933enr",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:43:09 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 17455,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 4009 (ENR) - Falun Gong and Victims of Forced Organ Harvesting Protection Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s4009enr",
+    "native_id": "BILLS-119s4009enr",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:43:09 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 17454,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 3219 (ENR) - Albuquerque Indian School Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s3219enr",
+    "native_id": "BILLS-119s3219enr",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:43:09 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 17453,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 3798 (ENR) - Safe Access to Cash Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s3798enr",
+    "native_id": "BILLS-119s3798enr",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:43:09 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 17452,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 432 (ENR) - Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s432enr",
+    "native_id": "BILLS-119s432enr",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:43:09 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 17451,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 2437 (ENR) - Snow Water Supply Forecasting Program Reauthorization Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s2437enr",
+    "native_id": "BILLS-119s2437enr",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:43:09 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 17450,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 11395 (IH) - To amend title 10, United States Code, to authorize the extension of the course of instruction of a cadet or midshipman at a military service academy, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11395ih",
+    "native_id": "BILLS-119hr11395ih",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:43:09 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 17423,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 9342 (RDS) - GPO Modernization Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr9342rds",
+    "native_id": "BILLS-119hr9342rds",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:43:09 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 17422,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 11380 (IH) - Delivering Americans Affordable Homes Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11380ih",
+    "native_id": "BILLS-119hr11380ih",
+    "published_at": "2026-12-19T06:43:09+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:43:09 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 17421,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "S. 5985 (ENR) - An Act To extend the authority of the Export-Import Bank of the United States, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s5985enr",
+    "native_id": "BILLS-119s5985enr",
+    "published_at": "2026-12-19T06:33:05+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:33:05 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 17449,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 6019 (ENR) - James T. Woods Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s6019enr",
+    "native_id": "BILLS-119s6019enr",
+    "published_at": "2026-12-19T06:33:05+00:00",
+    "published_raw": "Sat, 19 Dec 2026 06:33:05 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 17448,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
     "title": "ORR: framework for determining redress for booked assistance",
     "url": "https://www.gov.uk/government/consultations/orr-framework-for-determining-redress-for-booked-assistance",
     "native_id": "/government/consultations/orr-framework-for-determining-redress-for-booked-assistance",
@@ -23,7 +983,7 @@
     "primary_source_id": "uk-govuk-consultation_outcome",
     "n": 17280,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "uk-govuk-consultation_outcome"
     ]
@@ -47,7 +1007,7 @@
     "primary_source_id": "us-govinfo-bills",
     "n": 17289,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-govinfo-bills"
     ]
@@ -71,7 +1031,7 @@
     "primary_source_id": "us-govinfo-bills",
     "n": 17288,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-govinfo-bills"
     ]
@@ -95,7 +1055,7 @@
     "primary_source_id": "us-govinfo-bills",
     "n": 17287,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-govinfo-bills"
     ]
@@ -119,7 +1079,7 @@
     "primary_source_id": "us-govinfo-bills",
     "n": 17286,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-govinfo-bills"
     ]
@@ -143,7 +1103,7 @@
     "primary_source_id": "us-govinfo-bills",
     "n": 17285,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-govinfo-bills"
     ]
@@ -167,7 +1127,7 @@
     "primary_source_id": "us-govinfo-bills",
     "n": 17284,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-govinfo-bills"
     ]
@@ -196,7 +1156,7 @@
     "primary_source_id": "uk-govuk-consultation_outcome",
     "n": 17281,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "uk-govuk-consultation_outcome"
     ]
@@ -220,7 +1180,7 @@
     "primary_source_id": "us-govinfo-bills",
     "n": 17283,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-govinfo-bills"
     ]
@@ -244,7 +1204,7 @@
     "primary_source_id": "us-govinfo-bills",
     "n": 17117,
     "first_seen": "2026-12-18T06:39:36.260164+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-govinfo-bills"
     ]
@@ -268,7 +1228,7 @@
     "primary_source_id": "us-govinfo-bills",
     "n": 17116,
     "first_seen": "2026-12-18T06:39:36.260164+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-govinfo-bills"
     ]
@@ -292,7 +1252,7 @@
     "primary_source_id": "us-govinfo-bills",
     "n": 17115,
     "first_seen": "2026-12-18T06:39:36.260164+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-govinfo-bills"
     ]
@@ -316,7 +1276,7 @@
     "primary_source_id": "us-govinfo-bills",
     "n": 17114,
     "first_seen": "2026-12-18T06:39:36.260164+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-govinfo-bills"
     ]
@@ -340,7 +1300,7 @@
     "primary_source_id": "us-govinfo-bills",
     "n": 17113,
     "first_seen": "2026-12-18T06:39:36.260164+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-govinfo-bills"
     ]
@@ -755,7 +1715,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17270,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -786,7 +1746,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17269,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -817,7 +1777,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17268,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -848,7 +1808,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17267,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -879,7 +1839,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17266,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -910,7 +1870,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17265,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -941,7 +1901,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17264,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -972,7 +1932,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17263,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1003,7 +1963,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17262,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1034,7 +1994,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17261,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1065,7 +2025,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17260,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1095,7 +2055,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17259,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1126,7 +2086,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17258,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1156,7 +2116,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17257,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1187,7 +2147,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17256,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1217,7 +2177,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17255,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1248,7 +2208,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17254,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1278,7 +2238,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17253,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1308,7 +2268,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17252,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1338,7 +2298,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17251,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1368,7 +2328,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17250,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1398,7 +2358,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17249,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1428,7 +2388,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17248,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1458,7 +2418,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17247,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1488,7 +2448,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17246,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1518,7 +2478,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17244,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1548,7 +2508,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17242,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1578,7 +2538,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17241,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1608,7 +2568,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17240,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1638,7 +2598,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17239,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1668,7 +2628,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17237,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1698,7 +2658,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17236,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1728,7 +2688,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17234,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1758,7 +2718,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17233,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1788,7 +2748,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17230,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1818,7 +2778,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17229,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1849,7 +2809,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17227,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1879,7 +2839,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17226,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1909,7 +2869,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17225,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1939,7 +2899,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17224,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1969,7 +2929,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17223,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -1999,7 +2959,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17221,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2030,7 +2990,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17220,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2061,7 +3021,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17219,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2091,7 +3051,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17218,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2122,7 +3082,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17217,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2152,7 +3112,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17216,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2182,7 +3142,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17215,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2213,7 +3173,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17214,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2244,7 +3204,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17213,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2275,7 +3235,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17212,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2306,7 +3266,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17211,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2337,7 +3297,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17210,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2368,7 +3328,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17209,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2399,7 +3359,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17208,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2430,7 +3390,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17207,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2460,7 +3420,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17206,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2491,7 +3451,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17205,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2521,7 +3481,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17204,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2552,7 +3512,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17203,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2583,7 +3543,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17202,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2614,7 +3574,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17201,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2645,7 +3605,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17199,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2676,7 +3636,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17198,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2707,7 +3667,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17197,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2738,7 +3698,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17196,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2769,7 +3729,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17195,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2800,7 +3760,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17193,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2831,7 +3791,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17192,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2861,7 +3821,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17191,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2891,7 +3851,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17190,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2921,7 +3881,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17189,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2951,7 +3911,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17188,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -2982,7 +3942,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17187,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -3013,7 +3973,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17186,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -3043,7 +4003,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17185,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -3074,7 +4034,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17184,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -3105,7 +4065,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17183,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -3136,7 +4096,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17182,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -3167,7 +4127,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17181,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -3198,7 +4158,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17180,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -3229,7 +4189,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17179,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -3260,7 +4220,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17178,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -3291,7 +4251,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17177,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -3322,7 +4282,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17176,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -3352,7 +4312,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17175,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -3383,7 +4343,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17174,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -3414,7 +4374,7 @@
     "primary_source_id": "us-federal-register",
     "n": 17167,
     "first_seen": "2026-12-18T18:08:48.148788+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -3446,7 +4406,7 @@
     "primary_source_id": "uk-govuk-consultation_outcome",
     "n": 16962,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "uk-govuk-consultation_outcome"
     ]
@@ -3475,7 +4435,7 @@
     "primary_source_id": "uk-govuk-consultation_outcome",
     "n": 16963,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "uk-govuk-consultation_outcome"
     ]
@@ -3504,7 +4464,7 @@
     "primary_source_id": "uk-govuk-consultation_outcome",
     "n": 13228,
     "first_seen": "2026-12-01T03:54:14.315486+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "uk-govuk-consultation_outcome"
     ]
@@ -3696,7 +4656,7 @@
     "primary_source_id": "us-govinfo-bills-enr",
     "n": 16798,
     "first_seen": "2026-12-17T07:20:07.792642+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-govinfo-bills-enr"
     ]
@@ -3816,7 +4776,7 @@
     "primary_source_id": "us-govinfo-bills-enr",
     "n": 16797,
     "first_seen": "2026-12-17T07:20:07.792642+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-govinfo-bills-enr"
     ]
@@ -3864,7 +4824,7 @@
     "primary_source_id": "us-govinfo-bills-enr",
     "n": 16796,
     "first_seen": "2026-12-17T07:20:07.792642+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-govinfo-bills-enr"
     ]
@@ -3888,7 +4848,7 @@
     "primary_source_id": "us-govinfo-bills-enr",
     "n": 16795,
     "first_seen": "2026-12-17T07:20:07.792642+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-govinfo-bills-enr"
     ]
@@ -4224,7 +5184,7 @@
     "primary_source_id": "us-govinfo-bills-enr",
     "n": 16794,
     "first_seen": "2026-12-17T07:20:07.792642+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-govinfo-bills-enr"
     ]
@@ -4248,7 +5208,7 @@
     "primary_source_id": "us-govinfo-bills-enr",
     "n": 16793,
     "first_seen": "2026-12-17T07:20:07.792642+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-govinfo-bills-enr"
     ]
@@ -4272,7 +5232,7 @@
     "primary_source_id": "us-govinfo-bills-enr",
     "n": 16792,
     "first_seen": "2026-12-17T07:20:07.792642+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-govinfo-bills-enr"
     ]
@@ -4296,7 +5256,7 @@
     "primary_source_id": "us-govinfo-bills-enr",
     "n": 16791,
     "first_seen": "2026-12-17T07:20:07.792642+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-govinfo-bills-enr"
     ]
@@ -4320,7 +5280,7 @@
     "primary_source_id": "us-govinfo-bills-enr",
     "n": 16790,
     "first_seen": "2026-12-17T07:20:07.792642+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-govinfo-bills-enr"
     ]
@@ -4416,7 +5376,7 @@
     "primary_source_id": "us-govinfo-bills-enr",
     "n": 16789,
     "first_seen": "2026-12-17T07:20:07.792642+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-govinfo-bills-enr"
     ]
@@ -4440,7 +5400,7 @@
     "primary_source_id": "us-govinfo-bills-enr",
     "n": 16788,
     "first_seen": "2026-12-17T07:20:07.792642+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-govinfo-bills-enr"
     ]
@@ -4488,7 +5448,7 @@
     "primary_source_id": "us-govinfo-bills-enr",
     "n": 16787,
     "first_seen": "2026-12-17T07:20:07.792642+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-govinfo-bills-enr"
     ]
@@ -4512,7 +5472,7 @@
     "primary_source_id": "us-govinfo-bills-enr",
     "n": 16786,
     "first_seen": "2026-12-17T07:20:07.792642+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-govinfo-bills-enr"
     ]
@@ -4536,7 +5496,7 @@
     "primary_source_id": "us-govinfo-bills-enr",
     "n": 16785,
     "first_seen": "2026-12-17T07:20:07.792642+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-govinfo-bills-enr"
     ]
@@ -4560,7 +5520,7 @@
     "primary_source_id": "us-govinfo-bills-enr",
     "n": 16784,
     "first_seen": "2026-12-17T07:20:07.792642+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-govinfo-bills-enr"
     ]
@@ -4608,7 +5568,7 @@
     "primary_source_id": "us-govinfo-bills-enr",
     "n": 14499,
     "first_seen": "2026-12-08T02:59:53.668577+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-govinfo-bills-enr"
     ]
@@ -4632,7 +5592,7 @@
     "primary_source_id": "us-govinfo-bills-enr",
     "n": 14498,
     "first_seen": "2026-12-08T02:59:53.668577+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-govinfo-bills-enr"
     ]
@@ -4663,7 +5623,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16955,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -4693,7 +5653,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16954,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -4724,7 +5684,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16953,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -4755,7 +5715,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16952,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -4786,7 +5746,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16951,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -4816,7 +5776,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16950,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -4846,7 +5806,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16949,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -4877,7 +5837,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16948,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -4907,7 +5867,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16947,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -4938,7 +5898,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16946,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -4969,7 +5929,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16945,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5000,7 +5960,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16944,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5031,7 +5991,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16943,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5061,7 +6021,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16942,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5091,7 +6051,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16941,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5121,7 +6081,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16940,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5151,7 +6111,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16939,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5181,7 +6141,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16938,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5211,7 +6171,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16937,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5241,7 +6201,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16936,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5271,7 +6231,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16935,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5301,7 +6261,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16934,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5331,7 +6291,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16933,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5361,7 +6321,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16932,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5391,7 +6351,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16931,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5421,7 +6381,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16930,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5451,7 +6411,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16929,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5481,7 +6441,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16928,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5511,7 +6471,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16927,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5541,7 +6501,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16926,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5572,7 +6532,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16924,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5602,7 +6562,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16923,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5633,7 +6593,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16922,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5664,7 +6624,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16921,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5695,7 +6655,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16920,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5725,7 +6685,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16919,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5755,7 +6715,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16918,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5785,7 +6745,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16917,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5815,7 +6775,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16916,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5846,7 +6806,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16915,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5876,7 +6836,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16914,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5906,7 +6866,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16913,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5936,7 +6896,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16912,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5967,7 +6927,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16911,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -5997,7 +6957,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16910,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6028,7 +6988,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16909,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6058,7 +7018,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16908,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6089,7 +7049,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16907,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6120,7 +7080,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16906,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6150,7 +7110,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16905,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6180,7 +7140,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16904,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6211,7 +7171,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16903,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6241,7 +7201,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16902,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6272,7 +7232,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16900,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6303,7 +7263,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16899,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6334,7 +7294,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16897,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6364,7 +7324,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16896,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6394,7 +7354,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16895,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6425,7 +7385,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16894,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6456,7 +7416,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16893,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6486,7 +7446,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16892,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6516,7 +7476,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16889,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6546,7 +7506,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16888,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6576,7 +7536,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16887,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6606,7 +7566,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16886,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6636,7 +7596,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16885,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6666,7 +7626,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16884,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6697,7 +7657,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16883,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6727,7 +7687,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16882,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6757,7 +7717,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16881,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6788,7 +7748,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16880,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6818,7 +7778,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16879,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6848,7 +7808,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16878,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6879,7 +7839,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16877,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6910,7 +7870,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16876,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6941,7 +7901,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16875,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -6972,7 +7932,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16874,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -7003,7 +7963,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16873,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -7034,7 +7994,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16872,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -7064,7 +8024,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16871,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -7095,7 +8055,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16867,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -7125,7 +8085,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16866,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -7156,7 +8116,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16865,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -7187,7 +8147,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16864,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -7218,7 +8178,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16863,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -7249,7 +8209,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16862,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -7279,7 +8239,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16861,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -7310,7 +8270,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16860,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -7341,7 +8301,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16859,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -7372,7 +8332,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16858,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -7403,7 +8363,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16857,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -7434,7 +8394,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16856,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register",
       "us-osha-d8e445af0b"
@@ -7465,7 +8425,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16855,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -7496,7 +8456,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16854,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register",
       "us-osha-d8e445af0b"
@@ -7528,7 +8488,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16853,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register",
       "us-osha-d8e445af0b"
@@ -7559,7 +8519,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16852,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -7590,7 +8550,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16851,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register",
       "us-osha-d8e445af0b"
@@ -7621,7 +8581,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16850,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -7652,7 +8612,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16849,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -7682,7 +8642,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16848,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -7713,7 +8673,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16847,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -7743,7 +8703,7 @@
     "primary_source_id": "us-federal-register",
     "n": 16844,
     "first_seen": "2026-12-17T18:28:15.897960+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "us-federal-register"
     ]
@@ -7772,698 +8732,9 @@
     "primary_source_id": "uk-govuk-consultation_outcome",
     "n": 16612,
     "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
+    "last_seen": "2026-12-19T17:39:28.104210+00:00",
     "source_ids": [
       "uk-govuk-consultation_outcome"
-    ]
-  },
-  {
-    "title": "Home Energy Model: Energy Performance Certificates",
-    "url": "https://www.gov.uk/government/consultations/home-energy-model-energy-performance-certificates",
-    "native_id": "/government/consultations/home-energy-model-energy-performance-certificates",
-    "published_at": "2026-12-16T16:40:07+00:00",
-    "published_raw": "2026-12-16T16:40:07Z",
-    "document_type": "consultation_outcome",
-    "issuer": "Department for Energy Security and Net Zero",
-    "issuer_ids": [
-      "uk-gov:department-for-energy-security-and-net-zero"
-    ],
-    "summary": "We're seeking views on how the Home Energy Model (HEM) will be used to carry out Energy Performance Certificate (EPC) assessments, which will use new metrics to evaluate a dwelling’s energy performance.",
-    "source_metadata": {
-      "document_type": "consultation_outcome",
-      "document_stage": "consultation_response_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department for Energy Security and Net Zero",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-consultation_outcome",
-    "n": 16613,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
-    "source_ids": [
-      "uk-govuk-consultation_outcome"
-    ]
-  },
-  {
-    "title": "Reforms to the Energy Performance of Buildings regime",
-    "url": "https://www.gov.uk/government/consultations/reforms-to-the-energy-performance-of-buildings-regime",
-    "native_id": "/government/consultations/reforms-to-the-energy-performance-of-buildings-regime",
-    "published_at": "2026-12-16T16:00:01+00:00",
-    "published_raw": "2026-12-16T16:00:01Z",
-    "document_type": "consultation_outcome",
-    "issuer": "Ministry of Housing, Communities and Local Government; Department for Energy Security and Net Zero",
-    "issuer_ids": [
-      "uk-gov:ministry-of-housing-communities-local-government",
-      "uk-gov:department-for-energy-security-and-net-zero"
-    ],
-    "summary": "Consultation on changes to Energy Performance Certificates (EPCs), Display Energy Certificates (DECs), and air conditioning inspection reports (ACIRs).",
-    "source_metadata": {
-      "document_type": "consultation_outcome",
-      "document_stage": "consultation_response_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Ministry of Housing, Communities and Local Government; Department for Energy Security and Net Zero",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-consultation_outcome",
-    "n": 16614,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
-    "source_ids": [
-      "uk-govuk-consultation_outcome"
-    ]
-  },
-  {
-    "title": "Britain’s Story: The Next Chapter - the BBC Royal Charter Review, Green Paper and public consultation",
-    "url": "https://www.gov.uk/government/consultations/britains-story-the-next-chapter-the-bbc-royal-charter-review-green-paper-and-public-consultation",
-    "native_id": "/government/consultations/britains-story-the-next-chapter-the-bbc-royal-charter-review-green-paper-and-public-consultation",
-    "published_at": "2026-12-16T12:48:15+00:00",
-    "published_raw": "2026-12-16T12:48:15Z",
-    "document_type": "consultation_outcome",
-    "issuer": "Department for Digital, Culture, Media and Sport; Department for Culture, Media and Sport",
-    "issuer_ids": [
-      "uk-gov:department-for-digital-culture-media-and-sport",
-      "uk-gov:department-for-culture-media-and-sport"
-    ],
-    "summary": "The government is consulting the public to aid decision-making on the terms for the BBC Charter’s renewal and any changes needed to help the BBC to continue to serve the public.",
-    "source_metadata": {
-      "document_type": "consultation_outcome",
-      "document_stage": "consultation_response_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department for Digital, Culture, Media and Sport; Department for Culture, Media and Sport",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-consultation_outcome",
-    "n": 16615,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-19T06:15:45.059255+00:00",
-    "source_ids": [
-      "uk-govuk-consultation_outcome"
-    ]
-  },
-  {
-    "title": "H.R. 11460 (IH) - Connecting Our Neighbors to Networks and Ensuring Competitive Telecommunications Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11460ih",
-    "native_id": "BILLS-119hr11460ih",
-    "published_at": "2026-12-16T09:06:03+00:00",
-    "published_raw": "Wed, 16 Dec 2026 09:06:03 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 16640,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11444 (IH) - Keeping Guns from High-Risk Individuals Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11444ih",
-    "native_id": "BILLS-119hr11444ih",
-    "published_at": "2026-12-16T09:06:03+00:00",
-    "published_raw": "Wed, 16 Dec 2026 09:06:03 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 16639,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11337 (IH) - Stop Medical Deepfakes Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11337ih",
-    "native_id": "BILLS-119hr11337ih",
-    "published_at": "2026-12-16T09:06:03+00:00",
-    "published_raw": "Wed, 16 Dec 2026 09:06:03 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 16638,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11435 (IH) - Private Loan Disability Discharge Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11435ih",
-    "native_id": "BILLS-119hr11435ih",
-    "published_at": "2026-12-16T09:06:03+00:00",
-    "published_raw": "Wed, 16 Dec 2026 09:06:03 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 16637,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11454 (IH) - Local Solutions to End Homelessness Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11454ih",
-    "native_id": "BILLS-119hr11454ih",
-    "published_at": "2026-12-16T09:06:03+00:00",
-    "published_raw": "Wed, 16 Dec 2026 09:06:03 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 16636,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11434 (IH) - Student Loan Deferment for Sex-Based Harassment Survivors Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11434ih",
-    "native_id": "BILLS-119hr11434ih",
-    "published_at": "2026-12-16T09:06:03+00:00",
-    "published_raw": "Wed, 16 Dec 2026 09:06:03 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 16635,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11452 (IH) - Measures for HD Mapping Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11452ih",
-    "native_id": "BILLS-119hr11452ih",
-    "published_at": "2026-12-16T09:06:03+00:00",
-    "published_raw": "Wed, 16 Dec 2026 09:06:03 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 16634,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11338 (IH) - Federal Land Data Center Safeguards and Community Protection Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11338ih",
-    "native_id": "BILLS-119hr11338ih",
-    "published_at": "2026-12-16T09:06:02+00:00",
-    "published_raw": "Wed, 16 Dec 2026 09:06:02 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 16633,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11424 (IH) - Sam Graves Water Resources Development Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11424ih",
-    "native_id": "BILLS-119hr11424ih",
-    "published_at": "2026-12-16T08:49:00+00:00",
-    "published_raw": "Wed, 16 Dec 2026 08:49:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 16632,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-18T06:39:36.260164+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 2916 (ENR) - An Act To authorize, ratify, and confirm the Agreement of Settlement and Compromise to Resolve the Akwesasne Mohawk Land Claim in the State of New York, and for other purposes.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr2916enr",
-    "native_id": "BILLS-119hr2916enr",
-    "published_at": "2026-12-16T08:02:02+00:00",
-    "published_raw": "Wed, 16 Dec 2026 08:02:02 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 16648,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 11386 (IH) - Kansas Tribal Sovereignty and Federal Trust Responsibility Restoration Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11386ih",
-    "native_id": "BILLS-119hr11386ih",
-    "published_at": "2026-12-16T08:02:02+00:00",
-    "published_raw": "Wed, 16 Dec 2026 08:02:02 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 16631,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-17T18:28:15.897960+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11319 (IH) - Get Toxic Substances Out of Schools Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11319ih",
-    "native_id": "BILLS-119hr11319ih",
-    "published_at": "2026-12-16T08:02:02+00:00",
-    "published_raw": "Wed, 16 Dec 2026 08:02:02 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 16630,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-17T18:28:15.897960+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 1681 (ENR) - Expediting Federal Broadband Deployment Reviews Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr1681enr",
-    "native_id": "BILLS-119hr1681enr",
-    "published_at": "2026-12-16T08:02:01+00:00",
-    "published_raw": "Wed, 16 Dec 2026 08:02:01 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 16647,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 5682 (ENR) - An Act To take certain land in the State of California into trust for the benefit of the Pechanga Band of Indians, and for other purposes.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr5682enr",
-    "native_id": "BILLS-119hr5682enr",
-    "published_at": "2026-12-16T08:01:06+00:00",
-    "published_raw": "Wed, 16 Dec 2026 08:01:06 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 16646,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 7934 (ENR) - Settlement Agreement Information Database Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr7934enr",
-    "native_id": "BILLS-119hr7934enr",
-    "published_at": "2026-12-16T08:01:06+00:00",
-    "published_raw": "Wed, 16 Dec 2026 08:01:06 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 16645,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 11388 (IH) - Supporting Home-Based Rural Businesses Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11388ih",
-    "native_id": "BILLS-119hr11388ih",
-    "published_at": "2026-12-16T08:01:06+00:00",
-    "published_raw": "Wed, 16 Dec 2026 08:01:06 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 16629,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-17T18:28:15.897960+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11391 (IH) - United States Life-Saving Service Heritage Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11391ih",
-    "native_id": "BILLS-119hr11391ih",
-    "published_at": "2026-12-16T08:01:06+00:00",
-    "published_raw": "Wed, 16 Dec 2026 08:01:06 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 16628,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-17T18:28:15.897960+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11393 (IH) - Advancing Community Capital and Export Support for Small Business Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11393ih",
-    "native_id": "BILLS-119hr11393ih",
-    "published_at": "2026-12-16T08:01:06+00:00",
-    "published_raw": "Wed, 16 Dec 2026 08:01:06 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 16627,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-17T18:28:15.897960+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11390 (IH) - To require the Secretary of Defense to submit to Congress a report on average response times to requests relating to Certificates of Release or Discharge from Active Duty, and for other purposes.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11390ih",
-    "native_id": "BILLS-119hr11390ih",
-    "published_at": "2026-12-16T08:01:06+00:00",
-    "published_raw": "Wed, 16 Dec 2026 08:01:06 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 16626,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-17T18:28:15.897960+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11389 (IH) - To amend section 232 and section 242 of the National Housing Act to prohibit the Secretary of Housing and Urban Development from insuring mortgages for hospitals if the mortgagor is foreign owned, and for other purposes.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11389ih",
-    "native_id": "BILLS-119hr11389ih",
-    "published_at": "2026-12-16T08:01:06+00:00",
-    "published_raw": "Wed, 16 Dec 2026 08:01:06 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 16625,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-17T18:28:15.897960+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11394 (IH) - Equitable Payments for Nursing Facilities Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11394ih",
-    "native_id": "BILLS-119hr11394ih",
-    "published_at": "2026-12-16T08:01:06+00:00",
-    "published_raw": "Wed, 16 Dec 2026 08:01:06 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 16624,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-17T18:28:15.897960+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 2493 (ENR) - Improving Care in Rural America Reauthorization Act of 2025",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr2493enr",
-    "native_id": "BILLS-119hr2493enr",
-    "published_at": "2026-12-16T08:01:05+00:00",
-    "published_raw": "Wed, 16 Dec 2026 08:01:05 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 16644,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 8658 (ENR) - Indian Health Service Emergency Claims Parity Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr8658enr",
-    "native_id": "BILLS-119hr8658enr",
-    "published_at": "2026-12-16T08:01:05+00:00",
-    "published_raw": "Wed, 16 Dec 2026 08:01:05 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 16643,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 2480 (ENR) - Securing Semiconductor Supply Chains Act of 2025",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr2480enr",
-    "native_id": "BILLS-119hr2480enr",
-    "published_at": "2026-12-16T08:01:05+00:00",
-    "published_raw": "Wed, 16 Dec 2026 08:01:05 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 16642,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 7432 (ENR) - Fostering the Future Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr7432enr",
-    "native_id": "BILLS-119hr7432enr",
-    "published_at": "2026-12-16T08:01:05+00:00",
-    "published_raw": "Wed, 16 Dec 2026 08:01:05 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 16641,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-17T07:20:07.792642+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
     ]
   }
 ]
