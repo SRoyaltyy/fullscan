@@ -1,12 +1,6 @@
 {
-  "updated_at": "2026-12-19T04:46:17-05:00",
+  "updated_at": "2026-12-19T11:53:21-05:00",
   "runs": [
-    {
-      "date": "2026-12-08",
-      "workflow": "homepage_digest",
-      "file": "2026-12-08_homepage_digest.json",
-      "updated_at": "2026-12-08T18:10:01-05:00"
-    },
     {
       "date": "2026-12-08",
       "workflow": "webull_sim",
@@ -240,6 +234,12 @@
       "workflow": "postclose",
       "file": "2026-12-18_postclose.json",
       "updated_at": "2026-12-19T04:46:17-05:00"
+    },
+    {
+      "date": "2026-12-19",
+      "workflow": "factor_mine",
+      "file": "2026-12-19_factor_mine.json",
+      "updated_at": "2026-12-19T11:53:21-05:00"
     }
   ]
 }
