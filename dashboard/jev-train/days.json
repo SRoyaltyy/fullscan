@@ -798,6 +798,12 @@
       "parsed": true,
       "digest": false,
       "judge": true
+    },
+    {
+      "date": "2026-12-18",
+      "parsed": true,
+      "digest": true,
+      "judge": true
     }
   ]
 }
