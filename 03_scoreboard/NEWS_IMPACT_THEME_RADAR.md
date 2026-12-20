@@ -22,11 +22,11 @@ Rubric hit rates count a call only when q5=impulse, direction in {up, down}, tra
 | reaction-in-title (killed by the router) | 1462 |
 | impulse + up/down + listed | 18254 |
 | graded articles 0-1d | 2153 |
-| graded articles 2d | 2149 |
-| graded articles 3d | 2149 |
+| graded articles 2d | 2150 |
+| graded articles 3d | 2150 |
 | graded articles 4d | 2149 |
-| graded articles 5d | 2147 |
-| graded articles 1-4w | 13181 |
+| graded articles 5d | 2148 |
+| graded articles 1-4w | 13247 |
 
 ## Hit rates
 
@@ -34,12 +34,12 @@ Rubric column skips long-horizon classes on 0-1d and 2-5d. Broad column keeps th
 
 | horizon | rubric hits | rubric n | rubric rate | broad hits | broad n | broad rate |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 0-1d | 1931 | 3912 | 1931/3912 = 49.4% | 9757 | 19929 | 9757/19929 = 49.0% |
-| 2d | 1881 | 3905 | 1881/3905 = 48.2% | 9927 | 19916 | 9927/19916 = 49.8% |
-| 3d | 1817 | 3905 | 1817/3905 = 46.5% | 9882 | 19914 | 9882/19914 = 49.6% |
-| 4d | 1840 | 3905 | 1840/3905 = 47.1% | 9895 | 19910 | 9895/19910 = 49.7% |
-| 5d | 1864 | 3901 | 1864/3901 = 47.8% | 9836 | 19900 | 9836/19900 = 49.4% |
-| 1-4w | 8950 | 19065 | 8950/19065 = 46.9% | — | — | — |
+| 0-1d | 1931 | 3912 | 1931/3912 = 49.4% | 9758 | 19926 | 9758/19926 = 49.0% |
+| 2d | 1881 | 3906 | 1881/3906 = 48.2% | 9926 | 19913 | 9926/19913 = 49.8% |
+| 3d | 1817 | 3906 | 1817/3906 = 46.5% | 9881 | 19911 | 9881/19911 = 49.6% |
+| 4d | 1838 | 3904 | 1838/3904 = 47.1% | 9893 | 19906 | 9893/19906 = 49.7% |
+| 5d | 1864 | 3902 | 1864/3902 = 47.8% | 9836 | 19898 | 9836/19898 = 49.4% |
+| 1-4w | 9003 | 19181 | 9003/19181 = 46.9% | — | — | — |
 
 ## Convergence / clash ledger
 
@@ -59,7 +59,7 @@ Hit rates grade the entity once per session. Converge uses that side. Clash uses
 
 | bucket | 0-1d | 2d | 3d | 4d | 5d |
 | --- | --- | --- | --- | --- | --- |
-| singleton | 974/2045 = 47.6% | 1006/2045 = 49.2% | 984/2045 = 48.1% | 991/2045 = 48.5% | 1009/2043 = 49.4% |
+| singleton | 974/2046 = 47.6% | 1006/2046 = 49.2% | 984/2046 = 48.1% | 990/2045 = 48.4% | 1009/2044 = 49.4% |
 | converge | 108/209 = 51.7% | 90/209 = 43.1% | 97/209 = 46.4% | 94/209 = 45.0% | 96/209 = 45.9% |
 | clash | 6/17 = 35.3% | 8/17 = 47.1% | 11/17 = 64.7% | 6/17 = 35.3% | 6/17 = 35.3% |
 
@@ -285,7 +285,7 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | 4d | +4.27% agree=True |
 | 5d | +8.12% agree=True |
 | 1-4w | +2.11% agree=True |
-| note | window open (1-6m not elapsed; through 2026-12-17) |
+| note |  |
 
 Friday 2026-09-18 16:01 is after the cash close. Entry is Monday 2026-09-21 open→close for 0-1d, never Friday cash. Published at/after 09:30 ET (09:30+30m included) waits for the next RTH.
 
