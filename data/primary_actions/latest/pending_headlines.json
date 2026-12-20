@@ -1,303 +1,38 @@
 [
   {
-    "n": 17563,
-    "title": "H.R. 8409 (RFS) - Post-Disaster Protection Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr8409rfs",
-    "published_at": "2026-12-20T05:46:02+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
+    "n": 17594,
+    "title": "H. Rept. 119-902",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt902",
+    "published_at": "2026-12-20T14:57:00+00:00",
+    "official_issuer": "Congressional Reports",
+    "document_type": "committee_report",
+    "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-govinfo-bills"
+      "us-govinfo-crpt"
     ]
   },
   {
-    "n": 17564,
-    "title": "H.R. 3334 (RFS) - USCP Empowerment Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr3334rfs",
-    "published_at": "2026-12-20T05:46:02+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 17565,
-    "title": "H.R. 7254 (RDS) - An Act To amend the National Trails System Act to direct the Secretary of the Interior to conduct a study on the feasibility of designating the Bay Area Ridge National Scenic Trail, and for other purposes.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr7254rds",
-    "published_at": "2026-12-20T05:46:02+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 17566,
-    "title": "H.R. 2805 (RDS) - Proper Leadership to Align Networks for Broadband Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr2805rds",
-    "published_at": "2026-12-20T05:48:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 17567,
-    "title": "H.R. 6207 (RDS) - Chip Equipment Quality, Usefulness, and Integrity Protection Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr6207rds",
-    "published_at": "2026-12-20T06:01:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 17568,
-    "title": "H.R. 7031 (RDS) - Making National Parks Safer Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr7031rds",
-    "published_at": "2026-12-20T06:01:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 17569,
-    "title": "H.R. 831 (RDS) - Lower Colorado River Multi-Species Conservation Program Amendment Act of 2025",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr831rds",
-    "published_at": "2026-12-20T06:01:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 17570,
-    "title": "H.R. 11521 (IH) - Alternative Education Opportunity Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11521ih",
-    "published_at": "2026-12-20T06:01:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 17571,
-    "title": "H.R. 11515 (IH) - ICE and CBP Offices of Professional Responsibility Transparency Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11515ih",
-    "published_at": "2026-12-20T06:01:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 17572,
-    "title": "H.R. 9785 (RDS) - South Dakota Water Feasibility Studies Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr9785rds",
-    "published_at": "2026-12-20T06:01:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 17573,
-    "title": "H.R. 11519 (IH) - Tax Credit for Student Parents Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11519ih",
-    "published_at": "2026-12-20T06:01:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 17574,
-    "title": "Nigerian National Charged with Three Counts of Naturalization Fraud",
-    "url": "https://www.justice.gov/opa/pr/nigerian-national-charged-three-counts-naturalization-fraud",
-    "published_at": "2026-12-19T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
+    "n": 17595,
+    "title": "External Engagement with FDA",
+    "url": "http://www.fda.gov/science-research/science-and-research-special-topics/external-engagement-fda",
+    "published_at": "2026-12-19T00:22:41+00:00",
+    "official_issuer": "Food and Drug Administration — What's New: Drugs",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-doj-b3d27e1dc3",
-      "us-doj-e05071794d"
+      "us-fda-5696b24295"
     ]
   },
   {
-    "n": 17575,
-    "title": "Convicted Felon Who Threatened Law Enforcement Sentenced to Prison for Illegal Firearm Possession",
-    "url": "https://www.justice.gov/usao-wdnc/pr/convicted-felon-who-threatened-law-enforcement-sentenced-prison-illegal-firearm",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
+    "n": 17596,
+    "title": "Jordan: Joint Statement by HR/VP Kallas and Commissioners Suica and Lahbib on latest executions",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889",
+    "published_at": "2026-12-20T09:51:15+00:00",
+    "official_issuer": "European Commission press and decisions",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 17576,
-    "title": "Former Law Enforcement Officer Charged with Defrauding Victims Out of Approximately $1 Million",
-    "url": "https://www.justice.gov/usao-nj/pr/former-law-enforcement-officer-charged-defrauding-victims-out-approximately-1-million",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 17577,
-    "title": "Marathon County Man Sentenced to 6 Years for Methamphetamine Trafficking",
-    "url": "https://www.justice.gov/usao-wdwi/pr/marathon-county-man-sentenced-6-years-methamphetamine-trafficking",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 17578,
-    "title": "Drug Trafficker Sentenced to 10 Years in Federal Prison for Possession with Intent to Distribute Methamphetamine",
-    "url": "https://www.justice.gov/usao-wdar/pr/drug-trafficker-sentenced-10-years-federal-prison-possession-intent-distribute",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 17579,
-    "title": "Drug Trafficker Sentenced to 14 Years in Federal Prison for Distributing Methamphetamine in Fayetteville",
-    "url": "https://www.justice.gov/usao-wdar/pr/drug-trafficker-sentenced-14-years-federal-prison-distributing-methamphetamine",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 17580,
-    "title": "Statement Of Deputy U.S. Attorney Sean S. Buckley On The Conviction Of Gannon Ken Van Dyke",
-    "url": "https://www.justice.gov/usao-sdny/pr/statement-deputy-us-attorney-sean-s-buckley-conviction-gannon-ken-van-dyke",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 17581,
-    "title": "Apache Junction Man Arrested with 1,634 Pounds of Methamphetamine",
-    "url": "https://www.justice.gov/usao-az/pr/apache-junction-man-arrested-1634-pounds-methamphetamine",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 17582,
-    "title": "21 Defendants Charged in Federal Takedown of Albuquerque-Based Methamphetamine and Fentanyl Trafficking Network",
-    "url": "https://www.justice.gov/usao-nm/pr/21-defendants-charged-federal-takedown-albuquerque-based-methamphetamine-and-fentanyl",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 17583,
-    "title": "Repeat Insider Trading Defendant Convicted At Trial Of Wire Fraud, Impersonating A Federal Officer, And Aggravated Identity Theft Offenses",
-    "url": "https://www.justice.gov/usao-sdny/pr/repeat-insider-trading-defendant-convicted-trial-wire-fraud-impersonating-federal",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 17584,
-    "title": "Gresham Man Charged with Trafficking Nearly 23 Kilograms of Cocaine into Oregon",
-    "url": "https://www.justice.gov/usao-or/pr/gresham-man-charged-trafficking-nearly-23-kilograms-cocaine-oregon",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 17585,
-    "title": "St. Louis Arsonist Sentenced to 8 Years in Prison",
-    "url": "https://www.justice.gov/usao-edmo/pr/st-louis-arsonist-sentenced-8-years-prison",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 17586,
-    "title": "Salvadoran National Charged with Illegally Reentering U.S.",
-    "url": "https://www.justice.gov/usao-ct/pr/salvadoran-national-charged-illegally-reentering-us",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 17587,
-    "title": "Elkins Man Admits to Unlawfully Possessing a Firearm with Intent to Attack Jewish Facilities and Making Race-Motivated Arson Threats Online",
-    "url": "https://www.justice.gov/usao-ndwv/pr/elkins-man-admits-unlawfully-possessing-firearm-intent-attack-jewish-facilities-and",
-    "published_at": "2026-12-18T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
+      "eu-commission-07d4f58ccf"
     ]
   }
 ]

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generated_at": "2026-12-20T06:25:28.397307+00:00",
+ "generated_at": "2026-12-20T17:48:25.799712+00:00",
  "catalog": {
   "generated_at": "2026-12-20T06:23:53.577122+00:00",
   "channels": 370,
@@ -34,40 +34,37 @@
   }
  },
  "collect": {
-  "generated_at": "2026-12-20T06:25:17.947206+00:00",
+  "generated_at": "2026-12-20T17:48:14.502747+00:00",
   "enabled_sources": 115,
   "sources_ok": 115,
   "sources_failed": 0,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 1913,
-   "old": 1120,
+   "observed": 1846,
+   "old": 1219,
    "future": 12,
-   "undated": 455,
-   "new": 31,
-   "duplicates": 750
+   "undated": 415,
+   "new": 3,
+   "duplicates": 612
   },
-  "current_dated_documents": 489
+  "current_dated_documents": 352
  },
  "new_today": {
-  "count": 31,
+  "count": 3,
   "by_source": {
-   "us-doj-b3d27e1dc3": 14,
-   "us-govinfo-bills": 11,
-   "jp-meti-index": 5,
-   "us-fcc-4a3d31d959": 1
+   "us-govinfo-crpt": 1,
+   "us-fda-5696b24295": 1,
+   "eu-commission-07d4f58ccf": 1
   },
   "by_class": {
-   "routine": 11,
-   "high": 4,
-   "docket": 8,
-   "watch": 8
+   "routine": 2,
+   "watch": 1
   }
  },
  "parsed_today": {
-  "count": 12,
+  "count": 14,
   "by_class": {
-   "routine": 11,
+   "routine": 13,
    "watch": 1
   }
  },
