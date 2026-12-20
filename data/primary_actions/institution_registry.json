@@ -1,6 +1,6 @@
 {
   "version": "primary-action-institutions-v1",
-  "generated_at": "2026-12-13T05:14:34.793606+00:00",
+  "generated_at": "2026-12-20T06:23:53.577122+00:00",
   "scope": "Directory identities include historical/closed bodies. Shared portals are not counted as thousands of distinct working websites. Publication-channel health is separate.",
   "institutions": [
     {
@@ -8552,20 +8552,10 @@
       "jurisdiction": "UK",
       "website": "https://www.gov.uk/government/organisations/commission-for-countering-extremism",
       "official_directory_url": "https://www.gov.uk/api/organisations/commission-for-countering-extremism",
-      "status": "live",
-      "closed_at": null,
+      "status": "closed",
+      "closed_at": "2025-11-30T00:00:00.000+00:00",
       "institution_type": "Other",
-      "shared_publication_source_ids": [
-        "uk-govuk-decision",
-        "uk-govuk-regulation",
-        "uk-govuk-statutory_instrument",
-        "uk-govuk-consultation_outcome",
-        "uk-govuk-government_response",
-        "uk-govuk-medical_safety_alert",
-        "uk-govuk-drug_safety_update",
-        "uk-govuk-product_safety_alert_report_recall",
-        "uk-govuk-international_treaty"
-      ]
+      "shared_publication_source_ids": []
     },
     {
       "id": "uk-gov:commission-for-health-improvement",
@@ -11564,7 +11554,7 @@
       "jurisdiction": "UK",
       "website": "https://www.gov.uk/government/organisations/euston-delivery-company",
       "official_directory_url": "https://www.gov.uk/api/organisations/euston-delivery-company",
-      "status": "joining",
+      "status": "exempt",
       "closed_at": null,
       "institution_type": "Executive non-departmental public body",
       "shared_publication_source_ids": [
@@ -19726,7 +19716,7 @@
       "jurisdiction": "UK",
       "website": "https://www.gov.uk/government/organisations/office-for-the-prime-minister-and-cabinet",
       "official_directory_url": "https://www.gov.uk/api/organisations/office-for-the-prime-minister-and-cabinet",
-      "status": "joining",
+      "status": "live",
       "closed_at": null,
       "institution_type": "Sub organisation",
       "shared_publication_source_ids": [
@@ -21187,9 +21177,9 @@
       "jurisdiction": "UK",
       "website": "https://www.gov.uk/government/organisations/policy-lab",
       "official_directory_url": "https://www.gov.uk/api/organisations/policy-lab",
-      "status": "joining",
+      "status": "live",
       "closed_at": null,
-      "institution_type": "Other",
+      "institution_type": "Civil service",
       "shared_publication_source_ids": [
         "uk-govuk-decision",
         "uk-govuk-regulation",
@@ -27532,7 +27522,12 @@
       "official_directory_url": "https://www.congress.gov/rss/",
       "status": "official_publication_page_checked",
       "shared_publication_source_ids": [
-        "us-congress-76128ee9ff"
+        "us-congress-76128ee9ff",
+        "us-congress-1214972404",
+        "us-congress-ef86be63e2",
+        "us-congress-d8cbea58ce",
+        "us-congress-aa86204c73",
+        "us-congress-03191be370"
       ]
     },
     {
@@ -28460,7 +28455,7 @@
       "jurisdiction": "CA",
       "website": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/nav.do",
       "official_directory_url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/nav.do",
-      "status": "page_unavailable; verification pending",
+      "status": "official_publication_page_checked",
       "shared_publication_source_ids": [
         "ca-supreme-d329809c56"
       ]
@@ -28612,7 +28607,7 @@
       "jurisdiction": "HK",
       "website": "https://www.legco.gov.hk/english/rss.html",
       "official_directory_url": "https://www.legco.gov.hk/english/rss.html",
-      "status": "official_publication_page_checked",
+      "status": "page_unavailable; verification pending",
       "shared_publication_source_ids": []
     },
     {
@@ -28735,7 +28730,7 @@
       "jurisdiction": "CN",
       "website": "https://english.mofcom.gov.cn/Policies/AnnouncementsOrders/index.html",
       "official_directory_url": "https://english.mofcom.gov.cn/Policies/AnnouncementsOrders/index.html",
-      "status": "page_unavailable; verification pending",
+      "status": "official_publication_page_checked",
       "shared_publication_source_ids": [
         "cn-commerce-index"
       ]
@@ -29052,414 +29047,444 @@
   "directory_evidence": [
     {
       "url": "https://www.federalregister.gov/api/v1/agencies.json",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "bb70806c3ed63b1ecf7e313b79ce9aacb9680210a5a27656fa8b6bd9ccc18942",
       "bytes": 696470
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=1",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "f4cfdc91c9607997d6d9779feb91bdbf310cda8d15e8a6ed2da4f34a8f8fc590",
       "bytes": 20030
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=2",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "87433c487a8278f0372de13addc3807864f2999c27d05f318d408a50e29b2936",
       "bytes": 21672
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=3",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "e9168a056f0c8f879793b8d973a5fe275c39faca5eaa3bc115ec5bfda8d84ec1",
       "bytes": 18777
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=4",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "ed084a3d44d0a578eb43e7186723c4159cb0c6538eb2b997ef188a0104e5f684",
       "bytes": 19794
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=5",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "a7e7f0e5010aafe1cbfb3939c5bf7fa962b06e07f7e1e72176e46d55c624dead",
       "bytes": 18548
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=6",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "dacc50e70c997d0b7a721f55173c50fc8791ab435948156d22446672b7ac23ae",
       "bytes": 19438
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=7",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "750b86b82a99d49db2d34df5a18a49a9a72d7aa196ac642f1378166163f8ed41",
       "bytes": 30976
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=8",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "935de42a59d7b7fd24867b13319c7e21aef96f5b0f3298c8cb56e704ab963f74",
       "bytes": 19837
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=9",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
-      "sha256": "31dd17404117df779c3a50a8ac703c89959609d9d6bbfbbddf1ce80b18de0cf4",
-      "bytes": 25819
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
+      "sha256": "15042bd3014307cdb2182501cff7a43d6e93b606d00bbc631583e80f5ef2335a",
+      "bytes": 25862
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=10",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "878c9023a026bb0e1c0e92b4fc433aab9d3e7e14355885750d18fffd7e01cd50",
       "bytes": 19456
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=11",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "023d82db93ef28d2337039e8c2e53ee0925c057888b6478e34da75c03daf23c6",
       "bytes": 18609
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=12",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "ad6b7714b29eb961d0b469104ee9ee0ae9cd1acdd62fb52d7aef6fc81917c30f",
       "bytes": 18967
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=13",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "8c62cfe301a72560b00cc56546f96131aadb485e63a654e409acd79690b6c3c4",
       "bytes": 18967
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=14",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "918df8a575d6de49b23a986d0913fcf5c506bd8e08517c86a9d552b7bcf34bf4",
       "bytes": 41783
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=15",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "60ab4e2b1fb223e98be676aa477e390dc7003cb0fb14e72e13738adcb58d0808",
       "bytes": 53796
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=16",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "a7fc88c8cb5b0b9f16726c543ef7a490e98c54fd0a0b1d1738373a3ce68054ad",
       "bytes": 29928
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=17",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
-      "sha256": "47daa3749d6a45da13885c67fccff03a62748ad6c5fd4061f41e7eaa677d56e2",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
+      "sha256": "01f47751a76871d151b8f305b0d2b5204fc742318dc9e17cbb16e144a8b578b2",
       "bytes": 20364
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=18",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "3c3770853908780f0fa171714a1c0337a67dea7f8383fab380777d1136d16830",
       "bytes": 18956
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=19",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
-      "sha256": "1bb26717b4efb3b68bc91b1f781cd2abbc1ffeb090ca6bffeab906bd69ec2ab0",
-      "bytes": 18771
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
+      "sha256": "c4e7453a4e6b9e66fbbf766267333bff8d7cf6fa51c4f6deb4033367d28f42d5",
+      "bytes": 18770
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=20",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "d6f5712117f4a13b487c0c57bccd646d9705cd5828ea36aca09c8a4f7f3eca16",
       "bytes": 18857
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=21",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "edcf0d872ab1d03379e8ea6a7561e387b0ce276ce566dacebde64c11e127f72f",
       "bytes": 21351
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=22",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "b088237b5984f0f0e81c1b10631e8e466ef81b72e6e228e6b11deaecfd5ab14f",
       "bytes": 22076
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=23",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "ccf557d8af37bfa71f50351222a7533d81366d58ddee38a4f12b0b359ff83d38",
       "bytes": 20648
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=24",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "c47388bfff67bcd86b6eb1a51b3ba0ee15c4f703e70f37bd6730db16de0bbb34",
       "bytes": 22271
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=25",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "760669e65b6dbaaaf9d35f4582a7f05892f3ccb7ae6108b51549a6bcd54d241a",
       "bytes": 20576
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=26",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "36097acbc0bfd42e18fe51b2a7cb09b25be950f3f6a7a2646f8003a77f8e402c",
       "bytes": 18702
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=27",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "ca276578b1789a5bdbc26d4684d9fd7bef27978ec158d5abcd46a8d859a9e2ae",
       "bytes": 28023
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=28",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "1d4d8347a578a3c039fe8a30e381419542381a594a376823d6ccc38cc375b74f",
       "bytes": 34685
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=29",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "10852cff8d628d98edb8a17d805387e7e3bd27fa7c663ce7eff654d5cc313719",
       "bytes": 20867
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=30",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "5522552c2e887d9dbdc4cc072278fd94fb66a2b4eac8d8e3e68e81fe9edd599a",
       "bytes": 18905
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=31",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "2cf02cf44d8e4530db332add6078ed46e004653e68d628468a427f477736abe4",
       "bytes": 21431
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=32",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "523fb2a2083b7289654041314de5b3e522d4f5bcc4389f73ace8bd6c6647dad1",
       "bytes": 19438
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=33",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "4d81c23d1a57e684dfd1a3e39a4443f59c94031e8b3eb5eb28c8fdffe076a821",
       "bytes": 18297
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=34",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
-      "sha256": "ef46f300196e507703cb46ca9f57da812eda4df5e4d585815db5e14a4e26211a",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
+      "sha256": "467d40dc653fc6e938e082fe515e95b344d7ca424ab1ae44beac0ffde1a6e2f8",
       "bytes": 19140
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=35",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "cd9d6a1a8eba9b088355b10faa67659621805c0f4a0d509c782dc3ae022b53e9",
       "bytes": 42231
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=36",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "e4830e40717425ddc036d1750f15de6e2a292b7cd57caf6b94246f889bfac507",
       "bytes": 18978
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=37",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "767e8de294daedbfde30e34393dfd9d8246f0bd4f77c950798493ac29660a265",
       "bytes": 21542
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=38",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "0aa7107be831bb169d14998d90f00907e06879c5c73f754d903c842712727f8f",
       "bytes": 20660
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=39",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "0279b082ac7767ec448b248824e48bf5850d71072543528aca720fe288bbfc46",
       "bytes": 19573
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=40",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "a409763542c2ea0b3035c51d040b1356c9e1910903edfdbc7cfd46f9c8e52089",
       "bytes": 18763
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=41",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "ad4a5467ad77007629dae7e15d5e32d40deb3aed2b634876bd95f5605eb5fddb",
       "bytes": 34620
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=42",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "13331b7a883794e1c3ce50473306fa68d78f4a9313e942bd5bc0de91f85ca90d",
       "bytes": 21657
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=43",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "32ff83f5b34a96a9cc612485362fddabe5f91288d2643b0803a3d592e7df42aa",
       "bytes": 22399
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=44",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
-      "sha256": "f8e84d47d141b0f28a9cd9588c9dc990d105852adae729c44d0802ed7a28de44",
-      "bytes": 21269
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
+      "sha256": "5e11c599ae371512a8a36e18c9e2d3d7afde3399dd3e3106e9ed04756fec458e",
+      "bytes": 21266
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=45",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "b646b4c9ad9d45c89327115e592e77f46a1f02fc3e7a736923f0edc620ed9b2f",
       "bytes": 18943
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=46",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "3cae322115923a25a34e509bf74eb7e1abf9398694a7aa5cfbda6fdc13245649",
       "bytes": 19431
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=47",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "dd751f1a7a553fc57f5d0853949b414cf12cf67fc339e9865d6417a3ad21047b",
       "bytes": 18088
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=48",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
-      "sha256": "5be2c4ee6d3625136fc314725dd482efd0e588a40b18a94c117b290d261fb339",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
+      "sha256": "42a91af6adfff40ddc5cdcbf1ef320a22ab29f0afe2beaaa2befd106b2a8d245",
       "bytes": 18310
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=49",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
-      "sha256": "100571ab852f80b46cee77aaf7931c7378afdc16971a6697ec09ab5d53141284",
-      "bytes": 18845
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
+      "sha256": "ea5f85cf5342b8fb59dd11947c7d6500035671ded509cf34f280b59e64f09ab3",
+      "bytes": 18850
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=50",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "2b51695214b6036f4849357143b4792186a5d8854cd315572ce8c37f11ffc947",
       "bytes": 20208
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=51",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "9d3ad7807bdd1f7f4afb3d5dc7aced683af5f44b9929f5c9c0e37b463a73d9e4",
       "bytes": 19968
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=52",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "202c8dfac3af8b3c0ea62da45cef568c5d02ec6138ab66196c965bfed5fdd776",
       "bytes": 17787
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=53",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "5e80565df0cbddbeaadbe8d63d2cde45acffaf2c486eb05f7dd7d9f79cf11fdc",
       "bytes": 19526
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=54",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "3c56c378f5e879d7a0be479227d923b8e8a9f54803c079e2c637d9a4d8959a23",
       "bytes": 19535
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=55",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "ea4d08630462d551f709d92953fb5cad0ff41237e46dd010487bd0d60a15bf8d",
       "bytes": 19686
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=56",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "339b404f893c5e009b983cf2c1bbccfa4e4286ea444b54e6a144d025fc5df8c4",
       "bytes": 18528
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=57",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "037366bce58c2e35b8e555ff2f3135c77df837b908b4188a3574995567f1586e",
       "bytes": 19486
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=58",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "f1049fb46305905694c43abe3e63909445e80d8bc863d4938a32e369c5b8f88a",
       "bytes": 21349
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=59",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "200554edc0b54658e81a2a9aa73457328d428550e41d43c40a6c9777178732cd",
       "bytes": 20743
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=60",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "6859d8368f79bb83f1122ede6170ef4e2bc169c52d2773196061d000d0a0aac0",
       "bytes": 22384
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=61",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "b817f90dd9f68da74745a301dd2b1f54c2343befb25ba56a9152a51c8ff8a5ea",
       "bytes": 22710
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=62",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "9365a05f38aeade44c5ef78868eab2ffcb4728851762f12ac5338f90752da50f",
       "bytes": 19670
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=63",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "455262d49693982e9ab66e1aa6c7bcc2faec783b9706fabe55915322d891a25a",
       "bytes": 20148
     },
     {
       "url": "https://www.gov.uk/api/organisations?page=64",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "d50995f77638e011da2bbb941895ddcb7b7ab4922d4e77bc3cfa71792cb8c929",
       "bytes": 13096
     },
     {
       "url": "https://www.govinfo.gov/feeds",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
-      "sha256": "87a1a404651e1af664a0ebceb4b27bb3a8cca3e45e0bcb98218caee9bd3fcc67",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
+      "sha256": "79d53d2d5a9a2efe5ba71e9817778cfa3eca3e85f47175301b30482ad9e83dfa",
       "bytes": 86771
     },
     {
       "url": "https://www.bis.org/about/organisation/members",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
       "sha256": "3be806b5732bd497d3fdd92d19a2f658cc8b62d14dd70cab48fd39fc22569a32",
       "bytes": 140229
     },
     {
       "url": "https://www.usa.gov/state-governments",
-      "verified_at": "2026-12-13T05:14:34.793606+00:00",
-      "sha256": "b9b026c2d144ddee2dca7289458fedc06a0c1928b28885babb9a3585fd33dd25",
-      "bytes": 47670
+      "verified_at": "2026-12-20T06:23:53.577122+00:00",
+      "sha256": "06b74146217f9e1bc018147b9b1a58008cec70ab73f296348dfd588bdfbda8a6",
+      "bytes": 47853
     }
   ],
   "directory_gaps": [
+    {
+      "institution_id": "us-congress",
+      "url": "https://public.govdelivery.com/accounts/USLOC/subscriber/new?topic_id=USLOC_173&origin=https://www.congress.gov/rss/",
+      "status": "external_feed_host_not_approved; not requested"
+    },
+    {
+      "institution_id": "us-congress",
+      "url": "https://public.govdelivery.com/accounts/USLOC/subscriber/new?topic_id=USLOC_90&origin=https://www.congress.gov/rss/",
+      "status": "external_feed_host_not_approved; not requested"
+    },
+    {
+      "institution_id": "us-congress",
+      "url": "https://public.govdelivery.com/accounts/USLOC/subscriber/new?topic_id=USLOC_80&origin=https://www.congress.gov/rss/",
+      "status": "external_feed_host_not_approved; not requested"
+    },
+    {
+      "institution_id": "us-congress",
+      "url": "https://public.govdelivery.com/accounts/USLOC/subscriber/new?topic_id=USLOC_88&origin=https://www.congress.gov/rss/",
+      "status": "external_feed_host_not_approved; not requested"
+    },
+    {
+      "institution_id": "us-congress",
+      "url": "https://public.govdelivery.com/accounts/USLOC/subscriber/new?topic_id=USLOC_73&origin=https://www.congress.gov/rss/",
+      "status": "external_feed_host_not_approved; not requested"
+    },
+    {
+      "institution_id": "us-congress",
+      "url": "https://public.govdelivery.com/accounts/USLOC/subscriber/new?topic_id=USLOC_74&origin=https://www.congress.gov/rss/",
+      "status": "external_feed_host_not_approved; not requested"
+    },
     {
       "institution_id": "us-fdic",
       "url": "https://public.govdelivery.com/topics/USFDIC_26/feed.rss",

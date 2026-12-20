@@ -1,29 +1,29 @@
 {
- "date": "2026-12-19",
- "generated_at": "2026-12-19T17:39:59.598208+00:00",
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T06:25:28.397307+00:00",
  "catalog": {
-  "generated_at": "2026-12-13T05:14:34.793606+00:00",
-  "channels": 365,
-  "enabled": 117,
-  "verified_ok": 109,
+  "generated_at": "2026-12-20T06:23:53.577122+00:00",
+  "channels": 370,
+  "enabled": 115,
+  "verified_ok": 107,
   "by_adapter": {
    "federal_register": 1,
    "hkma_press": 1,
    "govuk_search": 9,
-   "rss": 94,
-   "html_index": 10,
+   "rss": 91,
+   "html_index": 11,
    "google_news_rss": 2
   },
   "by_jurisdiction": {
-   "US": 65,
+   "US": 62,
    "UK": 11,
    "CA": 11,
    "EU": 7,
    "DE": 4,
    "INT": 4,
    "AU": 3,
+   "JP": 3,
    "IN": 2,
-   "JP": 2,
    "CH": 2,
    "HK": 1,
    "US-CA": 1,
@@ -34,48 +34,47 @@
   }
  },
  "collect": {
-  "generated_at": "2026-12-19T17:39:28.104210+00:00",
-  "enabled_sources": 117,
-  "sources_ok": 114,
-  "sources_failed": 3,
+  "generated_at": "2026-12-20T06:25:17.947206+00:00",
+  "enabled_sources": 115,
+  "sources_ok": 115,
+  "sources_failed": 0,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 1640,
-   "old": 996,
-   "future": 0,
-   "undated": 210,
-   "new": 142,
-   "duplicates": 502
+   "observed": 1913,
+   "old": 1120,
+   "future": 12,
+   "undated": 455,
+   "new": 31,
+   "duplicates": 750
   },
-  "current_dated_documents": 659
+  "current_dated_documents": 489
  },
  "new_today": {
-  "count": 142,
+  "count": 31,
   "by_source": {
-   "us-congress-76128ee9ff": 100,
-   "us-govinfo-bills": 27,
-   "us-govinfo-bills-enr": 13,
-   "eu-commission-07d4f58ccf": 1,
-   "in-rbi-cc71120b98": 1
+   "us-doj-b3d27e1dc3": 14,
+   "us-govinfo-bills": 11,
+   "jp-meti-index": 5,
+   "us-fcc-4a3d31d959": 1
   },
   "by_class": {
-   "routine": 139,
-   "high": 2,
-   "watch": 1
+   "routine": 11,
+   "high": 4,
+   "docket": 8,
+   "watch": 8
   }
  },
  "parsed_today": {
-  "count": 36,
+  "count": 12,
   "by_class": {
-   "high": 2,
-   "routine": 32,
-   "watch": 2
+   "routine": 11,
+   "watch": 1
   }
  },
- "n_failures": 3,
+ "n_failures": 0,
  "dates": [
-  "2026-12-19"
+  "2026-12-20"
  ],
- "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2026-12-19.json",
+ "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2026-12-20.json",
  "pages": "https://sroyaltyy.github.io/fullscan/dashboard/source-board/"
 }

@@ -1,10 +1,83 @@
 [
   {
-    "title": "2026-12-19 - Web-TV - Web TV: SNB events",
+    "title": "Don’t Be Left Out in the Cold This Holiday Season with Unsafe Presents: Buy from Trusted Sources",
+    "url": "https://www.cpsc.gov/Newsroom/News-Releases/2026/Dont-Be-Left-Out-in-the-Cold-This-Holiday-Season-with-Unsafe-Presents-Buy-from-Trusted-Sources",
+    "native_id": "https://www.cpsc.gov/_6d039050-7fba-4cdf-8361-f7db2f5e3963",
+    "published_at": null,
+    "published_raw": "Tue, 12/09/2025 - 12:00",
+    "summary": "CPSC Reminds Consumers to Shop Safely This Holiday Season",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-08fe06e2e6",
+    "n": 3537,
+    "first_seen": "2026-10-16T10:36:18.842579+00:00",
+    "last_seen": "2026-12-20T06:25:17.947206+00:00",
+    "source_ids": [
+      "us-cpsc-08fe06e2e6"
+    ]
+  },
+  {
+    "title": "Ponga la seguridad en el menú para unas felices fiestas: la Comisión de Seguridad de Productos del Consumidor ofrece consejos para cocinar con seguridad",
+    "url": "https://www.cpsc.gov/es/Newsroom/News-Releases/2026/Put-Safety-on-the-Menu-Consumer-Product-Safety-Commission-Offers-Safe-Cooking-Tips-for-a-Joyful-Holiday-Season",
+    "native_id": "https://www.cpsc.gov/_59de4207-4ace-44ca-ace0-3cde0cfb8ddb",
+    "published_at": null,
+    "published_raw": "Wed, 11/19/2025 - 12:00",
+    "summary": "WASHINGTON, D.C. – A medida que las familias de todo Estados Unidos se preparan para reunirse en Acción de Gracias, la Comisión de Seguridad de Productos del Consumidor de Estados Unidos (CPSC, por sus siglas en inglés) emite un recordatorio urgente: la",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-08fe06e2e6",
+    "n": 3538,
+    "first_seen": "2026-10-16T10:36:18.842579+00:00",
+    "last_seen": "2026-12-20T06:25:17.947206+00:00",
+    "source_ids": [
+      "us-cpsc-08fe06e2e6"
+    ]
+  },
+  {
+    "title": "Most-Viewed Bills - Week of December 13, 2026",
+    "url": "https://www.congress.gov/most-viewed-bills",
+    "native_id": "December 13, 2026",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "H.R.6509 [119th] - SAFE Drugs Act of 2025 H.R.1520 [119th] - Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027 H.R.4818 [118th] - Treat and Reduce Obesity Act of 2023 H.R.8800 [119th] - National Defense Authorization Act for Fiscal Year 2027 H.R.9237 [119th] - Major Richard Star Take Care of America's Veterans Act H.R.2347 [119th] - Bipartisan American Affordability and Jobs Act of 2026 S.5653 [119th] - Bipartisan American Affordability and Jobs Act of 2026 H.R.4393 [119th] - DIGNIDAD (Dignity) Act of 2025 S.4668 [119th] - Protect College Sports Act of 2026 S.2296 [119th] - National Defense Authorization Act for Fiscal Year 2026",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congress.gov legislative status — Get RSS",
+      "jurisdiction": "US",
+      "family": "legislative_procedure"
+    },
+    "primary_source_id": "us-congress-ef86be63e2",
+    "n": 4204,
+    "first_seen": "2026-10-16T16:44:23.021605+00:00",
+    "last_seen": "2026-12-20T06:25:17.947206+00:00",
+    "source_ids": [
+      "us-congress-ef86be63e2",
+      "us-congress-ef86be63e2"
+    ]
+  },
+  {
+    "title": "2026-12-20 - Web-TV - Web TV: SNB events",
     "url": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
     "native_id": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-    "published_at": "2026-12-19T17:30:59+00:00",
-    "published_raw": "2026-12-19T17:30:59Z",
+    "published_at": "2026-12-20T06:18:00+00:00",
+    "published_raw": "2026-12-20T06:18:00Z",
     "summary": "",
     "source_metadata": {
       "document_type": "official_announcement",
@@ -18,7 +91,7 @@
     "primary_source_id": "ch-snb-b0f42db828",
     "n": 15525,
     "first_seen": "2026-12-11T06:37:48.445702+00:00",
-    "last_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2026-12-20T06:25:17.947206+00:00",
     "source_ids": [
       "ch-snb-b0f42db828"
     ]
