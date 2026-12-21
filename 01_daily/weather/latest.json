@@ -1,6 +1,6 @@
 {
- "date": "2026-12-18",
- "generated_at": "2026-12-18T14:09:19.114904-05:00",
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T14:53:56.221518-05:00",
  "stance_vocabulary": [
   "favorable",
   "neutral",
@@ -8,7 +8,7 @@
   "unknown"
  ],
  "signals": {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "risk": "unknown",
   "yields_score": null,
   "fed_score": null,
@@ -16,21 +16,21 @@
   "futures_score": null,
   "yields": "rising",
   "yields_source": "fred_dgs10",
-  "dgs10_delta_1d": 0.06,
-  "dgs10_current": 4.9,
-  "dollar": "strong",
+  "dgs10_delta_1d": 0.09,
+  "dgs10_current": 4.99,
+  "dollar": "flat",
   "dollar_source": "dxy",
-  "dxy_pct_1d": 0.23,
-  "vix_ratio": 0.869,
-  "vix_spot": 17.91,
-  "vix_delta_1d": -2.47,
+  "dxy_pct_1d": -0.1,
+  "vix_ratio": 0.858,
+  "vix_spot": 17.1,
+  "vix_delta_1d": -0.29,
   "vix_ratio_source": "vix/vix3m",
   "vix": "falling",
-  "oil_pct_1d": -0.45,
+  "oil_pct_1d": 0.31,
   "oil": "flat",
   "fear_greed": null,
   "fear_greed_label": null,
-  "regime_corr": 0.916,
+  "regime_corr": 0.854,
   "sectors": {
    "Basic Materials": {
     "score": 0.64,
