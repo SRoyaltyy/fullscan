@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T15:35:14.046487-05:00",
+  "generated_at": "2026-12-21T17:18:35.444289-05:00",
   "inputs": [
     {
       "name": "finviz_export",
@@ -21,7 +21,7 @@
       "family": "join",
       "status": "ok",
       "n": 5536,
-      "detail": "std=0.981"
+      "detail": "std=0.985"
     },
     {
       "name": "news_actions",
