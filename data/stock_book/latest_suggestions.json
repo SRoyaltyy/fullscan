@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "horizons": {
     "1d": {
       "buy": [],
       "sell": [
         {
-          "ticker": "DKNG",
+          "ticker": "FLUT",
           "score": -0.23470901689050883
         },
         {
-          "ticker": "SECZ",
-          "score": -0.1377090168905088
+          "ticker": "DKNG",
+          "score": -0.23470901689050883
         },
         {
           "ticker": "ARRY",
           "score": -0.1387090168905088
         },
         {
-          "ticker": "FLUT",
-          "score": -0.23470901689050883
+          "ticker": "ALKT",
+          "score": -0.1377090168905088
         },
         {
           "ticker": "BTDR",
           "score": -0.1377090168905088
         },
         {
-          "ticker": "ALKT",
+          "ticker": "SECZ",
           "score": -0.1377090168905088
         },
         {
@@ -301,12 +301,12 @@
   },
   "buy_1d": [],
   "sell_1d": [
-    "DKNG",
-    "SECZ",
-    "ARRY",
     "FLUT",
-    "BTDR",
+    "DKNG",
+    "ARRY",
     "ALKT",
+    "BTDR",
+    "SECZ",
     "ENPH",
     "GTM"
   ]
