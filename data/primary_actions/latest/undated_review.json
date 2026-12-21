@@ -1,32 +1,632 @@
 [
   {
-    "title": "State Minister TAKAGI Attends the G7 Trade Ministers’ Meeting (Online)",
-    "url": "https://www.meti.go.jp/english/press/2026/12/20261216001.html",
-    "native_id": "https://www.meti.go.jp/english/press/2026/12/20261216001.html",
+    "title": "S.2440",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2440",
+    "native_id": "S.2440",
     "published_at": null,
-    "published_raw": null,
-    "summary": "",
+    "published_raw": "",
+    "summary": "A bill to direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi, and for other purposes. (12/21/2026)",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Japan Ministry of Economy Trade and Industry",
-      "jurisdiction": "JP",
-      "family": "trade_and_industry_policy"
+      "issuer": "Congress.gov legislative status — Get RSS",
+      "jurisdiction": "US",
+      "family": "legislative_procedure"
     },
-    "primary_source_id": "jp-meti-index",
-    "n": 17723,
-    "first_seen": "2026-12-21T07:18:03.844200+00:00",
-    "last_seen": "2026-12-21T07:18:03.844200+00:00",
+    "primary_source_id": "us-congress-d8cbea58ce",
+    "n": 17746,
+    "first_seen": "2026-12-21T21:41:22.170152+00:00",
+    "last_seen": "2026-12-21T21:41:22.170152+00:00",
     "source_ids": [
-      "jp-meti-index"
+      "us-congress-d8cbea58ce"
     ]
   },
   {
-    "title": "Cabinet Decision Made on the Cabinet Order to Partially Revise the Order for Enforcement of the Measurement Act",
-    "url": "https://www.meti.go.jp/english/press/2026/12/20261215005.html",
-    "native_id": "https://www.meti.go.jp/english/press/2026/12/20261215005.html",
+    "title": "H.R.6504",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6504",
+    "native_id": "H.R.6504",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "An act to treat amounts received as a result of the Texas Smokehouse Creek Fire and the Texas Windy Deuce Fire as qualified wildfire relief payments. (12/21/2026)",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congress.gov legislative status — Get RSS",
+      "jurisdiction": "US",
+      "family": "legislative_procedure"
+    },
+    "primary_source_id": "us-congress-d8cbea58ce",
+    "n": 17747,
+    "first_seen": "2026-12-21T21:41:22.170152+00:00",
+    "last_seen": "2026-12-21T21:41:22.170152+00:00",
+    "source_ids": [
+      "us-congress-d8cbea58ce"
+    ]
+  },
+  {
+    "title": "S.277",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/277",
+    "native_id": "S.277",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "A bill to release a Federal reversionary interest and convey mineral interests in Chester County, Tennessee, and for other purposes. (12/21/2026)",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congress.gov legislative status — Get RSS",
+      "jurisdiction": "US",
+      "family": "legislative_procedure"
+    },
+    "primary_source_id": "us-congress-d8cbea58ce",
+    "n": 17748,
+    "first_seen": "2026-12-21T21:41:22.170152+00:00",
+    "last_seen": "2026-12-21T21:41:22.170152+00:00",
+    "source_ids": [
+      "us-congress-d8cbea58ce"
+    ]
+  },
+  {
+    "title": "S.1262",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1262",
+    "native_id": "S.1262",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "A bill to require the Secretary of Agriculture to release a reversionary interest in certain land in the Black River State Forest in Millston, Wisconsin, and for other purposes. (12/21/2026)",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congress.gov legislative status — Get RSS",
+      "jurisdiction": "US",
+      "family": "legislative_procedure"
+    },
+    "primary_source_id": "us-congress-d8cbea58ce",
+    "n": 17749,
+    "first_seen": "2026-12-21T21:41:22.170152+00:00",
+    "last_seen": "2026-12-21T21:41:22.170152+00:00",
+    "source_ids": [
+      "us-congress-d8cbea58ce"
+    ]
+  },
+  {
+    "title": "S.4035",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4035",
+    "native_id": "S.4035",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "DEATH BETS Act (12/21/2026)",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congress.gov legislative status — Get RSS",
+      "jurisdiction": "US",
+      "family": "legislative_procedure"
+    },
+    "primary_source_id": "us-congress-d8cbea58ce",
+    "n": 17750,
+    "first_seen": "2026-12-21T21:41:22.170152+00:00",
+    "last_seen": "2026-12-21T21:41:22.170152+00:00",
+    "source_ids": [
+      "us-congress-d8cbea58ce"
+    ]
+  },
+  {
+    "title": "S.1514",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1514",
+    "native_id": "S.1514",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "Quinault Indian Nation Land Transfer Act (12/21/2026)",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congress.gov legislative status — Get RSS",
+      "jurisdiction": "US",
+      "family": "legislative_procedure"
+    },
+    "primary_source_id": "us-congress-d8cbea58ce",
+    "n": 17751,
+    "first_seen": "2026-12-21T21:41:22.170152+00:00",
+    "last_seen": "2026-12-21T21:41:22.170152+00:00",
+    "source_ids": [
+      "us-congress-d8cbea58ce"
+    ]
+  },
+  {
+    "title": "S.282",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/282",
+    "native_id": "S.282",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "Katahdin Woods and Waters National Monument Access Act (12/21/2026)",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congress.gov legislative status — Get RSS",
+      "jurisdiction": "US",
+      "family": "legislative_procedure"
+    },
+    "primary_source_id": "us-congress-d8cbea58ce",
+    "n": 17752,
+    "first_seen": "2026-12-21T21:41:22.170152+00:00",
+    "last_seen": "2026-12-21T21:41:22.170152+00:00",
+    "source_ids": [
+      "us-congress-d8cbea58ce"
+    ]
+  },
+  {
+    "title": "S.620",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/620",
+    "native_id": "S.620",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "Veterinary Services to Improve Public Health in Rural Communities Act (12/21/2026)",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congress.gov legislative status — Get RSS",
+      "jurisdiction": "US",
+      "family": "legislative_procedure"
+    },
+    "primary_source_id": "us-congress-d8cbea58ce",
+    "n": 17753,
+    "first_seen": "2026-12-21T21:41:22.170152+00:00",
+    "last_seen": "2026-12-21T21:41:22.170152+00:00",
+    "source_ids": [
+      "us-congress-d8cbea58ce"
+    ]
+  },
+  {
+    "title": "S.296",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/296",
+    "native_id": "S.296",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "Finish the Arkansas Valley Conduit Act (12/21/2026)",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congress.gov legislative status — Get RSS",
+      "jurisdiction": "US",
+      "family": "legislative_procedure"
+    },
+    "primary_source_id": "us-congress-d8cbea58ce",
+    "n": 17754,
+    "first_seen": "2026-12-21T21:41:22.170152+00:00",
+    "last_seen": "2026-12-21T21:41:22.170152+00:00",
+    "source_ids": [
+      "us-congress-d8cbea58ce"
+    ]
+  },
+  {
+    "title": "S.5691",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5691",
+    "native_id": "S.5691",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "Memorializing Peace Corps Service Act (12/21/2026)",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congress.gov legislative status — Get RSS",
+      "jurisdiction": "US",
+      "family": "legislative_procedure"
+    },
+    "primary_source_id": "us-congress-d8cbea58ce",
+    "n": 17755,
+    "first_seen": "2026-12-21T21:41:22.170152+00:00",
+    "last_seen": "2026-12-21T21:41:22.170152+00:00",
+    "source_ids": [
+      "us-congress-d8cbea58ce"
+    ]
+  },
+  {
+    "title": "S.6088",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+    "native_id": "S.6088",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "Export Controls Modernization Act of 2026 (12/21/2026)",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congress.gov legislative status — Get RSS",
+      "jurisdiction": "US",
+      "family": "legislative_procedure"
+    },
+    "primary_source_id": "us-congress-d8cbea58ce",
+    "n": 17756,
+    "first_seen": "2026-12-21T21:41:22.170152+00:00",
+    "last_seen": "2026-12-21T21:41:22.170152+00:00",
+    "source_ids": [
+      "us-congress-d8cbea58ce"
+    ]
+  },
+  {
+    "title": "H.Res.1705",
+    "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1705",
+    "native_id": "H.Res.1705",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "Calling on elected officials and civil society leaders to educate the public on the contributions of the Indian-American community. (12/21/2026)",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congress.gov legislative status — Get RSS",
+      "jurisdiction": "US",
+      "family": "legislative_procedure"
+    },
+    "primary_source_id": "us-congress-d8cbea58ce",
+    "n": 17757,
+    "first_seen": "2026-12-21T21:41:22.170152+00:00",
+    "last_seen": "2026-12-21T21:41:22.170152+00:00",
+    "source_ids": [
+      "us-congress-d8cbea58ce"
+    ]
+  },
+  {
+    "title": "S.71",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/71",
+    "native_id": "S.71",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "Baby Changing on Board Act (12/21/2026)",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congress.gov legislative status — Get RSS",
+      "jurisdiction": "US",
+      "family": "legislative_procedure"
+    },
+    "primary_source_id": "us-congress-d8cbea58ce",
+    "n": 17758,
+    "first_seen": "2026-12-21T21:41:22.170152+00:00",
+    "last_seen": "2026-12-21T21:41:22.170152+00:00",
+    "source_ids": [
+      "us-congress-d8cbea58ce"
+    ]
+  },
+  {
+    "title": "S.3467",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3467",
+    "native_id": "S.3467",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "Virginia Graeme Baker Pool and Spa Safety Reauthorization Act (12/21/2026)",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congress.gov legislative status — Get RSS",
+      "jurisdiction": "US",
+      "family": "legislative_procedure"
+    },
+    "primary_source_id": "us-congress-d8cbea58ce",
+    "n": 17759,
+    "first_seen": "2026-12-21T21:41:22.170152+00:00",
+    "last_seen": "2026-12-21T21:41:22.170152+00:00",
+    "source_ids": [
+      "us-congress-d8cbea58ce"
+    ]
+  },
+  {
+    "title": "S.3923",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3923",
+    "native_id": "S.3923",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "Weather Research and Forecasting Innovation Reauthorization Act of 2026 (12/21/2026)",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congress.gov legislative status — Get RSS",
+      "jurisdiction": "US",
+      "family": "legislative_procedure"
+    },
+    "primary_source_id": "us-congress-d8cbea58ce",
+    "n": 17760,
+    "first_seen": "2026-12-21T21:41:22.170152+00:00",
+    "last_seen": "2026-12-21T21:41:22.170152+00:00",
+    "source_ids": [
+      "us-congress-d8cbea58ce"
+    ]
+  },
+  {
+    "title": "H.R.8770",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8770",
+    "native_id": "H.R.8770",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "SAFEGUARDS Act of 2026 (12/21/2026)",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congress.gov legislative status — Get RSS",
+      "jurisdiction": "US",
+      "family": "legislative_procedure"
+    },
+    "primary_source_id": "us-congress-d8cbea58ce",
+    "n": 17761,
+    "first_seen": "2026-12-21T21:41:22.170152+00:00",
+    "last_seen": "2026-12-21T21:41:22.170152+00:00",
+    "source_ids": [
+      "us-congress-d8cbea58ce"
+    ]
+  },
+  {
+    "title": "Actions",
+    "url": "https://www.fcc.gov/edoc/428503",
+    "native_id": "428503",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 17781,
+    "first_seen": "2026-12-21T21:41:22.170152+00:00",
+    "last_seen": "2026-12-21T21:41:22.170152+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Pleadings",
+    "url": "https://www.fcc.gov/edoc/428502",
+    "native_id": "428502",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 17782,
+    "first_seen": "2026-12-21T21:41:22.170152+00:00",
+    "last_seen": "2026-12-21T21:41:22.170152+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Applications",
+    "url": "https://www.fcc.gov/edoc/428504",
+    "native_id": "428504",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 17783,
+    "first_seen": "2026-12-21T21:41:22.170152+00:00",
+    "last_seen": "2026-12-21T21:41:22.170152+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Upcoming Submission of Foreign Adversary Control Disclosures",
+    "url": "https://www.fcc.gov/edoc/428506",
+    "native_id": "428506",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 17784,
+    "first_seen": "2026-12-21T21:41:22.170152+00:00",
+    "last_seen": "2026-12-21T21:41:22.170152+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Wireline Competition Bureau Announces Enhancements to Rip-and-Replace Program Portal and Provides Guidance on Program Procedures",
+    "url": "https://www.fcc.gov/edoc/428505",
+    "native_id": "428505",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 17785,
+    "first_seen": "2026-12-21T21:41:22.170152+00:00",
+    "last_seen": "2026-12-21T21:41:22.170152+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Office of Engineering and Technology Implements the Fast-Track Pre-Approval Guidance Priority Review Process for Applications Tested in Trusted Labs",
+    "url": "https://www.fcc.gov/edoc/428512",
+    "native_id": "428512",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 17786,
+    "first_seen": "2026-12-21T21:41:22.170152+00:00",
+    "last_seen": "2026-12-21T21:41:22.170152+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "Wireless Telecommunications Bureau Seeks Comment on ICOM America, Inc,'s Waiver Request to Permit Equipment Authorization and Use of a Digital Selective Calling, Very High Frequency Radio",
+    "url": "https://www.fcc.gov/edoc/428515",
+    "native_id": "428515",
+    "published_at": null,
+    "published_raw": "",
+    "summary": ".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Federal Communications Commission — Public Notices",
+      "jurisdiction": "US",
+      "family": "telecom_rules_and_licences"
+    },
+    "primary_source_id": "us-fcc-e95ecda3bb",
+    "n": 17787,
+    "first_seen": "2026-12-21T21:41:22.170152+00:00",
+    "last_seen": "2026-12-21T21:41:22.170152+00:00",
+    "source_ids": [
+      "us-fcc-e95ecda3bb"
+    ]
+  },
+  {
+    "title": "ESMA publishes updated guidance on MiFIR transparency requirements",
+    "url": "https://www.esma.europa.eu/press-news/esma-news/esma-publishes-updated-guidance-mifir-transparency-requirements",
+    "native_id": "https://www.esma.europa.eu/press-news/esma-news/esma-publishes-updated-guidance-mifir-transparency-requirements",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "ESMA publishes updated guidance on MiFIR transparency requirements 21 December 2026 Trading The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has published an updated version of its Manual on pre-trade and post-trade transparency , providing additional guidance on the revised Markets in Financial Instruments Regulation (MiFIR) transparency framework for derivatives and the requirements applicable to consolidated tape providers (CTPs). The update covers several areas, including derivatives transparency, the equity consolidated tape, the aggregation of post-trade reports, and CTP input and output data. This guidance will facilitate the implementation of the revised MiFIR framework and promote consistent reporting and transparency on data across the EU. This document makes available most of the existing requirements and clarifications in one single place, contributing to ESMA's Simplification and Burden Reduction (SBR) priority. The Manual will continue to be updated on a regular basis to reflect regulatory developments and provide further clarifications where needed. Further information: Cristina Bonillo Olivares Senior Communi",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "European Securities and Markets Authority",
+      "jurisdiction": "EU",
+      "family": "market_rules_and_enforcement"
+    },
+    "primary_source_id": "eu-esma-73e01d4013",
+    "n": 17796,
+    "first_seen": "2026-12-21T21:41:22.170152+00:00",
+    "last_seen": "2026-12-21T21:41:22.170152+00:00",
+    "source_ids": [
+      "eu-esma-73e01d4013"
+    ]
+  },
+  {
+    "title": "MMF stress test parameters now available",
+    "url": "https://www.esma.europa.eu/press-news/esma-news/mmf-stress-test-parameters-now-available",
+    "native_id": "https://www.esma.europa.eu/press-news/esma-news/mmf-stress-test-parameters-now-available",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "MMF stress test parameters now available 21 December 2026 Fund Management Guidelines and Technical standards The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has published its 2026 update of the Guidelines on stress test scenarios for money market funds (MMFs) and launched a dedicated webpage where the annual stress test parameters are made available. From 2026, the latest parameters will be available on ESMA's website, giving MMF managers one point of access. The page includes common reference parameters for liquidity, credit risk, interest rates and exchange rates, and ESMA will continue to work with the ESRB and ECB on subsequent annual calibrations. The new approach allows the parameters to be updated annually without requiring annual revisions to the Guidelines. This follows a public consultation in which respondents supported publishing the annual calibration online instead. The 2026 adverse scenario has been calibrated to reflect increased tail risks amid prolonged geopolitical tensions and persistent energy supply disruptions. Next steps For 2026, the updated Guidelines and parameters will apply two months after the ",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "European Securities and Markets Authority",
+      "jurisdiction": "EU",
+      "family": "market_rules_and_enforcement"
+    },
+    "primary_source_id": "eu-esma-73e01d4013",
+    "n": 17797,
+    "first_seen": "2026-12-21T21:41:22.170152+00:00",
+    "last_seen": "2026-12-21T21:41:22.170152+00:00",
+    "source_ids": [
+      "eu-esma-73e01d4013"
+    ]
+  },
+  {
+    "title": "ESMA consults on simpler rules for CCP resolution colleges and resolution plans",
+    "url": "https://www.esma.europa.eu/press-news/esma-news/esma-consults-simpler-rules-ccp-resolution-colleges-and-resolution-plans",
+    "native_id": "https://www.esma.europa.eu/press-news/esma-news/esma-consults-simpler-rules-ccp-resolution-colleges-and-resolution-plans",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "ESMA consults on simpler rules for CCP resolution colleges and resolution plans 21 December 2026 CCP Simplification and Burden Reduction The European Securities and Markets Authority (ESMA) today launched a public consultation on proposed changes to the regulatory technical standards (RTS) for central counterparty (CCP) resolution colleges and the content of CCP resolution plans. The proposed amendments aim to reduce unnecessary administrative burdens, streamline procedures and make resolution planning more efficient and practical, while maintaining safeguards and crisis preparedness. Building on the practical experience gained by resolution authorities in recent years, ESMA proposes to simplify how resolution colleges make decisions and share information. The amendments would also streamline the information required in resolution plans and give authorities more flexibility to tailor resolution scenarios to the characteristics and risks of each CCP. ESMA invites all interested stakeholders to respond to this consultation paper. In particular, responses are sought from CCPs, clearing members, clients, indirect clients and authorities involved in CCP recovery and resolution. Contribu",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "European Securities and Markets Authority",
+      "jurisdiction": "EU",
+      "family": "market_rules_and_enforcement"
+    },
+    "primary_source_id": "eu-esma-73e01d4013",
+    "n": 17798,
+    "first_seen": "2026-12-21T21:41:22.170152+00:00",
+    "last_seen": "2026-12-21T21:41:22.170152+00:00",
+    "source_ids": [
+      "eu-esma-73e01d4013"
+    ]
+  },
+  {
+    "title": "Minister AKAZAWA Holds Meeting with H.E. Mr. Bahlil Lahadalia, Coordinating Minister for Downstreaming and Energy and Minister of Energy and Mineral Resources of the Republic of Indonesia",
+    "url": "https://www.meti.go.jp/english/press/2026/12/20261217001.html",
+    "native_id": "https://www.meti.go.jp/english/press/2026/12/20261217001.html",
     "published_at": null,
     "published_raw": null,
     "summary": "",
@@ -40,9 +640,9 @@
       "family": "trade_and_industry_policy"
     },
     "primary_source_id": "jp-meti-index",
-    "n": 17724,
-    "first_seen": "2026-12-21T07:18:03.844200+00:00",
-    "last_seen": "2026-12-21T07:18:03.844200+00:00",
+    "n": 17809,
+    "first_seen": "2026-12-21T21:41:22.170152+00:00",
+    "last_seen": "2026-12-21T21:41:22.170152+00:00",
     "source_ids": [
       "jp-meti-index"
     ]

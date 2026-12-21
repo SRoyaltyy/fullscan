@@ -12,25 +12,25 @@
     "authorization_sent": false
   },
   {
-    "url": "https://www.gov.uk/api/search.json?filter_content_store_document_type=decision&filter_public_timestamp=from%3A2026-12-18T07%3A18%3A03.844200%2B00%3A00%2Cto%3A2026-12-21T07%3A18%3A03.844200%2B00%3A00&count=1000&order=-public_timestamp&start=0",
+    "url": "https://www.gov.uk/api/search.json?filter_content_store_document_type=decision&filter_public_timestamp=from%3A2026-12-18T21%3A41%3A22.170152%2B00%3A00%2Cto%3A2026-12-21T21%3A41%3A22.170152%2B00%3A00&count=1000&order=-public_timestamp&start=0",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
   },
   {
-    "url": "https://www.gov.uk/api/search.json?filter_content_store_document_type=regulation&filter_public_timestamp=from%3A2026-12-18T07%3A18%3A03.844200%2B00%3A00%2Cto%3A2026-12-21T07%3A18%3A03.844200%2B00%3A00&count=1000&order=-public_timestamp&start=0",
+    "url": "https://www.gov.uk/api/search.json?filter_content_store_document_type=regulation&filter_public_timestamp=from%3A2026-12-18T21%3A41%3A22.170152%2B00%3A00%2Cto%3A2026-12-21T21%3A41%3A22.170152%2B00%3A00&count=1000&order=-public_timestamp&start=0",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
   },
   {
-    "url": "https://www.gov.uk/api/search.json?filter_content_store_document_type=drug_safety_update&filter_public_timestamp=from%3A2026-12-18T07%3A18%3A03.844200%2B00%3A00%2Cto%3A2026-12-21T07%3A18%3A03.844200%2B00%3A00&count=1000&order=-public_timestamp&start=0",
+    "url": "https://www.gov.uk/api/search.json?filter_content_store_document_type=drug_safety_update&filter_public_timestamp=from%3A2026-12-18T21%3A41%3A22.170152%2B00%3A00%2Cto%3A2026-12-21T21%3A41%3A22.170152%2B00%3A00&count=1000&order=-public_timestamp&start=0",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
   },
   {
-    "url": "https://www.gov.uk/api/search.json?filter_content_store_document_type=product_safety_alert_report_recall&filter_public_timestamp=from%3A2026-12-18T07%3A18%3A03.844200%2B00%3A00%2Cto%3A2026-12-21T07%3A18%3A03.844200%2B00%3A00&count=1000&order=-public_timestamp&start=0",
+    "url": "https://www.gov.uk/api/search.json?filter_content_store_document_type=product_safety_alert_report_recall&filter_public_timestamp=from%3A2026-12-18T21%3A41%3A22.170152%2B00%3A00%2Cto%3A2026-12-21T21%3A41%3A22.170152%2B00%3A00&count=1000&order=-public_timestamp&start=0",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
@@ -42,19 +42,13 @@
     "authorization_sent": false
   },
   {
-    "url": "https://www.gov.uk/api/search.json?filter_content_store_document_type=government_response&filter_public_timestamp=from%3A2026-12-18T07%3A18%3A03.844200%2B00%3A00%2Cto%3A2026-12-21T07%3A18%3A03.844200%2B00%3A00&count=1000&order=-public_timestamp&start=0",
+    "url": "https://www.gov.uk/api/search.json?filter_content_store_document_type=government_response&filter_public_timestamp=from%3A2026-12-18T21%3A41%3A22.170152%2B00%3A00%2Cto%3A2026-12-21T21%3A41%3A22.170152%2B00%3A00&count=1000&order=-public_timestamp&start=0",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
   },
   {
     "url": "https://www.govinfo.gov/rss/bills-enr.xml",
-    "method": "GET",
-    "body_bytes": 0,
-    "authorization_sent": false
-  },
-  {
-    "url": "https://www.gov.uk/api/search.json?filter_content_store_document_type=medical_safety_alert&filter_public_timestamp=from%3A2026-12-18T07%3A18%3A03.844200%2B00%3A00%2Cto%3A2026-12-21T07%3A18%3A03.844200%2B00%3A00&count=1000&order=-public_timestamp&start=0",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
@@ -72,19 +66,19 @@
     "authorization_sent": false
   },
   {
-    "url": "https://www.gov.uk/api/search.json?filter_content_store_document_type=statutory_instrument&filter_public_timestamp=from%3A2026-12-18T07%3A18%3A03.844200%2B00%3A00%2Cto%3A2026-12-21T07%3A18%3A03.844200%2B00%3A00&count=1000&order=-public_timestamp&start=0",
-    "method": "GET",
-    "body_bytes": 0,
-    "authorization_sent": false
-  },
-  {
-    "url": "https://www.whitehouse.gov/presidential-actions/feed/",
+    "url": "https://www.gov.uk/api/search.json?filter_content_store_document_type=medical_safety_alert&filter_public_timestamp=from%3A2026-12-18T21%3A41%3A22.170152%2B00%3A00%2Cto%3A2026-12-21T21%3A41%3A22.170152%2B00%3A00&count=1000&order=-public_timestamp&start=0",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
   },
   {
     "url": "https://www.govinfo.gov/rss/crpt.xml",
+    "method": "GET",
+    "body_bytes": 0,
+    "authorization_sent": false
+  },
+  {
+    "url": "https://www.whitehouse.gov/presidential-actions/feed/",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
@@ -108,7 +102,7 @@
     "authorization_sent": false
   },
   {
-    "url": "https://www.gov.uk/api/search.json?filter_content_store_document_type=consultation_outcome&filter_public_timestamp=from%3A2026-12-18T07%3A18%3A03.844200%2B00%3A00%2Cto%3A2026-12-21T07%3A18%3A03.844200%2B00%3A00&count=1000&order=-public_timestamp&start=0",
+    "url": "https://www.gov.uk/api/search.json?filter_content_store_document_type=statutory_instrument&filter_public_timestamp=from%3A2026-12-18T21%3A41%3A22.170152%2B00%3A00%2Cto%3A2026-12-21T21%3A41%3A22.170152%2B00%3A00&count=1000&order=-public_timestamp&start=0",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
@@ -126,19 +120,13 @@
     "authorization_sent": false
   },
   {
-    "url": "https://www.gov.uk/api/search.json?filter_content_store_document_type=international_treaty&filter_public_timestamp=from%3A2026-12-18T07%3A18%3A03.844200%2B00%3A00%2Cto%3A2026-12-21T07%3A18%3A03.844200%2B00%3A00&count=1000&order=-public_timestamp&start=0",
+    "url": "https://www.congress.gov/rss/house-floor-today.xml",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
   },
   {
     "url": "https://www.sec.gov/news/pressreleases.rss",
-    "method": "GET",
-    "body_bytes": 0,
-    "authorization_sent": false
-  },
-  {
-    "url": "https://www.congress.gov/rss/house-floor-today.xml",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
@@ -156,20 +144,25 @@
     "authorization_sent": false
   },
   {
+    "url": "https://www.gov.uk/api/search.json?filter_content_store_document_type=consultation_outcome&filter_public_timestamp=from%3A2026-12-18T21%3A41%3A22.170152%2B00%3A00%2Cto%3A2026-12-21T21%3A41%3A22.170152%2B00%3A00&count=1000&order=-public_timestamp&start=0",
+    "method": "GET",
+    "body_bytes": 0,
+    "authorization_sent": false
+  },
+  {
     "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
   },
   {
-    "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/rss",
+    "url": "https://www.justice.gov/news/rss",
     "method": "GET",
     "body_bytes": 0,
-    "authorization_sent": false,
-    "via_relay": true
+    "authorization_sent": false
   },
   {
-    "url": "https://www.justice.gov/news/rss",
+    "url": "https://www.gov.uk/api/search.json?filter_content_store_document_type=international_treaty&filter_public_timestamp=from%3A2026-12-18T21%3A41%3A22.170152%2B00%3A00%2Cto%3A2026-12-21T21%3A41%3A22.170152%2B00%3A00&count=1000&order=-public_timestamp&start=0",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
@@ -187,23 +180,31 @@
     "authorization_sent": false
   },
   {
-    "url": "https://www.bis.gov/news-updates/press-releases",
-    "method": "GET",
-    "body_bytes": 0,
-    "authorization_sent": false
-  },
-  {
-    "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases",
-    "method": "GET",
-    "body_bytes": 0,
-    "authorization_sent": false
-  },
-  {
-    "url": "https://www.ftc.gov/feeds/press-release.xml",
+    "url": "https://www.justice.gov/news/rss",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false,
     "via_relay": true
+  },
+  {
+    "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/rss",
+    "method": "GET",
+    "body_bytes": 0,
+    "authorization_sent": false,
+    "via_relay": true
+  },
+  {
+    "url": "https://www.justice.gov/news/rss?m=1",
+    "method": "GET",
+    "body_bytes": 0,
+    "authorization_sent": false,
+    "via_relay": true
+  },
+  {
+    "url": "https://www.bis.gov/news-updates/press-releases",
+    "method": "GET",
+    "body_bytes": 0,
+    "authorization_sent": false
   },
   {
     "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
@@ -213,16 +214,50 @@
     "via_relay": true
   },
   {
+    "url": "https://www.justice.gov/news/rss",
+    "method": "GET",
+    "body_bytes": 0,
+    "authorization_sent": false,
+    "via_jina": true
+  },
+  {
+    "url": "https://www.ftc.gov/feeds/press-release.xml",
+    "method": "GET",
+    "body_bytes": 0,
+    "authorization_sent": false,
+    "via_relay": true
+  },
+  {
+    "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases",
+    "method": "GET",
+    "body_bytes": 0,
+    "authorization_sent": false
+  },
+  {
     "url": "https://www.usitc.gov/press_room/",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
   },
   {
+    "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
+    "method": "GET",
+    "body_bytes": 0,
+    "authorization_sent": false,
+    "via_jina": true
+  },
+  {
     "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
+  },
+  {
+    "url": "https://www.ftc.gov/feeds/press-release.xml",
+    "method": "GET",
+    "body_bytes": 0,
+    "authorization_sent": false,
+    "via_jina": true
   },
   {
     "url": "https://www.federalreserve.gov/feeds/press_enforcement.xml",
@@ -237,37 +272,16 @@
     "authorization_sent": false
   },
   {
-    "url": "https://www.ftc.gov/feeds/press-release.xml",
-    "method": "GET",
-    "body_bytes": 0,
-    "authorization_sent": false,
-    "via_jina": true
-  },
-  {
-    "url": "https://www.federalreserve.gov/feeds/press_orders.xml",
-    "method": "GET",
-    "body_bytes": 0,
-    "authorization_sent": false
-  },
-  {
-    "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
-    "method": "GET",
-    "body_bytes": 0,
-    "authorization_sent": false,
-    "via_jina": true
-  },
-  {
     "url": "https://www.federalreserve.gov/feeds/press_other.xml",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
   },
   {
-    "url": "https://www.federalreserve.gov/feeds/press_orders.xml",
+    "url": "https://www.federalreserve.gov/feeds/regreform.xml",
     "method": "GET",
     "body_bytes": 0,
-    "authorization_sent": false,
-    "via_relay": true
+    "authorization_sent": false
   },
   {
     "url": "https://www.federalreserve.gov/feeds/boardmeetings.xml",
@@ -276,13 +290,13 @@
     "authorization_sent": false
   },
   {
-    "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+    "url": "https://www.federalreserve.gov/feeds/scoos.xml",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
   },
   {
-    "url": "https://www.federalreserve.gov/feeds/sloos.xml",
+    "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
@@ -307,45 +321,20 @@
     "authorization_sent": false
   },
   {
+    "url": "https://www.federalreserve.gov/feeds/scoos.xml",
+    "method": "GET",
+    "body_bytes": 0,
+    "authorization_sent": false,
+    "via_relay": true
+  },
+  {
     "url": "https://www.occ.gov/rss/occ_news.xml",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
   },
   {
-    "url": "https://www.federalreserve.gov/feeds/scoos.xml",
-    "method": "GET",
-    "body_bytes": 0,
-    "authorization_sent": false
-  },
-  {
-    "url": "https://www.federalreserve.gov/feeds/sloos.xml",
-    "method": "GET",
-    "body_bytes": 0,
-    "authorization_sent": false,
-    "via_relay": true
-  },
-  {
-    "url": "https://www.federalreserve.gov/feeds/scoos.xml",
-    "method": "GET",
-    "body_bytes": 0,
-    "authorization_sent": false,
-    "via_relay": true
-  },
-  {
-    "url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
-    "method": "GET",
-    "body_bytes": 0,
-    "authorization_sent": false
-  },
-  {
-    "url": "https://www.fincen.gov/news/press-releases",
-    "method": "GET",
-    "body_bytes": 0,
-    "authorization_sent": false
-  },
-  {
-    "url": "https://www.federalreserve.gov/feeds/regreform.xml",
+    "url": "https://www.federalreserve.gov/feeds/press_orders.xml",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
@@ -356,6 +345,24 @@
     "body_bytes": 0,
     "authorization_sent": false,
     "via_jina": true
+  },
+  {
+    "url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
+    "method": "GET",
+    "body_bytes": 0,
+    "authorization_sent": false
+  },
+  {
+    "url": "https://www.federalreserve.gov/feeds/sloos.xml",
+    "method": "GET",
+    "body_bytes": 0,
+    "authorization_sent": false
+  },
+  {
+    "url": "https://www.fincen.gov/news/press-releases",
+    "method": "GET",
+    "body_bytes": 0,
+    "authorization_sent": false
   },
   {
     "url": "https://www.cftc.gov/RSS/RSSGP/rssgp.xml",
@@ -376,24 +383,11 @@
     "authorization_sent": false
   },
   {
-    "url": "https://www.occ.gov/rss/occ_news.xml",
+    "url": "https://www.federalreserve.gov/feeds/sloos.xml",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false,
     "via_relay": true
-  },
-  {
-    "url": "https://www.federalreserve.gov/feeds/regreform.xml",
-    "method": "GET",
-    "body_bytes": 0,
-    "authorization_sent": false,
-    "via_relay": true
-  },
-  {
-    "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/food-safety-recalls/rss.xml",
-    "method": "GET",
-    "body_bytes": 0,
-    "authorization_sent": false
   },
   {
     "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
@@ -402,7 +396,20 @@
     "authorization_sent": false
   },
   {
+    "url": "https://www.occ.gov/rss/occ_news.xml",
+    "method": "GET",
+    "body_bytes": 0,
+    "authorization_sent": false,
+    "via_relay": true
+  },
+  {
     "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/drugs/rss.xml",
+    "method": "GET",
+    "body_bytes": 0,
+    "authorization_sent": false
+  },
+  {
+    "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/biologics/rss.xml",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
@@ -414,7 +421,7 @@
     "authorization_sent": false
   },
   {
-    "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/fda-outbreaks/rss.xml",
+    "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/food-safety-recalls/rss.xml",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
@@ -426,13 +433,13 @@
     "authorization_sent": false
   },
   {
-    "url": "https://www.epa.gov/rss.xml",
+    "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/fda-outbreaks/rss.xml",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
   },
   {
-    "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/biologics/rss.xml",
+    "url": "https://www.epa.gov/rss.xml",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
@@ -474,25 +481,13 @@
     "authorization_sent": false
   },
   {
-    "url": "https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/docTypes/NAL",
-    "method": "GET",
-    "body_bytes": 0,
-    "authorization_sent": false
-  },
-  {
     "url": "https://www.nlrb.gov/rss/rssWeeklySummaries.xml",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
   },
   {
-    "url": "https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/docTypes/Public_Notice",
-    "method": "GET",
-    "body_bytes": 0,
-    "authorization_sent": false
-  },
-  {
-    "url": "https://www.fmc.gov/feed/",
+    "url": "https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/docTypes/NAL",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
@@ -505,13 +500,26 @@
     "via_relay": true
   },
   {
-    "url": "https://www.fhfa.gov/news/news-release",
+    "url": "https://www.osha.gov/laws-regs/federalregisters.xml",
+    "method": "GET",
+    "body_bytes": 0,
+    "authorization_sent": false,
+    "via_jina": true
+  },
+  {
+    "url": "https://www.fmc.gov/feed/",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
   },
   {
-    "url": "https://oal.ca.gov/feed/",
+    "url": "https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/docTypes/Public_Notice",
+    "method": "GET",
+    "body_bytes": 0,
+    "authorization_sent": false
+  },
+  {
+    "url": "https://www.fhfa.gov/news/news-release",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
@@ -523,11 +531,10 @@
     "authorization_sent": false
   },
   {
-    "url": "https://www.osha.gov/laws-regs/federalregisters.xml",
+    "url": "https://oal.ca.gov/feed/",
     "method": "GET",
     "body_bytes": 0,
-    "authorization_sent": false,
-    "via_jina": true
+    "authorization_sent": false
   },
   {
     "url": "https://ec.europa.eu/commission/presscorner/api/rss?language=en",
@@ -602,7 +609,13 @@
     "authorization_sent": false
   },
   {
-    "url": "https://www.bankofcanada.ca/content_type/press/feed/",
+    "url": "https://www.bankofcanada.ca/content_type/announcements/feed/",
+    "method": "GET",
+    "body_bytes": 0,
+    "authorization_sent": false
+  },
+  {
+    "url": "https://www.bankofcanada.ca/content_type/press-releases/feed/",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
@@ -632,7 +645,7 @@
     "authorization_sent": false
   },
   {
-    "url": "https://www.bankofcanada.ca/content_type/announcements/feed/",
+    "url": "https://www.bankofcanada.ca/content_type/press/feed/",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
@@ -644,13 +657,13 @@
     "authorization_sent": false
   },
   {
-    "url": "https://www.bankofcanada.ca/content_type/notices/feed/",
+    "url": "https://www.bankofcanada.ca/content_type/summary-of-deliberations/feed/",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
   },
   {
-    "url": "https://www.bankofcanada.ca/content_type/summary-of-deliberations/feed/",
+    "url": "https://www.bankofcanada.ca/content_type/notices/feed/",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
@@ -662,12 +675,6 @@
     "authorization_sent": false,
     "via_google_news": true,
     "requested_url": "https://news.google.com/rss/search?q=site%3Arbnz.govt.nz+when%3A14d&hl=en-NZ&gl=NZ&ceid=NZ:en"
-  },
-  {
-    "url": "https://www.bankofcanada.ca/content_type/press-releases/feed/",
-    "method": "GET",
-    "body_bytes": 0,
-    "authorization_sent": false
   },
   {
     "url": "https://rbi.org.in/pressreleases_rss.xml",
@@ -683,6 +690,12 @@
   },
   {
     "url": "https://english.www.gov.cn/policies/latestreleases/",
+    "method": "GET",
+    "body_bytes": 0,
+    "authorization_sent": false
+  },
+  {
+    "url": "https://www.rba.gov.au/rss/rss-cb-smp.xml",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
@@ -715,32 +728,7 @@
     "requested_url": "https://news.google.com/rss/search?q=site%3Ajftc.go.jp+when%3A14d&hl=en-US&gl=US&ceid=US:en"
   },
   {
-    "url": "https://www.rba.gov.au/rss/rss-cb-smp.xml",
-    "method": "GET",
-    "body_bytes": 0,
-    "authorization_sent": false
-  },
-  {
     "url": "https://www.snb.ch/public/rss/en/pressrel",
-    "method": "GET",
-    "body_bytes": 0,
-    "authorization_sent": false
-  },
-  {
-    "url": "https://rbi.org.in/notifications_rss.xml",
-    "method": "GET",
-    "body_bytes": 0,
-    "authorization_sent": false,
-    "via_relay": true
-  },
-  {
-    "url": "https://www.snb.ch/public/en/rss/news",
-    "method": "GET",
-    "body_bytes": 0,
-    "authorization_sent": false
-  },
-  {
-    "url": "https://www.riksbank.se/en-gb/rss/press-releases/",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
@@ -751,6 +739,39 @@
     "body_bytes": 0,
     "authorization_sent": false,
     "via_jina": true
+  },
+  {
+    "url": "https://www.snb.ch/public/en/rss/news",
+    "method": "GET",
+    "body_bytes": 0,
+    "authorization_sent": false
+  },
+  {
+    "url": "https://rbi.org.in/pressreleases_rss.xml",
+    "method": "GET",
+    "body_bytes": 0,
+    "authorization_sent": false,
+    "via_relay": true
+  },
+  {
+    "url": "https://rbi.org.in/notifications_rss.xml",
+    "method": "GET",
+    "body_bytes": 0,
+    "authorization_sent": false,
+    "via_relay": true
+  },
+  {
+    "url": "https://www.meti.go.jp/english/press/",
+    "method": "GET",
+    "body_bytes": 0,
+    "authorization_sent": false,
+    "via_jina": true
+  },
+  {
+    "url": "https://www.riksbank.se/en-gb/rss/press-releases/",
+    "method": "GET",
+    "body_bytes": 0,
+    "authorization_sent": false
   },
   {
     "url": "https://www.norges-bank.no/en/rss-feeds/Press-releases---Norges-Bank/",
@@ -777,16 +798,23 @@
     "authorization_sent": false
   },
   {
+    "url": "https://www.bundesbank.de/service/rss/en/633296/feed.rss",
+    "method": "GET",
+    "body_bytes": 0,
+    "authorization_sent": false
+  },
+  {
     "url": "https://www.bis.org/doclist/all_pressrels.rss",
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
   },
   {
-    "url": "https://www.bundesbank.de/service/rss/en/633296/feed.rss",
+    "url": "https://www.wto.org/library/rss/latest_news_e.xml",
     "method": "GET",
     "body_bytes": 0,
-    "authorization_sent": false
+    "authorization_sent": false,
+    "via_relay": true
   },
   {
     "url": "https://www.bis.org/doclist/mgmtspeeches.rss",
@@ -799,13 +827,6 @@
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
-  },
-  {
-    "url": "https://www.wto.org/library/rss/latest_news_e.xml",
-    "method": "GET",
-    "body_bytes": 0,
-    "authorization_sent": false,
-    "via_relay": true
   },
   {
     "url": "https://www.wto.org/library/rss/latest_news_e.xml",
@@ -825,5 +846,12 @@
     "method": "GET",
     "body_bytes": 0,
     "authorization_sent": false
+  },
+  {
+    "url": "https://www.meti.go.jp/english/press/",
+    "method": "GET",
+    "body_bytes": 0,
+    "authorization_sent": false,
+    "via_jina": true
   }
 ]
