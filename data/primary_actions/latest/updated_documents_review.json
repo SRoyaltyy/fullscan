@@ -18,89 +18,41 @@
     "primary_source_id": "us-cpsc-08fe06e2e6",
     "n": 3537,
     "first_seen": "2026-10-16T10:36:18.842579+00:00",
-    "last_seen": "2026-12-20T17:48:14.502747+00:00",
+    "last_seen": "2026-12-21T07:18:03.844200+00:00",
     "source_ids": [
       "us-cpsc-08fe06e2e6"
     ]
   },
   {
-    "title": "Put Safety on the Menu: Consumer Product Safety Commission Offers Safe Cooking Tips for a Joyful Holiday Season",
-    "url": "https://www.cpsc.gov/Newsroom/News-Releases/2026/Put-Safety-on-the-Menu-Consumer-Product-Safety-Commission-Offers-Safe-Cooking-Tips-for-a-Joyful-Holiday-Season",
-    "native_id": "https://www.cpsc.gov/_59de4207-4ace-44ca-ace0-3cde0cfb8ddb",
-    "published_at": null,
-    "published_raw": "Wed, 11/19/2025 - 12:00",
-    "summary": "WASHINGTON, D.C. – As families across America prepare to gather for Thanksgiving, the U.S. Consumer Product Safety Commission (CPSC) is issuing an urgent reminder that the holiday season marks the most dangerous time of year for cooking-related fires and",
+    "title": "Statistics on Securities Financing Transactions in Japan",
+    "url": "http://www.boj.or.jp/en/statistics/bis/repo/index.htm",
+    "native_id": "http://www.boj.or.jp/en/statistics/bis/repo/index.htm",
+    "published_at": "2026-12-20T23:50:00+00:00",
+    "published_raw": "Mon, 21 Dec 2026 08:50:00 +0900",
+    "summary": "",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Consumer Product Safety Commission",
-      "jurisdiction": "US",
-      "family": "product_safety"
+      "issuer": "Bank of Japan",
+      "jurisdiction": "JP",
+      "family": "monetary_operations"
     },
-    "primary_source_id": "us-cpsc-08fe06e2e6",
-    "n": 3538,
-    "first_seen": "2026-10-16T10:36:18.842579+00:00",
-    "last_seen": "2026-12-20T17:48:14.502747+00:00",
+    "primary_source_id": "jp-boj-d488538690",
+    "n": 6078,
+    "first_seen": "2026-10-22T06:08:32.882533+00:00",
+    "last_seen": "2026-12-21T07:18:03.844200+00:00",
     "source_ids": [
-      "us-cpsc-08fe06e2e6"
+      "jp-boj-d488538690"
     ]
   },
   {
-    "title": "Digital Health Technologies for Drug Development: Demonstration Projects",
-    "url": "http://www.fda.gov/science-research/science-and-research-special-topics/digital-health-technologies-drug-development-demonstration-projects",
-    "native_id": "http://www.fda.gov/science-research/science-and-research-special-topics/digital-health-technologies-drug-development-demonstration-projects",
-    "published_at": "2026-12-19T00:22:38+00:00",
-    "published_raw": "Fri, 18 Dec 2026 19:22:38 EST",
-    "summary": "Digital Health Technologies for Drug Development Demonstration Projects",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 7918,
-    "first_seen": "2026-10-31T07:20:30.145427+00:00",
-    "last_seen": "2026-12-20T17:48:14.502747+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "Digital Health Technologies (DHTs) for Drug Development",
-    "url": "http://www.fda.gov/science-research/science-and-research-special-topics/digital-health-technologies-dhts-drug-development",
-    "native_id": "http://www.fda.gov/science-research/science-and-research-special-topics/digital-health-technologies-dhts-drug-development",
-    "published_at": "2026-12-19T00:22:35+00:00",
-    "published_raw": "Fri, 18 Dec 2026 19:22:35 EST",
-    "summary": "Digital Health Technologies (DHTs) for Drug Development",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 7919,
-    "first_seen": "2026-10-31T07:20:30.145427+00:00",
-    "last_seen": "2026-12-20T17:48:14.502747+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "2026-12-20 - Web-TV - Web TV: SNB events",
+    "title": "2026-12-21 - Web-TV - Web TV: SNB events",
     "url": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
     "native_id": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-    "published_at": "2026-12-20T17:45:59+00:00",
-    "published_raw": "2026-12-20T17:45:59Z",
+    "published_at": "2026-12-21T07:09:59+00:00",
+    "published_raw": "2026-12-21T07:09:59Z",
     "summary": "",
     "source_metadata": {
       "document_type": "official_announcement",
@@ -114,9 +66,33 @@
     "primary_source_id": "ch-snb-b0f42db828",
     "n": 15525,
     "first_seen": "2026-12-11T06:37:48.445702+00:00",
-    "last_seen": "2026-12-20T17:48:14.502747+00:00",
+    "last_seen": "2026-12-21T07:18:03.844200+00:00",
     "source_ids": [
       "ch-snb-b0f42db828"
+    ]
+  },
+  {
+    "title": "Publication of MSCA Annual Report 2026: Progress and Challenges | Japan Fair Trade Commission - 公正取引委員会",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zYWdxaC1FRmdKS2VXVWJlVnVXdHBYbjJQRGM0VV9qdmdRZTU5LVRJMzZwWlU2ZG0zRkRrOWswdWRSVGdGWF9sNzRTWVgwYTVhc3FWbkJkeHN1MktGSDlHQlU4dmtNS3oxQ0cxcmdGVURiTmJTUzB0NC1JdUI",
+    "native_id": "CBMifEFVX3lxTE0zYWdxaC1FRmdKS2VXVWJlVnVXdHBYbjJQRGM0VV9qdmdRZTU5LVRJMzZwWlU2ZG0zRkRrOWswdWRSVGdGWF9sNzRTWVgwYTVhc3FWbkJkeHN1MktGSDlHQlU4dmtNS3oxQ0cxcmdGVURiTmJTUzB0NC1JdUI",
+    "published_at": "2026-12-18T08:25:41+00:00",
+    "published_raw": "Fri, 18 Dec 2026 08:25:41 GMT",
+    "summary": "Publication of MSCA Annual Report 2026: Progress and Challenges | Japan Fair Trade Commission 公正取引委員会",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Japan Fair Trade Commission (official-site news mirror)",
+      "jurisdiction": "JP",
+      "family": "competition_and_enforcement"
+    },
+    "primary_source_id": "jp-jftc-gnews",
+    "n": 17368,
+    "first_seen": "2026-12-18T18:08:48.148788+00:00",
+    "last_seen": "2026-12-21T07:18:03.844200+00:00",
+    "source_ids": [
+      "jp-jftc-gnews"
     ]
   }
 ]
