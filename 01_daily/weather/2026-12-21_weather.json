@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generated_at": "2026-12-21T15:34:39.137521-05:00",
+ "generated_at": "2026-12-21T17:17:59.899292-05:00",
  "stance_vocabulary": [
   "favorable",
   "neutral",
@@ -14,23 +14,23 @@
   "fed_score": null,
   "dollar_oil_score": null,
   "futures_score": null,
-  "yields": "rising",
+  "yields": "flat",
   "yields_source": "fred_dgs10",
-  "dgs10_delta_1d": 0.09,
-  "dgs10_current": 4.99,
+  "dgs10_delta_1d": -0.01,
+  "dgs10_current": 4.98,
   "dollar": "flat",
   "dollar_source": "dxy",
-  "dxy_pct_1d": -0.09,
-  "vix_ratio": 0.854,
-  "vix_spot": 16.93,
-  "vix_delta_1d": -0.46,
+  "dxy_pct_1d": -0.14,
+  "vix_ratio": 0.855,
+  "vix_spot": 17.0,
+  "vix_delta_1d": -0.39,
   "vix_ratio_source": "vix/vix3m",
   "vix": "falling",
-  "oil_pct_1d": 0.49,
+  "oil_pct_1d": 0.69,
   "oil": "flat",
   "fear_greed": null,
   "fear_greed_label": null,
-  "regime_corr": 0.85,
+  "regime_corr": 0.854,
   "sectors": {
    "Basic Materials": {
     "score": 0.64,
@@ -315,14 +315,14 @@
   },
   "lev": {
    "high": {
-    "stance": "hostile",
-    "confidence": "medium",
-    "why": "yields rising — leverage amplifies the downside [factors + general]"
+    "stance": "neutral",
+    "confidence": "low",
+    "why": "—"
    },
    "low": {
-    "stance": "favorable",
+    "stance": "neutral",
     "confidence": "low",
-    "why": "balance-sheet strength preferred in stress"
+    "why": "—"
    },
    "mid": {
     "stance": "neutral",
@@ -337,14 +337,14 @@
   },
   "style": {
    "growth": {
-    "stance": "hostile",
-    "confidence": "medium",
-    "why": "yields rising — long-duration growth de-rates [factor: Bond yields]"
+    "stance": "neutral",
+    "confidence": "low",
+    "why": "yields flat/unknown"
    },
    "value": {
-    "stance": "favorable",
-    "confidence": "medium",
-    "why": "rising yields/reflation favors value & cyclicals [factor: Bond yields]"
+    "stance": "neutral",
+    "confidence": "low",
+    "why": "yields flat/unknown"
    },
    "blend": {
     "stance": "neutral",
