@@ -17110,9 +17110,4 @@
 {"date":"2026-12-17","kind":"day","name":"","record":"strategy_tickets","sha256":"c32ef35c84f51e9c0b64839d2e408af5ad3623dd2fead171cb0d521cd8021dc0"}
 {"date":"2026-12-18","kind":"day","name":"","record":"strategy_tickets","sha256":"4c4d412a4b7114d78393df4f50e678ad4d86839b8d65a0c7fd15aa4be2f0ec1c"}
 {"date":"2026-12-21","kind":"day","name":"","record":"strategy_tickets","sha256":"f9cd58e84b6485aa89db5279deaeec4ba7d544a8185241242223e765a184bb37"}
-{"date":"2026-12-22","kind":"day","name":"","record":"strategy_tickets","sha256":"44b45b861772ee9e61fc2f40b8d170d83c01f66a0349385ceabcb79c05de0963"}
-{"date":"2026-12-15","kind":"day","name":"","record":"flatten_robust","sealed_at":"2026-12-22T18:26:10Z","sha256":"86fbe7312f28bab5de6d7ee5a1534c62ec70c007c8bb1973cf62e05b12708f7c"}
-{"date":"2026-12-16","kind":"day","name":"","record":"flatten_robust","sealed_at":"2026-12-22T18:26:10Z","sha256":"4c84b2b0036109696d3727bb81e70ba2503bd5a951f351d650389b0fb9292e45"}
-{"date":"2026-12-17","kind":"day","name":"","record":"flatten_robust","sealed_at":"2026-12-22T18:26:10Z","sha256":"1f2dd325b25469b8c501cdd1b3077b6c718a2e98524e302a31796940ffb5eaca"}
-{"date":"2026-12-18","kind":"day","name":"","record":"flatten_robust","sealed_at":"2026-12-22T18:26:10Z","sha256":"469c8b2d64e90d31276e5ac39e2cc163ec50f19918a1ff1cf8d7f67a84d98301"}
-{"date":"2026-12-21","kind":"day","name":"","record":"flatten_robust","sealed_at":"2026-12-22T18:26:10Z","sha256":"19c11643a363d561f3f78db7ddfb8e19497a9ce6dc5358bfa6536ec714a9e8b5"}
+{"date":"2026-12-22","kind":"day","name":"","record":"strategy_tickets","sha256":"8e6e30b40975b524dcf5a815fc446b645e23e7c85f3111a87a23f73d332355ac"}
