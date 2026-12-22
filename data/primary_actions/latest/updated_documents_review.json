@@ -1,34 +1,1369 @@
 [
   {
-    "title": "Indicators for Core CPI",
-    "url": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
-    "native_id": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
-    "published_at": "2026-12-22T05:00:00+00:00",
-    "published_raw": "Tue, 22 Dec 2026 14:00:00 +0900",
-    "summary": "",
+    "title": "What’s New for Biologics",
+    "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
+    "native_id": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
+    "published_at": "2026-12-22T16:06:29+00:00",
+    "published_raw": "Tue, 22 Dec 2026 11:06:29 EST",
+    "summary": "Latest news from the Center for Biologics Evaluation and Research",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Bank of Japan",
-      "jurisdiction": "JP",
-      "family": "monetary_operations"
+      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
+      "jurisdiction": "US",
+      "family": "product_permissions_and_safety"
     },
-    "primary_source_id": "jp-boj-d488538690",
-    "n": 6826,
-    "first_seen": "2026-10-27T06:19:07.638287+00:00",
-    "last_seen": "2026-12-22T07:35:29.662917+00:00",
+    "primary_source_id": "us-fda-03f7703006",
+    "n": 1413,
+    "first_seen": "2026-10-15T10:17:11.133023+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
     "source_ids": [
-      "jp-boj-d488538690"
+      "us-fda-03f7703006"
+    ]
+  },
+  {
+    "title": "Company Names Tribunal undefended decisions and orders",
+    "url": "https://www.gov.uk/government/publications/company-names-tribunal-undefended-decisions-and-orders",
+    "native_id": "/government/publications/company-names-tribunal-undefended-decisions-and-orders",
+    "published_at": "2026-12-22T12:47:22+00:00",
+    "published_raw": "2026-12-22T12:47:22Z",
+    "document_type": "decision",
+    "issuer": "Company Names Tribunal",
+    "issuer_ids": [
+      "uk-gov:company-names-tribunal"
+    ],
+    "summary": "Decisions and orders of the Company Names Tribunal - undefended.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Company Names Tribunal",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 2103,
+    "first_seen": "2026-10-15T12:16:32.997656+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Que no lo dejen colgado esta temporada festiva con regalos inseguros: Compre de fuentes confiables",
+    "url": "https://www.cpsc.gov/es/Newsroom/News-Releases/2026/Dont-Be-Left-Out-in-the-Cold-This-Holiday-Season-with-Unsafe-Presents-Buy-from-Trusted-Sources",
+    "native_id": "https://www.cpsc.gov/_6d039050-7fba-4cdf-8361-f7db2f5e3963",
+    "published_at": null,
+    "published_raw": "Tue, 12/09/2025 - 12:00",
+    "summary": "La CPSC les recuerda a los consumidores comprar de manera segura esta temporada festiva",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-08fe06e2e6",
+    "n": 3537,
+    "first_seen": "2026-10-16T10:36:18.842579+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-cpsc-08fe06e2e6"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-852",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt852",
+    "native_id": "CRPT-119hrpt852",
+    "published_at": "2026-12-22T16:12:00+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:00 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 6847,
+    "first_seen": "2026-10-27T18:43:32.673853+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 128 - Lower Elwha Klallam Tribe Project Lands Restoration Act",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ128",
+    "native_id": "PLAW-119publ128",
+    "published_at": "2026-12-22T16:12:01+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:01 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 7140,
+    "first_seen": "2026-10-28T19:21:07.640451+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 130 - Southcentral Foundation Land Transfer Act of 2025",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ130",
+    "native_id": "PLAW-119publ130",
+    "published_at": "2026-12-22T16:12:00+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:00 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 7142,
+    "first_seen": "2026-10-28T19:21:07.640451+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 135 - Reversionary Interest Conveyance Act",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ135",
+    "native_id": "PLAW-119publ135",
+    "published_at": "2026-12-22T16:12:00+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:00 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 7384,
+    "first_seen": "2026-10-29T18:58:38.270102+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 136 - Mystic Alerts Act",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ136",
+    "native_id": "PLAW-119publ136",
+    "published_at": "2026-12-22T16:12:00+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:00 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 7385,
+    "first_seen": "2026-10-29T18:58:38.270102+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Approved Cellular and Gene Therapy Products",
+    "url": "http://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products",
+    "native_id": "http://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products",
+    "published_at": "2026-12-22T16:05:09+00:00",
+    "published_raw": "Tue, 22 Dec 2026 11:05:09 EST",
+    "summary": "Listing of licensed and approved products from the Office of Therapeutic Products (OTP).",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
+      "jurisdiction": "US",
+      "family": "product_permissions_and_safety"
+    },
+    "primary_source_id": "us-fda-03f7703006",
+    "n": 7921,
+    "first_seen": "2026-10-31T07:20:30.145427+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-fda-03f7703006"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-856",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt856",
+    "native_id": "CRPT-119hrpt856",
+    "published_at": "2026-12-22T16:12:00+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:00 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 7936,
+    "first_seen": "2026-10-31T17:48:38.297024+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-853",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt853",
+    "native_id": "CRPT-119hrpt853",
+    "published_at": "2026-12-22T16:12:03+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:03 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 8085,
+    "first_seen": "2026-11-02T22:20:55.750782+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-854",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt854",
+    "native_id": "CRPT-119hrpt854",
+    "published_at": "2026-12-22T16:12:01+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:01 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 8086,
+    "first_seen": "2026-11-02T22:20:55.750782+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-859",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt859",
+    "native_id": "CRPT-119hrpt859",
+    "published_at": "2026-12-22T16:12:01+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:01 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 8284,
+    "first_seen": "2026-11-03T20:18:37.164529+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-858",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt858",
+    "native_id": "CRPT-119hrpt858",
+    "published_at": "2026-12-22T16:12:01+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:01 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 8285,
+    "first_seen": "2026-11-03T20:18:37.164529+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-860",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt860",
+    "native_id": "CRPT-119hrpt860",
+    "published_at": "2026-12-22T16:12:01+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:01 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 8286,
+    "first_seen": "2026-11-03T20:18:37.164529+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-861",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt861",
+    "native_id": "CRPT-119hrpt861",
+    "published_at": "2026-12-22T16:12:01+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:01 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 8287,
+    "first_seen": "2026-11-03T20:18:37.164529+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-865",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt865",
+    "native_id": "CRPT-119hrpt865",
+    "published_at": "2026-12-22T16:12:01+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:01 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 8525,
+    "first_seen": "2026-11-04T20:26:55.940049+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-863",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt863",
+    "native_id": "CRPT-119hrpt863",
+    "published_at": "2026-12-22T16:12:01+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:01 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 8526,
+    "first_seen": "2026-11-04T20:26:55.940049+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-857",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt857",
+    "native_id": "CRPT-119hrpt857",
+    "published_at": "2026-12-22T16:12:01+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:01 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 8527,
+    "first_seen": "2026-11-04T20:26:55.940049+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-866",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt866",
+    "native_id": "CRPT-119hrpt866",
+    "published_at": "2026-12-22T16:12:01+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:01 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 8528,
+    "first_seen": "2026-11-04T20:26:55.940049+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-862",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt862",
+    "native_id": "CRPT-119hrpt862",
+    "published_at": "2026-12-22T16:12:01+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:01 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 8529,
+    "first_seen": "2026-11-04T20:26:55.940049+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-855",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt855",
+    "native_id": "CRPT-119hrpt855",
+    "published_at": "2026-12-22T16:12:01+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:01 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 8771,
+    "first_seen": "2026-11-05T20:41:39.999913+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-868",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt868",
+    "native_id": "CRPT-119hrpt868",
+    "published_at": "2026-12-22T16:12:01+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:01 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 8772,
+    "first_seen": "2026-11-05T20:41:39.999913+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-864",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt864",
+    "native_id": "CRPT-119hrpt864",
+    "published_at": "2026-12-22T16:12:01+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:01 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 8773,
+    "first_seen": "2026-11-05T20:41:39.999913+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "Factsheet - EU solidarity with Ukraine",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_22_3862",
+    "native_id": "https://ec.europa.eu/commission/presscorner/detail/en/fs_22_3862",
+    "published_at": "2026-12-21T23:00:00+00:00",
+    "published_raw": "Mon, 21 Dec 2026 23:00:00 GMT",
+    "summary": "European Commission Factsheet Brussels, 22 Dec 2026 Factsheet - EU solidarity with Ukraine Factsheet - EU solidarity with Ukraine",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "European Commission press and decisions",
+      "jurisdiction": "EU",
+      "family": "executive_and_regulatory"
+    },
+    "primary_source_id": "eu-commission-07d4f58ccf",
+    "n": 8844,
+    "first_seen": "2026-11-05T20:41:39.999913+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "eu-commission-07d4f58ccf"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-867",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt867",
+    "native_id": "CRPT-119hrpt867",
+    "published_at": "2026-12-22T16:12:02+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:02 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 9021,
+    "first_seen": "2026-11-06T19:58:09.481952+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "Company Names Tribunal decision: Temuland Limited",
+    "url": "https://www.gov.uk/government/publications/company-names-tribunal-decision-temuland-limited",
+    "native_id": "/government/publications/company-names-tribunal-decision-temuland-limited",
+    "published_at": "2026-12-22T12:45:57+00:00",
+    "published_raw": "2026-12-22T12:45:57Z",
+    "document_type": "decision",
+    "issuer": "Company Names Tribunal",
+    "issuer_ids": [
+      "uk-gov:company-names-tribunal"
+    ],
+    "summary": "Decision for applicant Five Bells Limited and Whaleco UK Limited registration number 17010774 applicant successful.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Company Names Tribunal",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 9294,
+    "first_seen": "2026-11-09T23:08:47.577478+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Company Names Tribunal decision: Aviva Recruitment Limited",
+    "url": "https://www.gov.uk/government/publications/company-names-tribunal-decision-aviva-recruitment-limited",
+    "native_id": "/government/publications/company-names-tribunal-decision-aviva-recruitment-limited",
+    "published_at": "2026-12-22T12:45:45+00:00",
+    "published_raw": "2026-12-22T12:45:45Z",
+    "document_type": "decision",
+    "issuer": "Company Names Tribunal",
+    "issuer_ids": [
+      "uk-gov:company-names-tribunal"
+    ],
+    "summary": "Decision for applicant Aviva Brands Limited registration number 16067920 applicant successful.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Company Names Tribunal",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 9295,
+    "first_seen": "2026-11-09T23:08:47.577478+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-878",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt878",
+    "native_id": "CRPT-119hrpt878",
+    "published_at": "2026-12-22T16:12:02+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:02 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 9562,
+    "first_seen": "2026-11-10T20:28:57.994479+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-869",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt869",
+    "native_id": "CRPT-119hrpt869",
+    "published_at": "2026-12-22T16:12:03+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:03 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 10323,
+    "first_seen": "2026-11-13T20:30:06.658433+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-873",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt873",
+    "native_id": "CRPT-119hrpt873",
+    "published_at": "2026-12-22T16:12:03+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:03 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 10324,
+    "first_seen": "2026-11-13T20:30:06.658433+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-875",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt875",
+    "native_id": "CRPT-119hrpt875",
+    "published_at": "2026-12-22T16:12:03+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:03 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 10325,
+    "first_seen": "2026-11-13T20:30:06.658433+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-872",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt872",
+    "native_id": "CRPT-119hrpt872",
+    "published_at": "2026-12-22T16:12:03+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:03 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 10326,
+    "first_seen": "2026-11-13T20:30:06.658433+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "CBER-Regulated Products with Supporting Documents",
+    "url": "http://www.fda.gov/vaccines-blood-biologics/cber-regulated-products-supporting-documents",
+    "native_id": "http://www.fda.gov/vaccines-blood-biologics/cber-regulated-products-supporting-documents",
+    "published_at": "2026-12-22T16:08:25+00:00",
+    "published_raw": "Tue, 22 Dec 2026 11:08:25 EST",
+    "summary": "CBER-Regulated Products with Supporting Documents",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
+      "jurisdiction": "US",
+      "family": "product_permissions_and_safety"
+    },
+    "primary_source_id": "us-fda-03f7703006",
+    "n": 10362,
+    "first_seen": "2026-11-13T20:30:06.658433+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-fda-03f7703006"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-877",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt877",
+    "native_id": "CRPT-119hrpt877",
+    "published_at": "2026-12-22T16:12:03+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:03 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 10597,
+    "first_seen": "2026-11-16T22:54:52.991484+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 142 - Bankruptcy Threshold Adjustment Act",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ142",
+    "native_id": "PLAW-119publ142",
+    "published_at": "2026-12-22T16:12:04+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:04 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 11085,
+    "first_seen": "2026-11-18T21:27:16.206477+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 141 - America's National Churchill Museum National Historic Landmark Act",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ141",
+    "native_id": "PLAW-119publ141",
+    "published_at": "2026-12-22T16:12:04+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:04 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 11086,
+    "first_seen": "2026-11-18T21:27:16.206477+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 140 - Choices for Increased Mobility Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ140",
+    "native_id": "PLAW-119publ140",
+    "published_at": "2026-12-22T16:12:04+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:04 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 11087,
+    "first_seen": "2026-11-18T21:27:16.206477+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 139 - National Taxpayer Advocate Enhancement Act of 2025",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ139",
+    "native_id": "PLAW-119publ139",
+    "published_at": "2026-12-22T16:12:04+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:04 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 11088,
+    "first_seen": "2026-11-18T21:27:16.206477+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-881",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt881",
+    "native_id": "CRPT-119hrpt881",
+    "published_at": "2026-12-22T16:12:04+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:04 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 11089,
+    "first_seen": "2026-11-18T21:27:16.206477+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-882",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt882",
+    "native_id": "CRPT-119hrpt882",
+    "published_at": "2026-12-22T16:12:04+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:04 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 11090,
+    "first_seen": "2026-11-18T21:27:16.206477+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-886",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt886",
+    "native_id": "CRPT-119hrpt886",
+    "published_at": "2026-12-22T16:12:04+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:04 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 11385,
+    "first_seen": "2026-11-19T21:37:53.975841+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "Biologics Procedures (SOPPs)",
+    "url": "http://www.fda.gov/vaccines-blood-biologics/guidance-compliance-regulatory-information-biologics/biologics-procedures-sopps",
+    "native_id": "http://www.fda.gov/vaccines-blood-biologics/guidance-compliance-regulatory-information-biologics/biologics-procedures-sopps",
+    "published_at": "2026-12-22T18:04:59+00:00",
+    "published_raw": "Tue, 22 Dec 2026 13:04:59 EST",
+    "summary": "These Standard Operating Procedures and Policies (SOPPs) are used by staff in FDA's Center for Biologics Research and Review (CBER) in the performance of their duties. They are made available here to the public because CBER is committed to being as transparent as possible in how it operates.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
+      "jurisdiction": "US",
+      "family": "product_permissions_and_safety"
+    },
+    "primary_source_id": "us-fda-03f7703006",
+    "n": 11422,
+    "first_seen": "2026-11-19T21:37:53.975841+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-fda-03f7703006"
+    ]
+  },
+  {
+    "title": "S. Rept. 119-163",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119srpt163",
+    "native_id": "CRPT-119srpt163",
+    "published_at": "2026-12-22T16:12:04+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:04 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 11707,
+    "first_seen": "2026-11-20T21:08:28.339043+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "S. Rept. 119-156",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119srpt156",
+    "native_id": "CRPT-119srpt156",
+    "published_at": "2026-12-22T16:12:04+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:04 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 11708,
+    "first_seen": "2026-11-20T21:08:28.339043+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "S. Rept. 119-162",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119srpt162",
+    "native_id": "CRPT-119srpt162",
+    "published_at": "2026-12-22T16:12:04+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:04 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 11853,
+    "first_seen": "2026-11-21T20:09:32.783944+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "S. Rept. 119-160",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119srpt160",
+    "native_id": "CRPT-119srpt160",
+    "published_at": "2026-12-22T16:12:04+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:04 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 11854,
+    "first_seen": "2026-11-21T20:09:32.783944+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "S. Rept. 119-164",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119srpt164",
+    "native_id": "CRPT-119srpt164",
+    "published_at": "2026-12-22T16:12:04+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:04 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 11855,
+    "first_seen": "2026-11-21T20:09:32.783944+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-870",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt870",
+    "native_id": "CRPT-119hrpt870",
+    "published_at": "2026-12-22T16:12:04+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:04 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 11856,
+    "first_seen": "2026-11-21T20:09:32.783944+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-876",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt876",
+    "native_id": "CRPT-119hrpt876",
+    "published_at": "2026-12-22T16:12:04+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:04 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 11990,
+    "first_seen": "2026-11-24T00:54:48.966450+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-871",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt871",
+    "native_id": "CRPT-119hrpt871",
+    "published_at": "2026-12-22T16:12:04+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:04 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 12266,
+    "first_seen": "2026-11-24T10:58:10.173411+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-874",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt874",
+    "native_id": "CRPT-119hrpt874",
+    "published_at": "2026-12-22T16:12:04+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:04 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 12267,
+    "first_seen": "2026-11-24T10:58:10.173411+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "DCPD-202600716 - Remarks During a Telerally for Iowa Republican Candidates",
+    "url": "https://www.govinfo.gov/app/details/DCPD-202600716",
+    "native_id": "DCPD-202600716",
+    "published_at": "2026-12-22T17:37:00+00:00",
+    "published_raw": "Tue, 22 Dec 2026 17:37:00 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "presidential_document",
+      "document_stage": "presidential_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Compilation of Presidential Documents",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-dcpd",
+    "n": 12292,
+    "first_seen": "2026-11-24T23:02:21.350972+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-dcpd"
+    ]
+  },
+  {
+    "title": "S. Rept. 119-159",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119srpt159",
+    "native_id": "CRPT-119srpt159",
+    "published_at": "2026-12-22T16:12:04+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:04 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 12295,
+    "first_seen": "2026-11-24T23:02:21.350972+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "H. Rept. 119-883",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt883",
+    "native_id": "CRPT-119hrpt883",
+    "published_at": "2026-12-22T16:12:04+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:04 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 13021,
+    "first_seen": "2026-11-28T20:58:59.525875+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "title": "S. Rept. 119-167",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119srpt167",
+    "native_id": "CRPT-119srpt167",
+    "published_at": "2026-12-22T16:12:04+00:00",
+    "published_raw": "Tue, 22 Dec 2026 16:12:04 +0000",
+    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "committee_report",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Reports",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-crpt",
+    "n": 13022,
+    "first_seen": "2026-11-28T20:58:59.525875+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
+    "source_ids": [
+      "us-govinfo-crpt"
     ]
   },
   {
     "title": "2026-12-22 - Web-TV - Web TV: SNB events",
     "url": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
     "native_id": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-    "published_at": "2026-12-22T07:30:15+00:00",
-    "published_raw": "2026-12-22T07:30:15Z",
+    "published_at": "2026-12-22T19:54:59+00:00",
+    "published_raw": "2026-12-22T19:54:59Z",
     "summary": "",
     "source_metadata": {
       "document_type": "official_announcement",
@@ -42,33 +1377,9 @@
     "primary_source_id": "ch-snb-b0f42db828",
     "n": 15525,
     "first_seen": "2026-12-11T06:37:48.445702+00:00",
-    "last_seen": "2026-12-22T07:35:29.662917+00:00",
+    "last_seen": "2026-12-22T19:56:11.777442+00:00",
     "source_ids": [
       "ch-snb-b0f42db828"
-    ]
-  },
-  {
-    "title": "Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026",
-    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13794&Mode=0",
-    "native_id": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13794&Mode=0",
-    "published_at": "2026-12-21T17:40:00+00:00",
-    "published_raw": "Mon, 21 Dec 2026 17:40:00",
-    "summary": "RBI/FMRD/2026-27/482 FMRD.DIRD.08/14.03.007/2026-27 December 21, 2026 Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026 Table of Contents Introduction Chapter I – Preliminary A. Short Title and Commencement B. Applicability and Scope C. Definitions Chapter II – Outright Transactions A. Eligible participants B. Transactions in the Over-the-counter (OTC) market C. Transactions on recognised stock exchanges Chapter III – ‘When Issued’ Transactions A. Eligible Government securities B. Eligible participants C. Limits D. Operational instructions Chapter IV – ‘Short Sale’ transactions A. Eligible Government securities B. Eligible entities C. Notional short sales D. Limits E. Operational instructions F. Reporting and settlement G. Accounting Chapter V – Other instructions A. Obligation to provide information sought by the Reserve Bank B. Dissemination of data C. Default D. Conduct E. Violation of Directions F. Applicability of other directions, regulations, or guidelines G. Repeal and saving Annex I Introduction In exercise of the powers conferred under section 45W of the Reserve Bank of India Act, 1934 (hereinafter called the Act), read with s",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-738b09bded",
-    "n": 17808,
-    "first_seen": "2026-12-21T21:41:22.170152+00:00",
-    "last_seen": "2026-12-22T07:35:29.662917+00:00",
-    "source_ids": [
-      "in-rbi-738b09bded"
     ]
   }
 ]
