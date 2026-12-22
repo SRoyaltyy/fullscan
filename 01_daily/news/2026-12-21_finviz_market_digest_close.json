@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T21:48:10.315030-05:00",
+  "timezone": "America/New_York",
+  "source": "live",
+  "source_url": "https://finviz.com/",
+  "archive_snapshot_ts": null,
+  "archive_snapshot_at": null,
+  "archive_url": null,
+  "clock_legal": true,
+  "clock_same_morning": false,
+  "clock_use": "next_open",
+  "clock_legal_for": "2026-12-22",
+  "capture_slot": "close",
+  "clock_rule": "Live post-close answer-key (~16:05 ET). Always next_open for the NEXT session (2026-12-22) — never same_morning. Writes *_finviz_market_digest_close.* only. Capture only — not tape_anchor / predict / #210.",
+  "kind": "finviz_homepage_market_digest_close",
+  "represents": "Finviz homepage post-close answer-key. clock_use is always next_open; clock_legal_for is the next NYSE session. Lives at *_finviz_market_digest_close.*. Does not replace the same_morning warm-up file. Not quote-page ticker blurbs.",
+  "error": null,
+  "headline": "US stocks extended their four-day advance, led by Communication Services and tech, as the 10-year yield reached 5.01% with traders looking ahead to PCE and GDP data",
+  "raw_text": "- The S&P 500 ($SPX) rose 0.66% to 7,349.16, the Dow Jones Industrial Average ($DJI) gained 0.45% (225 points) to 49,799.83, and the Nasdaq Composite ($COMP) added 0.52% to 25,017.28, marking the S&P 500 ($SPX)’s best four-day run since April 2025\n- Communication Services climbed 1.95% while technology and energy shares advanced, whereas consumer staples lagged with a 2.11% decline\n- Alphabet (GOOGL) gained 2.72% after launching its Gemini Helium AI model, with Meta Platforms (META) up about 1.4%, Microsoft (MSFT) up 1.46%, and Broadcom (AVGO) up 2.24% helping drive the tech-focused rally\n- Vistra (VST) climbed more than 6% after announcing a nuclear energy partnership with Amazon (AMZN), contributing to strength in the energy sector\n- General Motors (GM) jumped 7.4% and Ford (F) rose 5.6%, bolstering the consumer discretionary sector\n- Cars.com (CARS) surged 32% after Capital One (COF) agreed to acquire the company for roughly $993 million\n- Anthropic (ANT) fell 4.2% after saying it will restrict Claude’s LLM-pretraining research and delay its next major training run by at least six weeks to strengthen safeguards\n- Advanced Micro Devices (AMD) slipped 1.54% amid semiconductor sector weakness after the House passed AI chip export control legislation following the Nvidia (NVDA) scandal\n- The 10-year Treasury yield (@10Y) rose to 5.01%, adding pressure to rate-sensitive pockets of the market\n- After-hours earnings from Ennis (EBF), Citius Pharmaceuticals (CTXR), ARKR (ARKR), AVXL (AVXL), and RFIL (RFIL) were mixed, with ARKR (ARKR) up about 8% and RFIL (RFIL) down about 10% in extended trading, while no major index constituents moved more than 2% as investors looked ahead to Wednesday’s PCE inflation and GDP reports in a holiday-shortened week",
+  "raw_summary_md": "- The **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) rose 0.66% to 7,349.16, the **Dow Jones Industrial Average** ([$DJI](https://finviz.com/index/DJI?p=d)) gained 0.45% (225 points) to 49,799.83, and the **Nasdaq Composite** ([$COMP](https://finviz.com/index/COMP?p=d)) added 0.52% to 25,017.28, marking the **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d))’s **best four-day run** since April 2025\n- Communication Services climbed **1.95%** while technology and energy shares advanced, whereas consumer staples lagged with a **2.11% decline**\n- **Alphabet** ([GOOGL](https://finviz.com/quote?t=GOOGL)) gained 2.72% after launching its **Gemini Helium AI model**, with **Meta Platforms** ([META](https://finviz.com/quote?t=META)) up about 1.4%, **Microsoft** ([MSFT](https://finviz.com/quote?t=MSFT)) up 1.46%, and **Broadcom** ([AVGO](https://finviz.com/quote?t=AVGO)) up 2.24% helping drive the tech-focused rally\n- **Vistra** ([VST](https://finviz.com/quote?t=VST)) climbed more than 6% after announcing a **nuclear energy partnership** with **Amazon** ([AMZN](https://finviz.com/quote?t=AMZN)), contributing to strength in the energy sector\n- **General Motors** ([GM](https://finviz.com/quote?t=GM)) jumped **7.4%** and **Ford** ([F](https://finviz.com/quote?t=F)) rose 5.6%, bolstering the consumer discretionary sector\n- **Cars.com** ([CARS](https://finviz.com/quote?t=CARS)) surged **32%** after **Capital One** ([COF](https://finviz.com/quote?t=COF)) agreed to **acquire the company** for roughly $993 million\n- **Anthropic** ([ANT](https://finviz.com/quote?t=ANT)) fell 4.2% after saying it will **restrict Claude’s LLM-pretraining research** and delay its next major training run by at least six weeks to strengthen safeguards\n- **Advanced Micro Devices** ([AMD](https://finviz.com/quote?t=AMD)) slipped 1.54% amid semiconductor sector weakness after the House passed **AI chip export control** legislation following the **Nvidia** ([NVDA](https://finviz.com/quote?t=NVDA)) scandal\n- The **10-year Treasury yield** ([@10Y](https://finviz.com/futures_charts?t=10Y)) rose to **5.01%**, adding pressure to rate-sensitive pockets of the market\n- After-hours earnings from **Ennis** ([EBF](https://finviz.com/quote?t=EBF)), **Citius Pharmaceuticals** ([CTXR](https://finviz.com/quote?t=CTXR)), **ARKR** ([ARKR](https://finviz.com/quote?t=ARKR)), **AVXL** ([AVXL](https://finviz.com/quote?t=AVXL)), and **RFIL** ([RFIL](https://finviz.com/quote?t=RFIL)) were mixed, with **ARKR** ([ARKR](https://finviz.com/quote?t=ARKR)) **up about 8%** and **RFIL** ([RFIL](https://finviz.com/quote?t=RFIL)) **down about 10%** in extended trading, while no major index constituents moved more than 2% as investors looked ahead to Wednesday’s PCE inflation and GDP reports in a holiday-shortened week",
+  "index_moves": [
+    {
+      "name": "S&P 500",
+      "code": "SPX",
+      "change_pct": 0.66,
+      "verb": "rose"
+    },
+    {
+      "name": "Dow Jones Industrial Average",
+      "code": "DJI",
+      "change_pct": 0.45,
+      "verb": "gained"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "code": "COMP",
+      "change_pct": 0.52,
+      "verb": "added"
+    }
+  ],
+  "oil": null,
+  "cpi": null,
+  "fed_odds": null,
+  "named_tickers": [
+    "GOOGL",
+    "META",
+    "MSFT",
+    "AVGO",
+    "VST",
+    "AMZN",
+    "GM",
+    "F",
+    "CARS",
+    "COF",
+    "ANT",
+    "AMD",
+    "NVDA",
+    "EBF",
+    "CTXR",
+    "ARKR",
+    "AVXL",
+    "RFIL"
+  ],
+  "named_leaders": [
+    "GOOGL",
+    "META",
+    "MSFT",
+    "AVGO",
+    "VST",
+    "AMZN",
+    "GM",
+    "F",
+    "CARS",
+    "COF",
+    "ANT",
+    "AMD",
+    "NVDA",
+    "EBF",
+    "CTXR",
+    "ARKR",
+    "AVXL",
+    "RFIL"
+  ],
+  "calendar": [
+    "After-hours earnings from Ennis (EBF), Citius Pharmaceuticals (CTXR), ARKR (ARKR), AVXL (AVXL), and RFIL (RFIL) were mixed, with ARKR (ARKR) up about 8% and RFIL (RFIL) down about 10% in extended trading, while no major index constituents moved more than 2% as investors looked ahead to Wednesday’s PCE inflation and GDP reports in a holiday-shortened week"
+  ],
+  "prior_close": {
+    "spx": 0.66,
+    "nasdaq": 0.52,
+    "dow": 0.45
+  },
+  "cpi_fed": {
+    "cpi": null,
+    "fed_odds": null
+  },
+  "next_session_calendar": {
+    "housing": false,
+    "retail": false,
+    "fed": false,
+    "bullets": [],
+    "text": ""
+  },
+  "earnings_slate": {
+    "tickers": [
+      "EBF",
+      "CTXR",
+      "ARKR",
+      "AVXL",
+      "RFIL"
+    ],
+    "text": "After-hours earnings from Ennis (EBF), Citius Pharmaceuticals (CTXR), ARKR (ARKR), AVXL (AVXL), and RFIL (RFIL) were mixed, with ARKR (ARKR) up about 8% and RFIL (RFIL) down about 10% in extended trading, while no major index constituents moved more than 2% as investors looked ahead to Wednesday’s PCE inflation and GDP reports in a holiday-shortened week"
+  },
+  "geo_grain": {
+    "geo": false,
+    "grain": false,
+    "flags": [],
+    "text": ""
+  },
+  "finviz_id": 373299,
+  "finviz_ticker": "$MARKET",
+  "finviz_published_at": "2026-12-21T20:37:43.51",
+  "finviz_source": "market_summary",
+  "finviz_sentiment": "neutral"
+}
