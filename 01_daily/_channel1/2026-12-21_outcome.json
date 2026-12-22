@@ -1,6 +1,6 @@
 {
   "stage": "outcome",
-  "fetched_at": "2026-12-21T21:50:02.437881-05:00",
+  "fetched_at": "2026-12-21T22:18:06.367031-05:00",
   "fred": {
     "DGS30": {
       "available": true,
@@ -88,41 +88,41 @@
     "CL=F": {
       "available": true,
       "date": "2026-12-21",
-      "last": 81.51,
-      "pct_1d": 0.32
+      "last": 81.5,
+      "pct_1d": 0.31
     },
     "BZ=F": {
       "available": true,
       "date": "2026-12-21",
-      "last": 88.51,
-      "pct_1d": -1.68
+      "last": 88.44,
+      "pct_1d": -1.76
     },
     "GC=F": {
       "available": true,
       "date": "2026-12-21",
-      "last": 3629.5,
-      "pct_1d": -1.32
+      "last": 3630.8,
+      "pct_1d": -1.28
     },
     "DXY": {
       "available": true,
       "date": "2026-12-21",
       "source": "DX-Y.NYB",
-      "pct_1d": -0.03,
-      "pct_1m": 2.27
+      "pct_1d": -0.01,
+      "pct_1m": 2.29
     }
   },
   "futures": {
     "ES=F": {
       "available": true,
       "date": "2026-12-21",
-      "last": 7422.0,
-      "pct_1d": 2.87
+      "last": 7422.75,
+      "pct_1d": 2.88
     },
     "NQ=F": {
       "available": true,
       "date": "2026-12-21",
-      "last": 28171.5,
-      "pct_1d": 2.93
+      "last": 28152.75,
+      "pct_1d": 2.86
     }
   },
   "finviz_futures_tape": {
@@ -497,26 +497,26 @@
         "Hang Seng": {
           "available": true,
           "date": "2026-12-22",
-          "last": 22319.2,
-          "pct_1d": 0.47
+          "last": 22293.55,
+          "pct_1d": 0.35
         },
         "Shanghai": {
           "available": true,
           "date": "2026-12-22",
-          "last": 3615.61,
-          "pct_1d": -0.24
+          "last": 3615.16,
+          "pct_1d": -0.25
         },
         "Kospi": {
           "available": true,
           "date": "2026-12-22",
-          "last": 5191.57,
-          "pct_1d": -1.87
+          "last": 5204.79,
+          "pct_1d": -1.62
         },
         "ASX200": {
           "available": true,
           "date": "2026-12-22",
-          "last": 8888.7,
-          "pct_1d": 0.15
+          "last": 8878.6,
+          "pct_1d": 0.04
         }
       },
       "composite_avg": -0.28
