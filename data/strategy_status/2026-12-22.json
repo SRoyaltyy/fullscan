@@ -52,7 +52,7 @@
   }
  },
  "date": "2026-12-22",
- "generated_at": "2026-12-22T13:14:31-05:00",
+ "generated_at": "2026-12-22T13:25:36-05:00",
  "strategies": [
   {
    "buys": [
@@ -3750,8 +3750,8 @@
     "MVST",
     "ADAM",
     "URG",
-    "SLDP",
     "NBP",
+    "SLDP",
     "BTDR"
    ],
    "family": "factor_mine",
@@ -3768,8 +3768,8 @@
     "MVST",
     "ADAM",
     "URG",
-    "SLDP",
     "NBP",
+    "SLDP",
     "BTDR"
    ],
    "family": "factor_mine",
@@ -3786,8 +3786,8 @@
     "MVST",
     "ADAM",
     "URG",
-    "SLDP",
     "NBP",
+    "SLDP",
     "BTDR"
    ],
    "family": "factor_mine",
@@ -4417,8 +4417,8 @@
     "ANT",
     "TROW",
     "NTSK",
-    "FISV",
     "UNM",
+    "FISV",
     "EQH"
    ],
    "source": "data/day_board/2026-12-22_strategy_tickets.json",
@@ -4442,8 +4442,8 @@
     "ANT",
     "TROW",
     "NTSK",
-    "FISV",
     "UNM",
+    "FISV",
     "EQH"
    ],
    "source": "data/day_board/2026-12-22_strategy_tickets.json",
@@ -4464,8 +4464,8 @@
     "INTC",
     "BABA",
     "TROW",
-    "FISV",
     "UNM",
+    "FISV",
     "SAP",
     "IRM",
     "FLUT",
@@ -4489,8 +4489,8 @@
     "INTC",
     "BABA",
     "TROW",
-    "FISV",
     "UNM",
+    "FISV",
     "SAP",
     "IRM",
     "FLUT",
