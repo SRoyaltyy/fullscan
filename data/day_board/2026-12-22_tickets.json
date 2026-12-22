@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T12:48:46.038934-05:00",
+  "overall": "PARTIAL",
+  "ranker_ready": false,
+  "counts": {
+    "ok": 2,
+    "partial": 2,
+    "fail": 4,
+    "n": 8
+  },
+  "buy_1d": [],
+  "sell_1d": [
+    {
+      "ticker": "SECZ",
+      "score": -0.1377090168905088
+    },
+    {
+      "ticker": "FLUT",
+      "score": -0.23470901689050883
+    },
+    {
+      "ticker": "ENPH",
+      "score": -0.1377231004943022
+    },
+    {
+      "ticker": "DKNG",
+      "score": -0.23046266905183682
+    },
+    {
+      "ticker": "GTM",
+      "score": -0.13268598926100067
+    },
+    {
+      "ticker": "ARRY",
+      "score": -0.13284018340096448
+    },
+    {
+      "ticker": "PEGA",
+      "score": -0.12991695764360556
+    },
+    {
+      "ticker": "BTDR",
+      "score": -0.1282467392297627
+    }
+  ],
+  "flatten": {},
+  "general": {},
+  "sectors": {},
+  "lands": [
+    {
+      "key": "universe",
+      "title": "Universe labels",
+      "date": "2026-12-22",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-22T12:43:17.592915-05:00",
+      "files": [
+        {
+          "path": "data/universe/2026-12-22_membership.csv",
+          "ok": true,
+          "reason": "",
+          "size": 1052567,
+          "preview": "5536 rows \u00b7 Ticker,sector,industry,size,index,geo,beta,short,liq,rvol,vol,profit,lev,style,mom,ext,range,earn,earnsurp,analyst,theme \u00b7 A, AA, AAC, AACG, AACI"
+        }
+      ],
+      "preview": "5536 rows \u00b7 Ticker,sector,industry,size,index,geo,beta,short,liq,rvol,vol,profit,lev,style,mom,ext,range,earn,earnsurp,analyst,theme \u00b7 A, AA, AAC, AACG, AACI"
+    },
+    {
+      "key": "weather",
+      "title": "Weather / regime",
+      "date": "2026-12-22",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-22T12:43:32.252392-05:00",
+      "files": [
+        {
+          "path": "01_daily/weather/2026-12-22_weather.json",
+          "ok": true,
+          "reason": "",
+          "size": 9402,
+          "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 0.64, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': -0.2, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -2.455, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.545, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': -0.96, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': -1.82, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': -0.495, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': -1.04, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}"
+        },
+        {
+          "path": "01_daily/weather/2026-12-22_weather.md",
+          "ok": true,
+          "reason": "",
+          "size": 5014,
+          "preview": "# Weather report \u2014 2026-12-22\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
+        }
+      ],
+      "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 0.64, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': -0.2, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -2.455, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.545, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': -0.96, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': -1.82, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': -0.495, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': -1.04, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'} \u00b7 # Weather report \u2014 2026-12-22\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
+    },
+    {
+      "key": "join",
+      "title": "Join / match rank",
+      "date": "2026-12-22",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-22T12:43:39.996390-05:00",
+      "files": [
+        {
+          "path": "data/join/2026-12-22_ranked.csv",
+          "ok": true,
+          "reason": "",
+          "size": 2106464,
+          "preview": "5536 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 CDNA, LLY, SUPN, TMDX, REGN"
+        }
+      ],
+      "preview": "5536 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 CDNA, LLY, SUPN, TMDX, REGN"
+    }
+  ],
+  "source": "publish_live_boards"
+}
