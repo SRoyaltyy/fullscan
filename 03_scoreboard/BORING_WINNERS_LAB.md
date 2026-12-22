@@ -8,24 +8,24 @@ Dashboard: `dashboard/boring-winners/index.html` → https://sroyaltyy.github.io
 
 | sleeve | source | n | hold | color | hard_red | mean day | cum | p(loss day) | final $10k | orig 8/13–8/21 |
 |---|---|---:|---:|---|---|---:|---:|---:|---:|---:|
-| `mine_25_h1` | mine | 25 | 1 | all | none | +2.77 | +259.88 | 66.0% | 325 | 70,574 (+605.74 / 7d) |
-| `book_25_h3` | book | 25 | 3 | all | none | -2.02 | -190.10 | 45.7% | 868 | 10,213 (+2.13 / 7d) |
-| `overlay_25_h3_blue` | overlay | 25 | 3 | blue | none | -2.85 | -267.55 | 57.5% | 485 | 10,223 (+2.23 / 7d) |
-| `overlay_25_h3` | overlay | 25 | 3 | all | none | -2.88 | -271.23 | 55.3% | 477 | 10,160 (+1.60 / 7d) |
-| `book_25_h1` | book | 25 | 1 | all | none | -2.97 | -279.19 | 60.6% | 223 | 9,915 (-0.85 / 7d) |
-| `overlay_10_h3` | overlay | 10 | 3 | all | none | -2.97 | -279.49 | 45.7% | 356 | 10,493 (+4.93 / 7d) |
-| `overlay_25_h1_stand` | overlay | 25 | 1 | all | stand_down | -2.99 | -280.77 | 54.3% | 256 | 9,770 (-2.30 / 7d) |
-| `overlay_25_h1` | overlay | 25 | 1 | all | none | -3.03 | -284.77 | 64.9% | 242 | 9,770 (-2.30 / 7d) |
-| `overlay_50_h1` | overlay | 50 | 1 | all | none | -3.03 | -284.74 | 64.9% | 243 | 9,721 (-2.79 / 7d) |
-| `overlay_25_h1_lim5` | overlay | 25 | 1 | all | limit_5 | -3.03 | -284.69 | 57.5% | 250 | 9,770 (-2.30 / 7d) |
-| `overlay_25_h1_cut5` | overlay | 25 | 1 | all | haircut_5 | -3.03 | -285.02 | 64.9% | 242 | 9,770 (-2.30 / 7d) |
-| `overlay_25_h1_blue` | overlay | 25 | 1 | blue | none | -3.06 | -287.14 | 62.8% | 190 | 9,632 (-3.68 / 7d) |
-| `overlay_25_h5` | overlay | 25 | 5 | all | none | -3.07 | -288.28 | 56.4% | 335 | 10,173 (+1.73 / 7d) |
-| `overlay_50_h1_cut5` | overlay | 50 | 1 | all | haircut_5 | -3.08 | -290.01 | 64.9% | 227 | 9,721 (-2.79 / 7d) |
-| `overlay_25_h1_green` | overlay | 25 | 1 | green | none | -3.10 | -291.80 | 61.7% | 193 | 9,786 (-2.14 / 7d) |
-| `overlay_10_h1_green` | overlay | 10 | 1 | green | none | -3.13 | -294.48 | 64.9% | 177 | 10,019 (+0.19 / 7d) |
-| `overlay_10_h1` | overlay | 10 | 1 | all | none | -3.15 | -295.74 | 64.9% | 190 | 9,958 (-0.42 / 7d) |
-| `overlay_25_h2` | overlay | 25 | 2 | all | none | -3.40 | -319.21 | 55.3% | 186 | 9,936 (-0.64 / 7d) |
+| `mine_25_h1` | mine | 25 | 1 | all | none | +2.71 | +259.88 | 64.6% | 325 | 70,574 (+605.74 / 7d) |
+| `book_25_h3` | book | 25 | 3 | all | none | -1.98 | -190.10 | 44.8% | 868 | 10,213 (+2.13 / 7d) |
+| `overlay_25_h3_blue` | overlay | 25 | 3 | blue | none | -2.79 | -267.55 | 56.2% | 485 | 10,223 (+2.23 / 7d) |
+| `overlay_25_h3` | overlay | 25 | 3 | all | none | -2.83 | -271.23 | 54.2% | 477 | 10,160 (+1.60 / 7d) |
+| `book_25_h1` | book | 25 | 1 | all | none | -2.91 | -279.19 | 59.4% | 223 | 9,915 (-0.85 / 7d) |
+| `overlay_10_h3` | overlay | 10 | 3 | all | none | -2.91 | -279.49 | 44.8% | 356 | 10,493 (+4.93 / 7d) |
+| `overlay_25_h1_stand` | overlay | 25 | 1 | all | stand_down | -2.92 | -280.77 | 53.1% | 256 | 9,770 (-2.30 / 7d) |
+| `overlay_25_h1` | overlay | 25 | 1 | all | none | -2.97 | -284.77 | 63.5% | 242 | 9,770 (-2.30 / 7d) |
+| `overlay_50_h1` | overlay | 50 | 1 | all | none | -2.97 | -284.74 | 63.5% | 243 | 9,721 (-2.79 / 7d) |
+| `overlay_25_h1_lim5` | overlay | 25 | 1 | all | limit_5 | -2.97 | -284.69 | 56.2% | 250 | 9,770 (-2.30 / 7d) |
+| `overlay_25_h1_cut5` | overlay | 25 | 1 | all | haircut_5 | -2.97 | -285.02 | 63.5% | 242 | 9,770 (-2.30 / 7d) |
+| `overlay_25_h1_blue` | overlay | 25 | 1 | blue | none | -2.99 | -287.14 | 61.5% | 190 | 9,632 (-3.68 / 7d) |
+| `overlay_25_h5` | overlay | 25 | 5 | all | none | -3.00 | -288.28 | 55.2% | 335 | 10,173 (+1.73 / 7d) |
+| `overlay_50_h1_cut5` | overlay | 50 | 1 | all | haircut_5 | -3.02 | -290.01 | 63.5% | 227 | 9,721 (-2.79 / 7d) |
+| `overlay_25_h1_green` | overlay | 25 | 1 | green | none | -3.04 | -291.80 | 60.4% | 193 | 9,786 (-2.14 / 7d) |
+| `overlay_10_h1_green` | overlay | 10 | 1 | green | none | -3.07 | -294.48 | 63.5% | 177 | 10,019 (+0.19 / 7d) |
+| `overlay_10_h1` | overlay | 10 | 1 | all | none | -3.08 | -295.74 | 63.5% | 190 | 9,958 (-0.42 / 7d) |
+| `overlay_25_h2` | overlay | 25 | 2 | all | none | -3.33 | -319.21 | 54.2% | 186 | 9,936 (-0.64 / 7d) |
 
 ## Original window 2026-08-13 → 2026-08-21
 
@@ -132,6 +132,8 @@ Live overlay 25 daily, pre-drawdown window before HARD_RED lattice (2026-08-31).
 | 2026-12-16 | 5 | 0 | 5 | 0 | +0.00 | 242 |
 | 2026-12-17 | 2 | 0 | 2 | 0 | +0.00 | 242 |
 | 2026-12-18 | 5 | 0 | 5 | 0 | +0.00 | 242 |
+| 2026-12-21 | 5 | 0 | 5 | 0 | +0.00 | 242 |
+| 2026-12-22 | 0 | 0 | 0 | 0 | +0.00 | 242 |
 
 Live book is still `overlay_25_h1`. The lab is how we pick the next default.
 
