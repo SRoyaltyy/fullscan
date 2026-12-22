@@ -1,25 +1,47 @@
 # Primary-origin action documents
 
-Updated 2026-12-21T21:41:22.170152+00:00. 277 dated documents in the configured 3-day window; 93 newly retained; 609 repeat observations.
-Source health: 113/115 checked successfully. Collection uses zero LLM calls.
+Updated 2026-12-22T07:35:29.662917+00:00. 374 dated documents in the configured 3-day window; 144 newly retained; 618 repeat observations.
+Source health: 114/115 checked successfully. Collection uses zero LLM calls.
 
 Document stage comes from publisher metadata. Proposed rules, bills and announcements are not automatically labelled enacted policy or concrete public actions.
 
 ## bill_enrolled_not_yet_law
 
-- [H.R. 11270 (ENR) - Farm, Food, and National Security Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11270enr) — Congressional Bills (Enrolled); 2026-12-19T06:47:00+00:00
-- [S. 1135 (ENR) - An Act To amend the National Trails System Act to direct the Secretary of Agriculture to conduct a study on the feasibility of designating the Bonneville Shoreline Trail.](https://www.govinfo.gov/app/details/BILLS-119s1135enr) — Congressional Bills (Enrolled); 2026-12-19T06:44:05+00:00
-- [S. 2273 (ENR) - Wyoming Education Trust Modernization Act](https://www.govinfo.gov/app/details/BILLS-119s2273enr) — Congressional Bills (Enrolled); 2026-12-19T06:44:05+00:00
-- [S. 1939 (ENR) - Bring Animals Relief and Kibble Act of 2025](https://www.govinfo.gov/app/details/BILLS-119s1939enr) — Congressional Bills (Enrolled); 2026-12-19T06:44:05+00:00
-- [S. 1744 (ENR) - Providing Our Regional Companions Upgraded Protection in Nefarious Environments Act](https://www.govinfo.gov/app/details/BILLS-119s1744enr) — Congressional Bills (Enrolled); 2026-12-19T06:44:05+00:00
-- [S. 2933 (ENR) - An Act To redesignate a playground in the New River Gorge National Park and Preserve in the State of West Virginia as the "Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer".](https://www.govinfo.gov/app/details/BILLS-119s2933enr) — Congressional Bills (Enrolled); 2026-12-19T06:43:09+00:00
-- [S. 4009 (ENR) - Falun Gong and Victims of Forced Organ Harvesting Protection Act](https://www.govinfo.gov/app/details/BILLS-119s4009enr) — Congressional Bills (Enrolled); 2026-12-19T06:43:09+00:00
-- [S. 3219 (ENR) - Albuquerque Indian School Act of 2026](https://www.govinfo.gov/app/details/BILLS-119s3219enr) — Congressional Bills (Enrolled); 2026-12-19T06:43:09+00:00
-- [S. 3798 (ENR) - Safe Access to Cash Act of 2026](https://www.govinfo.gov/app/details/BILLS-119s3798enr) — Congressional Bills (Enrolled); 2026-12-19T06:43:09+00:00
-- [S. 432 (ENR) - Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act](https://www.govinfo.gov/app/details/BILLS-119s432enr) — Congressional Bills (Enrolled); 2026-12-19T06:43:09+00:00
-- [S. 2437 (ENR) - Snow Water Supply Forecasting Program Reauthorization Act of 2026](https://www.govinfo.gov/app/details/BILLS-119s2437enr) — Congressional Bills (Enrolled); 2026-12-19T06:43:09+00:00
-- [S. 5985 (ENR) - An Act To extend the authority of the Export-Import Bank of the United States, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-119s5985enr) — Congressional Bills (Enrolled); 2026-12-19T06:33:05+00:00
-- [S. 6019 (ENR) - James T. Woods Act](https://www.govinfo.gov/app/details/BILLS-119s6019enr) — Congressional Bills (Enrolled); 2026-12-19T06:33:05+00:00
+- [H.R. 1045 (ENR) - Utah Wildfire Research Institute Act of 2025](https://www.govinfo.gov/app/details/BILLS-119hr1045enr) — Congressional Bills (Enrolled); 2026-12-22T07:14:04+00:00
+- [H.R. 11373 (ENR) - An Act To amend the Internal Revenue Code of 1986 to make corrections and clarifications relating to the SECURE 2.0 Act of 2022.](https://www.govinfo.gov/app/details/BILLS-119hr11373enr) — Congressional Bills (Enrolled); 2026-12-22T07:14:03+00:00
+- [H.R. 10136 (ENR) - Crossett Experimental Forest Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr10136enr) — Congressional Bills (Enrolled); 2026-12-22T07:14:03+00:00
+- [H.R. 1729 (ENR) - Bolts Ditch Act](https://www.govinfo.gov/app/details/BILLS-119hr1729enr) — Congressional Bills (Enrolled); 2026-12-22T07:12:00+00:00
+- [H.R. 2805 (ENR) - Proper Leadership to Align Networks for Broadband Act](https://www.govinfo.gov/app/details/BILLS-119hr2805enr) — Congressional Bills (Enrolled); 2026-12-22T07:11:00+00:00
+- [H.R. 2709 (ENR) - Save Our Sequoias Act](https://www.govinfo.gov/app/details/BILLS-119hr2709enr) — Congressional Bills (Enrolled); 2026-12-22T07:11:00+00:00
+- [H.R. 2332 (ENR) - States Handling Access to Reciprocity for Employment Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr2332enr) — Congressional Bills (Enrolled); 2026-12-22T07:11:00+00:00
+- [H.R. 3187 (ENR) - An Act To require the Secretary of Agriculture to convey a parcel of property of the Forest Service to Perry County, Arkansas, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-119hr3187enr) — Congressional Bills (Enrolled); 2026-12-22T07:11:00+00:00
+- [H.R. 2306 (ENR) - Adams Memorial-Great American Heroes Act](https://www.govinfo.gov/app/details/BILLS-119hr2306enr) — Congressional Bills (Enrolled); 2026-12-22T07:11:00+00:00
+- [H.R. 2768 (ENR) - Benton MacKaye National Scenic Trail Feasibility Study Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr2768enr) — Congressional Bills (Enrolled); 2026-12-22T07:11:00+00:00
+- [H.R. 2625 (ENR) - Veterans Employment Readiness Yield Act of 2025](https://www.govinfo.gov/app/details/BILLS-119hr2625enr) — Congressional Bills (Enrolled); 2026-12-22T07:11:00+00:00
+- [H.R. 197 (ENR) - Lake Winnibigoshish Land Exchange Act of 2025](https://www.govinfo.gov/app/details/BILLS-119hr197enr) — Congressional Bills (Enrolled); 2026-12-22T07:11:00+00:00
+- [H.R. 331 (ENR) - An Act To amend the Aquifer Recharge Flexibility Act to clarify a provision relating to conveyances for aquifer recharge purposes.](https://www.govinfo.gov/app/details/BILLS-119hr331enr) — Congressional Bills (Enrolled); 2026-12-22T07:10:00+00:00
+- [H.R. 4490 (ENR) - Providing Appropriate Recognition and Treatment Needed to Enhance Relations Act](https://www.govinfo.gov/app/details/BILLS-119hr4490enr) — Congressional Bills (Enrolled); 2026-12-22T07:10:00+00:00
+- [H.R. 6207 (ENR) - Chip Equipment Quality, Usefulness, and Integrity Protection Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr6207enr) — Congressional Bills (Enrolled); 2026-12-22T07:10:00+00:00
+- [H.R. 3286 (ENR) - Mammoth Cave National Park Boundary Adjustment Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr3286enr) — Congressional Bills (Enrolled); 2026-12-22T07:10:00+00:00
+- [H.R. 5729 (ENR) - North Rim Restoration Act](https://www.govinfo.gov/app/details/BILLS-119hr5729enr) — Congressional Bills (Enrolled); 2026-12-22T07:09:00+00:00
+- [H.R. 4684 (ENR) - Star-Spangled Summit Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr4684enr) — Congressional Bills (Enrolled); 2026-12-22T07:09:00+00:00
+- [H.R. 3922 (ENR) - Cross-Boundary Wildfire Solutions Act](https://www.govinfo.gov/app/details/BILLS-119hr3922enr) — Congressional Bills (Enrolled); 2026-12-22T07:09:00+00:00
+- [H.R. 6685 (ENR) - An Act To amend the Internal Revenue Code of 1986 to establish an exception for multiemployer plan participants to the requirements for automatic enrollment.](https://www.govinfo.gov/app/details/BILLS-119hr6685enr) — Congressional Bills (Enrolled); 2026-12-22T07:09:00+00:00
+- [H.R. 7254 (ENR) - An Act To amend the National Trails System Act to direct the Secretary of the Interior to conduct a study on the feasibility of designating the Bay Area Ridge National Scenic Trail, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-119hr7254enr) — Congressional Bills (Enrolled); 2026-12-22T07:09:00+00:00
+- [H.R. 6365 (ENR) - Wintergreen Emergency Egress Act](https://www.govinfo.gov/app/details/BILLS-119hr6365enr) — Congressional Bills (Enrolled); 2026-12-22T07:09:00+00:00
+- [H.R. 9237 (ENR) - Major Richard Star Take Care of America’s Veterans Act](https://www.govinfo.gov/app/details/BILLS-119hr9237enr) — Congressional Bills (Enrolled); 2026-12-22T07:09:00+00:00
+- [H.R. 7031 (ENR) - Making National Parks Safer Act](https://www.govinfo.gov/app/details/BILLS-119hr7031enr) — Congressional Bills (Enrolled); 2026-12-22T07:09:00+00:00
+- [H.R. 8195 (ENR) - Responsible Cormorant Management and Control Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr8195enr) — Congressional Bills (Enrolled); 2026-12-22T07:09:00+00:00
+- [H.R. 7613 (ENR) - Rotorcraft Operations Transparency and Oversight Reform Act](https://www.govinfo.gov/app/details/BILLS-119hr7613enr) — Congressional Bills (Enrolled); 2026-12-22T07:09:00+00:00
+- [H.R. 9342 (ENR) - GPO Modernization Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr9342enr) — Congressional Bills (Enrolled); 2026-12-22T07:09:00+00:00
+- [H.R. 8409 (ENR) - Post-Disaster Protection Act](https://www.govinfo.gov/app/details/BILLS-119hr8409enr) — Congressional Bills (Enrolled); 2026-12-22T07:09:00+00:00
+- [H.R. 831 (ENR) - Lower Colorado River Multi-Species Conservation Program Amendment Act of 2025](https://www.govinfo.gov/app/details/BILLS-119hr831enr) — Congressional Bills (Enrolled); 2026-12-22T07:09:00+00:00
+- [H.R. 8481 (ENR) - Kayleigh’s Law Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr8481enr) — Congressional Bills (Enrolled); 2026-12-22T07:08:00+00:00
+- [H.R. 8730 (ENR) - Connected Vehicle Security Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr8730enr) — Congressional Bills (Enrolled); 2026-12-22T07:08:00+00:00
+- [H.R. 9785 (ENR) - South Dakota Water Feasibility Studies Act](https://www.govinfo.gov/app/details/BILLS-119hr9785enr) — Congressional Bills (Enrolled); 2026-12-22T07:08:00+00:00
+- [H.R. 900 (ENR) - Sinkhole Mapping Act of 2025](https://www.govinfo.gov/app/details/BILLS-119hr900enr) — Congressional Bills (Enrolled); 2026-12-22T07:08:00+00:00
+- [S. 1353 (ENR) - An Act To extend the authority for modifications to the Second Division Memorial in the District of Columbia.](https://www.govinfo.gov/app/details/BILLS-119s1353enr) — Congressional Bills (Enrolled); 2026-12-22T07:08:00+00:00
+- [S. 6088 (ENR) - Export Controls Modernization Act of 2026](https://www.govinfo.gov/app/details/BILLS-119s6088enr) — Congressional Bills (Enrolled); 2026-12-22T07:06:00+00:00
 
 ## consultation_response_published
 
@@ -67,6 +89,85 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 
 ## legislative_document_published
 
+- [H.R. 11355 (IH) - Raúl M. Grijalva and A. Donald McEachin Environmental Justice For All Act](https://www.govinfo.gov/app/details/BILLS-119hr11355ih) — Congressional Bills; 2026-12-22T07:14:04+00:00
+- [H.R. 11383 (IH) - Good Government Service Act](https://www.govinfo.gov/app/details/BILLS-119hr11383ih) — Congressional Bills; 2026-12-22T07:14:04+00:00
+- [H.R. 11397 (IH) - Young Fishermen’s Development Program Reauthorization Act](https://www.govinfo.gov/app/details/BILLS-119hr11397ih) — Congressional Bills; 2026-12-22T07:14:03+00:00
+- [H.R. 11428 (IH) - Students Helping Young Students Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11428ih) — Congressional Bills; 2026-12-22T07:14:03+00:00
+- [H.R. 11424 (RDS) - Sam Graves Water Resources Development Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11424rds) — Congressional Bills; 2026-12-22T07:14:03+00:00
+- [H.R. 11398 (IH) - Political Appointee Illicit Dealings Act](https://www.govinfo.gov/app/details/BILLS-119hr11398ih) — Congressional Bills; 2026-12-22T07:14:03+00:00
+- [H.R. 11433 (IH) - Housing for Homeless Students Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11433ih) — Congressional Bills; 2026-12-22T07:14:03+00:00
+- [H.R. 11437 (IH) - Comprehensive Dental Reform Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11437ih) — Congressional Bills; 2026-12-22T07:13:06+00:00
+- [H.R. 11387 (IH) - Freedom to Fix Act](https://www.govinfo.gov/app/details/BILLS-119hr11387ih) — Congressional Bills; 2026-12-22T07:13:06+00:00
+- [H.R. 11438 (IH) - Expanding Access to Commissaries Act](https://www.govinfo.gov/app/details/BILLS-119hr11438ih) — Congressional Bills; 2026-12-22T07:13:06+00:00
+- [H.R. 11431 (IH) - Native Health Research Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11431ih) — Congressional Bills; 2026-12-22T07:13:06+00:00
+- [H.R. 11313 (IH) - Higher Education Workforce Alignment Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11313ih) — Congressional Bills; 2026-12-22T07:13:06+00:00
+- [H.R. 11436 (IH) - Reclaiming the Solar Supply Chain Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11436ih) — Congressional Bills; 2026-12-22T07:13:06+00:00
+- [H.R. 11396 (IH) - Health Savings Account Expansion Act](https://www.govinfo.gov/app/details/BILLS-119hr11396ih) — Congressional Bills; 2026-12-22T07:13:06+00:00
+- [H.R. 11432 (IH) - Tribal Parity in Conservation Act](https://www.govinfo.gov/app/details/BILLS-119hr11432ih) — Congressional Bills; 2026-12-22T07:13:05+00:00
+- [H.R. 11430 (IH) - Sultana Steamboat Disaster Commemorative Coin Act](https://www.govinfo.gov/app/details/BILLS-119hr11430ih) — Congressional Bills; 2026-12-22T07:13:05+00:00
+- [H.R. 11462 (IH) - Tax AI Data Centers Act](https://www.govinfo.gov/app/details/BILLS-119hr11462ih) — Congressional Bills; 2026-12-22T07:13:05+00:00
+- [H.R. 11450 (IH) - Tightening EXIM Oversight Act](https://www.govinfo.gov/app/details/BILLS-119hr11450ih) — Congressional Bills; 2026-12-22T07:13:05+00:00
+- [H.R. 11429 (IH) - American Made Voting Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11429ih) — Congressional Bills; 2026-12-22T07:13:05+00:00
+- [H.R. 11427 (IH) - Justice For Journalists Act](https://www.govinfo.gov/app/details/BILLS-119hr11427ih) — Congressional Bills; 2026-12-22T07:13:05+00:00
+- [H.R. 11440 (IH) - Cultivating Resources for Emerging Artists to Thrive and Excel in Art Act](https://www.govinfo.gov/app/details/BILLS-119hr11440ih) — Congressional Bills; 2026-12-22T07:13:05+00:00
+- [H.R. 11439 (IH) - Buy America Made Easy Act](https://www.govinfo.gov/app/details/BILLS-119hr11439ih) — Congressional Bills; 2026-12-22T07:13:05+00:00
+- [H.R. 11441 (IH) - Student Civic Participation Act](https://www.govinfo.gov/app/details/BILLS-119hr11441ih) — Congressional Bills; 2026-12-22T07:13:05+00:00
+- [H.R. 11445 (IH) - Future of Water Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11445ih) — Congressional Bills; 2026-12-22T07:13:05+00:00
+- [H.R. 11465 (IH) - Renewable Chemicals Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11465ih) — Congressional Bills; 2026-12-22T07:13:05+00:00
+- [H.R. 11446 (IH) - To direct the Office for Civil Rights of the Department of Health and Human Services to collect and analyze data with respect to racial, ethnic, and religious discrimination, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-119hr11446ih) — Congressional Bills; 2026-12-22T07:13:05+00:00
+- [H.R. 11447 (IH) - Empower Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11447ih) — Congressional Bills; 2026-12-22T07:13:05+00:00
+- [H.R. 11449 (IH) - CTEP Reauthorization and Russian Nuclear Energy Act](https://www.govinfo.gov/app/details/BILLS-119hr11449ih) — Congressional Bills; 2026-12-22T07:13:05+00:00
+- [H.R. 11443 (IH) - Task Force to End Financial Abuse Act](https://www.govinfo.gov/app/details/BILLS-119hr11443ih) — Congressional Bills; 2026-12-22T07:13:05+00:00
+- [H.R. 11451 (IH) - Protecting Earned Pensions Act](https://www.govinfo.gov/app/details/BILLS-119hr11451ih) — Congressional Bills; 2026-12-22T07:13:05+00:00
+- [H.R. 11442 (IH) - Strengthening University Notification and Logging of International Grants for Higher Transparency Act](https://www.govinfo.gov/app/details/BILLS-119hr11442ih) — Congressional Bills; 2026-12-22T07:13:04+00:00
+- [H.R. 11453 (IH) - Artificial Intelligence Safety Commission Act](https://www.govinfo.gov/app/details/BILLS-119hr11453ih) — Congressional Bills; 2026-12-22T07:13:04+00:00
+- [H.R. 11463 (IH) - Field Intelligence Enhancement and Liaison Development Act](https://www.govinfo.gov/app/details/BILLS-119hr11463ih) — Congressional Bills; 2026-12-22T07:13:04+00:00
+- [H.R. 11456 (IH) - Protecting Home Deliveries Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11456ih) — Congressional Bills; 2026-12-22T07:13:04+00:00
+- [H.R. 11457 (IH) - Disaster Declaration Accountability Act](https://www.govinfo.gov/app/details/BILLS-119hr11457ih) — Congressional Bills; 2026-12-22T07:13:04+00:00
+- [H.R. 11461 (IH) - To require the Administrator of the Environmental Protection Agency to revise certain ethylene oxide emissions standards under the Clean Air Act, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-119hr11461ih) — Congressional Bills; 2026-12-22T07:13:04+00:00
+- [H.R. 11504 (IH) - PRC Ramp and Dump Prevention Act](https://www.govinfo.gov/app/details/BILLS-119hr11504ih) — Congressional Bills; 2026-12-22T07:13:04+00:00
+- [H.R. 11455 (IH) - No Trojan Robots Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11455ih) — Congressional Bills; 2026-12-22T07:13:04+00:00
+- [H.R. 11458 (IH) - Polar Shield Act](https://www.govinfo.gov/app/details/BILLS-119hr11458ih) — Congressional Bills; 2026-12-22T07:13:04+00:00
+- [H.R. 11501 (IH) - Restoring Integrity to America’s Elections Act](https://www.govinfo.gov/app/details/BILLS-119hr11501ih) — Congressional Bills; 2026-12-22T07:13:04+00:00
+- [H.R. 11523 (IH) - SGO Flexibility Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11523ih) — Congressional Bills; 2026-12-22T07:13:04+00:00
+- [H.R. 11516 (IH) - Affordable Drug Manufacturing Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11516ih) — Congressional Bills; 2026-12-22T07:13:04+00:00
+- [H.R. 11522 (IH) - Federal Scholarship Tax Credit Indexation Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11522ih) — Congressional Bills; 2026-12-22T07:13:04+00:00
+- [H.R. 11502 (IH) - Eat Well, Be Well Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11502ih) — Congressional Bills; 2026-12-22T07:12:00+00:00
+- [H.R. 11505 (IH) - Fair Access to International Resources and Finance Act](https://www.govinfo.gov/app/details/BILLS-119hr11505ih) — Congressional Bills; 2026-12-22T07:12:00+00:00
+- [H.R. 11511 (IH) - PFAS Polluter Pays Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11511ih) — Congressional Bills; 2026-12-22T07:12:00+00:00
+- [H.R. 11508 (IH) - No Betting on Patients Act](https://www.govinfo.gov/app/details/BILLS-119hr11508ih) — Congressional Bills; 2026-12-22T07:12:00+00:00
+- [H.R. 11503 (IH) - Delisting Chinese Military Capital Act](https://www.govinfo.gov/app/details/BILLS-119hr11503ih) — Congressional Bills; 2026-12-22T07:12:00+00:00
+- [H.R. 11536 (IH) - Nurturing Unified and Talented Research Into Elevating Nutritious Traits Act](https://www.govinfo.gov/app/details/BILLS-119hr11536ih) — Congressional Bills; 2026-12-22T07:12:00+00:00
+- [H.R. 11507 (IH) - To provide for orbital debris research and development, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-119hr11507ih) — Congressional Bills; 2026-12-22T07:12:00+00:00
+- [H.R. 11546 (IH) - Comprehensive Addiction Resources Emergency Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11546ih) — Congressional Bills; 2026-12-22T07:12:00+00:00
+- [H.R. 11537 (IH) - Preventing AI Weapons in Policing Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11537ih) — Congressional Bills; 2026-12-22T07:12:00+00:00
+- [H.R. 11557 (IH) - SHIELD Act](https://www.govinfo.gov/app/details/BILLS-119hr11557ih) — Congressional Bills; 2026-12-22T07:12:00+00:00
+- [H.R. 11553 (IH) - Register America to Vote Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11553ih) — Congressional Bills; 2026-12-22T07:12:00+00:00
+- [H.R. 11541 (IH) - Resilient Parks Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11541ih) — Congressional Bills; 2026-12-22T07:12:00+00:00
+- [H.R. 11538 (IH) - Safe Skies Over Luxury Jets Act](https://www.govinfo.gov/app/details/BILLS-119hr11538ih) — Congressional Bills; 2026-12-22T07:12:00+00:00
+- [H.R. 11535 (IH) - Base Resiliency Improvement with Grid-Helping Technology Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11535ih) — Congressional Bills; 2026-12-22T07:12:00+00:00
+- [H.R. 11543 (IH) - Recovering America’s Wildlife Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11543ih) — Congressional Bills; 2026-12-22T07:12:00+00:00
+- [H.R. 11567 (IH) - Rural Emergency Access Preservation Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11567ih) — Congressional Bills; 2026-12-22T07:12:00+00:00
+- [H.R. 11547 (IH) - Close the Campaign Cash-for-Contracts Loophole Act](https://www.govinfo.gov/app/details/BILLS-119hr11547ih) — Congressional Bills; 2026-12-22T07:12:00+00:00
+- [H.R. 11568 (IH) - Data Center Tax Accountability and Disclosure Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11568ih) — Congressional Bills; 2026-12-22T07:12:00+00:00
+- [H.R. 11539 (IH) - Public Safety Wellness Tax Credit Act](https://www.govinfo.gov/app/details/BILLS-119hr11539ih) — Congressional Bills; 2026-12-22T07:12:00+00:00
+- [H.R. 11558 (IH) - Privacy Standards for Online Safety Act](https://www.govinfo.gov/app/details/BILLS-119hr11558ih) — Congressional Bills; 2026-12-22T07:12:00+00:00
+- [H.R. 11550 (IH) - Upholding Human Rights Abroad Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11550ih) — Congressional Bills; 2026-12-22T07:12:00+00:00
+- [H.R. 11542 (IH) - North American Grasslands Conservation Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11542ih) — Congressional Bills; 2026-12-22T07:11:00+00:00
+- [H.R. 11544 (IH) - Expanding Additive and Advanced Manufacturing for Naval Shipbuilding Act](https://www.govinfo.gov/app/details/BILLS-119hr11544ih) — Congressional Bills; 2026-12-22T07:11:00+00:00
+- [H.R. 11554 (IH) - Artificial Intelligence Data Center Energy and Water Transparency Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11554ih) — Congressional Bills; 2026-12-22T07:11:00+00:00
+- [H.R. 11569 (IH) - Protecting Medicare Beneficiaries with Pre-Existing Conditions Act](https://www.govinfo.gov/app/details/BILLS-119hr11569ih) — Congressional Bills; 2026-12-22T07:11:00+00:00
+- [H.R. 11549 (IH) - Caregiver Financial Relief Act](https://www.govinfo.gov/app/details/BILLS-119hr11549ih) — Congressional Bills; 2026-12-22T07:11:00+00:00
+- [H.R. 11570 (IH) - China Risk Reporting Act](https://www.govinfo.gov/app/details/BILLS-119hr11570ih) — Congressional Bills; 2026-12-22T07:11:00+00:00
+- [H.R. 2488 (RDS) - An Act To designate the facility of the United States Postal Service located at 3817 Marysville Boulevard in Sacramento, California, as the "Grantland Johnson Post Office".](https://www.govinfo.gov/app/details/BILLS-119hr2488rds) — Congressional Bills; 2026-12-22T07:10:00+00:00
+- [H.R. 1919 (RFS) - Anti-CBDC Surveillance State Act](https://www.govinfo.gov/app/details/BILLS-119hr1919rfs) — Congressional Bills; 2026-12-22T07:10:00+00:00
+- [H.R. 6099 (RDS) - An Act To designate the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the "Wallie Howard Jr. Post Office Building".](https://www.govinfo.gov/app/details/BILLS-119hr6099rds) — Congressional Bills; 2026-12-22T07:09:00+00:00
+- [H.R. 8225 (RDS) - An Act To designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the "Sorensen-Estrada Post Office".](https://www.govinfo.gov/app/details/BILLS-119hr8225rds) — Congressional Bills; 2026-12-22T07:09:00+00:00
+- [H.R. 4283 (RDS) - An Act To designate the facility of the United States Postal Service located at 1157 West Mission Avenue in Escondido, California, as the "Captain E. Royce Williams Post Office Building".](https://www.govinfo.gov/app/details/BILLS-119hr4283rds) — Congressional Bills; 2026-12-22T07:09:00+00:00
+- [H.R. 8999 (RDS) - An Act To designate the facility of the United States Postal Service located at 324 Washington Avenue, Suite 1 in Grand Haven, Michigan, as the "Ell Thomas Simantz Post Office Building".](https://www.govinfo.gov/app/details/BILLS-119hr8999rds) — Congressional Bills; 2026-12-22T07:08:00+00:00
+- [H.R. 8419 (RDS) - An Act To designate the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the "Nancy Metayer Post Office Building".](https://www.govinfo.gov/app/details/BILLS-119hr8419rds) — Congressional Bills; 2026-12-22T07:08:00+00:00
+- [H.R. 8945 (RDS) - An Act To designate the facility of the United States Postal Service located at 86–014 Farrington Highway in Wai'anae, Hawai'i, as the "U.S. Representative Colleen Hanabusa Post Office Building".](https://www.govinfo.gov/app/details/BILLS-119hr8945rds) — Congressional Bills; 2026-12-22T07:08:00+00:00
+- [H.R. 9570 (RDS) - An Act To designate the facility of the United States Postal Service located at 117 West Lovett Street in Charlotte, Michigan, as the "Francis C. Flaherty Post Office Building".](https://www.govinfo.gov/app/details/BILLS-119hr9570rds) — Congressional Bills; 2026-12-22T07:07:00+00:00
 - [H.R. 9600 (EAS) - An Act to approve the location of a commemorative work for Thomas Paine, America’s indispensable and unsung Founding Father.](https://www.govinfo.gov/app/details/BILLS-119hr9600eas) — Congressional Bills; 2026-12-20T22:49:01+00:00
 - [H.R. 11519 (IH) - Tax Credit for Student Parents Act](https://www.govinfo.gov/app/details/BILLS-119hr11519ih) — Congressional Bills; 2026-12-20T06:01:00+00:00
 - [H.R. 9785 (RDS) - South Dakota Water Feasibility Studies Act](https://www.govinfo.gov/app/details/BILLS-119hr9785rds) — Congressional Bills; 2026-12-20T06:01:00+00:00
@@ -82,30 +183,6 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [H.R. 2252 (EAS) - North Dakota Trust Lands Completion Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr2252eas) — Congressional Bills; 2026-12-19T09:15:00+00:00
 - [H.R. 3937 (EAS) - An Act to provide for the conveyance of certain Federal land in Chequamegon-Nicolet National Forest, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-119hr3937eas) — Congressional Bills; 2026-12-19T09:15:00+00:00
 - [H.R. 1829 (EAS) - Apache County and Navajo County Conveyance Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr1829eas) — Congressional Bills; 2026-12-19T09:15:00+00:00
-- [H.R. 11095 (IH) - Developing Innovative Partnerships and Learning Opportunities that Motivate Achievement Act](https://www.govinfo.gov/app/details/BILLS-119hr11095ih) — Congressional Bills; 2026-12-19T06:47:00+00:00
-- [H.R. 11336 (IH) - Pets Over Profits Act](https://www.govinfo.gov/app/details/BILLS-119hr11336ih) — Congressional Bills; 2026-12-19T06:47:00+00:00
-- [H.R. 11345 (IH) - Plug-In Solar Pathway Act](https://www.govinfo.gov/app/details/BILLS-119hr11345ih) — Congressional Bills; 2026-12-19T06:46:00+00:00
-- [H.R. 11361 (IH) - Protecting Foster Youth Resources Act](https://www.govinfo.gov/app/details/BILLS-119hr11361ih) — Congressional Bills; 2026-12-19T06:46:00+00:00
-- [H.R. 11225 (IH) - _______ Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11225ih) — Congressional Bills; 2026-12-19T06:46:00+00:00
-- [H.R. 11343 (IH) - Work Permit Reform Act](https://www.govinfo.gov/app/details/BILLS-119hr11343ih) — Congressional Bills; 2026-12-19T06:46:00+00:00
-- [H.R. 11346 (IH) - D.C. Violent Crime Accountability Act](https://www.govinfo.gov/app/details/BILLS-119hr11346ih) — Congressional Bills; 2026-12-19T06:46:00+00:00
-- [H.R. 11353 (IH) - Summer Meals Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11353ih) — Congressional Bills; 2026-12-19T06:46:00+00:00
-- [H.R. 11341 (IH) - Home by 30 Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11341ih) — Congressional Bills; 2026-12-19T06:46:00+00:00
-- [H.R. 11347 (IH) - To amend the National and Community Service Act of 1990 to permit the reduction of service requirements with corresponding reductions in award amounts.](https://www.govinfo.gov/app/details/BILLS-119hr11347ih) — Congressional Bills; 2026-12-19T06:46:00+00:00
-- [H.R. 11349 (IH) - Disclosure of Supply Chain Vulnerabilities Act](https://www.govinfo.gov/app/details/BILLS-119hr11349ih) — Congressional Bills; 2026-12-19T06:46:00+00:00
-- [H.R. 11373 (RDS) - An Act To amend the Internal Revenue Code of 1986 to make corrections and clarifications relating to the SECURE 2.0 Act of 2022.](https://www.govinfo.gov/app/details/BILLS-119hr11373rds) — Congressional Bills; 2026-12-19T06:46:00+00:00
-- [H.R. 11339 (IH) - Data Center Tax Abuse Prevention Act](https://www.govinfo.gov/app/details/BILLS-119hr11339ih) — Congressional Bills; 2026-12-19T06:46:00+00:00
-- [H.R. 11360 (IH) - Humane Enforcement and Legal Protections for Separated Children Act](https://www.govinfo.gov/app/details/BILLS-119hr11360ih) — Congressional Bills; 2026-12-19T06:46:00+00:00
-- [H.R. 11344 (IH) - Voting Overseas Treated Equally for Servicemembers Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11344ih) — Congressional Bills; 2026-12-19T06:44:05+00:00
-- [H.R. 11351 (IH) - Fiscal Analysis by Income and Race Scoring Act](https://www.govinfo.gov/app/details/BILLS-119hr11351ih) — Congressional Bills; 2026-12-19T06:44:05+00:00
-- [H.R. 11348 (IH) - Biotechnology Scholarship-for-Service Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11348ih) — Congressional Bills; 2026-12-19T06:44:05+00:00
-- [H.R. 11350 (IH) - Protection from Abusive Passengers Act](https://www.govinfo.gov/app/details/BILLS-119hr11350ih) — Congressional Bills; 2026-12-19T06:44:05+00:00
-- [H.R. 11372 (IH) - Investment and Workforce for a Modernized Electrical Grid Act](https://www.govinfo.gov/app/details/BILLS-119hr11372ih) — Congressional Bills; 2026-12-19T06:44:05+00:00
-- [H.R. 11369 (IH) - Puerto Rico Self-Determination Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11369ih) — Congressional Bills; 2026-12-19T06:44:05+00:00
-- [H.R. 11367 (IH) - Protecting Postal Service in Disaster-Impacted Communities Act](https://www.govinfo.gov/app/details/BILLS-119hr11367ih) — Congressional Bills; 2026-12-19T06:44:05+00:00
-- [H.R. 11395 (IH) - To amend title 10, United States Code, to authorize the extension of the course of instruction of a cadet or midshipman at a military service academy, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-119hr11395ih) — Congressional Bills; 2026-12-19T06:43:09+00:00
-- [H.R. 9342 (RDS) - GPO Modernization Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr9342rds) — Congressional Bills; 2026-12-19T06:43:09+00:00
-- [H.R. 11380 (IH) - Delivering Americans Affordable Homes Act](https://www.govinfo.gov/app/details/BILLS-119hr11380ih) — Congressional Bills; 2026-12-19T06:43:09+00:00
 
 ## notice_published
 
@@ -218,8 +295,15 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 
 ## requires_semantic_review
 
-- [2026-12-21 - Web-TV - Web TV: SNB events](https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10) — Swiss National Bank; 2026-12-21T21:37:00+00:00
+- [Result of the 28-day Variable Rate Repo (VRR) auction held on December 22, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64235) — Reserve Bank of India; 2026-12-22T10:20:00+00:00
+- [Money Market Operations as on December 21, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64234) — Reserve Bank of India; 2026-12-22T09:00:00+00:00
+- [2026-12-22 - Web-TV - Web TV: SNB events](https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10) — Swiss National Bank; 2026-12-22T07:30:15+00:00
+- [Indicators for Core CPI](http://www.boj.or.jp/en/research/research_data/cpi/index.htm) — Bank of Japan; 2026-12-22T05:00:00+00:00
+- [Bank of Japan Accounts (December 20)](http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm) — Bank of Japan; 2026-12-22T01:00:00+00:00
+- [Statement by President Costa on the adoption by the US Congress of the MATCH Act](https://www.consilium.europa.eu/en/press/press-releases/2026/12/21/statement-by-president-costa-on-the-adoption-by-the-us-congress-of-the-match-act/) — Council of the European Union; 2026-12-21T21:49:00+00:00
+- [David Farber, Andrew Adderly, Michael Blaszczyk, Scott Freeze, Broad Street Capital Markets, LLC, and SRN Advisors, LLC](https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26727) — Securities and Exchange Commission; 2026-12-21T21:30:17+00:00
 - [ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES](https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/) — White House presidential actions; 2026-12-21T21:29:20+00:00
+- [Erectus Plus may be harmful due to hidden drug ingredients](http://www.fda.gov/drugs/medication-health-fraud-notifications/erectus-plus-may-be-harmful-due-hidden-drug-ingredients) — Food and Drug Administration — What's New: Drugs; 2026-12-21T21:21:10+00:00
 - [TECARTUS](http://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/tecartus) — Food and Drug Administration — What's New: Vaccines, Blood and Biologics; 2026-12-21T21:19:29+00:00
 - [Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm) — Federal Reserve Board; 2026-12-21T21:00:00+00:00
 - [Registered Outsourcing Facilities](http://www.fda.gov/drugs/human-drug-compounding/registered-outsourcing-facilities) — Food and Drug Administration — What's New: Drugs; 2026-12-21T20:17:45+00:00
@@ -238,6 +322,7 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [10 Facts about What FDA Does and Does Not Approve](http://www.fda.gov/consumers/consumer-updates/10-facts-about-what-fda-does-and-does-not-approve) — Food and Drug Administration — What's New: Drugs; 2026-12-21T17:08:48+00:00
 - [What Does FDA Approve? Part 2](http://www.fda.gov/consumers/consumer-updates/what-does-fda-approve-part-2) — Food and Drug Administration — What's New: Drugs; 2026-12-21T16:59:52+00:00
 - [SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme](https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million) — Securities and Exchange Commission; 2026-12-21T16:52:41+00:00
+- [Statement by the Commission on the adoption by the US Congress of the MATCH Act](https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2902) — European Commission press and decisions; 2026-12-21T16:36:54+00:00
 - [Product Recall: Malibu Hair and Scalp Protector sold via Amazon (2512-0189)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-malibu-hair-and-scalp-protector-sold-via-amazon-2512-0189) — Office for Product Safety and Standards; 2026-12-21T16:36:13+00:00
 - [Product Recall: Elegant Hibiscus Dropped Glaze Flower Stud Earrings (2609-0136)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-elegant-hibiscus-dropped-glaze-flower-stud-earrings-2609-0136) — Office for Product Safety and Standards; 2026-12-21T16:32:17+00:00
 - [Product Recall: Mountain Warehouse Exodus Kids Softshell Jacket (2612-0119)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-mountain-warehouse-exodus-kids-softshell-jacket-2612-0119) — Office for Product Safety and Standards; 2026-12-21T16:19:33+00:00
@@ -268,6 +353,22 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [Minutes of the Money Market Committee meeting – December 2026](https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026) — Bank of England; 2026-12-21T12:38:39+00:00
 - [Money Market Operations as on December 20, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64229) — Reserve Bank of India; 2026-12-21T12:10:00+00:00
 - [Money Market Operations as on December 19, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64228) — Reserve Bank of India; 2026-12-21T12:05:00+00:00
+- [7 Defendants Charged in Human Smuggling Scheme to Transport Illegal Aliens, Including Children, in Vehicles and Trailers](https://www.justice.gov/opa/pr/7-defendants-charged-human-smuggling-scheme-transport-illegal-aliens-including-children) — Department of Justice — RSS Feed; 2026-12-21T12:00:00+00:00
+- [Global Wound Care medical group enters $525 million settlement to resolve False Claims Act allegations](https://www.justice.gov/usao-edca/pr/global-wound-care-medical-group-enters-525-million-settlement-resolve-false-claims-act) — Department of Justice; 2026-12-21T12:00:00+00:00
+- [Billings man, California woman sentenced to prison in drug trafficking scheme](https://www.justice.gov/usao-mt/pr/billings-man-california-woman-sentenced-prison-drug-trafficking-scheme) — Department of Justice; 2026-12-21T12:00:00+00:00
+- [Fugitive Sentenced to 36 Months in Prison for Possessing Loaded Pistol](https://www.justice.gov/usao-dc/pr/fugitive-sentenced-36-months-prison-possessing-loaded-pistol) — Department of Justice; 2026-12-21T12:00:00+00:00
+- [D.C. Man Found Guilty of Fraud, Identity Theft, Car Theft and Narcotics Distribution](https://www.justice.gov/usao-dc/pr/dc-man-found-guilty-fraud-identity-theft-car-theft-and-narcotics-distribution) — Department of Justice; 2026-12-21T12:00:00+00:00
+- [Former South Naknek Tribal Administrator Indicted for Theft, Fraud, Money Laundering, Unauthorized Computer Access and Mailing a Threatening Communication](https://www.justice.gov/usao-ak/pr/former-south-naknek-tribal-administrator-indicted-theft-fraud-money-laundering) — Department of Justice; 2026-12-21T12:00:00+00:00
+- [Minneapolis Man Sentenced to 57 Months in Prison for Unlawful Possession of a Machine Gun](https://www.justice.gov/usao-mn/pr/minneapolis-man-sentenced-57-months-prison-unlawful-possession-machine-gun) — Department of Justice; 2026-12-21T12:00:00+00:00
+- [Billings woman sentenced to 5 years in prison for trafficking drugs from motel room](https://www.justice.gov/usao-mt/pr/billings-woman-sentenced-5-years-prison-trafficking-drugs-motel-room) — Department of Justice; 2026-12-21T12:00:00+00:00
+- [CEO Of San Jose Technology Company Pleads Guilty To Visa Fraud And PPP Fraud Charges](https://www.justice.gov/usao-ndca/pr/ceo-san-jose-technology-company-pleads-guilty-visa-fraud-and-ppp-fraud-charges) — Department of Justice; 2026-12-21T12:00:00+00:00
+- [Dallas man charged in armed robbery of armored truck employee servicing ATM](https://www.justice.gov/usao-ndtx/pr/dallas-man-charged-armed-robbery-armored-truck-employee-servicing-atm) — Department of Justice; 2026-12-21T12:00:00+00:00
+- [California Man and Woman Sentenced for Roles in $2.4 Million SNAP Fraud Conspiracy in Oregon](https://www.justice.gov/usao-or/pr/california-man-and-woman-sentenced-roles-24-million-snap-fraud-conspiracy-oregon) — Department of Justice; 2026-12-21T12:00:00+00:00
+- [Honduran National Unlawfully Residing in the United States Sentenced to Federal Prison for Trafficking Fentanyl in Portland](https://www.justice.gov/usao-or/pr/honduran-national-unlawfully-residing-united-states-sentenced-federal-prison-0) — Department of Justice; 2026-12-21T12:00:00+00:00
+- [California Man Charged with Trafficking Six Kilograms of Fentanyl to Oregon](https://www.justice.gov/usao-or/pr/california-man-charged-trafficking-six-kilograms-fentanyl-oregon) — Department of Justice; 2026-12-21T12:00:00+00:00
+- [Mexican National Unlawfully Residing in the United States Pleads Guilty to Trafficking Methamphetamine from California to Oregon](https://www.justice.gov/usao-or/pr/mexican-national-unlawfully-residing-united-states-pleads-guilty-trafficking-0) — Department of Justice; 2026-12-21T12:00:00+00:00
+- [Somerset Man Sentenced to 17 Years in Prison for Fentanyl and Heroin Distribution Leading to the Death of a Victim](https://www.justice.gov/usao-nj/pr/somerset-man-sentenced-17-years-prison-fentanyl-and-heroin-distribution-leading-death) — Department of Justice; 2026-12-21T12:00:00+00:00
+- [FTC Order Puts Private Equity Roll-up to Sleep by Requiring U.S. Anesthesia Partners to Unwind Acquisition Spree in Texas](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-puts-private-equity-roll-sleep-requiring-us-anesthesia-partners-unwind-acquisition-spree) — Federal Trade Commission — Press Releases; 2026-12-21T12:00:00+00:00
 - [US Department of Labor proposes rule to lower healthcare costs for small businesses through association health plans](http://www.dol.gov/newsroom/releases/ebsa/ebsa20261221) — Department of Labor; 2026-12-21T12:00:00+00:00
 - [Department of Justice Sues Rhode Island Drug Injection Site Operator](https://www.justice.gov/opa/pr/department-justice-sues-rhode-island-drug-injection-site-operator) — Department of Justice — RSS Feed; 2026-12-21T12:00:00+00:00
 - [12 Tren de Aragua Members Charged with Racketeering, Sex Trafficking, and Committing Over 25 Robberies Across the United States Following Homeland Security Task Force Investigation](https://www.justice.gov/opa/pr/12-tren-de-aragua-members-charged-racketeering-sex-trafficking-and-committing-over-25) — Department of Justice — RSS Feed; 2026-12-21T12:00:00+00:00
@@ -290,6 +391,7 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [Credit card summary - Reserve Bank of New Zealand](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbi1kQ3VTUVlGRW50N1FyQThBa3RHZTEzV2JSekZ0aHNsWnJnMmkybFl6RUtlS0tleXNHMXlLMUlYUW5oT2o5VkplTkJZWU1sMVE3U2ttWVRTRUpDdUwxNXRGdUQwWjlaeDQtSGV5QjJ5YzJoUDlIaFYwajc2MENSSE14TVhDWGkyN1R4VXdRZktiODlzWTRKd0hnSzF5OUlBTXFhUDBrUkJ0dURjZjBOaWcxci1HVEQwaGMzLWM4eTNTcG1xMXZzenNRN0poalZlSEdJ) — Reserve Bank of New Zealand (official-site news mirror); 2026-12-21T03:50:44+00:00
 - [(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality](http://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm) — Bank of Japan; 2026-12-21T02:00:00+00:00
 - [(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria](http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm) — Bank of Japan; 2026-12-21T02:00:00+00:00
+- [U.S.-Colombia Trade Deal Draws Praise from American Farmers, Producers, and Manufacturers](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/us-colombia-trade-deal-draws-praise-american-farmers-producers-and-manufacturers) — United States Trade Representative; 2026-12-21T00:00:00+00:00
 - [WTO and OECD issue updated reference bilateral dataset on trade in services](https://www.wto.org/english/news_e/news26_e/serv_21dec26_590_e.htm) — World Trade Organization disputes and decisions; 2026-12-21T00:00:00+00:00
 - [Philip R. Lane: The December 2026 monetary policy decision](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf) — European Central Bank; 2026-12-21T00:00:00+00:00
 - [Statistics on Securities Financing Transactions in Japan](http://www.boj.or.jp/en/statistics/bis/repo/index.htm) — Bank of Japan; 2026-12-20T23:50:00+00:00
@@ -300,24 +402,14 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [171 st Special SLBC Meeting for the State of Rajasthan](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64225) — Reserve Bank of India; 2026-12-19T17:25:00+00:00
 - [Statement by President von der Leyen on the attacks by Russia on commercial vessels in the Black sea](https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887) — European Commission press and decisions; 2026-12-19T14:10:22+00:00
 - [Nigerian National Charged with Three Counts of Naturalization Fraud](https://www.justice.gov/opa/pr/nigerian-national-charged-three-counts-naturalization-fraud) — Department of Justice; 2026-12-19T12:00:00+00:00
-- [organicgirl Recalls Limited Quantity of 16-ounce Baby Spring Mix due to Possible Health Risk](http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk) — Food and Drug Administration — Food Safety Recalls; 2026-12-19T05:00:00+00:00
-- [External Engagement with FDA](http://www.fda.gov/science-research/science-and-research-special-topics/external-engagement-fda) — Food and Drug Administration — What's New: Drugs; 2026-12-19T00:22:41+00:00
-- [Digital Health Technologies for Drug Development: Demonstration Projects](http://www.fda.gov/science-research/science-and-research-special-topics/digital-health-technologies-drug-development-demonstration-projects) — Food and Drug Administration — What's New: Drugs; 2026-12-19T00:22:38+00:00
-- [Digital Health Technologies (DHTs) for Drug Development](http://www.fda.gov/science-research/science-and-research-special-topics/digital-health-technologies-dhts-drug-development) — Food and Drug Administration — What's New: Drugs; 2026-12-19T00:22:35+00:00
-- [FDA Grants First Authorizations for Xylazine Detection Tests for Human Use](http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use) — Food and Drug Administration — Press Releases; 2026-12-18T22:34:36+00:00
 
 ## Source failures and coverage warnings
 
 - hk-hkma-public-press: ok; stale_feed_outside_requested_window
-- us-govinfo-bills: unchanged; feed_at_capacity_in_requested_window; snapshots may miss overflow
-- us-supreme-court-index: ok; stale_feed_outside_requested_window
-- us-sec-2476f14c28: ok; stale_feed_outside_requested_window
-- us-ftc-58b0383166: ok; stale_feed_outside_requested_window
-- us-ftc-ebb4359fb7: ok; stale_feed_outside_requested_window
+- us-govinfo-bills: ok; feed_at_capacity_in_requested_window; snapshots may miss overflow
+- us-supreme-court-index: unchanged; stale_feed_outside_requested_window
 - us-ftc-62f72b4a5d: ok; stale_feed_outside_requested_window
-- us-doj-b3d27e1dc3: parse_or_network_error; 
 - us-ofac-index: unchanged; tier3_reader_zero_matches; tier3_reader_zero_matches; HTML selector matched no publication links; not healthy zero activity
-- us-ustr-index: ok; stale_feed_outside_requested_window
 - us-fed-a12cd46677: ok; stale_feed_outside_requested_window
 - us-fed-7cfba7c4ca: ok; stale_feed_outside_requested_window
 - us-fed-1401ff4ff2: ok; stale_feed_outside_requested_window
@@ -331,27 +423,27 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - us-fda-1a1096082f: ok; stale_feed_outside_requested_window
 - us-fda-2d9c4fc2f9: ok; stale_feed_outside_requested_window
 - us-fda-3eaddf14de: ok; stale_feed_outside_requested_window
+- us-fda-2cdcdcca63: ok; stale_feed_outside_requested_window
+- us-fda-00e9311ef2: ok; stale_feed_outside_requested_window
 - us-fcc-685c5e7dd2: parse_or_network_error; 
 - us-osha-d8e445af0b: ok; stale_feed_outside_requested_window
 - us-nlrb-3db5e72bf9: ok; stale_feed_outside_requested_window
 - us-nlrb-7c63020d7d: ok; stale_feed_outside_requested_window
 - us-fmc-fe8f0538ae: unchanged; stale_feed_outside_requested_window
 - us-fhfa-index: ok; stale_feed_outside_requested_window
-- us-ca-oal-c1209cfd66: unchanged; stale_feed_outside_requested_window
-- eu-council-9d9e9444da: ok; stale_feed_outside_requested_window
+- us-ca-oal-c1209cfd66: ok; stale_feed_outside_requested_window
 - eu-court-1433471e58: ok; stale_feed_outside_requested_window
 - eu-ecb-fb5fd59aed: ok; stale_feed_outside_requested_window
-- ca-boc-4aa19b2183: ok; stale_feed_outside_requested_window
-- ca-boc-1f26bb2971: ok; stale_feed_outside_requested_window
+- ca-boc-4aa19b2183: unchanged; stale_feed_outside_requested_window
+- ca-boc-1f26bb2971: unchanged; stale_feed_outside_requested_window
 - ca-boc-4192a605ae: ok; stale_feed_outside_requested_window
-- ca-boc-5cc0603f1f: ok; stale_feed_outside_requested_window
-- ca-boc-1c9979e6ac: ok; stale_feed_outside_requested_window
-- ca-boc-e24c58f2d0: ok; stale_feed_outside_requested_window
-- ca-boc-cffefa81f7: ok; stale_feed_outside_requested_window
-- ca-boc-49364b93d8: ok; stale_feed_outside_requested_window
-- ca-boc-a5cb9e38c1: ok; stale_feed_outside_requested_window
+- ca-boc-5cc0603f1f: unchanged; stale_feed_outside_requested_window
+- ca-boc-1c9979e6ac: unchanged; stale_feed_outside_requested_window
+- ca-boc-e24c58f2d0: unchanged; stale_feed_outside_requested_window
+- ca-boc-cffefa81f7: unchanged; stale_feed_outside_requested_window
+- ca-boc-49364b93d8: unchanged; stale_feed_outside_requested_window
+- ca-boc-a5cb9e38c1: unchanged; stale_feed_outside_requested_window
 - au-rba-9e35f5f8d1: unchanged; stale_feed_outside_requested_window
-- jp-meti-index: ok; tier3_reader_zero_matches; listing_rendered_via_tier3_reader
 - jp-jftc-gnews: ok; stale_feed_outside_requested_window
 - ch-snb-4a868c4407: ok; stale_feed_outside_requested_window
 - se-riksbank-8ea6f8481e: ok; stale_feed_outside_requested_window
