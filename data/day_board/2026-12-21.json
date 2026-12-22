@@ -1,19 +1,18 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T21:48:10.877363-05:00",
+  "generated_at": "2026-12-22T02:42:49.948226-05:00",
   "overall": "PARTIAL",
-  "ranker_ready": false,
+  "ranker_ready": true,
   "blockers": [
     "MISSING General predict MD `01_daily/general/2026-12-21_predict.md` \u2014 missing",
     "MISSING News actions JSON `01_daily/news/2026-12-21_actions.json` \u2014 missing",
-    "MISSING Quote-page digest JSON (*_finviz_digest) `01_daily/news/2026-12-21_finviz_digest.json` \u2014 missing",
     "MISSING News judge MD `01_daily/news/2026-12-21_judge.md` \u2014 missing",
     "MISSING AB checklist enriched `data/ab_checklist/2026-12-21_ab_checklist_enriched.csv` \u2014 missing"
   ],
   "counts": {
-    "ok": 2,
+    "ok": 3,
     "partial": 3,
-    "fail": 3,
+    "fail": 2,
     "n": 8
   },
   "processes": [
@@ -86,11 +85,11 @@
       "key": "finviz",
       "name": "Finviz scrape",
       "yaml": "finviz_preopen_scrape.yml",
-      "status": "FAIL",
+      "status": "OK",
       "inputs_ready": true,
-      "n_req_ok": 0,
+      "n_req_ok": 1,
       "n_req": 1,
-      "n_opt_ok": 2,
+      "n_opt_ok": 3,
       "n_opt": 5,
       "files": [
         {
@@ -98,22 +97,29 @@
           "name": "Quote-page digest JSON (*_finviz_digest)",
           "path": "01_daily/news/2026-12-21_finviz_digest.json",
           "role": "required",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "OK",
+          "reason": "",
+          "size": 85814,
+          "said": "534 tickers \u00b7 112 signals \u00b7 top AON, AZO, BA, BSX, GEV, INTC, LHX, MU",
+          "bullets": [
+            "Aon Provides Update to Full-Year 2026 Guidance Following USI Acquisition",
+            "AutoZone 1st Quarter Total Company Same Store Sales Increase 3.7%; Domestic Same Store Sales Increase 3.5%; 1st Quarter EPS of $37.51",
+            "South Koreas Jeju Air to add eight Boeing jets"
+          ]
         },
         {
           "key": "digest_md",
           "name": "Quote-page digest MD (*_finviz_digest)",
           "path": "01_daily/news/2026-12-21_finviz_digest.md",
           "role": "optional",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "OK",
+          "reason": "",
+          "size": 10132,
+          "said": "Finviz Daily Digest \u2014 2026-12-21",
+          "bullets": [
+            "_Generated 2026-12-22T02:42:49.356089-05:00 \u00b7 export=data/exports/finviz_2026-12-08.csv \u00b7 ticker digests=534 \u00b7 high-signal=112_",
+            "Major indices (live quote page)"
+          ]
         },
         {
           "key": "market_digest_json",
@@ -163,8 +169,12 @@
           ]
         }
       ],
-      "said": "",
-      "bullets": []
+      "said": "534 tickers \u00b7 112 signals \u00b7 top AON, AZO, BA, BSX, GEV, INTC, LHX, MU",
+      "bullets": [
+        "Aon Provides Update to Full-Year 2026 Guidance Following USI Acquisition",
+        "AutoZone 1st Quarter Total Company Same Store Sales Increase 3.7%; Domestic Same Store Sales Increase 3.5%; 1st Quarter EPS of $37.51",
+        "South Koreas Jeju Air to add eight Boeing jets"
+      ]
     },
     {
       "key": "preopen",
@@ -172,7 +182,7 @@
       "yaml": "preopen_all.yml",
       "status": "PARTIAL",
       "inputs_ready": false,
-      "n_req_ok": 1,
+      "n_req_ok": 2,
       "n_req": 9,
       "n_opt_ok": 1,
       "n_opt": 14,
@@ -182,11 +192,15 @@
           "name": "Quote-page digest JSON (*_finviz_digest)",
           "path": "01_daily/news/2026-12-21_finviz_digest.json",
           "role": "input",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "OK",
+          "reason": "",
+          "size": 85814,
+          "said": "534 tickers \u00b7 112 signals \u00b7 top AON, AZO, BA, BSX, GEV, INTC, LHX, MU",
+          "bullets": [
+            "Aon Provides Update to Full-Year 2026 Guidance Following USI Acquisition",
+            "AutoZone 1st Quarter Total Company Same Store Sales Increase 3.7%; Domestic Same Store Sales Increase 3.5%; 1st Quarter EPS of $37.51",
+            "South Koreas Jeju Air to add eight Boeing jets"
+          ]
         },
         {
           "key": "in_market_digest",
@@ -321,8 +335,8 @@
           "role": "required",
           "status": "OK",
           "reason": "all_ok=False",
-          "size": 7593,
-          "said": "all_ok=False \u00b7 sectors 0/11 \u00b7 21 fail",
+          "size": 7588,
+          "said": "all_ok=False \u00b7 sectors 0/11 \u00b7 19 fail",
           "bullets": [
             "general_predict:missing",
             "events:missing",
@@ -346,11 +360,13 @@
           "name": "Grok review JSON",
           "path": "01_daily/2026-12-21_grok_review.json",
           "role": "required",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "OK",
+          "reason": "ok=False Grok returned an empty review",
+          "size": 308,
+          "said": "ok=False \u00b7 empty_review_reply (review)",
+          "bullets": [
+            "Grok returned an empty review"
+          ]
         },
         {
           "key": "sector_basic_materials",
@@ -489,7 +505,7 @@
       "name": "Label + weather",
       "yaml": "label_weather.yml",
       "status": "OK",
-      "inputs_ready": false,
+      "inputs_ready": true,
       "n_req_ok": 1,
       "n_req": 1,
       "n_opt_ok": 0,
@@ -500,11 +516,15 @@
           "name": "Quote-page digest JSON (*_finviz_digest)",
           "path": "01_daily/news/2026-12-21_finviz_digest.json",
           "role": "input",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "OK",
+          "reason": "",
+          "size": 85814,
+          "said": "534 tickers \u00b7 112 signals \u00b7 top AON, AZO, BA, BSX, GEV, INTC, LHX, MU",
+          "bullets": [
+            "Aon Provides Update to Full-Year 2026 Guidance Following USI Acquisition",
+            "AutoZone 1st Quarter Total Company Same Store Sales Increase 3.7%; Domestic Same Store Sales Increase 3.5%; 1st Quarter EPS of $37.51",
+            "South Koreas Jeju Air to add eight Boeing jets"
+          ]
         },
         {
           "key": "weather",
@@ -589,11 +609,15 @@
           "name": "Quote-page digest JSON (*_finviz_digest)",
           "path": "01_daily/news/2026-12-21_finviz_digest.json",
           "role": "input",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "OK",
+          "reason": "",
+          "size": 85814,
+          "said": "534 tickers \u00b7 112 signals \u00b7 top AON, AZO, BA, BSX, GEV, INTC, LHX, MU",
+          "bullets": [
+            "Aon Provides Update to Full-Year 2026 Guidance Following USI Acquisition",
+            "AutoZone 1st Quarter Total Company Same Store Sales Increase 3.7%; Domestic Same Store Sales Increase 3.5%; 1st Quarter EPS of $37.51",
+            "South Koreas Jeju Air to add eight Boeing jets"
+          ]
         },
         {
           "key": "dossiers",
@@ -664,11 +688,15 @@
           "name": "Quote-page digest JSON (*_finviz_digest)",
           "path": "01_daily/news/2026-12-21_finviz_digest.json",
           "role": "input",
-          "status": "MISSING",
-          "reason": "missing",
-          "size": 0,
-          "said": "missing",
-          "bullets": []
+          "status": "OK",
+          "reason": "",
+          "size": 85814,
+          "said": "534 tickers \u00b7 112 signals \u00b7 top AON, AZO, BA, BSX, GEV, INTC, LHX, MU",
+          "bullets": [
+            "Aon Provides Update to Full-Year 2026 Guidance Following USI Acquisition",
+            "AutoZone 1st Quarter Total Company Same Store Sales Increase 3.7%; Domestic Same Store Sales Increase 3.5%; 1st Quarter EPS of $37.51",
+            "South Koreas Jeju Air to add eight Boeing jets"
+          ]
         },
         {
           "key": "in_judge",
@@ -3031,6 +3059,38 @@
         }
       ],
       "preview": "keys: date, generated_at, timezone, source, source_url, archive_snapshot_ts, archive_snapshot_at, archive_url, clock_legal, clock_same_morning, clock_use, clock_legal_for \u00b7 # Finviz homepage market digest (close) \u2014 2026-12-21\n**Generated:** 2026-12-21T21:48:10.315030-05:00 (America/New_York)\n**Source:** `live`\n**Banner:** US stocks extended their four-day advance, led by Communication Services and tech, as the 10-year yield reached 5.01% with traders looking ahead to PCE and GDP data\n**Prior close:** SPX +0.66%  Nasdaq +0.52%  Dow +0.45%\n**SPX:** +0.66%  **Nasdaq:** +0.52%  **Dow:** +0.45%\n**Oil:** \u2014\n**CPI/Fed:** \u2014\n**Leaders:** GOOGL, META, MSFT, AVGO, VST, AMZN, GM, F, CARS, COF, ANT, AMD, NVDA, EBF, CTXR, ARKR, AVXL, RFIL\n**Next session:** housing no \u00b7 retail no \u00b7 Fed no\n**Earnings slate:** EBF, CTXR, ARKR, AVXL, RFIL\n**Geo/grain:** \u2014\n**Clock legal for:** 2026-12-22\n**Clock use:** `next_open`"
+    },
+    {
+      "key": "finviz_digest",
+      "title": "Finviz digest",
+      "date": "2026-12-21",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-22T02:42:49.513805-05:00",
+      "files": [
+        {
+          "path": "01_daily/news/2026-12-21_finviz_digest.json",
+          "ok": true,
+          "reason": "",
+          "size": 85814,
+          "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample"
+        },
+        {
+          "path": "01_daily/news/2026-12-21_finviz_digest.md",
+          "ok": true,
+          "reason": "",
+          "size": 10188,
+          "preview": "# Finviz Daily Digest \u2014 2026-12-21\n_Generated 2026-12-22T02:42:49.356089-05:00 \u00b7 export=data/exports/finviz_2026-12-08.csv \u00b7 ticker digests=534 \u00b7 high-signal=112_"
+        },
+        {
+          "path": "data/finviz/latest.csv",
+          "ok": true,
+          "reason": "",
+          "size": 5344484,
+          "preview": "5566 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAC\", \"AACG\", \"AACI\""
+        }
+      ],
+      "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample \u00b7 # Finviz Daily Digest \u2014 2026-12-21\n_Generated 2026-12-22T02:42:49.356089-05:00 \u00b7 export=data/exports/finviz_2026-12-08.csv \u00b7 ticker digests=534 \u00b7 high-signal=112_ \u00b7 5566 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAC\", \"AACG\", \"AACI\""
     }
   ],
   "href": {
