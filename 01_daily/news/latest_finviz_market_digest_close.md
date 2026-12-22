@@ -1,47 +1,46 @@
-# Finviz homepage market digest (close) — 2026-12-18
+# Finviz homepage market digest (close) — 2026-12-21
 
-**Generated:** 2026-12-18T19:34:01.569948-05:00 (America/New_York)
+**Generated:** 2026-12-21T21:48:10.315030-05:00 (America/New_York)
 **Source:** `live`
-**Banner:** US stocks closed higher for a third session as consumer confidence hit a 10‑month high and all S&P sectors advanced into triple‑witching expiration
-**Prior close:** SPX +1.46%  Nasdaq +1.92%  Dow +1.23%
-**SPX:** +1.46%  **Nasdaq:** +1.92%  **Dow:** +1.23%
+**Banner:** US stocks extended their four-day advance, led by Communication Services and tech, as the 10-year yield reached 5.01% with traders looking ahead to PCE and GDP data
+**Prior close:** SPX +0.66%  Nasdaq +0.52%  Dow +0.45%
+**SPX:** +0.66%  **Nasdaq:** +0.52%  **Dow:** +0.45%
 **Oil:** —
 **CPI/Fed:** —
-**Leaders:** AAPL, MSFT, MU, SNDK, NKE, ANT, CRWD, BB, CCL, NCLH, ATPC, PRGS
-**Next session:** housing no · retail no · Fed yes
-**Earnings slate:** —
+**Leaders:** GOOGL, META, MSFT, AVGO, VST, AMZN, GM, F, CARS, COF, ANT, AMD, NVDA, EBF, CTXR, ARKR, AVXL, RFIL
+**Next session:** housing no · retail no · Fed no
+**Earnings slate:** EBF, CTXR, ARKR, AVXL, RFIL
 **Geo/grain:** —
-**Clock legal for:** 2026-12-21
+**Clock legal for:** 2026-12-22
 **Clock use:** `next_open`
 
 ## Clock
 
-Live post-close answer-key (~16:05 ET). **Legal for the NEXT session open only** (`clock_legal_for` = 2026-12-21) — **NOT** the same morning. `clock_use` is always `next_open`. File is `*_finviz_market_digest_close.*`; the same_morning warm-up file is left untouched.
+Live post-close answer-key (~16:05 ET). **Legal for the NEXT session open only** (`clock_legal_for` = 2026-12-22) — **NOT** the same morning. `clock_use` is always `next_open`. File is `*_finviz_market_digest_close.*`; the same_morning warm-up file is left untouched.
 
 Homepage `$MARKET` prose — **not** `YYYY-MM-DD_finviz_digest.md` (quote-page headlines + ticker blurbs). Capture only. Not wired into tape_anchor / predict / #210.
 
 ## Theme Radar
 
-- **Prior close:** SPX +1.46% · Nasdaq +1.92% · Dow +1.23%
+- **Prior close:** SPX +0.66% · Nasdaq +0.52% · Dow +0.45%
 - **Oil:** —
 - **CPI / Fed-odds:** —
-- **Named leaders:** AAPL, MSFT, MU, SNDK, NKE, ANT, CRWD, BB, CCL, NCLH, ATPC, PRGS
-- **Next-session calendar:** housing no · retail no · Fed yes
-  - The S&P 500 ($SPX) rose 1.46% to 7,301.33, the Dow Jones ($DJI) gained 1.23% (600.84 points) to 49,574.63, and the Nasdaq ($COMP) climbed 1.92% to 24,888.18, marking the best three-day advance for the S&P and Nasdaq ($COMP) since April 2025 and lifting them 5.9% and 7.7% from Tuesday’s close, with the Nasdaq ($COMP) exiting correction territory.
-- **Earnings slate:** —
+- **Named leaders:** GOOGL, META, MSFT, AVGO, VST, AMZN, GM, F, CARS, COF, ANT, AMD, NVDA, EBF, CTXR, ARKR, AVXL, RFIL
+- **Next-session calendar:** housing no · retail no · Fed no
+- **Earnings slate:** EBF, CTXR, ARKR, AVXL, RFIL
 - **Geo / grain:** —
 
 ## Narrative
 
-**US stocks closed higher for a third session as consumer confidence hit a 10‑month high and all S&P sectors advanced into triple‑witching expiration**
+**US stocks extended their four-day advance, led by Communication Services and tech, as the 10-year yield reached 5.01% with traders looking ahead to PCE and GDP data**
 
-- The S&P 500 ($SPX) rose 1.46% to 7,301.33, the Dow Jones ($DJI) gained 1.23% (600.84 points) to 49,574.63, and the Nasdaq ($COMP) climbed 1.92% to 24,888.18, marking the best three-day advance for the S&P and Nasdaq ($COMP) since April 2025 and lifting them 5.9% and 7.7% from Tuesday’s close, with the Nasdaq ($COMP) exiting correction territory.
-- Triple‑witching options expiration coincided with improving risk appetite after US consumer confidence hit a 10‑month high, beating forecasts.
-- All 11 S&P 500 ($SPX) sectors advanced, led by communication services up about 3.8%, with technology buoyed by Apple (AAPL) rising roughly 2.8% and Microsoft (MSFT) up 3.0%.
-- Micron Technology (MU) fell 6.22% to $806.37 despite a record quarterly revenue beat of $63.61 billion, as management’s warnings on US export curbs, weaker China demand, and data‑center limits overshadowed results and dragged Sandisk (SNDK) down 4.38%.
-- Nike (NKE) slid 6.65% after its CFO warned of a $4 billion revenue loss over the next 12 months and quarterly revenue fell 11%, with China softness and planned cost cuts cited.
-- Anthropic (ANT) jumped 12.8% to $155.07, pushing its market value above $2 trillion in its final session before joining the Nasdaq ($COMP)‑100.
-- CrowdStrike (CRWD) gained 5.8% after Wells Fargo raised its price target in a 2027 software-sector outlook, while BlackBerry (BB) rallied about 8.6% after reporting fiscal Q3 revenue of $163.7 million and raising its FY2027 outlook.
-- New York Fed President John Williams said AI‑driven inflation pressures would likely require higher interest rates.
-- Carnival (CCL)’s earnings beat lifted Norwegian Cruise Line Holdings (NCLH) by about 7.0%.
-- Small-cap ATPC (ATPC) surged more than 40% after hours after seeking to withdraw its $200 million S-3 shelf registration, while Progress Software (PRGS) dropped about 22% on weak preliminary results.
+- The S&P 500 ($SPX) rose 0.66% to 7,349.16, the Dow Jones Industrial Average ($DJI) gained 0.45% (225 points) to 49,799.83, and the Nasdaq Composite ($COMP) added 0.52% to 25,017.28, marking the S&P 500 ($SPX)’s best four-day run since April 2025
+- Communication Services climbed 1.95% while technology and energy shares advanced, whereas consumer staples lagged with a 2.11% decline
+- Alphabet (GOOGL) gained 2.72% after launching its Gemini Helium AI model, with Meta Platforms (META) up about 1.4%, Microsoft (MSFT) up 1.46%, and Broadcom (AVGO) up 2.24% helping drive the tech-focused rally
+- Vistra (VST) climbed more than 6% after announcing a nuclear energy partnership with Amazon (AMZN), contributing to strength in the energy sector
+- General Motors (GM) jumped 7.4% and Ford (F) rose 5.6%, bolstering the consumer discretionary sector
+- Cars.com (CARS) surged 32% after Capital One (COF) agreed to acquire the company for roughly $993 million
+- Anthropic (ANT) fell 4.2% after saying it will restrict Claude’s LLM-pretraining research and delay its next major training run by at least six weeks to strengthen safeguards
+- Advanced Micro Devices (AMD) slipped 1.54% amid semiconductor sector weakness after the House passed AI chip export control legislation following the Nvidia (NVDA) scandal
+- The 10-year Treasury yield (@10Y) rose to 5.01%, adding pressure to rate-sensitive pockets of the market
+- After-hours earnings from Ennis (EBF), Citius Pharmaceuticals (CTXR), ARKR (ARKR), AVXL (AVXL), and RFIL (RFIL) were mixed, with ARKR (ARKR) up about 8% and RFIL (RFIL) down about 10% in extended trading, while no major index constituents moved more than 2% as investors looked ahead to Wednesday’s PCE inflation and GDP reports in a holiday-shortened week
