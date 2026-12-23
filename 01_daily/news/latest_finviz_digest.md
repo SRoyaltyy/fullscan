@@ -1,12 +1,12 @@
-# Finviz Daily Digest — 2026-12-21
+# Finviz Daily Digest — 2026-12-22
 
-_Generated 2026-12-22T02:42:49.356089-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
+_Generated 2026-12-23T02:24:16.485233-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
 
 ## Major indices (live quote page)
 
-- **S&P 500 (SPY)**: S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally  NVDA, ANT, DKNG, AMZN, UBER In Focus
-- **Nasdaq-100 (QQQ)**: 4 Big ETF Takeaways as 2026 Comes to a Close
-- **Dow Jones (DIA)**: S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally  NVDA, ANT, DKNG, AMZN, UBER In Focus
+- **S&P 500 (SPY)**: S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data  NVDA, SPCX, BAC, INFQ, COHR In Focus
+- **Nasdaq-100 (QQQ)**: S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data  NVDA, SPCX, BAC, INFQ, COHR In Focus
+- **Dow Jones (DIA)**: S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data  NVDA, SPCX, BAC, INFQ, COHR In Focus
 - **Russell 2000 (IWM)**: Autocallable ETFs: 15% Yields, But What's the Catch?
 
 ## High-signal ticker digests (ranked)
