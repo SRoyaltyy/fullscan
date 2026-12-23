@@ -1,46 +1,47 @@
-# Finviz homepage market digest (close) — 2026-12-21
+# Finviz homepage market digest (close) — 2026-12-22
 
-**Generated:** 2026-12-21T21:48:10.315030-05:00 (America/New_York)
+**Generated:** 2026-12-22T20:31:19.643289-05:00 (America/New_York)
 **Source:** `live`
-**Banner:** US stocks extended their four-day advance, led by Communication Services and tech, as the 10-year yield reached 5.01% with traders looking ahead to PCE and GDP data
-**Prior close:** SPX +0.66%  Nasdaq +0.52%  Dow +0.45%
-**SPX:** +0.66%  **Nasdaq:** +0.52%  **Dow:** +0.45%
-**Oil:** —
-**CPI/Fed:** —
-**Leaders:** GOOGL, META, MSFT, AVGO, VST, AMZN, GM, F, CARS, COF, ANT, AMD, NVDA, EBF, CTXR, ARKR, AVXL, RFIL
-**Next session:** housing no · retail no · Fed no
-**Earnings slate:** EBF, CTXR, ARKR, AVXL, RFIL
+**Banner:** US stocks closed lower as new chip export controls and Nvidia downgrade weighed on semiconductors while energy climbed ahead of key PCE inflation data
+**Prior close:** SPX -0.42%  Nasdaq -1.08%  Dow -0.04%
+**SPX:** -0.42%  **Nasdaq:** -1.08%  **Dow:** -0.04%
+**Oil:** WTI crude $84.34
+**CPI/Fed:** 8.0% cut (8%-9% and cut)
+**Leaders:** SPGI, NVDA, AMD, AVGO, AMAT, MU, CDNS, COHR, EXE, EQT, GILD, PAYX, KBH
+**Next session:** housing no · retail no · Fed yes
+**Earnings slate:** —
 **Geo/grain:** —
-**Clock legal for:** 2026-12-22
+**Clock legal for:** 2026-12-23
 **Clock use:** `next_open`
 
 ## Clock
 
-Live post-close answer-key (~16:05 ET). **Legal for the NEXT session open only** (`clock_legal_for` = 2026-12-22) — **NOT** the same morning. `clock_use` is always `next_open`. File is `*_finviz_market_digest_close.*`; the same_morning warm-up file is left untouched.
+Live post-close answer-key (~16:05 ET). **Legal for the NEXT session open only** (`clock_legal_for` = 2026-12-23) — **NOT** the same morning. `clock_use` is always `next_open`. File is `*_finviz_market_digest_close.*`; the same_morning warm-up file is left untouched.
 
 Homepage `$MARKET` prose — **not** `YYYY-MM-DD_finviz_digest.md` (quote-page headlines + ticker blurbs). Capture only. Not wired into tape_anchor / predict / #210.
 
 ## Theme Radar
 
-- **Prior close:** SPX +0.66% · Nasdaq +0.52% · Dow +0.45%
-- **Oil:** —
-- **CPI / Fed-odds:** —
-- **Named leaders:** GOOGL, META, MSFT, AVGO, VST, AMZN, GM, F, CARS, COF, ANT, AMD, NVDA, EBF, CTXR, ARKR, AVXL, RFIL
-- **Next-session calendar:** housing no · retail no · Fed no
-- **Earnings slate:** EBF, CTXR, ARKR, AVXL, RFIL
+- **Prior close:** SPX -0.42% · Nasdaq -1.08% · Dow -0.04%
+- **Oil:** WTI crude $84.34
+- **CPI / Fed-odds:** 8.0% cut (8%-9% and cut)
+- **Named leaders:** SPGI, NVDA, AMD, AVGO, AMAT, MU, CDNS, COHR, EXE, EQT, GILD, PAYX, KBH
+- **Next-session calendar:** housing no · retail no · Fed yes
+  - KB Home (KBH) missed earnings estimates and deferred its fiscal 2027 outlook until March on a weak first-quarter outlook, with shares falling about 3.3% in extended trading, while traders looked ahead to Wednesday’s release of the Fed’s preferred PCE inflation gauge.
+- **Earnings slate:** —
 - **Geo / grain:** —
 
 ## Narrative
 
-**US stocks extended their four-day advance, led by Communication Services and tech, as the 10-year yield reached 5.01% with traders looking ahead to PCE and GDP data**
+**US stocks closed lower as new chip export controls and Nvidia downgrade weighed on semiconductors while energy climbed ahead of key PCE inflation data**
 
-- The S&P 500 ($SPX) rose 0.66% to 7,349.16, the Dow Jones Industrial Average ($DJI) gained 0.45% (225 points) to 49,799.83, and the Nasdaq Composite ($COMP) added 0.52% to 25,017.28, marking the S&P 500 ($SPX)’s best four-day run since April 2025
-- Communication Services climbed 1.95% while technology and energy shares advanced, whereas consumer staples lagged with a 2.11% decline
-- Alphabet (GOOGL) gained 2.72% after launching its Gemini Helium AI model, with Meta Platforms (META) up about 1.4%, Microsoft (MSFT) up 1.46%, and Broadcom (AVGO) up 2.24% helping drive the tech-focused rally
-- Vistra (VST) climbed more than 6% after announcing a nuclear energy partnership with Amazon (AMZN), contributing to strength in the energy sector
-- General Motors (GM) jumped 7.4% and Ford (F) rose 5.6%, bolstering the consumer discretionary sector
-- Cars.com (CARS) surged 32% after Capital One (COF) agreed to acquire the company for roughly $993 million
-- Anthropic (ANT) fell 4.2% after saying it will restrict Claude’s LLM-pretraining research and delay its next major training run by at least six weeks to strengthen safeguards
-- Advanced Micro Devices (AMD) slipped 1.54% amid semiconductor sector weakness after the House passed AI chip export control legislation following the Nvidia (NVDA) scandal
-- The 10-year Treasury yield (@10Y) rose to 5.01%, adding pressure to rate-sensitive pockets of the market
-- After-hours earnings from Ennis (EBF), Citius Pharmaceuticals (CTXR), ARKR (ARKR), AVXL (AVXL), and RFIL (RFIL) were mixed, with ARKR (ARKR) up about 8% and RFIL (RFIL) down about 10% in extended trading, while no major index constituents moved more than 2% as investors looked ahead to Wednesday’s PCE inflation and GDP reports in a holiday-shortened week
+- The S&P 500 ($SPX) fell 0.42% to 7,318.07, the Nasdaq Composite ($COMP) lost 1.08% to 24,745.98, the Dow Jones Industrial Average ($DJI) slipped 0.04% to 49,781.23, and the Russell 2000 (IWM) declined 0.70% to 2,676.87, ending four-day winning streaks for the Nasdaq and Dow.
+- Congress passed chip export-control legislation restricting advanced AI chips and related equipment to China, with the House approving the bill 331-0 and sending it to President Trump’s desk, pressuring semiconductor stocks.
+- S&P Global Ratings (SPGI) cut Nvidia (NVDA)’s credit rating to AA- with a negative outlook, and Nvidia (NVDA) shares fell 4.6% on the day.
+- Semiconductor names sold off broadly, with AMD (AMD) down 5.8%, Broadcom (AVGO) off 2.7%, Applied Materials (AMAT) sliding 5.6%, Micron (MU) losing 3.3%, and design and optics stocks Cadence Design Systems (CDNS) and Coherent (COHR) tumbling 13.9% and 12.6%, respectively, leaving the chip group down about 4.6%.
+- Despite weakness in large-cap tech, nine of 11 S&P 500 ($SPX) sectors finished higher, led by Energy up roughly 1.5–1.8% with WTI crude (@CL) around $84.34 per barrel, lifting Expand Energy (EXE) 4.96% and EQT (EQT) 4.4%.
+- Consumer staples and real estate sectors also advanced, and overall market breadth showed more stocks rising than falling.
+- Gilead Sciences (GILD) gained 3.8% after the FDA approved a new cancer therapy.
+- US consumer confidence weakened as the Conference Board’s index fell to 92.2 in December versus expectations of 101.6 amid the equity selloff.
+- Paychex (PAYX) raised its fiscal 2027 adjusted EPS growth outlook to 8%-9% and cut its Management Solutions revenue growth outlook to 4%-4.5%.
+- KB Home (KBH) missed earnings estimates and deferred its fiscal 2027 outlook until March on a weak first-quarter outlook, with shares falling about 3.3% in extended trading, while traders looked ahead to Wednesday’s release of the Fed’s preferred PCE inflation gauge.
