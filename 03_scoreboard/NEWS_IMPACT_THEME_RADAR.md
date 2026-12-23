@@ -21,12 +21,12 @@ Rubric hit rates count a call only when q5=impulse, direction in {up, down}, tra
 | non-weather | 35053 |
 | reaction-in-title (killed by the router) | 1462 |
 | impulse + up/down + listed | 18254 |
-| graded articles 0-1d | 2151 |
-| graded articles 2d | 2147 |
-| graded articles 3d | 2147 |
-| graded articles 4d | 2146 |
-| graded articles 5d | 2145 |
-| graded articles 1-4w | 13313 |
+| graded articles 0-1d | 2153 |
+| graded articles 2d | 2150 |
+| graded articles 3d | 2150 |
+| graded articles 4d | 2149 |
+| graded articles 5d | 2148 |
+| graded articles 1-4w | 13316 |
 
 ## Hit rates
 
@@ -34,12 +34,12 @@ Rubric column skips long-horizon classes on 0-1d and 2-5d. Broad column keeps th
 
 | horizon | rubric hits | rubric n | rubric rate | broad hits | broad n | broad rate |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 0-1d | 1930 | 3910 | 1930/3910 = 49.4% | 9755 | 19922 | 9755/19922 = 49.0% |
-| 2d | 1879 | 3903 | 1879/3903 = 48.1% | 9923 | 19908 | 9923/19908 = 49.8% |
-| 3d | 1815 | 3903 | 1815/3903 = 46.5% | 9878 | 19906 | 9878/19906 = 49.6% |
-| 4d | 1836 | 3901 | 1836/3901 = 47.1% | 9890 | 19901 | 9890/19901 = 49.7% |
-| 5d | 1862 | 3899 | 1862/3899 = 47.8% | 9833 | 19893 | 9833/19893 = 49.4% |
-| 1-4w | 9070 | 19315 | 9070/19315 = 47.0% | — | — | — |
+| 0-1d | 1931 | 3912 | 1931/3912 = 49.4% | 9757 | 19925 | 9757/19925 = 49.0% |
+| 2d | 1881 | 3906 | 1881/3906 = 48.2% | 9925 | 19912 | 9925/19912 = 49.8% |
+| 3d | 1817 | 3906 | 1817/3906 = 46.5% | 9880 | 19910 | 9880/19910 = 49.6% |
+| 4d | 1838 | 3904 | 1838/3904 = 47.1% | 9892 | 19905 | 9892/19905 = 49.7% |
+| 5d | 1864 | 3902 | 1864/3902 = 47.8% | 9835 | 19897 | 9835/19897 = 49.4% |
+| 1-4w | 9072 | 19318 | 9072/19318 = 47.0% | — | — | — |
 
 ## Convergence / clash ledger
 
@@ -59,7 +59,7 @@ Hit rates grade the entity once per session. Converge uses that side. Clash uses
 
 | bucket | 0-1d | 2d | 3d | 4d | 5d |
 | --- | --- | --- | --- | --- | --- |
-| singleton | 973/2044 = 47.6% | 1005/2044 = 49.2% | 983/2044 = 48.1% | 989/2043 = 48.4% | 1008/2042 = 49.4% |
+| singleton | 974/2046 = 47.6% | 1006/2046 = 49.2% | 984/2046 = 48.1% | 990/2045 = 48.4% | 1009/2044 = 49.4% |
 | converge | 108/209 = 51.7% | 90/209 = 43.1% | 97/209 = 46.4% | 94/209 = 45.0% | 96/209 = 45.9% |
 | clash | 6/17 = 35.3% | 8/17 = 47.1% | 11/17 = 64.7% | 6/17 = 35.3% | 6/17 = 35.3% |
 
@@ -99,8 +99,8 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 
 ### 0-1d
 
-- ≥5% and <10%: **1074**
-- ≥10%: **586**
+- ≥5% and <10%: **1075**
+- ≥10%: **587**
 
 | threshold | ticker | date | ret | class | title |
 | --- | --- | --- | ---: | --- | --- |
@@ -129,12 +129,12 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | ≥10% | MDXH | 2026-08-14 | +32.89% | print_vs_priced | MDxHealth S.A. Q2 2026 Earnings Call Summary |
 | ≥10% | ALGS | 2026-08-06 | +31.82% | print_vs_priced | Aligos Therapeutics Reports Recent Business Progress and Second Quarter 2026 Financial Results |
 | ≥10% | BDSX | 2026-11-06 | -31.32% | print_vs_priced | Biodesix Announces Third Quarter 2026 Results and Highlights |
-| … | | | | | 1635 more in the JSON |
+| … | | | | | 1637 more in the JSON |
 
 ### 2d
 
 - ≥5% and <10%: **1955**
-- ≥10%: **1268**
+- ≥10%: **1269**
 
 | threshold | ticker | date | ret | class | title |
 | --- | --- | --- | ---: | --- | --- |
@@ -163,12 +163,12 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | ≥10% | ABCL | 2026-08-06 | +61.31% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | ABCL | 2026-08-06 | +61.31% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | PMI | 2026-08-20 | +60.31% | print_vs_priced | Picard Medical Reports Second Quarter 2026 Financial Results |
-| … | | | | | 3198 more in the JSON |
+| … | | | | | 3199 more in the JSON |
 
 ### 3d
 
 - ≥5% and <10%: **2092**
-- ≥10%: **1546**
+- ≥10%: **1547**
 
 | threshold | ticker | date | ret | class | title |
 | --- | --- | --- | ---: | --- | --- |
@@ -197,12 +197,12 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | ≥10% | ABCL | 2026-08-06 | +68.57% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | ABCL | 2026-08-06 | +68.57% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | ABCL | 2026-08-06 | +68.57% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
-| … | | | | | 3613 more in the JSON |
+| … | | | | | 3614 more in the JSON |
 
 ### 4d
 
 - ≥5% and <10%: **2222**
-- ≥10%: **1801**
+- ≥10%: **1803**
 
 | threshold | ticker | date | ret | class | title |
 | --- | --- | --- | ---: | --- | --- |
@@ -231,12 +231,12 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | ≥10% | ABCL | 2026-08-06 | +78.84% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | ABCL | 2026-08-06 | +78.84% | guidance | AbCellera Biologics Inc (ABCL) (Q2 2026) Earnings Call Highlights: Strong Pipeline Progress and ... |
 | ≥10% | SECZ | 2026-09-18 | +77.36% | market_structure | Robinhood Rises as the SEC Clears Tokenized Stocks |
-| … | | | | | 3998 more in the JSON |
+| … | | | | | 4000 more in the JSON |
 
 ### 5d
 
 - ≥5% and <10%: **2361**
-- ≥10%: **1981**
+- ≥10%: **1983**
 
 | threshold | ticker | date | ret | class | title |
 | --- | --- | --- | ---: | --- | --- |
@@ -265,7 +265,7 @@ Same direction as the call and |forward return| at the threshold. 5% rows are �
 | ≥10% | SSG | 2026-09-01 | +82.03% | print_vs_priced | Shaver Shop Group Ltd (ASX:SSG) (FY 2026) Earnings Call Highlights: Record Sales and Margins ... |
 | ≥10% | ZJYL | 2026-11-03 | +80.69% | peer_spill | Jin Medical Supports the 12th Jiangsu Provincial Games for Persons with Disabilities with Professional Wheelch |
 | ≥10% | PARA | 2026-11-04 | -77.50% | dilution | Parabolic Technologies, Inc. Announces Pricing of $13.5 Million Underwritten Public Offering |
-| … | | | | | 4317 more in the JSON |
+| … | | | | | 4319 more in the JSON |
 
 ## AMRX
 
