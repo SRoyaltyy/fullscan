@@ -5,19 +5,19 @@
   "run_id": "51312569217",
   "model": "deepseek",
   "started_at": "2026-12-23T05:53:55-05:00",
-  "updated_at": "2026-12-23T05:53:56-05:00",
-  "heartbeat_at": "2026-12-23T05:53:56-05:00",
+  "updated_at": "2026-12-23T05:54:02-05:00",
+  "heartbeat_at": "2026-12-23T05:54:02-05:00",
   "stages": [
     {
       "name": "outcome",
-      "state": "running",
+      "state": "skipped",
       "started_at": "2026-12-23T05:53:56-05:00",
-      "ended_at": "",
+      "ended_at": "2026-12-23T05:54:02-05:00",
       "heartbeat_at": "2026-12-23T05:53:56-05:00",
       "done": 1,
       "total": 1,
       "model": "deepseek",
-      "error": ""
+      "error": "morning window"
     },
     {
       "name": "horizon",
