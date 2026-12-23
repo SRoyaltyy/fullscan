@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T20:31:19.643289-05:00",
+  "timezone": "America/New_York",
+  "source": "live",
+  "source_url": "https://finviz.com/",
+  "archive_snapshot_ts": null,
+  "archive_snapshot_at": null,
+  "archive_url": null,
+  "clock_legal": true,
+  "clock_same_morning": false,
+  "clock_use": "next_open",
+  "clock_legal_for": "2026-12-23",
+  "capture_slot": "close",
+  "clock_rule": "Live post-close answer-key (~16:05 ET). Always next_open for the NEXT session (2026-12-23) — never same_morning. Writes *_finviz_market_digest_close.* only. Capture only — not tape_anchor / predict / #210.",
+  "kind": "finviz_homepage_market_digest_close",
+  "represents": "Finviz homepage post-close answer-key. clock_use is always next_open; clock_legal_for is the next NYSE session. Lives at *_finviz_market_digest_close.*. Does not replace the same_morning warm-up file. Not quote-page ticker blurbs.",
+  "error": null,
+  "headline": "US stocks closed lower as new chip export controls and Nvidia downgrade weighed on semiconductors while energy climbed ahead of key PCE inflation data",
+  "raw_text": "- The S&P 500 ($SPX) fell 0.42% to 7,318.07, the Nasdaq Composite ($COMP) lost 1.08% to 24,745.98, the Dow Jones Industrial Average ($DJI) slipped 0.04% to 49,781.23, and the Russell 2000 (IWM) declined 0.70% to 2,676.87, ending four-day winning streaks for the Nasdaq and Dow.\n- Congress passed chip export-control legislation restricting advanced AI chips and related equipment to China, with the House approving the bill 331-0 and sending it to President Trump’s desk, pressuring semiconductor stocks.\n- S&P Global Ratings (SPGI) cut Nvidia (NVDA)’s credit rating to AA- with a negative outlook, and Nvidia (NVDA) shares fell 4.6% on the day.\n- Semiconductor names sold off broadly, with AMD (AMD) down 5.8%, Broadcom (AVGO) off 2.7%, Applied Materials (AMAT) sliding 5.6%, Micron (MU) losing 3.3%, and design and optics stocks Cadence Design Systems (CDNS) and Coherent (COHR) tumbling 13.9% and 12.6%, respectively, leaving the chip group down about 4.6%.\n- Despite weakness in large-cap tech, nine of 11 S&P 500 ($SPX) sectors finished higher, led by Energy up roughly 1.5–1.8% with WTI crude (@CL) around $84.34 per barrel, lifting Expand Energy (EXE) 4.96% and EQT (EQT) 4.4%.\n- Consumer staples and real estate sectors also advanced, and overall market breadth showed more stocks rising than falling.\n- Gilead Sciences (GILD) gained 3.8% after the FDA approved a new cancer therapy.\n- US consumer confidence weakened as the Conference Board’s index fell to 92.2 in December versus expectations of 101.6 amid the equity selloff.\n- Paychex (PAYX) raised its fiscal 2027 adjusted EPS growth outlook to 8%-9% and cut its Management Solutions revenue growth outlook to 4%-4.5%.\n- KB Home (KBH) missed earnings estimates and deferred its fiscal 2027 outlook until March on a weak first-quarter outlook, with shares falling about 3.3% in extended trading, while traders looked ahead to Wednesday’s release of the Fed’s preferred PCE inflation gauge.",
+  "raw_summary_md": "- The **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) fell 0.42% to 7,318.07, the **Nasdaq Composite** ([$COMP](https://finviz.com/index/COMP?p=d)) lost 1.08% to 24,745.98, the **Dow Jones Industrial Average** ([$DJI](https://finviz.com/index/DJI?p=d)) slipped 0.04% to 49,781.23, and the **Russell 2000** ([IWM](https://finviz.com/quote?t=IWM)) declined 0.70% to 2,676.87, **ending four-day winning streaks** for the Nasdaq and Dow.\n- Congress passed **chip export-control legislation** restricting advanced AI chips and related equipment to China, with the House approving the bill 331-0 and sending it to President Trump’s desk, pressuring semiconductor stocks.\n- **S&P Global Ratings** ([SPGI](https://finviz.com/quote?t=SPGI)) cut **Nvidia** ([NVDA](https://finviz.com/quote?t=NVDA))’s credit rating to **AA-** with a negative outlook, and **Nvidia** ([NVDA](https://finviz.com/quote?t=NVDA)) shares fell **4.6%** on the day.\n- Semiconductor names sold off broadly, with **AMD** ([AMD](https://finviz.com/quote?t=AMD)) down 5.8%, **Broadcom** ([AVGO](https://finviz.com/quote?t=AVGO)) off 2.7%, **Applied Materials** ([AMAT](https://finviz.com/quote?t=AMAT)) sliding 5.6%, **Micron** ([MU](https://finviz.com/quote?t=MU)) losing 3.3%, and design and optics stocks **Cadence Design Systems** ([CDNS](https://finviz.com/quote?t=CDNS)) and **Coherent** ([COHR](https://finviz.com/quote?t=COHR)) tumbling 13.9% and 12.6%, respectively, leaving the chip group **down about 4.6%**.\n- Despite weakness in large-cap tech, nine of 11 **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) sectors finished higher, led by Energy up roughly 1.5–1.8% with **WTI crude** ([@CL](https://finviz.com/futures_charts?t=CL)) around $84.34 per barrel, lifting **Expand Energy** ([EXE](https://finviz.com/quote?t=EXE)) 4.96% and **EQT** ([EQT](https://finviz.com/quote?t=EQT)) 4.4%.\n- Consumer staples and real estate sectors also advanced, and overall market breadth showed **more stocks rising** than falling.\n- **Gilead Sciences** ([GILD](https://finviz.com/quote?t=GILD)) gained 3.8% after the FDA approved a **new cancer therapy**.\n- US consumer confidence weakened as the Conference Board’s index fell to **92.2** in December versus expectations of 101.6 amid the equity selloff.\n- **Paychex** ([PAYX](https://finviz.com/quote?t=PAYX)) raised its fiscal 2027 adjusted EPS growth outlook to **8%-9%** and cut its Management Solutions revenue growth outlook to **4%-4.5%**.\n- **KB Home** ([KBH](https://finviz.com/quote?t=KBH)) **missed earnings estimates** and deferred its **fiscal 2027 outlook** until March on a weak first-quarter outlook, with shares falling about 3.3% in extended trading, while traders looked ahead to Wednesday’s release of the Fed’s preferred PCE inflation gauge.",
+  "index_moves": [
+    {
+      "name": "S&P 500",
+      "code": "SPX",
+      "change_pct": -0.42,
+      "verb": "fell"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "code": "COMP",
+      "change_pct": -1.08,
+      "verb": "lost"
+    },
+    {
+      "name": "Dow Jones Industrial Average",
+      "code": "DJI",
+      "change_pct": -0.04,
+      "verb": "slipped"
+    },
+    {
+      "name": "Russell 2000",
+      "code": "RUT",
+      "change_pct": -0.7,
+      "verb": "declined"
+    }
+  ],
+  "oil": {
+    "name": "WTI crude",
+    "price": 84.34,
+    "verb": null,
+    "direction": null
+  },
+  "cpi": null,
+  "fed_odds": {
+    "pct": 8.0,
+    "action": "cut",
+    "text": "8%-9% and cut"
+  },
+  "named_tickers": [
+    "SPGI",
+    "NVDA",
+    "AMD",
+    "AVGO",
+    "AMAT",
+    "MU",
+    "CDNS",
+    "COHR",
+    "EXE",
+    "EQT",
+    "GILD",
+    "PAYX",
+    "KBH"
+  ],
+  "named_leaders": [
+    "SPGI",
+    "NVDA",
+    "AMD",
+    "AVGO",
+    "AMAT",
+    "MU",
+    "CDNS",
+    "COHR",
+    "EXE",
+    "EQT",
+    "GILD",
+    "PAYX",
+    "KBH"
+  ],
+  "calendar": [
+    "KB Home (KBH) missed earnings estimates and deferred its fiscal 2027 outlook until March on a weak first-quarter outlook, with shares falling about 3.3% in extended trading, while traders looked ahead to Wednesday’s release of the Fed’s preferred PCE inflation gauge."
+  ],
+  "prior_close": {
+    "spx": -0.42,
+    "nasdaq": -1.08,
+    "dow": -0.04
+  },
+  "cpi_fed": {
+    "cpi": null,
+    "fed_odds": {
+      "pct": 8.0,
+      "action": "cut",
+      "text": "8%-9% and cut"
+    }
+  },
+  "next_session_calendar": {
+    "housing": false,
+    "retail": false,
+    "fed": true,
+    "bullets": [
+      "KB Home (KBH) missed earnings estimates and deferred its fiscal 2027 outlook until March on a weak first-quarter outlook, with shares falling about 3.3% in extended trading, while traders looked ahead to Wednesday’s release of the Fed’s preferred PCE inflation gauge."
+    ],
+    "text": "KB Home (KBH) missed earnings estimates and deferred its fiscal 2027 outlook until March on a weak first-quarter outlook, with shares falling about 3.3% in extended trading, while traders looked ahead to Wednesday’s release of the Fed’s preferred PCE inflation gauge."
+  },
+  "earnings_slate": {
+    "tickers": [],
+    "text": ""
+  },
+  "geo_grain": {
+    "geo": false,
+    "grain": false,
+    "flags": [],
+    "text": ""
+  },
+  "finviz_id": 374075,
+  "finviz_ticker": "$MARKET",
+  "finviz_published_at": "2026-12-22T20:07:42.45",
+  "finviz_source": "market_summary",
+  "finviz_sentiment": "neutral"
+}
