@@ -6,7 +6,7 @@ Is today good for each *kind* of stock? Labels come from `data/universe/`; this 
 
 - **Risk state:** UNKNOWN
 - **Yields:** rising (fred_dgs10) | **Dollar:** strong (dxy) | **Oil:** falling | **VIX:** falling (ratio 0.83 via vix/vix3m) spot 16.24
-- **Fear & Greed:** n/a | **Yield/SPX 5d corr:** +0.73
+- **Fear & Greed:** n/a | **Yield/SPX 5d corr:** +0.71
 - **High-impact events:** 0 bullish vs 0 bearish
 - ⚠️ **Data gaps:** general predict run, general predict factor scoreboard, event scanner output
 

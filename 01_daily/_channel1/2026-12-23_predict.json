@@ -1,6 +1,6 @@
 {
   "stage": "predict",
-  "fetched_at": "2026-12-23T12:49:17.758156-05:00",
+  "fetched_at": "2026-12-23T13:16:13.013712-05:00",
   "fred": {
     "DGS30": {
       "available": true,
@@ -76,7 +76,7 @@
     },
     "vix3m": {
       "date": "2026-12-23",
-      "current": 19.59,
+      "current": 19.58,
       "source": "^VIX3M"
     },
     "ratio": 0.829,
@@ -88,41 +88,41 @@
     "CL=F": {
       "available": true,
       "date": "2026-12-23",
-      "last": 81.32,
-      "pct_1d": -3.58
+      "last": 81.52,
+      "pct_1d": -3.34
     },
     "BZ=F": {
       "available": true,
       "date": "2026-12-23",
-      "last": 88.58,
-      "pct_1d": -5.67
+      "last": 88.68,
+      "pct_1d": -5.56
     },
     "GC=F": {
       "available": true,
       "date": "2026-12-23",
-      "last": 3618.3,
-      "pct_1d": 0.3
+      "last": 3619.4,
+      "pct_1d": 0.34
     },
     "DXY": {
       "available": true,
       "date": "2026-12-23",
       "source": "DX-Y.NYB",
-      "pct_1d": 0.17,
-      "pct_1m": 2.44
+      "pct_1d": 0.16,
+      "pct_1m": 2.43
     }
   },
   "futures": {
     "ES=F": {
       "available": true,
       "date": "2026-12-23",
-      "last": 7407.75,
-      "pct_1d": 0.33
+      "last": 7413.25,
+      "pct_1d": 0.4
     },
     "NQ=F": {
       "available": true,
       "date": "2026-12-23",
-      "last": 27973.25,
-      "pct_1d": 0.57
+      "last": 28008.75,
+      "pct_1d": 0.7
     }
   },
   "finviz_futures_tape": {
@@ -632,7 +632,7 @@
   },
   "yield_spx_corr": {
     "available": true,
-    "corr_5d": 0.733,
+    "corr_5d": 0.715,
     "window": "2026-12-15..2026-12-23"
   },
   "fear_greed": {
