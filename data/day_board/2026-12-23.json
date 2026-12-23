@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T13:16:26.117539-05:00",
+  "generated_at": "2026-12-23T13:28:12.899897-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
@@ -730,7 +730,7 @@
           "size": 23821,
           "said": "Stock book \u2014 2026-12-23",
           "bullets": [
-            "_Generated 2026-12-23T12:25:47.026879-05:00_",
+            "_Generated 2026-12-23T13:20:00.743891-05:00_",
             "This file is the **human read** of one run. CSV/JSON next to it are the machine files."
           ]
         },
@@ -766,7 +766,7 @@
           "role": "optional",
           "status": "OK",
           "reason": "live-book poller + today.json (2026-12-23)",
-          "size": 18679773,
+          "size": 18679789,
           "said": "live-book poller + today.json (2026-12-23)",
           "bullets": []
         }
@@ -805,7 +805,7 @@
           "role": "required",
           "status": "OK",
           "reason": "live-book poller + today.json (2026-12-23)",
-          "size": 18679773,
+          "size": 18679789,
           "said": "live-book poller + today.json (2026-12-23)",
           "bullets": []
         },
@@ -2008,6 +2008,59 @@
         }
       ],
       "preview": "5536 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 CDNA, REGN, ADMA, FOX, FOXA"
+    },
+    {
+      "key": "stock_book",
+      "title": "Stock book + green",
+      "date": "2026-12-23",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-23T13:28:12.264382-05:00",
+      "files": [
+        {
+          "path": "data/stock_book/2026-12-23_stock_book.json",
+          "ok": true,
+          "reason": "",
+          "size": 819202,
+          "preview": "1d BUY \u2014 \u00b7 SELL FLUT, DKNG, ARRY, ALKT, BTDR, SECZ, ENPH, GTM"
+        },
+        {
+          "path": "data/stock_book/2026-12-23_green.json",
+          "ok": true,
+          "reason": "",
+          "size": 633,
+          "preview": "green 0 \u00b7 "
+        },
+        {
+          "path": "data/stock_book/2026-12-23_input_health.json",
+          "ok": true,
+          "reason": "",
+          "size": 2691,
+          "preview": "keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst"
+        },
+        {
+          "path": "data/stock_book/2026-12-23_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 6401,
+          "preview": "2026-12-23 BUY \u2014 \u00b7 SELL FLUT, DKNG, ARRY, ALKT, BTDR, SECZ, ENPH, GTM"
+        },
+        {
+          "path": "data/stock_book/latest_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 6401,
+          "preview": "2026-12-23 BUY \u2014 \u00b7 SELL FLUT, DKNG, ARRY, ALKT, BTDR, SECZ, ENPH, GTM"
+        },
+        {
+          "path": "01_daily/2026-12-23_stock_book.md",
+          "ok": true,
+          "reason": "",
+          "size": 24668,
+          "preview": "# Stock book \u2014 2026-12-23\n_Generated 2026-12-23T13:20:00.743891-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+        }
+      ],
+      "preview": "1d BUY \u2014 \u00b7 SELL FLUT, DKNG, ARRY, ALKT, BTDR, SECZ, ENPH, GTM \u00b7 green 0 \u00b7  \u00b7 keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst \u00b7 2026-12-23 BUY \u2014 \u00b7 SELL FLUT, DKNG, ARRY, ALKT, BTDR, SECZ, ENPH, GTM \u00b7 2026-12-23 BUY \u2014 \u00b7 SELL FLUT, DKNG, ARRY, ALKT, BTDR, SECZ, ENPH, GTM \u00b7 # Stock book \u2014 2026-12-23\n_Generated 2026-12-23T13:20:00.743891-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
     }
   ],
   "href": {
