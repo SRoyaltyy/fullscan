@@ -1,13 +1,13 @@
-# Finviz Daily Digest — 2026-12-22
+# Finviz Daily Digest — 2026-12-23
 
-_Generated 2026-12-23T02:24:16.485233-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
+_Generated 2026-12-24T02:27:36.226241-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
 
 ## Major indices (live quote page)
 
-- **S&P 500 (SPY)**: S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data  NVDA, SPCX, BAC, INFQ, COHR In Focus
-- **Nasdaq-100 (QQQ)**: S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data  NVDA, SPCX, BAC, INFQ, COHR In Focus
-- **Dow Jones (DIA)**: S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data  NVDA, SPCX, BAC, INFQ, COHR In Focus
-- **Russell 2000 (IWM)**: Autocallable ETFs: 15% Yields, But What's the Catch?
+- **S&P 500 (SPY)**: Earned Interest: Gen Z Knows What Its Time Is Worth
+- **Nasdaq-100 (QQQ)**: QQQ Death Cross Could Actually Be a Bullish Signal
+- **Dow Jones (DIA)**: Big Morning for Economic Data, Pre-Markets Mixed
+- **Russell 2000 (IWM)**: Small-cap ETF comparison: costs, returns, and 2027 outlook
 
 ## High-signal ticker digests (ranked)
 
