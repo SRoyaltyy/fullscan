@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "generated_at": "2026-12-24T12:51:31.016141-05:00",
+ "generated_at": "2026-12-24T13:12:55.637669-05:00",
  "stance_vocabulary": [
   "favorable",
   "neutral",
@@ -21,16 +21,16 @@
   "dollar": "soft",
   "dollar_source": "dxy",
   "dxy_pct_1d": -0.3,
-  "vix_ratio": 0.796,
-  "vix_spot": 14.95,
-  "vix_delta_1d": -0.73,
+  "vix_ratio": 0.794,
+  "vix_spot": 14.9,
+  "vix_delta_1d": -0.78,
   "vix_ratio_source": "vix/vix3m",
   "vix": "falling",
-  "oil_pct_1d": -0.39,
+  "oil_pct_1d": -0.84,
   "oil": "flat",
   "fear_greed": null,
   "fear_greed_label": null,
-  "regime_corr": 0.296,
+  "regime_corr": 0.264,
   "sectors": {
    "Basic Materials": {
     "score": 0.64,
