@@ -21,88 +21,88 @@
     "reaction_in_title": 1462,
     "impulse_updown_listed": 18254,
     "graded_articles": {
-      "0-1d": 2153,
-      "2d": 2150,
-      "3d": 2150,
-      "4d": 2149,
-      "5d": 2148,
-      "1-4w": 13316
+      "0-1d": 2152,
+      "2d": 2149,
+      "3d": 2149,
+      "4d": 2148,
+      "5d": 2147,
+      "1-4w": 13359
     }
   },
   "hit_rates": {
     "0-1d": {
-      "hits": 1931,
-      "n_calls": 3912,
-      "hit_rate": 0.4936,
-      "graded_articles": 2153
+      "hits": 1930,
+      "n_calls": 3911,
+      "hit_rate": 0.4935,
+      "graded_articles": 2152
     },
     "2d": {
-      "hits": 1881,
-      "n_calls": 3906,
-      "hit_rate": 0.4816,
-      "graded_articles": 2150
-    },
-    "3d": {
-      "hits": 1817,
-      "n_calls": 3906,
-      "hit_rate": 0.4652,
-      "graded_articles": 2150
-    },
-    "4d": {
-      "hits": 1838,
-      "n_calls": 3904,
-      "hit_rate": 0.4708,
+      "hits": 1880,
+      "n_calls": 3905,
+      "hit_rate": 0.4814,
       "graded_articles": 2149
     },
-    "5d": {
-      "hits": 1864,
-      "n_calls": 3902,
-      "hit_rate": 0.4777,
+    "3d": {
+      "hits": 1816,
+      "n_calls": 3905,
+      "hit_rate": 0.465,
+      "graded_articles": 2149
+    },
+    "4d": {
+      "hits": 1837,
+      "n_calls": 3903,
+      "hit_rate": 0.4707,
       "graded_articles": 2148
     },
+    "5d": {
+      "hits": 1863,
+      "n_calls": 3901,
+      "hit_rate": 0.4776,
+      "graded_articles": 2147
+    },
     "1-4w": {
-      "hits": 9072,
-      "n_calls": 19318,
-      "hit_rate": 0.4696,
-      "graded_articles": 13316
+      "hits": 9104,
+      "n_calls": 19390,
+      "hit_rate": 0.4695,
+      "graded_articles": 13359
     }
   },
   "hit_rates_broad_short": {
     "0-1d": {
-      "hits": 9757,
-      "n_calls": 19925,
+      "hits": 9756,
+      "n_calls": 19922,
       "hit_rate": 0.4897,
-      "graded_articles": 13728
+      "graded_articles": 13725
     },
     "2d": {
-      "hits": 9925,
-      "n_calls": 19912,
+      "hits": 9922,
+      "n_calls": 19909,
       "hit_rate": 0.4984,
-      "graded_articles": 13719
+      "graded_articles": 13716
     },
     "3d": {
-      "hits": 9880,
-      "n_calls": 19910,
+      "hits": 9877,
+      "n_calls": 19907,
       "hit_rate": 0.4962,
-      "graded_articles": 13717
+      "graded_articles": 13714
     },
     "4d": {
-      "hits": 9892,
-      "n_calls": 19905,
-      "hit_rate": 0.497,
-      "graded_articles": 13713
+      "hits": 9889,
+      "n_calls": 19902,
+      "hit_rate": 0.4969,
+      "graded_articles": 13710
     },
     "5d": {
-      "hits": 9835,
-      "n_calls": 19897,
-      "hit_rate": 0.4943,
-      "graded_articles": 13710
+      "hits": 9832,
+      "n_calls": 19894,
+      "hit_rate": 0.4942,
+      "graded_articles": 13707
     }
   },
   "rippers": {
     "0-1d": {
       "ge_5_n": 1075,
-      "ge_10_n": 587,
+      "ge_10_n": 586,
       "ge_5": [
         {
           "ticker": "ADMA",
@@ -9809,15 +9809,6 @@
           "event_class": "gate"
         },
         {
-          "ticker": "JZ",
-          "direction": "up",
-          "ret": 60.0,
-          "entry_date": "2026-10-09",
-          "published_at": "2026-10-08 10:37:00",
-          "title": "Jianzhi Education Announces Share Repurchase Program",
-          "event_class": "capital_return"
-        },
-        {
           "ticker": "SDA",
           "direction": "up",
           "ret": 50.68,
@@ -15068,7 +15059,7 @@
     },
     "2d": {
       "ge_5_n": 1955,
-      "ge_10_n": 1269,
+      "ge_10_n": 1266,
       "ge_5": [
         {
           "ticker": "BBDC",
@@ -32794,15 +32785,6 @@
           "event_class": "guidance"
         },
         {
-          "ticker": "JZ",
-          "direction": "up",
-          "ret": 73.75,
-          "entry_date": "2026-10-09",
-          "published_at": "2026-10-08 10:37:00",
-          "title": "Jianzhi Education Announces Share Repurchase Program",
-          "event_class": "capital_return"
-        },
-        {
           "ticker": "QMCO",
           "direction": "up",
           "ret": 69.97,
@@ -35509,24 +35491,6 @@
           "entry_date": "2026-11-05",
           "published_at": "2026-11-04 19:16:09",
           "title": "Grand Canyon Education Misses The Whisper As Enrollment Starts Stall And Guidance Shifts To A 2027 Ground Comeback",
-          "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "FLD",
-          "direction": "down",
-          "ret": -19.95,
-          "entry_date": "2026-11-11",
-          "published_at": "2026-11-10 16:15:00",
-          "title": "Fold Holdings, Inc. (NASDAQ: FLD) Announces Third Quarter 2026 Results",
-          "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "FLD",
-          "direction": "down",
-          "ret": -19.95,
-          "entry_date": "2026-11-11",
-          "published_at": "2026-11-10 18:53:01",
-          "title": "Fold Misses Badly On Revenue As Its Balance-Model Pivot Outpaces The Shrinking Legacy Business",
           "event_class": "print_vs_priced"
         },
         {
@@ -44092,7 +44056,7 @@
     },
     "3d": {
       "ge_5_n": 2092,
-      "ge_10_n": 1547,
+      "ge_10_n": 1544,
       "ge_5": [
         {
           "ticker": "HOOD",
@@ -63051,15 +63015,6 @@
           "event_class": "dilution"
         },
         {
-          "ticker": "JZ",
-          "direction": "up",
-          "ret": 85.0,
-          "entry_date": "2026-10-09",
-          "published_at": "2026-10-08 10:37:00",
-          "title": "Jianzhi Education Announces Share Repurchase Program",
-          "event_class": "capital_return"
-        },
-        {
           "ticker": "QMCO",
           "direction": "up",
           "ret": 79.82,
@@ -64696,24 +64651,6 @@
           "published_at": "2026-06-12 22:00:00",
           "title": "Arcadia Biosciences (RKDA) Announces Closing of $4 Million Private Placement Priced At-The-Market Under Nasdaq Rules",
           "event_class": "dilution"
-        },
-        {
-          "ticker": "FLD",
-          "direction": "down",
-          "ret": -26.68,
-          "entry_date": "2026-11-11",
-          "published_at": "2026-11-10 16:15:00",
-          "title": "Fold Holdings, Inc. (NASDAQ: FLD) Announces Third Quarter 2026 Results",
-          "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "FLD",
-          "direction": "down",
-          "ret": -26.68,
-          "entry_date": "2026-11-11",
-          "published_at": "2026-11-10 18:53:01",
-          "title": "Fold Misses Badly On Revenue As Its Balance-Model Pivot Outpaces The Shrinking Legacy Business",
-          "event_class": "print_vs_priced"
         },
         {
           "ticker": "FSLY",
@@ -76851,7 +76788,7 @@
     },
     "4d": {
       "ge_5_n": 2222,
-      "ge_10_n": 1803,
+      "ge_10_n": 1800,
       "ge_5": [
         {
           "ticker": "NVDA",
@@ -97007,15 +96944,6 @@
           "event_class": "dilution"
         },
         {
-          "ticker": "JZ",
-          "direction": "up",
-          "ret": 83.75,
-          "entry_date": "2026-10-09",
-          "published_at": "2026-10-08 10:37:00",
-          "title": "Jianzhi Education Announces Share Repurchase Program",
-          "event_class": "capital_return"
-        },
-        {
           "ticker": "SSG",
           "direction": "up",
           "ret": 81.88,
@@ -99146,24 +99074,6 @@
           "entry_date": "2026-12-04",
           "published_at": "2026-12-03 20:10:37",
           "title": "ChargePoint Reaches Its First Positive Adjusted EBITDA, But A GAAP Miss, Lumpy Revenue And A Soft Q4 Guide Temper The Milestone",
-          "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "FLD",
-          "direction": "down",
-          "ret": -26.68,
-          "entry_date": "2026-11-11",
-          "published_at": "2026-11-10 16:15:00",
-          "title": "Fold Holdings, Inc. (NASDAQ: FLD) Announces Third Quarter 2026 Results",
-          "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "FLD",
-          "direction": "down",
-          "ret": -26.68,
-          "entry_date": "2026-11-11",
-          "published_at": "2026-11-10 18:53:01",
-          "title": "Fold Misses Badly On Revenue As Its Balance-Model Pivot Outpaces The Shrinking Legacy Business",
           "event_class": "print_vs_priced"
         },
         {
@@ -113084,7 +112994,7 @@
     },
     "5d": {
       "ge_5_n": 2361,
-      "ge_10_n": 1983,
+      "ge_10_n": 1980,
       "ge_5": [
         {
           "ticker": "NE",
@@ -134635,15 +134545,6 @@
           "event_class": "market_structure"
         },
         {
-          "ticker": "JZ",
-          "direction": "up",
-          "ret": 68.75,
-          "entry_date": "2026-10-09",
-          "published_at": "2026-10-08 10:37:00",
-          "title": "Jianzhi Education Announces Share Repurchase Program",
-          "event_class": "capital_return"
-        },
-        {
           "ticker": "SECZ",
           "direction": "up",
           "ret": 68.33,
@@ -135119,24 +135020,6 @@
           "published_at": "2026-08-06 01:11:35",
           "title": "Myomo Inc (MYO) (Q2 2026) Earnings Call Highlights: Record Orders and Margin Expansion Drive ...",
           "event_class": "guidance"
-        },
-        {
-          "ticker": "FLD",
-          "direction": "down",
-          "ret": -43.14,
-          "entry_date": "2026-11-11",
-          "published_at": "2026-11-10 16:15:00",
-          "title": "Fold Holdings, Inc. (NASDAQ: FLD) Announces Third Quarter 2026 Results",
-          "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "FLD",
-          "direction": "down",
-          "ret": -43.14,
-          "entry_date": "2026-11-11",
-          "published_at": "2026-11-10 18:53:01",
-          "title": "Fold Misses Badly On Revenue As Its Balance-Model Pivot Outpaces The Shrinking Legacy Business",
-          "event_class": "print_vs_priced"
         },
         {
           "ticker": "FCHL",
@@ -152238,29 +152121,29 @@
     "hit_rates": {
       "singleton": {
         "0-1d": {
-          "hits": 974,
-          "n": 2046,
-          "hit_rate": 0.4761
+          "hits": 973,
+          "n": 2045,
+          "hit_rate": 0.4758
         },
         "2d": {
-          "hits": 1006,
-          "n": 2046,
-          "hit_rate": 0.4917
+          "hits": 1005,
+          "n": 2045,
+          "hit_rate": 0.4914
         },
         "3d": {
-          "hits": 984,
-          "n": 2046,
-          "hit_rate": 0.4809
+          "hits": 983,
+          "n": 2045,
+          "hit_rate": 0.4807
         },
         "4d": {
-          "hits": 990,
-          "n": 2045,
-          "hit_rate": 0.4841
+          "hits": 989,
+          "n": 2044,
+          "hit_rate": 0.4839
         },
         "5d": {
-          "hits": 1009,
-          "n": 2044,
-          "hit_rate": 0.4936
+          "hits": 1008,
+          "n": 2043,
+          "hit_rate": 0.4934
         }
       },
       "converge": {
