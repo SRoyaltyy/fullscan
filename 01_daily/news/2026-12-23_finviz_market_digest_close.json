@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T20:31:32.103856-05:00",
+  "timezone": "America/New_York",
+  "source": "live",
+  "source_url": "https://finviz.com/",
+  "archive_snapshot_ts": null,
+  "archive_snapshot_at": null,
+  "archive_url": null,
+  "clock_legal": true,
+  "clock_same_morning": false,
+  "clock_use": "next_open",
+  "clock_legal_for": "2026-12-24",
+  "capture_slot": "close",
+  "clock_rule": "Live post-close answer-key (~16:05 ET). Always next_open for the NEXT session (2026-12-24) — never same_morning. Writes *_finviz_market_digest_close.* only. Capture only — not tape_anchor / predict / #210.",
+  "kind": "finviz_homepage_market_digest_close",
+  "represents": "Finviz homepage post-close answer-key. clock_use is always next_open; clock_legal_for is the next NYSE session. Lives at *_finviz_market_digest_close.*. Does not replace the same_morning warm-up file. Not quote-page ticker blurbs.",
+  "error": null,
+  "headline": "US stocks closed higher as US-China trade truce extension lifted chip shares despite hotter PCE inflation and firm 2027 Fed rate-hike expectations",
+  "raw_text": "- The S&P 500 ($SPX) rose 0.82% to 7,378.44, the Dow Jones Industrial Average ($DJI) gained 0.65% to 50,106.46 to reclaim the 50,000 level, and the Nasdaq Composite ($COMP) climbed 1.14% to 25,028.96 in gains for five of the past six sessions.\n- Treasury Secretary Scott Bessent announced a six-month extension of the US-China trade truce to July 2027, under which China paused export controls on rare earth minerals in exchange for reduced US tariffs on certain imports, boosting chip stocks.\n- Nvidia (NVDA) gained 4.4% and AMD (AMD) rose 2.5% after President Trump expressed reservations about a House-passed chip-export bill, while Broadcom (AVGO) added 2.8% after Erste Group upgraded the stock to Buy.\n- All 11 S&P 500 ($SPX) sectors finished positive, led by information technology and industrials, while energy lagged but still edged up 0.1%.\n- MiMedx Group (MDXG) jumped 19.9% after securing Federal Trade Commission clearance for its acquisition of Sanara MedTech (SMTI).\n- Walt Disney (DIS) rose 2.1% to a 52-week high after Goldman Sachs raised its price target and Needham named the company a top pick for 2027.\n- Seabridge Gold (SA) advanced 14.5% after its KSM Project was determined to be substantially started, preserving the project’s environmental assessment certificate.\n- Anthropic (ANT) climbed 10.9% after analysts outlined a path to additional gains in 2027 and then extended those gains in after-hours trading.\n- The November PCE price index rose 3.8% year-over-year, above expectations, with core PCE climbing to levels last seen in 2023 and Q3 GDP confirmed at 4.3%, keeping 2027 Fed rate-hike bets intact despite President Trump’s comments casting uncertainty over a unanimously passed House chip export control bill.\n- In after-hours trade, Resources Connection (RGP) surged more than 30% after agreeing to sell its Countsy unit for $74 million, while H.B. Fuller (FUL)’s completed acquisition of Advanced Medical Solutions and Daily Journal (DJCO)’s earnings drew muted reactions as thin holiday trading continued ahead of a 1:00 p.m. ET early close on December 24.",
+  "raw_summary_md": "- The **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) rose 0.82% to 7,378.44, the **Dow Jones Industrial Average** ([$DJI](https://finviz.com/index/DJI?p=d)) gained 0.65% to 50,106.46 to reclaim the 50,000 level, and the **Nasdaq Composite** ([$COMP](https://finviz.com/index/COMP?p=d)) climbed 1.14% to 25,028.96 in gains for five of the past six sessions.\n- Treasury Secretary Scott Bessent announced a **six-month extension** of the US-China trade truce to July 2027, under which China paused export controls on rare earth minerals in exchange for reduced US tariffs on certain imports, **boosting chip stocks**.\n- **Nvidia** ([NVDA](https://finviz.com/quote?t=NVDA)) gained 4.4% and **AMD** ([AMD](https://finviz.com/quote?t=AMD)) rose 2.5% after President Trump expressed reservations about a **House-passed chip-export bill**, while **Broadcom** ([AVGO](https://finviz.com/quote?t=AVGO)) added 2.8% after Erste Group upgraded the stock **to Buy**.\n- **All 11** **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) sectors **finished positive**, led by information technology and industrials, while energy lagged but still edged up 0.1%.\n- **MiMedx Group** ([MDXG](https://finviz.com/quote?t=MDXG)) jumped **19.9%** after securing **Federal Trade Commission clearance** for its acquisition of **Sanara MedTech** ([SMTI](https://finviz.com/quote?t=SMTI)).\n- **Walt Disney** ([DIS](https://finviz.com/quote?t=DIS)) rose 2.1% to a **52-week high** after Goldman Sachs raised its price target and Needham named the company a top pick for 2027.\n- **Seabridge Gold** ([SA](https://finviz.com/quote?t=SA)) advanced **14.5%** after its KSM Project was determined to be **substantially started**, preserving the project’s environmental assessment certificate.\n- **Anthropic** ([ANT](https://finviz.com/quote?t=ANT)) climbed **10.9%** after analysts outlined a path to additional gains in 2027 and then extended those gains in after-hours trading.\n- The November PCE price index rose **3.8%** year-over-year, above expectations, with core PCE climbing to levels last seen in 2023 and Q3 GDP confirmed at 4.3%, keeping 2027 **Fed rate-hike bets intact** despite President Trump’s comments casting uncertainty over a unanimously passed House chip export control bill.\n- In after-hours trade, **Resources Connection** ([RGP](https://finviz.com/quote?t=RGP)) surged **more than 30%** after agreeing to **sell its Countsy unit** for $74 million, while **H.B. Fuller** ([FUL](https://finviz.com/quote?t=FUL))’s completed acquisition of Advanced Medical Solutions and **Daily Journal** ([DJCO](https://finviz.com/quote?t=DJCO))’s earnings drew muted reactions as thin holiday trading continued ahead of a 1:00 p.m. ET early close on December 24.",
+  "index_moves": [
+    {
+      "name": "S&P 500",
+      "code": "SPX",
+      "change_pct": 0.82,
+      "verb": "rose"
+    },
+    {
+      "name": "Dow Jones Industrial Average",
+      "code": "DJI",
+      "change_pct": 0.65,
+      "verb": "gained"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "code": "COMP",
+      "change_pct": 1.14,
+      "verb": "climbed"
+    }
+  ],
+  "oil": null,
+  "cpi": null,
+  "fed_odds": {
+    "pct": 4.3,
+    "action": "hike",
+    "text": "4.3%, keeping 2027 Fed rate-hike"
+  },
+  "named_tickers": [
+    "NVDA",
+    "AMD",
+    "AVGO",
+    "MDXG",
+    "SMTI",
+    "DIS",
+    "SA",
+    "ANT",
+    "RGP",
+    "FUL",
+    "DJCO"
+  ],
+  "named_leaders": [
+    "NVDA",
+    "AMD",
+    "AVGO",
+    "MDXG",
+    "SMTI",
+    "DIS",
+    "SA",
+    "ANT",
+    "RGP",
+    "FUL",
+    "DJCO"
+  ],
+  "calendar": [],
+  "prior_close": {
+    "spx": 0.82,
+    "nasdaq": 1.14,
+    "dow": 0.65
+  },
+  "cpi_fed": {
+    "cpi": null,
+    "fed_odds": {
+      "pct": 4.3,
+      "action": "hike",
+      "text": "4.3%, keeping 2027 Fed rate-hike"
+    }
+  },
+  "next_session_calendar": {
+    "housing": false,
+    "retail": false,
+    "fed": true,
+    "bullets": [],
+    "text": ""
+  },
+  "earnings_slate": {
+    "tickers": [],
+    "text": ""
+  },
+  "geo_grain": {
+    "geo": false,
+    "grain": false,
+    "flags": [],
+    "text": ""
+  },
+  "finviz_id": 374765,
+  "finviz_ticker": "$MARKET",
+  "finviz_published_at": "2026-12-23T20:08:39.423",
+  "finviz_source": "market_summary",
+  "finviz_sentiment": "neutral"
+}
