@@ -1,106 +1,10 @@
 [
   {
-    "title": "DCPD-2026ACTSAPPROVED - Acts Approved by the President",
-    "url": "https://www.govinfo.gov/app/details/DCPD-2026ACTSAPPROVED",
-    "native_id": "DCPD-2026ACTSAPPROVED",
-    "published_at": "2026-12-23T21:52:17+00:00",
-    "published_raw": "Wed, 23 Dec 2026 21:52:17 +0000",
-    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "presidential_document",
-      "document_stage": "presidential_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Compilation of Presidential Documents",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-dcpd",
-    "n": 2475,
-    "first_seen": "2026-10-16T05:53:15.995133+00:00",
-    "last_seen": "2026-12-24T07:28:09.270847+00:00",
-    "source_ids": [
-      "us-govinfo-dcpd"
-    ]
-  },
-  {
-    "title": "DCPD-2026CHECKLIST - Checklist of White House Press Releases",
-    "url": "https://www.govinfo.gov/app/details/DCPD-2026CHECKLIST",
-    "native_id": "DCPD-2026CHECKLIST",
-    "published_at": "2026-12-23T21:52:18+00:00",
-    "published_raw": "Wed, 23 Dec 2026 21:52:18 +0000",
-    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "presidential_document",
-      "document_stage": "presidential_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Compilation of Presidential Documents",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-dcpd",
-    "n": 2477,
-    "first_seen": "2026-10-16T05:53:15.995133+00:00",
-    "last_seen": "2026-12-24T07:28:09.270847+00:00",
-    "source_ids": [
-      "us-govinfo-dcpd"
-    ]
-  },
-  {
-    "title": "DCPD-2026DIGEST - Digest of Other White House Announcements",
-    "url": "https://www.govinfo.gov/app/details/DCPD-2026DIGEST",
-    "native_id": "DCPD-2026DIGEST",
-    "published_at": "2026-12-23T21:54:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 21:54:00 +0000",
-    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "presidential_document",
-      "document_stage": "presidential_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Compilation of Presidential Documents",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-dcpd",
-    "n": 2481,
-    "first_seen": "2026-10-16T05:53:15.995133+00:00",
-    "last_seen": "2026-12-24T07:28:09.270847+00:00",
-    "source_ids": [
-      "us-govinfo-dcpd"
-    ]
-  },
-  {
-    "title": "Don’t Be Left Out in the Cold This Holiday Season with Unsafe Presents: Buy from Trusted Sources",
-    "url": "https://www.cpsc.gov/Newsroom/News-Releases/2026/Dont-Be-Left-Out-in-the-Cold-This-Holiday-Season-with-Unsafe-Presents-Buy-from-Trusted-Sources",
-    "native_id": "https://www.cpsc.gov/_6d039050-7fba-4cdf-8361-f7db2f5e3963",
-    "published_at": null,
-    "published_raw": "Tue, 12/09/2025 - 12:00",
-    "summary": "CPSC Reminds Consumers to Shop Safely This Holiday Season",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Consumer Product Safety Commission",
-      "jurisdiction": "US",
-      "family": "product_safety"
-    },
-    "primary_source_id": "us-cpsc-08fe06e2e6",
-    "n": 3537,
-    "first_seen": "2026-10-16T10:36:18.842579+00:00",
-    "last_seen": "2026-12-24T07:28:09.270847+00:00",
-    "source_ids": [
-      "us-cpsc-08fe06e2e6"
-    ]
-  },
-  {
     "title": "2026-12-24 - Web-TV - Web TV: SNB events",
     "url": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
     "native_id": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-    "published_at": "2026-12-24T07:23:00+00:00",
-    "published_raw": "2026-12-24T07:23:00Z",
+    "published_at": "2026-12-24T19:31:59+00:00",
+    "published_raw": "2026-12-24T19:31:59Z",
     "summary": "",
     "source_metadata": {
       "document_type": "official_announcement",
@@ -114,33 +18,38 @@
     "primary_source_id": "ch-snb-b0f42db828",
     "n": 15525,
     "first_seen": "2026-12-11T06:37:48.445702+00:00",
-    "last_seen": "2026-12-24T07:28:09.270847+00:00",
+    "last_seen": "2026-12-24T19:32:33.460409+00:00",
     "source_ids": [
       "ch-snb-b0f42db828"
     ]
   },
   {
-    "title": "DCPD-202600753 - Remarks at a Campaign Rally for Michigan Republican Candidates in Port Huron, Michigan",
-    "url": "https://www.govinfo.gov/app/details/DCPD-202600753",
-    "native_id": "DCPD-202600753",
-    "published_at": "2026-12-23T21:52:16+00:00",
-    "published_raw": "Wed, 23 Dec 2026 21:52:16 +0000",
-    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "title": "Rough Sleeping Programme: Factsheet and Mythbuster",
+    "url": "https://www.gov.uk/government/news/rough-sleeping-programme-factsheet-and-mythbuster",
+    "native_id": "/government/news/rough-sleeping-programme-factsheet-and-mythbuster",
+    "published_at": "2026-12-24T10:16:49+00:00",
+    "published_raw": "2026-12-24T10:16:49Z",
+    "document_type": "government_response",
+    "issuer": "Ministry of Housing, Communities and Local Government",
+    "issuer_ids": [
+      "uk-gov:ministry-of-housing-communities-local-government"
+    ],
+    "summary": "This factsheet clarifies misleading claims about the Government's Rough Sleeping Programme, including what constitutes an offer of a route off the streets",
     "source_metadata": {
-      "document_type": "presidential_document",
-      "document_stage": "presidential_document_published",
+      "document_type": "government_response",
+      "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Compilation of Presidential Documents",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
+      "issuer": "Ministry of Housing, Communities and Local Government",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
     },
-    "primary_source_id": "us-govinfo-dcpd",
-    "n": 18105,
-    "first_seen": "2026-12-22T19:56:11.777442+00:00",
-    "last_seen": "2026-12-24T07:28:09.270847+00:00",
+    "primary_source_id": "uk-govuk-government_response",
+    "n": 15672,
+    "first_seen": "2026-12-12T06:34:39.090446+00:00",
+    "last_seen": "2026-12-24T19:32:33.460409+00:00",
     "source_ids": [
-      "us-govinfo-dcpd"
+      "uk-govuk-government_response"
     ]
   }
 ]

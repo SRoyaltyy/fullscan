@@ -1,1 +1,194 @@
-[]
+[
+  {
+    "title": "H.R.6332",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6332",
+    "native_id": "H.R.6332",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "To designate the facility of the United States Postal Service located at 10660 Page Avenue in Fairfax, Virginia, as the \"Congressman Gerald E. Connolly Post Office Building\".",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congress.gov legislative status",
+      "jurisdiction": "US",
+      "family": "legislative_procedure"
+    },
+    "primary_source_id": "us-congress-76128ee9ff",
+    "n": 18628,
+    "first_seen": "2026-12-24T19:32:33.460409+00:00",
+    "last_seen": "2026-12-24T19:32:33.460409+00:00",
+    "source_ids": [
+      "us-congress-76128ee9ff"
+    ]
+  },
+  {
+    "title": "H.R.2846",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2846",
+    "native_id": "H.R.2846",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "To amend title II of the Public Health Service Act to include as an additional right or privilege of commissioned officers of the Public Health Service (and their beneficiaries) certain leave provided under title 10, United States Code to commissioned officers of the Ar",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congress.gov legislative status",
+      "jurisdiction": "US",
+      "family": "legislative_procedure"
+    },
+    "primary_source_id": "us-congress-76128ee9ff",
+    "n": 18629,
+    "first_seen": "2026-12-24T19:32:33.460409+00:00",
+    "last_seen": "2026-12-24T19:32:33.460409+00:00",
+    "source_ids": [
+      "us-congress-76128ee9ff"
+    ]
+  },
+  {
+    "title": "H.R.2001",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2001",
+    "native_id": "H.R.2001",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "Action for Dental Health Act",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congress.gov legislative status",
+      "jurisdiction": "US",
+      "family": "legislative_procedure"
+    },
+    "primary_source_id": "us-congress-76128ee9ff",
+    "n": 18630,
+    "first_seen": "2026-12-24T19:32:33.460409+00:00",
+    "last_seen": "2026-12-24T19:32:33.460409+00:00",
+    "source_ids": [
+      "us-congress-76128ee9ff"
+    ]
+  },
+  {
+    "title": "S.257",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/257",
+    "native_id": "S.257",
+    "published_at": null,
+    "published_raw": "",
+    "summary": "Promoting Resilient Supply Chains Act of 2025",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congress.gov legislative status",
+      "jurisdiction": "US",
+      "family": "legislative_procedure"
+    },
+    "primary_source_id": "us-congress-76128ee9ff",
+    "n": 18631,
+    "first_seen": "2026-12-24T19:32:33.460409+00:00",
+    "last_seen": "2026-12-24T19:32:33.460409+00:00",
+    "source_ids": [
+      "us-congress-76128ee9ff"
+    ]
+  },
+  {
+    "title": "Interim Report of the Subcommittee on Security Export Control Policy under the Trade Committee of the Industrial Structure Council",
+    "url": "https://www.meti.go.jp/english/press/2026/12/20261222002.html",
+    "native_id": "https://www.meti.go.jp/english/press/2026/12/20261222002.html",
+    "published_at": null,
+    "published_raw": null,
+    "summary": "",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Japan Ministry of Economy Trade and Industry",
+      "jurisdiction": "JP",
+      "family": "trade_and_industry_policy"
+    },
+    "primary_source_id": "jp-meti-index",
+    "n": 18648,
+    "first_seen": "2026-12-24T19:32:33.460409+00:00",
+    "last_seen": "2026-12-24T19:32:33.460409+00:00",
+    "source_ids": [
+      "jp-meti-index"
+    ]
+  },
+  {
+    "title": "Cabinet Decision on the Cabinet Order for the Partial Revision of the Order for Enforcement of the Electricians Act",
+    "url": "https://www.meti.go.jp/english/press/2026/12/20261222003.html",
+    "native_id": "https://www.meti.go.jp/english/press/2026/12/20261222003.html",
+    "published_at": null,
+    "published_raw": null,
+    "summary": "",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Japan Ministry of Economy Trade and Industry",
+      "jurisdiction": "JP",
+      "family": "trade_and_industry_policy"
+    },
+    "primary_source_id": "jp-meti-index",
+    "n": 18649,
+    "first_seen": "2026-12-24T19:32:33.460409+00:00",
+    "last_seen": "2026-12-24T19:32:33.460409+00:00",
+    "source_ids": [
+      "jp-meti-index"
+    ]
+  },
+  {
+    "title": "State Minister TAKAGI Holds Meeting with H.E. Ms. Valeria Csukasi, Vice Minister for Foreign Affairs of the Oriental Republic of Uruguay",
+    "url": "https://www.meti.go.jp/english/press/2026/12/20261217002.html",
+    "native_id": "https://www.meti.go.jp/english/press/2026/12/20261217002.html",
+    "published_at": null,
+    "published_raw": null,
+    "summary": "",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Japan Ministry of Economy Trade and Industry",
+      "jurisdiction": "JP",
+      "family": "trade_and_industry_policy"
+    },
+    "primary_source_id": "jp-meti-index",
+    "n": 18650,
+    "first_seen": "2026-12-24T19:32:33.460409+00:00",
+    "last_seen": "2026-12-24T19:32:33.460409+00:00",
+    "source_ids": [
+      "jp-meti-index"
+    ]
+  },
+  {
+    "title": "Cabinet Decision Made on the FY2025 Annual Report on Energy (Energy White Paper 2026)",
+    "url": "https://www.meti.go.jp/english/press/2026/10/20261023003.html",
+    "native_id": "https://www.meti.go.jp/english/press/2026/10/20261023003.html",
+    "published_at": null,
+    "published_raw": null,
+    "summary": "",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Japan Ministry of Economy Trade and Industry",
+      "jurisdiction": "JP",
+      "family": "trade_and_industry_policy"
+    },
+    "primary_source_id": "jp-meti-index",
+    "n": 18651,
+    "first_seen": "2026-12-24T19:32:33.460409+00:00",
+    "last_seen": "2026-12-24T19:32:33.460409+00:00",
+    "source_ids": [
+      "jp-meti-index"
+    ]
+  }
+]

@@ -1,12 +1,13 @@
 # Primary-origin action documents
 
-Updated 2026-12-24T07:28:09.270847+00:00. 847 dated documents in the configured 3-day window; 91 newly retained; 816 repeat observations.
-Source health: 114/115 checked successfully. Collection uses zero LLM calls.
+Updated 2026-12-24T19:32:33.460409+00:00. 770 dated documents in the configured 3-day window; 28 newly retained; 899 repeat observations.
+Source health: 115/115 checked successfully. Collection uses zero LLM calls.
 
 Document stage comes from publisher metadata. Proposed rules, bills and announcements are not automatically labelled enacted policy or concrete public actions.
 
 ## bill_enrolled_not_yet_law
 
+- [H.R. 8945 (ENR) - An Act To designate the facility of the United States Postal Service located at 86–014 Farrington Highway in Wai'anae, Hawai'i, as the "U.S. Representative Colleen Hanabusa Post Office Building".](https://www.govinfo.gov/app/details/BILLS-119hr8945enr) — Congressional Bills (Enrolled); 2026-12-24T14:21:00+00:00
 - [H.R. 11424 (ENR) - Sam Graves Water Resources Development Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11424enr) — Congressional Bills (Enrolled); 2026-12-24T07:22:02+00:00
 - [H.R. 1964 (ENR) - Las Cruces Bataan Memorial Clinic Act](https://www.govinfo.gov/app/details/BILLS-119hr1964enr) — Congressional Bills (Enrolled); 2026-12-24T07:21:00+00:00
 - [H.R. 2071 (ENR) - Save Our Shrimpers Act](https://www.govinfo.gov/app/details/BILLS-119hr2071enr) — Congressional Bills (Enrolled); 2026-12-24T07:21:00+00:00
@@ -100,7 +101,6 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 
 - [UK National Radon Action Plan: second edition draft](https://www.gov.uk/government/consultations/uk-national-radon-action-plan-second-edition-draft) — UK Health Security Agency; 2026-12-23T09:30:01+00:00
 - [Expanding access to naloxone: supply and emergency use](https://www.gov.uk/government/consultations/expanding-access-to-naloxone-supply-and-emergency-use) — Department of Health and Social Care; The Scottish Government; Welsh Government; Department of Health (Northern Ireland); 2026-12-22T16:00:00+00:00
-- [Make Work Pay: duty to inform workers of right to join a union](https://www.gov.uk/government/consultations/make-work-pay-duty-to-inform-workers-of-right-to-join-a-union) — Department for Business, Innovation, Science and Trade; Department for Business and Trade; 2026-12-21T14:55:56+00:00
 
 ## decision_published
 
@@ -114,25 +114,6 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [Company Names Tribunal decision: Aviva Recruitment Limited](https://www.gov.uk/government/publications/company-names-tribunal-decision-aviva-recruitment-limited) — Company Names Tribunal; 2026-12-22T12:45:45+00:00
 - [Breach of union rules decision: Baird v NASUWT](https://www.gov.uk/government/publications/breach-of-union-rules-decision-baird-v-nasuwt) — Certification Officer; 2026-12-22T09:03:58+00:00
 - [CAC Outcome: CWU & SafeGuard World International Ltd. trading as SafeGuard Global](https://www.gov.uk/government/publications/cac-outcome-cwu-safeguard-world-international-ltd-trading-as-safeguard-global) — Central Arbitration Committee; 2026-12-22T08:37:45+00:00
-- [Coastal access: Section 52 notice for South Hayling to East Head](https://www.gov.uk/government/publications/coastal-access-section-52-notice-for-south-hayling-to-east-head) — Department for Environment, Food & Rural Affairs; Natural England; 2026-12-21T17:05:55+00:00
-- [UK-Turkey committee decisions](https://www.gov.uk/government/publications/uk-turkey-committee-decisions) — Department for Business, Innovation, Science and Trade; Department for Business and Trade; 2026-12-21T16:51:43+00:00
-- [CAC Outcome: NEU & S4YC Limited](https://www.gov.uk/government/publications/cac-outcome-neu-s4yc-limited) — Central Arbitration Committee; 2026-12-21T16:07:57+00:00
-- [CAC Outcome: NEU & Just Childcare Limited](https://www.gov.uk/government/publications/cac-outcome-neu-just-childcare-limited) — Central Arbitration Committee; 2026-12-21T16:07:33+00:00
-- [CAC Outcome: NEU & Acorn Early Years Foundation](https://www.gov.uk/government/publications/cac-outcome-neu-acorn-early-years-foundation) — Central Arbitration Committee; 2026-12-21T16:07:00+00:00
-- [Coastal access: Section 52 notice for Silverdale to Cleveleys](https://www.gov.uk/government/publications/coastal-access-section-52-notice-for-silverdale-to-cleveleys) — Natural England; Department for Environment, Food & Rural Affairs; 2026-12-21T15:25:16+00:00
-- [Trade and Cooperation Agreement Partnership Council Decision number 2 for 2026: Rules of Origin for Electric Vehicles and Batteries](https://www.gov.uk/government/publications/trade-and-cooperation-agreement-partnership-council-decision-number-2-for-2026-rules-of-origin-for-electric-vehicles-and-batteries) — Cabinet Office; 2026-12-21T14:00:00+00:00
-- [Fisheries: consultations between the UK and the EU for 2027](https://www.gov.uk/government/publications/fisheries-consultations-between-the-uk-and-the-eu-for-2027) — Department for Environment, Food & Rural Affairs; 2026-12-21T12:00:02+00:00
-- [Company Names Tribunal decision: CSC Directors Limited](https://www.gov.uk/government/publications/company-names-tribunal-decision-csc-directors-limited) — Company Names Tribunal; 2026-12-21T11:50:23+00:00
-- [Company Names Tribunal decision: Lloyds Group Limited](https://www.gov.uk/government/publications/company-names-tribunal-decision-lloyds-group-limited) — Company Names Tribunal; 2026-12-21T11:34:25+00:00
-- [Company Names Tribunal decision: Hasbro Ltd](https://www.gov.uk/government/publications/company-names-tribunal-decision-hasbro-ltd) — Company Names Tribunal; 2026-12-21T11:34:04+00:00
-- [Company Names Tribunal decision: Acsa Investments Ltd](https://www.gov.uk/government/publications/company-names-tribunal-decision-acsa-investments-ltd) — Company Names Tribunal; 2026-12-21T11:33:37+00:00
-- [Company Names Tribunal decision: Ninolac. International S.A Limited](https://www.gov.uk/government/publications/company-names-tribunal-decision-ninolac-international-sa-limited) — Company Names Tribunal; 2026-12-21T11:30:25+00:00
-- [Company Names Tribunal decision: Penasul UK Limited Ltd](https://www.gov.uk/government/publications/company-names-tribunal-decision-penasul-uk-limited-ltd) — Company Names Tribunal; 2026-12-21T11:29:53+00:00
-- [Company Names Tribunal decision: Laura Ashley & Ercole Ltd](https://www.gov.uk/government/publications/company-names-tribunal-decision-laura-ashley-ercole-ltd) — Company Names Tribunal; 2026-12-21T11:29:31+00:00
-- [Company Names Tribunal decision: Staffline Nursing Services Ltd](https://www.gov.uk/government/publications/company-names-tribunal-decision-staffline-nursing-services-ltd) — Company Names Tribunal; 2026-12-21T11:28:38+00:00
-- [CAC Outcome: NEU & NASUWT & Cranleigh School (1)](https://www.gov.uk/government/publications/cac-outcome-neu-nasuwt-cranleigh-school) — Central Arbitration Committee; 2026-12-21T11:16:12+00:00
-- [CAC Outcome: GMB & Altrad Babcock](https://www.gov.uk/government/publications/cac-outcome-gmb-altrad-babcock) — Central Arbitration Committee; 2026-12-21T10:18:39+00:00
-- [Medical devices given exceptional use authorisations](https://www.gov.uk/government/publications/medical-devices-given-exceptional-use-authorisations) — Medicines and Healthcare products Regulatory Agency; 2026-12-21T09:06:28+00:00
 
 ## final_rule_published
 
@@ -572,15 +553,33 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 
 ## requires_semantic_review
 
+- [2026-12-24 - Web-TV - Web TV: SNB events](https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10) — Swiss National Bank; 2026-12-24T19:31:59+00:00
+- [Auction of State Government Securities](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255) — Reserve Bank of India; 2026-12-24T18:45:00+00:00
+- [RBI Bulletin – December 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254) — Reserve Bank of India; 2026-12-24T18:20:00+00:00
+- [Protecting American Workers from the Corporate Offshoring of White-Collar Jobs](https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/) — White House presidential actions; 2026-12-24T17:30:00+00:00
+- [Auction of 91-Day, 182-Day and 364-Day Treasury Bills](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253) — Reserve Bank of India; 2026-12-24T17:15:00+00:00
+- [Reserve Money and Money Supply for the fortnight ended on December 15, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64252) — Reserve Bank of India; 2026-12-24T17:05:00+00:00
+- [Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0) — Reserve Bank of India; 2026-12-24T16:50:00+00:00
+- [Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0) — Reserve Bank of India; 2026-12-24T16:50:00+00:00
+- [Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0) — Reserve Bank of India; 2026-12-24T16:50:00+00:00
+- [Scheme for writing books originally in Hindi on Economics/Banking/Financial subjects - Year 2025-26 - Declaration of Result](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64251) — Reserve Bank of India; 2026-12-24T16:25:00+00:00
+- [Government Stock - Full Auction Results](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64250) — Reserve Bank of India; 2026-12-24T15:25:00+00:00
+- [Government Stock - Auction Results: Cut-off](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64249) — Reserve Bank of India; 2026-12-24T14:15:00+00:00
+- [Product Safety Report: JAMES In-Home Locators (2612-0229)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-james-in-home-locators-2612-0229) — Office for Product Safety and Standards; 2026-12-24T12:03:22+00:00
+- [Rough Sleeping Programme: Factsheet and Mythbuster](https://www.gov.uk/government/news/rough-sleeping-programme-factsheet-and-mythbuster) — Ministry of Housing, Communities and Local Government; 2026-12-24T10:16:49+00:00
 - [Result of Underwriting Auction conducted on December 24, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248) — Reserve Bank of India; 2026-12-24T10:00:00+00:00
 - [Money Market Operations as on December 23, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247) — Reserve Bank of India; 2026-12-24T09:00:00+00:00
-- [2026-12-24 - Web-TV - Web TV: SNB events](https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10) — Swiss National Bank; 2026-12-24T07:23:00+00:00
+- [Statement by the Leaders of the European Council, the European Commission, France, Germany, Italy, Poland and the United Kingdom](https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/) — Council of the European Union; 2026-12-24T07:55:00+00:00
 - [Minutes of the Twenty-fifth Round of the "Bond Market Group" Meetings (December 7-8, 2026)](http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf) — Bank of Japan; 2026-12-24T07:00:00+00:00
 - [Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html) — European Central Bank; 2026-12-24T07:00:00+00:00
 - [Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)](http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm) — Bank of Japan; 2026-12-24T03:47:00+00:00
+- [HKMA launches new Christmas anti-scam campaign to alert public against “socially engineered scams”](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261224-3/) — Hong Kong Monetary Authority; 2026-12-24T00:00:00+00:00
 - [Services Producer Price Index (Nov.)](http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf) — Bank of Japan; 2026-12-23T23:50:00+00:00
 - [Continuing to Promote Pro-Science, Pro-Farmer Agricultural Practices and Research](https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research/) — White House presidential actions; 2026-12-23T23:25:06+00:00
 - [PROTECTING THE INTEGRITY OF THE SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM](https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/) — White House presidential actions; 2026-12-23T22:47:08+00:00
+- [Sector lending summary – Banks & NBLIs Sector lending annual growth rates (Banks & NBLIs) - Reserve Bank of New Zealand](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMUN4VXowZm5XUTVYdjg0UjE4LWtjemJ6WjBCSGJtMnJjTmM4YUprcnA3QkdlSjhjQ2hBZXBVWjVobG8zUjlIZG90X1ZrQ1J5M3M3bFl0WjA5dTNxUmtKeXpYc291VnZxbF9pdVlfZHFvcFBiUGZrZ2kxVjBxVEo5NHZld2dpMzdoRGNlRzQwa1YxTmkwWURDSzJBQW5HV1h3cm5OV3BwYlNjMzkwWU5MN0ttSmppQkRlOXhBQTVZdmFMN0NpYXoxcmpYaDd4cG9ZTE1XVGJHdEFUUQ) — Reserve Bank of New Zealand (official-site news mirror); 2026-12-23T20:16:08+00:00
+- [Sector lending & deposits summary – Banks Sector lending annual growth rates (Banks) - Reserve Bank of New Zealand](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVzMtWGdvNkIwSGZjQVdkdFp6UU9BMUlBNDlFc01NWXY4SlJCV3hQdm9BSXlTdTJsRzFnOEYwdFUzSFJuWEpySkhkZ3BrRzI2RDlaOG5HeUtGMlpzU2cyT1A2TkdPd0hKc28xZDZIb2M2cm9IbXhTc0VGMmFjalhQdDlSWERPVGJzYktpTVdHaTBXcjY4am1XSGNwdVZOUHNTcGhzQVpZdGUzMUtDazdhR3pSU0xhaVZLWjc3YlBGQXJCakFuRnd1MFRrbHc5dnhaWTN1M3ZvMjBTajRCZEFNRkliU3V1QQ) — Reserve Bank of New Zealand (official-site news mirror); 2026-12-23T19:45:48+00:00
+- [Statement by the President of the European Commission, the President of the European Council, the President of France, the Chancellor of Germany, the President of the Council of Ministers of Italy, and the Prime Ministers of Poland and the United Kingdom](https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925) — European Commission press and decisions; 2026-12-23T17:33:49+00:00
 - [Treasury Bills: Full Auction Result](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64246) — Reserve Bank of India; 2026-12-23T15:40:00+00:00
 - [Product Safety Report: Owlet Baby Monitors OC1A, OC2A, and OC3A (2612-0208)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-owlet-baby-monitors-oc1a-oc2a-and-oc3a-2612-0208) — Office for Product Safety and Standards; 2026-12-23T15:24:33+00:00
 - [Product Safety Report: Feytory Cordless Chainsaw (2611-0041)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-feytory-cordless-chainsaw-2611-0041) — Office for Product Safety and Standards; 2026-12-23T14:58:30+00:00
@@ -644,10 +643,12 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [Leonela M. Duarte](https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26728) — Securities and Exchange Commission; 2026-12-22T21:43:02+00:00
 - [Registered Outsourcing Facilities](http://www.fda.gov/drugs/human-drug-compounding/registered-outsourcing-facilities) — Food and Drug Administration — What's New: Drugs; 2026-12-22T21:40:36+00:00
 - [Church Brothers Farms Recalls Limited Quantity of Little Gems Salad Kit, Champagne Due to Undeclared Egg](http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg) — Food and Drug Administration — Food Safety Recalls; 2026-12-22T21:24:00+00:00
+- [RAWR Recalls One Lot of Chicken Eats Frozen Raw Cat Food Because of Possible Salmonella Health Risk](http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk) — Food and Drug Administration — Food Safety Recalls; 2026-12-22T21:14:00+00:00
 - [CFTC Highlights 2026 Accomplishments](https://www.cftc.gov/PressRoom/PressReleases/9341-26) — Commodity Futures Trading Commission; 2026-12-22T20:42:53+00:00
 - [RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 23, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64239) — Reserve Bank of India; 2026-12-22T19:10:00+00:00
 - [California Snax Issues Allergy Alert on Undeclared Sesame in Raw Sprouted Organic Hummus and Flavor Variants](http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor) — Food and Drug Administration — Food Safety Recalls; 2026-12-22T19:06:00+00:00
 - [Yemen: EU 27 statement on the humanitarian situation](https://www.consilium.europa.eu/en/press/press-releases/2026/12/22/yemen-eu-27-statement-on-the-humanitarian-situation/) — Council of the European Union; 2026-12-22T18:35:00+00:00
+- [Cub Foods Issues Allergy Alert on Two-Count Filled Chocolate Croissants](http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants) — Food and Drug Administration — Food Safety Recalls; 2026-12-22T18:22:00+00:00
 - [Guidance Recap Podcast | Pharmacokinetics in Patients with Impaired Hepatic Function: Study Design, Data Analysis, and Impact on Dosage](http://www.fda.gov/drugs/guidances-drugs/guidance-recap-podcast-pharmacokinetics-patients-impaired-hepatic-function-study-design-data) — Food and Drug Administration — What's New: Drugs; 2026-12-22T18:08:57+00:00
 - [Biologics Procedures (SOPPs)](http://www.fda.gov/vaccines-blood-biologics/guidance-compliance-regulatory-information-biologics/biologics-procedures-sopps) — Food and Drug Administration — What's New: Vaccines, Blood and Biologics; 2026-12-22T18:04:59+00:00
 - [Summary of NLRB Decisions for Week of December 7 - 11, 2026](https://www.nlrb.gov/cases-decisions/weekly-summaries-decisions/summary-of-nlrb-decisions-for-week-of-december-7-11-2026) — National Labor Relations Board — https://www.nlrb.gov/rss/rssWeeklySummaries.xml; 2026-12-22T17:55:20+00:00
@@ -803,89 +804,13 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [TECARTUS](http://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/tecartus) — Food and Drug Administration — What's New: Vaccines, Blood and Biologics; 2026-12-21T21:19:29+00:00
 - [Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm) — Federal Reserve Board; 2026-12-21T21:00:00+00:00
 - [34 th Meeting of the FSDC Sub-Committee](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64233) — Reserve Bank of India; 2026-12-21T19:50:00+00:00
-- [CDER Small Business & Industry Assistance (SBIA)](http://www.fda.gov/drugs/development-approval-process-drugs/cder-small-business-industry-assistance-sbia) — Food and Drug Administration — What's New: Drugs; 2026-12-21T19:19:51+00:00
-- [RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 22, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64232) — Reserve Bank of India; 2026-12-21T19:10:00+00:00
-- [Regulatory Steps in the Lifecycle of an Abbreviated New Drug Application (ANDA)](http://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/regulatory-steps-lifecycle-abbreviated-new-drug-application-anda) — Food and Drug Administration — What's New: Drugs; 2026-12-21T19:09:49+00:00
-- [Drug Alerts and Statements](http://www.fda.gov/drugs/drug-safety-and-availability/drug-alerts-and-statements) — Food and Drug Administration — What's New: Drugs; 2026-12-21T18:37:31+00:00
-- [What's New Related to Drugs](http://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs) — Food and Drug Administration — What's New: Drugs; 2026-12-21T18:35:51+00:00
-- [FDA Approves Generic Nasal Spray for Treatment-Resistant Depression, To Be Administered Only by Healthcare Provider](http://www.fda.gov/drugs/drug-alerts-and-statements/fda-approves-generic-nasal-spray-treatment-resistant-depression-be-administered-only-healthcare) — Food and Drug Administration — What's New: Drugs; 2026-12-21T18:35:03+00:00
-- [Auction of Government of India Dated Securities](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64231) — Reserve Bank of India; 2026-12-21T17:55:00+00:00
-- [Pharmacy Compounding Advisory Committee Roster](http://www.fda.gov/advisory-committees/pharmacy-compounding-advisory-committee/pharmacy-compounding-advisory-committee-roster) — Food and Drug Administration — What's New: Drugs; 2026-12-21T17:49:04+00:00
-- [Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13794&Mode=0) — Reserve Bank of India; 2026-12-21T17:40:00+00:00
-- [RBI issues Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64230) — Reserve Bank of India; 2026-12-21T17:40:00+00:00
-- [Nonprescription (Over-the-Counter) Drugs | Consumer Information](http://www.fda.gov/drugs/buying-using-medicine-safely/nonprescription-over-counter-drugs-consumer-information) — Food and Drug Administration — What's New: Drugs; 2026-12-21T17:19:36+00:00
-- [10 Facts about What FDA Does and Does Not Approve](http://www.fda.gov/consumers/consumer-updates/10-facts-about-what-fda-does-and-does-not-approve) — Food and Drug Administration — What's New: Drugs; 2026-12-21T17:08:48+00:00
-- [What Does FDA Approve? Part 2](http://www.fda.gov/consumers/consumer-updates/what-does-fda-approve-part-2) — Food and Drug Administration — What's New: Drugs; 2026-12-21T16:59:52+00:00
-- [SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme](https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million) — Securities and Exchange Commission; 2026-12-21T16:52:41+00:00
-- [Statement by the Commission on the adoption by the US Congress of the MATCH Act](https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2902) — European Commission press and decisions; 2026-12-21T16:36:54+00:00
-- [Product Recall: Malibu Hair and Scalp Protector sold via Amazon (2512-0189)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-malibu-hair-and-scalp-protector-sold-via-amazon-2512-0189) — Office for Product Safety and Standards; 2026-12-21T16:36:13+00:00
-- [Product Recall: Elegant Hibiscus Dropped Glaze Flower Stud Earrings (2609-0136)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-elegant-hibiscus-dropped-glaze-flower-stud-earrings-2609-0136) — Office for Product Safety and Standards; 2026-12-21T16:32:17+00:00
-- [FCC Record: Volume 41, No. 4, Pages 3022 to 4028, April 15-May 12,2026](https://www.govinfo.gov/app/details/GPO-FCC-Rcd-V41No4) — Federal Communications Commission — Federal Communications Commission Record; 2026-12-21T16:14:00+00:00
-- [Product Recall: Nuagé Ceramide Gentle Cleanser (2501-0157)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-nuage-ceramide-gentle-cleanser-2501-0157) — Office for Product Safety and Standards; 2026-12-21T16:13:35+00:00
-- [Product Recall: PROPAIN Spindrift 5 AL Mountain Bike (2612-0210)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-propain-spindrift-5-al-mountain-bike-2612-0210) — Office for Product Safety and Standards; 2026-12-21T16:09:41+00:00
-- [Product Safety Report: Aairsk Electric Bike, GT900 & GT300 (2611-0049)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-aairsk-electric-bike-gt900-and-gt300-2611-0049) — Office for Product Safety and Standards; 2026-12-21T16:02:04+00:00
-- [Product Safety Report: Muhapi Children’s Bicycle (2612-0150)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-muhapi-childrens-bicycle-2612-0150) — Office for Product Safety and Standards; 2026-12-21T16:00:18+00:00
-- [Gland Pharma Ltd. Issues Voluntary Nationwide Recall for Phytonadione Injectable Emulsion, USP 10 mg/mL, Single-Dose Ampul, 1 mL Due To Ampuls Breaking And Shattering Upon Opening](http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gland-pharma-ltd-issues-voluntary-nationwide-recall-phytonadione-injectable-emulsion-usp-10-mgml) — Food and Drug Administration — What's New: Drugs; 2026-12-21T15:42:00+00:00
-- [Novel Drug Approvals for 2026](http://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026) — Food and Drug Administration — What's New: Drugs; 2026-12-21T15:33:46+00:00
-- [​​The EBA publishes a no-action letter on the transitional treatment of sovereign exposures issued in non-domestic currencies](https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-no-action-letter-transitional-treatment-sovereign-exposures-issued-non-domestic) — European Banking Authority; 2026-12-21T15:33:43+00:00
-- [Compounding Quality Center of Excellence | Instructor-Led Trainings](http://www.fda.gov/drugs/compounding-quality-center-excellence/compounding-quality-center-excellence-instructor-led-trainings) — Food and Drug Administration — What's New: Drugs; 2026-12-21T15:10:24+00:00
-- [Longer-term refinancing operation – Announcement | Tender-ID: 20260113 | Reverse transaction](https://www.bundesbank.de/en/tasks/monetary-policy/open-market-operations/outstanding-open-market-operations/longer-term-refinancing-operation-announcement-1019596) — Deutsche Bundesbank — Outstanding open market operations; 2026-12-21T14:57:09+00:00
-- [Hong Kong International Convention for the Safe and Environmentally Sound Recycling of Ships, 2009 (MS No.12/2026)](https://www.gov.uk/government/publications/hong-kong-international-convention-for-the-safe-and-environmentally-sound-recycling-of-ships-2009-ms-no122026) — Foreign, Commonwealth & Development Office; 2026-12-21T14:44:37+00:00
-- [Main refinancing operation – Announcement | Tender-ID: 20260112 | Reverse transaction](https://www.bundesbank.de/en/tasks/monetary-policy/open-market-operations/outstanding-open-market-operations/main-refinancing-operation-announcement-1019530) — Deutsche Bundesbank — Outstanding open market operations; 2026-12-21T14:40:34+00:00
-- [First Generic Drug Approvals](http://www.fda.gov/drugs/drug-and-biologic-approval-and-ind-activity-reports/first-generic-drug-approvals) — Food and Drug Administration — What's New: Drugs; 2026-12-21T14:36:37+00:00
-- [Over-the-Counter (OTC) | Nonprescription Drugs](http://www.fda.gov/drugs/how-drugs-are-developed-and-approved/over-counter-otc-nonprescription-drugs) — Food and Drug Administration — What's New: Drugs; 2026-12-21T14:16:16+00:00
-- [Advancing Consumer Choice through Early, Efficient Sponsor Support (ACCESS) Pilot Meeting Program](http://www.fda.gov/drugs/over-counter-otc-nonprescription-drugs/advancing-consumer-choice-through-early-efficient-sponsor-support-access-pilot-meeting-program) — Food and Drug Administration — What's New: Drugs; 2026-12-21T14:15:13+00:00
-- [Frequently Asked Questions | Advancing Consumer Choice through Early, Efficient Sponsor Support (ACCESS) Pilot Meeting Program](http://www.fda.gov/drugs/over-counter-otc-nonprescription-drugs/frequently-asked-questions-advancing-consumer-choice-through-early-efficient-sponsor-support-access) — Food and Drug Administration — What's New: Drugs; 2026-12-21T14:14:24+00:00
-- [Congress.gov Notifications Congress.gov Enhancements for December of 2026, Part 2](https://content.govdelivery.com/accounts/USLOC/bulletins/435bc69) — Congress.gov legislative status — Get RSS; 2026-12-21T14:13:58+00:00
-- [Engaging with Stakeholders to Bring Nonprescription Drug Products to Market](http://www.fda.gov/drugs/over-counter-otc-nonprescription-drugs/engaging-stakeholders-bring-nonprescription-drug-products-market) — Food and Drug Administration — What's New: Drugs; 2026-12-21T14:13:42+00:00
-- [Accelerating Rare disease Cures (ARC) Program](http://www.fda.gov/about-fda/center-drug-evaluation-and-research-cder/accelerating-rare-disease-cures-arc-program) — Food and Drug Administration — What's New: Vaccines, Blood and Biologics; 2026-12-21T14:00:30+00:00
-- [Informative Bayesian Methods in Pediatric Clinical Trials](http://www.fda.gov/regulatory-information/search-fda-guidance-documents/informative-bayesian-methods-pediatric-clinical-trials) — Food and Drug Administration — What's New: Vaccines, Blood and Biologics; 2026-12-21T13:54:44+00:00
-- [FCC Record: Volume 41, No. 3, Pages 2033 to 3021, March 17-April 14,2026](https://www.govinfo.gov/app/details/GPO-FCC-Rcd-V41No3) — Federal Communications Commission — Federal Communications Commission Record; 2026-12-21T13:48:00+00:00
-- [EU/EEA banks maintain strong profitability as lending growth continues at pace and capital ratios show some decline](https://www.eba.europa.eu/publications-and-media/press-releases/eueea-banks-maintain-strong-profitability-lending-growth-continues-pace-and-capital-ratios-show-some) — European Banking Authority; 2026-12-21T12:59:50+00:00
-- [The EBA implements an efficient, transparent and comparable Pillar 3 disclosure framework, especially for SNCIs](https://www.eba.europa.eu/publications-and-media/press-releases/eba-implements-efficient-transparent-and-comparable-pillar-3-disclosure-framework-especially-sncis) — European Banking Authority; 2026-12-21T12:45:35+00:00
-- [Minutes of the Money Market Committee meeting – December 2026](https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026) — Bank of England; 2026-12-21T12:38:39+00:00
-- [Money Market Operations as on December 20, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64229) — Reserve Bank of India; 2026-12-21T12:10:00+00:00
-- [Money Market Operations as on December 19, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64228) — Reserve Bank of India; 2026-12-21T12:05:00+00:00
-- [7 Defendants Charged in Human Smuggling Scheme to Transport Illegal Aliens, Including Children, in Vehicles and Trailers](https://www.justice.gov/opa/pr/7-defendants-charged-human-smuggling-scheme-transport-illegal-aliens-including-children) — Department of Justice — RSS Feed; 2026-12-21T12:00:00+00:00
-- [Global Wound Care medical group enters $525 million settlement to resolve False Claims Act allegations](https://www.justice.gov/usao-edca/pr/global-wound-care-medical-group-enters-525-million-settlement-resolve-false-claims-act) — Department of Justice; 2026-12-21T12:00:00+00:00
-- [Billings man, California woman sentenced to prison in drug trafficking scheme](https://www.justice.gov/usao-mt/pr/billings-man-california-woman-sentenced-prison-drug-trafficking-scheme) — Department of Justice; 2026-12-21T12:00:00+00:00
-- [Fugitive Sentenced to 36 Months in Prison for Possessing Loaded Pistol](https://www.justice.gov/usao-dc/pr/fugitive-sentenced-36-months-prison-possessing-loaded-pistol) — Department of Justice; 2026-12-21T12:00:00+00:00
-- [D.C. Man Found Guilty of Fraud, Identity Theft, Car Theft and Narcotics Distribution](https://www.justice.gov/usao-dc/pr/dc-man-found-guilty-fraud-identity-theft-car-theft-and-narcotics-distribution) — Department of Justice; 2026-12-21T12:00:00+00:00
-- [Former South Naknek Tribal Administrator Indicted for Theft, Fraud, Money Laundering, Unauthorized Computer Access and Mailing a Threatening Communication](https://www.justice.gov/usao-ak/pr/former-south-naknek-tribal-administrator-indicted-theft-fraud-money-laundering) — Department of Justice; 2026-12-21T12:00:00+00:00
-- [Minneapolis Man Sentenced to 57 Months in Prison for Unlawful Possession of a Machine Gun](https://www.justice.gov/usao-mn/pr/minneapolis-man-sentenced-57-months-prison-unlawful-possession-machine-gun) — Department of Justice; 2026-12-21T12:00:00+00:00
-- [Billings woman sentenced to 5 years in prison for trafficking drugs from motel room](https://www.justice.gov/usao-mt/pr/billings-woman-sentenced-5-years-prison-trafficking-drugs-motel-room) — Department of Justice; 2026-12-21T12:00:00+00:00
-- [CEO Of San Jose Technology Company Pleads Guilty To Visa Fraud And PPP Fraud Charges](https://www.justice.gov/usao-ndca/pr/ceo-san-jose-technology-company-pleads-guilty-visa-fraud-and-ppp-fraud-charges) — Department of Justice; 2026-12-21T12:00:00+00:00
-- [Dallas man charged in armed robbery of armored truck employee servicing ATM](https://www.justice.gov/usao-ndtx/pr/dallas-man-charged-armed-robbery-armored-truck-employee-servicing-atm) — Department of Justice; 2026-12-21T12:00:00+00:00
-- [California Man and Woman Sentenced for Roles in $2.4 Million SNAP Fraud Conspiracy in Oregon](https://www.justice.gov/usao-or/pr/california-man-and-woman-sentenced-roles-24-million-snap-fraud-conspiracy-oregon) — Department of Justice; 2026-12-21T12:00:00+00:00
-- [Honduran National Unlawfully Residing in the United States Sentenced to Federal Prison for Trafficking Fentanyl in Portland](https://www.justice.gov/usao-or/pr/honduran-national-unlawfully-residing-united-states-sentenced-federal-prison-0) — Department of Justice; 2026-12-21T12:00:00+00:00
-- [California Man Charged with Trafficking Six Kilograms of Fentanyl to Oregon](https://www.justice.gov/usao-or/pr/california-man-charged-trafficking-six-kilograms-fentanyl-oregon) — Department of Justice; 2026-12-21T12:00:00+00:00
-- [Mexican National Unlawfully Residing in the United States Pleads Guilty to Trafficking Methamphetamine from California to Oregon](https://www.justice.gov/usao-or/pr/mexican-national-unlawfully-residing-united-states-pleads-guilty-trafficking-0) — Department of Justice; 2026-12-21T12:00:00+00:00
-- [Somerset Man Sentenced to 17 Years in Prison for Fentanyl and Heroin Distribution Leading to the Death of a Victim](https://www.justice.gov/usao-nj/pr/somerset-man-sentenced-17-years-prison-fentanyl-and-heroin-distribution-leading-death) — Department of Justice; 2026-12-21T12:00:00+00:00
-- [FTC Order Puts Private Equity Roll-up to Sleep by Requiring U.S. Anesthesia Partners to Unwind Acquisition Spree in Texas](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-puts-private-equity-roll-sleep-requiring-us-anesthesia-partners-unwind-acquisition-spree) — Federal Trade Commission — Press Releases; 2026-12-21T12:00:00+00:00
-- [US Department of Labor proposes rule to lower healthcare costs for small businesses through association health plans](http://www.dol.gov/newsroom/releases/ebsa/ebsa20261221) — Department of Labor; 2026-12-21T12:00:00+00:00
-- [Department of Justice Sues Rhode Island Drug Injection Site Operator](https://www.justice.gov/opa/pr/department-justice-sues-rhode-island-drug-injection-site-operator) — Department of Justice — RSS Feed; 2026-12-21T12:00:00+00:00
-- [12 Tren de Aragua Members Charged with Racketeering, Sex Trafficking, and Committing Over 25 Robberies Across the United States Following Homeland Security Task Force Investigation](https://www.justice.gov/opa/pr/12-tren-de-aragua-members-charged-racketeering-sex-trafficking-and-committing-over-25) — Department of Justice — RSS Feed; 2026-12-21T12:00:00+00:00
-- [Two Members of ‘ShinyHunters’ Hacking Group and Founders of BreachForums Indicted](https://www.justice.gov/opa/pr/two-members-shinyhunters-hacking-group-and-founders-breachforums-indicted) — Department of Justice — RSS Feed; 2026-12-21T12:00:00+00:00
-- [Philips Respironics Charged with Violating Federal Food, Drug, and Cosmetic Act and Will Pay $335M for Selling Recalled Devices](https://www.justice.gov/opa/pr/philips-respironics-charged-violating-federal-food-drug-and-cosmetic-act-and-will-pay-335m) — Department of Justice — RSS Feed; 2026-12-21T12:00:00+00:00
-- [Global Wound Care Medical Group Enters $525M Settlement to Resolve False Claims Act Allegations](https://www.justice.gov/opa/pr/global-wound-care-medical-group-enters-525m-settlement-resolve-false-claims-act-allegations) — Department of Justice — RSS Feed; 2026-12-21T12:00:00+00:00
-- [Rough Sleeping Programme: Factsheet and Mythbuster](https://www.gov.uk/government/news/rough-sleeping-programme-factsheet-and-mythbuster) — Ministry of Housing, Communities and Local Government; 2026-12-21T11:20:48+00:00
-- [Chinese competition dampening German exports](https://www.bundesbank.de/en/tasks/topics/chinese-competition-dampening-german-exports-1019522) — Deutsche Bundesbank — Topics; 2026-12-21T11:00:00+00:00
-- [Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html) — European Central Bank; 2026-12-21T11:00:00+00:00
-- [ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html) — European Central Bank; 2026-12-21T11:00:00+00:00
-- [Result of the 28-day Variable Rate Repo (VRR) auction held on December 21, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64227) — Reserve Bank of India; 2026-12-21T10:30:00+00:00
-- [Daily News 21 / 12 / 2026](https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2893) — European Commission press and decisions; 2026-12-21T10:24:02+00:00
-- [Product Recall: HP Fortis G1m 11-inch Chromebook and HP Fortis Flip G1m 11-inch Chromebook (2612-0077)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-hp-fortis-g1m-11-inch-chromebook-and-hp-fortis-flip-g1m-11-inch-chromebook-2612-0077) — Office for Product Safety and Standards; 2026-12-21T09:28:00+00:00
-- [2026-12-21 - Data portal - Important monetary policy data, 21 December 2026](https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261221_gwd) — Swiss National Bank; 2026-12-21T09:00:00+00:00
-- [Money Market Operations as on December 18, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64226) — Reserve Bank of India; 2026-12-21T09:00:00+00:00
-- [President von der Leyen visits Serbia to express solidarity following the devastating explosion in Barič.](https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2890) — European Commission press and decisions; 2026-12-21T08:56:01+00:00
-- [2026-12-21 - Data portal - Monthly banking statistics, December 2026](https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261221_bsta) — Swiss National Bank; 2026-12-21T08:00:00+00:00
-- [2026-12-21 - Data portal - Quarterly banking statistics, Q4 2026](https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261221_bstaq) — Swiss National Bank; 2026-12-21T08:00:00+00:00
-- [2026-12-21 - Data portal - Economic data, December 2026](https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261221_b) — Swiss National Bank; 2026-12-21T08:00:00+00:00
 
 ## Source failures and coverage warnings
 
-- us-govinfo-bills: ok; feed_at_capacity_in_requested_window; snapshots may miss overflow
+- us-govinfo-bills: unchanged; feed_at_capacity_in_requested_window; snapshots may miss overflow
+- us-congress-1214972404: ok; stale_feed_outside_requested_window
 - us-supreme-court-index: unchanged; stale_feed_outside_requested_window
+- us-sec-8940dd7737: ok; stale_feed_outside_requested_window
 - us-ofac-index: unchanged; tier3_reader_zero_matches; tier3_reader_zero_matches; HTML selector matched no publication links; not healthy zero activity
 - us-fed-a12cd46677: ok; stale_feed_outside_requested_window
 - us-fed-7cfba7c4ca: ok; stale_feed_outside_requested_window
@@ -896,31 +821,30 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - us-fed-8d9ba6faea: ok; stale_feed_outside_requested_window
 - us-fdic-index: ok; stale_feed_outside_requested_window
 - us-occ-6f63126133: ok; stale_feed_outside_requested_window
-- us-fda-1a1096082f: ok; stale_feed_outside_requested_window
-- us-fda-2d9c4fc2f9: unchanged; stale_feed_outside_requested_window
+- us-fda-1a1096082f: unchanged; stale_feed_outside_requested_window
+- us-fda-2d9c4fc2f9: ok; stale_feed_outside_requested_window
 - us-fda-3eaddf14de: ok; stale_feed_outside_requested_window
 - us-fda-00e9311ef2: ok; stale_feed_outside_requested_window
 - us-osha-d8e445af0b: ok; stale_feed_outside_requested_window
 - us-nlrb-3db5e72bf9: ok; stale_feed_outside_requested_window
 - us-fmc-fe8f0538ae: unchanged; stale_feed_outside_requested_window
 - us-fhfa-index: unchanged; stale_feed_outside_requested_window
-- us-ca-oal-c1209cfd66: unchanged; stale_feed_outside_requested_window
+- us-ca-oal-c1209cfd66: ok; stale_feed_outside_requested_window
 - eu-court-1433471e58: ok; stale_feed_outside_requested_window
 - eu-ecb-fb5fd59aed: ok; stale_feed_outside_requested_window
-- ca-boc-4aa19b2183: unchanged; stale_feed_outside_requested_window
-- ca-boc-1f26bb2971: unchanged; stale_feed_outside_requested_window
-- ca-boc-4192a605ae: unchanged; stale_feed_outside_requested_window
-- ca-boc-5cc0603f1f: unchanged; stale_feed_outside_requested_window
-- ca-boc-1c9979e6ac: unchanged; stale_feed_outside_requested_window
-- ca-boc-e24c58f2d0: unchanged; stale_feed_outside_requested_window
+- ca-boc-4aa19b2183: ok; stale_feed_outside_requested_window
+- ca-boc-1f26bb2971: ok; stale_feed_outside_requested_window
+- ca-boc-4192a605ae: ok; stale_feed_outside_requested_window
+- ca-boc-5cc0603f1f: ok; stale_feed_outside_requested_window
+- ca-boc-1c9979e6ac: ok; stale_feed_outside_requested_window
+- ca-boc-e24c58f2d0: ok; stale_feed_outside_requested_window
 - ca-boc-cffefa81f7: ok; stale_feed_outside_requested_window
-- ca-boc-a5cb9e38c1: unchanged; stale_feed_outside_requested_window
+- ca-boc-a5cb9e38c1: ok; stale_feed_outside_requested_window
 - au-rba-9e35f5f8d1: unchanged; stale_feed_outside_requested_window
-- nz-rbnz-gnews: ok; stale_feed_outside_requested_window
-- jp-meti-index: selector_empty; tier3_reader_zero_matches; tier3_reader_zero_matches; HTML selector matched no publication links; not healthy zero activity
 - jp-jftc-gnews: ok; stale_feed_outside_requested_window
 - no-norges-5079edc79e: ok; stale_feed_outside_requested_window
 - de-bundesbank-617511c682: ok; stale_feed_outside_requested_window
+- de-bundesbank-fe89ad3ac9: ok; stale_feed_outside_requested_window
 - io-bis-8d1fbea6ca: ok; stale_feed_outside_requested_window
 - io-bis-b3dfd5b7aa: ok; stale_feed_outside_requested_window
 - io-bis-140216a5b6: ok; stale_feed_outside_requested_window

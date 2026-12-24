@@ -1,249 +1,33 @@
 [
   {
-    "n": 18533,
-    "title": "H.R. 11578 (IH) - Next-Gen Tools for Wildfire Resilience Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11578ih",
-    "published_at": "2026-12-24T07:18:07+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
+    "n": 18624,
+    "title": "HKMA launches new Christmas anti-scam campaign to alert public against “socially engineered scams”",
+    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261224-3/",
+    "published_at": "2026-12-24T00:00:00+00:00",
+    "official_issuer": "Hong Kong Monetary Authority",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-govinfo-bills"
+      "hk-hkma-public-press"
     ]
   },
   {
-    "n": 18534,
-    "title": "H.R. 11574 (IH) - Ending Pay-to-Play Contracting Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11574ih",
-    "published_at": "2026-12-24T07:18:07+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
+    "n": 18625,
+    "title": "Product Safety Report: JAMES In-Home Locators (2612-0229)",
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-james-in-home-locators-2612-0229",
+    "published_at": "2026-12-24T12:03:22+00:00",
+    "official_issuer": "Office for Product Safety and Standards",
+    "document_type": "product_safety_alert_report_recall",
+    "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-govinfo-bills"
+      "uk-govuk-product_safety_alert_report_recall"
     ]
   },
   {
-    "n": 18535,
-    "title": "H.R. 11572 (IH) - No China in Index Funds Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11572ih",
-    "published_at": "2026-12-24T07:18:07+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18536,
-    "title": "H.R. 11571 (IH) - No Capital Gains Allowance for American Adversaries Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11571ih",
-    "published_at": "2026-12-24T07:20:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18537,
-    "title": "H.R. 11576 (IH) - Fix Our Forests Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11576ih",
-    "published_at": "2026-12-24T07:20:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18538,
-    "title": "H.R. 11575 (IH) - Guaranteeing Universal Access to Cybersecurity Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11575ih",
-    "published_at": "2026-12-24T07:20:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18539,
-    "title": "H.R. 11419 (IH) - KEEP Your Health Savings Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11419ih",
-    "published_at": "2026-12-24T07:20:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18540,
-    "title": "H.R. 11495 (IH) - SESTA/FOSTA Examination of Secondary Effects for Sex Workers Study Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11495ih",
-    "published_at": "2026-12-24T07:20:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18541,
-    "title": "H.R. 11385 (IH) - Access to Continuous Glucose Monitors and Insulin Pumps Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11385ih",
-    "published_at": "2026-12-24T07:20:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18542,
-    "title": "H.R. 11566 (IH) - Fair Access to Legal Counsel Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11566ih",
-    "published_at": "2026-12-24T07:20:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18543,
-    "title": "H.R. 11565 (IH) - Healthy Soils Healthy Climate Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11565ih",
-    "published_at": "2026-12-24T07:21:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18544,
-    "title": "H.R. 11415 (IH) - Carlos Miguel Communication, Safety, and Care Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11415ih",
-    "published_at": "2026-12-24T07:21:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18545,
-    "title": "H.R. 11563 (IH) - Funding for AI Evaluations Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11563ih",
-    "published_at": "2026-12-24T07:21:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18546,
-    "title": "H.R. 11412 (IH) - Ensuring Patient Access to Critical Breakthrough Products Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11412ih",
-    "published_at": "2026-12-24T07:21:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18547,
-    "title": "H.R. 11559 (IH) - Transit-Oriented Neighborhood Development Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11559ih",
-    "published_at": "2026-12-24T07:21:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18548,
-    "title": "H.R. 11414 (IH) - Expanding Support for United States Business Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11414ih",
-    "published_at": "2026-12-24T07:21:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18549,
-    "title": "H.R. 11411 (IH) - Adams Memorial-Great American Heroes Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11411ih",
-    "published_at": "2026-12-24T07:21:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18550,
-    "title": "H.R. 11533 (IH) - Putting the CFPB Back to Work Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11533ih",
-    "published_at": "2026-12-24T07:22:02+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18551,
-    "title": "H.R. 11401 (IH) - Investing in Land Ports of Entry Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11401ih",
-    "published_at": "2026-12-24T07:22:02+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18552,
-    "title": "H.R. 11409 (IH) - China Wrongful Detention Accountability Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11409ih",
-    "published_at": "2026-12-24T07:22:02+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18553,
-    "title": "H.R. 9570 (ENR) - An Act To designate the facility of the United States Postal Service located at 117 West Lovett Street in Charlotte, Michigan, as the \"Francis C. Flaherty Post Office Building\".",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr9570enr",
-    "published_at": "2026-12-24T07:15:04+00:00",
+    "n": 18626,
+    "title": "H.R. 8945 (ENR) - An Act To designate the facility of the United States Postal Service located at 86–014 Farrington Highway in Wai'anae, Hawai'i, as the \"U.S. Representative Colleen Hanabusa Post Office Building\".",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr8945enr",
+    "published_at": "2026-12-24T14:21:00+00:00",
     "official_issuer": "Congressional Bills (Enrolled)",
     "document_type": "enrolled_bill",
     "document_stage": "bill_enrolled_not_yet_law",
@@ -252,538 +36,10 @@
     ]
   },
   {
-    "n": 18554,
-    "title": "H.J. Res. 228 (ENR) - Providing for the reappointment of Denise O’Leary as a citizen Regent of the Board of Regents of the Smithsonian Institution.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hjres228enr",
-    "published_at": "2026-12-24T07:15:04+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18555,
-    "title": "H.R. 8419 (ENR) - An Act To designate the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the \"Nancy Metayer Post Office Building\".",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr8419enr",
-    "published_at": "2026-12-24T07:15:04+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18556,
-    "title": "H.R. 7365 (ENR) - An Act To designate the facility of the United States Postal Service located at 1225 Kempsville Road in Virginia Beach, Virginia, as the \"Colonel Edward Shames Post Office Building\".",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr7365enr",
-    "published_at": "2026-12-24T07:17:06+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18557,
-    "title": "S. 3923 (ENR) - Weather Research and Forecasting Innovation Reauthorization Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119s3923enr",
-    "published_at": "2026-12-24T07:17:06+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18558,
-    "title": "H.J. Res. 226 (ENR) - Providing for the appointment of Hope Eccles as a citizen regent of the Board of Regents of the Smithsonian Institution.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hjres226enr",
-    "published_at": "2026-12-24T07:17:06+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18559,
-    "title": "H.J. Res. 227 (ENR) - Providing for the reappointment of Franklin D. Raines as a citizen Regent of the Board of Regents of the Smithsonian Institution.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hjres227enr",
-    "published_at": "2026-12-24T07:17:06+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18560,
-    "title": "S. 4668 (ENR) - Protect College Sports Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119s4668enr",
-    "published_at": "2026-12-24T07:17:06+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18561,
-    "title": "H.R. 8326 (ENR) - An Act To designate the facility of the United States Postal Service located at 16 Rev Dr Martin Luther King Jr Drive in Willingboro, New Jersey, as the \"James A. Cotten Post Office\".",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr8326enr",
-    "published_at": "2026-12-24T07:17:06+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18562,
-    "title": "H.R. 9026 (ENR) - An Act To designate the facility of the United States Postal Service located at 80 Atlantic Avenue in Oceanside, New York, as the \"Detective Luis G. Alvarez Post Office\".",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr9026enr",
-    "published_at": "2026-12-24T07:17:06+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18563,
-    "title": "H.J. Res. 225 (ENR) - Providing for the appointment of James Dicke II as a citizen regent of the Board of Regents of the Smithsonian Institution.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hjres225enr",
-    "published_at": "2026-12-24T07:17:06+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18564,
-    "title": "H.R. 8770 (ENR) - Spending Aviation Fees for Equipment, Guaranteeing Upgraded and Advanced Risk Detection and Safety Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr8770enr",
-    "published_at": "2026-12-24T07:17:06+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18565,
-    "title": "H.R. 7273 (ENR) - NASA Authorization Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr7273enr",
-    "published_at": "2026-12-24T07:17:07+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18566,
-    "title": "H.J. Res. 223 (ENR) - Providing for the appointment of Christine Udvar-Hazy as a citizen regent of the Board of Regents of the Smithsonian Institution.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hjres223enr",
-    "published_at": "2026-12-24T07:17:07+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18567,
-    "title": "H.R. 8999 (ENR) - An Act To designate the facility of the United States Postal Service located at 324 Washington Avenue, Suite 1 in Grand Haven, Michigan, as the \"Ell Thomas Simantz Post Office Building\".",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr8999enr",
-    "published_at": "2026-12-24T07:17:07+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18568,
-    "title": "H.R. 6703 (ENR) - America the Beautiful Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr6703enr",
-    "published_at": "2026-12-24T07:17:07+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18569,
-    "title": "H.J. Res. 224 (ENR) - Providing for the appointment of Rachel Brand as a citizen regent of the Board of Regents of the Smithsonian Institution.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hjres224enr",
-    "published_at": "2026-12-24T07:17:07+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18570,
-    "title": "H.R. 5645 (ENR) - Pray Safe Act of 2025",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr5645enr",
-    "published_at": "2026-12-24T07:17:07+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18571,
-    "title": "H.R. 4584 (ENR) - An act h.R. 4584 (ENR) - Enrolled Bill",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr4584enr",
-    "published_at": "2026-12-24T07:17:07+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18572,
-    "title": "H.R. 6006 (ENR) - An Act To designate the facility of the United States Postal Service located at 401 North Elm Street in Tuskegee, Alabama, as the \"Tuskegee Airmen Memorial Post Office\".",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr6006enr",
-    "published_at": "2026-12-24T07:17:07+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18573,
-    "title": "H.R. 6099 (ENR) - An Act To designate the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the \"Wallie Howard Jr. Post Office Building\".",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr6099enr",
-    "published_at": "2026-12-24T07:17:07+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18574,
-    "title": "H.R. 4499 (ENR) - An Act To make technical amendments to update statutory references to provisions reclassified to title 34, United States Code, and to correct related technical errors.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr4499enr",
-    "published_at": "2026-12-24T07:17:07+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18575,
-    "title": "H.R. 5174 (ENR) - An Act To make revisions in title 51, United States Code, as necessary to keep the title current, and to make technical amendments to improve the United States Code.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr5174enr",
-    "published_at": "2026-12-24T07:17:07+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18576,
-    "title": "H.R. 6963 (ENR) - An Act To designate the community-based outpatient clinic of the Department of Veterans Affairs in Lafayette, Louisiana, as the \"Rodney C. Hamilton Sr. VA Clinic\".",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr6963enr",
-    "published_at": "2026-12-24T07:18:07+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18577,
-    "title": "H.R. 8225 (ENR) - An Act To designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the \"Sorensen-Estrada Post Office\".",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr8225enr",
-    "published_at": "2026-12-24T07:18:07+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18578,
-    "title": "H.R. 4288 (ENR) - An Act To name the Department of Veterans Affairs community-based outpatient clinic in San Jose, California, as the \"Corporal Patrick D. Tillman VA Clinic\".",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr4288enr",
-    "published_at": "2026-12-24T07:18:07+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18579,
-    "title": "H.R. 5210 (ENR) - An act h.R. 5210 (ENR) - Enrolled Bill",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr5210enr",
-    "published_at": "2026-12-24T07:18:07+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18580,
-    "title": "H.R. 5182 (ENR) - An act h.R. 5182 (ENR) - Enrolled Bill",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr5182enr",
-    "published_at": "2026-12-24T07:18:07+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18581,
-    "title": "H.R. 4283 (ENR) - An Act To designate the facility of the United States Postal Service located at 1157 West Mission Avenue in Escondido, California, as the \"Captain E. Royce Williams Post Office Building\".",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr4283enr",
-    "published_at": "2026-12-24T07:18:07+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18582,
-    "title": "H.R. 3100 (ENR) - Comprehensive Health and Integrity in Licensing and Documentation Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr3100enr",
-    "published_at": "2026-12-24T07:18:07+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18583,
-    "title": "H.R. 4523 (ENR) - An Act To make technical amendments to title 49, United States Code, as necessary to improve the Code.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr4523enr",
-    "published_at": "2026-12-24T07:18:07+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18584,
-    "title": "H.R. 375 (ENR) - Continued Rapid Ohia Death Response Act of 2025",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr375enr",
-    "published_at": "2026-12-24T07:18:07+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18585,
-    "title": "H.R. 4465 (ENR) - An Act To amend chapters 4, 10, and 131 of title 5, United States Code, as necessary to keep those chapters current and to correct related technical errors.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr4465enr",
-    "published_at": "2026-12-24T07:18:07+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18586,
-    "title": "H.R. 255 (ENR) - An Act To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"Lieutenant General Bernie Mittemeyer VA Clinic\".",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr255enr",
-    "published_at": "2026-12-24T07:20:00+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18587,
-    "title": "H.R. 2290 (ENR) - World War II Women's Memorial Location Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr2290enr",
-    "published_at": "2026-12-24T07:20:00+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18588,
-    "title": "H.R. 3307 (ENR) - Eastern Mediterranean Gateway Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr3307enr",
-    "published_at": "2026-12-24T07:20:00+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18589,
-    "title": "H.R. 2317 (ENR) - Northern Nevada Economic Development and Conservation Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr2317enr",
-    "published_at": "2026-12-24T07:20:00+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18590,
-    "title": "H.R. 1628 (ENR) - 761st Tank Battalion Congressional Gold Medal Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr1628enr",
-    "published_at": "2026-12-24T07:20:00+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18591,
-    "title": "H.R. 2159 (ENR) - Count the Crimes to Cut Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr2159enr",
-    "published_at": "2026-12-24T07:20:00+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18592,
-    "title": "H.R. 2488 (ENR) - An Act To designate the facility of the United States Postal Service located at 3817 Marysville Boulevard in Sacramento, California, as the \"Grantland Johnson Post Office\".",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr2488enr",
-    "published_at": "2026-12-24T07:20:00+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18593,
-    "title": "H.R. 2071 (ENR) - Save Our Shrimpers Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr2071enr",
-    "published_at": "2026-12-24T07:21:00+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18594,
-    "title": "H.R. 1964 (ENR) - Las Cruces Bataan Memorial Clinic Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr1964enr",
-    "published_at": "2026-12-24T07:21:00+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18595,
-    "title": "H.R. 11424 (ENR) - Sam Graves Water Resources Development Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11424enr",
-    "published_at": "2026-12-24T07:22:02+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18596,
-    "title": "DCPD-202600755 - Remarks at a Campaign Rally for Mississippi Republican Candidates in Corinth, Mississippi",
-    "url": "https://www.govinfo.gov/app/details/DCPD-202600755",
-    "published_at": "2026-12-23T21:52:17+00:00",
-    "official_issuer": "Compilation of Presidential Documents",
-    "document_type": "presidential_document",
-    "document_stage": "presidential_document_published",
-    "source_ids": [
-      "us-govinfo-dcpd"
-    ]
-  },
-  {
-    "n": 18597,
-    "title": "DCPD-202600756 - Remarks in an Exchange With Reporters Upon Arrival at Joint Base Andrews, Maryland",
-    "url": "https://www.govinfo.gov/app/details/DCPD-202600756",
-    "published_at": "2026-12-23T21:52:17+00:00",
-    "official_issuer": "Compilation of Presidential Documents",
-    "document_type": "presidential_document",
-    "document_stage": "presidential_document_published",
-    "source_ids": [
-      "us-govinfo-dcpd"
-    ]
-  },
-  {
-    "n": 18598,
-    "title": "Continuing to Promote Pro-Science, Pro-Farmer Agricultural Practices and Research",
-    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research/",
-    "published_at": "2026-12-23T23:25:06+00:00",
+    "n": 18627,
+    "title": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+    "published_at": "2026-12-24T17:30:00+00:00",
     "official_issuer": "White House presidential actions",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -792,251 +48,82 @@
     ]
   },
   {
-    "n": 18599,
-    "title": "PROTECTING THE INTEGRITY OF THE SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
-    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/",
-    "published_at": "2026-12-23T22:47:08+00:00",
-    "official_issuer": "White House presidential actions",
+    "n": 18632,
+    "title": "RAWR Recalls One Lot of Chicken Eats Frozen Raw Cat Food Because of Possible Salmonella Health Risk",
+    "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk",
+    "published_at": "2026-12-22T21:14:00+00:00",
+    "official_issuer": "Food and Drug Administration — Food Safety Recalls",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-white-house-0691096d16"
+      "us-fda-2cdcdcca63"
     ]
   },
   {
-    "n": 18600,
-    "title": "Portland Repeat Offender Sentenced to Seven Years in Federal Prison for Armed Fentanyl Trafficking",
-    "url": "https://www.justice.gov/usao-or/pr/portland-repeat-offender-sentenced-seven-years-federal-prison-armed-fentanyl-trafficking",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
+    "n": 18633,
+    "title": "Cub Foods Issues Allergy Alert on Two-Count Filled Chocolate Croissants",
+    "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants",
+    "published_at": "2026-12-22T18:22:00+00:00",
+    "official_issuer": "Food and Drug Administration — Food Safety Recalls",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-doj-b3d27e1dc3"
+      "us-fda-2cdcdcca63"
     ]
   },
   {
-    "n": 18601,
-    "title": "Justice Department Secures Relief from Colorado’s “Algorithmic Discrimination” Law",
-    "url": "https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
+    "n": 18634,
+    "title": "Statement by the President of the European Commission, the President of the European Council, the President of France, the Chancellor of Germany, the President of the Council of Ministers of Italy, and the Prime Ministers of Poland and the United Kingdom",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925",
+    "published_at": "2026-12-23T17:33:49+00:00",
+    "official_issuer": "European Commission press and decisions",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-doj-b3d27e1dc3",
-      "us-doj-e05071794d"
+      "eu-commission-07d4f58ccf"
     ]
   },
   {
-    "n": 18602,
-    "title": "Dunlap Man Sentenced to 132 Months in Prison for Attempted Child Enticement and Possession of Child Pornography",
-    "url": "https://www.justice.gov/usao-cdil/pr/dunlap-man-sentenced-132-months-prison-attempted-child-enticement-and-possession-child",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
+    "n": 18635,
+    "title": "Statement by the Leaders of the European Council, the European Commission, France, Germany, Italy, Poland and the United Kingdom",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/",
+    "published_at": "2026-12-24T07:55:00+00:00",
+    "official_issuer": "Council of the European Union",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-doj-b3d27e1dc3"
+      "eu-council-9d9e9444da"
     ]
   },
   {
-    "n": 18603,
-    "title": "Washington Man Pleads Guilty to Harassing Endangered Hawaiian Monk Seal by Hurling Large Rock at Its Head",
-    "url": "https://www.justice.gov/usao-hi/pr/washington-man-pleads-guilty-harassing-endangered-hawaiian-monk-seal-hurling-large-rock",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
+    "n": 18636,
+    "title": "Sector lending summary – Banks & NBLIs Sector lending annual growth rates (Banks & NBLIs) - Reserve Bank of New Zealand",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMUN4VXowZm5XUTVYdjg0UjE4LWtjemJ6WjBCSGJtMnJjTmM4YUprcnA3QkdlSjhjQ2hBZXBVWjVobG8zUjlIZG90X1ZrQ1J5M3M3bFl0WjA5dTNxUmtKeXpYc291VnZxbF9pdVlfZHFvcFBiUGZrZ2kxVjBxVEo5NHZld2dpMzdoRGNlRzQwa1YxTmkwWURDSzJBQW5HV1h3cm5OV3BwYlNjMzkwWU5MN0ttSmppQkRlOXhBQTVZdmFMN0NpYXoxcmpYaDd4cG9ZTE1XVGJHdEFUUQ",
+    "published_at": "2026-12-23T20:16:08+00:00",
+    "official_issuer": "Reserve Bank of New Zealand (official-site news mirror)",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-doj-b3d27e1dc3"
+      "nz-rbnz-gnews"
     ]
   },
   {
-    "n": 18604,
-    "title": "Former O.C. Resident Deported from Japan and Arrested on 6-Count Indictment Charging Him with Child Sexual Exploitation Crimes",
-    "url": "https://www.justice.gov/usao-cdca/pr/former-oc-resident-deported-japan-and-arrested-6-count-indictment-charging-him-child",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
+    "n": 18637,
+    "title": "Sector lending & deposits summary – Banks Sector lending annual growth rates (Banks) - Reserve Bank of New Zealand",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVzMtWGdvNkIwSGZjQVdkdFp6UU9BMUlBNDlFc01NWXY4SlJCV3hQdm9BSXlTdTJsRzFnOEYwdFUzSFJuWEpySkhkZ3BrRzI2RDlaOG5HeUtGMlpzU2cyT1A2TkdPd0hKc28xZDZIb2M2cm9IbXhTc0VGMmFjalhQdDlSWERPVGJzYktpTVdHaTBXcjY4am1XSGNwdVZOUHNTcGhzQVpZdGUzMUtDazdhR3pSU0xhaVZLWjc3YlBGQXJCakFuRnd1MFRrbHc5dnhaWTN1M3ZvMjBTajRCZEFNRkliU3V1QQ",
+    "published_at": "2026-12-23T19:45:48+00:00",
+    "official_issuer": "Reserve Bank of New Zealand (official-site news mirror)",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-doj-b3d27e1dc3"
+      "nz-rbnz-gnews"
     ]
   },
   {
-    "n": 18605,
-    "title": "Alleged alien smuggler indicted after 80-mph pursuit leaves passenger seriously injured",
-    "url": "https://www.justice.gov/usao-sdtx/pr/alleged-alien-smuggler-indicted-after-80-mph-pursuit-leaves-passenger-seriously",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 18606,
-    "title": "Hartford Men Charged with Trafficking Narcotics through the U.S. Mail from Puerto Rico",
-    "url": "https://www.justice.gov/usao-ct/pr/hartford-men-charged-trafficking-narcotics-through-us-mail-puerto-rico",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 18607,
-    "title": "An Ohio Valley Man Sentenced for Methamphetamine Offense",
-    "url": "https://www.justice.gov/usao-ndwv/pr/ohio-valley-man-sentenced-methamphetamine-offense",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 18608,
-    "title": "Federal grand jury indicts Attica man for producing child pornography",
-    "url": "https://www.justice.gov/usao-ks/pr/federal-grand-jury-indicts-attica-man-producing-child-pornography",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 18609,
-    "title": "Former Indianapolis Daycare Operator Sentenced to Federal Prison for Government Program Fraud",
-    "url": "https://www.justice.gov/usao-sdin/pr/former-indianapolis-daycare-operator-sentenced-federal-prison-government-program-fraud",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 18610,
-    "title": "Convictions through Guilty Pleas and Sentencings in Homeland Security Task Force (HSTF) Prosecutions (December 7 through December 18, 2026)",
-    "url": "https://www.justice.gov/usao-pr/pr/convictions-through-guilty-pleas-and-sentencings-homeland-security-task-force-hstf-19",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 18611,
-    "title": "Norwalk Man Sentenced to Federal Prison for Role in Bridgeport Kidnapping and Carjacking",
-    "url": "https://www.justice.gov/usao-ct/pr/norwalk-man-sentenced-federal-prison-role-bridgeport-kidnapping-and-carjacking",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 18612,
-    "title": "Minnesota Man Pleads Guilty to $3.4 Million Conspiracy to Defraud Medicaid Housing Services Program",
-    "url": "https://www.justice.gov/usao-mn/pr/minnesota-man-pleads-guilty-34-million-conspiracy-defraud-medicaid-housing-services",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 18613,
-    "title": "Two Brockton Men Sentenced to Nine Years in Prison for Role in Violent Shootout",
-    "url": "https://www.justice.gov/usao-ma/pr/two-brockton-men-sentenced-nine-years-prison-role-violent-shootout",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "n": 18614,
-    "title": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Jugomex",
-    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-seeks-mexicos-review-alleged-denial-workers-rights-jugomex",
-    "published_at": "2026-12-23T00:00:00+00:00",
-    "official_issuer": "United States Trade Representative",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-ustr-index"
-    ]
-  },
-  {
-    "n": 18615,
-    "title": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Javid de Mexico",
-    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-seeks-mexicos-review-alleged-denial-workers-rights-javid-de-mexico",
-    "published_at": "2026-12-23T00:00:00+00:00",
-    "official_issuer": "United States Trade Representative",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-ustr-index"
-    ]
-  },
-  {
-    "n": 18616,
-    "title": "US Department of Labor unveils proposal aimed at lowering cost of banking, financial services for American families",
-    "url": "http://www.dol.gov/newsroom/releases/ebsa/ebsa20261223",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "official_issuer": "Department of Labor",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-dol-99f477805a"
-    ]
-  },
-  {
-    "n": 18617,
-    "title": "Unemployment Insurance Weekly Claims Report",
-    "url": "http://www.dol.gov/newsroom/releases/eta/eta20261223",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "official_issuer": "Department of Labor",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-dol-99f477805a"
-    ]
-  },
-  {
-    "n": 18618,
-    "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
-    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
-    "published_at": "2026-12-24T07:00:00+00:00",
-    "official_issuer": "European Central Bank",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "eu-ecb-991c113079"
-    ]
-  },
-  {
-    "n": 18619,
-    "title": "Result of Underwriting Auction conducted on December 24, 2026",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248",
-    "published_at": "2026-12-24T10:00:00+00:00",
+    "n": 18638,
+    "title": "Auction of State Government Securities",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255",
+    "published_at": "2026-12-24T18:45:00+00:00",
     "official_issuer": "Reserve Bank of India",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -1045,10 +132,10 @@
     ]
   },
   {
-    "n": 18620,
-    "title": "Money Market Operations as on December 23, 2026",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247",
-    "published_at": "2026-12-24T09:00:00+00:00",
+    "n": 18639,
+    "title": "RBI Bulletin – December 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
+    "published_at": "2026-12-24T18:20:00+00:00",
     "official_issuer": "Reserve Bank of India",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -1057,39 +144,99 @@
     ]
   },
   {
-    "n": 18621,
-    "title": "Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
-    "url": "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
-    "published_at": "2026-12-24T07:00:00+00:00",
-    "official_issuer": "Bank of Japan",
+    "n": 18640,
+    "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253",
+    "published_at": "2026-12-24T17:15:00+00:00",
+    "official_issuer": "Reserve Bank of India",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "jp-boj-d488538690"
+      "in-rbi-cc71120b98"
     ]
   },
   {
-    "n": 18622,
-    "title": "Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
-    "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
-    "published_at": "2026-12-24T03:47:00+00:00",
-    "official_issuer": "Bank of Japan",
+    "n": 18641,
+    "title": "Reserve Money and Money Supply for the fortnight ended on December 15, 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64252",
+    "published_at": "2026-12-24T17:05:00+00:00",
+    "official_issuer": "Reserve Bank of India",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "jp-boj-d488538690"
+      "in-rbi-cc71120b98"
     ]
   },
   {
-    "n": 18623,
-    "title": "Services Producer Price Index (Nov.)",
-    "url": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
-    "published_at": "2026-12-23T23:50:00+00:00",
-    "official_issuer": "Bank of Japan",
+    "n": 18642,
+    "title": "Scheme for writing books originally in Hindi on Economics/Banking/Financial subjects - Year 2025-26 - Declaration of Result",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64251",
+    "published_at": "2026-12-24T16:25:00+00:00",
+    "official_issuer": "Reserve Bank of India",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "jp-boj-d488538690"
+      "in-rbi-cc71120b98"
+    ]
+  },
+  {
+    "n": 18643,
+    "title": "Government Stock - Full Auction Results",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64250",
+    "published_at": "2026-12-24T15:25:00+00:00",
+    "official_issuer": "Reserve Bank of India",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "in-rbi-cc71120b98"
+    ]
+  },
+  {
+    "n": 18644,
+    "title": "Government Stock - Auction Results: Cut-off",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64249",
+    "published_at": "2026-12-24T14:15:00+00:00",
+    "official_issuer": "Reserve Bank of India",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "in-rbi-cc71120b98"
+    ]
+  },
+  {
+    "n": 18645,
+    "title": "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0",
+    "published_at": "2026-12-24T16:50:00+00:00",
+    "official_issuer": "Reserve Bank of India",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "in-rbi-738b09bded"
+    ]
+  },
+  {
+    "n": 18646,
+    "title": "Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
+    "published_at": "2026-12-24T16:50:00+00:00",
+    "official_issuer": "Reserve Bank of India",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "in-rbi-738b09bded"
+    ]
+  },
+  {
+    "n": 18647,
+    "title": "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
+    "published_at": "2026-12-24T16:50:00+00:00",
+    "official_issuer": "Reserve Bank of India",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "in-rbi-738b09bded"
     ]
   }
 ]

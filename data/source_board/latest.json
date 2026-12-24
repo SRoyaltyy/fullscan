@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "generated_at": "2026-12-24T07:28:36.211751+00:00",
+ "generated_at": "2026-12-24T19:32:44.930120+00:00",
  "catalog": {
   "generated_at": "2026-12-20T06:23:53.577122+00:00",
   "channels": 370,
@@ -34,53 +34,53 @@
   }
  },
  "collect": {
-  "generated_at": "2026-12-24T07:28:09.270847+00:00",
+  "generated_at": "2026-12-24T19:32:33.460409+00:00",
   "enabled_sources": 115,
-  "sources_ok": 114,
-  "sources_failed": 1,
+  "sources_ok": 115,
+  "sources_failed": 0,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 2055,
-   "old": 1137,
-   "future": 11,
-   "undated": 297,
-   "new": 91,
-   "duplicates": 816
+   "observed": 2081,
+   "old": 1154,
+   "future": 0,
+   "undated": 431,
+   "new": 28,
+   "duplicates": 899
   },
-  "current_dated_documents": 847
+  "current_dated_documents": 770
  },
  "new_today": {
-  "count": 91,
+  "count": 28,
   "by_source": {
-   "us-govinfo-bills-enr": 43,
-   "us-govinfo-bills": 20,
-   "us-doj-b3d27e1dc3": 14,
-   "jp-boj-d488538690": 3,
-   "us-govinfo-dcpd": 2,
-   "us-white-house-0691096d16": 2,
-   "us-ustr-index": 2,
-   "us-dol-99f477805a": 2,
-   "in-rbi-cc71120b98": 2,
-   "eu-ecb-991c113079": 1
+   "in-rbi-cc71120b98": 7,
+   "us-congress-76128ee9ff": 4,
+   "jp-meti-index": 4,
+   "in-rbi-738b09bded": 3,
+   "us-fda-2cdcdcca63": 2,
+   "nz-rbnz-gnews": 2,
+   "hk-hkma-public-press": 1,
+   "uk-govuk-product_safety_alert_report_recall": 1,
+   "us-govinfo-bills-enr": 1,
+   "us-white-house-0691096d16": 1,
+   "eu-commission-07d4f58ccf": 1,
+   "eu-council-9d9e9444da": 1
   },
   "by_class": {
-   "routine": 69,
-   "high": 7,
-   "docket": 6,
-   "watch": 8,
-   "noise": 1
+   "watch": 18,
+   "routine": 9,
+   "high": 1
   }
  },
  "parsed_today": {
-  "count": 55,
+  "count": 70,
   "by_class": {
-   "routine": 47,
+   "watch": 16,
+   "routine": 51,
    "high": 2,
-   "watch": 5,
    "noise": 1
   }
  },
- "n_failures": 1,
+ "n_failures": 0,
  "dates": [
   "2026-12-24"
  ],
