@@ -2,7 +2,7 @@
 
 Starts from the **same 1d BUY list** the Top Gainer As-Of walk uses, then overlays the fixed FEATURE_MINE stacks. Equal-weight, close-to-close, clip ±30 on the book line. Per-name 1d/2d/3d/1w are raw.
 
-**2026-12-22 is this morning's live book.** 1d/2d are blank until later tapes. Buys/sells vs yesterday are the eval.
+**2026-12-24 is this morning's live book.** 1d/2d are blank until later tapes. Buys/sells vs yesterday are the eval.
 
 ## How a seat is won
 
@@ -133,6 +133,8 @@ Per-day files: `03_scoreboard/boring_winners/<date>.md` · today also at `01_dai
 | 2026-12-18 | `blue_white` | 5 | 0 | 5 | 0 | — | — | — | — | — | 0 | 0 |
 | 2026-12-21 | `blue_white` | 5 | 0 | 5 | 0 | — | — | — | — | — | 0 | 0 |
 | 2026-12-22 | `empty` | 0 | 0 | 0 | 0 | — | — | — | — | — | 0 | 0 |
+| 2026-12-23 | `blue_white` | 5 | 0 | 5 | 0 | — | — | — | — | — | 0 | 0 |
+| 2026-12-24 | `blue_white` | 5 | 0 | 5 | 0 | — | — | — | — | — | 0 | 0 |
 
 Overlay 1d: 86 priced days · p(loss day)=32.6% · mean=+0.07 · cum=+5.71.
 Stock-book BUY 1d (same panel): 83 priced days · p(loss day)=34.9% · mean=+0.01 · cum=+0.56.
@@ -240,6 +242,8 @@ Overlay names 2d: n=1044 · p_win=36.0% · p_loss=42.4% · avg_win=+3.73 · avg_
 | 2026-12-18 | 0 | — | — | 0 | 0 |
 | 2026-12-21 | 0 | — | — | 0 | 0 |
 | 2026-12-22 | 0 | — | — | 0 | 0 |
+| 2026-12-23 | 0 | — | — | 0 | 0 |
+| 2026-12-24 | 0 | — | — | 0 | 0 |
 
 Short overlay 1d: 44 priced days · p(loss day)=25.0% · mean=+1.25 · cum=+54.89.
 
@@ -4135,6 +4139,52 @@ Sold overnight:
 | — | sell | `IRTC` | extra | `blue_white` | 🔵 — ⚪ | 🟡 2/3/2 | blocked | join🟡 sect⬛ gen⬛ news⬛ dig🟡 jdg⬛ AB🔴 peer🟢 heat🟢 vol🔴 cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟢 co🟡 set🔴 flw🟡 | — | — | — | — |
 | — | sell | `TNDM` | extra | `blue_white` | 🔵 — ⚪ | 🔴 1/2/4 | blocked | join🔴 sect⬛ gen⬛ news⬛ dig🟡 jdg⬛ AB🔴 peer🔴 heat🟢 vol🔴 cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟢 co🟡 set🟡 flw🟡 | — | — | — | — |
 | — | sell | `VSTM` | extra | `blue_white` | 🔵 — ⚪ | 🟡 1/3/3 | blocked | join🟡 sect⬛ gen⬛ news⬛ dig🟡 jdg⬛ AB🔴 peer🔴 heat🟢 vol🔴 cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟢 co🟡 set🔴 flw🟢 | — | — | — | — |
+
+1d not settled — names only.
+
+### 2026-12-23 · `blue_white` · n=5 (keep 0 / add 5 / drop 0)
+
+Market: yellow · tone `neutral`
+
+1d BUY walk × mined stacks: keep / drop fade / swap stack-less / add gated extras → swing `blue+white` (white only with blue)
+
+Overlay 1d — · 2d — · 3d — · 1w — · W/L 0/0 · stock-book BUY 1d — · mine-only 1d — · universe med —.
+
+| # | action | Ticker | src | stack | Marks | Cond | Hall-pass | cameras | coaches | 1d | 2d | 3d | 1w |
+|---:|---|---|---|---|---|---|---|---|---|---:|---:|---:|---:|
+| 1 | buy | `TXCP` | extra | `blue_white` | 🔵 — ⚪ | 🟢 2/1/1 | blocked | join🔴 sect⬛ gen⬛ news⬛ dig🟢 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟡 co🟡 set🟡 flw🟡 | — | — | — | — |
+| 2 | buy | `FMS` | extra | `blue_white` | 🔵 — ⚪ | 🟢 3/1/1 | blocked | join🔴 sect⬛ gen⬛ news🟢 dig🟢 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟡 co🟡 set🔴 flw🟡 | — | — | — | — |
+| 3 | buy | `OCUL` | extra | `blue_white` | 🔵 — ⚪ | 🟡 1/2/1 | blocked | join🔴 sect⬛ gen⬛ news⬛ dig🟡 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟢 co🟡 set🔴 flw🟢 | — | — | — | — |
+| 4 | buy | `WAL` | extra | `blue_white` | 🔵 — ⚪ | 🟢 2/1/1 | blocked | join🔴 sect⬛ gen⬛ news⬛ dig🟢 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟡 co🟡 set🟡 flw🟡 | — | — | — | — |
+| 5 | buy | `FNB` | extra | `blue_white` | 🔵 — ⚪ | 🟢 2/1/1 | blocked | join🔴 sect⬛ gen⬛ news⬛ dig🟢 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟡 co🟡 set🟡 flw🟡 | — | — | — | — |
+
+1d not settled — names only.
+
+### 2026-12-24 · `blue_white` · n=5 (keep 0 / add 5 / drop 0)
+
+Market: yellow · tone `neutral`
+
+1d BUY walk × mined stacks: keep / drop fade / swap stack-less / add gated extras → swing `blue+white` (white only with blue)
+
+Overlay 1d — · 2d — · 3d — · 1w — · W/L 0/0 · stock-book BUY 1d — · mine-only 1d — · universe med —.
+
+| # | action | Ticker | src | stack | Marks | Cond | Hall-pass | cameras | coaches | 1d | 2d | 3d | 1w |
+|---:|---|---|---|---|---|---|---|---|---|---:|---:|---:|---:|
+| 1 | buy | `HE` | extra | `blue_white` | 🔵 — ⚪ | 🟡 1/2/1 | blocked | join🟡 sect⬛ gen⬛ news⬛ dig🔴 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟡 co🟡 set🟡 flw🟢 | — | — | — | — |
+| 2 | buy | `VSTM` | extra | `blue_white` | 🔵 — ⚪ | 🟡 1/3/0 | blocked | join🟡 sect⬛ gen⬛ news⬛ dig🟡 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟢 co🟡 set🔴 flw🟢 | — | — | — | — |
+| 3 | buy | `IRTC` | extra | `blue_white` | 🔵 — ⚪ | 🟡 1/3/0 | blocked | join🟡 sect⬛ gen⬛ news⬛ dig🟡 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟢 co🟡 set🔴 flw🟡 | — | — | — | — |
+| 4 | buy | `TNDM` | extra | `blue_white` | 🔵 — ⚪ | 🟡 1/2/1 | blocked | join🔴 sect⬛ gen⬛ news⬛ dig🟡 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟢 co🟡 set🟡 flw🟡 | — | — | — | — |
+| 5 | buy | `DEC` | extra | `blue_white` | 🔵 — ⚪ | 🟡 1/1/1 | blocked | join🔴 sect⬛ gen⬛ news⬛ dig⬛ jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟡 co🟡 set🟡 flw🟢 | — | — | — | — |
+
+Sold overnight:
+
+| # | action | Ticker | src | stack | Marks | Cond | Hall-pass | cameras | coaches | 1d | 2d | 3d | 1w |
+|---:|---|---|---|---|---|---|---|---|---|---:|---:|---:|---:|
+| — | sell | `FMS` | extra | `blue_white` | 🔵 — ⚪ | 🟢 3/1/1 | blocked | join🔴 sect⬛ gen⬛ news🟢 dig🟢 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟡 co🟡 set🔴 flw🟡 | — | — | — | — |
+| — | sell | `FNB` | extra | `blue_white` | 🔵 — ⚪ | 🟢 2/1/1 | blocked | join🔴 sect⬛ gen⬛ news⬛ dig🟢 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟡 co🟡 set🟡 flw🟡 | — | — | — | — |
+| — | sell | `OCUL` | extra | `blue_white` | 🔵 — ⚪ | 🟡 1/2/1 | blocked | join🔴 sect⬛ gen⬛ news⬛ dig🟡 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟢 co🟡 set🔴 flw🟢 | — | — | — | — |
+| — | sell | `TXCP` | extra | `blue_white` | 🔵 — ⚪ | 🟢 2/1/1 | blocked | join🔴 sect⬛ gen⬛ news⬛ dig🟢 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟡 co🟡 set🟡 flw🟡 | — | — | — | — |
+| — | sell | `WAL` | extra | `blue_white` | 🔵 — ⚪ | 🟢 2/1/1 | blocked | join🔴 sect⬛ gen⬛ news⬛ dig🟢 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟡 co🟡 set🟡 flw🟡 | — | — | — | — |
 
 1d not settled — names only.
 
