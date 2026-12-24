@@ -1,174 +1,106 @@
 [
   {
-    "title": "Blood Guidances",
-    "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/blood-guidances",
-    "native_id": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/blood-guidances",
-    "published_at": "2026-12-23T13:46:29+00:00",
-    "published_raw": "Wed, 23 Dec 2026 08:46:29 EST",
-    "summary": "This page contains a listing of Blood Guidances guidances.",
+    "title": "DCPD-2026ACTSAPPROVED - Acts Approved by the President",
+    "url": "https://www.govinfo.gov/app/details/DCPD-2026ACTSAPPROVED",
+    "native_id": "DCPD-2026ACTSAPPROVED",
+    "published_at": "2026-12-23T21:52:17+00:00",
+    "published_raw": "Wed, 23 Dec 2026 21:52:17 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
     "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
+      "document_type": "presidential_document",
+      "document_stage": "presidential_document_published",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
+      "issuer": "Compilation of Presidential Documents",
       "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
+      "family": "legislative_and_presidential_documents"
     },
-    "primary_source_id": "us-fda-03f7703006",
-    "n": 1414,
-    "first_seen": "2026-10-15T10:17:11.133023+00:00",
-    "last_seen": "2026-12-23T19:36:59.289354+00:00",
+    "primary_source_id": "us-govinfo-dcpd",
+    "n": 2475,
+    "first_seen": "2026-10-16T05:53:15.995133+00:00",
+    "last_seen": "2026-12-24T07:28:09.270847+00:00",
     "source_ids": [
-      "us-fda-03f7703006"
+      "us-govinfo-dcpd"
     ]
   },
   {
-    "title": "Company Names Tribunal undefended decisions and orders",
-    "url": "https://www.gov.uk/government/publications/company-names-tribunal-undefended-decisions-and-orders",
-    "native_id": "/government/publications/company-names-tribunal-undefended-decisions-and-orders",
-    "published_at": "2026-12-23T07:28:25+00:00",
-    "published_raw": "2026-12-23T07:28:25Z",
-    "document_type": "decision",
-    "issuer": "Company Names Tribunal",
-    "issuer_ids": [
-      "uk-gov:company-names-tribunal"
-    ],
-    "summary": "Decisions and orders of the Company Names Tribunal - undefended.",
+    "title": "DCPD-2026CHECKLIST - Checklist of White House Press Releases",
+    "url": "https://www.govinfo.gov/app/details/DCPD-2026CHECKLIST",
+    "native_id": "DCPD-2026CHECKLIST",
+    "published_at": "2026-12-23T21:52:18+00:00",
+    "published_raw": "Wed, 23 Dec 2026 21:52:18 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
     "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
+      "document_type": "presidential_document",
+      "document_stage": "presidential_document_published",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Company Names Tribunal",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
+      "issuer": "Compilation of Presidential Documents",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
     },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 2103,
-    "first_seen": "2026-10-15T12:16:32.997656+00:00",
-    "last_seen": "2026-12-23T19:36:59.289354+00:00",
+    "primary_source_id": "us-govinfo-dcpd",
+    "n": 2477,
+    "first_seen": "2026-10-16T05:53:15.995133+00:00",
+    "last_seen": "2026-12-24T07:28:09.270847+00:00",
     "source_ids": [
-      "uk-govuk-decision"
+      "us-govinfo-dcpd"
     ]
   },
   {
-    "title": "Fishing opportunities for British fishing boats: determinations published in 2026",
-    "url": "https://www.gov.uk/government/publications/fishing-opportunities-for-british-fishing-boats-determinations-published-in-2026",
-    "native_id": "/government/publications/fishing-opportunities-for-british-fishing-boats-determinations-published-in-2026",
-    "published_at": "2026-12-23T13:00:05+00:00",
-    "published_raw": "2026-12-23T13:00:05Z",
-    "document_type": "decision",
-    "issuer": "Department for Environment, Food & Rural Affairs",
-    "issuer_ids": [
-      "uk-gov:department-for-environment-food-rural-affairs"
-    ],
-    "summary": "This sets out fishing opportunities for British fishing boats for certain fish stocks and groups of fish stocks published in 2026.",
+    "title": "DCPD-2026DIGEST - Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/app/details/DCPD-2026DIGEST",
+    "native_id": "DCPD-2026DIGEST",
+    "published_at": "2026-12-23T21:54:00+00:00",
+    "published_raw": "Wed, 23 Dec 2026 21:54:00 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
     "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
+      "document_type": "presidential_document",
+      "document_stage": "presidential_document_published",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department for Environment, Food & Rural Affairs",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
+      "issuer": "Compilation of Presidential Documents",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
     },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 8069,
-    "first_seen": "2026-11-02T22:20:55.750782+00:00",
-    "last_seen": "2026-12-23T19:36:59.289354+00:00",
+    "primary_source_id": "us-govinfo-dcpd",
+    "n": 2481,
+    "first_seen": "2026-10-16T05:53:15.995133+00:00",
+    "last_seen": "2026-12-24T07:28:09.270847+00:00",
     "source_ids": [
-      "uk-govuk-decision"
+      "us-govinfo-dcpd"
     ]
   },
   {
-    "title": "Company Names Tribunal decision: HCA Healthcare Services (UK) Limited",
-    "url": "https://www.gov.uk/government/publications/company-names-tribunal-decision-hca-healthcare-services-uk-limited",
-    "native_id": "/government/publications/company-names-tribunal-decision-hca-healthcare-services-uk-limited",
-    "published_at": "2026-12-23T07:28:38+00:00",
-    "published_raw": "2026-12-23T07:28:38Z",
-    "document_type": "decision",
-    "issuer": "Company Names Tribunal",
-    "issuer_ids": [
-      "uk-gov:company-names-tribunal"
-    ],
-    "summary": "Decision for applicant HCA International Limited (T/A HCA Healthcare UK) registration number 14603826 applicant successful.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Company Names Tribunal",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 9296,
-    "first_seen": "2026-11-09T23:08:47.577478+00:00",
-    "last_seen": "2026-12-23T19:36:59.289354+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Company Names Tribunal decision: Oracle Group Investment Ltd",
-    "url": "https://www.gov.uk/government/publications/company-names-tribunal-decision-oracle-group-investment-ltd",
-    "native_id": "/government/publications/company-names-tribunal-decision-oracle-group-investment-ltd",
-    "published_at": "2026-12-23T07:28:47+00:00",
-    "published_raw": "2026-12-23T07:28:47Z",
-    "document_type": "decision",
-    "issuer": "Company Names Tribunal",
-    "issuer_ids": [
-      "uk-gov:company-names-tribunal"
-    ],
-    "summary": "Decision for applicant Oracle International Corporation registration number 17009974 applicant successful.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Company Names Tribunal",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 9298,
-    "first_seen": "2026-11-09T23:08:47.577478+00:00",
-    "last_seen": "2026-12-23T19:36:59.289354+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Solidarity with Ukraine",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_24_6565",
-    "native_id": "https://ec.europa.eu/commission/presscorner/detail/en/fs_24_6565",
-    "published_at": "2026-12-22T23:00:00+00:00",
-    "published_raw": "Tue, 22 Dec 2026 23:00:00 GMT",
-    "summary": "European Commission Factsheet Brussels, 23 Dec 2026 Solidarity with Ukraine Solidarity with Ukraine",
+    "title": "Don’t Be Left Out in the Cold This Holiday Season with Unsafe Presents: Buy from Trusted Sources",
+    "url": "https://www.cpsc.gov/Newsroom/News-Releases/2026/Dont-Be-Left-Out-in-the-Cold-This-Holiday-Season-with-Unsafe-Presents-Buy-from-Trusted-Sources",
+    "native_id": "https://www.cpsc.gov/_6d039050-7fba-4cdf-8361-f7db2f5e3963",
+    "published_at": null,
+    "published_raw": "Tue, 12/09/2025 - 12:00",
+    "summary": "CPSC Reminds Consumers to Shop Safely This Holiday Season",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "European Commission press and decisions",
-      "jurisdiction": "EU",
-      "family": "executive_and_regulatory"
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
     },
-    "primary_source_id": "eu-commission-07d4f58ccf",
-    "n": 12059,
-    "first_seen": "2026-11-24T00:54:48.966450+00:00",
-    "last_seen": "2026-12-23T19:36:59.289354+00:00",
+    "primary_source_id": "us-cpsc-08fe06e2e6",
+    "n": 3537,
+    "first_seen": "2026-10-16T10:36:18.842579+00:00",
+    "last_seen": "2026-12-24T07:28:09.270847+00:00",
     "source_ids": [
-      "eu-commission-07d4f58ccf"
+      "us-cpsc-08fe06e2e6"
     ]
   },
   {
-    "title": "2026-12-23 - Web-TV - Web TV: SNB events",
+    "title": "2026-12-24 - Web-TV - Web TV: SNB events",
     "url": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
     "native_id": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-    "published_at": "2026-12-23T19:33:01+00:00",
-    "published_raw": "2026-12-23T19:33:01Z",
+    "published_at": "2026-12-24T07:23:00+00:00",
+    "published_raw": "2026-12-24T07:23:00Z",
     "summary": "",
     "source_metadata": {
       "document_type": "official_announcement",
@@ -182,38 +114,33 @@
     "primary_source_id": "ch-snb-b0f42db828",
     "n": 15525,
     "first_seen": "2026-12-11T06:37:48.445702+00:00",
-    "last_seen": "2026-12-23T19:36:59.289354+00:00",
+    "last_seen": "2026-12-24T07:28:09.270847+00:00",
     "source_ids": [
       "ch-snb-b0f42db828"
     ]
   },
   {
-    "title": "Product Recall: Mountain Warehouse Exodus Kids Softshell Jacket (2612-0119)",
-    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-mountain-warehouse-exodus-kids-softshell-jacket-2612-0119",
-    "native_id": "/product-safety-alerts-reports-recalls/product-recall-mountain-warehouse-exodus-kids-softshell-jacket-2612-0119",
-    "published_at": "2026-12-23T14:54:12+00:00",
-    "published_raw": "2026-12-23T14:54:12Z",
-    "document_type": "product_safety_alert_report_recall",
-    "issuer": "Office for Product Safety and Standards",
-    "issuer_ids": [
-      "uk-gov:office-for-product-safety-and-standards"
-    ],
-    "summary": "Product Recall for Mountain Warehouse Exodus Kids Softshell Jacket presenting a serious chemical risk.",
+    "title": "DCPD-202600753 - Remarks at a Campaign Rally for Michigan Republican Candidates in Port Huron, Michigan",
+    "url": "https://www.govinfo.gov/app/details/DCPD-202600753",
+    "native_id": "DCPD-202600753",
+    "published_at": "2026-12-23T21:52:16+00:00",
+    "published_raw": "Wed, 23 Dec 2026 21:52:16 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
     "source_metadata": {
-      "document_type": "product_safety_alert_report_recall",
-      "document_stage": "requires_semantic_review",
+      "document_type": "presidential_document",
+      "document_stage": "presidential_document_published",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Office for Product Safety and Standards",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
+      "issuer": "Compilation of Presidential Documents",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
     },
-    "primary_source_id": "uk-govuk-product_safety_alert_report_recall",
-    "n": 17738,
-    "first_seen": "2026-12-21T21:41:22.170152+00:00",
-    "last_seen": "2026-12-23T19:36:59.289354+00:00",
+    "primary_source_id": "us-govinfo-dcpd",
+    "n": 18105,
+    "first_seen": "2026-12-22T19:56:11.777442+00:00",
+    "last_seen": "2026-12-24T07:28:09.270847+00:00",
     "source_ids": [
-      "uk-govuk-product_safety_alert_report_recall"
+      "us-govinfo-dcpd"
     ]
   }
 ]

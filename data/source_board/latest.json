@@ -1,6 +1,6 @@
 {
- "date": "2026-12-23",
- "generated_at": "2026-12-23T19:37:27.084356+00:00",
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T07:28:36.211751+00:00",
  "catalog": {
   "generated_at": "2026-12-20T06:23:53.577122+00:00",
   "channels": 370,
@@ -34,66 +34,56 @@
   }
  },
  "collect": {
-  "generated_at": "2026-12-23T19:36:59.289354+00:00",
+  "generated_at": "2026-12-24T07:28:09.270847+00:00",
   "enabled_sources": 115,
   "sources_ok": 114,
   "sources_failed": 1,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 1981,
-   "old": 1040,
+   "observed": 2055,
+   "old": 1137,
    "future": 11,
-   "undated": 263,
-   "new": 292,
-   "duplicates": 638
+   "undated": 297,
+   "new": 91,
+   "duplicates": 816
   },
-  "current_dated_documents": 883
+  "current_dated_documents": 847
  },
  "new_today": {
-  "count": 292,
+  "count": 91,
   "by_source": {
-   "us-federal-register": 142,
-   "us-congress-76128ee9ff": 73,
-   "us-fcc-e95ecda3bb": 25,
+   "us-govinfo-bills-enr": 43,
+   "us-govinfo-bills": 20,
    "us-doj-b3d27e1dc3": 14,
-   "us-govinfo-bills": 11,
-   "eu-commission-07d4f58ccf": 9,
-   "eu-council-9d9e9444da": 3,
-   "hk-hkma-public-press": 2,
-   "uk-govuk-product_safety_alert_report_recall": 2,
+   "jp-boj-d488538690": 3,
+   "us-govinfo-dcpd": 2,
+   "us-white-house-0691096d16": 2,
+   "us-ustr-index": 2,
+   "us-dol-99f477805a": 2,
    "in-rbi-cc71120b98": 2,
-   "uk-govuk-decision": 1,
-   "uk-govuk-consultation_outcome": 1,
-   "us-itc-index": 1,
-   "us-fda-03f7703006": 1,
-   "eu-esma-73e01d4013": 1,
-   "eu-eba-60bdc59843": 1,
-   "uk-boe-4feb372611": 1,
-   "uk-fca-7b9977ec8e": 1,
-   "ca-boc-49364b93d8": 1
+   "eu-ecb-991c113079": 1
   },
   "by_class": {
-   "routine": 230,
-   "high": 26,
-   "watch": 28,
-   "docket": 7,
+   "routine": 69,
+   "high": 7,
+   "docket": 6,
+   "watch": 8,
    "noise": 1
   }
  },
  "parsed_today": {
-  "count": 93,
+  "count": 55,
   "by_class": {
-   "high": 23,
-   "watch": 16,
-   "routine": 53,
-   "docket": 1,
+   "routine": 47,
+   "high": 2,
+   "watch": 5,
    "noise": 1
   }
  },
  "n_failures": 1,
  "dates": [
-  "2026-12-23"
+  "2026-12-24"
  ],
- "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2026-12-23.json",
+ "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2026-12-24.json",
  "pages": "https://sroyaltyy.github.io/fullscan/dashboard/source-board/"
 }
