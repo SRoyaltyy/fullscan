@@ -1,6 +1,6 @@
 {
   "stage": "outcome",
-  "fetched_at": "2026-12-23T16:18:31.172665-05:00",
+  "fetched_at": "2026-12-23T20:37:08.668724-05:00",
   "fred": {
     "DGS30": {
       "available": true,
@@ -44,7 +44,7 @@
     },
     "IORB": {
       "available": true,
-      "date": "2026-12-23",
+      "date": "2026-12-28",
       "current": 4.15,
       "delta_1d": 0.0,
       "delta_1w": 0.0,
@@ -70,19 +70,19 @@
   "vix": {
     "vix": {
       "date": "2026-12-23",
-      "current": 15.73,
-      "delta_1d": -1.27,
-      "delta_1w": -9.67
+      "current": 15.68,
+      "delta_1d": -1.67,
+      "delta_1w": -8.09
     },
     "vix3m": {
       "date": "2026-12-23",
-      "current": 19.18,
+      "current": 19.16,
       "source": "^VIX3M"
     },
-    "ratio": 0.82,
+    "ratio": 0.818,
     "ratio_source": "vix/vix3m",
-    "vix_ma20": 21.91,
-    "ratio_ma20": 0.718
+    "vix_ma20": 21.36,
+    "ratio_ma20": 0.734
   },
   "commodities_fx": {
     "CL=F": {
@@ -94,35 +94,35 @@
     "BZ=F": {
       "available": true,
       "date": "2026-12-23",
-      "last": 88.39,
-      "pct_1d": -5.87
+      "last": 88.37,
+      "pct_1d": -5.89
     },
     "GC=F": {
       "available": true,
       "date": "2026-12-23",
-      "last": 3639.1,
-      "pct_1d": 0.88
+      "last": 3622.7,
+      "pct_1d": 0.43
     },
     "DXY": {
       "available": true,
       "date": "2026-12-23",
       "source": "DX-Y.NYB",
-      "pct_1d": 0.17,
-      "pct_1m": 2.43
+      "pct_1d": 0.21,
+      "pct_1m": 1.93
     }
   },
   "futures": {
     "ES=F": {
       "available": true,
       "date": "2026-12-23",
-      "last": 7446.0,
-      "pct_1d": 0.85
+      "last": 7445.0,
+      "pct_1d": 0.83
     },
     "NQ=F": {
       "available": true,
       "date": "2026-12-23",
-      "last": 28168.75,
-      "pct_1d": 1.27
+      "last": 28116.5,
+      "pct_1d": 1.09
     }
   },
   "finviz_futures_tape": {
@@ -490,72 +490,72 @@
       "per_index": {
         "Nikkei": {
           "available": true,
-          "date": "2026-12-21",
-          "last": 61438.76,
-          "pct_1d": 1.58
+          "date": "2026-12-24",
+          "last": 60582.88,
+          "pct_1d": -0.71
         },
         "Hang Seng": {
           "available": true,
-          "date": "2026-12-21",
-          "last": 22214.8,
-          "pct_1d": 0.95
+          "date": "2026-12-22",
+          "last": 22230.68,
+          "pct_1d": 0.07
         },
         "Shanghai": {
           "available": true,
-          "date": "2026-12-21",
-          "last": 3624.26,
-          "pct_1d": 0.12
+          "date": "2026-12-22",
+          "last": 3603.06,
+          "pct_1d": -0.59
         },
         "Kospi": {
           "available": true,
-          "date": "2026-12-21",
-          "last": 5290.34,
-          "pct_1d": 2.72
+          "date": "2026-12-24",
+          "last": 5259.07,
+          "pct_1d": 1.66
         },
         "ASX200": {
           "available": true,
-          "date": "2026-12-23",
-          "last": 8968.5,
-          "pct_1d": 1.05
+          "date": "2026-12-24",
+          "last": 9022.6,
+          "pct_1d": 1.48
         }
       },
-      "composite_avg": 1.28
+      "composite_avg": 0.38
     },
     "europe": {
       "per_index": {
         "FTSE": {
           "available": true,
-          "date": "2026-12-23",
-          "last": 10907.42,
-          "pct_1d": 1.43
+          "date": "2026-12-22",
+          "last": 10802.3,
+          "pct_1d": 0.45
         },
         "DAX": {
           "available": true,
-          "date": "2026-12-23",
-          "last": 26305.62,
-          "pct_1d": 2.01
+          "date": "2026-12-22",
+          "last": 25939.93,
+          "pct_1d": 0.59
         },
         "CAC": {
           "available": true,
-          "date": "2026-12-23",
-          "last": 8355.68,
-          "pct_1d": 1.63
+          "date": "2026-12-22",
+          "last": 8267.09,
+          "pct_1d": 0.55
         },
         "EuroStoxx50": {
           "available": true,
-          "date": "2026-12-23",
-          "last": 6241.5,
-          "pct_1d": 1.32
+          "date": "2026-12-22",
+          "last": 6173.03,
+          "pct_1d": 0.21
         }
       },
-      "composite_avg": 1.6
+      "composite_avg": 0.45
     }
   },
   "etf_premarket": {},
   "yield_spx_corr": {
     "available": true,
-    "corr_5d": 0.714,
-    "window": "2026-12-15..2026-12-23"
+    "corr_5d": 0.859,
+    "window": "2026-12-16..2026-12-23"
   },
   "fear_greed": {
     "available": false,
@@ -577,13 +577,13 @@
       "high": 7380.31,
       "low": 7301.82,
       "close": 7378.44,
-      "pct_change": 0.4,
-      "prev_close": 7349.16,
+      "pct_change": 0.82,
+      "prev_close": 7318.07,
       "path": {
-        "shape": "V-shape (deep intraday drop, closed near high)",
+        "shape": "trend up (closed near day high)",
         "range_pct": 1.07,
-        "intraday_low_pct": -0.64,
-        "intraday_high_pct": 0.42,
+        "intraday_low_pct": -0.22,
+        "intraday_high_pct": 0.85,
         "close_position_in_range": 0.98
       }
     },
@@ -593,13 +593,13 @@
       "high": 50118.84,
       "low": 49794.08,
       "close": 50106.46,
-      "pct_change": 0.62,
-      "prev_close": 49799.83,
+      "pct_change": 0.65,
+      "prev_close": 49781.23,
       "path": {
         "shape": "trend up (closed near day high)",
         "range_pct": 0.65,
-        "intraday_low_pct": -0.01,
-        "intraday_high_pct": 0.64,
+        "intraday_low_pct": 0.03,
+        "intraday_high_pct": 0.68,
         "close_position_in_range": 0.96
       }
     },
@@ -609,13 +609,13 @@
       "high": 25039.29,
       "low": 24659.3,
       "close": 25028.96,
-      "pct_change": 0.05,
-      "prev_close": 25017.28,
+      "pct_change": 1.14,
+      "prev_close": 24745.98,
       "path": {
-        "shape": "V-shape (deep intraday drop, closed near high)",
+        "shape": "trend up (closed near day high)",
         "range_pct": 1.54,
-        "intraday_low_pct": -1.43,
-        "intraday_high_pct": 0.09,
+        "intraday_low_pct": -0.35,
+        "intraday_high_pct": 1.19,
         "close_position_in_range": 0.97
       }
     }
