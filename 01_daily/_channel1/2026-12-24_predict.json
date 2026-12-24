@@ -1,6 +1,6 @@
 {
   "stage": "predict",
-  "fetched_at": "2026-12-24T13:12:55.590866-05:00",
+  "fetched_at": "2026-12-24T15:09:50.507504-05:00",
   "fred": {
     "DGS30": {
       "available": true,
@@ -52,11 +52,11 @@
     },
     "RRPONTSYD": {
       "available": true,
-      "date": "2026-12-23",
-      "current": 1.415,
-      "delta_1d": 1.153,
-      "delta_1w": -8.456,
-      "delta_1m": 1.065
+      "date": "2026-12-24",
+      "current": 0.85,
+      "delta_1d": -0.565,
+      "delta_1w": -18.652,
+      "delta_1m": 0.549
     },
     "USEPUINDXD": {
       "available": true,
@@ -70,58 +70,58 @@
   "vix": {
     "vix": {
       "date": "2026-12-24",
-      "current": 14.9,
-      "delta_1d": -0.78,
-      "delta_1w": -5.48
+      "current": 14.82,
+      "delta_1d": -0.86,
+      "delta_1w": -5.56
     },
     "vix3m": {
       "date": "2026-12-24",
-      "current": 18.77,
+      "current": 18.71,
       "source": "^VIX3M"
     },
-    "ratio": 0.794,
+    "ratio": 0.792,
     "ratio_source": "vix/vix3m",
-    "vix_ma20": 20.77,
-    "ratio_ma20": 0.718
+    "vix_ma20": 20.76,
+    "ratio_ma20": 0.714
   },
   "commodities_fx": {
     "CL=F": {
       "available": true,
       "date": "2026-12-24",
-      "last": 80.61,
-      "pct_1d": -0.84
+      "last": 80.93,
+      "pct_1d": -0.44
     },
     "BZ=F": {
       "available": true,
       "date": "2026-12-24",
-      "last": 87.8,
-      "pct_1d": -3.14
+      "last": 88.22,
+      "pct_1d": -2.68
     },
     "GC=F": {
       "available": true,
       "date": "2026-12-24",
-      "last": 3647.2,
-      "pct_1d": 0.79
+      "last": 3646.7,
+      "pct_1d": 0.78
     },
     "DXY": {
       "available": true,
       "date": "2026-12-24",
       "source": "DX-Y.NYB",
-      "pct_1d": -0.3,
-      "pct_1m": 2.16
+      "pct_1d": -0.29,
+      "pct_1m": 2.17
     }
   },
   "futures": {
     "ES=F": {
       "available": true,
       "date": "2026-12-24",
-      "last": 7496.25,
-      "pct_1d": 0.74
+      "last": 7494.25,
+      "pct_1d": 0.71
     },
     "NQ=F": {
       "available": true,
       "date": "2026-12-24",
-      "last": 28272.75,
+      "last": 28272.5,
       "pct_1d": 0.46
     }
   },
@@ -632,7 +632,7 @@
   },
   "yield_spx_corr": {
     "available": true,
-    "corr_5d": 0.264,
+    "corr_5d": 0.252,
     "window": "2026-12-17..2026-12-24"
   },
   "fear_greed": {
