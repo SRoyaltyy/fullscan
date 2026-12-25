@@ -1,6 +1,6 @@
 {
   "stage": "outcome",
-  "fetched_at": "2026-12-24T20:36:09.075285-05:00",
+  "fetched_at": "2026-12-24T20:50:27.663910-05:00",
   "fred": {
     "DGS30": {
       "available": true,
@@ -491,8 +491,8 @@
         "Nikkei": {
           "available": true,
           "date": "2026-12-25",
-          "last": 60449.53,
-          "pct_1d": 0.42
+          "last": 60464.19,
+          "pct_1d": 0.44
         },
         "Hang Seng": {
           "available": true,
@@ -502,9 +502,9 @@
         },
         "Shanghai": {
           "available": true,
-          "date": "2026-12-23",
-          "last": 3578.63,
-          "pct_1d": -0.68
+          "date": "2026-12-25",
+          "last": 3590.98,
+          "pct_1d": 0.35
         },
         "Kospi": {
           "available": true,
@@ -519,7 +519,7 @@
           "pct_1d": 0.65
         }
       },
-      "composite_avg": 0.6
+      "composite_avg": 0.81
     },
     "europe": {
       "per_index": {
