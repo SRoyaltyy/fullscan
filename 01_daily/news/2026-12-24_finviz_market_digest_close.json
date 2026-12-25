@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T20:24:37.045632-05:00",
+  "timezone": "America/New_York",
+  "source": "live",
+  "source_url": "https://finviz.com/",
+  "archive_snapshot_ts": null,
+  "archive_snapshot_at": null,
+  "archive_url": null,
+  "clock_legal": true,
+  "clock_same_morning": false,
+  "clock_use": "next_open",
+  "clock_legal_for": "2026-12-28",
+  "capture_slot": "close",
+  "clock_rule": "Live post-close answer-key (~16:05 ET). Always next_open for the NEXT session (2026-12-28) — never same_morning. Writes *_finviz_market_digest_close.* only. Capture only — not tape_anchor / predict / #210.",
+  "kind": "finviz_homepage_market_digest_close",
+  "represents": "Finviz homepage post-close answer-key. clock_use is always next_open; clock_legal_for is the next NYSE session. Lives at *_finviz_market_digest_close.*. Does not replace the same_morning warm-up file. Not quote-page ticker blurbs.",
+  "error": null,
+  "headline": "US stocks closed higher in holiday-shortened session as Santa Claus rally period began on US-China trade truce extension and progress on AI export controls",
+  "raw_text": "- The S&P 500 ($SPX) rose 0.71% to 7,430.93, the Dow Jones Industrial Average ($DJI) gained 432.69 points or 0.86% to 50,539.15, and the Nasdaq Composite ($COMP) added 0.63% to 25,187.15 in the December 24 Christmas Eve session\n- The advance delivered a second straight weekly gain, with 439 of 498 S&P 500 ($SPX) components higher, all 11 sectors positive, and the S&P 500 ($SPX) ending within about 5% of its record high\n- Treasury Secretary Scott Bessent announced a six-month extension of the US-China trade truce to July 10, while President Trump said he will sign the bipartisan AI chips export controls bill, supporting equity sentiment\n- Communication services led sectors with a 1.2% gain, driven by strength in Meta Platforms (META) and Alphabet (GOOGL), while Bank of America (BAC) added 1.2%\n- XPLR Infrastructure (XIFR) jumped 96% after Ares agreed to acquire the clean energy company in an $11-per-unit cash buyout\n- Resources Connection (RGP) climbed 42% after announcing a $74 million asset sale\n- Coinbase Global (COIN) gained 3.55% after cutting its 2028 stablecoin market forecast to $480 billion from $1.2 trillion\n- Marvell Technology (MRVL) fell 2.4% despite a Zacks upgrade citing solid data-center demand, with Teradyne (TER) declining 2.67%\n- In light post-close trading, Bright Minds Biosciences (DRUG) and ZenaTech (ZENA) reported earnings but saw no notable share-price reaction\n- US equity markets are closed Friday for the Christmas holiday and will resume trading on Monday, December 28",
+  "raw_summary_md": "- The **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) rose **0.71%** to 7,430.93, the **Dow Jones Industrial Average** ([$DJI](https://finviz.com/index/DJI?p=d)) gained 432.69 points or 0.86% to 50,539.15, and the **Nasdaq Composite** ([$COMP](https://finviz.com/index/COMP?p=d)) added 0.63% to 25,187.15 in the December 24 Christmas Eve session\n- The advance delivered a **second straight weekly gain**, with 439 of 498 **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) components higher, all 11 sectors positive, and the **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) ending within about 5% of its record high\n- Treasury Secretary Scott Bessent announced a **six-month extension** of the US-China trade truce to July 10, while President Trump said he will sign the bipartisan **AI chips export controls bill**, supporting equity sentiment\n- Communication services led sectors with a **1.2% gain**, driven by strength in **Meta Platforms** ([META](https://finviz.com/quote?t=META)) and **Alphabet** ([GOOGL](https://finviz.com/quote?t=GOOGL)), while **Bank of America** ([BAC](https://finviz.com/quote?t=BAC)) added 1.2%\n- **XPLR Infrastructure** ([XIFR](https://finviz.com/quote?t=XIFR)) jumped **96%** after Ares agreed to acquire the clean energy company in an $11-per-unit cash buyout\n- **Resources Connection** ([RGP](https://finviz.com/quote?t=RGP)) climbed **42%** after announcing a $74 million asset sale\n- **Coinbase Global** ([COIN](https://finviz.com/quote?t=COIN)) gained **3.55%** after cutting its 2028 stablecoin market forecast to $480 billion from $1.2 trillion\n- **Marvell Technology** ([MRVL](https://finviz.com/quote?t=MRVL)) fell **2.4%** despite a Zacks upgrade citing solid data-center demand, with **Teradyne** ([TER](https://finviz.com/quote?t=TER)) declining 2.67%\n- In light post-close trading, **Bright Minds Biosciences** ([DRUG](https://finviz.com/quote?t=DRUG)) and **ZenaTech** ([ZENA](https://finviz.com/quote?t=ZENA)) reported earnings but saw **no notable share-price reaction**\n- US equity markets are **closed Friday** for the Christmas holiday and will resume trading on Monday, **December 28**",
+  "index_moves": [
+    {
+      "name": "S&P 500",
+      "code": "SPX",
+      "change_pct": 0.71,
+      "verb": "rose"
+    },
+    {
+      "name": "Dow Jones Industrial Average",
+      "code": "DJI",
+      "change_pct": 0.86,
+      "verb": "gained"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "code": "COMP",
+      "change_pct": 0.63,
+      "verb": "added"
+    }
+  ],
+  "oil": null,
+  "cpi": null,
+  "fed_odds": null,
+  "named_tickers": [
+    "META",
+    "GOOGL",
+    "BAC",
+    "XIFR",
+    "RGP",
+    "COIN",
+    "MRVL",
+    "TER",
+    "DRUG",
+    "ZENA"
+  ],
+  "named_leaders": [
+    "META",
+    "GOOGL",
+    "BAC",
+    "XIFR",
+    "RGP",
+    "COIN",
+    "MRVL",
+    "TER",
+    "DRUG",
+    "ZENA"
+  ],
+  "calendar": [
+    "US equity markets are closed Friday for the Christmas holiday and will resume trading on Monday, December 28"
+  ],
+  "prior_close": {
+    "spx": 0.71,
+    "nasdaq": 0.63,
+    "dow": 0.86
+  },
+  "cpi_fed": {
+    "cpi": null,
+    "fed_odds": null
+  },
+  "next_session_calendar": {
+    "housing": false,
+    "retail": false,
+    "fed": false,
+    "bullets": [
+      "US equity markets are closed Friday for the Christmas holiday and will resume trading on Monday, December 28"
+    ],
+    "text": "US equity markets are closed Friday for the Christmas holiday and will resume trading on Monday, December 28"
+  },
+  "earnings_slate": {
+    "tickers": [],
+    "text": ""
+  },
+  "geo_grain": {
+    "geo": false,
+    "grain": false,
+    "flags": [],
+    "text": ""
+  },
+  "finviz_id": 375350,
+  "finviz_ticker": "$MARKET",
+  "finviz_published_at": "2026-12-24T20:06:55.21",
+  "finviz_source": "market_summary",
+  "finviz_sentiment": "good"
+}
