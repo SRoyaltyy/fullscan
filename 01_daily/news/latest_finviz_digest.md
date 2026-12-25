@@ -1,11 +1,11 @@
-# Finviz Daily Digest — 2026-12-23
+# Finviz Daily Digest — 2026-12-24
 
-_Generated 2026-12-24T02:27:36.226241-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
+_Generated 2026-12-25T02:44:47.660017-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
 
 ## Major indices (live quote page)
 
-- **S&P 500 (SPY)**: Earned Interest: Gen Z Knows What Its Time Is Worth
-- **Nasdaq-100 (QQQ)**: QQQ Death Cross Could Actually Be a Bullish Signal
+- **S&P 500 (SPY)**: S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally  SPCX, MRNA, ANT, BE, VKTX In Focus
+- **Nasdaq-100 (QQQ)**: Cliff Cornell and the Truth About Zoomer Wealth
 - **Dow Jones (DIA)**: Big Morning for Economic Data, Pre-Markets Mixed
 - **Russell 2000 (IWM)**: Small-cap ETF comparison: costs, returns, and 2027 outlook
 
