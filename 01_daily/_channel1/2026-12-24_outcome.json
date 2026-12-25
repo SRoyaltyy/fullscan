@@ -1,6 +1,6 @@
 {
   "stage": "outcome",
-  "fetched_at": "2026-12-24T16:16:40.599178-05:00",
+  "fetched_at": "2026-12-24T20:36:09.075285-05:00",
   "fred": {
     "DGS30": {
       "available": true,
@@ -490,9 +490,9 @@
       "per_index": {
         "Nikkei": {
           "available": true,
-          "date": "2026-12-23",
-          "last": 60196.63,
-          "pct_1d": -1.34
+          "date": "2026-12-25",
+          "last": 60449.53,
+          "pct_1d": 0.42
         },
         "Hang Seng": {
           "available": true,
@@ -519,15 +519,15 @@
           "pct_1d": 0.65
         }
       },
-      "composite_avg": 0.25
+      "composite_avg": 0.6
     },
     "europe": {
       "per_index": {
         "FTSE": {
           "available": true,
-          "date": "2026-12-24",
-          "last": 10938.0,
-          "pct_1d": 0.28
+          "date": "2026-12-23",
+          "last": 10907.4,
+          "pct_1d": 0.97
         },
         "DAX": {
           "available": true,
@@ -537,9 +537,9 @@
         },
         "CAC": {
           "available": true,
-          "date": "2026-12-24",
-          "last": 8382.2,
-          "pct_1d": 0.32
+          "date": "2026-12-23",
+          "last": 8355.68,
+          "pct_1d": 1.07
         },
         "EuroStoxx50": {
           "available": true,
@@ -548,7 +548,7 @@
           "pct_1d": 0.25
         }
       },
-      "composite_avg": 0.56
+      "composite_avg": 0.93
     }
   },
   "etf_premarket": {},
