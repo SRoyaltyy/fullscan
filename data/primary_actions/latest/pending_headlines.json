@@ -1,434 +1,74 @@
 [
   {
-    "n": 18652,
-    "title": "H.R. 11486 (IH) - Federal Underwriting and Energy Lending Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11486ih",
-    "published_at": "2026-12-25T02:35:04+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18653,
-    "title": "H.R. 11469 (IH) - Improving Social Determinants of Health Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11469ih",
-    "published_at": "2026-12-25T02:35:04+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18654,
-    "title": "H.R. 11400 (IH) - Five and Dime Wealth Tax Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11400ih",
-    "published_at": "2026-12-25T02:35:04+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18655,
-    "title": "H.R. 11483 (IH) - Curtis Creek Navigational Certainty Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11483ih",
-    "published_at": "2026-12-25T02:35:04+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18656,
-    "title": "H.R. 11517 (IH) - Linking Investors and Nursing Home Quality Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11517ih",
-    "published_at": "2026-12-25T02:35:04+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18657,
-    "title": "H.R. 11619 (IH) - Paying Accrued Interest of Deposits Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11619ih",
-    "published_at": "2026-12-25T02:35:04+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18658,
-    "title": "H.R. 11488 (IH) - Strengthening Access to Contraceptive Care Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11488ih",
-    "published_at": "2026-12-25T02:35:04+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18659,
-    "title": "H.R. 11618 (IH) - Preventing License Plate And Tracking Exploitation Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11618ih",
-    "published_at": "2026-12-25T02:35:04+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18660,
-    "title": "H.R. 11481 (IH) - Money Follows the Person Permanency Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11481ih",
-    "published_at": "2026-12-25T02:35:04+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18661,
-    "title": "H.R. 11534 (IH) - Combating Loneliness Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11534ih",
-    "published_at": "2026-12-25T02:37:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18662,
-    "title": "H.R. 11473 (IH) - Eid Days Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11473ih",
-    "published_at": "2026-12-25T02:37:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18663,
-    "title": "H.R. 11577 (IH) - AI Wage Insurance and Worker Transition Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11577ih",
-    "published_at": "2026-12-25T02:37:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18664,
-    "title": "H.R. 11622 (IH) - Identifying Vulnerabilities in Surveillance Technologies Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11622ih",
-    "published_at": "2026-12-25T02:37:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18665,
-    "title": "H.R. 11592 (IH) - Transparency and Quality in Pharmaceuticals Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11592ih",
-    "published_at": "2026-12-25T02:37:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18666,
-    "title": "H.R. 11617 (IH) - Mandatory Groundstop Transparency Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11617ih",
-    "published_at": "2026-12-25T02:37:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18667,
-    "title": "H.R. 11528 (IH) - Global Climate Displaced Persons Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11528ih",
-    "published_at": "2026-12-25T02:37:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18668,
-    "title": "H.R. 11399 (IH) - Marijuana Misdemeanor Expungement Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11399ih",
-    "published_at": "2026-12-25T02:37:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18669,
-    "title": "H.R. 11616 (IH) - Drive Down Your Bill Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11616ih",
-    "published_at": "2026-12-25T02:37:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18670,
-    "title": "H.R. 11402 (IH) - To amend the Internal Revenue Code of 1986 to establish the gun safe credit, and for other purposes.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11402ih",
-    "published_at": "2026-12-25T02:37:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18671,
-    "title": "H.R. 11480 (IH) - Protecting Married Seniors from Impoverishment Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11480ih",
-    "published_at": "2026-12-25T02:37:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18672,
-    "title": "H.R. 3307 (RDS) - Eastern Mediterranean Gateway Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr3307rds",
-    "published_at": "2026-12-25T02:38:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18673,
-    "title": "H.R. 10334 (RH) - EFIN Verification Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr10334rh",
-    "published_at": "2026-12-25T02:38:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18674,
-    "title": "H.R. 11470 (IH) - IMF 16th Quota Increase Authorization Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11470ih",
-    "published_at": "2026-12-25T02:38:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18675,
-    "title": "H.R. 11512 (IH) - EXIM Risk-Sharing Program Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11512ih",
-    "published_at": "2026-12-25T02:38:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18676,
-    "title": "H.R. 11500 (IH) - Ukraine Satellite Communications Accountability Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11500ih",
-    "published_at": "2026-12-25T02:38:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18677,
-    "title": "H.R. 11579 (IH) - Epstein Files Victim and Witness Protection Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11579ih",
-    "published_at": "2026-12-25T02:38:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18678,
-    "title": "H.R. 11545 (IH) - Future Framework for Nuclear Risk Reduction and Strategic Stability Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11545ih",
-    "published_at": "2026-12-25T02:38:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18679,
-    "title": "H.R. 11420 (IH) - Gold-Spotted Oak Borer Eradication and Control Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11420ih",
-    "published_at": "2026-12-25T02:38:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18680,
-    "title": "H.R. 11484 (IH) - Developing a Workforce and Capacity Coordination Plan for the Navy and Coast Guard Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11484ih",
-    "published_at": "2026-12-25T02:38:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18681,
-    "title": "H.R. 11489 (IH) - Better Utilizing Investments to Leverage Development and Generating Renewable Energy to Electrify the Nation’s Infrastructure and Jobs Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11489ih",
-    "published_at": "2026-12-25T02:38:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18682,
-    "title": "H.R. 11472 (IH) - Rare disease Advancement, surveillance Research, and Education Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11472ih",
-    "published_at": "2026-12-25T02:38:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18683,
-    "title": "H.R. 11476 (IH) - Technological Innovation and Development for the Environment Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11476ih",
-    "published_at": "2026-12-25T02:38:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18684,
-    "title": "H.R. 3286 (RDS) - Mammoth Cave National Park Boundary Adjustment Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr3286rds",
-    "published_at": "2026-12-25T02:39:00+00:00",
-    "official_issuer": "Congressional Bills",
-    "document_type": "bill",
-    "document_stage": "legislative_document_published",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "n": 18685,
-    "title": "H. Rept. 119-899",
-    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt899",
-    "published_at": "2026-12-25T06:13:00+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
+    "n": 18688,
+    "title": "UK statement in support of Finland",
+    "url": "https://www.gov.uk/government/news/statement-in-support-of-finland",
+    "published_at": "2026-12-25T16:41:00+00:00",
+    "official_issuer": "Foreign, Commonwealth & Development Office",
+    "document_type": "government_response",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-govinfo-crpt"
+      "uk-govuk-government_response"
     ]
   },
   {
-    "n": 18686,
-    "title": "Ballerina Farm Issues Voluntary Recall on Tomato Relish and Chunky Pear & Apple Sauce Because of Possible Health Risk",
-    "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible",
-    "published_at": "2026-12-25T00:23:00+00:00",
-    "official_issuer": "Food and Drug Administration — Food Safety Recalls",
+    "n": 18689,
+    "title": "Statement by President von der Leyen on the violation of the Finnish airspace",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
+    "published_at": "2026-12-25T11:29:43+00:00",
+    "official_issuer": "European Commission press and decisions",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-fda-2cdcdcca63"
+      "eu-commission-07d4f58ccf"
     ]
   },
   {
-    "n": 18687,
-    "title": "Liquidity Indicators in the JGB Markets (November)",
-    "url": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
-    "published_at": "2026-12-25T07:00:00+00:00",
+    "n": 18690,
+    "title": "Asset quality summary – Banks System NPL ratio - Reserve Bank of New Zealand",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcjNRMTBCOXNLbFpBS3gwNlZQTk8wZ0dWak96WVpJelY5YklQUkRFcmhjRWRkQW1zRXdNM3Q1cmtMX0FRd3VmLVBDdXA2RGV6V3d4MDdhRjVYcVZzZ1laUmRTeEVuME9oRnZpUmlKRmpSQWpxZWYzV3VGcks5V2dXMXQxNjUzaU9fRnNvbXJib1g4WFRvUFN4QnEzcWJUQTdKdzBmOVdPX1BoVzQtcWh2YS1PeVo5cERFMU1RN3FQd0NUek1wMjdZNG1iWDY",
+    "published_at": "2026-12-23T08:00:00+00:00",
+    "official_issuer": "Reserve Bank of New Zealand (official-site news mirror)",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "nz-rbnz-gnews"
+    ]
+  },
+  {
+    "n": 18691,
+    "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
+    "published_at": "2026-12-25T17:00:00+00:00",
+    "official_issuer": "Reserve Bank of India",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "in-rbi-cc71120b98"
+    ]
+  },
+  {
+    "n": 18692,
+    "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027)",
+    "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+    "published_at": "2026-12-25T08:00:00+00:00",
     "official_issuer": "Bank of Japan",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
       "jp-boj-d488538690"
+    ]
+  },
+  {
+    "n": 18693,
+    "title": "【Publication of MSCA Annual Report 2026: Progress and Challenges, etc.】Statement by the Secretary General at a regular press conference (December 23, 2026) | Japan Fair Trade Commission - 公正取引委員会",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85Rld5R0NEcks2ZnVINzhPQXB3a3ZMTmlGV3RBX3dhdG9CUS1GYVFjNEIzZnhEMTh6cEVoRDNxTlA2QXdBQndLSGhGOURtdTl6Z3lyRThFQWVpbXBGVnUwSktxNFBoT0k",
+    "published_at": "2026-12-23T08:00:00+00:00",
+    "official_issuer": "Japan Fair Trade Commission (official-site news mirror)",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "jp-jftc-gnews"
     ]
   }
 ]

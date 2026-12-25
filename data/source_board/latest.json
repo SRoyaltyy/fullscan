@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "generated_at": "2026-12-25T07:42:30.351118+00:00",
+ "generated_at": "2026-12-25T19:20:57.884653+00:00",
  "catalog": {
   "generated_at": "2026-12-20T06:23:53.577122+00:00",
   "channels": 370,
@@ -34,44 +34,47 @@
   }
  },
  "collect": {
-  "generated_at": "2026-12-25T07:42:19.838807+00:00",
+  "generated_at": "2026-12-25T19:20:47.611124+00:00",
   "enabled_sources": 115,
-  "sources_ok": 109,
-  "sources_failed": 6,
+  "sources_ok": 107,
+  "sources_failed": 8,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 1830,
-   "old": 1169,
-   "future": 0,
-   "undated": 257,
-   "new": 36,
-   "duplicates": 625
+   "observed": 1599,
+   "old": 1092,
+   "future": 11,
+   "undated": 267,
+   "new": 6,
+   "duplicates": 490
   },
-  "current_dated_documents": 559
+  "current_dated_documents": 398
  },
  "new_today": {
-  "count": 36,
+  "count": 6,
   "by_source": {
-   "us-govinfo-bills": 33,
-   "us-govinfo-crpt": 1,
-   "us-fda-2cdcdcca63": 1,
-   "jp-boj-d488538690": 1
+   "uk-govuk-government_response": 1,
+   "eu-commission-07d4f58ccf": 1,
+   "nz-rbnz-gnews": 1,
+   "in-rbi-cc71120b98": 1,
+   "jp-boj-d488538690": 1,
+   "jp-jftc-gnews": 1
   },
   "by_class": {
-   "routine": 33,
-   "high": 2,
-   "watch": 1
+   "routine": 2,
+   "watch": 3,
+   "noise": 1
   }
  },
  "parsed_today": {
-  "count": 32,
+  "count": 36,
   "by_class": {
+   "routine": 30,
    "high": 2,
-   "routine": 28,
-   "watch": 2
+   "watch": 3,
+   "noise": 1
   }
  },
- "n_failures": 6,
+ "n_failures": 8,
  "dates": [
   "2026-12-25"
  ],

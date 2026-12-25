@@ -1,34 +1,33 @@
 {
   "version": "primary-actions-v1",
-  "generated_at": "2026-12-25T07:42:19.838807+00:00",
-  "window_start": "2026-12-22T07:42:19.838807+00:00",
-  "window_end": "2026-12-25T07:42:19.838807+00:00",
+  "generated_at": "2026-12-25T19:20:47.611124+00:00",
+  "window_start": "2026-12-22T19:20:47.611124+00:00",
+  "window_end": "2026-12-25T19:20:47.611124+00:00",
   "scope": "official primary publication titles and supplied metadata; no article bodies or inferred policy enactment",
   "enabled_sources": 115,
-  "sources_ok": 109,
-  "sources_failed": 6,
+  "sources_ok": 107,
+  "sources_failed": 8,
   "coverage_status": "degraded",
   "counts": {
-    "observed": 1830,
-    "old": 1169,
-    "future": 0,
-    "undated": 257,
-    "new": 36,
-    "duplicates": 625
+    "observed": 1599,
+    "old": 1092,
+    "future": 11,
+    "undated": 267,
+    "new": 6,
+    "duplicates": 490
   },
-  "current_dated_documents": 559,
+  "current_dated_documents": 398,
   "new_undated_review": 0,
   "stage_counts": {
-    "requires_semantic_review": 236,
-    "legislative_document_published": 93,
+    "requires_semantic_review": 101,
+    "legislative_document_published": 89,
     "bill_enrolled_not_yet_law": 54,
-    "presidential_document_published": 9,
-    "decision_published": 10,
-    "consultation_response_published": 2,
+    "presidential_document_published": 6,
+    "decision_published": 5,
+    "consultation_response_published": 1,
     "notice_published": 112,
     "final_rule_published": 20,
-    "proposal_published": 10,
-    "law_published": 13
+    "proposal_published": 10
   },
   "llm_calls": 0,
   "paid_api_calls": 0,
@@ -65,12 +64,12 @@
       "status": "ok",
       "http_status": 200,
       "requests": 1,
-      "fetched_rows": 10,
+      "fetched_rows": 5,
       "latest_published_at": "2026-12-23T13:00:05+00:00",
       "warnings": [],
       "etag": null,
       "last_modified": null,
-      "response_sha256": "c1552b2200a9bf5a29d422312cd800da4cf6fa5f53efac838bc2c97c53a7183f"
+      "response_sha256": "464ae19f52ed38cccf0db8299f280e2fc8e60455f3680341fdc8cfa4df121f90"
     },
     {
       "source_id": "uk-govuk-regulation",
@@ -104,12 +103,12 @@
       "status": "ok",
       "http_status": 200,
       "requests": 1,
-      "fetched_rows": 2,
+      "fetched_rows": 1,
       "latest_published_at": "2026-12-23T09:30:01+00:00",
       "warnings": [],
       "etag": null,
       "last_modified": null,
-      "response_sha256": "6d09fcf14bb7d9deac530a57291858893a3489ba7cfb2aceae81b5ad843e70fe"
+      "response_sha256": "54f62c5169a901df133d8cb4948b829e12cb083086332cbea1f6d6f1da76e06e"
     },
     {
       "source_id": "uk-govuk-government_response",
@@ -117,25 +116,25 @@
       "status": "ok",
       "http_status": 200,
       "requests": 1,
-      "fetched_rows": 1,
-      "latest_published_at": "2026-12-24T10:16:49+00:00",
+      "fetched_rows": 2,
+      "latest_published_at": "2026-12-25T16:41:00+00:00",
       "warnings": [],
       "etag": null,
       "last_modified": null,
-      "response_sha256": "5b6e2ebe19719387d886fb24366fa511fc897c7dc2b683b839f247886c7ff010"
+      "response_sha256": "20e2d793abad9de78edfbbf1e363cc5e57ffdccc8913e6b2b86671c199d92b09"
     },
     {
       "source_id": "uk-govuk-medical_safety_alert",
       "url": "https://www.gov.uk/api/search.json",
-      "status": "ok",
+      "status": "valid_empty",
       "http_status": 200,
       "requests": 1,
-      "fetched_rows": 2,
-      "latest_published_at": "2026-12-22T16:59:28+00:00",
+      "fetched_rows": 0,
+      "latest_published_at": null,
       "warnings": [],
       "etag": null,
       "last_modified": null,
-      "response_sha256": "a12d2712c7c47372f10ce92a92e80482bd0c55aa623eaa07bf75161137e3cbe8"
+      "response_sha256": "fab7a5bec91fed14cf54a2998f1855834bdfe5d00df3df6a1b2e0e15568d0cee"
     },
     {
       "source_id": "uk-govuk-drug_safety_update",
@@ -156,12 +155,12 @@
       "status": "ok",
       "http_status": 200,
       "requests": 1,
-      "fetched_rows": 12,
+      "fetched_rows": 4,
       "latest_published_at": "2026-12-24T12:03:22+00:00",
       "warnings": [],
       "etag": null,
       "last_modified": null,
-      "response_sha256": "b65fe9becfc76028e5db42fc083b4b5f7b3b70e745b63dae212fcf2cf2a433af"
+      "response_sha256": "2826198e8b65a91ef79c1f28264cdf3875804c0893136243f14ba9145dc9b8b5"
     },
     {
       "source_id": "uk-govuk-international_treaty",
@@ -179,8 +178,8 @@
     {
       "source_id": "us-govinfo-bills",
       "url": "https://www.govinfo.gov/rss/bills.xml",
-      "status": "ok",
-      "http_status": 200,
+      "status": "unchanged",
+      "http_status": 304,
       "requests": 1,
       "fetched_rows": 82,
       "latest_published_at": "2026-12-25T02:39:00+00:00",
@@ -233,8 +232,8 @@
     {
       "source_id": "us-govinfo-crpt",
       "url": "https://www.govinfo.gov/rss/crpt.xml",
-      "status": "ok",
-      "http_status": 200,
+      "status": "unchanged",
+      "http_status": 304,
       "requests": 1,
       "fetched_rows": 100,
       "latest_published_at": "2026-12-25T06:13:00+00:00",
@@ -252,8 +251,8 @@
       "fetched_rows": 30,
       "latest_published_at": "2026-12-24T17:30:00+00:00",
       "warnings": [],
-      "etag": "\"d2d75d0d85261327820c222bc1b19052\"",
-      "last_modified": "Fri, 25 Dec 2026 00:51:42 GMT",
+      "etag": "\"b57020c8bff00363d4b46543cc8d52f0\"",
+      "last_modified": "Fri, 25 Dec 2026 13:00:01 GMT",
       "response_sha256": "a34a94e6c1025677e8099f8f75f3398a2906be1778b96160800b0d9be3da76e0"
     },
     {
@@ -267,7 +266,7 @@
       "warnings": [],
       "etag": null,
       "last_modified": null,
-      "response_sha256": "cb54246e1892e65a98b31511927c981261dfd2d6d048b8eabc80e81b38029fb9"
+      "response_sha256": "c83b6f0f9635072c6e85439a5fcdee236affecc71df642fb29962fdd4b733157"
     },
     {
       "source_id": "us-congress-1214972404",
@@ -349,8 +348,8 @@
       "warnings": [
         "stale_feed_outside_requested_window"
       ],
-      "etag": "\"1798180634\"",
-      "last_modified": "Fri, 25 Dec 2026 06:37:14 GMT",
+      "etag": "\"1798226338\"",
+      "last_modified": "Fri, 25 Dec 2026 19:18:58 GMT",
       "response_sha256": "f5ba28b640500354a22c457286d60a8eac221fdb2811958244ff07ff4403458a"
     },
     {
@@ -396,14 +395,14 @@
     {
       "source_id": "us-doj-b3d27e1dc3",
       "url": "https://www.justice.gov/news/rss",
-      "status": "unchanged",
-      "http_status": 304,
+      "status": "ok",
+      "http_status": 200,
       "requests": 1,
       "fetched_rows": 25,
       "latest_published_at": "2027-10-29T12:00:00+00:00",
       "warnings": [],
-      "etag": "\"1798081818\"",
-      "last_modified": "Thu, 24 Dec 2026 03:10:18 GMT",
+      "etag": "W/\"1798140352\"",
+      "last_modified": "Thu, 24 Dec 2026 19:25:52 GMT",
       "response_sha256": "35a17c081b8cd4a124963e73311135800c69ed55bed65fd66fe5e1d51a1dc29a"
     },
     {
@@ -415,8 +414,8 @@
       "fetched_rows": 25,
       "latest_published_at": "2026-12-23T12:00:00+00:00",
       "warnings": [],
-      "etag": "\"1798081818\"",
-      "last_modified": "Thu, 24 Dec 2026 03:10:18 GMT",
+      "etag": "W/\"1798104629\"",
+      "last_modified": "Thu, 24 Dec 2026 09:30:29 GMT",
       "response_sha256": "fc565dbfe57108510c7481e0ac5ed945632a8b956a93b258cb674bc974000c39"
     },
     {
@@ -447,7 +446,7 @@
       "warnings": [],
       "etag": null,
       "last_modified": null,
-      "response_sha256": "a8856073106d58510eb81ae61cff5aaa819f691850295c243ab8375ce13a5fae"
+      "response_sha256": "e4c2b9b6bf4030973f0b271806ba41687fe33d5dd685b52d38d70c00c2f716fc"
     },
     {
       "source_id": "us-ustr-index",
@@ -458,22 +457,22 @@
       "fetched_rows": 30,
       "latest_published_at": "2026-12-23T00:00:00+00:00",
       "warnings": [],
-      "etag": "\"1798184529\"",
-      "last_modified": "Fri, 25 Dec 2026 07:42:09 GMT",
+      "etag": "\"1798226098\"",
+      "last_modified": "Fri, 25 Dec 2026 19:14:58 GMT",
       "response_sha256": "be0875283ee90ae50df2665af01182d958dd31abb1d520dc31909c81217e1249"
     },
     {
       "source_id": "us-itc-index",
       "url": "https://www.usitc.gov/press_room/",
-      "status": "unchanged",
-      "http_status": 304,
+      "status": "ok",
+      "http_status": 200,
       "requests": 1,
       "fetched_rows": 10,
       "latest_published_at": null,
       "warnings": [],
-      "etag": "\"1798136268\"",
-      "last_modified": "Thu, 24 Dec 2026 18:17:48 GMT",
-      "response_sha256": "1f60139a1aa13723e656fa17bddbb3669c0b662749d18bc3a480c5d03ea055c0"
+      "etag": "\"1798202123\"",
+      "last_modified": "Fri, 25 Dec 2026 12:35:23 GMT",
+      "response_sha256": "a0d7fe2e7c23bfe03995c9bbfbbba4c48293013e2e19d09731d466585caa1277"
     },
     {
       "source_id": "us-fed-a12cd46677",
@@ -634,9 +633,9 @@
       "warnings": [
         "stale_feed_outside_requested_window"
       ],
-      "etag": "\"1798181366-gzip\"",
-      "last_modified": "Fri, 25 Dec 2026 06:49:26 GMT",
-      "response_sha256": "e5602b737b8a3ff025d1089ec325c2963a7e64aa05abcb24a2cf200631e94910"
+      "etag": "\"1798224710-gzip\"",
+      "last_modified": "Fri, 25 Dec 2026 18:51:50 GMT",
+      "response_sha256": "6129efbbd7622938afb1aa15f1284a0a03bfd6e2e20274b558d09fdc244c63cf"
     },
     {
       "source_id": "us-occ-6f63126133",
@@ -703,8 +702,8 @@
       "warnings": [
         "stale_feed_outside_requested_window"
       ],
-      "etag": "W/\"1798157591\"",
-      "last_modified": "Fri, 25 Dec 2026 00:13:11 GMT",
+      "etag": "W/\"1798225755\"",
+      "last_modified": "Fri, 25 Dec 2026 19:09:15 GMT",
       "response_sha256": "c80a090b03b5d142af5e02e73ff3f58fdb9c61958b392d937991bc7f6a336527"
     },
     {
@@ -718,8 +717,8 @@
       "warnings": [
         "stale_feed_outside_requested_window"
       ],
-      "etag": "W/\"1798163929\"",
-      "last_modified": "Fri, 25 Dec 2026 01:58:49 GMT",
+      "etag": "W/\"1798213574\"",
+      "last_modified": "Fri, 25 Dec 2026 15:46:14 GMT",
       "response_sha256": "0242c33da71fdb920df679cb05a7ac77d4d21fbc44dfd097016b6576fd765dbf"
     },
     {
@@ -733,22 +732,18 @@
       "warnings": [
         "stale_feed_outside_requested_window"
       ],
-      "etag": "W/\"1798183315\"",
-      "last_modified": "Fri, 25 Dec 2026 07:21:55 GMT",
+      "etag": "W/\"1798198207\"",
+      "last_modified": "Fri, 25 Dec 2026 11:30:07 GMT",
       "response_sha256": "bd9758374a788b64ad03443eadc368257abd7d7d5e606c9686a959945d71cd53"
     },
     {
       "source_id": "us-fda-2cdcdcca63",
       "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/food-safety-recalls/rss.xml",
-      "status": "ok",
-      "http_status": 200,
+      "status": "blocked",
+      "http_status": 401,
       "requests": 1,
-      "fetched_rows": 20,
-      "latest_published_at": "2026-12-25T00:23:00+00:00",
       "warnings": [],
-      "etag": "W/\"1798184428\"",
-      "last_modified": "Fri, 25 Dec 2026 07:40:28 GMT",
-      "response_sha256": "87afc58782858aca7ab752af1c31694268e0349607f2c65f3f4f24fb25452814"
+      "fetched_rows": 0
     },
     {
       "source_id": "us-fda-00e9311ef2",
@@ -761,22 +756,18 @@
       "warnings": [
         "stale_feed_outside_requested_window"
       ],
-      "etag": "W/\"1798182709\"",
-      "last_modified": "Fri, 25 Dec 2026 07:11:49 GMT",
+      "etag": "W/\"1798224866\"",
+      "last_modified": "Fri, 25 Dec 2026 18:54:26 GMT",
       "response_sha256": "cef45d8acdf4286afa95355906691e1b395335251118ccd718e6af7f81cce876"
     },
     {
       "source_id": "us-fda-5696b24295",
       "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/drugs/rss.xml",
-      "status": "ok",
-      "http_status": 200,
+      "status": "blocked",
+      "http_status": 401,
       "requests": 1,
-      "fetched_rows": 20,
-      "latest_published_at": "2026-12-22T21:40:36+00:00",
       "warnings": [],
-      "etag": "W/\"1798163379\"",
-      "last_modified": "Fri, 25 Dec 2026 01:49:39 GMT",
-      "response_sha256": "60be8fbe475884d51665b688bf2b6667f946fd39ce68052bf3f3ea606ba4fba5"
+      "fetched_rows": 0
     },
     {
       "source_id": "us-fda-03f7703006",
@@ -787,8 +778,8 @@
       "fetched_rows": 20,
       "latest_published_at": "2026-12-23T13:46:30+00:00",
       "warnings": [],
-      "etag": "W/\"1798182892\"",
-      "last_modified": "Fri, 25 Dec 2026 07:14:52 GMT",
+      "etag": "W/\"1798226427\"",
+      "last_modified": "Fri, 25 Dec 2026 19:20:27 GMT",
       "response_sha256": "ae1b17653bc7d937b0eaa3fe4e0763f6a4c6b193dc57f25628f5373f932cb800"
     },
     {
@@ -813,9 +804,9 @@
       "fetched_rows": 50,
       "latest_published_at": null,
       "warnings": [],
-      "etag": "\"1798123700\"",
-      "last_modified": "Thu, 24 Dec 2026 14:48:20 GMT",
-      "response_sha256": "f78b9d84ec3e5b694e187a092ee68c2b74950d70baeaee51792ef23f08d87e21"
+      "etag": "\"1798158093\"",
+      "last_modified": "Fri, 25 Dec 2026 00:21:33 GMT",
+      "response_sha256": "c9c32dc1a649c53a2774f88d4a441e7e1b6bfc09d77f3b2635e7de48875fa035"
     },
     {
       "source_id": "us-epa-172ef7885f",
@@ -826,8 +817,8 @@
       "fetched_rows": 0,
       "latest_published_at": null,
       "warnings": [],
-      "etag": "\"1798161153\"",
-      "last_modified": "Fri, 25 Dec 2026 01:12:33 GMT",
+      "etag": "\"1798224701\"",
+      "last_modified": "Fri, 25 Dec 2026 18:51:41 GMT",
       "response_sha256": "949383c0326b2a6971862334746c19e6fed821961b8aa89af90fb72bd58f05b3"
     },
     {
@@ -854,7 +845,7 @@
       "warnings": [],
       "etag": null,
       "last_modified": null,
-      "response_sha256": "d3d22868b667716a52ce5f231562282a8336e8431c77e513a606d3d30b8621b5"
+      "response_sha256": "cf75262d72cf320e7c58011ffde790aefd35c64b4220f4e4082ca67dd814c2cd"
     },
     {
       "source_id": "us-fcc-60691b9c1e",
@@ -867,7 +858,7 @@
       "warnings": [],
       "etag": null,
       "last_modified": null,
-      "response_sha256": "4a633911f6941a9c5a5d8abf4dc9bb071a7fd135cfdebc03e149fa3b2f5eaf2f"
+      "response_sha256": "419273c3f8c3e27ea618284568bf77bd5bf7dba5b2c11af5190b33634f5290d6"
     },
     {
       "source_id": "us-fcc-3f3ed2ec7c",
@@ -880,7 +871,7 @@
       "warnings": [],
       "etag": null,
       "last_modified": null,
-      "response_sha256": "29bdd1ddf4b172fbca20f914d680290d98a6db544edc50b81ccdc652edbba272"
+      "response_sha256": "1dd02aa9fa17bd73ad39b1bff623f690772e2abee039ad53f5b81640fe031502"
     },
     {
       "source_id": "us-fcc-e95ecda3bb",
@@ -893,7 +884,7 @@
       "warnings": [],
       "etag": null,
       "last_modified": null,
-      "response_sha256": "5ee0d626f3d0231fd4b6d6ef6be2c42153a9c92430bfe80abe34307f645ff056"
+      "response_sha256": "3fe440761a5608432a495f49a08b521a747a6ecb5e9737a8d6d992bb6109f00c"
     },
     {
       "source_id": "us-fcc-4a3d31d959",
@@ -906,7 +897,7 @@
       "warnings": [],
       "etag": null,
       "last_modified": null,
-      "response_sha256": "b4e3e3dc729d03f6ac99df75ec7babdb884f877dd8de35b9604b0e4d719c454e"
+      "response_sha256": "747a411f074d0e9a6c8a058649bfaffb7cf695b0abe3eae9a8e55b2951a3e0fa"
     },
     {
       "source_id": "us-dol-99f477805a",
@@ -941,8 +932,8 @@
       "warnings": [
         "stale_feed_outside_requested_window"
       ],
-      "etag": "\"1798182743\"",
-      "last_modified": "Fri, 25 Dec 2026 07:12:23 GMT",
+      "etag": "\"1798221969\"",
+      "last_modified": "Fri, 25 Dec 2026 18:06:09 GMT",
       "response_sha256": "ffa3d14c3b54608da8d1873438180b350d96b4ff4854619cce6c036e11b0d514"
     },
     {
@@ -953,9 +944,11 @@
       "requests": 1,
       "fetched_rows": 10,
       "latest_published_at": "2026-12-22T17:55:20+00:00",
-      "warnings": [],
-      "etag": "\"1798182744\"",
-      "last_modified": "Fri, 25 Dec 2026 07:12:24 GMT",
+      "warnings": [
+        "stale_feed_outside_requested_window"
+      ],
+      "etag": "\"1798222370\"",
+      "last_modified": "Fri, 25 Dec 2026 18:12:50 GMT",
       "response_sha256": "1fc89b6ea6b31c4a605465f803caacb9f2c73731608e74d9de1777808bf382d2"
     },
     {
@@ -1010,11 +1003,11 @@
       "http_status": 200,
       "requests": 1,
       "fetched_rows": 10,
-      "latest_published_at": "2026-12-23T17:33:49+00:00",
+      "latest_published_at": "2026-12-25T11:29:43+00:00",
       "warnings": [],
       "etag": null,
       "last_modified": null,
-      "response_sha256": "c95c23fa9062cbdda148ac2324c7d1a71a4dfaefa7389609c316961cf2694d99"
+      "response_sha256": "462368010d31f7b4298d08434f724045b0233be496f0d3e8ed4cb4d3d17ad01b"
     },
     {
       "source_id": "eu-council-9d9e9444da",
@@ -1042,7 +1035,7 @@
       ],
       "etag": null,
       "last_modified": null,
-      "response_sha256": "100413cc25a8e5c1898c17dc0a380e05017bb66fc64eb6e64ed52fb312eeea85"
+      "response_sha256": "74e350fdc96610fdb3cb2e4d68ea63ef891c365b66baa46046c1860bca0b30d7"
     },
     {
       "source_id": "eu-ecb-991c113079",
@@ -1053,7 +1046,7 @@
       "fetched_rows": 15,
       "latest_published_at": "2026-12-24T07:00:00+00:00",
       "warnings": [],
-      "etag": "\"myra-79cd03b9\"",
+      "etag": "\"myra-7bb6adde\"",
       "last_modified": null,
       "response_sha256": "ed46733db7e847ba82b9b0025c2301147836de28423c3fa0c687628eea97c0c2"
     },
@@ -1068,7 +1061,7 @@
       "warnings": [
         "stale_feed_outside_requested_window"
       ],
-      "etag": "\"myra-e06093e\"",
+      "etag": "\"myra-fefb379\"",
       "last_modified": null,
       "response_sha256": "c3ad480daf96d96e7a649009cbe3fc733c28c4ac7f25a63b96bc1f7ccb17fd3b"
     },
@@ -1081,8 +1074,8 @@
       "fetched_rows": 10,
       "latest_published_at": null,
       "warnings": [],
-      "etag": "W/\"1798182661-gzip\"",
-      "last_modified": "Fri, 25 Dec 2026 07:11:01 GMT",
+      "etag": "W/\"1798225814-gzip\"",
+      "last_modified": "Fri, 25 Dec 2026 19:10:14 GMT",
       "response_sha256": "b0b60fd7c541df595b4f9ebd46e9475858c1e1d1350c950f5124aef524da7d35"
     },
     {
@@ -1140,8 +1133,8 @@
     {
       "source_id": "ca-boc-4aa19b2183",
       "url": "https://www.bankofcanada.ca/press/press-releases/feed/",
-      "status": "ok",
-      "http_status": 200,
+      "status": "unchanged",
+      "http_status": 304,
       "requests": 1,
       "fetched_rows": 1,
       "latest_published_at": "2010-06-29T15:07:01+00:00",
@@ -1164,8 +1157,8 @@
         "stale_feed_outside_requested_window"
       ],
       "etag": null,
-      "last_modified": "Thu, 24 Dec 2026 21:03:53 GMT",
-      "response_sha256": "b73d2c73d0f5a5af5117fb8d842a4106543bb3ec78e6af36b338ec4b396b3604"
+      "last_modified": "Fri, 25 Dec 2026 18:39:12 GMT",
+      "response_sha256": "8d5a9a00095430a46213c3771eaf85fc7345cd1e21c1a40ceb5287d8e885be7d"
     },
     {
       "source_id": "ca-boc-30d6d14378",
@@ -1177,14 +1170,14 @@
       "latest_published_at": "2026-12-23T13:30:12+00:00",
       "warnings": [],
       "etag": null,
-      "last_modified": "Thu, 24 Dec 2026 21:03:11 GMT",
-      "response_sha256": "de923b38f2d969f88ef6f65a37c24523ecf99a981b05e70c1fba04c349bc9fe5"
+      "last_modified": "Fri, 25 Dec 2026 18:39:13 GMT",
+      "response_sha256": "d0d5a2219c5ae83bc4955a7dc06faf634a6df766c7f6b238d57b213592254948"
     },
     {
       "source_id": "ca-boc-4192a605ae",
       "url": "https://www.bankofcanada.ca/content_type/announcements/feed/",
-      "status": "ok",
-      "http_status": 200,
+      "status": "unchanged",
+      "http_status": 304,
       "requests": 1,
       "fetched_rows": 10,
       "latest_published_at": "2026-12-10T10:00:37+00:00",
@@ -1207,8 +1200,8 @@
         "stale_feed_outside_requested_window"
       ],
       "etag": null,
-      "last_modified": "Thu, 24 Dec 2026 21:03:31 GMT",
-      "response_sha256": "484bfb2c22faeba1d4433b2dce36259e64ad2b7077df5ad4c0e9c2d913948f77"
+      "last_modified": "Fri, 25 Dec 2026 18:39:13 GMT",
+      "response_sha256": "3c2848103798fabb067a11d36e74e5d749f9542c821f317146513e230c737594"
     },
     {
       "source_id": "ca-boc-1c9979e6ac",
@@ -1222,8 +1215,8 @@
         "stale_feed_outside_requested_window"
       ],
       "etag": null,
-      "last_modified": "Thu, 24 Dec 2026 21:03:06 GMT",
-      "response_sha256": "ad5a1f6daf80bba0a7a175e4751592c4d5cdb558bff0e4e35cb6f915be6ca031"
+      "last_modified": "Fri, 25 Dec 2026 18:39:06 GMT",
+      "response_sha256": "9a5d1c0e336ca5ee14c9cb3dc00abbdb8e2a1bab16a7b6193dcbdcf694f67ff6"
     },
     {
       "source_id": "ca-boc-e24c58f2d0",
@@ -1237,14 +1230,14 @@
         "stale_feed_outside_requested_window"
       ],
       "etag": null,
-      "last_modified": "Thu, 24 Dec 2026 21:08:18 GMT",
-      "response_sha256": "48d8a295911da4574ef912224e5ebfc5eeb93acd02f0d9265e0be2baf74eabed"
+      "last_modified": "Fri, 25 Dec 2026 18:40:20 GMT",
+      "response_sha256": "51faff9c8bf4a9554fb2dd8f3acab1dd1b075546061f42050b77cb2a2f139add"
     },
     {
       "source_id": "ca-boc-cffefa81f7",
       "url": "https://www.bankofcanada.ca/content_type/mpr/feed/",
-      "status": "ok",
-      "http_status": 200,
+      "status": "unchanged",
+      "http_status": 304,
       "requests": 1,
       "fetched_rows": 10,
       "latest_published_at": "2026-10-28T09:46:34+00:00",
@@ -1265,14 +1258,14 @@
       "latest_published_at": "2026-12-23T13:30:23+00:00",
       "warnings": [],
       "etag": null,
-      "last_modified": "Thu, 24 Dec 2026 21:03:14 GMT",
-      "response_sha256": "700a1738ca4b5bb0c4bc95d43c4dae2f3cb85c1cb1af413a2dd257d43428f385"
+      "last_modified": "Fri, 25 Dec 2026 18:39:09 GMT",
+      "response_sha256": "dbf3758dc6c0cb76212f2c532da4ec2f78d9e17891e09d85def4a62377f0daa5"
     },
     {
       "source_id": "ca-boc-a5cb9e38c1",
       "url": "https://www.bankofcanada.ca/content_type/research,boc-review-article,fsr-article/feed/",
-      "status": "ok",
-      "http_status": 200,
+      "status": "unchanged",
+      "http_status": 304,
       "requests": 1,
       "fetched_rows": 10,
       "latest_published_at": "2026-12-17T10:30:58+00:00",
@@ -1335,7 +1328,7 @@
       "warnings": [],
       "etag": null,
       "last_modified": null,
-      "response_sha256": "00398b1f40e5ceafaa30df7865de09147b8e1b7cdfffa8b87a12f0a7035ec5c1"
+      "response_sha256": "fe0b082cdef1ac9db2229b774df621d3b3e4c6d61d878ea525cefb84da3f109e"
     },
     {
       "source_id": "in-rbi-cc71120b98",
@@ -1344,11 +1337,11 @@
       "http_status": 200,
       "requests": 1,
       "fetched_rows": 10,
-      "latest_published_at": "2026-12-24T18:45:00+00:00",
+      "latest_published_at": "2026-12-25T17:00:00+00:00",
       "warnings": [],
-      "etag": "W/\"9878824b4394dd1:0\"",
-      "last_modified": "Fri, 25 Dec 2026 07:41:04 GMT",
-      "response_sha256": "c9c12e21911a954bf38326ce7ea6e85df433519d7c25f148fb208b6aa40aa292"
+      "etag": "W/\"d7d1d5ba494dd1:0\"",
+      "last_modified": "Fri, 25 Dec 2026 19:15:51 GMT",
+      "response_sha256": "bca6b711fb6df742b303689d6b8e276c1c9229d991091d1bef6b58b0de93a4e0"
     },
     {
       "source_id": "in-rbi-738b09bded",
@@ -1359,8 +1352,8 @@
       "fetched_rows": 10,
       "latest_published_at": "2026-12-24T16:50:00+00:00",
       "warnings": [],
-      "etag": "W/\"e16804b4394dd1:0\"",
-      "last_modified": "Fri, 25 Dec 2026 07:41:04 GMT",
+      "etag": "W/\"c6d1b761a494dd1:0\"",
+      "last_modified": "Fri, 25 Dec 2026 19:16:02 GMT",
       "response_sha256": "e2b743e4be0fae7845efa2046cb2f85ab39ce161e591f565b2324a11d2392724"
     },
     {
@@ -1382,12 +1375,12 @@
       "status": "ok",
       "http_status": 200,
       "requests": 1,
-      "fetched_rows": 51,
-      "latest_published_at": "2026-12-25T07:00:00+00:00",
+      "fetched_rows": 52,
+      "latest_published_at": "2026-12-25T08:00:00+00:00",
       "warnings": [],
       "etag": null,
       "last_modified": null,
-      "response_sha256": "058109a594b6e9f432029c309c40b0095df970152d3e3b40af24d11e0c955a4c"
+      "response_sha256": "ef7a958109f59532ffe0578d0b730fa1286e35ea6741f9f4d080a494c5910338"
     },
     {
       "source_id": "jp-meti-index",
@@ -1404,14 +1397,12 @@
       "status": "ok",
       "http_status": 200,
       "requests": 1,
-      "fetched_rows": 3,
-      "latest_published_at": "2026-12-18T08:25:41+00:00",
-      "warnings": [
-        "stale_feed_outside_requested_window"
-      ],
+      "fetched_rows": 4,
+      "latest_published_at": "2026-12-23T08:00:00+00:00",
+      "warnings": [],
       "etag": null,
       "last_modified": null,
-      "response_sha256": "be65eb2b11a38be3347a08e3314e5e114ae8c9b450691f88dd6ea80ba1f7b31b"
+      "response_sha256": "0567d5b795cce10e412340a86f8b50c44894a132cf639a1b004e0910ddb85cc0"
     },
     {
       "source_id": "ch-snb-4a868c4407",
@@ -1421,10 +1412,12 @@
       "requests": 1,
       "fetched_rows": 20,
       "latest_published_at": "2026-12-22T08:00:00+00:00",
-      "warnings": [],
+      "warnings": [
+        "stale_feed_outside_requested_window"
+      ],
       "etag": null,
       "last_modified": null,
-      "response_sha256": "a5ceac6c11220c8b2171db89171fef961fa4bd6b5a85d22813308e7eb21f2c73"
+      "response_sha256": "7e685cb661ebfe387a31d96fc3e55e8e4f7cbebec64087c5661d77aa3e5ed291"
     },
     {
       "source_id": "ch-snb-b0f42db828",
@@ -1433,11 +1426,11 @@
       "http_status": 200,
       "requests": 1,
       "fetched_rows": 20,
-      "latest_published_at": "2026-12-25T07:35:00+00:00",
+      "latest_published_at": "2026-12-25T19:18:01+00:00",
       "warnings": [],
       "etag": null,
       "last_modified": null,
-      "response_sha256": "654db3c3e69b154b98a2c41a078c3ade8406879834b77b760d8fa149c998fb0b"
+      "response_sha256": "0ca11e65df35fc4297f5b9bf363bd90c328d00a5afcd855c0b1fa9c8720aba22"
     },
     {
       "source_id": "se-riksbank-8ea6f8481e",
@@ -1447,10 +1440,12 @@
       "requests": 1,
       "fetched_rows": 10,
       "latest_published_at": "2026-12-22T08:30:12+00:00",
-      "warnings": [],
+      "warnings": [
+        "stale_feed_outside_requested_window"
+      ],
       "etag": null,
       "last_modified": null,
-      "response_sha256": "3e8cfbaf4d0ba4edef00a8c4b0d1fd86b0d81e979c0a567c179874aaa4e3969f"
+      "response_sha256": "9cbebd2656da376582f62f92dd247a86d74a48bc0ae66af9bf37b6523e5d39a9"
     },
     {
       "source_id": "no-norges-5079edc79e",
@@ -1465,7 +1460,7 @@
       ],
       "etag": null,
       "last_modified": null,
-      "response_sha256": "3d6df02bb8ecc2aa062d36cdd6f75fd5d7fd115e72678341b106911a412971ad"
+      "response_sha256": "b8246f712cf7e10182dfd5ff4d96e7a4ec1e5e7c04f1e34b83f27202b49f17d6"
     },
     {
       "source_id": "de-bundesbank-027ac4024f",
@@ -1475,7 +1470,9 @@
       "requests": 1,
       "fetched_rows": 10,
       "latest_published_at": "2026-12-22T12:00:00+00:00",
-      "warnings": [],
+      "warnings": [
+        "stale_feed_outside_requested_window"
+      ],
       "etag": null,
       "last_modified": null,
       "response_sha256": "7f5ee301257b5dd8a8ed870a0e9969f98f4b9376a73b431306807be4a8bd7005"
@@ -1488,7 +1485,9 @@
       "requests": 1,
       "fetched_rows": 5,
       "latest_published_at": "2026-12-22T11:02:29+00:00",
-      "warnings": [],
+      "warnings": [
+        "stale_feed_outside_requested_window"
+      ],
       "etag": null,
       "last_modified": null,
       "response_sha256": "bddd719c7ac4100f1ee76218ba1c4b1b0250630bca2dc36a1b56de62abd67782"
@@ -1592,5 +1591,5 @@
     }
   ],
   "catalog_disabled_channels": 255,
-  "changed_existing_documents": 3
+  "changed_existing_documents": 2
 }
