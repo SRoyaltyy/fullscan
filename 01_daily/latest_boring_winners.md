@@ -1,4 +1,4 @@
-# Boring winners overlay — 2026-12-24
+# Boring winners overlay — 2026-12-25
 
 **Market:** yellow · tone `neutral`
 
@@ -12,11 +12,11 @@ Overlay 1d — · 2d — · 3d — · 1w — · W/L 0/0 · stock-book BUY 1d —
 
 | # | action | Ticker | src | stack | Marks | Cond | Hall-pass | cameras | coaches | 1d | 2d | 3d | 1w |
 |---:|---|---|---|---|---|---|---|---|---|---:|---:|---:|---:|
-| 1 | buy | `HE` | extra | `blue_white` | 🔵 — ⚪ | 🟡 1/2/1 | blocked | join🟡 sect⬛ gen⬛ news⬛ dig🔴 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟡 co🟡 set🟡 flw🟢 | — | — | — | — |
-| 2 | buy | `VSTM` | extra | `blue_white` | 🔵 — ⚪ | 🟡 1/3/0 | blocked | join🟡 sect⬛ gen⬛ news⬛ dig🟡 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟢 co🟡 set🔴 flw🟢 | — | — | — | — |
-| 3 | buy | `IRTC` | extra | `blue_white` | 🔵 — ⚪ | 🟡 1/3/0 | blocked | join🟡 sect⬛ gen⬛ news⬛ dig🟡 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟢 co🟡 set🔴 flw🟡 | — | — | — | — |
-| 4 | buy | `TNDM` | extra | `blue_white` | 🔵 — ⚪ | 🟡 1/2/1 | blocked | join🔴 sect⬛ gen⬛ news⬛ dig🟡 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟢 co🟡 set🟡 flw🟡 | — | — | — | — |
-| 5 | buy | `DEC` | extra | `blue_white` | 🔵 — ⚪ | 🟡 1/1/1 | blocked | join🔴 sect⬛ gen⬛ news⬛ dig⬛ jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟡 co🟡 set🟡 flw🟢 | — | — | — | — |
+| 1 | buy | `MEOH` | extra | `blue_white` | 🔵 — ⚪ | ⬜ | blocked | join⬛ sect⬛ gen⬛ news⬛ dig⬛ jdg⬛ AB⬛ peer⬛ heat⬛ vol⬛ cat⬛ buy⬛ yΔ⬛ | mkt🟡 par🟡 chd🟡 co🟡 set🟡 flw🟡 | — | — | — | — |
+| 2 | buy | `SCZM` | extra | `blue_white` | 🔵 — ⚪ | ⬜ | blocked | join⬛ sect⬛ gen⬛ news⬛ dig⬛ jdg⬛ AB⬛ peer⬛ heat⬛ vol⬛ cat⬛ buy⬛ yΔ⬛ | mkt🟡 par🟡 chd🟡 co🟡 set🟡 flw🟡 | — | — | — | — |
+| 3 | buy | `HTO` | extra | `blue_white` | 🔵 — ⚪ | ⬜ | blocked | join⬛ sect⬛ gen⬛ news⬛ dig⬛ jdg⬛ AB⬛ peer⬛ heat⬛ vol⬛ cat⬛ buy⬛ yΔ⬛ | mkt🟡 par🟡 chd🟡 co🟡 set🟡 flw🟡 | — | — | — | — |
+| 4 | buy | `CGAU` | extra | `blue_white` | 🔵 — ⚪ | ⬜ | blocked | join⬛ sect⬛ gen⬛ news⬛ dig⬛ jdg⬛ AB⬛ peer⬛ heat⬛ vol⬛ cat⬛ buy⬛ yΔ⬛ | mkt🟡 par🟡 chd🟡 co🟡 set🟡 flw🟡 | — | — | — | — |
+| 5 | buy | `FLOC` | extra | `blue_white` | 🔵 — ⚪ | ⬜ | blocked | join⬛ sect⬛ gen⬛ news⬛ dig⬛ jdg⬛ AB⬛ peer⬛ heat⬛ vol⬛ cat⬛ buy⬛ yΔ⬛ | mkt🟡 par🟡 chd🟡 co🟡 set🟡 flw🟡 | — | — | — | — |
 
 1d not settled — names only.
 
@@ -24,9 +24,9 @@ Overlay 1d — · 2d — · 3d — · 1w — · W/L 0/0 · stock-book BUY 1d —
 
 | # | action | Ticker | src | stack | Marks | Cond | Hall-pass | cameras | coaches | 1d | 2d | 3d | 1w |
 |---:|---|---|---|---|---|---|---|---|---|---:|---:|---:|---:|
-| — | sell | `FMS` | extra | `blue_white` | 🔵 — ⚪ | 🟢 3/1/1 | blocked | join🔴 sect⬛ gen⬛ news🟢 dig🟢 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟡 co🟡 set🔴 flw🟡 | — | — | — | — |
-| — | sell | `FNB` | extra | `blue_white` | 🔵 — ⚪ | 🟢 2/1/1 | blocked | join🔴 sect⬛ gen⬛ news⬛ dig🟢 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟡 co🟡 set🟡 flw🟡 | — | — | — | — |
-| — | sell | `OCUL` | extra | `blue_white` | 🔵 — ⚪ | 🟡 1/2/1 | blocked | join🔴 sect⬛ gen⬛ news⬛ dig🟡 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟢 co🟡 set🔴 flw🟢 | — | — | — | — |
-| — | sell | `TXCP` | extra | `blue_white` | 🔵 — ⚪ | 🟢 2/1/1 | blocked | join🔴 sect⬛ gen⬛ news⬛ dig🟢 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟡 co🟡 set🟡 flw🟡 | — | — | — | — |
-| — | sell | `WAL` | extra | `blue_white` | 🔵 — ⚪ | 🟢 2/1/1 | blocked | join🔴 sect⬛ gen⬛ news⬛ dig🟢 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟡 co🟡 set🟡 flw🟡 | — | — | — | — |
+| — | sell | `DEC` | extra | `blue_white` | 🔵 — ⚪ | 🟡 1/1/1 | blocked | join🔴 sect⬛ gen⬛ news⬛ dig⬛ jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟡 co🟡 set🟡 flw🟢 | — | — | — | — |
+| — | sell | `HE` | extra | `blue_white` | 🔵 — ⚪ | 🟡 1/2/1 | blocked | join🟡 sect⬛ gen⬛ news⬛ dig🔴 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟡 co🟡 set🟡 flw🟢 | — | — | — | — |
+| — | sell | `IRTC` | extra | `blue_white` | 🔵 — ⚪ | 🟡 1/3/0 | blocked | join🟡 sect⬛ gen⬛ news⬛ dig🟡 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟢 co🟡 set🔴 flw🟡 | — | — | — | — |
+| — | sell | `TNDM` | extra | `blue_white` | 🔵 — ⚪ | 🟡 1/2/1 | blocked | join🔴 sect⬛ gen⬛ news⬛ dig🟡 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟢 co🟡 set🟡 flw🟡 | — | — | — | — |
+| — | sell | `VSTM` | extra | `blue_white` | 🔵 — ⚪ | 🟡 1/3/0 | blocked | join🟡 sect⬛ gen⬛ news⬛ dig🟡 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟢 co🟡 set🔴 flw🟢 | — | — | — | — |
 
