@@ -1,6 +1,6 @@
 {
- "date": "2026-12-24",
- "generated_at": "2026-12-24T15:09:50.530617-05:00",
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T12:23:15.717538-05:00",
  "stance_vocabulary": [
   "favorable",
   "neutral",
@@ -8,7 +8,7 @@
   "unknown"
  ],
  "signals": {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "risk": "unknown",
   "yields_score": null,
   "fed_score": null,

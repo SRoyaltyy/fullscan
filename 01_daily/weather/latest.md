@@ -1,4 +1,4 @@
-# Weather report — 2026-12-24
+# Weather report — 2026-12-25
 
 Is today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade.
 
