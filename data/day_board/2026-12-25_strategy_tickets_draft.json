@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "generated_at": "2026-12-25T12:48:59.037363-05:00",
+  "generated_at": "2026-12-25T13:13:43.654833-05:00",
   "n": 353,
   "n_ok": 352,
   "families": [
@@ -25,7 +25,7 @@
           "predict": "DOWN",
           "px": 77.85,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "LINE",
@@ -34,7 +34,7 @@
           "predict": "DOWN",
           "px": 31.55,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "WHR",
@@ -43,7 +43,7 @@
           "predict": "DOWN",
           "px": 23.07,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "OPEN",
@@ -52,25 +52,7 @@
           "predict": "DOWN",
           "px": 1.09,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
-        },
-        {
-          "ticker": "WOLF",
-          "score": -0.11995901689050881,
-          "side": "short",
-          "predict": "DOWN",
-          "px": 19.29,
-          "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
-        },
-        {
-          "ticker": "SECZ",
-          "score": -0.11995901689050881,
-          "side": "short",
-          "predict": "DOWN",
-          "px": 6.02,
-          "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "HTZ",
@@ -79,7 +61,25 @@
           "predict": "DOWN",
           "px": 0.95,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
+        },
+        {
+          "ticker": "SECZ",
+          "score": -0.11995901689050881,
+          "side": "short",
+          "predict": "DOWN",
+          "px": 6.02,
+          "px_src": "preopen_export+elite_live_skipped",
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
+        },
+        {
+          "ticker": "WOLF",
+          "score": -0.11995901689050881,
+          "side": "short",
+          "predict": "DOWN",
+          "px": 19.29,
+          "px_src": "preopen_export+elite_live_skipped",
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "BBAI",
@@ -88,7 +88,7 @@
           "predict": "DOWN",
           "px": 1.8,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         }
       ],
       "buy_n": 0,
@@ -114,7 +114,7 @@
           "predict": "DOWN",
           "px": 77.85,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "LINE",
@@ -123,7 +123,7 @@
           "predict": "DOWN",
           "px": 31.55,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "WHR",
@@ -132,7 +132,7 @@
           "predict": "DOWN",
           "px": 23.07,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "OPEN",
@@ -141,25 +141,7 @@
           "predict": "DOWN",
           "px": 1.09,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
-        },
-        {
-          "ticker": "WOLF",
-          "score": -0.11995901689050881,
-          "side": "short",
-          "predict": "DOWN",
-          "px": 19.29,
-          "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
-        },
-        {
-          "ticker": "SECZ",
-          "score": -0.11995901689050881,
-          "side": "short",
-          "predict": "DOWN",
-          "px": 6.02,
-          "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "HTZ",
@@ -168,7 +150,25 @@
           "predict": "DOWN",
           "px": 0.95,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
+        },
+        {
+          "ticker": "SECZ",
+          "score": -0.11995901689050881,
+          "side": "short",
+          "predict": "DOWN",
+          "px": 6.02,
+          "px_src": "preopen_export+elite_live_skipped",
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
+        },
+        {
+          "ticker": "WOLF",
+          "score": -0.11995901689050881,
+          "side": "short",
+          "predict": "DOWN",
+          "px": 19.29,
+          "px_src": "preopen_export+elite_live_skipped",
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "BBAI",
@@ -177,7 +177,7 @@
           "predict": "DOWN",
           "px": 1.8,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         }
       ],
       "buy_n": 0,
@@ -203,7 +203,7 @@
           "predict": "DOWN",
           "px": 35.23,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "BAH",
@@ -212,7 +212,7 @@
           "predict": "DOWN",
           "px": 107.41,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "TSLA",
@@ -221,7 +221,7 @@
           "predict": "DOWN",
           "px": 361.37,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "ANT",
@@ -230,7 +230,7 @@
           "predict": "DOWN",
           "px": 116.57,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "STRC",
@@ -239,7 +239,7 @@
           "predict": "DOWN",
           "px": 91.8,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "SAP",
@@ -248,7 +248,7 @@
           "predict": "DOWN",
           "px": 205.99,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "NTSK",
@@ -257,7 +257,7 @@
           "predict": "DOWN",
           "px": 34.62,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "EQH",
@@ -266,7 +266,7 @@
           "predict": "DOWN",
           "px": 52.46,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "INTC",
@@ -275,7 +275,7 @@
           "predict": "DOWN",
           "px": 57.02,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "BABA",
@@ -284,7 +284,7 @@
           "predict": "DOWN",
           "px": 87.5,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "ZS",
@@ -293,7 +293,7 @@
           "predict": "DOWN",
           "px": 273.92,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "SWKS",
@@ -302,7 +302,7 @@
           "predict": "DOWN",
           "px": 78.2,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "SNOW",
@@ -311,7 +311,7 @@
           "predict": "DOWN",
           "px": 285.34,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "SPCX",
@@ -320,7 +320,7 @@
           "predict": "DOWN",
           "px": 130.41,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "GFL",
@@ -329,7 +329,7 @@
           "predict": "DOWN",
           "px": 41.56,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         }
       ],
       "buy_n": 0,
@@ -355,7 +355,7 @@
           "predict": "DOWN",
           "px": 35.23,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "BAH",
@@ -364,7 +364,7 @@
           "predict": "DOWN",
           "px": 107.41,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "TSLA",
@@ -373,7 +373,7 @@
           "predict": "DOWN",
           "px": 361.37,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "ANT",
@@ -382,7 +382,7 @@
           "predict": "DOWN",
           "px": 116.57,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "STRC",
@@ -391,7 +391,7 @@
           "predict": "DOWN",
           "px": 91.8,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "SAP",
@@ -400,7 +400,7 @@
           "predict": "DOWN",
           "px": 205.99,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "NTSK",
@@ -409,7 +409,7 @@
           "predict": "DOWN",
           "px": 34.62,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "EQH",
@@ -418,7 +418,7 @@
           "predict": "DOWN",
           "px": 52.46,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "INTC",
@@ -427,7 +427,7 @@
           "predict": "DOWN",
           "px": 57.02,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "BABA",
@@ -436,7 +436,7 @@
           "predict": "DOWN",
           "px": 87.5,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "ZS",
@@ -445,7 +445,7 @@
           "predict": "DOWN",
           "px": 273.92,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "SWKS",
@@ -454,7 +454,7 @@
           "predict": "DOWN",
           "px": 78.2,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "SNOW",
@@ -463,7 +463,7 @@
           "predict": "DOWN",
           "px": 285.34,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "SPCX",
@@ -472,7 +472,7 @@
           "predict": "DOWN",
           "px": 130.41,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "GFL",
@@ -481,7 +481,7 @@
           "predict": "DOWN",
           "px": 41.56,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         }
       ],
       "buy_n": 0,
@@ -507,7 +507,7 @@
           "predict": "DOWN",
           "px": 35.23,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "BAH",
@@ -516,7 +516,7 @@
           "predict": "DOWN",
           "px": 107.41,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "TSLA",
@@ -525,7 +525,7 @@
           "predict": "DOWN",
           "px": 361.37,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "STRC",
@@ -534,7 +534,7 @@
           "predict": "DOWN",
           "px": 91.8,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "ANT",
@@ -543,7 +543,7 @@
           "predict": "DOWN",
           "px": 116.57,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "INTC",
@@ -552,7 +552,7 @@
           "predict": "DOWN",
           "px": 57.02,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "SAP",
@@ -561,7 +561,7 @@
           "predict": "DOWN",
           "px": 205.99,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "BABA",
@@ -570,7 +570,7 @@
           "predict": "DOWN",
           "px": 87.5,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "NTSK",
@@ -579,7 +579,7 @@
           "predict": "DOWN",
           "px": 34.62,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "EQH",
@@ -588,7 +588,7 @@
           "predict": "DOWN",
           "px": 52.46,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "SWKS",
@@ -597,7 +597,7 @@
           "predict": "DOWN",
           "px": 78.2,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "TROW",
@@ -606,7 +606,7 @@
           "predict": "DOWN",
           "px": 102.72,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "GFL",
@@ -615,7 +615,7 @@
           "predict": "DOWN",
           "px": 41.56,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "UNM",
@@ -624,7 +624,7 @@
           "predict": "DOWN",
           "px": 80.29,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "SNOW",
@@ -633,7 +633,7 @@
           "predict": "DOWN",
           "px": 285.34,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         }
       ],
       "buy_n": 0,
@@ -659,7 +659,7 @@
           "predict": "DOWN",
           "px": 35.23,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "BAH",
@@ -668,7 +668,7 @@
           "predict": "DOWN",
           "px": 107.41,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "TSLA",
@@ -677,7 +677,7 @@
           "predict": "DOWN",
           "px": 361.37,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "STRC",
@@ -686,7 +686,7 @@
           "predict": "DOWN",
           "px": 91.8,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "ANT",
@@ -695,7 +695,7 @@
           "predict": "DOWN",
           "px": 116.57,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "INTC",
@@ -704,7 +704,7 @@
           "predict": "DOWN",
           "px": 57.02,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "SAP",
@@ -713,7 +713,7 @@
           "predict": "DOWN",
           "px": 205.99,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "BABA",
@@ -722,7 +722,7 @@
           "predict": "DOWN",
           "px": 87.5,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "NTSK",
@@ -731,7 +731,7 @@
           "predict": "DOWN",
           "px": 34.62,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "EQH",
@@ -740,7 +740,7 @@
           "predict": "DOWN",
           "px": 52.46,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "SWKS",
@@ -749,7 +749,7 @@
           "predict": "DOWN",
           "px": 78.2,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "TROW",
@@ -758,7 +758,7 @@
           "predict": "DOWN",
           "px": 102.72,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "GFL",
@@ -767,7 +767,7 @@
           "predict": "DOWN",
           "px": 41.56,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "UNM",
@@ -776,7 +776,7 @@
           "predict": "DOWN",
           "px": 80.29,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "SNOW",
@@ -785,7 +785,7 @@
           "predict": "DOWN",
           "px": 285.34,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         }
       ],
       "buy_n": 0,
@@ -811,7 +811,7 @@
           "predict": "DOWN",
           "px": 35.23,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "BAH",
@@ -820,7 +820,7 @@
           "predict": "DOWN",
           "px": 107.41,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "TSLA",
@@ -829,7 +829,7 @@
           "predict": "DOWN",
           "px": 361.37,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "STRC",
@@ -838,7 +838,7 @@
           "predict": "DOWN",
           "px": 91.8,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "INTC",
@@ -847,7 +847,7 @@
           "predict": "DOWN",
           "px": 57.02,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "BABA",
@@ -856,7 +856,7 @@
           "predict": "DOWN",
           "px": 87.5,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "SAP",
@@ -865,7 +865,7 @@
           "predict": "DOWN",
           "px": 205.99,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "ANT",
@@ -874,7 +874,7 @@
           "predict": "DOWN",
           "px": 116.57,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "TROW",
@@ -883,7 +883,7 @@
           "predict": "DOWN",
           "px": 102.72,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "SWKS",
@@ -892,7 +892,7 @@
           "predict": "DOWN",
           "px": 78.2,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "NTSK",
@@ -901,7 +901,7 @@
           "predict": "DOWN",
           "px": 34.62,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "UNM",
@@ -910,7 +910,7 @@
           "predict": "DOWN",
           "px": 80.29,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "GFL",
@@ -919,7 +919,7 @@
           "predict": "DOWN",
           "px": 41.56,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "EQH",
@@ -928,7 +928,7 @@
           "predict": "DOWN",
           "px": 52.46,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "IRM",
@@ -937,7 +937,7 @@
           "predict": "DOWN",
           "px": 106.0,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         }
       ],
       "buy_n": 0,
@@ -963,7 +963,7 @@
           "predict": "DOWN",
           "px": 35.23,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "BAH",
@@ -972,7 +972,7 @@
           "predict": "DOWN",
           "px": 107.41,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "TSLA",
@@ -981,7 +981,7 @@
           "predict": "DOWN",
           "px": 361.37,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "STRC",
@@ -990,7 +990,7 @@
           "predict": "DOWN",
           "px": 91.8,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "INTC",
@@ -999,7 +999,7 @@
           "predict": "DOWN",
           "px": 57.02,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "BABA",
@@ -1008,7 +1008,7 @@
           "predict": "DOWN",
           "px": 87.5,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "SAP",
@@ -1017,7 +1017,7 @@
           "predict": "DOWN",
           "px": 205.99,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "ANT",
@@ -1026,7 +1026,7 @@
           "predict": "DOWN",
           "px": 116.57,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "TROW",
@@ -1035,7 +1035,7 @@
           "predict": "DOWN",
           "px": 102.72,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "SWKS",
@@ -1044,7 +1044,7 @@
           "predict": "DOWN",
           "px": 78.2,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "NTSK",
@@ -1053,7 +1053,7 @@
           "predict": "DOWN",
           "px": 34.62,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "UNM",
@@ -1062,7 +1062,7 @@
           "predict": "DOWN",
           "px": 80.29,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "GFL",
@@ -1071,7 +1071,7 @@
           "predict": "DOWN",
           "px": 41.56,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "EQH",
@@ -1080,7 +1080,7 @@
           "predict": "DOWN",
           "px": 52.46,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "IRM",
@@ -1089,7 +1089,7 @@
           "predict": "DOWN",
           "px": 106.0,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         }
       ],
       "buy_n": 0,
@@ -1115,7 +1115,7 @@
           "predict": "DOWN",
           "px": 35.23,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "BAH",
@@ -1124,7 +1124,7 @@
           "predict": "DOWN",
           "px": 107.41,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "TSLA",
@@ -1133,7 +1133,7 @@
           "predict": "DOWN",
           "px": 361.37,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "STRC",
@@ -1142,7 +1142,7 @@
           "predict": "DOWN",
           "px": 91.8,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "INTC",
@@ -1151,7 +1151,7 @@
           "predict": "DOWN",
           "px": 57.02,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "BABA",
@@ -1160,7 +1160,7 @@
           "predict": "DOWN",
           "px": 87.5,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "TROW",
@@ -1169,7 +1169,7 @@
           "predict": "DOWN",
           "px": 102.72,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "UNM",
@@ -1178,7 +1178,7 @@
           "predict": "DOWN",
           "px": 80.29,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "SWKS",
@@ -1187,7 +1187,7 @@
           "predict": "DOWN",
           "px": 78.2,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "GFL",
@@ -1196,7 +1196,7 @@
           "predict": "DOWN",
           "px": 41.56,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "IRM",
@@ -1205,7 +1205,7 @@
           "predict": "DOWN",
           "px": 106.0,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "PFG",
@@ -1214,7 +1214,7 @@
           "predict": "DOWN",
           "px": 107.19,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "SAP",
@@ -1223,7 +1223,7 @@
           "predict": "DOWN",
           "px": 205.99,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "LEN",
@@ -1232,7 +1232,7 @@
           "predict": "DOWN",
           "px": 77.85,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "FISV",
@@ -1241,7 +1241,7 @@
           "predict": "DOWN",
           "px": 54.75,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         }
       ],
       "buy_n": 0,
@@ -1267,7 +1267,7 @@
           "predict": "DOWN",
           "px": 35.23,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "BAH",
@@ -1276,7 +1276,7 @@
           "predict": "DOWN",
           "px": 107.41,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "TSLA",
@@ -1285,7 +1285,7 @@
           "predict": "DOWN",
           "px": 361.37,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "STRC",
@@ -1294,7 +1294,7 @@
           "predict": "DOWN",
           "px": 91.8,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "INTC",
@@ -1303,7 +1303,7 @@
           "predict": "DOWN",
           "px": 57.02,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "BABA",
@@ -1312,7 +1312,7 @@
           "predict": "DOWN",
           "px": 87.5,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "TROW",
@@ -1321,7 +1321,7 @@
           "predict": "DOWN",
           "px": 102.72,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "UNM",
@@ -1330,7 +1330,7 @@
           "predict": "DOWN",
           "px": 80.29,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "SWKS",
@@ -1339,7 +1339,7 @@
           "predict": "DOWN",
           "px": 78.2,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "GFL",
@@ -1348,7 +1348,7 @@
           "predict": "DOWN",
           "px": 41.56,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "IRM",
@@ -1357,7 +1357,7 @@
           "predict": "DOWN",
           "px": 106.0,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "PFG",
@@ -1366,7 +1366,7 @@
           "predict": "DOWN",
           "px": 107.19,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "SAP",
@@ -1375,7 +1375,7 @@
           "predict": "DOWN",
           "px": 205.99,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "LEN",
@@ -1384,7 +1384,7 @@
           "predict": "DOWN",
           "px": 77.85,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         },
         {
           "ticker": "FISV",
@@ -1393,7 +1393,7 @@
           "predict": "DOWN",
           "px": 54.75,
           "px_src": "preopen_export+elite_live_skipped",
-          "px_asof": "2026-12-25T12:48:59.039956-05:00"
+          "px_asof": "2026-12-25T13:13:43.657758-05:00"
         }
       ],
       "buy_n": 0,
@@ -7638,7 +7638,7 @@
   },
   "quote": {
     "src": "preopen_export+elite_live_skipped",
-    "at": "2026-12-25T12:48:59.039956-05:00",
+    "at": "2026-12-25T13:13:43.657758-05:00",
     "after_open": true,
     "n": 5552,
     "error": "elite_live_skipped",
@@ -7647,10 +7647,10 @@
   "decision_readiness": {
     "date": "2026-12-25",
     "ready": false,
-    "fingerprint": "8cf79bfbcadf22ae9f4b0f53bbfcab29af98201ee96f4e2ad4d2dd48707e4775",
+    "fingerprint": "317e136388f91dc6fe182d81a0fee0d74aba987357f65444e637ed916c80617c",
     "inputs": {
-      "01_daily/weather/2026-12-25_weather.json": "bb1d23bdd810db3bd59141987f85ef4e9de5ce2edaadd8187ce6ed700ef8c067",
-      "data/join/2026-12-25_ranked.csv": "7c613d28ad05641791ceed358ecd98c6ba89b4ca986b4c0d5ac5e34077d585a3",
+      "01_daily/weather/2026-12-25_weather.json": "7919859bf283eff755681f1f000f71c8b9750c6da6ad91730deed0611e003e90",
+      "data/join/2026-12-25_ranked.csv": "c6ca604cfdd46ab9cc30ae26068d706e450869a8c34d210c7fca55b989bd5553",
       "data/factor_mine/panel.json": "f5a62754336af3809c272a6cc78785b9b9d7298e1a709da704cf58c9a6c08dbc",
       "excel_bot/suggestions/suggestions.csv": "dded77674ad08b03f68579452cbed2f950e8c3e9e39f321db355d83ae2c5a28f",
       "data/sleeve_merge/today.json": "c5392ac90c97a15e09389db554bc3cdbb830db67abf1e3452a3b8eafa679636d"
@@ -7681,7 +7681,7 @@
         "reason": "missing"
       }
     ],
-    "completed_at": "2026-12-25T12:48:59.293883-05:00"
+    "completed_at": "2026-12-25T13:13:44.059117-05:00"
   },
   "draft": true,
   "not_for_trading": true,
