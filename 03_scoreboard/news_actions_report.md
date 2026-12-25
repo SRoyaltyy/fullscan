@@ -1,6 +1,6 @@
 # News Actions — Backtest Report
 
-_Generated 2026-12-24 20:37 EST_
+_Generated 2026-12-24 20:52 EST_
 
 How to read this: each section is one prediction day. **Entry** is the open of the first trading day at/after the signal timestamp (same day if the signal ran pre-market, next day otherwise). A buy is `ever ✓` if price traded ABOVE the entry open at any point within the tracked window (up to 14 trading days); a sell/short is `ever ✓` if price traded BELOW it. `now%` is the return at the latest close in the window.
 
@@ -276,7 +276,7 @@ Entry: **2026-12-11** open (some 2026-12-23) — window through **2026-12-24** (
 | DC | sell | -1.1 | 4.1 | 2026-12-11 | -2.84 | +7.05 (2026-12-16) | ✓ |
 | RGLD | sell | -1.1 | 267.01 | 2026-12-11 | +3.42 | +8.96 (2026-12-16) | ✓ |
 | CWEN | sell | -0.7 | 31.48 | 2026-12-11 | -2.57 | +2.27 (2026-12-11) | ✓ |
-| BEPC | sell | -0.7 | 36.4 | 2026-12-23 | +1.45 | +2.13 (2026-12-23) | ✓ |
+| BEPC | sell | -0.7 | 36.4 | 2026-12-23 | +1.45 | +2.25 (2026-12-23) | ✓ |
 | MWH | sell | -0.7 | 26.61 | 2026-12-11 | -9.24 | +1.95 (2026-12-14) | ✓ |
 | ORA | sell | -0.7 | 82.0 | 2026-12-11 | -7.17 | +1.85 (2026-12-11) | ✓ |
 | FRVO | sell | -0.7 | 12.0 | 2026-12-11 | -31.97 | +4.44 (2026-12-11) | ✓ |
@@ -373,7 +373,7 @@ Entry: **2026-12-10** open (some 2026-12-23) — window through **2026-12-24** (
 | DC | sell | -1.1 | 4.3 | 2026-12-10 | +1.90 | +12.27 (2026-12-16) | ✓ |
 | RGLD | sell | -1.1 | 266.5 | 2026-12-10 | +3.22 | +8.75 (2026-12-16) | ✓ |
 | CWEN | sell | -0.7 | 32.0 | 2026-12-10 | -0.96 | +3.96 (2026-12-11) | ✓ |
-| BEPC | sell | -0.7 | 36.4 | 2026-12-23 | +1.45 | +2.13 (2026-12-23) | ✓ |
+| BEPC | sell | -0.7 | 36.4 | 2026-12-23 | +1.45 | +2.25 (2026-12-23) | ✓ |
 | MWH | sell | -0.7 | 27.81 | 2026-12-10 | -5.15 | +6.55 (2026-12-14) | ✓ |
 | ORA | sell | -0.7 | 80.89 | 2026-12-10 | -8.42 | +2.28 (2026-12-10) | ✓ |
 | FRVO | sell | -0.7 | 12.71 | 2026-12-10 | -27.95 | +10.62 (2026-12-11) | ✓ |
