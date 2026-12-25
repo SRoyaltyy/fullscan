@@ -21,88 +21,88 @@
     "reaction_in_title": 1462,
     "impulse_updown_listed": 18254,
     "graded_articles": {
-      "0-1d": 2152,
-      "2d": 2149,
-      "3d": 2149,
-      "4d": 2148,
-      "5d": 2147,
-      "1-4w": 13359
+      "0-1d": 2151,
+      "2d": 2147,
+      "3d": 2147,
+      "4d": 2146,
+      "5d": 2145,
+      "1-4w": 13398
     }
   },
   "hit_rates": {
     "0-1d": {
       "hits": 1930,
-      "n_calls": 3911,
-      "hit_rate": 0.4935,
-      "graded_articles": 2152
+      "n_calls": 3910,
+      "hit_rate": 0.4936,
+      "graded_articles": 2151
     },
     "2d": {
-      "hits": 1880,
-      "n_calls": 3905,
-      "hit_rate": 0.4814,
-      "graded_articles": 2149
-    },
-    "3d": {
-      "hits": 1816,
-      "n_calls": 3905,
-      "hit_rate": 0.465,
-      "graded_articles": 2149
-    },
-    "4d": {
-      "hits": 1837,
+      "hits": 1879,
       "n_calls": 3903,
-      "hit_rate": 0.4707,
-      "graded_articles": 2148
-    },
-    "5d": {
-      "hits": 1863,
-      "n_calls": 3901,
-      "hit_rate": 0.4776,
+      "hit_rate": 0.4814,
       "graded_articles": 2147
     },
+    "3d": {
+      "hits": 1815,
+      "n_calls": 3903,
+      "hit_rate": 0.465,
+      "graded_articles": 2147
+    },
+    "4d": {
+      "hits": 1836,
+      "n_calls": 3901,
+      "hit_rate": 0.4706,
+      "graded_articles": 2146
+    },
+    "5d": {
+      "hits": 1862,
+      "n_calls": 3899,
+      "hit_rate": 0.4776,
+      "graded_articles": 2145
+    },
     "1-4w": {
-      "hits": 9104,
-      "n_calls": 19390,
-      "hit_rate": 0.4695,
-      "graded_articles": 13359
+      "hits": 9126,
+      "n_calls": 19447,
+      "hit_rate": 0.4693,
+      "graded_articles": 13398
     }
   },
   "hit_rates_broad_short": {
     "0-1d": {
-      "hits": 9756,
-      "n_calls": 19922,
-      "hit_rate": 0.4897,
-      "graded_articles": 13725
+      "hits": 9752,
+      "n_calls": 19919,
+      "hit_rate": 0.4896,
+      "graded_articles": 13723
     },
     "2d": {
-      "hits": 9922,
-      "n_calls": 19909,
+      "hits": 9920,
+      "n_calls": 19905,
       "hit_rate": 0.4984,
-      "graded_articles": 13716
+      "graded_articles": 13713
     },
     "3d": {
-      "hits": 9877,
-      "n_calls": 19907,
+      "hits": 9875,
+      "n_calls": 19903,
       "hit_rate": 0.4962,
-      "graded_articles": 13714
+      "graded_articles": 13711
     },
     "4d": {
-      "hits": 9889,
-      "n_calls": 19902,
+      "hits": 9887,
+      "n_calls": 19898,
       "hit_rate": 0.4969,
-      "graded_articles": 13710
+      "graded_articles": 13707
     },
     "5d": {
-      "hits": 9832,
-      "n_calls": 19894,
+      "hits": 9830,
+      "n_calls": 19890,
       "hit_rate": 0.4942,
-      "graded_articles": 13707
+      "graded_articles": 13704
     }
   },
   "rippers": {
     "0-1d": {
-      "ge_5_n": 1075,
-      "ge_10_n": 586,
+      "ge_5_n": 1074,
+      "ge_10_n": 585,
       "ge_5": [
         {
           "ticker": "ADMA",
@@ -381,15 +381,6 @@
           "entry_date": "2026-07-28",
           "published_at": "2026-07-27 09:30:00",
           "title": "C3is Inc. Announces Pricing of $6.0 Million Underwritten Public Offering",
-          "event_class": "dilution"
-        },
-        {
-          "ticker": "SCNI",
-          "direction": "down",
-          "ret": -9.72,
-          "entry_date": "2026-10-16",
-          "published_at": "2026-10-16 08:00:00",
-          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
           "event_class": "dilution"
         },
         {
@@ -9809,6 +9800,15 @@
           "event_class": "gate"
         },
         {
+          "ticker": "JZ",
+          "direction": "up",
+          "ret": 60.0,
+          "entry_date": "2026-10-09",
+          "published_at": "2026-10-08 10:37:00",
+          "title": "Jianzhi Education Announces Share Repurchase Program",
+          "event_class": "capital_return"
+        },
+        {
           "ticker": "SDA",
           "direction": "up",
           "ret": 50.68,
@@ -13373,15 +13373,6 @@
           "event_class": "print_vs_priced"
         },
         {
-          "ticker": "SCNI",
-          "direction": "up",
-          "ret": 12.53,
-          "entry_date": "2026-10-14",
-          "published_at": "2026-10-13 09:58:55",
-          "title": "Scinai Expands CDMO Business with $5.1 Million Manufacturing Agreement as Committed Orders Rise 300%",
-          "event_class": "capacity"
-        },
-        {
           "ticker": "KRNT",
           "direction": "up",
           "ret": 12.51,
@@ -13748,15 +13739,6 @@
           "entry_date": "2026-11-16",
           "published_at": "2026-11-13 16:45:00",
           "title": "Cingulate Inc. Reports Third Quarter 2026 Financial Results and Provides Regulatory Update on CTx-1301 NDA Resubmission",
-          "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "LVWR",
-          "direction": "down",
-          "ret": -11.69,
-          "entry_date": "2026-11-02",
-          "published_at": "2026-10-30 14:20:56",
-          "title": "LiveWire's Narrower Loss And 38% Sales Growth Are Overshadowed By A Going-Concern Warning, Withdrawn Guidance And A Restructuring Committee",
           "event_class": "print_vs_priced"
         },
         {
@@ -15058,8 +15040,8 @@
       ]
     },
     "2d": {
-      "ge_5_n": 1955,
-      "ge_10_n": 1266,
+      "ge_5_n": 1953,
+      "ge_10_n": 1267,
       "ge_5": [
         {
           "ticker": "BBDC",
@@ -16499,24 +16481,6 @@
           "entry_date": "2026-08-14",
           "published_at": "2026-08-13 21:02:45",
           "title": "OptimumBank Holdings Inc (OPHC) (Q2 2026) Earnings Call Highlights: Record Net Income and ...",
-          "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "BEPC",
-          "direction": "up",
-          "ret": 9.37,
-          "entry_date": "2026-11-30",
-          "published_at": "2026-11-27 16:05:00",
-          "title": "Brookfield Renewable Provides Update on Simplification and Declares Quarterly Distribution",
-          "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "BEPC",
-          "direction": "up",
-          "ret": 9.37,
-          "entry_date": "2026-11-30",
-          "published_at": "2026-11-27 16:05:00",
-          "title": "Brookfield Renewable Provides Update on Simplification and Declares Quarterly Distribution",
           "event_class": "print_vs_priced"
         },
         {
@@ -32785,6 +32749,15 @@
           "event_class": "guidance"
         },
         {
+          "ticker": "JZ",
+          "direction": "up",
+          "ret": 73.75,
+          "entry_date": "2026-10-09",
+          "published_at": "2026-10-08 10:37:00",
+          "title": "Jianzhi Education Announces Share Repurchase Program",
+          "event_class": "capital_return"
+        },
+        {
           "ticker": "QMCO",
           "direction": "up",
           "ret": 69.97,
@@ -35494,6 +35467,24 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "FLD",
+          "direction": "down",
+          "ret": -19.95,
+          "entry_date": "2026-11-11",
+          "published_at": "2026-11-10 16:15:00",
+          "title": "Fold Holdings, Inc. (NASDAQ: FLD) Announces Third Quarter 2026 Results",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "FLD",
+          "direction": "down",
+          "ret": -19.95,
+          "entry_date": "2026-11-11",
+          "published_at": "2026-11-10 18:53:01",
+          "title": "Fold Misses Badly On Revenue As Its Balance-Model Pivot Outpaces The Shrinking Legacy Business",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "LZM",
           "direction": "up",
           "ret": 19.87,
@@ -36122,15 +36113,6 @@
           "published_at": "2026-08-24 09:06:08",
           "title": "Evolution Metals to Join Russell Indexes as America's Rare Earth Magnet Buildout Hits Full Stride (EMAT)",
           "event_class": "flow_index"
-        },
-        {
-          "ticker": "SCNI",
-          "direction": "down",
-          "ret": -18.25,
-          "entry_date": "2026-10-16",
-          "published_at": "2026-10-16 08:00:00",
-          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
-          "event_class": "dilution"
         },
         {
           "ticker": "SERV",
@@ -37256,15 +37238,6 @@
           "published_at": "2026-08-20 16:05:00",
           "title": "Intchains Group Limited Reports First Half 2026 Financial Results",
           "event_class": "capital_return"
-        },
-        {
-          "ticker": "LVWR",
-          "direction": "down",
-          "ret": -15.73,
-          "entry_date": "2026-11-02",
-          "published_at": "2026-10-30 14:20:56",
-          "title": "LiveWire's Narrower Loss And 38% Sales Growth Are Overshadowed By A Going-Concern Warning, Withdrawn Guidance And A Restructuring Committee",
-          "event_class": "print_vs_priced"
         },
         {
           "ticker": "SITM",
@@ -44056,7 +44029,7 @@
     },
     "3d": {
       "ge_5_n": 2092,
-      "ge_10_n": 1544,
+      "ge_10_n": 1543,
       "ge_5": [
         {
           "ticker": "HOOD",
@@ -63015,6 +62988,15 @@
           "event_class": "dilution"
         },
         {
+          "ticker": "JZ",
+          "direction": "up",
+          "ret": 85.0,
+          "entry_date": "2026-10-09",
+          "published_at": "2026-10-08 10:37:00",
+          "title": "Jianzhi Education Announces Share Repurchase Program",
+          "event_class": "capital_return"
+        },
+        {
           "ticker": "QMCO",
           "direction": "up",
           "ret": 79.82,
@@ -64635,15 +64617,6 @@
           "event_class": "guidance"
         },
         {
-          "ticker": "SCNI",
-          "direction": "down",
-          "ret": -26.77,
-          "entry_date": "2026-10-16",
-          "published_at": "2026-10-16 08:00:00",
-          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
-          "event_class": "dilution"
-        },
-        {
           "ticker": "RKDA",
           "direction": "down",
           "ret": -26.7,
@@ -64651,6 +64624,24 @@
           "published_at": "2026-06-12 22:00:00",
           "title": "Arcadia Biosciences (RKDA) Announces Closing of $4 Million Private Placement Priced At-The-Market Under Nasdaq Rules",
           "event_class": "dilution"
+        },
+        {
+          "ticker": "FLD",
+          "direction": "down",
+          "ret": -26.68,
+          "entry_date": "2026-11-11",
+          "published_at": "2026-11-10 16:15:00",
+          "title": "Fold Holdings, Inc. (NASDAQ: FLD) Announces Third Quarter 2026 Results",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "FLD",
+          "direction": "down",
+          "ret": -26.68,
+          "entry_date": "2026-11-11",
+          "published_at": "2026-11-10 18:53:01",
+          "title": "Fold Misses Badly On Revenue As Its Balance-Model Pivot Outpaces The Shrinking Legacy Business",
+          "event_class": "print_vs_priced"
         },
         {
           "ticker": "FSLY",
@@ -65793,15 +65784,6 @@
           "entry_date": "2026-11-18",
           "published_at": "2026-11-17 15:15:00",
           "title": "Auna Announces 3Q26 Financial Results",
-          "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "LVWR",
-          "direction": "down",
-          "ret": -22.08,
-          "entry_date": "2026-11-02",
-          "published_at": "2026-10-30 14:20:56",
-          "title": "LiveWire's Narrower Loss And 38% Sales Growth Are Overshadowed By A Going-Concern Warning, Withdrawn Guidance And A Restructuring Committee",
           "event_class": "print_vs_priced"
         },
         {
@@ -76317,24 +76299,6 @@
           "event_class": "print_vs_priced"
         },
         {
-          "ticker": "BEPC",
-          "direction": "up",
-          "ret": 10.22,
-          "entry_date": "2026-11-30",
-          "published_at": "2026-11-27 16:05:00",
-          "title": "Brookfield Renewable Provides Update on Simplification and Declares Quarterly Distribution",
-          "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "BEPC",
-          "direction": "up",
-          "ret": 10.22,
-          "entry_date": "2026-11-30",
-          "published_at": "2026-11-27 16:05:00",
-          "title": "Brookfield Renewable Provides Update on Simplification and Declares Quarterly Distribution",
-          "event_class": "print_vs_priced"
-        },
-        {
           "ticker": "PDFS",
           "direction": "up",
           "ret": 10.2,
@@ -76787,7 +76751,7 @@
       ]
     },
     "4d": {
-      "ge_5_n": 2222,
+      "ge_5_n": 2220,
       "ge_10_n": 1800,
       "ge_5": [
         {
@@ -78202,24 +78166,6 @@
           "published_at": "2026-08-06 22:35:39",
           "title": "ESAB Corporation Q2 2026 Earnings Call Summary",
           "event_class": "guidance"
-        },
-        {
-          "ticker": "BEPC",
-          "direction": "up",
-          "ret": 9.46,
-          "entry_date": "2026-11-30",
-          "published_at": "2026-11-27 16:05:00",
-          "title": "Brookfield Renewable Provides Update on Simplification and Declares Quarterly Distribution",
-          "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "BEPC",
-          "direction": "up",
-          "ret": 9.46,
-          "entry_date": "2026-11-30",
-          "published_at": "2026-11-27 16:05:00",
-          "title": "Brookfield Renewable Provides Update on Simplification and Declares Quarterly Distribution",
-          "event_class": "print_vs_priced"
         },
         {
           "ticker": "MDBH",
@@ -96944,6 +96890,15 @@
           "event_class": "dilution"
         },
         {
+          "ticker": "JZ",
+          "direction": "up",
+          "ret": 83.75,
+          "entry_date": "2026-10-09",
+          "published_at": "2026-10-08 10:37:00",
+          "title": "Jianzhi Education Announces Share Repurchase Program",
+          "event_class": "capital_return"
+        },
+        {
           "ticker": "SSG",
           "direction": "up",
           "ret": 81.88,
@@ -99077,6 +99032,24 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "FLD",
+          "direction": "down",
+          "ret": -26.68,
+          "entry_date": "2026-11-11",
+          "published_at": "2026-11-10 16:15:00",
+          "title": "Fold Holdings, Inc. (NASDAQ: FLD) Announces Third Quarter 2026 Results",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "FLD",
+          "direction": "down",
+          "ret": -26.68,
+          "entry_date": "2026-11-11",
+          "published_at": "2026-11-10 18:53:01",
+          "title": "Fold Misses Badly On Revenue As Its Balance-Model Pivot Outpaces The Shrinking Legacy Business",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "ORIO",
           "direction": "up",
           "ret": 26.67,
@@ -99093,15 +99066,6 @@
           "published_at": "2026-11-11 12:42:01",
           "title": "CAPR Stock Rallies: Investors Scrutinize Labeling Hints Before FDA Decision On Cell Therapy This Month",
           "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "SCNI",
-          "direction": "down",
-          "ret": -26.65,
-          "entry_date": "2026-10-16",
-          "published_at": "2026-10-16 08:00:00",
-          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
-          "event_class": "dilution"
         },
         {
           "ticker": "VRXA",
@@ -100902,15 +100866,6 @@
           "published_at": "2026-11-12 05:17:25",
           "title": "Suja Life trims forecasts for annual sales, earnings growth",
           "event_class": "guidance"
-        },
-        {
-          "ticker": "LVWR",
-          "direction": "down",
-          "ret": -20.78,
-          "entry_date": "2026-11-02",
-          "published_at": "2026-10-30 14:20:56",
-          "title": "LiveWire's Narrower Loss And 38% Sales Growth Are Overshadowed By A Going-Concern Warning, Withdrawn Guidance And A Restructuring Committee",
-          "event_class": "print_vs_priced"
         },
         {
           "ticker": "XERS",
@@ -107141,15 +107096,6 @@
           "event_class": "product_harm"
         },
         {
-          "ticker": "SCNI",
-          "direction": "down",
-          "ret": -12.92,
-          "entry_date": "2026-10-14",
-          "published_at": "2026-10-14 08:00:00",
-          "title": "Scinai Immunotherapeutics Announces $4.0 Million Financing Through a Private Placement and Warrant Inducement",
-          "event_class": "dilution"
-        },
-        {
           "ticker": "VNDA",
           "direction": "down",
           "ret": -12.91,
@@ -112993,7 +112939,7 @@
       ]
     },
     "5d": {
-      "ge_5_n": 2361,
+      "ge_5_n": 2359,
       "ge_10_n": 1980,
       "ge_5": [
         {
@@ -114723,24 +114669,6 @@
           "published_at": "2026-10-29 16:30:00",
           "title": "Baxter International Inc. stock underperforms Thursday when compared to competitors",
           "event_class": "guidance"
-        },
-        {
-          "ticker": "BEPC",
-          "direction": "up",
-          "ret": 9.33,
-          "entry_date": "2026-11-30",
-          "published_at": "2026-11-27 16:05:00",
-          "title": "Brookfield Renewable Provides Update on Simplification and Declares Quarterly Distribution",
-          "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "BEPC",
-          "direction": "up",
-          "ret": 9.33,
-          "entry_date": "2026-11-30",
-          "published_at": "2026-11-27 16:05:00",
-          "title": "Brookfield Renewable Provides Update on Simplification and Declares Quarterly Distribution",
-          "event_class": "print_vs_priced"
         },
         {
           "ticker": "ROOT",
@@ -134545,6 +134473,15 @@
           "event_class": "market_structure"
         },
         {
+          "ticker": "JZ",
+          "direction": "up",
+          "ret": 68.75,
+          "entry_date": "2026-10-09",
+          "published_at": "2026-10-08 10:37:00",
+          "title": "Jianzhi Education Announces Share Repurchase Program",
+          "event_class": "capital_return"
+        },
+        {
           "ticker": "SECZ",
           "direction": "up",
           "ret": 68.33,
@@ -135020,6 +134957,24 @@
           "published_at": "2026-08-06 01:11:35",
           "title": "Myomo Inc (MYO) (Q2 2026) Earnings Call Highlights: Record Orders and Margin Expansion Drive ...",
           "event_class": "guidance"
+        },
+        {
+          "ticker": "FLD",
+          "direction": "down",
+          "ret": -43.14,
+          "entry_date": "2026-11-11",
+          "published_at": "2026-11-10 16:15:00",
+          "title": "Fold Holdings, Inc. (NASDAQ: FLD) Announces Third Quarter 2026 Results",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "FLD",
+          "direction": "down",
+          "ret": -43.14,
+          "entry_date": "2026-11-11",
+          "published_at": "2026-11-10 18:53:01",
+          "title": "Fold Misses Badly On Revenue As Its Balance-Model Pivot Outpaces The Shrinking Legacy Business",
+          "event_class": "print_vs_priced"
         },
         {
           "ticker": "FCHL",
@@ -136057,15 +136012,6 @@
           "event_class": "guidance"
         },
         {
-          "ticker": "SCNI",
-          "direction": "down",
-          "ret": -32.17,
-          "entry_date": "2026-10-16",
-          "published_at": "2026-10-16 08:00:00",
-          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
-          "event_class": "dilution"
-        },
-        {
           "ticker": "INOD",
           "direction": "up",
           "ret": 32.14,
@@ -136414,15 +136360,6 @@
           "entry_date": "2026-11-10",
           "published_at": "2026-11-09 10:52:20",
           "title": "NeurAxis Misses On Earnings As Rising Cash Burn And A Stock-Comp Charge Overshadow Accelerating Payer-Driven Growth",
-          "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "LVWR",
-          "direction": "down",
-          "ret": -29.15,
-          "entry_date": "2026-11-02",
-          "published_at": "2026-10-30 14:20:56",
-          "title": "LiveWire's Narrower Loss And 38% Sales Growth Are Overshadowed By A Going-Concern Warning, Withdrawn Guidance And A Restructuring Committee",
           "event_class": "print_vs_priced"
         },
         {
@@ -138386,15 +138323,6 @@
           "published_at": "2026-08-06 01:01:32",
           "title": "Biote Corp (BTMD) (Q2 2026) Earnings Call Highlights: Navigating Recall Challenges and ...",
           "event_class": "product_harm"
-        },
-        {
-          "ticker": "SCNI",
-          "direction": "down",
-          "ret": -21.99,
-          "entry_date": "2026-10-14",
-          "published_at": "2026-10-14 08:00:00",
-          "title": "Scinai Immunotherapeutics Announces $4.0 Million Financing Through a Private Placement and Warrant Inducement",
-          "event_class": "dilution"
         },
         {
           "ticker": "ALMR",
@@ -152122,28 +152050,28 @@
       "singleton": {
         "0-1d": {
           "hits": 973,
-          "n": 2045,
-          "hit_rate": 0.4758
+          "n": 2044,
+          "hit_rate": 0.476
         },
         "2d": {
           "hits": 1005,
-          "n": 2045,
-          "hit_rate": 0.4914
+          "n": 2044,
+          "hit_rate": 0.4917
         },
         "3d": {
           "hits": 983,
-          "n": 2045,
-          "hit_rate": 0.4807
+          "n": 2044,
+          "hit_rate": 0.4809
         },
         "4d": {
           "hits": 989,
-          "n": 2044,
-          "hit_rate": 0.4839
+          "n": 2043,
+          "hit_rate": 0.4841
         },
         "5d": {
           "hits": 1008,
-          "n": 2043,
-          "hit_rate": 0.4934
+          "n": 2042,
+          "hit_rate": 0.4936
         }
       },
       "converge": {
