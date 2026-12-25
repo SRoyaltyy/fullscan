@@ -1,10 +1,58 @@
 [
   {
-    "title": "2026-12-24 - Web-TV - Web TV: SNB events",
+    "title": "Don’t Be Left Out in the Cold This Holiday Season with Unsafe Presents: Buy from Trusted Sources",
+    "url": "https://www.cpsc.gov/Newsroom/News-Releases/2026/Dont-Be-Left-Out-in-the-Cold-This-Holiday-Season-with-Unsafe-Presents-Buy-from-Trusted-Sources",
+    "native_id": "https://www.cpsc.gov/_6d039050-7fba-4cdf-8361-f7db2f5e3963",
+    "published_at": null,
+    "published_raw": "Tue, 12/09/2025 - 12:00",
+    "summary": "CPSC Reminds Consumers to Shop Safely This Holiday Season",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-08fe06e2e6",
+    "n": 3537,
+    "first_seen": "2026-10-16T10:36:18.842579+00:00",
+    "last_seen": "2026-12-25T07:42:19.838807+00:00",
+    "source_ids": [
+      "us-cpsc-08fe06e2e6"
+    ]
+  },
+  {
+    "title": "Ponga la seguridad en el menú para unas felices fiestas: la Comisión de Seguridad de Productos del Consumidor ofrece consejos para cocinar con seguridad",
+    "url": "https://www.cpsc.gov/es/Newsroom/News-Releases/2026/Put-Safety-on-the-Menu-Consumer-Product-Safety-Commission-Offers-Safe-Cooking-Tips-for-a-Joyful-Holiday-Season",
+    "native_id": "https://www.cpsc.gov/_59de4207-4ace-44ca-ace0-3cde0cfb8ddb",
+    "published_at": null,
+    "published_raw": "Wed, 11/19/2025 - 12:00",
+    "summary": "WASHINGTON, D.C. – A medida que las familias de todo Estados Unidos se preparan para reunirse en Acción de Gracias, la Comisión de Seguridad de Productos del Consumidor de Estados Unidos (CPSC, por sus siglas en inglés) emite un recordatorio urgente: la",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Consumer Product Safety Commission",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-cpsc-08fe06e2e6",
+    "n": 3538,
+    "first_seen": "2026-10-16T10:36:18.842579+00:00",
+    "last_seen": "2026-12-25T07:42:19.838807+00:00",
+    "source_ids": [
+      "us-cpsc-08fe06e2e6"
+    ]
+  },
+  {
+    "title": "2026-12-25 - Web-TV - Web TV: SNB events",
     "url": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
     "native_id": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-    "published_at": "2026-12-24T19:31:59+00:00",
-    "published_raw": "2026-12-24T19:31:59Z",
+    "published_at": "2026-12-25T07:35:00+00:00",
+    "published_raw": "2026-12-25T07:35:00Z",
     "summary": "",
     "source_metadata": {
       "document_type": "official_announcement",
@@ -18,38 +66,9 @@
     "primary_source_id": "ch-snb-b0f42db828",
     "n": 15525,
     "first_seen": "2026-12-11T06:37:48.445702+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
+    "last_seen": "2026-12-25T07:42:19.838807+00:00",
     "source_ids": [
       "ch-snb-b0f42db828"
-    ]
-  },
-  {
-    "title": "Rough Sleeping Programme: Factsheet and Mythbuster",
-    "url": "https://www.gov.uk/government/news/rough-sleeping-programme-factsheet-and-mythbuster",
-    "native_id": "/government/news/rough-sleeping-programme-factsheet-and-mythbuster",
-    "published_at": "2026-12-24T10:16:49+00:00",
-    "published_raw": "2026-12-24T10:16:49Z",
-    "document_type": "government_response",
-    "issuer": "Ministry of Housing, Communities and Local Government",
-    "issuer_ids": [
-      "uk-gov:ministry-of-housing-communities-local-government"
-    ],
-    "summary": "This factsheet clarifies misleading claims about the Government's Rough Sleeping Programme, including what constitutes an offer of a route off the streets",
-    "source_metadata": {
-      "document_type": "government_response",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Ministry of Housing, Communities and Local Government",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-government_response",
-    "n": 15672,
-    "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "uk-govuk-government_response"
     ]
   }
 ]

@@ -1,57 +1,417 @@
 [
   {
-    "n": 18624,
-    "title": "HKMA launches new Christmas anti-scam campaign to alert public against “socially engineered scams”",
-    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261224-3/",
-    "published_at": "2026-12-24T00:00:00+00:00",
-    "official_issuer": "Hong Kong Monetary Authority",
-    "document_type": "official_announcement",
+    "n": 18652,
+    "title": "H.R. 11486 (IH) - Federal Underwriting and Energy Lending Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11486ih",
+    "published_at": "2026-12-25T02:35:04+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18653,
+    "title": "H.R. 11469 (IH) - Improving Social Determinants of Health Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11469ih",
+    "published_at": "2026-12-25T02:35:04+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18654,
+    "title": "H.R. 11400 (IH) - Five and Dime Wealth Tax Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11400ih",
+    "published_at": "2026-12-25T02:35:04+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18655,
+    "title": "H.R. 11483 (IH) - Curtis Creek Navigational Certainty Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11483ih",
+    "published_at": "2026-12-25T02:35:04+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18656,
+    "title": "H.R. 11517 (IH) - Linking Investors and Nursing Home Quality Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11517ih",
+    "published_at": "2026-12-25T02:35:04+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18657,
+    "title": "H.R. 11619 (IH) - Paying Accrued Interest of Deposits Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11619ih",
+    "published_at": "2026-12-25T02:35:04+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18658,
+    "title": "H.R. 11488 (IH) - Strengthening Access to Contraceptive Care Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11488ih",
+    "published_at": "2026-12-25T02:35:04+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18659,
+    "title": "H.R. 11618 (IH) - Preventing License Plate And Tracking Exploitation Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11618ih",
+    "published_at": "2026-12-25T02:35:04+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18660,
+    "title": "H.R. 11481 (IH) - Money Follows the Person Permanency Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11481ih",
+    "published_at": "2026-12-25T02:35:04+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18661,
+    "title": "H.R. 11534 (IH) - Combating Loneliness Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11534ih",
+    "published_at": "2026-12-25T02:37:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18662,
+    "title": "H.R. 11473 (IH) - Eid Days Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11473ih",
+    "published_at": "2026-12-25T02:37:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18663,
+    "title": "H.R. 11577 (IH) - AI Wage Insurance and Worker Transition Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11577ih",
+    "published_at": "2026-12-25T02:37:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18664,
+    "title": "H.R. 11622 (IH) - Identifying Vulnerabilities in Surveillance Technologies Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11622ih",
+    "published_at": "2026-12-25T02:37:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18665,
+    "title": "H.R. 11592 (IH) - Transparency and Quality in Pharmaceuticals Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11592ih",
+    "published_at": "2026-12-25T02:37:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18666,
+    "title": "H.R. 11617 (IH) - Mandatory Groundstop Transparency Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11617ih",
+    "published_at": "2026-12-25T02:37:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18667,
+    "title": "H.R. 11528 (IH) - Global Climate Displaced Persons Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11528ih",
+    "published_at": "2026-12-25T02:37:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18668,
+    "title": "H.R. 11399 (IH) - Marijuana Misdemeanor Expungement Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11399ih",
+    "published_at": "2026-12-25T02:37:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18669,
+    "title": "H.R. 11616 (IH) - Drive Down Your Bill Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11616ih",
+    "published_at": "2026-12-25T02:37:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18670,
+    "title": "H.R. 11402 (IH) - To amend the Internal Revenue Code of 1986 to establish the gun safe credit, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11402ih",
+    "published_at": "2026-12-25T02:37:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18671,
+    "title": "H.R. 11480 (IH) - Protecting Married Seniors from Impoverishment Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11480ih",
+    "published_at": "2026-12-25T02:37:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18672,
+    "title": "H.R. 3307 (RDS) - Eastern Mediterranean Gateway Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr3307rds",
+    "published_at": "2026-12-25T02:38:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18673,
+    "title": "H.R. 10334 (RH) - EFIN Verification Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr10334rh",
+    "published_at": "2026-12-25T02:38:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18674,
+    "title": "H.R. 11470 (IH) - IMF 16th Quota Increase Authorization Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11470ih",
+    "published_at": "2026-12-25T02:38:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18675,
+    "title": "H.R. 11512 (IH) - EXIM Risk-Sharing Program Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11512ih",
+    "published_at": "2026-12-25T02:38:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18676,
+    "title": "H.R. 11500 (IH) - Ukraine Satellite Communications Accountability Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11500ih",
+    "published_at": "2026-12-25T02:38:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18677,
+    "title": "H.R. 11579 (IH) - Epstein Files Victim and Witness Protection Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11579ih",
+    "published_at": "2026-12-25T02:38:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18678,
+    "title": "H.R. 11545 (IH) - Future Framework for Nuclear Risk Reduction and Strategic Stability Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11545ih",
+    "published_at": "2026-12-25T02:38:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18679,
+    "title": "H.R. 11420 (IH) - Gold-Spotted Oak Borer Eradication and Control Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11420ih",
+    "published_at": "2026-12-25T02:38:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18680,
+    "title": "H.R. 11484 (IH) - Developing a Workforce and Capacity Coordination Plan for the Navy and Coast Guard Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11484ih",
+    "published_at": "2026-12-25T02:38:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18681,
+    "title": "H.R. 11489 (IH) - Better Utilizing Investments to Leverage Development and Generating Renewable Energy to Electrify the Nation’s Infrastructure and Jobs Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11489ih",
+    "published_at": "2026-12-25T02:38:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18682,
+    "title": "H.R. 11472 (IH) - Rare disease Advancement, surveillance Research, and Education Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11472ih",
+    "published_at": "2026-12-25T02:38:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18683,
+    "title": "H.R. 11476 (IH) - Technological Innovation and Development for the Environment Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11476ih",
+    "published_at": "2026-12-25T02:38:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18684,
+    "title": "H.R. 3286 (RDS) - Mammoth Cave National Park Boundary Adjustment Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr3286rds",
+    "published_at": "2026-12-25T02:39:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18685,
+    "title": "H. Rept. 119-899",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt899",
+    "published_at": "2026-12-25T06:13:00+00:00",
+    "official_issuer": "Congressional Reports",
+    "document_type": "committee_report",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "hk-hkma-public-press"
+      "us-govinfo-crpt"
     ]
   },
   {
-    "n": 18625,
-    "title": "Product Safety Report: JAMES In-Home Locators (2612-0229)",
-    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-james-in-home-locators-2612-0229",
-    "published_at": "2026-12-24T12:03:22+00:00",
-    "official_issuer": "Office for Product Safety and Standards",
-    "document_type": "product_safety_alert_report_recall",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "uk-govuk-product_safety_alert_report_recall"
-    ]
-  },
-  {
-    "n": 18626,
-    "title": "H.R. 8945 (ENR) - An Act To designate the facility of the United States Postal Service located at 86–014 Farrington Highway in Wai'anae, Hawai'i, as the \"U.S. Representative Colleen Hanabusa Post Office Building\".",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr8945enr",
-    "published_at": "2026-12-24T14:21:00+00:00",
-    "official_issuer": "Congressional Bills (Enrolled)",
-    "document_type": "enrolled_bill",
-    "document_stage": "bill_enrolled_not_yet_law",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "n": 18627,
-    "title": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs",
-    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
-    "published_at": "2026-12-24T17:30:00+00:00",
-    "official_issuer": "White House presidential actions",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-white-house-0691096d16"
-    ]
-  },
-  {
-    "n": 18632,
-    "title": "RAWR Recalls One Lot of Chicken Eats Frozen Raw Cat Food Because of Possible Salmonella Health Risk",
-    "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk",
-    "published_at": "2026-12-22T21:14:00+00:00",
+    "n": 18686,
+    "title": "Ballerina Farm Issues Voluntary Recall on Tomato Relish and Chunky Pear & Apple Sauce Because of Possible Health Risk",
+    "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible",
+    "published_at": "2026-12-25T00:23:00+00:00",
     "official_issuer": "Food and Drug Administration — Food Safety Recalls",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -60,183 +420,15 @@
     ]
   },
   {
-    "n": 18633,
-    "title": "Cub Foods Issues Allergy Alert on Two-Count Filled Chocolate Croissants",
-    "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants",
-    "published_at": "2026-12-22T18:22:00+00:00",
-    "official_issuer": "Food and Drug Administration — Food Safety Recalls",
+    "n": 18687,
+    "title": "Liquidity Indicators in the JGB Markets (November)",
+    "url": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
+    "published_at": "2026-12-25T07:00:00+00:00",
+    "official_issuer": "Bank of Japan",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-fda-2cdcdcca63"
-    ]
-  },
-  {
-    "n": 18634,
-    "title": "Statement by the President of the European Commission, the President of the European Council, the President of France, the Chancellor of Germany, the President of the Council of Ministers of Italy, and the Prime Ministers of Poland and the United Kingdom",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925",
-    "published_at": "2026-12-23T17:33:49+00:00",
-    "official_issuer": "European Commission press and decisions",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "eu-commission-07d4f58ccf"
-    ]
-  },
-  {
-    "n": 18635,
-    "title": "Statement by the Leaders of the European Council, the European Commission, France, Germany, Italy, Poland and the United Kingdom",
-    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/",
-    "published_at": "2026-12-24T07:55:00+00:00",
-    "official_issuer": "Council of the European Union",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "eu-council-9d9e9444da"
-    ]
-  },
-  {
-    "n": 18636,
-    "title": "Sector lending summary – Banks & NBLIs Sector lending annual growth rates (Banks & NBLIs) - Reserve Bank of New Zealand",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMUN4VXowZm5XUTVYdjg0UjE4LWtjemJ6WjBCSGJtMnJjTmM4YUprcnA3QkdlSjhjQ2hBZXBVWjVobG8zUjlIZG90X1ZrQ1J5M3M3bFl0WjA5dTNxUmtKeXpYc291VnZxbF9pdVlfZHFvcFBiUGZrZ2kxVjBxVEo5NHZld2dpMzdoRGNlRzQwa1YxTmkwWURDSzJBQW5HV1h3cm5OV3BwYlNjMzkwWU5MN0ttSmppQkRlOXhBQTVZdmFMN0NpYXoxcmpYaDd4cG9ZTE1XVGJHdEFUUQ",
-    "published_at": "2026-12-23T20:16:08+00:00",
-    "official_issuer": "Reserve Bank of New Zealand (official-site news mirror)",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "nz-rbnz-gnews"
-    ]
-  },
-  {
-    "n": 18637,
-    "title": "Sector lending & deposits summary – Banks Sector lending annual growth rates (Banks) - Reserve Bank of New Zealand",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVzMtWGdvNkIwSGZjQVdkdFp6UU9BMUlBNDlFc01NWXY4SlJCV3hQdm9BSXlTdTJsRzFnOEYwdFUzSFJuWEpySkhkZ3BrRzI2RDlaOG5HeUtGMlpzU2cyT1A2TkdPd0hKc28xZDZIb2M2cm9IbXhTc0VGMmFjalhQdDlSWERPVGJzYktpTVdHaTBXcjY4am1XSGNwdVZOUHNTcGhzQVpZdGUzMUtDazdhR3pSU0xhaVZLWjc3YlBGQXJCakFuRnd1MFRrbHc5dnhaWTN1M3ZvMjBTajRCZEFNRkliU3V1QQ",
-    "published_at": "2026-12-23T19:45:48+00:00",
-    "official_issuer": "Reserve Bank of New Zealand (official-site news mirror)",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "nz-rbnz-gnews"
-    ]
-  },
-  {
-    "n": 18638,
-    "title": "Auction of State Government Securities",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255",
-    "published_at": "2026-12-24T18:45:00+00:00",
-    "official_issuer": "Reserve Bank of India",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "n": 18639,
-    "title": "RBI Bulletin – December 2026",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
-    "published_at": "2026-12-24T18:20:00+00:00",
-    "official_issuer": "Reserve Bank of India",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "n": 18640,
-    "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253",
-    "published_at": "2026-12-24T17:15:00+00:00",
-    "official_issuer": "Reserve Bank of India",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "n": 18641,
-    "title": "Reserve Money and Money Supply for the fortnight ended on December 15, 2026",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64252",
-    "published_at": "2026-12-24T17:05:00+00:00",
-    "official_issuer": "Reserve Bank of India",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "n": 18642,
-    "title": "Scheme for writing books originally in Hindi on Economics/Banking/Financial subjects - Year 2025-26 - Declaration of Result",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64251",
-    "published_at": "2026-12-24T16:25:00+00:00",
-    "official_issuer": "Reserve Bank of India",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "n": 18643,
-    "title": "Government Stock - Full Auction Results",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64250",
-    "published_at": "2026-12-24T15:25:00+00:00",
-    "official_issuer": "Reserve Bank of India",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "n": 18644,
-    "title": "Government Stock - Auction Results: Cut-off",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64249",
-    "published_at": "2026-12-24T14:15:00+00:00",
-    "official_issuer": "Reserve Bank of India",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "n": 18645,
-    "title": "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026",
-    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0",
-    "published_at": "2026-12-24T16:50:00+00:00",
-    "official_issuer": "Reserve Bank of India",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "in-rbi-738b09bded"
-    ]
-  },
-  {
-    "n": 18646,
-    "title": "Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026",
-    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
-    "published_at": "2026-12-24T16:50:00+00:00",
-    "official_issuer": "Reserve Bank of India",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "in-rbi-738b09bded"
-    ]
-  },
-  {
-    "n": 18647,
-    "title": "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026",
-    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
-    "published_at": "2026-12-24T16:50:00+00:00",
-    "official_issuer": "Reserve Bank of India",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "in-rbi-738b09bded"
+      "jp-boj-d488538690"
     ]
   }
 ]

@@ -1,6 +1,6 @@
 {
- "date": "2026-12-24",
- "generated_at": "2026-12-24T19:32:44.930120+00:00",
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T07:42:30.351118+00:00",
  "catalog": {
   "generated_at": "2026-12-20T06:23:53.577122+00:00",
   "channels": 370,
@@ -34,56 +34,47 @@
   }
  },
  "collect": {
-  "generated_at": "2026-12-24T19:32:33.460409+00:00",
+  "generated_at": "2026-12-25T07:42:19.838807+00:00",
   "enabled_sources": 115,
-  "sources_ok": 115,
-  "sources_failed": 0,
+  "sources_ok": 109,
+  "sources_failed": 6,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 2081,
-   "old": 1154,
+   "observed": 1830,
+   "old": 1169,
    "future": 0,
-   "undated": 431,
-   "new": 28,
-   "duplicates": 899
+   "undated": 257,
+   "new": 36,
+   "duplicates": 625
   },
-  "current_dated_documents": 770
+  "current_dated_documents": 559
  },
  "new_today": {
-  "count": 28,
+  "count": 36,
   "by_source": {
-   "in-rbi-cc71120b98": 7,
-   "us-congress-76128ee9ff": 4,
-   "jp-meti-index": 4,
-   "in-rbi-738b09bded": 3,
-   "us-fda-2cdcdcca63": 2,
-   "nz-rbnz-gnews": 2,
-   "hk-hkma-public-press": 1,
-   "uk-govuk-product_safety_alert_report_recall": 1,
-   "us-govinfo-bills-enr": 1,
-   "us-white-house-0691096d16": 1,
-   "eu-commission-07d4f58ccf": 1,
-   "eu-council-9d9e9444da": 1
+   "us-govinfo-bills": 33,
+   "us-govinfo-crpt": 1,
+   "us-fda-2cdcdcca63": 1,
+   "jp-boj-d488538690": 1
   },
   "by_class": {
-   "watch": 18,
-   "routine": 9,
-   "high": 1
+   "routine": 33,
+   "high": 2,
+   "watch": 1
   }
  },
  "parsed_today": {
-  "count": 70,
+  "count": 32,
   "by_class": {
-   "watch": 16,
-   "routine": 51,
    "high": 2,
-   "noise": 1
+   "routine": 28,
+   "watch": 2
   }
  },
- "n_failures": 0,
+ "n_failures": 6,
  "dates": [
-  "2026-12-24"
+  "2026-12-25"
  ],
- "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2026-12-24.json",
+ "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2026-12-25.json",
  "pages": "https://sroyaltyy.github.io/fullscan/dashboard/source-board/"
 }
