@@ -1,11 +1,11 @@
 # Finviz Daily Digest — 2026-12-24
 
-_Generated 2026-12-25T02:44:47.660017-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
+_Generated 2026-12-26T02:21:24.152736-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
 
 ## Major indices (live quote page)
 
-- **S&P 500 (SPY)**: S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally  SPCX, MRNA, ANT, BE, VKTX In Focus
-- **Nasdaq-100 (QQQ)**: Cliff Cornell and the Truth About Zoomer Wealth
+- **S&P 500 (SPY)**: 5 Stocks That Historically Rally After Christmas
+- **Nasdaq-100 (QQQ)**: $10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.
 - **Dow Jones (DIA)**: Big Morning for Economic Data, Pre-Markets Mixed
 - **Russell 2000 (IWM)**: Small-cap ETF comparison: costs, returns, and 2027 outlook
 

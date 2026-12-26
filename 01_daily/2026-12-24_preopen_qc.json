@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-25T02:44:47.708192-05:00",
+  "generated_at": "2026-12-26T02:21:24.219782-05:00",
   "items": [
     {
       "ok": false,
@@ -62,7 +62,7 @@
       "kind": "finviz_digest",
       "path": "01_daily/news/2026-12-24_finviz_digest.json",
       "reason": "",
-      "size": 85783,
+      "size": 85782,
       "carried": false,
       "timeout": false,
       "empty": false,

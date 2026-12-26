@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T15:06:22.015088-05:00",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-26T02:21:24.790061-05:00",
   "overall": "PARTIAL",
-  "ranker_ready": false,
+  "ranker_ready": true,
   "counts": {
-    "ok": 2,
-    "partial": 2,
-    "fail": 4,
+    "ok": 3,
+    "partial": 3,
+    "fail": 2,
     "n": 8
   },
   "dates": [
@@ -51,6 +51,6 @@
     "2026-11-03",
     "2026-11-02"
   ],
-  "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/day_board/2026-12-25.json",
+  "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/day_board/2026-12-24.json",
   "pages": "https://sroyaltyy.github.io/fullscan/dashboard/day-board/"
 }

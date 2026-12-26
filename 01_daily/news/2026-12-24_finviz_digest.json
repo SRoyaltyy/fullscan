@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-25T02:44:47.660017-05:00",
+  "generated_at": "2026-12-26T02:21:24.152736-05:00",
   "export_used": "data/exports/finviz_2026-12-08.csv",
   "ticker_digest_count": 534,
   "signal_count": 112,
@@ -8,14 +8,14 @@
     {
       "ticker": "SPY",
       "index": "S&P 500",
-      "digest": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally  SPCX, MRNA, ANT, BE, VKTX In Focus",
+      "digest": "5 Stocks That Historically Rally After Christmas",
       "source": "finviz_elite_news",
       "error": null
     },
     {
       "ticker": "QQQ",
       "index": "Nasdaq-100",
-      "digest": "Cliff Cornell and the Truth About Zoomer Wealth",
+      "digest": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
       "source": "finviz_elite_news",
       "error": null
     },

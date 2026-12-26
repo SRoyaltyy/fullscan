@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-25T02:44:48.111623-05:00",
+  "generated_at": "2026-12-26T02:21:24.790061-05:00",
   "overall": "PARTIAL",
   "ranker_ready": true,
   "blockers": [
@@ -99,7 +99,7 @@
           "role": "required",
           "status": "OK",
           "reason": "",
-          "size": 85783,
+          "size": 85782,
           "said": "534 tickers \u00b7 112 signals \u00b7 top AON, AZO, BA, BSX, GEV, INTC, LHX, MU",
           "bullets": [
             "Aon Provides Update to Full-Year 2026 Guidance Following USI Acquisition",
@@ -114,10 +114,10 @@
           "role": "optional",
           "status": "OK",
           "reason": "",
-          "size": 10101,
+          "size": 10100,
           "said": "Finviz Daily Digest \u2014 2026-12-24",
           "bullets": [
-            "_Generated 2026-12-25T02:44:47.660017-05:00 \u00b7 export=data/exports/finviz_2026-12-08.csv \u00b7 ticker digests=534 \u00b7 high-signal=112_",
+            "_Generated 2026-12-26T02:21:24.152736-05:00 \u00b7 export=data/exports/finviz_2026-12-08.csv \u00b7 ticker digests=534 \u00b7 high-signal=112_",
             "Major indices (live quote page)"
           ]
         },
@@ -194,7 +194,7 @@
           "role": "input",
           "status": "OK",
           "reason": "",
-          "size": 85783,
+          "size": 85782,
           "said": "534 tickers \u00b7 112 signals \u00b7 top AON, AZO, BA, BSX, GEV, INTC, LHX, MU",
           "bullets": [
             "Aon Provides Update to Full-Year 2026 Guidance Following USI Acquisition",
@@ -518,7 +518,7 @@
           "role": "input",
           "status": "OK",
           "reason": "",
-          "size": 85783,
+          "size": 85782,
           "said": "534 tickers \u00b7 112 signals \u00b7 top AON, AZO, BA, BSX, GEV, INTC, LHX, MU",
           "bullets": [
             "Aon Provides Update to Full-Year 2026 Guidance Following USI Acquisition",
@@ -611,7 +611,7 @@
           "role": "input",
           "status": "OK",
           "reason": "",
-          "size": 85783,
+          "size": 85782,
           "said": "534 tickers \u00b7 112 signals \u00b7 top AON, AZO, BA, BSX, GEV, INTC, LHX, MU",
           "bullets": [
             "Aon Provides Update to Full-Year 2026 Guidance Following USI Acquisition",
@@ -690,7 +690,7 @@
           "role": "input",
           "status": "OK",
           "reason": "",
-          "size": 85783,
+          "size": 85782,
           "said": "534 tickers \u00b7 112 signals \u00b7 top AON, AZO, BA, BSX, GEV, INTC, LHX, MU",
           "bullets": [
             "Aon Provides Update to Full-Year 2026 Guidance Following USI Acquisition",
@@ -813,9 +813,9 @@
           "path": "dashboard/index.html",
           "role": "optional",
           "status": "OK",
-          "reason": "live-book poller + today.json (2026-12-24)",
-          "size": 18679791,
-          "said": "live-book poller + today.json (2026-12-24)",
+          "reason": "live-book poller + 2026-12-24_suggestions.json (2026-12-24)",
+          "size": 18679809,
+          "said": "live-book poller + 2026-12-24_suggestions.json (2026-12-24)",
           "bullets": []
         }
       ],
@@ -852,9 +852,9 @@
           "path": "dashboard/index.html",
           "role": "required",
           "status": "OK",
-          "reason": "live-book poller + today.json (2026-12-24)",
-          "size": 18679791,
-          "said": "live-book poller + today.json (2026-12-24)",
+          "reason": "live-book poller + 2026-12-24_suggestions.json (2026-12-24)",
+          "size": 18679809,
+          "said": "live-book poller + 2026-12-24_suggestions.json (2026-12-24)",
           "bullets": []
         },
         {
@@ -3066,21 +3066,21 @@
       "date": "2026-12-24",
       "ok": true,
       "pushed": true,
-      "at": "2026-12-25T02:44:47.737748-05:00",
+      "at": "2026-12-26T02:21:24.262702-05:00",
       "files": [
         {
           "path": "01_daily/news/2026-12-24_finviz_digest.json",
           "ok": true,
           "reason": "",
-          "size": 85783,
+          "size": 85782,
           "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample"
         },
         {
           "path": "01_daily/news/2026-12-24_finviz_digest.md",
           "ok": true,
           "reason": "",
-          "size": 10157,
-          "preview": "# Finviz Daily Digest \u2014 2026-12-24\n_Generated 2026-12-25T02:44:47.660017-05:00 \u00b7 export=data/exports/finviz_2026-12-08.csv \u00b7 ticker digests=534 \u00b7 high-signal=112_"
+          "size": 10156,
+          "preview": "# Finviz Daily Digest \u2014 2026-12-24\n_Generated 2026-12-26T02:21:24.152736-05:00 \u00b7 export=data/exports/finviz_2026-12-08.csv \u00b7 ticker digests=534 \u00b7 high-signal=112_"
         },
         {
           "path": "data/finviz/latest.csv",
@@ -3090,7 +3090,7 @@
           "preview": "5566 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAC\", \"AACG\", \"AACI\""
         }
       ],
-      "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample \u00b7 # Finviz Daily Digest \u2014 2026-12-24\n_Generated 2026-12-25T02:44:47.660017-05:00 \u00b7 export=data/exports/finviz_2026-12-08.csv \u00b7 ticker digests=534 \u00b7 high-signal=112_ \u00b7 5566 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAC\", \"AACG\", \"AACI\""
+      "preview": "keys: date, generated_at, export_used, ticker_digest_count, signal_count, index_digests, top_signal, by_sector, all_ticker_digests_sample \u00b7 # Finviz Daily Digest \u2014 2026-12-24\n_Generated 2026-12-26T02:21:24.152736-05:00 \u00b7 export=data/exports/finviz_2026-12-08.csv \u00b7 ticker digests=534 \u00b7 high-signal=112_ \u00b7 5566 rows \u00b7 \"Ticker\",\"Company\",\"Industry\",\"Market Cap\",\"Forward P/E\",\"P/S\",\"P/B\",\"P/Cash\",\"P/Free Cash Flow\",\"EPS (ttm)\",\"Sales Year \u00b7 \"A\", \"AA\", \"AAC\", \"AACG\", \"AACI\""
     }
   ],
   "href": {
