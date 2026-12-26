@@ -21,88 +21,88 @@
     "reaction_in_title": 1462,
     "impulse_updown_listed": 18254,
     "graded_articles": {
-      "0-1d": 2151,
-      "2d": 2147,
-      "3d": 2147,
-      "4d": 2146,
-      "5d": 2145,
-      "1-4w": 13398
+      "0-1d": 2153,
+      "2d": 2150,
+      "3d": 2150,
+      "4d": 2149,
+      "5d": 2148,
+      "1-4w": 13451
     }
   },
   "hit_rates": {
     "0-1d": {
-      "hits": 1930,
-      "n_calls": 3910,
+      "hits": 1931,
+      "n_calls": 3912,
       "hit_rate": 0.4936,
-      "graded_articles": 2151
+      "graded_articles": 2153
     },
     "2d": {
-      "hits": 1879,
-      "n_calls": 3903,
-      "hit_rate": 0.4814,
-      "graded_articles": 2147
+      "hits": 1881,
+      "n_calls": 3906,
+      "hit_rate": 0.4816,
+      "graded_articles": 2150
     },
     "3d": {
-      "hits": 1815,
-      "n_calls": 3903,
-      "hit_rate": 0.465,
-      "graded_articles": 2147
+      "hits": 1817,
+      "n_calls": 3906,
+      "hit_rate": 0.4652,
+      "graded_articles": 2150
     },
     "4d": {
-      "hits": 1836,
-      "n_calls": 3901,
-      "hit_rate": 0.4706,
-      "graded_articles": 2146
+      "hits": 1838,
+      "n_calls": 3904,
+      "hit_rate": 0.4708,
+      "graded_articles": 2149
     },
     "5d": {
-      "hits": 1862,
-      "n_calls": 3899,
-      "hit_rate": 0.4776,
-      "graded_articles": 2145
+      "hits": 1864,
+      "n_calls": 3902,
+      "hit_rate": 0.4777,
+      "graded_articles": 2148
     },
     "1-4w": {
-      "hits": 9126,
-      "n_calls": 19447,
-      "hit_rate": 0.4693,
-      "graded_articles": 13398
+      "hits": 9165,
+      "n_calls": 19524,
+      "hit_rate": 0.4694,
+      "graded_articles": 13451
     }
   },
   "hit_rates_broad_short": {
     "0-1d": {
-      "hits": 9752,
-      "n_calls": 19919,
+      "hits": 9754,
+      "n_calls": 19922,
       "hit_rate": 0.4896,
-      "graded_articles": 13723
+      "graded_articles": 13726
     },
     "2d": {
-      "hits": 9920,
-      "n_calls": 19905,
+      "hits": 9922,
+      "n_calls": 19909,
       "hit_rate": 0.4984,
-      "graded_articles": 13713
+      "graded_articles": 13717
     },
     "3d": {
-      "hits": 9875,
-      "n_calls": 19903,
+      "hits": 9877,
+      "n_calls": 19907,
       "hit_rate": 0.4962,
-      "graded_articles": 13711
+      "graded_articles": 13715
     },
     "4d": {
-      "hits": 9887,
-      "n_calls": 19898,
+      "hits": 9889,
+      "n_calls": 19902,
       "hit_rate": 0.4969,
-      "graded_articles": 13707
+      "graded_articles": 13711
     },
     "5d": {
-      "hits": 9830,
-      "n_calls": 19890,
+      "hits": 9832,
+      "n_calls": 19894,
       "hit_rate": 0.4942,
-      "graded_articles": 13704
+      "graded_articles": 13708
     }
   },
   "rippers": {
     "0-1d": {
-      "ge_5_n": 1074,
-      "ge_10_n": 585,
+      "ge_5_n": 1075,
+      "ge_10_n": 586,
       "ge_5": [
         {
           "ticker": "ADMA",
@@ -381,6 +381,15 @@
           "entry_date": "2026-07-28",
           "published_at": "2026-07-27 09:30:00",
           "title": "C3is Inc. Announces Pricing of $6.0 Million Underwritten Public Offering",
+          "event_class": "dilution"
+        },
+        {
+          "ticker": "SCNI",
+          "direction": "down",
+          "ret": -9.72,
+          "entry_date": "2026-10-16",
+          "published_at": "2026-10-16 08:00:00",
+          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
           "event_class": "dilution"
         },
         {
@@ -13373,6 +13382,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "SCNI",
+          "direction": "up",
+          "ret": 12.53,
+          "entry_date": "2026-10-14",
+          "published_at": "2026-10-13 09:58:55",
+          "title": "Scinai Expands CDMO Business with $5.1 Million Manufacturing Agreement as Committed Orders Rise 300%",
+          "event_class": "capacity"
+        },
+        {
           "ticker": "KRNT",
           "direction": "up",
           "ret": 12.51,
@@ -15041,7 +15059,7 @@
     },
     "2d": {
       "ge_5_n": 1953,
-      "ge_10_n": 1267,
+      "ge_10_n": 1268,
       "ge_5": [
         {
           "ticker": "BBDC",
@@ -36115,6 +36133,15 @@
           "event_class": "flow_index"
         },
         {
+          "ticker": "SCNI",
+          "direction": "down",
+          "ret": -18.25,
+          "entry_date": "2026-10-16",
+          "published_at": "2026-10-16 08:00:00",
+          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
+          "event_class": "dilution"
+        },
+        {
           "ticker": "SERV",
           "direction": "up",
           "ret": 18.25,
@@ -44029,7 +44056,7 @@
     },
     "3d": {
       "ge_5_n": 2092,
-      "ge_10_n": 1543,
+      "ge_10_n": 1544,
       "ge_5": [
         {
           "ticker": "HOOD",
@@ -64617,6 +64644,15 @@
           "event_class": "guidance"
         },
         {
+          "ticker": "SCNI",
+          "direction": "down",
+          "ret": -26.77,
+          "entry_date": "2026-10-16",
+          "published_at": "2026-10-16 08:00:00",
+          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
+          "event_class": "dilution"
+        },
+        {
           "ticker": "RKDA",
           "direction": "down",
           "ret": -26.7,
@@ -76752,7 +76788,7 @@
     },
     "4d": {
       "ge_5_n": 2220,
-      "ge_10_n": 1800,
+      "ge_10_n": 1802,
       "ge_5": [
         {
           "ticker": "NVDA",
@@ -99068,6 +99104,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "SCNI",
+          "direction": "down",
+          "ret": -26.65,
+          "entry_date": "2026-10-16",
+          "published_at": "2026-10-16 08:00:00",
+          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
+          "event_class": "dilution"
+        },
+        {
           "ticker": "VRXA",
           "direction": "up",
           "ret": 26.62,
@@ -107096,6 +107141,15 @@
           "event_class": "product_harm"
         },
         {
+          "ticker": "SCNI",
+          "direction": "down",
+          "ret": -12.92,
+          "entry_date": "2026-10-14",
+          "published_at": "2026-10-14 08:00:00",
+          "title": "Scinai Immunotherapeutics Announces $4.0 Million Financing Through a Private Placement and Warrant Inducement",
+          "event_class": "dilution"
+        },
+        {
           "ticker": "VNDA",
           "direction": "down",
           "ret": -12.91,
@@ -112940,7 +112994,7 @@
     },
     "5d": {
       "ge_5_n": 2359,
-      "ge_10_n": 1980,
+      "ge_10_n": 1982,
       "ge_5": [
         {
           "ticker": "NE",
@@ -136012,6 +136066,15 @@
           "event_class": "guidance"
         },
         {
+          "ticker": "SCNI",
+          "direction": "down",
+          "ret": -32.17,
+          "entry_date": "2026-10-16",
+          "published_at": "2026-10-16 08:00:00",
+          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
+          "event_class": "dilution"
+        },
+        {
           "ticker": "INOD",
           "direction": "up",
           "ret": 32.14,
@@ -138323,6 +138386,15 @@
           "published_at": "2026-08-06 01:01:32",
           "title": "Biote Corp (BTMD) (Q2 2026) Earnings Call Highlights: Navigating Recall Challenges and ...",
           "event_class": "product_harm"
+        },
+        {
+          "ticker": "SCNI",
+          "direction": "down",
+          "ret": -21.99,
+          "entry_date": "2026-10-14",
+          "published_at": "2026-10-14 08:00:00",
+          "title": "Scinai Immunotherapeutics Announces $4.0 Million Financing Through a Private Placement and Warrant Inducement",
+          "event_class": "dilution"
         },
         {
           "ticker": "ALMR",
@@ -152049,28 +152121,28 @@
     "hit_rates": {
       "singleton": {
         "0-1d": {
-          "hits": 973,
-          "n": 2044,
-          "hit_rate": 0.476
+          "hits": 974,
+          "n": 2046,
+          "hit_rate": 0.4761
         },
         "2d": {
-          "hits": 1005,
-          "n": 2044,
+          "hits": 1006,
+          "n": 2046,
           "hit_rate": 0.4917
         },
         "3d": {
-          "hits": 983,
-          "n": 2044,
+          "hits": 984,
+          "n": 2046,
           "hit_rate": 0.4809
         },
         "4d": {
-          "hits": 989,
-          "n": 2043,
+          "hits": 990,
+          "n": 2045,
           "hit_rate": 0.4841
         },
         "5d": {
-          "hits": 1008,
-          "n": 2042,
+          "hits": 1009,
+          "n": 2044,
           "hit_rate": 0.4936
         }
       },
