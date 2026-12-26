@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T20:23:19.837746-05:00",
+  "updated_at": "2026-12-25T20:39:00.133246-05:00",
   "grading_rule": {
     "entry": "open of first trading day at/after generated_at (same day if signal < 09:30 ET, else next day)",
     "window_trading_days": 14,
@@ -178114,7 +178114,7 @@
       "latest_close": 35.88,
       "current_return_pct": 1.45,
       "horizon_returns_pct": {},
-      "mfe_pct": 2.13,
+      "mfe_pct": 2.25,
       "mfe_day": "2026-12-23",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-23"
@@ -180453,7 +180453,7 @@
       "latest_close": 35.88,
       "current_return_pct": 1.45,
       "horizon_returns_pct": {},
-      "mfe_pct": 2.13,
+      "mfe_pct": 2.25,
       "mfe_day": "2026-12-23",
       "ever_profitable": true,
       "first_profitable_day": "2026-12-23"
