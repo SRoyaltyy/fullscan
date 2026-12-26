@@ -1,151 +1,56 @@
 [
   {
-    "title": "UK statement in support of Finland",
-    "url": "https://www.gov.uk/government/news/statement-in-support-of-finland",
-    "native_id": "/government/news/statement-in-support-of-finland",
-    "published_at": "2026-12-25T16:41:00+00:00",
-    "published_raw": "2026-12-25T16:41:00Z",
-    "document_type": "government_response",
-    "issuer": "Foreign, Commonwealth & Development Office",
+    "title": "Consultation on banning unlicensed gambling sponsorship",
+    "url": "https://www.gov.uk/government/consultations/consultation-on-banning-unlicensed-gambling-sponsorship",
+    "native_id": "/government/consultations/consultation-on-banning-unlicensed-gambling-sponsorship",
+    "published_at": "2026-12-26T00:01:04+00:00",
+    "published_raw": "2026-12-26T00:01:04Z",
+    "document_type": "consultation_outcome",
+    "issuer": "Department for Digital, Culture, Media and Sport; Department for Culture, Media and Sport",
     "issuer_ids": [
-      "uk-gov:foreign-commonwealth-development-office"
+      "uk-gov:department-for-digital-culture-media-and-sport",
+      "uk-gov:department-for-culture-media-and-sport"
     ],
-    "summary": "UK statement in support of Finland following the violation of its airspace on 23 December",
+    "summary": "A consultation on banning gambling operators which are not licensed by the Gambling Commission from entering into sponsorship or advertising arrangements across all sectors, including sports.",
     "source_metadata": {
-      "document_type": "government_response",
-      "document_stage": "requires_semantic_review",
+      "document_type": "consultation_outcome",
+      "document_stage": "consultation_response_published",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Foreign, Commonwealth & Development Office",
+      "issuer": "Department for Digital, Culture, Media and Sport; Department for Culture, Media and Sport",
       "jurisdiction": "UK",
       "family": "typed_government_documents"
     },
-    "primary_source_id": "uk-govuk-government_response",
-    "n": 18688,
-    "first_seen": "2026-12-25T19:20:47.611124+00:00",
-    "last_seen": "2026-12-25T19:20:47.611124+00:00",
+    "primary_source_id": "uk-govuk-consultation_outcome",
+    "n": 18694,
+    "first_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T07:18:41.166793+00:00",
     "source_ids": [
-      "uk-govuk-government_response"
+      "uk-govuk-consultation_outcome"
     ]
   },
   {
-    "title": "Statement by President von der Leyen on the violation of the Finnish airspace",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
-    "native_id": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
-    "published_at": "2026-12-25T11:29:43+00:00",
-    "published_raw": "Fri, 25 Dec 2026 11:29:43 GMT",
-    "summary": "European Commission Statement Brussels, 25 Dec 2026 On Christmas Day, we receive worrying confirmation of yet another violation of European airspace. This time, by a missile charged with explosives, very likely from Russia, flying over Finnish territory.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "European Commission press and decisions",
-      "jurisdiction": "EU",
-      "family": "executive_and_regulatory"
-    },
-    "primary_source_id": "eu-commission-07d4f58ccf",
-    "n": 18689,
-    "first_seen": "2026-12-25T19:20:47.611124+00:00",
-    "last_seen": "2026-12-25T19:20:47.611124+00:00",
-    "source_ids": [
-      "eu-commission-07d4f58ccf"
-    ]
-  },
-  {
-    "title": "Asset quality summary – Banks System NPL ratio - Reserve Bank of New Zealand",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcjNRMTBCOXNLbFpBS3gwNlZQTk8wZ0dWak96WVpJelY5YklQUkRFcmhjRWRkQW1zRXdNM3Q1cmtMX0FRd3VmLVBDdXA2RGV6V3d4MDdhRjVYcVZzZ1laUmRTeEVuME9oRnZpUmlKRmpSQWpxZWYzV3VGcks5V2dXMXQxNjUzaU9fRnNvbXJib1g4WFRvUFN4QnEzcWJUQTdKdzBmOVdPX1BoVzQtcWh2YS1PeVo5cERFMU1RN3FQd0NUek1wMjdZNG1iWDY",
-    "native_id": "CBMizAFBVV95cUxQcjNRMTBCOXNLbFpBS3gwNlZQTk8wZ0dWak96WVpJelY5YklQUkRFcmhjRWRkQW1zRXdNM3Q1cmtMX0FRd3VmLVBDdXA2RGV6V3d4MDdhRjVYcVZzZ1laUmRTeEVuME9oRnZpUmlKRmpSQWpxZWYzV3VGcks5V2dXMXQxNjUzaU9fRnNvbXJib1g4WFRvUFN4QnEzcWJUQTdKdzBmOVdPX1BoVzQtcWh2YS1PeVo5cERFMU1RN3FQd0NUek1wMjdZNG1iWDY",
-    "published_at": "2026-12-23T08:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 08:00:00 GMT",
-    "summary": "Asset quality summary – Banks System NPL ratio Reserve Bank of New Zealand",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of New Zealand (official-site news mirror)",
-      "jurisdiction": "NZ",
-      "family": "monetary_operations"
-    },
-    "primary_source_id": "nz-rbnz-gnews",
-    "n": 18690,
-    "first_seen": "2026-12-25T19:20:47.611124+00:00",
-    "last_seen": "2026-12-25T19:20:47.611124+00:00",
-    "source_ids": [
-      "nz-rbnz-gnews"
-    ]
-  },
-  {
-    "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
-    "published_at": "2026-12-25T17:00:00+00:00",
-    "published_raw": "Fri, 25 Dec 2026 17:00:00",
-    "summary": "1. Reserve Bank of India - Liabilities and Assets* (₹ Crore) Item 2025 2026 Variation Dec. 19 Dec. 11 Dec. 18 Week Year 1 2 3 4 5 4 Loans and Advances 4.1 Central Government 0 0 0 0 0 4.2 State Governments 32271 24075 21238 -2837 -11032 * Data are provisional; difference, if any, is due to rounding off. 2. Foreign Exchange Reserves* Item As on December 18, 2026 Variation over Week End-March 2026 Year ₹ Cr. US$ Mn. ₹ Cr. US$ Mn. ₹ Cr. US$ Mn. ₹ Cr. US$ Mn. 1 2 3 4 5 6 7 8 1 Total Reserves 6471516 700869 -18716 -1173 -82345 9762 275161 7551 1.1 Foreign Currency Assets # 5398198 584629 2025 920 160831 32347 398769 25202 1.2 Gold 861390 93289 -20350 -2089 -232919 -22106 -124902 -17075 1.3 SDRs 168275 18224 -1432 -133 -8315 -397 770 -519 1.4 Reserve Position in the IMF 43653 4726 1041 129 -1942 -82 524 -56 * Difference, if any, is due to rounding off. # Excludes (a) SDR holdings of the Reserve Bank, as they are included under the SDR holdings; (b) investment in bonds issued by IIFC (UK); (c) amounts lent under SAARC and ACU currency swap arrangements; and (d) RBI's contribution to funding of Nexus Global Payments. 4. Scheduled Commercial Banks - Business in India (₹ Crore) Item Outstand",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 18691,
-    "first_seen": "2026-12-25T19:20:47.611124+00:00",
-    "last_seen": "2026-12-25T19:20:47.611124+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027)",
-    "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
-    "native_id": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
-    "published_at": "2026-12-25T08:00:00+00:00",
-    "published_raw": "Fri, 25 Dec 2026 17:00:00 +0900",
+    "title": "FY2025 Energy Supply and Demand Report (Preliminary Report)",
+    "url": "https://www.meti.go.jp/english/press/2026/12/20261218002.html",
+    "native_id": "https://www.meti.go.jp/english/press/2026/12/20261218002.html",
+    "published_at": null,
+    "published_raw": null,
     "summary": "",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Bank of Japan",
+      "issuer": "Japan Ministry of Economy Trade and Industry",
       "jurisdiction": "JP",
-      "family": "monetary_operations"
+      "family": "trade_and_industry_policy"
     },
-    "primary_source_id": "jp-boj-d488538690",
-    "n": 18692,
-    "first_seen": "2026-12-25T19:20:47.611124+00:00",
-    "last_seen": "2026-12-25T19:20:47.611124+00:00",
+    "primary_source_id": "jp-meti-index",
+    "n": 18695,
+    "first_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T07:18:41.166793+00:00",
     "source_ids": [
-      "jp-boj-d488538690"
-    ]
-  },
-  {
-    "title": "【Publication of MSCA Annual Report 2026: Progress and Challenges, etc.】Statement by the Secretary General at a regular press conference (December 23, 2026) | Japan Fair Trade Commission - 公正取引委員会",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85Rld5R0NEcks2ZnVINzhPQXB3a3ZMTmlGV3RBX3dhdG9CUS1GYVFjNEIzZnhEMTh6cEVoRDNxTlA2QXdBQndLSGhGOURtdTl6Z3lyRThFQWVpbXBGVnUwSktxNFBoT0k",
-    "native_id": "CBMiZ0FVX3lxTE85Rld5R0NEcks2ZnVINzhPQXB3a3ZMTmlGV3RBX3dhdG9CUS1GYVFjNEIzZnhEMTh6cEVoRDNxTlA2QXdBQndLSGhGOURtdTl6Z3lyRThFQWVpbXBGVnUwSktxNFBoT0k",
-    "published_at": "2026-12-23T08:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 08:00:00 GMT",
-    "summary": "【Publication of MSCA Annual Report 2026: Progress and Challenges, etc.】Statement by the Secretary General at a regular press conference (December 23, 2026) | Japan Fair Trade Commission 公正取引委員会",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Japan Fair Trade Commission (official-site news mirror)",
-      "jurisdiction": "JP",
-      "family": "competition_and_enforcement"
-    },
-    "primary_source_id": "jp-jftc-gnews",
-    "n": 18693,
-    "first_seen": "2026-12-25T19:20:47.611124+00:00",
-    "last_seen": "2026-12-25T19:20:47.611124+00:00",
-    "source_ids": [
-      "jp-jftc-gnews"
+      "jp-meti-index"
     ]
   }
 ]

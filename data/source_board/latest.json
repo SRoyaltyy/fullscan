@@ -1,6 +1,6 @@
 {
- "date": "2026-12-25",
- "generated_at": "2026-12-25T19:20:57.884653+00:00",
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T07:18:52.101240+00:00",
  "catalog": {
   "generated_at": "2026-12-20T06:23:53.577122+00:00",
   "channels": 370,
@@ -34,50 +34,43 @@
   }
  },
  "collect": {
-  "generated_at": "2026-12-25T19:20:47.611124+00:00",
+  "generated_at": "2026-12-26T07:18:41.166793+00:00",
   "enabled_sources": 115,
-  "sources_ok": 107,
-  "sources_failed": 8,
+  "sources_ok": 115,
+  "sources_failed": 0,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 1599,
-   "old": 1092,
-   "future": 11,
-   "undated": 267,
-   "new": 6,
-   "duplicates": 490
+   "observed": 1589,
+   "old": 1099,
+   "future": 0,
+   "undated": 432,
+   "new": 2,
+   "duplicates": 488
   },
-  "current_dated_documents": 398
+  "current_dated_documents": 207
  },
  "new_today": {
-  "count": 6,
+  "count": 2,
   "by_source": {
-   "uk-govuk-government_response": 1,
-   "eu-commission-07d4f58ccf": 1,
-   "nz-rbnz-gnews": 1,
-   "in-rbi-cc71120b98": 1,
-   "jp-boj-d488538690": 1,
-   "jp-jftc-gnews": 1
+   "uk-govuk-consultation_outcome": 1,
+   "jp-meti-index": 1
   },
   "by_class": {
-   "routine": 2,
-   "watch": 3,
-   "noise": 1
+   "routine": 1,
+   "watch": 1
   }
  },
  "parsed_today": {
-  "count": 36,
+  "count": 2,
   "by_class": {
-   "routine": 30,
-   "high": 2,
-   "watch": 3,
-   "noise": 1
+   "routine": 1,
+   "watch": 1
   }
  },
- "n_failures": 8,
+ "n_failures": 0,
  "dates": [
-  "2026-12-25"
+  "2026-12-26"
  ],
- "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2026-12-25.json",
+ "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2026-12-26.json",
  "pages": "https://sroyaltyy.github.io/fullscan/dashboard/source-board/"
 }

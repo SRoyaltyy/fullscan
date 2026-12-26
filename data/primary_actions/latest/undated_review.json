@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "title": "FY2025 Energy Supply and Demand Report (Preliminary Report)",
+    "url": "https://www.meti.go.jp/english/press/2026/12/20261218002.html",
+    "native_id": "https://www.meti.go.jp/english/press/2026/12/20261218002.html",
+    "published_at": null,
+    "published_raw": null,
+    "summary": "",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Japan Ministry of Economy Trade and Industry",
+      "jurisdiction": "JP",
+      "family": "trade_and_industry_policy"
+    },
+    "primary_source_id": "jp-meti-index",
+    "n": 18695,
+    "first_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "source_ids": [
+      "jp-meti-index"
+    ]
+  }
+]
