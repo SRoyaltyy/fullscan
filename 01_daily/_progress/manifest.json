@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T20:44:41-05:00",
+  "updated_at": "2026-12-26T05:40:38-05:00",
   "runs": [
     {
       "date": "2026-12-15",
@@ -224,12 +224,6 @@
       "updated_at": "2026-12-25T15:54:59-05:00"
     },
     {
-      "date": "2026-12-23",
-      "workflow": "postclose",
-      "file": "2026-12-23_postclose.json",
-      "updated_at": "2026-12-25T20:21:18-05:00"
-    },
-    {
       "date": "2026-12-24",
       "workflow": "postclose",
       "file": "2026-12-24_postclose.json",
@@ -240,6 +234,12 @@
       "workflow": "factor_mine",
       "file": "2026-12-25_factor_mine.json",
       "updated_at": "2026-12-25T20:44:41-05:00"
+    },
+    {
+      "date": "2026-12-23",
+      "workflow": "postclose",
+      "file": "2026-12-23_postclose.json",
+      "updated_at": "2026-12-26T05:40:38-05:00"
     }
   ]
 }
