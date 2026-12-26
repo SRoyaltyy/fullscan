@@ -3,8 +3,8 @@
     "title": "2026-12-26 - Web-TV - Web TV: SNB events",
     "url": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
     "native_id": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-    "published_at": "2026-12-26T07:15:59+00:00",
-    "published_raw": "2026-12-26T07:15:59Z",
+    "published_at": "2026-12-26T18:01:59+00:00",
+    "published_raw": "2026-12-26T18:01:59Z",
     "summary": "",
     "source_metadata": {
       "document_type": "official_announcement",
@@ -18,7 +18,7 @@
     "primary_source_id": "ch-snb-b0f42db828",
     "n": 15525,
     "first_seen": "2026-12-11T06:37:48.445702+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "ch-snb-b0f42db828"
     ]
@@ -48,7 +48,7 @@
     "primary_source_id": "uk-govuk-consultation_outcome",
     "n": 18694,
     "first_seen": "2026-12-26T07:18:41.166793+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "uk-govuk-consultation_outcome"
     ]
@@ -72,7 +72,7 @@
     "primary_source_id": "in-rbi-cc71120b98",
     "n": 18691,
     "first_seen": "2026-12-25T19:20:47.611124+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "in-rbi-cc71120b98"
     ]
@@ -101,7 +101,7 @@
     "primary_source_id": "uk-govuk-government_response",
     "n": 18688,
     "first_seen": "2026-12-25T19:20:47.611124+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "uk-govuk-government_response"
     ]
@@ -125,7 +125,7 @@
     "primary_source_id": "eu-commission-07d4f58ccf",
     "n": 18689,
     "first_seen": "2026-12-25T19:20:47.611124+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "eu-commission-07d4f58ccf"
     ]
@@ -149,7 +149,7 @@
     "primary_source_id": "jp-boj-d488538690",
     "n": 18692,
     "first_seen": "2026-12-25T19:20:47.611124+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "jp-boj-d488538690"
     ]
@@ -173,7 +173,7 @@
     "primary_source_id": "jp-boj-d488538690",
     "n": 18687,
     "first_seen": "2026-12-25T07:42:19.838807+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "jp-boj-d488538690"
     ]
@@ -1013,7 +1013,7 @@
     "primary_source_id": "us-fda-2cdcdcca63",
     "n": 18686,
     "first_seen": "2026-12-25T07:42:19.838807+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "us-fda-2cdcdcca63"
     ]
@@ -1037,7 +1037,7 @@
     "primary_source_id": "in-rbi-cc71120b98",
     "n": 18638,
     "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "in-rbi-cc71120b98"
     ]
@@ -1061,7 +1061,7 @@
     "primary_source_id": "in-rbi-cc71120b98",
     "n": 18639,
     "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "in-rbi-cc71120b98"
     ]
@@ -1109,7 +1109,7 @@
     "primary_source_id": "in-rbi-cc71120b98",
     "n": 18640,
     "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "in-rbi-cc71120b98"
     ]
@@ -1133,7 +1133,7 @@
     "primary_source_id": "in-rbi-cc71120b98",
     "n": 18641,
     "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "in-rbi-cc71120b98"
     ]
@@ -1144,7 +1144,7 @@
     "native_id": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
     "published_at": "2026-12-24T16:50:00+00:00",
     "published_raw": "Thu, 24 Dec 2026 16:50:00",
-    "summary": "",
+    "summary": "RBI/DPSS/2026-27/483 CO.DPSS.POLC.No.S991/02-10-005/2026-2027 December 24, 2026 Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026 Table of Contents Chapter I - Preliminary 1. Short Title and Commencement 2. Applicability 3. Definitions Chapter II – Operational Risk Management 4. Storage of Payment System Data 5. Framework for Outsourcing of Payment and Settlement-related Activities 6. Settlement & Default Handling Procedures for Payment System Operators 7. Dispute Resolution Mechanism Chapter III – Takeover / Acquisition of Control, or Sale and Transfer of Payment System Activity 8. Requirement for Prior Approval 9. Requirement of Prior Public Notice 10. Intimation to Reserve Bank Chapter IV – Repeal and Savings Introduction In exercise of the powers conferred by Section 18 read with Section 10(2), Section 23, and Section 24 of the Payment and Settlement Systems (PSS) Act, 2007, the Reserve Bank of India (RBI), being satisfied that it is necessary and expedient in the public interest, hereby consolidates circulars pertaining to payment system operations and issues the Directions hereinafter specified. Chapter I - Preliminary 1. Short Title and Commen",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
@@ -1157,7 +1157,7 @@
     "primary_source_id": "in-rbi-738b09bded",
     "n": 18647,
     "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "in-rbi-738b09bded"
     ]
@@ -1181,7 +1181,7 @@
     "primary_source_id": "in-rbi-738b09bded",
     "n": 18646,
     "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "in-rbi-738b09bded"
     ]
@@ -1205,7 +1205,7 @@
     "primary_source_id": "in-rbi-738b09bded",
     "n": 18645,
     "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "in-rbi-738b09bded"
     ]
@@ -1229,7 +1229,7 @@
     "primary_source_id": "in-rbi-cc71120b98",
     "n": 18642,
     "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "in-rbi-cc71120b98"
     ]
@@ -1253,7 +1253,7 @@
     "primary_source_id": "in-rbi-cc71120b98",
     "n": 18643,
     "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "in-rbi-cc71120b98"
     ]
@@ -1301,7 +1301,7 @@
     "primary_source_id": "in-rbi-cc71120b98",
     "n": 18644,
     "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "in-rbi-cc71120b98"
     ]
@@ -1330,7 +1330,7 @@
     "primary_source_id": "uk-govuk-product_safety_alert_report_recall",
     "n": 18625,
     "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "uk-govuk-product_safety_alert_report_recall"
     ]
@@ -1359,7 +1359,7 @@
     "primary_source_id": "uk-govuk-government_response",
     "n": 15672,
     "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "uk-govuk-government_response"
     ]
@@ -1383,7 +1383,7 @@
     "primary_source_id": "in-rbi-cc71120b98",
     "n": 18619,
     "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "in-rbi-cc71120b98"
     ]
@@ -1407,7 +1407,7 @@
     "primary_source_id": "in-rbi-cc71120b98",
     "n": 18620,
     "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "in-rbi-cc71120b98"
     ]
@@ -1431,7 +1431,7 @@
     "primary_source_id": "eu-council-9d9e9444da",
     "n": 18635,
     "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "eu-council-9d9e9444da"
     ]
@@ -2967,7 +2967,7 @@
     "primary_source_id": "jp-boj-d488538690",
     "n": 18621,
     "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "jp-boj-d488538690"
     ]
@@ -2991,7 +2991,7 @@
     "primary_source_id": "eu-ecb-991c113079",
     "n": 18618,
     "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "eu-ecb-991c113079"
     ]
@@ -3015,7 +3015,7 @@
     "primary_source_id": "jp-boj-d488538690",
     "n": 18622,
     "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "jp-boj-d488538690"
     ]
@@ -3040,7 +3040,7 @@
     "primary_source_id": "hk-hkma-public-press",
     "n": 18624,
     "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "hk-hkma-public-press"
     ]
@@ -3064,7 +3064,7 @@
     "primary_source_id": "jp-boj-d488538690",
     "n": 18623,
     "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "jp-boj-d488538690"
     ]
@@ -3280,7 +3280,7 @@
     "primary_source_id": "nz-rbnz-gnews",
     "n": 18636,
     "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "nz-rbnz-gnews"
     ]
@@ -3304,1736 +3304,9 @@
     "primary_source_id": "nz-rbnz-gnews",
     "n": 18637,
     "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "nz-rbnz-gnews"
-    ]
-  },
-  {
-    "title": "Statement by the President of the European Commission, the President of the European Council, the President of France, the Chancellor of Germany, the President of the Council of Ministers of Italy, and the Prime Ministers of Poland and the United Kingdom",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925",
-    "native_id": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925",
-    "published_at": "2026-12-23T17:33:49+00:00",
-    "published_raw": "Wed, 23 Dec 2026 17:33:49 GMT",
-    "summary": "European Commission Statement Brussels, 24 Dec 2026 We welcome the holiday ceasefires in Ukraine announced by President Trump from December 24th through December 26th, from December 31st through January 2nd and f...",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "European Commission press and decisions",
-      "jurisdiction": "EU",
-      "family": "executive_and_regulatory"
-    },
-    "primary_source_id": "eu-commission-07d4f58ccf",
-    "n": 18634,
-    "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
-    "source_ids": [
-      "eu-commission-07d4f58ccf"
-    ]
-  },
-  {
-    "title": "Treasury Bills: Full Auction Result",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64246",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64246",
-    "published_at": "2026-12-23T15:40:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 15:40:00",
-    "summary": "(Amount in ₹ crore) Auction Results 91-Day* 182-Day 364-Day I. Notified Amount 8,000 8,000 7,000 II. Competitive Bids Received (i) Number 140 120 119 (ii) Amount 53,366.550 27,247.590 22,149.000 III. Cut-off price (₹) / Yield 98.5001 - - (YTM: 6.1077%) - - IV. Competitive Bids Accepted (i) Number 8 - - (ii) Amount 3,225.000 - - V. Partial Allotment Percentage of Competitive Bids - - - - - - VI. Weighted Average Price (₹)/Yield 98.5019 - - (WAY: 6.1003%) - - VII. Non-Competitive Bids Received (i) Number 11 4 4 (ii) Amount 12,432.137 1,224.300 1,171.728 VIII. Non-Competitive Bids Accepted (i) Number 11 - - (ii) Amount 12,400.000 - - (iii) Partial Allotment Percentage 92.5632 - - * Partial amount of ₹3,625 crore has been accepted Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1768",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 18531,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-25T07:42:19.838807+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "Product Safety Report: Owlet Baby Monitors OC1A, OC2A, and OC3A (2612-0208)",
-    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-owlet-baby-monitors-oc1a-oc2a-and-oc3a-2612-0208",
-    "native_id": "/product-safety-alerts-reports-recalls/product-safety-report-owlet-baby-monitors-oc1a-oc2a-and-oc3a-2612-0208",
-    "published_at": "2026-12-23T15:24:33+00:00",
-    "published_raw": "2026-12-23T15:24:33Z",
-    "document_type": "product_safety_alert_report_recall",
-    "issuer": "Office for Product Safety and Standards",
-    "issuer_ids": [
-      "uk-gov:office-for-product-safety-and-standards"
-    ],
-    "summary": "Product Safety Report for Owlet Baby Monitors OC1A, OC2A, and OC3A presenting a risk of strangulation.",
-    "source_metadata": {
-      "document_type": "product_safety_alert_report_recall",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Office for Product Safety and Standards",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-product_safety_alert_report_recall",
-    "n": 18387,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
-    "source_ids": [
-      "uk-govuk-product_safety_alert_report_recall"
-    ]
-  },
-  {
-    "title": "Product Safety Report: Feytory Cordless Chainsaw (2611-0041)",
-    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-feytory-cordless-chainsaw-2611-0041",
-    "native_id": "/product-safety-alerts-reports-recalls/product-safety-report-feytory-cordless-chainsaw-2611-0041",
-    "published_at": "2026-12-23T14:58:30+00:00",
-    "published_raw": "2026-12-23T14:58:30Z",
-    "document_type": "product_safety_alert_report_recall",
-    "issuer": "Office for Product Safety and Standards",
-    "issuer_ids": [
-      "uk-gov:office-for-product-safety-and-standards"
-    ],
-    "summary": "Product Safety Report for Feytory Cordless Chainsaw presenting a serious risk of electric shock.",
-    "source_metadata": {
-      "document_type": "product_safety_alert_report_recall",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Office for Product Safety and Standards",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-product_safety_alert_report_recall",
-    "n": 18388,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
-    "source_ids": [
-      "uk-govuk-product_safety_alert_report_recall"
-    ]
-  },
-  {
-    "title": "Product Recall: Mountain Warehouse Exodus Kids Softshell Jacket (2612-0119)",
-    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-mountain-warehouse-exodus-kids-softshell-jacket-2612-0119",
-    "native_id": "/product-safety-alerts-reports-recalls/product-recall-mountain-warehouse-exodus-kids-softshell-jacket-2612-0119",
-    "published_at": "2026-12-23T14:54:12+00:00",
-    "published_raw": "2026-12-23T14:54:12Z",
-    "document_type": "product_safety_alert_report_recall",
-    "issuer": "Office for Product Safety and Standards",
-    "issuer_ids": [
-      "uk-gov:office-for-product-safety-and-standards"
-    ],
-    "summary": "Product Recall for Mountain Warehouse Exodus Kids Softshell Jacket presenting a serious chemical risk.",
-    "source_metadata": {
-      "document_type": "product_safety_alert_report_recall",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Office for Product Safety and Standards",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-product_safety_alert_report_recall",
-    "n": 17738,
-    "first_seen": "2026-12-21T21:41:22.170152+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
-    "source_ids": [
-      "uk-govuk-product_safety_alert_report_recall"
-    ]
-  },
-  {
-    "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
-    "url": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
-    "native_id": "{A7D33CF4-7AA0-40F8-87FC-3055D57B9B70}",
-    "published_at": "2026-12-23T14:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 14:00:00 Z",
-    "summary": "The Bank's Court of Directors acts as a unitary board, setting the organisation's strategy and budget and taking key decisions on resourcing and appointments. Required to meet a minimum seven times per year, it has five executive members from the Bank and up to nine non-executive members.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Bank of England",
-      "jurisdiction": "UK",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "uk-boe-4feb372611",
-    "n": 18528,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
-    "source_ids": [
-      "uk-boe-4feb372611"
-    ]
-  },
-  {
-    "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64245",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64245",
-    "published_at": "2026-12-23T13:55:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 13:55:00",
-    "summary": "T-Bill 91-Day* 182-Day 364-Day I. Total Face Value Notified ₹8,000 Crore ₹8,000 Crore ₹7,000 Crore II. Cut-off Price (₹) and Implicit Yield at Cut-Off Price 98.5001 (YTM: 6.1077%) NA NA III. Total Face Value Accepted ₹3,625 Crore NIL NIL * Partial amount of ₹3,625 crore has been accepted Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1767",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 18532,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-24T07:28:09.270847+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria",
-    "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reduce-risk-transfusion-transmitted-malaria",
-    "native_id": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reduce-risk-transfusion-transmitted-malaria",
-    "published_at": "2026-12-23T13:46:30+00:00",
-    "published_raw": "Wed, 23 Dec 2026 08:46:30 EST",
-    "summary": "This guidance document provides you, blood establishments that collect blood and blood components, with FDA’s revised recommendations to reduce the risk of transfusion-transmitted malaria (TTM).",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-03f7703006",
-    "n": 18488,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-25T19:20:47.611124+00:00",
-    "source_ids": [
-      "us-fda-03f7703006"
-    ]
-  },
-  {
-    "title": "Blood Guidances",
-    "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/blood-guidances",
-    "native_id": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/blood-guidances",
-    "published_at": "2026-12-23T13:46:29+00:00",
-    "published_raw": "Wed, 23 Dec 2026 08:46:29 EST",
-    "summary": "This page contains a listing of Blood Guidances guidances.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-03f7703006",
-    "n": 1414,
-    "first_seen": "2026-10-15T10:17:11.133023+00:00",
-    "last_seen": "2026-12-25T19:20:47.611124+00:00",
-    "source_ids": [
-      "us-fda-03f7703006"
-    ]
-  },
-  {
-    "title": "Summary of Governing Council deliberations: Fixed announcement date of December 9, 2026",
-    "url": "https://www.bankofcanada.ca/2026/12/summary-of-governing-council-deliberations-fixed-announcement-date-of-december-9-2026/",
-    "native_id": "https://www.bankofcanada.ca/2026/12/summary-of-governing-council-deliberations-fixed-announcement-date-of-december-9-2026/",
-    "published_at": "2026-12-23T13:30:23+00:00",
-    "published_raw": "2026-12-23T13:30:23+00:00",
-    "summary": "This is an account of the deliberations of the Bank of Canada’s Governing Council leading to the monetary policy decision on December 9, 2026.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Bank of Canada — Summary of deliberations",
-      "jurisdiction": "CA",
-      "family": "monetary_operations"
-    },
-    "primary_source_id": "ca-boc-49364b93d8",
-    "n": 18530,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
-    "source_ids": [
-      "ca-boc-49364b93d8"
-    ]
-  },
-  {
-    "title": "Release of the Bank of Canada’s summary of deliberations",
-    "url": "https://www.bankofcanada.ca/2026/12/release-bank-canada-summary-deliberations-2026-12-23/",
-    "native_id": "https://www.bankofcanada.ca/2026/12/release-bank-canada-summary-deliberations-2026-12-23/",
-    "published_at": "2026-12-23T13:30:12+00:00",
-    "published_raw": "2026-12-23T13:30:12+00:00",
-    "summary": "On Wednesday, December 23, 2026, the Bank of Canada will publish a summary of the deliberations that took place ahead of its interest rate decision on December 9, 2026.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Bank of Canada — Press",
-      "jurisdiction": "CA",
-      "family": "monetary_operations"
-    },
-    "primary_source_id": "ca-boc-30d6d14378",
-    "n": 18134,
-    "first_seen": "2026-12-22T19:56:11.777442+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
-    "source_ids": [
-      "ca-boc-30d6d14378"
-    ]
-  },
-  {
-    "title": "Fishing opportunities for British fishing boats: determinations published in 2026",
-    "url": "https://www.gov.uk/government/publications/fishing-opportunities-for-british-fishing-boats-determinations-published-in-2026",
-    "native_id": "/government/publications/fishing-opportunities-for-british-fishing-boats-determinations-published-in-2026",
-    "published_at": "2026-12-23T13:00:05+00:00",
-    "published_raw": "2026-12-23T13:00:05Z",
-    "document_type": "decision",
-    "issuer": "Department for Environment, Food & Rural Affairs",
-    "issuer_ids": [
-      "uk-gov:department-for-environment-food-rural-affairs"
-    ],
-    "summary": "This sets out fishing opportunities for British fishing boats for certain fish stocks and groups of fish stocks published in 2026.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department for Environment, Food & Rural Affairs",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 8069,
-    "first_seen": "2026-11-02T22:20:55.750782+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "H.R. 11498 (IH) - Creating Positive College Campus Racial Climates Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11498ih",
-    "native_id": "BILLS-119hr11498ih",
-    "published_at": "2026-12-23T12:01:04+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:01:04 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18399,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-25T07:42:19.838807+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11408 (IH) - National Nature Assessment Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11408ih",
-    "native_id": "BILLS-119hr11408ih",
-    "published_at": "2026-12-23T12:01:04+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:01:04 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18398,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-25T07:42:19.838807+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11405 (IH) - To amend the Internal Revenue Code of 1986 to authorize the redisclosure of certain tax information related to education loans to the Congressional Budget Office, and for other purposes.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11405ih",
-    "native_id": "BILLS-119hr11405ih",
-    "published_at": "2026-12-23T12:01:04+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:01:04 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18397,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-25T07:42:19.838807+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11406 (IH) - International Artificial Intelligence Safety Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11406ih",
-    "native_id": "BILLS-119hr11406ih",
-    "published_at": "2026-12-23T12:01:04+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:01:04 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18396,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-25T07:42:19.838807+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11552 (IH) - Tribal Family Fairness Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11552ih",
-    "native_id": "BILLS-119hr11552ih",
-    "published_at": "2026-12-23T12:01:04+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:01:04 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18395,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-25T07:42:19.838807+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11407 (IH) - Social Security Overpayment Fairness Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11407ih",
-    "native_id": "BILLS-119hr11407ih",
-    "published_at": "2026-12-23T12:01:04+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:01:04 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18394,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-25T07:42:19.838807+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11526 (IH) - Protecting Access to Therapy for Higher Education Students Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11526ih",
-    "native_id": "BILLS-119hr11526ih",
-    "published_at": "2026-12-23T12:01:04+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:01:04 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18393,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-25T07:42:19.838807+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11562 (IH) - Coverage Reciprocity for Pediatric Oncology Services Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11562ih",
-    "native_id": "BILLS-119hr11562ih",
-    "published_at": "2026-12-23T12:01:04+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:01:04 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18392,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-25T07:42:19.838807+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11561 (IH) - Good Samaritan Health Professionals Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11561ih",
-    "native_id": "BILLS-119hr11561ih",
-    "published_at": "2026-12-23T12:01:04+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:01:04 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18391,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-25T07:42:19.838807+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11499 (IH) - To amend title 5, United States Code, to allow certain individuals with a sudden, severe illness to continue life insurance under chapter 87 of such title in retirement, and for other purposes.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11499ih",
-    "native_id": "BILLS-119hr11499ih",
-    "published_at": "2026-12-23T12:01:04+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:01:04 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18390,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-25T07:42:19.838807+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11497 (IH) - Federal AI Regulator Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11497ih",
-    "native_id": "BILLS-119hr11497ih",
-    "published_at": "2026-12-23T12:01:03+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:01:03 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18389,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-25T07:42:19.838807+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "Unemployment Insurance Weekly Claims Report",
-    "url": "http://www.dol.gov/newsroom/releases/eta/eta20261223",
-    "native_id": "http://www.dol.gov/newsroom/releases/eta/eta20261223",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 26 12:00:00 +0000",
-    "summary": "In the week ending December 19, the advance figure for seasonally adjusted initial claims was 181,000, unchanged from the previous week's unrevised level of 181,000. The 4-week moving average was 184,500, a decrease of 2,500 from the previous week's unrevised average of 187,000.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Labor",
-      "jurisdiction": "US",
-      "family": "labour_enforcement"
-    },
-    "primary_source_id": "us-dol-99f477805a",
-    "n": 18617,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
-    "source_ids": [
-      "us-dol-99f477805a"
-    ]
-  },
-  {
-    "title": "US Department of Labor unveils proposal aimed at lowering cost of banking, financial services for American families",
-    "url": "http://www.dol.gov/newsroom/releases/ebsa/ebsa20261223",
-    "native_id": "http://www.dol.gov/newsroom/releases/ebsa/ebsa20261223",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 26 12:00:00 +0000",
-    "summary": "WASHINGTON – The U.S. Department of Labor’s Employee Benefits Security Administration today announced a proposed class exemption that would make it easier for more financial institutions to offer relationship banking and brokerage programs to American families. The proposal would allow eligible banks and broker-dealers to consider the balances or fees paid by individual retirement and similar accounts when deciding whether a customer qualifies for benefits through a combined banking and brokerage program. These combined programs could offer benefits like waived account fees, lower brokerage costs, as well as better rates on savings and mortgages.“Under President Trump, the Department of Labor is focused on helping American workers keep more of their hard-earned money while protecting their retirement benefits,” said U.S. Secretary of Labor Keith Sonderling. “This proposal would allow more families to take advantage of lower brokerage and mortgage fees that translate into savings of $500 a year for the average family – that’s real money back in the pockets of American workers and families.”The department currently has separate class exemptions for relationship banking and brokerage ",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Labor",
-      "jurisdiction": "US",
-      "family": "labour_enforcement"
-    },
-    "primary_source_id": "us-dol-99f477805a",
-    "n": 18616,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
-    "source_ids": [
-      "us-dol-99f477805a"
-    ]
-  },
-  {
-    "title": "Two Brockton Men Sentenced to Nine Years in Prison for Role in Violent Shootout",
-    "url": "https://www.justice.gov/usao-ma/pr/two-brockton-men-sentenced-nine-years-prison-role-violent-shootout",
-    "native_id": "https://www.justice.gov/usao-ma/pr/two-brockton-men-sentenced-nine-years-prison-role-violent-shootout",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "summary": "BOSTON – Two Brockton men were sentenced yesterday in federal court in Boston for their participation in a violent shootout that left a female victim with a gunshot wound.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18613,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-25T19:20:47.611124+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Minnesota Man Pleads Guilty to $3.4 Million Conspiracy to Defraud Medicaid Housing Services Program",
-    "url": "https://www.justice.gov/usao-mn/pr/minnesota-man-pleads-guilty-34-million-conspiracy-defraud-medicaid-housing-services",
-    "native_id": "https://www.justice.gov/usao-mn/pr/minnesota-man-pleads-guilty-34-million-conspiracy-defraud-medicaid-housing-services",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18612,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-25T19:20:47.611124+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Norwalk Man Sentenced to Federal Prison for Role in Bridgeport Kidnapping and Carjacking",
-    "url": "https://www.justice.gov/usao-ct/pr/norwalk-man-sentenced-federal-prison-role-bridgeport-kidnapping-and-carjacking",
-    "native_id": "https://www.justice.gov/usao-ct/pr/norwalk-man-sentenced-federal-prison-role-bridgeport-kidnapping-and-carjacking",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "summary": "WILLIAM HINTON, 23, of Norwalk, was sentenced today by U.S. District Judge Kari A. Dooley in Bridgeport to 54 months of imprisonment and three years of supervised release, for his involvement in a kidnapping and carjacking in 2023.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18611,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-25T19:20:47.611124+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Convictions through Guilty Pleas and Sentencings in Homeland Security Task Force (HSTF) Prosecutions (December 7 through December 18, 2026)",
-    "url": "https://www.justice.gov/usao-pr/pr/convictions-through-guilty-pleas-and-sentencings-homeland-security-task-force-hstf-19",
-    "native_id": "https://www.justice.gov/usao-pr/pr/convictions-through-guilty-pleas-and-sentencings-homeland-security-task-force-hstf-19",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "summary": "SAN JUAN, Puerto Rico – The United States Attorney’s Office for the District of Puerto Rico, Héctor Ramírez-Carbó, Acting United States Attorney, in conjunction with our partner agencies in the Homeland Security Task Force (“HSTF”) announce the following prosecutorial results for the weeks of December 7 through December 18, 2026. The HSTF is a permanent, interagency law enforcement task force created by executive order to combat transnational criminal organizations—including cartels, trafficking networks, and foreign terrorist organizations.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18610,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-25T19:20:47.611124+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Former Indianapolis Daycare Operator Sentenced to Federal Prison for Government Program Fraud",
-    "url": "https://www.justice.gov/usao-sdin/pr/former-indianapolis-daycare-operator-sentenced-federal-prison-government-program-fraud",
-    "native_id": "https://www.justice.gov/usao-sdin/pr/former-indianapolis-daycare-operator-sentenced-federal-prison-government-program-fraud",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18609,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-25T19:20:47.611124+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Federal grand jury indicts Attica man for producing child pornography",
-    "url": "https://www.justice.gov/usao-ks/pr/federal-grand-jury-indicts-attica-man-producing-child-pornography",
-    "native_id": "https://www.justice.gov/usao-ks/pr/federal-grand-jury-indicts-attica-man-producing-child-pornography",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "summary": "A federal grand jury in Wichita returned an indictment charging a Kansas man with producing child sexual abuse material (CSAM).",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18608,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-25T19:20:47.611124+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "An Ohio Valley Man Sentenced for Methamphetamine Offense",
-    "url": "https://www.justice.gov/usao-ndwv/pr/ohio-valley-man-sentenced-methamphetamine-offense",
-    "native_id": "https://www.justice.gov/usao-ndwv/pr/ohio-valley-man-sentenced-methamphetamine-offense",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "summary": "A Wheeling, West Virginia man was sentenced this week for selling methamphetamine in Ohio County, announced U.S. Attorney Matthew L. Harvey.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18607,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-25T19:20:47.611124+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Hartford Men Charged with Trafficking Narcotics through the U.S. Mail from Puerto Rico",
-    "url": "https://www.justice.gov/usao-ct/pr/hartford-men-charged-trafficking-narcotics-through-us-mail-puerto-rico",
-    "native_id": "https://www.justice.gov/usao-ct/pr/hartford-men-charged-trafficking-narcotics-through-us-mail-puerto-rico",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "summary": "JOHN CARLOS TORRES, 25, and CARLOS MONTERO ROSADO, 32, both of Hartford, have been charged by indictment with narcotics distribution offenses.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18606,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-25T19:20:47.611124+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Alleged alien smuggler indicted after 80-mph pursuit leaves passenger seriously injured",
-    "url": "https://www.justice.gov/usao-sdtx/pr/alleged-alien-smuggler-indicted-after-80-mph-pursuit-leaves-passenger-seriously",
-    "native_id": "https://www.justice.gov/usao-sdtx/pr/alleged-alien-smuggler-indicted-after-80-mph-pursuit-leaves-passenger-seriously",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "summary": "A federal grand jury has returned a four-count indictment against a 40-year-old Laredo resident for allegedly transporting an illegal alien resulting in serious bodily injury and placing a life in jeopardy and conspiracy to do so",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18605,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-25T19:20:47.611124+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Former O.C. Resident Deported from Japan and Arrested on 6-Count Indictment Charging Him with Child Sexual Exploitation Crimes",
-    "url": "https://www.justice.gov/usao-cdca/pr/former-oc-resident-deported-japan-and-arrested-6-count-indictment-charging-him-child",
-    "native_id": "https://www.justice.gov/usao-cdca/pr/former-oc-resident-deported-japan-and-arrested-6-count-indictment-charging-him-child",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "summary": "A former resident of Orange County who was deported from Japan, where he lived for nearly two decades, was arrested today on a six-count federal grand jury indictment charging him with child sexual exploitation crimes, including the production of child sexual abuse material (CSAM) for transportation into the United States.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18604,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-25T19:20:47.611124+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Washington Man Pleads Guilty to Harassing Endangered Hawaiian Monk Seal by Hurling Large Rock at Its Head",
-    "url": "https://www.justice.gov/usao-hi/pr/washington-man-pleads-guilty-harassing-endangered-hawaiian-monk-seal-hurling-large-rock",
-    "native_id": "https://www.justice.gov/usao-hi/pr/washington-man-pleads-guilty-harassing-endangered-hawaiian-monk-seal-hurling-large-rock",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18603,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-25T19:20:47.611124+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Dunlap Man Sentenced to 132 Months in Prison for Attempted Child Enticement and Possession of Child Pornography",
-    "url": "https://www.justice.gov/usao-cdil/pr/dunlap-man-sentenced-132-months-prison-attempted-child-enticement-and-possession-child",
-    "native_id": "https://www.justice.gov/usao-cdil/pr/dunlap-man-sentenced-132-months-prison-attempted-child-enticement-and-possession-child",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "summary": "William Colgan, 20, formerly of Dunlap, Illinois, was sentenced on December 21, 2026, to 132 months in prison, to be followed by eight years of supervised release, for attempted enticement of a minor who was under 13 years of age and possession of child pornography.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18602,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-25T19:20:47.611124+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Justice Department Secures Relief from Colorado’s “Algorithmic Discrimination” Law",
-    "url": "https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law",
-    "native_id": "https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "summary": "Today, the Justice Department announced that because Colorado has repealed its “algorithmic discrimination” law, the Department has voluntarily dismissed its complaint in intervention against the State. Super intelligence (SI) company xAI challenged the state law and the Department had joined the suit. In its complaint, the Justice Department alleged that the Colorado law violated the Equal Protection Clause of the Fourteenth Amendment by requiring SI companies to prevent unintentional disparate impact that their products could have based on protected characteristics like race and sex, and by exempting from liability certain forms of discrimination designed to advance “diversity” or “redress historical discrimination.”",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18601,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-25T19:20:47.611124+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3",
-      "us-doj-e05071794d"
-    ]
-  },
-  {
-    "title": "Portland Repeat Offender Sentenced to Seven Years in Federal Prison for Armed Fentanyl Trafficking",
-    "url": "https://www.justice.gov/usao-or/pr/portland-repeat-offender-sentenced-seven-years-federal-prison-armed-fentanyl-trafficking",
-    "native_id": "https://www.justice.gov/usao-or/pr/portland-repeat-offender-sentenced-seven-years-federal-prison-armed-fentanyl-trafficking",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "summary": "A Portland, Oregon man with multiple prior felony convictions has been sentenced to seven years in federal prison for trafficking fentanyl and illegally possessing firearms, including a loaded handgun and a sawed-off shotgun.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18600,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-25T19:20:47.611124+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Former Pensacola Resident Pleads Guilty to Stealing & Laundering Federal Funds",
-    "url": "https://www.justice.gov/usao-ndfl/pr/former-pensacola-resident-pleads-guilty-stealing-laundering-federal-funds",
-    "native_id": "https://www.justice.gov/usao-ndfl/pr/former-pensacola-resident-pleads-guilty-stealing-laundering-federal-funds",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "summary": "Pensacola, Florida – Harold Radford Porter, 45, formerly of Pensacola, pled guilty in federal court to one count of theft of government money and eight counts of money laundering. This case is part of the Trump Administration’s Task Force to Eliminate Fraud. John P. Heekin, United States Attorney for the Northern District of Florida, announced the plea.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18480,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-23T19:36:59.289354+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Gainesville Felon Pleads Guilty to Unlawful Gun Possession",
-    "url": "https://www.justice.gov/usao-ndfl/pr/gainesville-felon-pleads-guilty-unlawful-gun-possession",
-    "native_id": "https://www.justice.gov/usao-ndfl/pr/gainesville-felon-pleads-guilty-unlawful-gun-possession",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "summary": "Gainesville, Florida – Christopher Lavonte Clark, 33, of Gainesville, Florida, has pleaded guilty in federal court on a charge of possession of a firearm by a convicted felon. John P. Heekin, United States Attorney for the Northern District of Florida announced the guilty plea.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18479,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-23T19:36:59.289354+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Westmoreland County Resident Charged with Producing and Possessing Child Sexual Abuse Material",
-    "url": "https://www.justice.gov/usao-wdpa/pr/westmoreland-county-resident-charged-producing-and-possessing-child-sexual-abuse",
-    "native_id": "https://www.justice.gov/usao-wdpa/pr/westmoreland-county-resident-charged-producing-and-possessing-child-sexual-abuse",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18478,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-23T19:36:59.289354+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Three Philadelphia Men Indicted in Elder Fraud Scheme That Targeted More Than 150 Area Victims",
-    "url": "https://www.justice.gov/usao-edpa/pr/three-philadelphia-men-indicted-elder-fraud-scheme-targeted-more-150-area-victims",
-    "native_id": "https://www.justice.gov/usao-edpa/pr/three-philadelphia-men-indicted-elder-fraud-scheme-targeted-more-150-area-victims",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18477,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-23T19:36:59.289354+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Appeals Court Affirms Compensation Owed for Arlington National Cemetery Expansion",
-    "url": "https://www.justice.gov/opa/pr/appeals-court-affirms-compensation-owed-arlington-national-cemetery-expansion",
-    "native_id": "https://www.justice.gov/opa/pr/appeals-court-affirms-compensation-owed-arlington-national-cemetery-expansion",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "summary": "This week, an appeals court affirmed a decision on the amount of compensation owed for the expansion of Arlington National Cemetery, concluding that new roadways being built by the United States constitute full payment for property taken from Arlington County. The taking supports the broader Arlington National Cemetery Southern Expansion Project that will increase the cemetery’s burial capacity by approximately 80,000.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18476,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-25T19:20:47.611124+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3",
-      "us-doj-e05071794d"
-    ]
-  },
-  {
-    "title": "Indian national sentenced for elderly fraud scheme while in prison",
-    "url": "https://www.justice.gov/usao-sdtx/pr/indian-national-sentenced-elderly-fraud-scheme-while-prison",
-    "native_id": "https://www.justice.gov/usao-sdtx/pr/indian-national-sentenced-elderly-fraud-scheme-while-prison",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "summary": "A 33-year-old man from India who had overstayed his visa in the United States has been ordered to prison for a second time.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18475,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-23T19:36:59.289354+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Fentanyl Traffickers Whose Conduct Resulted in the Fatal Overdose of a 24-year-old Female Sentenced to Lengthy Prison Terms",
-    "url": "https://www.justice.gov/usao-ndoh/pr/fentanyl-traffickers-whose-conduct-resulted-fatal-overdose-24-year-old-female",
-    "native_id": "https://www.justice.gov/usao-ndoh/pr/fentanyl-traffickers-whose-conduct-resulted-fatal-overdose-24-year-old-female",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "summary": "Two men have been sentenced for their roles in a conspiracy to distribute quantities of fentanyl and methamphetamine hydrochloride throughout the Northwest Ohio region.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18474,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-23T19:36:59.289354+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Las Vegas Man Indicted for Sex Trafficking of a Wisconsin Minor",
-    "url": "https://www.justice.gov/usao-edwi/pr/las-vegas-man-indicted-sex-trafficking-wisconsin-minor",
-    "native_id": "https://www.justice.gov/usao-edwi/pr/las-vegas-man-indicted-sex-trafficking-wisconsin-minor",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18473,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-23T19:36:59.289354+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 23, 2026",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64244",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64244",
-    "published_at": "2026-12-23T12:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 12:00:00",
-    "summary": "Tenor 1-day Notified Amount (in ₹ crore) 50,000 Total amount of bids received (in ₹ crore) 14,615 Amount allotted (in ₹ crore) 14,615 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.01 Partial Allotment Percentage of bids received at cut off rate (%) NA Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1766",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 18234,
-    "first_seen": "2026-12-23T07:17:29.671660+00:00",
-    "last_seen": "2026-12-24T07:28:09.270847+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures in view of Russia’s destabilising activities",
-    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-in-view-of-russia-s-destabilising-activities/",
-    "native_id": "153893",
-    "published_at": "2026-12-23T11:58:00+00:00",
-    "published_raw": "2026-12-23T12:58:00+01:00",
-    "summary": "Statement by the High Representative on behalf of the European Union on the alignment of certain third countries with Council Decision (CFSP) 2026/2774 of 14 December 2026 amending Decision (CFSP) 2024/2643 concerning restrictive measures in view of Russia’s destabilising activities.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Council of the European Union",
-      "jurisdiction": "EU",
-      "family": "sanctions_and_legislation"
-    },
-    "primary_source_id": "eu-council-9d9e9444da",
-    "n": 18523,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
-    "source_ids": [
-      "eu-council-9d9e9444da"
-    ]
-  },
-  {
-    "title": "Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures against cyber-attacks threatening the Union or its Member States",
-    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-against-cyber-attacks-threatening-the-union-or-its-member-states/",
-    "native_id": "153892",
-    "published_at": "2026-12-23T11:53:00+00:00",
-    "published_raw": "2026-12-23T12:53:00+01:00",
-    "summary": "Statement by the High Representative on behalf of the European Union on the alignment of certain third countries with Council Decision (CFSP) 2026/2747 of 14 December 2026 amending Decision (CFSP) 2019/797 concerning restrictive measures against cyber-attacks threatening the Union or its Member States.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Council of the European Union",
-      "jurisdiction": "EU",
-      "family": "sanctions_and_legislation"
-    },
-    "primary_source_id": "eu-council-9d9e9444da",
-    "n": 18524,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
-    "source_ids": [
-      "eu-council-9d9e9444da"
-    ]
-  },
-  {
-    "title": "Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures in view of the situation in the Democratic Republic of the Congo",
-    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-in-view-of-the-situation-in-the-democratic-republic-of-the-congo/",
-    "native_id": "153891",
-    "published_at": "2026-12-23T11:46:00+00:00",
-    "published_raw": "2026-12-23T12:46:00+01:00",
-    "summary": "Statement by the High Representative on behalf of the European Union on the alignment of certain third countries with Council Decision (CFSP) 2026/2729 of 10 December 2026 implementing Decision 2010/788/CFSP concerning restrictive measures in view of the situation in the Democratic Republic of the Congo.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Council of the European Union",
-      "jurisdiction": "EU",
-      "family": "sanctions_and_legislation"
-    },
-    "primary_source_id": "eu-council-9d9e9444da",
-    "n": 18525,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
-    "source_ids": [
-      "eu-council-9d9e9444da"
-    ]
-  },
-  {
-    "title": "Underwriting Auction for sale of Government Securities for ₹33,000 crore on December 24, 2026",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64243",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64243",
-    "published_at": "2026-12-23T11:25:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 11:25:00",
-    "summary": "Government of India has announced the sale (re-issue) of Government Securities, as detailed below, through auction to be held on December 24, 2026 (Thursday) . As per the extant scheme of underwriting commitment notified on November 14, 2007, the amounts of Minimum Underwriting Commitment (MUC) and the minimum bidding commitment under Additional Competitive Underwriting (ACU) auction, applicable to each Primary Dealer (PD), are as under: (₹ crore) Security Notified Amount MUC amount per PD Minimum bidding commitment per PD under ACU auction 6.20% GS 2029 9,000 215 215 6.57% GS 2033 12,000 286 286 7.63% GS 2056 9,000 215 215 7.50% GOI SGrB 2056 3,000 72 72 The underwriting auction will be conducted through multiple price-based method on December 24, 2026 (Thursday) . PDs may submit their bids for ACU auction electronically through Reserve Bank of India’s Core Banking Solution (e-Kuber system) between 09:00 A.M. and 09:30 A.M. on the day of underwriting auction. The underwriting commission will be credited to the current account of the respective PDs with RBI on the day of issue of securities. Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1765",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 18235,
-    "first_seen": "2026-12-23T07:17:29.671660+00:00",
-    "last_seen": "2026-12-24T07:28:09.270847+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 23, 2026",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64242",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64242",
-    "published_at": "2026-12-23T11:05:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 11:05:00",
-    "summary": "On a review of current and evolving liquidity conditions, it has been decided to conduct a second Variable Rate Repo (VRR) auction on Wednesday, December 23, 2026, as under: Sl. No. Notified Amount (₹ crore) Tenor (day) Window Timing Date of Reversal 1 50,000 1 11:15 AM to 11:45 AM December 24, 2026 (Thursday) 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 . Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1764",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 18236,
-    "first_seen": "2026-12-23T07:17:29.671660+00:00",
-    "last_seen": "2026-12-24T07:28:09.270847+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "Daily News 23 / 12 / 2026",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2921",
-    "native_id": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2921",
-    "published_at": "2026-12-23T10:35:26+00:00",
-    "published_raw": "Wed, 23 Dec 2026 10:35:26 GMT",
-    "summary": "European Commission Daily news Brussels, 23 Dec 2026 Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU * Today, the European Commis...",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "European Commission press and decisions",
-      "jurisdiction": "EU",
-      "family": "executive_and_regulatory"
-    },
-    "primary_source_id": "eu-commission-07d4f58ccf",
-    "n": 18514,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
-    "source_ids": [
-      "eu-commission-07d4f58ccf"
-    ]
-  },
-  {
-    "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 23, 2026",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64241",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64241",
-    "published_at": "2026-12-23T10:20:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 10:20:00",
-    "summary": "Tenor 14-day Notified Amount (in ₹ crore) 50,000 Total amount of bids received (in ₹ crore) 45,590 Amount allotted (in ₹ crore) 45,590 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.01 Partial Allotment Percentage of bids received at cut off rate (%) NA Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1763",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 18237,
-    "first_seen": "2026-12-23T07:17:29.671660+00:00",
-    "last_seen": "2026-12-24T07:28:09.270847+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU*",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
-    "native_id": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
-    "published_at": "2026-12-23T09:53:25+00:00",
-    "published_raw": "Wed, 23 Dec 2026 09:53:25 GMT",
-    "summary": "European Commission Press release Brussels, 23 Dec 2026 Today, the European Commission disbursed more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland to support key investments and reforms included in their national recovery and resilience plans.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "European Commission press and decisions",
-      "jurisdiction": "EU",
-      "family": "executive_and_regulatory"
-    },
-    "primary_source_id": "eu-commission-07d4f58ccf",
-    "n": 18515,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
-    "source_ids": [
-      "eu-commission-07d4f58ccf"
-    ]
-  },
-  {
-    "title": "UK National Radon Action Plan: second edition draft",
-    "url": "https://www.gov.uk/government/consultations/uk-national-radon-action-plan-second-edition-draft",
-    "native_id": "/government/consultations/uk-national-radon-action-plan-second-edition-draft",
-    "published_at": "2026-12-23T09:30:01+00:00",
-    "published_raw": "2026-12-23T09:30:01Z",
-    "document_type": "consultation_outcome",
-    "issuer": "UK Health Security Agency",
-    "issuer_ids": [
-      "uk-gov:uk-health-security-agency"
-    ],
-    "summary": "This consultation invites feedback on the draft updated National Radon Action Plan (NRAP), which addresses the health risks from public exposure to radon.",
-    "source_metadata": {
-      "document_type": "consultation_outcome",
-      "document_stage": "consultation_response_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "UK Health Security Agency",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-consultation_outcome",
-    "n": 18386,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
-    "source_ids": [
-      "uk-govuk-consultation_outcome"
-    ]
-  },
-  {
-    "title": "Factsheet: Europe chooses science - 2026 in review",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2919",
-    "native_id": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2919",
-    "published_at": "2026-12-23T09:26:54+00:00",
-    "published_raw": "Wed, 23 Dec 2026 09:26:54 GMT",
-    "summary": "European Commission Factsheet Brussels, 23 Dec 2026 Factsheet: Europe chooses science - 2026 in review Factsheet: Europe chooses science - 2026 in review",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "European Commission press and decisions",
-      "jurisdiction": "EU",
-      "family": "executive_and_regulatory"
-    },
-    "primary_source_id": "eu-commission-07d4f58ccf",
-    "n": 18516,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
-    "source_ids": [
-      "eu-commission-07d4f58ccf"
-    ]
-  },
-  {
-    "title": "Factsheet: A strong Europe in a volatile world",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2918",
-    "native_id": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2918",
-    "published_at": "2026-12-23T09:25:58+00:00",
-    "published_raw": "Wed, 23 Dec 2026 09:25:58 GMT",
-    "summary": "European Commission Factsheet Brussels, 23 Dec 2026 Factsheet: A strong Europe in a volatile world Factsheet: A strong Europe in a volatile world",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "European Commission press and decisions",
-      "jurisdiction": "EU",
-      "family": "executive_and_regulatory"
-    },
-    "primary_source_id": "eu-commission-07d4f58ccf",
-    "n": 18517,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
-    "source_ids": [
-      "eu-commission-07d4f58ccf"
-    ]
-  },
-  {
-    "title": "Factsheet: EU Solidarity in action in 2026",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2917",
-    "native_id": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2917",
-    "published_at": "2026-12-23T09:24:33+00:00",
-    "published_raw": "Wed, 23 Dec 2026 09:24:33 GMT",
-    "summary": "European Commission Factsheet Brussels, 23 Dec 2026 Factsheet: EU Solidarity in action in 2026 Factsheet: EU Solidarity in action in 2026",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "European Commission press and decisions",
-      "jurisdiction": "EU",
-      "family": "executive_and_regulatory"
-    },
-    "primary_source_id": "eu-commission-07d4f58ccf",
-    "n": 18518,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
-    "source_ids": [
-      "eu-commission-07d4f58ccf"
-    ]
-  },
-  {
-    "title": "Factsheet: A safe, fair and sovereign digital Europe",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2916",
-    "native_id": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2916",
-    "published_at": "2026-12-23T09:23:43+00:00",
-    "published_raw": "Wed, 23 Dec 2026 09:23:43 GMT",
-    "summary": "European Commission Factsheet Brussels, 23 Dec 2026 Factsheet: A safe, fair and sovereign digital Europe Factsheet: A safe, fair and sovereign digital Europe",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "European Commission press and decisions",
-      "jurisdiction": "EU",
-      "family": "executive_and_regulatory"
-    },
-    "primary_source_id": "eu-commission-07d4f58ccf",
-    "n": 18519,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
-    "source_ids": [
-      "eu-commission-07d4f58ccf"
-    ]
-  },
-  {
-    "title": "Factsheet: EU support to European farmers",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2915",
-    "native_id": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2915",
-    "published_at": "2026-12-23T09:22:08+00:00",
-    "published_raw": "Wed, 23 Dec 2026 09:22:08 GMT",
-    "summary": "European Commission Factsheet Brussels, 23 Dec 2026 Factsheet: EU support to European farmers Factsheet: EU support to European farmers",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "European Commission press and decisions",
-      "jurisdiction": "EU",
-      "family": "executive_and_regulatory"
-    },
-    "primary_source_id": "eu-commission-07d4f58ccf",
-    "n": 18520,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
-    "source_ids": [
-      "eu-commission-07d4f58ccf"
-    ]
-  },
-  {
-    "title": "​The EBA proposes targeted simplification of the EU credit risk framework to enhance efficiency and risk sensitivity while preserving prudential soundness",
-    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-simplification-eu-credit-risk-framework-enhance-efficiency-and-risk",
-    "native_id": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-simplification-eu-credit-risk-framework-enhance-efficiency-and-risk",
-    "published_at": "2026-12-23T09:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 10:00:00 +0100",
-    "summary": "​The European Banking Authority (EBA) today published five reports covering the prudential treatment of specialised lending exposures, securities financing transactions (SFTs) and leasing exposures under the Capital Requirements Regulation (CRR). The reports propose targeted improvements to simplify the EU credit risk framework, enhance its efficiency and risk-sensitivity, and reduce unnecessary complexity, while preserving prudential soundness and maintaining broad alignment with international standards.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "European Banking Authority",
-      "jurisdiction": "EU",
-      "family": "financial_supervision"
-    },
-    "primary_source_id": "eu-eba-60bdc59843",
-    "n": 18527,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
-    "source_ids": [
-      "eu-eba-60bdc59843"
-    ]
-  },
-  {
-    "title": "Money Market Operations as on December 22, 2026",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64240",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64240",
-    "published_at": "2026-12-23T09:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 09:00:00",
-    "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,05,688.50 6.03 1.00-8.25 I. Call Money 14,545.18 6.07 4.80-6.35 II. Triparty Repo 4,92,595.25 6.02 5.89-6.30 III. Market Repo 1,88,306.27 6.03 1.00-6.30 IV. Repo in Corporate Bond 10,241.80 6.27 6.54-8.25 B. Term Segment I. Notice Money ** 314.50 5.97 5.40-6.10 II. Term Money @@ 1,104.00 - 6.60-9.20 III. Triparty Repo 739.00 6.14 6.00-6.20 IV. Market Repo 1,155.57 6.10 6.00-6.35 V. Repo in Corporate Bond 150.00 8.25 8.25-8.25 RBI OPERATIONS @ --> RBI OPERATIONS @ --> RBI Operations @ Auction Date Tenor (Days) Maturity Date Amount Current Rate / Cut off Rate C. Liquidity Adjustment Facility (LAF), Marginal Standing Facility (MSF) & Standing Deposit Facility (SDF) I. Today's Operations 1. Fixed Rate 2. Variable Rate & (a) Repo Operation Tue, 22/12/2026 28 Tue, 19/01/2027 51,335.00 6.01 (b) Reverse Repo Operation 3. MSF # Tue, 22/12/2026 1 Wed, 23/12/2026 4,951.00 6.25 4. SDF Δ# Tue, 22/12/2026 1 Wed, 23/12/2026 1,04,823.00 5.75 5. Net liquidity injected from today's operations [injection (+)/absorption (-)]* -48,537.00 II. Outstan",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 18238,
-    "first_seen": "2026-12-23T07:17:29.671660+00:00",
-    "last_seen": "2026-12-24T07:28:09.270847+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "【Publication of MSCA Annual Report 2026: Progress and Challenges, etc.】Statement by the Secretary General at a regular press conference (December 23, 2026) | Japan Fair Trade Commission - 公正取引委員会",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85Rld5R0NEcks2ZnVINzhPQXB3a3ZMTmlGV3RBX3dhdG9CUS1GYVFjNEIzZnhEMTh6cEVoRDNxTlA2QXdBQndLSGhGOURtdTl6Z3lyRThFQWVpbXBGVnUwSktxNFBoT0k",
-    "native_id": "CBMiZ0FVX3lxTE85Rld5R0NEcks2ZnVINzhPQXB3a3ZMTmlGV3RBX3dhdG9CUS1GYVFjNEIzZnhEMTh6cEVoRDNxTlA2QXdBQndLSGhGOURtdTl6Z3lyRThFQWVpbXBGVnUwSktxNFBoT0k",
-    "published_at": "2026-12-23T08:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 08:00:00 GMT",
-    "summary": "【Publication of MSCA Annual Report 2026: Progress and Challenges, etc.】Statement by the Secretary General at a regular press conference (December 23, 2026) | Japan Fair Trade Commission 公正取引委員会",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Japan Fair Trade Commission (official-site news mirror)",
-      "jurisdiction": "JP",
-      "family": "competition_and_enforcement"
-    },
-    "primary_source_id": "jp-jftc-gnews",
-    "n": 18693,
-    "first_seen": "2026-12-25T19:20:47.611124+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
-    "source_ids": [
-      "jp-jftc-gnews"
-    ]
-  },
-  {
-    "title": "Asset quality summary – Banks System NPL ratio - Reserve Bank of New Zealand",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcjNRMTBCOXNLbFpBS3gwNlZQTk8wZ0dWak96WVpJelY5YklQUkRFcmhjRWRkQW1zRXdNM3Q1cmtMX0FRd3VmLVBDdXA2RGV6V3d4MDdhRjVYcVZzZ1laUmRTeEVuME9oRnZpUmlKRmpSQWpxZWYzV3VGcks5V2dXMXQxNjUzaU9fRnNvbXJib1g4WFRvUFN4QnEzcWJUQTdKdzBmOVdPX1BoVzQtcWh2YS1PeVo5cERFMU1RN3FQd0NUek1wMjdZNG1iWDY",
-    "native_id": "CBMizAFBVV95cUxQcjNRMTBCOXNLbFpBS3gwNlZQTk8wZ0dWak96WVpJelY5YklQUkRFcmhjRWRkQW1zRXdNM3Q1cmtMX0FRd3VmLVBDdXA2RGV6V3d4MDdhRjVYcVZzZ1laUmRTeEVuME9oRnZpUmlKRmpSQWpxZWYzV3VGcks5V2dXMXQxNjUzaU9fRnNvbXJib1g4WFRvUFN4QnEzcWJUQTdKdzBmOVdPX1BoVzQtcWh2YS1PeVo5cERFMU1RN3FQd0NUek1wMjdZNG1iWDY",
-    "published_at": "2026-12-23T08:00:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 08:00:00 GMT",
-    "summary": "Asset quality summary – Banks System NPL ratio Reserve Bank of New Zealand",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of New Zealand (official-site news mirror)",
-      "jurisdiction": "NZ",
-      "family": "monetary_operations"
-    },
-    "primary_source_id": "nz-rbnz-gnews",
-    "n": 18690,
-    "first_seen": "2026-12-25T19:20:47.611124+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
-    "source_ids": [
-      "nz-rbnz-gnews"
-    ]
-  },
-  {
-    "title": "Company Names Tribunal decision: Oracle Group Investment Ltd",
-    "url": "https://www.gov.uk/government/publications/company-names-tribunal-decision-oracle-group-investment-ltd",
-    "native_id": "/government/publications/company-names-tribunal-decision-oracle-group-investment-ltd",
-    "published_at": "2026-12-23T07:28:47+00:00",
-    "published_raw": "2026-12-23T07:28:47Z",
-    "document_type": "decision",
-    "issuer": "Company Names Tribunal",
-    "issuer_ids": [
-      "uk-gov:company-names-tribunal"
-    ],
-    "summary": "Decision for applicant Oracle International Corporation registration number 17009974 applicant successful.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Company Names Tribunal",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 9298,
-    "first_seen": "2026-11-09T23:08:47.577478+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Company Names Tribunal decision: HCA Healthcare Services (UK) Limited",
-    "url": "https://www.gov.uk/government/publications/company-names-tribunal-decision-hca-healthcare-services-uk-limited",
-    "native_id": "/government/publications/company-names-tribunal-decision-hca-healthcare-services-uk-limited",
-    "published_at": "2026-12-23T07:28:38+00:00",
-    "published_raw": "2026-12-23T07:28:38Z",
-    "document_type": "decision",
-    "issuer": "Company Names Tribunal",
-    "issuer_ids": [
-      "uk-gov:company-names-tribunal"
-    ],
-    "summary": "Decision for applicant HCA International Limited (T/A HCA Healthcare UK) registration number 14603826 applicant successful.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Company Names Tribunal",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 9296,
-    "first_seen": "2026-11-09T23:08:47.577478+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Company Names Tribunal undefended decisions and orders",
-    "url": "https://www.gov.uk/government/publications/company-names-tribunal-undefended-decisions-and-orders",
-    "native_id": "/government/publications/company-names-tribunal-undefended-decisions-and-orders",
-    "published_at": "2026-12-23T07:28:25+00:00",
-    "published_raw": "2026-12-23T07:28:25Z",
-    "document_type": "decision",
-    "issuer": "Company Names Tribunal",
-    "issuer_ids": [
-      "uk-gov:company-names-tribunal"
-    ],
-    "summary": "Decisions and orders of the Company Names Tribunal - undefended.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Company Names Tribunal",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 2103,
-    "first_seen": "2026-10-15T12:16:32.997656+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Company Names Tribunal decision: Avivas Asset Management UK Ltd",
-    "url": "https://www.gov.uk/government/publications/company-names-tribunal-decision-avivas-asset-management-uk-ltd",
-    "native_id": "/government/publications/company-names-tribunal-decision-avivas-asset-management-uk-ltd",
-    "published_at": "2026-12-23T07:28:17+00:00",
-    "published_raw": "2026-12-23T07:28:17Z",
-    "document_type": "decision",
-    "issuer": "Company Names Tribunal",
-    "issuer_ids": [
-      "uk-gov:company-names-tribunal"
-    ],
-    "summary": "Decision for applicant Aviva Brands Limited registration number 16816435 applicant successful.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Company Names Tribunal",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 18385,
-    "first_seen": "2026-12-23T19:36:59.289354+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
     ]
   }
 ]

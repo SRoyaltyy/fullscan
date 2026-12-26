@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26T07:18:52.101240+00:00",
+ "generated_at": "2026-12-26T18:08:11.207994+00:00",
  "catalog": {
   "generated_at": "2026-12-20T06:23:53.577122+00:00",
   "channels": 370,
@@ -34,22 +34,65 @@
   }
  },
  "collect": {
-  "generated_at": "2026-12-26T07:18:41.166793+00:00",
+  "generated_at": "2026-12-26T18:08:00.417186+00:00",
   "enabled_sources": 115,
-  "sources_ok": 115,
-  "sources_failed": 0,
+  "sources_ok": 109,
+  "sources_failed": 6,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 1589,
-   "old": 1099,
+   "observed": 1375,
+   "old": 1138,
    "future": 0,
-   "undated": 432,
-   "new": 2,
-   "duplicates": 488
+   "undated": 207,
+   "new": 0,
+   "duplicates": 237
   },
-  "current_dated_documents": 207
+  "current_dated_documents": 137
  },
- "failures": [],
+ "failures": [
+  {
+   "source_id": "us-ftc-58b0383166",
+   "status": "blocked",
+   "http_status": 403,
+   "warnings": [],
+   "exception": ""
+  },
+  {
+   "source_id": "us-ftc-ebb4359fb7",
+   "status": "blocked",
+   "http_status": 403,
+   "warnings": [],
+   "exception": ""
+  },
+  {
+   "source_id": "us-ftc-62f72b4a5d",
+   "status": "blocked",
+   "http_status": 403,
+   "warnings": [],
+   "exception": ""
+  },
+  {
+   "source_id": "us-osha-d8e445af0b",
+   "status": "blocked",
+   "http_status": 403,
+   "warnings": [],
+   "exception": ""
+  },
+  {
+   "source_id": "jp-meti-index",
+   "status": "blocked",
+   "http_status": 403,
+   "warnings": [],
+   "exception": ""
+  },
+  {
+   "source_id": "io-wto-497f28e20d",
+   "status": "fetch_failed",
+   "http_status": 406,
+   "warnings": [],
+   "exception": ""
+  }
+ ],
  "channels": [
   {
    "id": "us-federal-register",
@@ -131,55 +174,9 @@
    "checked_at": "2026-12-20T06:23:53.577122+00:00",
    "parsed": {
     "today": 0,
-    "window": 5,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "Fishing opportunities for British fishing boats: determinations published in 2026",
-      "url": "https://www.gov.uk/government/publications/fishing-opportunities-for-british-fishing-boats-determinations-published-in-2026",
-      "published_at": "2026-12-23T13:00:05+00:00",
-      "document_type": "decision",
-      "stage": "decision_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Company Names Tribunal decision: Oracle Group Investment Ltd",
-      "url": "https://www.gov.uk/government/publications/company-names-tribunal-decision-oracle-group-investment-ltd",
-      "published_at": "2026-12-23T07:28:47+00:00",
-      "document_type": "decision",
-      "stage": "decision_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Company Names Tribunal decision: HCA Healthcare Services (UK) Limited",
-      "url": "https://www.gov.uk/government/publications/company-names-tribunal-decision-hca-healthcare-services-uk-limited",
-      "published_at": "2026-12-23T07:28:38+00:00",
-      "document_type": "decision",
-      "stage": "decision_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Company Names Tribunal undefended decisions and orders",
-      "url": "https://www.gov.uk/government/publications/company-names-tribunal-undefended-decisions-and-orders",
-      "published_at": "2026-12-23T07:28:25+00:00",
-      "document_type": "decision",
-      "stage": "decision_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Company Names Tribunal decision: Avivas Asset Management UK Ltd",
-      "url": "https://www.gov.uk/government/publications/company-names-tribunal-decision-avivas-asset-management-uk-ltd",
-      "published_at": "2026-12-23T07:28:17+00:00",
-      "document_type": "decision",
-      "stage": "decision_published",
-      "new": false,
-      "cls": "routine"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -249,7 +246,7 @@
    "checked_at": "2026-12-20T06:23:53.577122+00:00",
    "parsed": {
     "today": 1,
-    "window": 2,
+    "window": 1,
     "by_class": {
      "routine": 1
     },
@@ -261,15 +258,6 @@
       "document_type": "consultation_outcome",
       "stage": "consultation_response_published",
       "new": true,
-      "cls": "routine"
-     },
-     {
-      "title": "UK National Radon Action Plan: second edition draft",
-      "url": "https://www.gov.uk/government/consultations/uk-national-radon-action-plan-second-edition-draft",
-      "published_at": "2026-12-23T09:30:01+00:00",
-      "document_type": "consultation_outcome",
-      "stage": "consultation_response_published",
-      "new": false,
       "cls": "routine"
      }
     ]
@@ -383,40 +371,13 @@
    "checked_at": "2026-12-20T06:23:53.577122+00:00",
    "parsed": {
     "today": 0,
-    "window": 4,
+    "window": 1,
     "by_class": {},
     "items": [
-     {
-      "title": "Product Recall: Mountain Warehouse Exodus Kids Softshell Jacket (2612-0119)",
-      "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-mountain-warehouse-exodus-kids-softshell-jacket-2612-0119",
-      "published_at": "2026-12-23T14:54:12+00:00",
-      "document_type": "product_safety_alert_report_recall",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
      {
       "title": "Product Safety Report: JAMES In-Home Locators (2612-0229)",
       "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-james-in-home-locators-2612-0229",
       "published_at": "2026-12-24T12:03:22+00:00",
-      "document_type": "product_safety_alert_report_recall",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Product Safety Report: Owlet Baby Monitors OC1A, OC2A, and OC3A (2612-0208)",
-      "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-owlet-baby-monitors-oc1a-oc2a-and-oc3a-2612-0208",
-      "published_at": "2026-12-23T15:24:33+00:00",
-      "document_type": "product_safety_alert_report_recall",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Product Safety Report: Feytory Cordless Chainsaw (2611-0041)",
-      "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-feytory-cordless-chainsaw-2611-0041",
-      "published_at": "2026-12-23T14:58:30+00:00",
       "document_type": "product_safety_alert_report_recall",
       "stage": "requires_semantic_review",
       "new": false,
@@ -469,7 +430,7 @@
    "checked_at": "2026-12-20T06:23:53.577122+00:00",
    "parsed": {
     "today": 0,
-    "window": 64,
+    "window": 53,
     "by_class": {},
     "items": [
      {
@@ -1762,208 +1723,9 @@
    "checked_at": "2026-12-20T06:23:53.577122+00:00",
    "parsed": {
     "today": 0,
-    "window": 22,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "Minnesota Man Pleads Guilty to $3.4 Million Conspiracy to Defraud Medicaid Housing Services Program",
-      "url": "https://www.justice.gov/usao-mn/pr/minnesota-man-pleads-guilty-34-million-conspiracy-defraud-medicaid-housing-services",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "Convictions through Guilty Pleas and Sentencings in Homeland Security Task Force (HSTF) Prosecutions (December 7 through December 18, 2026)",
-      "url": "https://www.justice.gov/usao-pr/pr/convictions-through-guilty-pleas-and-sentencings-homeland-security-task-force-hstf-19",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "Former Indianapolis Daycare Operator Sentenced to Federal Prison for Government Program Fraud",
-      "url": "https://www.justice.gov/usao-sdin/pr/former-indianapolis-daycare-operator-sentenced-federal-prison-government-program-fraud",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "Alleged alien smuggler indicted after 80-mph pursuit leaves passenger seriously injured",
-      "url": "https://www.justice.gov/usao-sdtx/pr/alleged-alien-smuggler-indicted-after-80-mph-pursuit-leaves-passenger-seriously",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "Washington Man Pleads Guilty to Harassing Endangered Hawaiian Monk Seal by Hurling Large Rock at Its Head",
-      "url": "https://www.justice.gov/usao-hi/pr/washington-man-pleads-guilty-harassing-endangered-hawaiian-monk-seal-hurling-large-rock",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "Former Pensacola Resident Pleads Guilty to Stealing & Laundering Federal Funds",
-      "url": "https://www.justice.gov/usao-ndfl/pr/former-pensacola-resident-pleads-guilty-stealing-laundering-federal-funds",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "Three Philadelphia Men Indicted in Elder Fraud Scheme That Targeted More Than 150 Area Victims",
-      "url": "https://www.justice.gov/usao-edpa/pr/three-philadelphia-men-indicted-elder-fraud-scheme-targeted-more-150-area-victims",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "Indian national sentenced for elderly fraud scheme while in prison",
-      "url": "https://www.justice.gov/usao-sdtx/pr/indian-national-sentenced-elderly-fraud-scheme-while-prison",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "Las Vegas Man Indicted for Sex Trafficking of a Wisconsin Minor",
-      "url": "https://www.justice.gov/usao-edwi/pr/las-vegas-man-indicted-sex-trafficking-wisconsin-minor",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "high"
-     },
-     {
-      "title": "Two Brockton Men Sentenced to Nine Years in Prison for Role in Violent Shootout",
-      "url": "https://www.justice.gov/usao-ma/pr/two-brockton-men-sentenced-nine-years-prison-role-violent-shootout",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Hartford Men Charged with Trafficking Narcotics through the U.S. Mail from Puerto Rico",
-      "url": "https://www.justice.gov/usao-ct/pr/hartford-men-charged-trafficking-narcotics-through-us-mail-puerto-rico",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Justice Department Secures Relief from Colorado’s “Algorithmic Discrimination” Law",
-      "url": "https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Appeals Court Affirms Compensation Owed for Arlington National Cemetery Expansion",
-      "url": "https://www.justice.gov/opa/pr/appeals-court-affirms-compensation-owed-arlington-national-cemetery-expansion",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Norwalk Man Sentenced to Federal Prison for Role in Bridgeport Kidnapping and Carjacking",
-      "url": "https://www.justice.gov/usao-ct/pr/norwalk-man-sentenced-federal-prison-role-bridgeport-kidnapping-and-carjacking",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "docket"
-     },
-     {
-      "title": "Federal grand jury indicts Attica man for producing child pornography",
-      "url": "https://www.justice.gov/usao-ks/pr/federal-grand-jury-indicts-attica-man-producing-child-pornography",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "docket"
-     },
-     {
-      "title": "An Ohio Valley Man Sentenced for Methamphetamine Offense",
-      "url": "https://www.justice.gov/usao-ndwv/pr/ohio-valley-man-sentenced-methamphetamine-offense",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "docket"
-     },
-     {
-      "title": "Former O.C. Resident Deported from Japan and Arrested on 6-Count Indictment Charging Him with Child Sexual Exploitation Crimes",
-      "url": "https://www.justice.gov/usao-cdca/pr/former-oc-resident-deported-japan-and-arrested-6-count-indictment-charging-him-child",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "docket"
-     },
-     {
-      "title": "Dunlap Man Sentenced to 132 Months in Prison for Attempted Child Enticement and Possession of Child Pornography",
-      "url": "https://www.justice.gov/usao-cdil/pr/dunlap-man-sentenced-132-months-prison-attempted-child-enticement-and-possession-child",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "docket"
-     },
-     {
-      "title": "Portland Repeat Offender Sentenced to Seven Years in Federal Prison for Armed Fentanyl Trafficking",
-      "url": "https://www.justice.gov/usao-or/pr/portland-repeat-offender-sentenced-seven-years-federal-prison-armed-fentanyl-trafficking",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "docket"
-     },
-     {
-      "title": "Gainesville Felon Pleads Guilty to Unlawful Gun Possession",
-      "url": "https://www.justice.gov/usao-ndfl/pr/gainesville-felon-pleads-guilty-unlawful-gun-possession",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "docket"
-     },
-     {
-      "title": "Westmoreland County Resident Charged with Producing and Possessing Child Sexual Abuse Material",
-      "url": "https://www.justice.gov/usao-wdpa/pr/westmoreland-county-resident-charged-producing-and-possessing-child-sexual-abuse",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "docket"
-     },
-     {
-      "title": "Fentanyl Traffickers Whose Conduct Resulted in the Fatal Overdose of a 24-year-old Female Sentenced to Lengthy Prison Terms",
-      "url": "https://www.justice.gov/usao-ndoh/pr/fentanyl-traffickers-whose-conduct-resulted-fatal-overdose-24-year-old-female",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "docket"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -1986,28 +1748,9 @@
    "checked_at": "2026-12-20T06:23:53.577122+00:00",
    "parsed": {
     "today": 0,
-    "window": 2,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "Justice Department Secures Relief from Colorado’s “Algorithmic Discrimination” Law",
-      "url": "https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Appeals Court Affirms Compensation Owed for Arlington National Cemetery Expansion",
-      "url": "https://www.justice.gov/opa/pr/appeals-court-affirms-compensation-owed-arlington-national-cemetery-expansion",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -3866,28 +3609,9 @@
    "checked_at": "2026-12-20T06:23:53.577122+00:00",
    "parsed": {
     "today": 0,
-    "window": 2,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria",
-      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reduce-risk-transfusion-transmitted-malaria",
-      "published_at": "2026-12-23T13:46:30+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Blood Guidances",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/blood-guidances",
-      "published_at": "2026-12-23T13:46:29+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -5281,28 +5005,9 @@
    "checked_at": "2026-12-20T06:23:53.577122+00:00",
    "parsed": {
     "today": 0,
-    "window": 2,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "Unemployment Insurance Weekly Claims Report",
-      "url": "http://www.dol.gov/newsroom/releases/eta/eta20261223",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "US Department of Labor unveils proposal aimed at lowering cost of banking, financial services for American families",
-      "url": "http://www.dol.gov/newsroom/releases/ebsa/ebsa20261223",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -5870,85 +5575,13 @@
    "checked_at": "2026-12-20T06:23:53.577122+00:00",
    "parsed": {
     "today": 0,
-    "window": 9,
+    "window": 1,
     "by_class": {},
     "items": [
      {
       "title": "Statement by President von der Leyen on the violation of the Finnish airspace",
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
       "published_at": "2026-12-25T11:29:43+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Statement by the President of the European Commission, the President of the European Council, the President of France, the Chancellor of Germany, the President of the Council of Ministers of Italy, and the Prime Ministers of Poland and the United Kingdom",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925",
-      "published_at": "2026-12-23T17:33:49+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Daily News 23 / 12 / 2026",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2921",
-      "published_at": "2026-12-23T10:35:26+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU*",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
-      "published_at": "2026-12-23T09:53:25+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Factsheet: Europe chooses science - 2026 in review",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2919",
-      "published_at": "2026-12-23T09:26:54+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Factsheet: A strong Europe in a volatile world",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2918",
-      "published_at": "2026-12-23T09:25:58+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Factsheet: EU Solidarity in action in 2026",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2917",
-      "published_at": "2026-12-23T09:24:33+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Factsheet: A safe, fair and sovereign digital Europe",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2916",
-      "published_at": "2026-12-23T09:23:43+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Factsheet: EU support to European farmers",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2915",
-      "published_at": "2026-12-23T09:22:08+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -5977,40 +5610,13 @@
    "checked_at": "2026-12-20T06:23:53.577122+00:00",
    "parsed": {
     "today": 0,
-    "window": 4,
+    "window": 1,
     "by_class": {},
     "items": [
      {
       "title": "Statement by the Leaders of the European Council, the European Commission, France, Germany, Italy, Poland and the United Kingdom",
       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/",
       "published_at": "2026-12-24T07:55:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures in view of Russia’s destabilising activities",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-in-view-of-russia-s-destabilising-activities/",
-      "published_at": "2026-12-23T11:58:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures against cyber-attacks threatening the Union or its Member States",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-against-cyber-attacks-threatening-the-union-or-its-member-states/",
-      "published_at": "2026-12-23T11:53:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures in view of the situation in the Democratic Republic of the Congo",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-in-view-of-the-situation-in-the-democratic-republic-of-the-congo/",
-      "published_at": "2026-12-23T11:46:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -7711,19 +7317,9 @@
    "checked_at": "2026-12-20T06:23:53.577122+00:00",
    "parsed": {
     "today": 0,
-    "window": 1,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "​The EBA proposes targeted simplification of the EU credit risk framework to enhance efficiency and risk sensitivity while preserving prudential soundness",
-      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-simplification-eu-credit-risk-framework-enhance-efficiency-and-risk",
-      "published_at": "2026-12-23T09:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -7871,19 +7467,9 @@
    "checked_at": "2026-12-20T06:23:53.577122+00:00",
    "parsed": {
     "today": 0,
-    "window": 1,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
-      "url": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
-      "published_at": "2026-12-23T14:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "noise"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -8135,19 +7721,9 @@
    "checked_at": "2026-12-20T06:23:53.577122+00:00",
    "parsed": {
     "today": 0,
-    "window": 1,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "Release of the Bank of Canada’s summary of deliberations",
-      "url": "https://www.bankofcanada.ca/2026/12/release-bank-canada-summary-deliberations-2026-12-23/",
-      "published_at": "2026-12-23T13:30:12+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -8708,19 +8284,9 @@
    "checked_at": "2026-12-20T06:23:53.577122+00:00",
    "parsed": {
     "today": 0,
-    "window": 1,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "Summary of Governing Council deliberations: Fixed announcement date of December 9, 2026",
-      "url": "https://www.bankofcanada.ca/2026/12/summary-of-governing-council-deliberations-fixed-announcement-date-of-december-9-2026/",
-      "published_at": "2026-12-23T13:30:23+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -9314,7 +8880,7 @@
    "checked_at": "2026-12-20T06:23:53.577122+00:00",
    "parsed": {
     "today": 0,
-    "window": 3,
+    "window": 2,
     "by_class": {},
     "items": [
      {
@@ -9330,15 +8896,6 @@
       "title": "Sector lending & deposits summary – Banks Sector lending annual growth rates (Banks) - Reserve Bank of New Zealand",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVzMtWGdvNkIwSGZjQVdkdFp6UU9BMUlBNDlFc01NWXY4SlJCV3hQdm9BSXlTdTJsRzFnOEYwdFUzSFJuWEpySkhkZ3BrRzI2RDlaOG5HeUtGMlpzU2cyT1A2TkdPd0hKc28xZDZIb2M2cm9IbXhTc0VGMmFjalhQdDlSWERPVGJzYktpTVdHaTBXcjY4am1XSGNwdVZOUHNTcGhzQVpZdGUzMUtDazdhR3pSU0xhaVZLWjc3YlBGQXJCakFuRnd1MFRrbHc5dnhaWTN1M3ZvMjBTajRCZEFNRkliU3V1QQ",
       "published_at": "2026-12-23T19:45:48+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Asset quality summary – Banks System NPL ratio - Reserve Bank of New Zealand",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcjNRMTBCOXNLbFpBS3gwNlZQTk8wZ0dWak96WVpJelY5YklQUkRFcmhjRWRkQW1zRXdNM3Q1cmtMX0FRd3VmLVBDdXA2RGV6V3d4MDdhRjVYcVZzZ1laUmRTeEVuME9oRnZpUmlKRmpSQWpxZWYzV3VGcks5V2dXMXQxNjUzaU9fRnNvbXJib1g4WFRvUFN4QnEzcWJUQTdKdzBmOVdPX1BoVzQtcWh2YS1PeVo5cERFMU1RN3FQd0NUek1wMjdZNG1iWDY",
-      "published_at": "2026-12-23T08:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -9471,7 +9028,7 @@
    "checked_at": "2026-12-20T06:23:53.577122+00:00",
    "parsed": {
     "today": 0,
-    "window": 17,
+    "window": 10,
     "by_class": {},
     "items": [
      {
@@ -9559,69 +9116,6 @@
       "title": "Money Market Operations as on December 23, 2026",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247",
       "published_at": "2026-12-24T09:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Treasury Bills: Full Auction Result",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64246",
-      "published_at": "2026-12-23T15:40:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64245",
-      "published_at": "2026-12-23T13:55:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 23, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64244",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Underwriting Auction for sale of Government Securities for ₹33,000 crore on December 24, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64243",
-      "published_at": "2026-12-23T11:25:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 23, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64242",
-      "published_at": "2026-12-23T11:05:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 23, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64241",
-      "published_at": "2026-12-23T10:20:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Money Market Operations as on December 22, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64240",
-      "published_at": "2026-12-23T09:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -9983,19 +9477,9 @@
    "checked_at": "2026-12-20T06:23:53.577122+00:00",
    "parsed": {
     "today": 0,
-    "window": 1,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "【Publication of MSCA Annual Report 2026: Progress and Challenges, etc.】Statement by the Secretary General at a regular press conference (December 23, 2026) | Japan Fair Trade Commission - 公正取引委員会",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85Rld5R0NEcks2ZnVINzhPQXB3a3ZMTmlGV3RBX3dhdG9CUS1GYVFjNEIzZnhEMTh6cEVoRDNxTlA2QXdBQndLSGhGOURtdTl6Z3lyRThFQWVpbXBGVnUwSktxNFBoT0k",
-      "published_at": "2026-12-23T08:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -10305,7 +9789,7 @@
      {
       "title": "2026-12-26 - Web-TV - Web TV: SNB events",
       "url": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "published_at": "2026-12-26T07:15:59+00:00",
+      "published_at": "2026-12-26T18:01:59+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -10759,7 +10243,7 @@
    {
     "title": "2026-12-26 - Web-TV - Web TV: SNB events",
     "url": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-    "published_at": "2026-12-26T07:15:59+00:00",
+    "published_at": "2026-12-26T18:01:59+00:00",
     "document_type": "official_announcement",
     "stage": "requires_semantic_review",
     "new": false,
@@ -10779,33 +10263,10 @@
   ]
  },
  "new_today": {
-  "count": 2,
-  "by_source": {
-   "uk-govuk-consultation_outcome": 1,
-   "jp-meti-index": 1
-  },
-  "by_class": {
-   "routine": 1,
-   "watch": 1
-  },
-  "headlines": [
-   {
-    "title": "FY2025 Energy Supply and Demand Report (Preliminary Report)",
-    "url": "https://www.meti.go.jp/english/press/2026/12/20261218002.html",
-    "published_at": "",
-    "source": "jp-meti-index",
-    "issuer": "Japan Ministry of Economy Trade and Industry",
-    "cls": "watch"
-   },
-   {
-    "title": "Consultation on banning unlicensed gambling sponsorship",
-    "url": "https://www.gov.uk/government/consultations/consultation-on-banning-unlicensed-gambling-sponsorship",
-    "published_at": "2026-12-26T00:01:04+00:00",
-    "source": "uk-govuk-consultation_outcome",
-    "issuer": "Department for Digital, Culture, Media and Sport; Department for Culture, Media and Sport",
-    "cls": "routine"
-   }
-  ]
+  "count": 0,
+  "by_source": {},
+  "by_class": {},
+  "headlines": []
  },
  "href": {
   "pages": "https://sroyaltyy.github.io/fullscan/dashboard/source-board/",

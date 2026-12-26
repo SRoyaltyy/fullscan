@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26T07:18:52.101240+00:00",
+ "generated_at": "2026-12-26T18:08:11.207994+00:00",
  "catalog": {
   "generated_at": "2026-12-20T06:23:53.577122+00:00",
   "channels": 370,
@@ -34,31 +34,25 @@
   }
  },
  "collect": {
-  "generated_at": "2026-12-26T07:18:41.166793+00:00",
+  "generated_at": "2026-12-26T18:08:00.417186+00:00",
   "enabled_sources": 115,
-  "sources_ok": 115,
-  "sources_failed": 0,
+  "sources_ok": 109,
+  "sources_failed": 6,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 1589,
-   "old": 1099,
+   "observed": 1375,
+   "old": 1138,
    "future": 0,
-   "undated": 432,
-   "new": 2,
-   "duplicates": 488
+   "undated": 207,
+   "new": 0,
+   "duplicates": 237
   },
-  "current_dated_documents": 207
+  "current_dated_documents": 137
  },
  "new_today": {
-  "count": 2,
-  "by_source": {
-   "uk-govuk-consultation_outcome": 1,
-   "jp-meti-index": 1
-  },
-  "by_class": {
-   "routine": 1,
-   "watch": 1
-  }
+  "count": 0,
+  "by_source": {},
+  "by_class": {}
  },
  "parsed_today": {
   "count": 2,
@@ -67,7 +61,7 @@
    "watch": 1
   }
  },
- "n_failures": 0,
+ "n_failures": 6,
  "dates": [
   "2026-12-26"
  ],

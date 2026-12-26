@@ -3,8 +3,8 @@
     "title": "2026-12-26 - Web-TV - Web TV: SNB events",
     "url": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
     "native_id": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-    "published_at": "2026-12-26T07:15:59+00:00",
-    "published_raw": "2026-12-26T07:15:59Z",
+    "published_at": "2026-12-26T18:01:59+00:00",
+    "published_raw": "2026-12-26T18:01:59Z",
     "summary": "",
     "source_metadata": {
       "document_type": "official_announcement",
@@ -18,9 +18,33 @@
     "primary_source_id": "ch-snb-b0f42db828",
     "n": 15525,
     "first_seen": "2026-12-11T06:37:48.445702+00:00",
-    "last_seen": "2026-12-26T07:18:41.166793+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
     "source_ids": [
       "ch-snb-b0f42db828"
+    ]
+  },
+  {
+    "title": "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
+    "native_id": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
+    "published_at": "2026-12-24T16:50:00+00:00",
+    "published_raw": "Thu, 24 Dec 2026 16:50:00",
+    "summary": "RBI/DPSS/2026-27/483 CO.DPSS.POLC.No.S991/02-10-005/2026-2027 December 24, 2026 Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026 Table of Contents Chapter I - Preliminary 1. Short Title and Commencement 2. Applicability 3. Definitions Chapter II – Operational Risk Management 4. Storage of Payment System Data 5. Framework for Outsourcing of Payment and Settlement-related Activities 6. Settlement & Default Handling Procedures for Payment System Operators 7. Dispute Resolution Mechanism Chapter III – Takeover / Acquisition of Control, or Sale and Transfer of Payment System Activity 8. Requirement for Prior Approval 9. Requirement of Prior Public Notice 10. Intimation to Reserve Bank Chapter IV – Repeal and Savings Introduction In exercise of the powers conferred by Section 18 read with Section 10(2), Section 23, and Section 24 of the Payment and Settlement Systems (PSS) Act, 2007, the Reserve Bank of India (RBI), being satisfied that it is necessary and expedient in the public interest, hereby consolidates circulars pertaining to payment system operations and issues the Directions hereinafter specified. Chapter I - Preliminary 1. Short Title and Commen",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Reserve Bank of India",
+      "jurisdiction": "IN",
+      "family": "monetary_and_supervisory"
+    },
+    "primary_source_id": "in-rbi-738b09bded",
+    "n": 18647,
+    "first_seen": "2026-12-24T19:32:33.460409+00:00",
+    "last_seen": "2026-12-26T18:08:00.417186+00:00",
+    "source_ids": [
+      "in-rbi-738b09bded"
     ]
   }
 ]

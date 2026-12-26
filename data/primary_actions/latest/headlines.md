@@ -1,7 +1,7 @@
 # Primary-origin action documents
 
-Updated 2026-12-26T07:18:41.166793+00:00. 207 dated documents in the configured 3-day window; 2 newly retained; 488 repeat observations.
-Source health: 115/115 checked successfully. Collection uses zero LLM calls.
+Updated 2026-12-26T18:08:00.417186+00:00. 137 dated documents in the configured 3-day window; 0 newly retained; 237 repeat observations.
+Source health: 109/115 checked successfully. Collection uses zero LLM calls.
 
 Document stage comes from publisher metadata. Proposed rules, bills and announcements are not automatically labelled enacted policy or concrete public actions.
 
@@ -55,15 +55,6 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 ## consultation_response_published
 
 - [Consultation on banning unlicensed gambling sponsorship](https://www.gov.uk/government/consultations/consultation-on-banning-unlicensed-gambling-sponsorship) — Department for Digital, Culture, Media and Sport; Department for Culture, Media and Sport; 2026-12-26T00:01:04+00:00
-- [UK National Radon Action Plan: second edition draft](https://www.gov.uk/government/consultations/uk-national-radon-action-plan-second-edition-draft) — UK Health Security Agency; 2026-12-23T09:30:01+00:00
-
-## decision_published
-
-- [Fishing opportunities for British fishing boats: determinations published in 2026](https://www.gov.uk/government/publications/fishing-opportunities-for-british-fishing-boats-determinations-published-in-2026) — Department for Environment, Food & Rural Affairs; 2026-12-23T13:00:05+00:00
-- [Company Names Tribunal decision: Oracle Group Investment Ltd](https://www.gov.uk/government/publications/company-names-tribunal-decision-oracle-group-investment-ltd) — Company Names Tribunal; 2026-12-23T07:28:47+00:00
-- [Company Names Tribunal decision: HCA Healthcare Services (UK) Limited](https://www.gov.uk/government/publications/company-names-tribunal-decision-hca-healthcare-services-uk-limited) — Company Names Tribunal; 2026-12-23T07:28:38+00:00
-- [Company Names Tribunal undefended decisions and orders](https://www.gov.uk/government/publications/company-names-tribunal-undefended-decisions-and-orders) — Company Names Tribunal; 2026-12-23T07:28:25+00:00
-- [Company Names Tribunal decision: Avivas Asset Management UK Ltd](https://www.gov.uk/government/publications/company-names-tribunal-decision-avivas-asset-management-uk-ltd) — Company Names Tribunal; 2026-12-23T07:28:17+00:00
 
 ## legislative_document_published
 
@@ -120,17 +111,6 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [H.R. 11572 (IH) - No China in Index Funds Act](https://www.govinfo.gov/app/details/BILLS-119hr11572ih) — Congressional Bills; 2026-12-24T07:18:07+00:00
 - [H.R. 11574 (IH) - Ending Pay-to-Play Contracting Act](https://www.govinfo.gov/app/details/BILLS-119hr11574ih) — Congressional Bills; 2026-12-24T07:18:07+00:00
 - [H.R. 11578 (IH) - Next-Gen Tools for Wildfire Resilience Act](https://www.govinfo.gov/app/details/BILLS-119hr11578ih) — Congressional Bills; 2026-12-24T07:18:07+00:00
-- [H.R. 11498 (IH) - Creating Positive College Campus Racial Climates Act](https://www.govinfo.gov/app/details/BILLS-119hr11498ih) — Congressional Bills; 2026-12-23T12:01:04+00:00
-- [H.R. 11408 (IH) - National Nature Assessment Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11408ih) — Congressional Bills; 2026-12-23T12:01:04+00:00
-- [H.R. 11405 (IH) - To amend the Internal Revenue Code of 1986 to authorize the redisclosure of certain tax information related to education loans to the Congressional Budget Office, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-119hr11405ih) — Congressional Bills; 2026-12-23T12:01:04+00:00
-- [H.R. 11406 (IH) - International Artificial Intelligence Safety Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11406ih) — Congressional Bills; 2026-12-23T12:01:04+00:00
-- [H.R. 11552 (IH) - Tribal Family Fairness Act](https://www.govinfo.gov/app/details/BILLS-119hr11552ih) — Congressional Bills; 2026-12-23T12:01:04+00:00
-- [H.R. 11407 (IH) - Social Security Overpayment Fairness Act](https://www.govinfo.gov/app/details/BILLS-119hr11407ih) — Congressional Bills; 2026-12-23T12:01:04+00:00
-- [H.R. 11526 (IH) - Protecting Access to Therapy for Higher Education Students Act](https://www.govinfo.gov/app/details/BILLS-119hr11526ih) — Congressional Bills; 2026-12-23T12:01:04+00:00
-- [H.R. 11562 (IH) - Coverage Reciprocity for Pediatric Oncology Services Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11562ih) — Congressional Bills; 2026-12-23T12:01:04+00:00
-- [H.R. 11561 (IH) - Good Samaritan Health Professionals Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11561ih) — Congressional Bills; 2026-12-23T12:01:04+00:00
-- [H.R. 11499 (IH) - To amend title 5, United States Code, to allow certain individuals with a sudden, severe illness to continue life insurance under chapter 87 of such title in retirement, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-119hr11499ih) — Congressional Bills; 2026-12-23T12:01:04+00:00
-- [H.R. 11497 (IH) - Federal AI Regulator Act](https://www.govinfo.gov/app/details/BILLS-119hr11497ih) — Congressional Bills; 2026-12-23T12:01:03+00:00
 
 ## presidential_document_published
 
@@ -143,7 +123,7 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 
 ## requires_semantic_review
 
-- [2026-12-26 - Web-TV - Web TV: SNB events](https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10) — Swiss National Bank; 2026-12-26T07:15:59+00:00
+- [2026-12-26 - Web-TV - Web TV: SNB events](https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10) — Swiss National Bank; 2026-12-26T18:01:59+00:00
 - [Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256) — Reserve Bank of India; 2026-12-25T17:00:00+00:00
 - [UK statement in support of Finland](https://www.gov.uk/government/news/statement-in-support-of-finland) — Foreign, Commonwealth & Development Office; 2026-12-25T16:41:00+00:00
 - [Statement by President von der Leyen on the violation of the Finnish airspace](https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927) — European Commission press and decisions; 2026-12-25T11:29:43+00:00
@@ -176,59 +156,6 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [PROTECTING THE INTEGRITY OF THE SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM](https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/) — White House presidential actions; 2026-12-23T22:47:08+00:00
 - [Sector lending summary – Banks & NBLIs Sector lending annual growth rates (Banks & NBLIs) - Reserve Bank of New Zealand](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMUN4VXowZm5XUTVYdjg0UjE4LWtjemJ6WjBCSGJtMnJjTmM4YUprcnA3QkdlSjhjQ2hBZXBVWjVobG8zUjlIZG90X1ZrQ1J5M3M3bFl0WjA5dTNxUmtKeXpYc291VnZxbF9pdVlfZHFvcFBiUGZrZ2kxVjBxVEo5NHZld2dpMzdoRGNlRzQwa1YxTmkwWURDSzJBQW5HV1h3cm5OV3BwYlNjMzkwWU5MN0ttSmppQkRlOXhBQTVZdmFMN0NpYXoxcmpYaDd4cG9ZTE1XVGJHdEFUUQ) — Reserve Bank of New Zealand (official-site news mirror); 2026-12-23T20:16:08+00:00
 - [Sector lending & deposits summary – Banks Sector lending annual growth rates (Banks) - Reserve Bank of New Zealand](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVzMtWGdvNkIwSGZjQVdkdFp6UU9BMUlBNDlFc01NWXY4SlJCV3hQdm9BSXlTdTJsRzFnOEYwdFUzSFJuWEpySkhkZ3BrRzI2RDlaOG5HeUtGMlpzU2cyT1A2TkdPd0hKc28xZDZIb2M2cm9IbXhTc0VGMmFjalhQdDlSWERPVGJzYktpTVdHaTBXcjY4am1XSGNwdVZOUHNTcGhzQVpZdGUzMUtDazdhR3pSU0xhaVZLWjc3YlBGQXJCakFuRnd1MFRrbHc5dnhaWTN1M3ZvMjBTajRCZEFNRkliU3V1QQ) — Reserve Bank of New Zealand (official-site news mirror); 2026-12-23T19:45:48+00:00
-- [Statement by the President of the European Commission, the President of the European Council, the President of France, the Chancellor of Germany, the President of the Council of Ministers of Italy, and the Prime Ministers of Poland and the United Kingdom](https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925) — European Commission press and decisions; 2026-12-23T17:33:49+00:00
-- [Treasury Bills: Full Auction Result](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64246) — Reserve Bank of India; 2026-12-23T15:40:00+00:00
-- [Product Safety Report: Owlet Baby Monitors OC1A, OC2A, and OC3A (2612-0208)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-owlet-baby-monitors-oc1a-oc2a-and-oc3a-2612-0208) — Office for Product Safety and Standards; 2026-12-23T15:24:33+00:00
-- [Product Safety Report: Feytory Cordless Chainsaw (2611-0041)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-feytory-cordless-chainsaw-2611-0041) — Office for Product Safety and Standards; 2026-12-23T14:58:30+00:00
-- [Product Recall: Mountain Warehouse Exodus Kids Softshell Jacket (2612-0119)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-mountain-warehouse-exodus-kids-softshell-jacket-2612-0119) — Office for Product Safety and Standards; 2026-12-23T14:54:12+00:00
-- [Minutes of the Meeting of the Court of Directors held on 22 October 2026](https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026) — Bank of England; 2026-12-23T14:00:00+00:00
-- [91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64245) — Reserve Bank of India; 2026-12-23T13:55:00+00:00
-- [Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria](http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reduce-risk-transfusion-transmitted-malaria) — Food and Drug Administration — What's New: Vaccines, Blood and Biologics; 2026-12-23T13:46:30+00:00
-- [Blood Guidances](http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/blood-guidances) — Food and Drug Administration — What's New: Vaccines, Blood and Biologics; 2026-12-23T13:46:29+00:00
-- [Summary of Governing Council deliberations: Fixed announcement date of December 9, 2026](https://www.bankofcanada.ca/2026/12/summary-of-governing-council-deliberations-fixed-announcement-date-of-december-9-2026/) — Bank of Canada — Summary of deliberations; 2026-12-23T13:30:23+00:00
-- [Release of the Bank of Canada’s summary of deliberations](https://www.bankofcanada.ca/2026/12/release-bank-canada-summary-deliberations-2026-12-23/) — Bank of Canada — Press; 2026-12-23T13:30:12+00:00
-- [Unemployment Insurance Weekly Claims Report](http://www.dol.gov/newsroom/releases/eta/eta20261223) — Department of Labor; 2026-12-23T12:00:00+00:00
-- [US Department of Labor unveils proposal aimed at lowering cost of banking, financial services for American families](http://www.dol.gov/newsroom/releases/ebsa/ebsa20261223) — Department of Labor; 2026-12-23T12:00:00+00:00
-- [Two Brockton Men Sentenced to Nine Years in Prison for Role in Violent Shootout](https://www.justice.gov/usao-ma/pr/two-brockton-men-sentenced-nine-years-prison-role-violent-shootout) — Department of Justice; 2026-12-23T12:00:00+00:00
-- [Minnesota Man Pleads Guilty to $3.4 Million Conspiracy to Defraud Medicaid Housing Services Program](https://www.justice.gov/usao-mn/pr/minnesota-man-pleads-guilty-34-million-conspiracy-defraud-medicaid-housing-services) — Department of Justice; 2026-12-23T12:00:00+00:00
-- [Norwalk Man Sentenced to Federal Prison for Role in Bridgeport Kidnapping and Carjacking](https://www.justice.gov/usao-ct/pr/norwalk-man-sentenced-federal-prison-role-bridgeport-kidnapping-and-carjacking) — Department of Justice; 2026-12-23T12:00:00+00:00
-- [Convictions through Guilty Pleas and Sentencings in Homeland Security Task Force (HSTF) Prosecutions (December 7 through December 18, 2026)](https://www.justice.gov/usao-pr/pr/convictions-through-guilty-pleas-and-sentencings-homeland-security-task-force-hstf-19) — Department of Justice; 2026-12-23T12:00:00+00:00
-- [Former Indianapolis Daycare Operator Sentenced to Federal Prison for Government Program Fraud](https://www.justice.gov/usao-sdin/pr/former-indianapolis-daycare-operator-sentenced-federal-prison-government-program-fraud) — Department of Justice; 2026-12-23T12:00:00+00:00
-- [Federal grand jury indicts Attica man for producing child pornography](https://www.justice.gov/usao-ks/pr/federal-grand-jury-indicts-attica-man-producing-child-pornography) — Department of Justice; 2026-12-23T12:00:00+00:00
-- [An Ohio Valley Man Sentenced for Methamphetamine Offense](https://www.justice.gov/usao-ndwv/pr/ohio-valley-man-sentenced-methamphetamine-offense) — Department of Justice; 2026-12-23T12:00:00+00:00
-- [Hartford Men Charged with Trafficking Narcotics through the U.S. Mail from Puerto Rico](https://www.justice.gov/usao-ct/pr/hartford-men-charged-trafficking-narcotics-through-us-mail-puerto-rico) — Department of Justice; 2026-12-23T12:00:00+00:00
-- [Alleged alien smuggler indicted after 80-mph pursuit leaves passenger seriously injured](https://www.justice.gov/usao-sdtx/pr/alleged-alien-smuggler-indicted-after-80-mph-pursuit-leaves-passenger-seriously) — Department of Justice; 2026-12-23T12:00:00+00:00
-- [Former O.C. Resident Deported from Japan and Arrested on 6-Count Indictment Charging Him with Child Sexual Exploitation Crimes](https://www.justice.gov/usao-cdca/pr/former-oc-resident-deported-japan-and-arrested-6-count-indictment-charging-him-child) — Department of Justice; 2026-12-23T12:00:00+00:00
-- [Washington Man Pleads Guilty to Harassing Endangered Hawaiian Monk Seal by Hurling Large Rock at Its Head](https://www.justice.gov/usao-hi/pr/washington-man-pleads-guilty-harassing-endangered-hawaiian-monk-seal-hurling-large-rock) — Department of Justice; 2026-12-23T12:00:00+00:00
-- [Dunlap Man Sentenced to 132 Months in Prison for Attempted Child Enticement and Possession of Child Pornography](https://www.justice.gov/usao-cdil/pr/dunlap-man-sentenced-132-months-prison-attempted-child-enticement-and-possession-child) — Department of Justice; 2026-12-23T12:00:00+00:00
-- [Justice Department Secures Relief from Colorado’s “Algorithmic Discrimination” Law](https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law) — Department of Justice; 2026-12-23T12:00:00+00:00
-- [Portland Repeat Offender Sentenced to Seven Years in Federal Prison for Armed Fentanyl Trafficking](https://www.justice.gov/usao-or/pr/portland-repeat-offender-sentenced-seven-years-federal-prison-armed-fentanyl-trafficking) — Department of Justice; 2026-12-23T12:00:00+00:00
-- [Former Pensacola Resident Pleads Guilty to Stealing & Laundering Federal Funds](https://www.justice.gov/usao-ndfl/pr/former-pensacola-resident-pleads-guilty-stealing-laundering-federal-funds) — Department of Justice; 2026-12-23T12:00:00+00:00
-- [Gainesville Felon Pleads Guilty to Unlawful Gun Possession](https://www.justice.gov/usao-ndfl/pr/gainesville-felon-pleads-guilty-unlawful-gun-possession) — Department of Justice; 2026-12-23T12:00:00+00:00
-- [Westmoreland County Resident Charged with Producing and Possessing Child Sexual Abuse Material](https://www.justice.gov/usao-wdpa/pr/westmoreland-county-resident-charged-producing-and-possessing-child-sexual-abuse) — Department of Justice; 2026-12-23T12:00:00+00:00
-- [Three Philadelphia Men Indicted in Elder Fraud Scheme That Targeted More Than 150 Area Victims](https://www.justice.gov/usao-edpa/pr/three-philadelphia-men-indicted-elder-fraud-scheme-targeted-more-150-area-victims) — Department of Justice; 2026-12-23T12:00:00+00:00
-- [Appeals Court Affirms Compensation Owed for Arlington National Cemetery Expansion](https://www.justice.gov/opa/pr/appeals-court-affirms-compensation-owed-arlington-national-cemetery-expansion) — Department of Justice; 2026-12-23T12:00:00+00:00
-- [Indian national sentenced for elderly fraud scheme while in prison](https://www.justice.gov/usao-sdtx/pr/indian-national-sentenced-elderly-fraud-scheme-while-prison) — Department of Justice; 2026-12-23T12:00:00+00:00
-- [Fentanyl Traffickers Whose Conduct Resulted in the Fatal Overdose of a 24-year-old Female Sentenced to Lengthy Prison Terms](https://www.justice.gov/usao-ndoh/pr/fentanyl-traffickers-whose-conduct-resulted-fatal-overdose-24-year-old-female) — Department of Justice; 2026-12-23T12:00:00+00:00
-- [Las Vegas Man Indicted for Sex Trafficking of a Wisconsin Minor](https://www.justice.gov/usao-edwi/pr/las-vegas-man-indicted-sex-trafficking-wisconsin-minor) — Department of Justice; 2026-12-23T12:00:00+00:00
-- [Result of the Overnight Variable Rate Repo (VRR) auction held on December 23, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64244) — Reserve Bank of India; 2026-12-23T12:00:00+00:00
-- [Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures in view of Russia’s destabilising activities](https://www.consilium.europa.eu/en/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-in-view-of-russia-s-destabilising-activities/) — Council of the European Union; 2026-12-23T11:58:00+00:00
-- [Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures against cyber-attacks threatening the Union or its Member States](https://www.consilium.europa.eu/en/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-against-cyber-attacks-threatening-the-union-or-its-member-states/) — Council of the European Union; 2026-12-23T11:53:00+00:00
-- [Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures in view of the situation in the Democratic Republic of the Congo](https://www.consilium.europa.eu/en/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-in-view-of-the-situation-in-the-democratic-republic-of-the-congo/) — Council of the European Union; 2026-12-23T11:46:00+00:00
-- [Underwriting Auction for sale of Government Securities for ₹33,000 crore on December 24, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64243) — Reserve Bank of India; 2026-12-23T11:25:00+00:00
-- [RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 23, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64242) — Reserve Bank of India; 2026-12-23T11:05:00+00:00
-- [Daily News 23 / 12 / 2026](https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2921) — European Commission press and decisions; 2026-12-23T10:35:26+00:00
-- [Result of the 14-day Variable Rate Repo (VRR) auction held on December 23, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64241) — Reserve Bank of India; 2026-12-23T10:20:00+00:00
-- [Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU*](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920) — European Commission press and decisions; 2026-12-23T09:53:25+00:00
-- [Factsheet: Europe chooses science - 2026 in review](https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2919) — European Commission press and decisions; 2026-12-23T09:26:54+00:00
-- [Factsheet: A strong Europe in a volatile world](https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2918) — European Commission press and decisions; 2026-12-23T09:25:58+00:00
-- [Factsheet: EU Solidarity in action in 2026](https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2917) — European Commission press and decisions; 2026-12-23T09:24:33+00:00
-- [Factsheet: A safe, fair and sovereign digital Europe](https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2916) — European Commission press and decisions; 2026-12-23T09:23:43+00:00
-- [Factsheet: EU support to European farmers](https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2915) — European Commission press and decisions; 2026-12-23T09:22:08+00:00
-- [​The EBA proposes targeted simplification of the EU credit risk framework to enhance efficiency and risk sensitivity while preserving prudential soundness](https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-simplification-eu-credit-risk-framework-enhance-efficiency-and-risk) — European Banking Authority; 2026-12-23T09:00:00+00:00
-- [Money Market Operations as on December 22, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64240) — Reserve Bank of India; 2026-12-23T09:00:00+00:00
-- [【Publication of MSCA Annual Report 2026: Progress and Challenges, etc.】Statement by the Secretary General at a regular press conference (December 23, 2026) | Japan Fair Trade Commission - 公正取引委員会](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85Rld5R0NEcks2ZnVINzhPQXB3a3ZMTmlGV3RBX3dhdG9CUS1GYVFjNEIzZnhEMTh6cEVoRDNxTlA2QXdBQndLSGhGOURtdTl6Z3lyRThFQWVpbXBGVnUwSktxNFBoT0k) — Japan Fair Trade Commission (official-site news mirror); 2026-12-23T08:00:00+00:00
-- [Asset quality summary – Banks System NPL ratio - Reserve Bank of New Zealand](https://news.google.com/rss/articles/CBMizAFBVV95cUxQcjNRMTBCOXNLbFpBS3gwNlZQTk8wZ0dWak96WVpJelY5YklQUkRFcmhjRWRkQW1zRXdNM3Q1cmtMX0FRd3VmLVBDdXA2RGV6V3d4MDdhRjVYcVZzZ1laUmRTeEVuME9oRnZpUmlKRmpSQWpxZWYzV3VGcks5V2dXMXQxNjUzaU9fRnNvbXJib1g4WFRvUFN4QnEzcWJUQTdKdzBmOVdPX1BoVzQtcWh2YS1PeVo5cERFMU1RN3FQd0NUek1wMjdZNG1iWDY) — Reserve Bank of New Zealand (official-site news mirror); 2026-12-23T08:00:00+00:00
 
 ## Source failures and coverage warnings
 
@@ -236,11 +163,11 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - us-govinfo-bills: unchanged; feed_at_capacity_in_requested_window; snapshots may miss overflow
 - us-congress-1214972404: ok; stale_feed_outside_requested_window
 - us-supreme-court-index: unchanged; stale_feed_outside_requested_window
-- us-sec-8940dd7737: unchanged; stale_feed_outside_requested_window
+- us-sec-8940dd7737: ok; stale_feed_outside_requested_window
 - us-sec-2476f14c28: ok; stale_feed_outside_requested_window
-- us-ftc-58b0383166: ok; stale_feed_outside_requested_window
-- us-ftc-ebb4359fb7: ok; stale_feed_outside_requested_window
-- us-ftc-62f72b4a5d: ok; stale_feed_outside_requested_window
+- us-ftc-58b0383166: blocked; 
+- us-ftc-ebb4359fb7: blocked; 
+- us-ftc-62f72b4a5d: blocked; 
 - us-ofac-index: unchanged; tier3_reader_zero_matches; tier3_reader_zero_matches; HTML selector matched no publication links; not healthy zero activity
 - us-ustr-index: ok; stale_feed_outside_requested_window
 - us-fed-a12cd46677: ok; stale_feed_outside_requested_window
@@ -255,12 +182,14 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - us-fdic-index: ok; stale_feed_outside_requested_window
 - us-occ-6f63126133: ok; stale_feed_outside_requested_window
 - us-cftc-fda5c3631d: ok; stale_feed_outside_requested_window
-- us-fda-1a1096082f: unchanged; stale_feed_outside_requested_window
-- us-fda-2d9c4fc2f9: unchanged; stale_feed_outside_requested_window
+- us-fda-1a1096082f: ok; stale_feed_outside_requested_window
+- us-fda-2d9c4fc2f9: ok; stale_feed_outside_requested_window
 - us-fda-3eaddf14de: ok; stale_feed_outside_requested_window
-- us-fda-00e9311ef2: unchanged; stale_feed_outside_requested_window
+- us-fda-00e9311ef2: ok; stale_feed_outside_requested_window
 - us-fda-5696b24295: ok; stale_feed_outside_requested_window
-- us-osha-d8e445af0b: ok; stale_feed_outside_requested_window
+- us-fda-03f7703006: ok; stale_feed_outside_requested_window
+- us-dol-99f477805a: ok; stale_feed_outside_requested_window
+- us-osha-d8e445af0b: blocked; 
 - us-nlrb-3db5e72bf9: ok; stale_feed_outside_requested_window
 - us-nlrb-7c63020d7d: ok; stale_feed_outside_requested_window
 - us-fmc-fe8f0538ae: unchanged; stale_feed_outside_requested_window
@@ -268,15 +197,20 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - us-ca-oal-c1209cfd66: unchanged; stale_feed_outside_requested_window
 - eu-court-1433471e58: ok; stale_feed_outside_requested_window
 - eu-ecb-fb5fd59aed: ok; stale_feed_outside_requested_window
-- ca-boc-4aa19b2183: ok; stale_feed_outside_requested_window
-- ca-boc-1f26bb2971: unchanged; stale_feed_outside_requested_window
+- eu-eba-60bdc59843: ok; stale_feed_outside_requested_window
+- uk-boe-4feb372611: ok; stale_feed_outside_requested_window
+- ca-boc-4aa19b2183: unchanged; stale_feed_outside_requested_window
+- ca-boc-1f26bb2971: ok; stale_feed_outside_requested_window
+- ca-boc-30d6d14378: ok; stale_feed_outside_requested_window
 - ca-boc-4192a605ae: ok; stale_feed_outside_requested_window
-- ca-boc-5cc0603f1f: ok; stale_feed_outside_requested_window
-- ca-boc-1c9979e6ac: unchanged; stale_feed_outside_requested_window
-- ca-boc-e24c58f2d0: ok; stale_feed_outside_requested_window
+- ca-boc-5cc0603f1f: unchanged; stale_feed_outside_requested_window
+- ca-boc-1c9979e6ac: ok; stale_feed_outside_requested_window
+- ca-boc-e24c58f2d0: unchanged; stale_feed_outside_requested_window
 - ca-boc-cffefa81f7: ok; stale_feed_outside_requested_window
 - ca-boc-a5cb9e38c1: ok; stale_feed_outside_requested_window
 - au-rba-9e35f5f8d1: unchanged; stale_feed_outside_requested_window
+- jp-meti-index: blocked; 
+- jp-jftc-gnews: ok; stale_feed_outside_requested_window
 - ch-snb-4a868c4407: ok; stale_feed_outside_requested_window
 - se-riksbank-8ea6f8481e: ok; stale_feed_outside_requested_window
 - no-norges-5079edc79e: ok; stale_feed_outside_requested_window
@@ -284,7 +218,7 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - de-bundesbank-e5b1c4a067: ok; stale_feed_outside_requested_window
 - de-bundesbank-617511c682: ok; stale_feed_outside_requested_window
 - de-bundesbank-fe89ad3ac9: ok; stale_feed_outside_requested_window
-- io-wto-497f28e20d: ok; stale_feed_outside_requested_window
+- io-wto-497f28e20d: fetch_failed; 
 - io-bis-8d1fbea6ca: ok; stale_feed_outside_requested_window
 - io-bis-b3dfd5b7aa: ok; stale_feed_outside_requested_window
 - io-bis-140216a5b6: ok; stale_feed_outside_requested_window
