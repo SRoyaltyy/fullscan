@@ -1,28 +1,27 @@
 {
- "date": "2026-12-26",
- "generated_at": "2026-12-26T18:08:11.207994+00:00",
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T07:19:52.132290+00:00",
  "catalog": {
-  "generated_at": "2026-12-20T06:23:53.577122+00:00",
-  "channels": 370,
-  "enabled": 115,
-  "verified_ok": 107,
+  "generated_at": "2026-12-27T07:17:59.818740+00:00",
+  "channels": 318,
+  "enabled": 106,
+  "verified_ok": 97,
   "by_adapter": {
-   "federal_register": 1,
    "hkma_press": 1,
    "govuk_search": 9,
-   "rss": 91,
+   "rss": 83,
    "html_index": 11,
    "google_news_rss": 2
   },
   "by_jurisdiction": {
-   "US": 62,
+   "US": 54,
    "UK": 11,
    "CA": 11,
    "EU": 7,
    "DE": 4,
-   "INT": 4,
    "AU": 3,
    "JP": 3,
+   "INT": 3,
    "IN": 2,
    "CH": 2,
    "HK": 1,
@@ -34,20 +33,20 @@
   }
  },
  "collect": {
-  "generated_at": "2026-12-26T18:08:00.417186+00:00",
-  "enabled_sources": 115,
-  "sources_ok": 109,
-  "sources_failed": 6,
+  "generated_at": "2026-12-27T07:19:41.046252+00:00",
+  "enabled_sources": 106,
+  "sources_ok": 105,
+  "sources_failed": 1,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 1375,
-   "old": 1138,
+   "observed": 1376,
+   "old": 1116,
    "future": 0,
-   "undated": 207,
+   "undated": 236,
    "new": 0,
-   "duplicates": 237
+   "duplicates": 260
   },
-  "current_dated_documents": 137
+  "current_dated_documents": 86
  },
  "new_today": {
   "count": 0,
@@ -55,16 +54,15 @@
   "by_class": {}
  },
  "parsed_today": {
-  "count": 2,
+  "count": 1,
   "by_class": {
-   "routine": 1,
    "watch": 1
   }
  },
- "n_failures": 6,
+ "n_failures": 1,
  "dates": [
-  "2026-12-26"
+  "2026-12-27"
  ],
- "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2026-12-26.json",
+ "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2026-12-27.json",
  "pages": "https://sroyaltyy.github.io/fullscan/dashboard/source-board/"
 }

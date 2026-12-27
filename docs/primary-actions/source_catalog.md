@@ -1,19 +1,19 @@
 # Primary-origin source catalog
 
-Verified 2026-12-20T06:23:53.577122+00:00. 1993 institution records; 115 enabled publication channels out of 370 checked candidates.
+Verified 2026-12-27T07:17:59.818740+00:00. 1993 institution records; 106 enabled publication channels out of 318 checked candidates.
 
 Institution records include historical/closed bodies and shared portals. This is a maintained coverage catalog, not an exhaustive worldwide directory. Disabled/blocked channels remain visible below.
 
 | Institution / publication channel | Jurisdiction | Family | Adapter | Enabled | Verification |
 |---|---|---|---|---|---|
-| Federal Register issuing agencies | US | rules_notices_and_presidential_documents | [federal_register](https://www.federalregister.gov/api/v1/documents.json) | True | ok |
+| Federal Register issuing agencies | US | rules_notices_and_presidential_documents | [federal_register](https://www.federalregister.gov/api/v1/documents.json) | False | invalid_feed_or_network_error |
 | Hong Kong Monetary Authority official press releases | HK | monetary_and_supervisory | [hkma_press](https://api.hkma.gov.hk/public/press-releases) | True | ok |
-| GOV.UK decision | UK | typed_government_documents | [govuk_search](https://www.gov.uk/api/search.json) | True | ok |
-| GOV.UK regulation | UK | typed_government_documents | [govuk_search](https://www.gov.uk/api/search.json) | True | ok |
+| GOV.UK decision | UK | typed_government_documents | [govuk_search](https://www.gov.uk/api/search.json) | True | valid_empty |
+| GOV.UK regulation | UK | typed_government_documents | [govuk_search](https://www.gov.uk/api/search.json) | True | valid_empty |
 | GOV.UK statutory instrument | UK | typed_government_documents | [govuk_search](https://www.gov.uk/api/search.json) | True | valid_empty |
 | GOV.UK consultation outcome | UK | typed_government_documents | [govuk_search](https://www.gov.uk/api/search.json) | True | ok |
-| GOV.UK government response | UK | typed_government_documents | [govuk_search](https://www.gov.uk/api/search.json) | True | valid_empty |
-| GOV.UK medical safety alert | UK | typed_government_documents | [govuk_search](https://www.gov.uk/api/search.json) | True | ok |
+| GOV.UK government response | UK | typed_government_documents | [govuk_search](https://www.gov.uk/api/search.json) | True | ok |
+| GOV.UK medical safety alert | UK | typed_government_documents | [govuk_search](https://www.gov.uk/api/search.json) | True | valid_empty |
 | GOV.UK drug safety update | UK | typed_government_documents | [govuk_search](https://www.gov.uk/api/search.json) | True | valid_empty |
 | GOV.UK product safety alert report recall | UK | typed_government_documents | [govuk_search](https://www.gov.uk/api/search.json) | True | ok |
 | GOV.UK international treaty | UK | typed_government_documents | [govuk_search](https://www.gov.uk/api/search.json) | True | valid_empty |
@@ -25,11 +25,6 @@ Institution records include historical/closed bodies and shared portals. This is
 | Congressional Reports | US | legislative_and_presidential_documents | [rss](https://www.govinfo.gov/rss/crpt.xml) | True | ok |
 | White House presidential actions | US | executive_instruments | [rss](https://www.whitehouse.gov/presidential-actions/feed/) | True | ok |
 | Congress.gov legislative status | US | legislative_procedure | [rss](https://www.congress.gov/rss/presented-to-president.xml) | True | ok |
-| Congress.gov legislative status — Get RSS | US | legislative_procedure | [rss](https://www.congress.gov/rss/notification.xml) | True | ok |
-| Congress.gov legislative status — Get RSS | US | legislative_procedure | [rss](https://www.congress.gov/rss/most-viewed-bills.xml) | True | ok |
-| Congress.gov legislative status — Get RSS | US | legislative_procedure | [rss](https://www.congress.gov/rss/house-floor-today.xml) | True | valid_empty |
-| Congress.gov legislative status — Get RSS | US | legislative_procedure | [rss](https://www.congress.gov/rss/senate-floor-today.xml) | True | valid_empty |
-| Congress.gov legislative status — Get RSS | US | legislative_procedure | [rss](https://blogs.loc.gov/law/feed/) | False | ok; reference data, research, speeches or commentary |
 | Supreme Court opinions and orders | US | judicial_decisions | [html_index](https://www.supremecourt.gov/opinions/slipopinion/26) | True | ok |
 | Securities and Exchange Commission | US | enforcement_and_market_rules | [rss](https://www.sec.gov/news/pressreleases.rss) | True | ok |
 | Securities and Exchange Commission | US | enforcement_and_market_rules | [rss](https://www.sec.gov/enforcement-litigation/litigation-releases/rss) | True | ok |
@@ -38,12 +33,12 @@ Institution records include historical/closed bodies and shared portals. This is
 | Federal Trade Commission — Press Releases | US | competition_and_enforcement | [rss](https://www.ftc.gov/feeds/press-release.xml) | True | ok |
 | Federal Trade Commission — Competition Press Releases | US | competition_and_enforcement | [rss](https://www.ftc.gov/feeds/press-release-competition.xml) | True | ok |
 | Federal Trade Commission — Consumer Protection Press Releases | US | competition_and_enforcement | [rss](https://www.ftc.gov/feeds/press-release-consumer-protection.xml) | True | ok |
-| Federal Trade Commission — HSR Early Termination Notices | US | competition_and_enforcement | [rss](https://www.ftc.gov/feeds/hsr-early-termination-notices.xml) | False | blocked |
+| Federal Trade Commission — HSR Early Termination Notices | US | competition_and_enforcement | [rss](https://www.ftc.gov/feeds/hsr-early-termination-notices.xml) | True | ok |
 | Federal Trade Commission — Consumer Blog | US | competition_and_enforcement | [rss](https://www.consumer.ftc.gov/blog/gd-rss.xml) | False | ok; reference data, research, speeches or commentary |
 | Federal Trade Commission — Business Blog | US | competition_and_enforcement | [rss](https://www.ftc.gov/feeds/blog-business.xml) | False | ok; reference data, research, speeches or commentary |
-| Federal Trade Commission — Competition Matters Blog | US | competition_and_enforcement | [rss](https://www.ftc.gov/feeds/blog-competition-matters.xml) | False | blocked; reference data, research, speeches or commentary |
-| Federal Trade Commission — Data Spotlight | US | competition_and_enforcement | [rss](https://www.ftc.gov/feeds/data-spotlight.xml) | False | blocked |
-| Federal Trade Commission — Inspector General Releases and Reports | US | competition_and_enforcement | [rss](https://www.ftc.gov/feeds/oig-reports-press-releases.xml) | False | blocked |
+| Federal Trade Commission — Competition Matters Blog | US | competition_and_enforcement | [rss](https://www.ftc.gov/feeds/blog-competition-matters.xml) | False | ok; reference data, research, speeches or commentary |
+| Federal Trade Commission — Data Spotlight | US | competition_and_enforcement | [rss](https://www.ftc.gov/feeds/data-spotlight.xml) | True | ok |
+| Federal Trade Commission — Inspector General Releases and Reports | US | competition_and_enforcement | [rss](https://www.ftc.gov/feeds/oig-reports-press-releases.xml) | True | valid_empty |
 | Department of Justice | US | judicial_and_enforcement | [rss](https://www.justice.gov/news/rss) | True | ok |
 | Department of Justice — RSS Feed | US | judicial_and_enforcement | [rss](https://www.justice.gov/news/rss?m=1) | True | ok |
 | Treasury Office of Foreign Assets Control | US | sanctions_and_access | [html_index](https://ofac.treasury.gov/recent-actions) | True | ok |
@@ -69,7 +64,7 @@ Institution records include historical/closed bodies and shared portals. This is
 | Federal Reserve Board — Governor Christopher J. Waller | US | monetary_operations | [rss](https://www.federalreserve.gov/feeds/s_t_waller.xml) | False | ok; Fed research, speeches/testimony or reference data; policy releases remain enabled |
 | Federal Reserve Board — Credit and Liquidity Programs and the Balance Sheet | US | monetary_operations | [rss](https://www.federalreserve.gov/feeds/clp.xml) | False | ok; Fed research, speeches/testimony or reference data; policy releases remain enabled |
 | Federal Reserve Board — Current Frequently Asked Questions | US | monetary_operations | [rss](https://www.federalreserve.gov/feeds/currentfaqs.xml) | False | ok; Fed research, speeches/testimony or reference data; policy releases remain enabled |
-| Federal Reserve Board — Office of Inspector General | US | monetary_operations | [rss](https://oig.federalreserve.gov/feeds/oig.xml) | False | ok; Fed research, speeches/testimony or reference data; policy releases remain enabled |
+| Federal Reserve Board — Office of Inspector General | US | monetary_operations | [rss](https://oig.federalreserve.gov/feeds/oig.xml) | False | invalid_feed_or_network_error |
 | Federal Reserve Board — Regulatory Reform | US | monetary_operations | [rss](https://www.federalreserve.gov/feeds/regreform.xml) | True | valid_empty |
 | Federal Reserve Board — Board Meetings | US | monetary_operations | [rss](https://www.federalreserve.gov/feeds/boardmeetings.xml) | True | ok |
 | Federal Reserve Board — Reporting Forms | US | monetary_operations | [rss](https://www.federalreserve.gov/feeds/reportforms-rss.xml) | False | ok; Fed research, speeches/testimony or reference data; policy releases remain enabled |
@@ -119,64 +114,16 @@ Institution records include historical/closed bodies and shared portals. This is
 | Food and Drug Administration — What's New: Vaccines, Blood and Biologics | US | product_permissions_and_safety | [rss](https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/biologics/rss.xml) | True | ok |
 | Consumer Product Safety Commission | US | product_safety | [rss](https://www.cpsc.gov/Newsroom/CPSC-RSS-Feed/Recalls-RSS) | True | ok |
 | Consumer Product Safety Commission | US | product_safety | [rss](https://www.cpsc.gov/Newsroom/CPSC-RSS-Feed/News-RSS) | True | ok |
-| USDA Food Safety and Inspection Service — News & Events | US | product_safety | [rss](https://www.fsis.usda.gov/fsis-content/rss/news-release) | False | blocked |
-| USDA Food Safety and Inspection Service — Recalls | US | product_safety | [rss](https://www.fsis.usda.gov/fsis-content/rss/recalls) | False | blocked |
+| USDA Food Safety and Inspection Service — News & Events | US | product_safety | [rss](https://www.fsis.usda.gov/fsis-content/rss/news-release) | True | ok |
+| USDA Food Safety and Inspection Service — Recalls | US | product_safety | [rss](https://www.fsis.usda.gov/fsis-content/rss/recalls) | False | invalid_feed_or_network_error |
 | USDA Food Safety and Inspection Service — FSIS Directives | US | product_safety | [rss](https://www.fsis.usda.gov/fsis-content/rss/directives) | False | blocked; FSIS internal directives; recalls and news remain enabled |
 | USDA Food Safety and Inspection Service — FSIS Notices | US | product_safety | [rss](https://www.fsis.usda.gov/fsis-content/rss/notices) | False | blocked; FSIS internal directives; recalls and news remain enabled |
 | Health and Human Services | US | health_administration | [rss](https://www.hhs.gov/rss/news.xml) | False | blocked |
 | Environmental Protection Agency | US | environmental_rules_and_enforcement | [rss](https://www.epa.gov/rss.xml) | True | valid_empty |
 | Federal Communications Commission | US | telecom_rules_and_licences | [rss](https://www.fcc.gov/feed) | False | blocked |
-| Federal Communications Commission — Wireline Competition Bureau - Industry Analysis Reports | US | telecom_rules_and_licences | [rss](https://www.fcc.gov/bureaus/wcb/iatd/reports-rss-feed.xml) | False | blocked; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Federal Communications Commission Record | US | telecom_rules_and_licences | [rss](https://www.govinfo.gov/rss/gpo-fcc.xml) | True | ok |
-| Federal Communications Commission — RSS Feeds & Email Signup | US | telecom_rules_and_licences | [rss](https://www.fcc.gov/rss) | False | blocked; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Blog | US | telecom_rules_and_licences | [rss](https://www.fcc.gov/blog/feed/) | False | blocked; reference data, research, speeches or commentary |
-| Federal Communications Commission — Events | US | telecom_rules_and_licences | [rss](https://www.fcc.gov/events/feed/) | False | blocked; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Guides | US | telecom_rules_and_licences | [rss](https://www.fcc.gov/guides/feed/) | False | blocked; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — FCC Recent Releases (Combined) | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss) | False | invalid_feed_or_network_error |
-| Federal Communications Commission — Commissioner's Statements | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/docTypes/Statement) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Commissioner's Speeches | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/docTypes/Speech) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Commissioner's Testimonies | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/docTypes/Testimony) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Broadcast Actions | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/docTypes/Broadcast_Action) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Broadcast Applications | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/docTypes/Broadcast_App) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Call Sign Changes | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/docTypes/Callsign_Changes) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Citations | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/docTypes/Cit) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Compliance Guides | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/docTypes/Guide) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Court Filings | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/docTypes/Court_Filing) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Court Opinions | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/docTypes/Court_Opinion) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Fact Sheets | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/docTypes/Fact_Sheet) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — ITFS Notices | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/docTypes/ITFS_Notices) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Low Power TV Notices | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/docTypes/LPTV_Notices) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — News Releases | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/docTypes/News_Release) | True | ok |
-| Federal Communications Commission — Notices | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/docTypes/Notice) | True | ok |
-| Federal Communications Commission — Notices of Apparent Liability | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/docTypes/NAL) | True | ok |
-| Federal Communications Commission — Orders | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/docTypes/Order) | False | invalid_feed_or_network_error |
-| Federal Communications Commission — Public Notices | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/docTypes/Public_Notice) | True | ok |
-| Federal Communications Commission — Radio Cutoffs | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/docTypes/Radio_Cutoffs) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Reports | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/docTypes/Report) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Report & Orders, Notices of Proposed Rulemaking, etc. | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/docTypes/RO_NPRM) | True | ok |
-| Federal Communications Commission — Studies | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/docTypes/Study) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — TV Notices | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/docTypes/TV_Notices) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Consumer & Governmental Affairs Bureau | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/bureaus/CGB) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Enforcement Bureau | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/bureaus/EB) | False | invalid_feed_or_network_error |
-| Federal Communications Commission — International Bureau | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/bureaus/IB) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Media Bureau | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/bureaus/MB) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Public Safety & Homeland Security Bureau | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/bureaus/PSHSB) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Space Bureau | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/bureaus/SB) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Wireless Telecommunications Bureau | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/bureaus/WTB) | False | invalid_feed_or_network_error |
-| Federal Communications Commission — Wireline Competition Bureau | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/bureaus/WCB) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Office of the Administrative Law Judges | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/bureaus/OALJ) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Office of Communications Business Opportunities | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/bureaus/OCBO) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Office of Economics and Analytics | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/bureaus/OEA) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Office of Economics and Analytics - Auctions | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/bureaus/AU) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Office of Engineering & Technology | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/bureaus/OET) | False | invalid_feed_or_network_error |
-| Federal Communications Commission — Office of General Counsel | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/bureaus/OGC) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Office of Inspector General | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/bureaus/OIG) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Office of International Affairs | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/bureaus/OIA) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Office of Legislative Affairs | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/bureaus/OLA) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
-| Federal Communications Commission — Office of Managing Director | US | telecom_rules_and_licences | [rss](https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss/bureaus/OMD) | False | ok; FCC licence, callsign or admin feed; enforcement and rulemaking remain enabled |
 | Federal Energy Regulatory Commission | US | energy_orders_and_rates | [html_index](https://www.ferc.gov/news-events/news/decisions-notices) | False | selector_empty |
 | Department of Labor | US | labour_enforcement | [rss](https://www.dol.gov/rss/releases.xml) | True | ok |
-| Occupational Safety and Health Administration — Federal Register | US | labour_enforcement | [rss](https://www.osha.gov/laws-regs/federalregisters.xml) | True | ok |
+| Occupational Safety and Health Administration — Federal Register | US | labour_enforcement | [rss](https://www.osha.gov/laws-regs/federalregisters.xml) | False | blocked |
 | Occupational Safety and Health Administration — Interpretations | US | labour_enforcement | [rss](https://www.osha.gov/laws-regs/standardinterpretations.xml) | False | blocked; OSHA interpretation or admin feed; rules and enforcement news remain enabled |
 | Occupational Safety and Health Administration — Directives | US | labour_enforcement | [rss](https://www.osha.gov/enforcement/directives.xml) | False | blocked; OSHA interpretation or admin feed; rules and enforcement news remain enabled |
 | Occupational Safety and Health Administration — News Releases | US | labour_enforcement | [rss](https://www.osha.gov/news/newsreleases.xml) | False | blocked |
@@ -188,7 +135,7 @@ Institution records include historical/closed bodies and shared portals. This is
 | Department of Transportation | US | transport_permissions | [rss](https://www.transportation.gov/rss.xml) | False | blocked |
 | Department of State | US | diplomatic_engagements_and_sanctions | [rss](https://www.state.gov/press-releases/feed/) | False | blocked |
 | Department of State — United States Department of State » Feed | US | diplomatic_engagements_and_sanctions | [rss](https://www.state.gov/feed/) | False | blocked; State Department catch-all or comments feed; press releases remain enabled |
-| Department of State — United States Department of State » Comments Feed | US | diplomatic_engagements_and_sanctions | [rss](https://www.state.gov/comments/feed/) | False | valid_empty; State Department catch-all or comments feed; press releases remain enabled |
+| Department of State — United States Department of State » Comments Feed | US | diplomatic_engagements_and_sanctions | [rss](https://www.state.gov/comments/feed/) | False | blocked; State Department catch-all or comments feed; press releases remain enabled |
 | US Citizenship and Immigration Services | US | official_clarification_and_administration | [rss](https://www.uscis.gov/news/rss-feed/59144) | False | ok; agency_output_not_us_market_actionable |
 | US Citizenship and Immigration Services — Content Listing | US | official_clarification_and_administration | [rss](https://www.uscis.gov/news/rss-feed/22984) | False | ok; agency_output_not_us_market_actionable |
 | Federal Maritime Commission | US | transport_permissions | [rss](https://www.fmc.gov/feed/) | True | ok |
@@ -285,8 +232,7 @@ Institution records include historical/closed bodies and shared portals. This is
 | Canada Gazette — Canada Gazette PIII RSS Feed | CA | legal_instruments | [rss](https://www.gazette.gc.ca/rss/en-ls-eng.xml) | False | ok; Canada Gazette notices; regulations (Part II) remain enabled |
 | Bank of Canada | CA | monetary_operations | [rss](https://www.bankofcanada.ca/press/press-releases/feed/) | True | ok |
 | Bank of Canada — Subscribe to  | CA | monetary_operations | [rss](https://www.bankofcanada.ca/feed/?content_type=sparks-at-bank-article&post_type[0]=post&post_type[1]=page) | False | ok; BoC research, webcast or admin feed; policy outputs remain enabled |
-| Bank of Canada — Subscribe to Regulatory news | CA | monetary_operations | [rss](https://www.bankofcanada.ca/feed/?content_type=regulatory-news&post_type[0]=post&post_type[1]=page) | True | ok |
-| Bank of Canada — Press | CA | monetary_operations | [rss](https://www.bankofcanada.ca/content_type/press/feed/) | True | ok |
+| Bank of Canada — News and events | CA | monetary_operations | [rss](https://www.bankofcanada.ca/content_type/press/feed/) | True | ok |
 | Bank of Canada — Announcements | CA | monetary_operations | [rss](https://www.bankofcanada.ca/content_type/announcements/feed/) | True | ok |
 | Bank of Canada — Market notices | CA | monetary_operations | [rss](https://www.bankofcanada.ca/content_type/notices/feed/) | True | ok |
 | Bank of Canada — Media activities | CA | monetary_operations | [rss](https://www.bankofcanada.ca/content_type/selected-interviews/feed/) | False | ok; BoC research, webcast or admin feed; policy outputs remain enabled |
@@ -296,12 +242,14 @@ Institution records include historical/closed bodies and shared portals. This is
 | Bank of Canada — Speeches and appearances | CA | monetary_operations | [rss](https://www.bankofcanada.ca/content_type/speeches/feed/) | False | ok; reference data, research, speeches or commentary |
 | Bank of Canada — Upcoming events | CA | monetary_operations | [rss](https://www.bankofcanada.ca/content_type/upcoming-events/feed/) | False | ok; BoC research, webcast or admin feed; policy outputs remain enabled |
 | Bank of Canada — Webcasts | CA | monetary_operations | [rss](https://www.bankofcanada.ca/content_type/webcasts/feed/) | False | ok; BoC research, webcast or admin feed; policy outputs remain enabled |
+| Bank of Canada — Regulatory news | CA | monetary_operations | [rss](https://www.bankofcanada.ca/content_type/regulatory-news/feed/) | True | ok |
 | Bank of Canada — Publications | CA | monetary_operations | [rss](https://www.bankofcanada.ca/content_type/publications/feed/) | False | ok; BoC research, webcast or admin feed; policy outputs remain enabled |
 | Bank of Canada — Annual Report | CA | monetary_operations | [rss](https://www.bankofcanada.ca/content_type/annual-report/feed/) | False | ok; BoC research, webcast or admin feed; policy outputs remain enabled |
 | Bank of Canada — Business Outlook Survey | CA | monetary_operations | [rss](https://www.bankofcanada.ca/content_type/bos/feed/) | False | ok; BoC research, webcast or admin feed; policy outputs remain enabled |
 | Bank of Canada — Canadian Survey of Consumer Expectations | CA | monetary_operations | [rss](https://www.bankofcanada.ca/content_type/canadian-survey-of-consumer-expectations/feed/) | False | ok; BoC research, webcast or admin feed; policy outputs remain enabled |
 | Bank of Canada — Disclosure of Climate-Related Risks | CA | monetary_operations | [rss](https://www.bankofcanada.ca/content_type/disclosure-climate-related-risks/feed/) | False | ok; BoC research, webcast or admin feed; policy outputs remain enabled |
 | Bank of Canada — The Economy, Plain and Simple | CA | monetary_operations | [rss](https://www.bankofcanada.ca/content_type/EPS/feed/) | False | ok; BoC research, webcast or admin feed; policy outputs remain enabled |
+| Bank of Canada — Explainers | CA | monetary_operations | [rss](https://www.bankofcanada.ca/content_type/explainers/feed/) | False | ok; BoC research, webcast or admin feed; policy outputs remain enabled |
 | Bank of Canada — Financial Stability Report | CA | monetary_operations | [rss](https://www.bankofcanada.ca/content_type/fsr/feed/) | True | ok |
 | Bank of Canada — Financial System Survey | CA | monetary_operations | [rss](https://www.bankofcanada.ca/content_type/financial-system-survey/feed/) | False | ok; BoC research, webcast or admin feed; policy outputs remain enabled |
 | Bank of Canada — Market Participants Survey | CA | monetary_operations | [rss](https://www.bankofcanada.ca/content_type/market-participants-survey/feed/) | False | ok; BoC research, webcast or admin feed; policy outputs remain enabled |
@@ -368,7 +316,7 @@ Institution records include historical/closed bodies and shared portals. This is
 | Deutsche Bundesbank — Speeches, Interview and Contributions | DE | monetary_and_supervisory | [rss](https://www.bundesbank.de/service/rss/en/633296/feed.rss) | True | ok |
 | Deutsche Bundesbank — Topics | DE | monetary_and_supervisory | [rss](https://www.bundesbank.de/service/rss/en/633312/feed.rss) | True | ok |
 | Deutsche Bundesbank — RSS | DE | monetary_and_supervisory | [rss](https://www.bundesbank.de/en/homepage/rss) | False | invalid_feed_or_network_error |
-| World Trade Organization disputes and decisions | INT | trade_and_dispute_decisions | [rss](https://www.wto.org/library/rss/latest_news_e.xml) | True | ok |
+| World Trade Organization disputes and decisions | INT | trade_and_dispute_decisions | [rss](https://www.wto.org/library/rss/latest_news_e.xml) | False | fetch_failed |
 | World Trade Organization disputes and decisions | INT | trade_and_dispute_decisions | [rss](https://www.wto.org/library/rss/podcasts_e.xml) | False | fetch_failed; reference data, research, speeches or commentary |
 | Bank for International Settlements — View feed | INT | supervisory_standards | [rss](https://www.bis.org/doclist/all_pressrels.rss) | True | ok |
 | Bank for International Settlements — View feed | INT | supervisory_standards | [rss](https://www.bis.org/doclist/bis_fsi_publs.rss) | False | ok; BIS vacancies or research publications |
@@ -2324,7 +2272,7 @@ Institution records include historical/closed bodies and shared portals. This is
 | Australian Securities and Investments Commission | AU | official_publication_page_checked | [source](https://asic.gov.au/newsroom/) |
 | Australian Competition and Consumer Commission | AU | official_publication_page_checked | [source](https://www.accc.gov.au/news-centre) |
 | Australian Prudential Regulation Authority | AU | official_publication_page_checked | [source](https://www.apra.gov.au/news-and-publications) |
-| New Zealand Gazette | NZ | official_publication_page_checked | [source](https://gazette.govt.nz/home/search) |
+| New Zealand Gazette | NZ | page_unavailable; verification pending | [source](https://gazette.govt.nz/home/search) |
 | New Zealand Legislation | NZ | page_unavailable; verification pending | [source](https://www.legislation.govt.nz/learn-more/find-and-use-legislation/keep-up-to-date-with-legislation/) |
 | Reserve Bank of New Zealand | NZ | official_publication_page_checked | [source](https://www.rbnz.govt.nz/news-and-events/how-we-release-information) |
 | New Zealand Commerce Commission | NZ | official_publication_page_checked | [source](https://comcom.govt.nz/news-and-media) |
@@ -2351,7 +2299,7 @@ Institution records include historical/closed bodies and shared portals. This is
 | Japan Fair Trade Commission | JP | official_publication_page_checked | [source](https://www.jftc.go.jp/en/pressreleases/) |
 | Japan Pharmaceuticals and Medical Devices Agency | JP | official_publication_page_checked | [source](https://www.pmda.go.jp/english/) |
 | Bank of Korea | KR | page_unavailable; verification pending | [source](https://www.bok.or.kr/eng/main/main.do) |
-| Korea Fair Trade Commission | KR | page_unavailable; verification pending | [source](https://www.ftc.go.kr/eng/) |
+| Korea Fair Trade Commission | KR | official_publication_page_checked | [source](https://www.ftc.go.kr/eng/) |
 | Central Bank of the Republic of China Taiwan | TW | official_publication_page_checked | [source](https://www.cbc.gov.tw/en/) |
 | Bank Negara Malaysia | MY | official_publication_page_checked | [source](https://www.bnm.gov.my/press-releases) |
 | Bank of Thailand | TH | official_publication_page_checked | [source](https://www.bot.or.th/en/news-and-media.html) |

@@ -1,10 +1,10 @@
 [
   {
-    "title": "2026-12-26 - Web-TV - Web TV: SNB events",
+    "title": "2026-12-27 - Web-TV - Web TV: SNB events",
     "url": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
     "native_id": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-    "published_at": "2026-12-26T18:01:59+00:00",
-    "published_raw": "2026-12-26T18:01:59Z",
+    "published_at": "2026-12-27T07:19:01+00:00",
+    "published_raw": "2026-12-27T07:19:01Z",
     "summary": "",
     "source_metadata": {
       "document_type": "official_announcement",
@@ -18,7 +18,7 @@
     "primary_source_id": "ch-snb-b0f42db828",
     "n": 15525,
     "first_seen": "2026-12-11T06:37:48.445702+00:00",
-    "last_seen": "2026-12-26T18:08:00.417186+00:00",
+    "last_seen": "2026-12-27T07:19:41.046252+00:00",
     "source_ids": [
       "ch-snb-b0f42db828"
     ]
@@ -48,7 +48,7 @@
     "primary_source_id": "uk-govuk-consultation_outcome",
     "n": 18694,
     "first_seen": "2026-12-26T07:18:41.166793+00:00",
-    "last_seen": "2026-12-26T18:08:00.417186+00:00",
+    "last_seen": "2026-12-27T07:19:41.046252+00:00",
     "source_ids": [
       "uk-govuk-consultation_outcome"
     ]
@@ -72,7 +72,7 @@
     "primary_source_id": "in-rbi-cc71120b98",
     "n": 18691,
     "first_seen": "2026-12-25T19:20:47.611124+00:00",
-    "last_seen": "2026-12-26T18:08:00.417186+00:00",
+    "last_seen": "2026-12-27T07:19:41.046252+00:00",
     "source_ids": [
       "in-rbi-cc71120b98"
     ]
@@ -101,7 +101,7 @@
     "primary_source_id": "uk-govuk-government_response",
     "n": 18688,
     "first_seen": "2026-12-25T19:20:47.611124+00:00",
-    "last_seen": "2026-12-26T18:08:00.417186+00:00",
+    "last_seen": "2026-12-27T07:19:41.046252+00:00",
     "source_ids": [
       "uk-govuk-government_response"
     ]
@@ -125,7 +125,7 @@
     "primary_source_id": "eu-commission-07d4f58ccf",
     "n": 18689,
     "first_seen": "2026-12-25T19:20:47.611124+00:00",
-    "last_seen": "2026-12-26T18:08:00.417186+00:00",
+    "last_seen": "2026-12-27T07:19:41.046252+00:00",
     "source_ids": [
       "eu-commission-07d4f58ccf"
     ]
@@ -149,7 +149,7 @@
     "primary_source_id": "jp-boj-d488538690",
     "n": 18692,
     "first_seen": "2026-12-25T19:20:47.611124+00:00",
-    "last_seen": "2026-12-26T18:08:00.417186+00:00",
+    "last_seen": "2026-12-27T07:19:41.046252+00:00",
     "source_ids": [
       "jp-boj-d488538690"
     ]
@@ -173,7 +173,7 @@
     "primary_source_id": "jp-boj-d488538690",
     "n": 18687,
     "first_seen": "2026-12-25T07:42:19.838807+00:00",
-    "last_seen": "2026-12-26T18:08:00.417186+00:00",
+    "last_seen": "2026-12-27T07:19:41.046252+00:00",
     "source_ids": [
       "jp-boj-d488538690"
     ]
@@ -1013,7 +1013,7 @@
     "primary_source_id": "us-fda-2cdcdcca63",
     "n": 18686,
     "first_seen": "2026-12-25T07:42:19.838807+00:00",
-    "last_seen": "2026-12-26T18:08:00.417186+00:00",
+    "last_seen": "2026-12-27T07:19:41.046252+00:00",
     "source_ids": [
       "us-fda-2cdcdcca63"
     ]
@@ -1037,7 +1037,7 @@
     "primary_source_id": "in-rbi-cc71120b98",
     "n": 18638,
     "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T18:08:00.417186+00:00",
+    "last_seen": "2026-12-27T07:19:41.046252+00:00",
     "source_ids": [
       "in-rbi-cc71120b98"
     ]
@@ -1061,7 +1061,7 @@
     "primary_source_id": "in-rbi-cc71120b98",
     "n": 18639,
     "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T18:08:00.417186+00:00",
+    "last_seen": "2026-12-27T07:19:41.046252+00:00",
     "source_ids": [
       "in-rbi-cc71120b98"
     ]
@@ -1085,7 +1085,7 @@
     "primary_source_id": "us-white-house-0691096d16",
     "n": 18627,
     "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-25T19:20:47.611124+00:00",
+    "last_seen": "2026-12-27T07:19:41.046252+00:00",
     "source_ids": [
       "us-white-house-0691096d16"
     ]
@@ -1109,7 +1109,7 @@
     "primary_source_id": "in-rbi-cc71120b98",
     "n": 18640,
     "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T18:08:00.417186+00:00",
+    "last_seen": "2026-12-27T07:19:41.046252+00:00",
     "source_ids": [
       "in-rbi-cc71120b98"
     ]
@@ -1133,7 +1133,7 @@
     "primary_source_id": "in-rbi-cc71120b98",
     "n": 18641,
     "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T18:08:00.417186+00:00",
+    "last_seen": "2026-12-27T07:19:41.046252+00:00",
     "source_ids": [
       "in-rbi-cc71120b98"
     ]
@@ -1157,7 +1157,7 @@
     "primary_source_id": "in-rbi-738b09bded",
     "n": 18647,
     "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T18:08:00.417186+00:00",
+    "last_seen": "2026-12-27T07:19:41.046252+00:00",
     "source_ids": [
       "in-rbi-738b09bded"
     ]
@@ -1181,7 +1181,7 @@
     "primary_source_id": "in-rbi-738b09bded",
     "n": 18646,
     "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T18:08:00.417186+00:00",
+    "last_seen": "2026-12-27T07:19:41.046252+00:00",
     "source_ids": [
       "in-rbi-738b09bded"
     ]
@@ -1205,7 +1205,7 @@
     "primary_source_id": "in-rbi-738b09bded",
     "n": 18645,
     "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T18:08:00.417186+00:00",
+    "last_seen": "2026-12-27T07:19:41.046252+00:00",
     "source_ids": [
       "in-rbi-738b09bded"
     ]
@@ -1229,7 +1229,7 @@
     "primary_source_id": "in-rbi-cc71120b98",
     "n": 18642,
     "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T18:08:00.417186+00:00",
+    "last_seen": "2026-12-27T07:19:41.046252+00:00",
     "source_ids": [
       "in-rbi-cc71120b98"
     ]
@@ -1253,7 +1253,7 @@
     "primary_source_id": "in-rbi-cc71120b98",
     "n": 18643,
     "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T18:08:00.417186+00:00",
+    "last_seen": "2026-12-27T07:19:41.046252+00:00",
     "source_ids": [
       "in-rbi-cc71120b98"
     ]
@@ -1301,7 +1301,7 @@
     "primary_source_id": "in-rbi-cc71120b98",
     "n": 18644,
     "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T18:08:00.417186+00:00",
+    "last_seen": "2026-12-27T07:19:41.046252+00:00",
     "source_ids": [
       "in-rbi-cc71120b98"
     ]
@@ -1330,7 +1330,7 @@
     "primary_source_id": "uk-govuk-product_safety_alert_report_recall",
     "n": 18625,
     "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T18:08:00.417186+00:00",
+    "last_seen": "2026-12-27T07:19:41.046252+00:00",
     "source_ids": [
       "uk-govuk-product_safety_alert_report_recall"
     ]
@@ -1359,7 +1359,7 @@
     "primary_source_id": "uk-govuk-government_response",
     "n": 15672,
     "first_seen": "2026-12-12T06:34:39.090446+00:00",
-    "last_seen": "2026-12-26T18:08:00.417186+00:00",
+    "last_seen": "2026-12-27T07:19:41.046252+00:00",
     "source_ids": [
       "uk-govuk-government_response"
     ]
@@ -1383,7 +1383,7 @@
     "primary_source_id": "in-rbi-cc71120b98",
     "n": 18619,
     "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-26T18:08:00.417186+00:00",
+    "last_seen": "2026-12-27T07:19:41.046252+00:00",
     "source_ids": [
       "in-rbi-cc71120b98"
     ]
@@ -1407,7 +1407,7 @@
     "primary_source_id": "in-rbi-cc71120b98",
     "n": 18620,
     "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-26T18:08:00.417186+00:00",
+    "last_seen": "2026-12-27T07:19:41.046252+00:00",
     "source_ids": [
       "in-rbi-cc71120b98"
     ]
@@ -1431,7 +1431,7 @@
     "primary_source_id": "eu-council-9d9e9444da",
     "n": 18635,
     "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T18:08:00.417186+00:00",
+    "last_seen": "2026-12-27T07:19:41.046252+00:00",
     "source_ids": [
       "eu-council-9d9e9444da"
     ]
@@ -2082,1231 +2082,6 @@
     "last_seen": "2026-12-25T07:42:19.838807+00:00",
     "source_ids": [
       "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 4465 (ENR) - An Act To amend chapters 4, 10, and 131 of title 5, United States Code, as necessary to keep those chapters current and to correct related technical errors.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr4465enr",
-    "native_id": "BILLS-119hr4465enr",
-    "published_at": "2026-12-24T07:18:07+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:18:07 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18585,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 375 (ENR) - Continued Rapid Ohia Death Response Act of 2025",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr375enr",
-    "native_id": "BILLS-119hr375enr",
-    "published_at": "2026-12-24T07:18:07+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:18:07 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18584,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 4523 (ENR) - An Act To make technical amendments to title 49, United States Code, as necessary to improve the Code.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr4523enr",
-    "native_id": "BILLS-119hr4523enr",
-    "published_at": "2026-12-24T07:18:07+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:18:07 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18583,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 3100 (ENR) - Comprehensive Health and Integrity in Licensing and Documentation Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr3100enr",
-    "native_id": "BILLS-119hr3100enr",
-    "published_at": "2026-12-24T07:18:07+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:18:07 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18582,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 4283 (ENR) - An Act To designate the facility of the United States Postal Service located at 1157 West Mission Avenue in Escondido, California, as the \"Captain E. Royce Williams Post Office Building\".",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr4283enr",
-    "native_id": "BILLS-119hr4283enr",
-    "published_at": "2026-12-24T07:18:07+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:18:07 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18581,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 5182 (ENR) - An act h.R. 5182 (ENR) - Enrolled Bill",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr5182enr",
-    "native_id": "BILLS-119hr5182enr",
-    "published_at": "2026-12-24T07:18:07+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:18:07 +0000",
-    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18580,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 5210 (ENR) - An act h.R. 5210 (ENR) - Enrolled Bill",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr5210enr",
-    "native_id": "BILLS-119hr5210enr",
-    "published_at": "2026-12-24T07:18:07+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:18:07 +0000",
-    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18579,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 4288 (ENR) - An Act To name the Department of Veterans Affairs community-based outpatient clinic in San Jose, California, as the \"Corporal Patrick D. Tillman VA Clinic\".",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr4288enr",
-    "native_id": "BILLS-119hr4288enr",
-    "published_at": "2026-12-24T07:18:07+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:18:07 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18578,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 8225 (ENR) - An Act To designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the \"Sorensen-Estrada Post Office\".",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr8225enr",
-    "native_id": "BILLS-119hr8225enr",
-    "published_at": "2026-12-24T07:18:07+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:18:07 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18577,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 6963 (ENR) - An Act To designate the community-based outpatient clinic of the Department of Veterans Affairs in Lafayette, Louisiana, as the \"Rodney C. Hamilton Sr. VA Clinic\".",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr6963enr",
-    "native_id": "BILLS-119hr6963enr",
-    "published_at": "2026-12-24T07:18:07+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:18:07 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18576,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 11572 (IH) - No China in Index Funds Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11572ih",
-    "native_id": "BILLS-119hr11572ih",
-    "published_at": "2026-12-24T07:18:07+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:18:07 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18535,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-25T07:42:19.838807+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11574 (IH) - Ending Pay-to-Play Contracting Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11574ih",
-    "native_id": "BILLS-119hr11574ih",
-    "published_at": "2026-12-24T07:18:07+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:18:07 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18534,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-25T07:42:19.838807+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11578 (IH) - Next-Gen Tools for Wildfire Resilience Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11578ih",
-    "native_id": "BILLS-119hr11578ih",
-    "published_at": "2026-12-24T07:18:07+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:18:07 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18533,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-25T07:42:19.838807+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 5174 (ENR) - An Act To make revisions in title 51, United States Code, as necessary to keep the title current, and to make technical amendments to improve the United States Code.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr5174enr",
-    "native_id": "BILLS-119hr5174enr",
-    "published_at": "2026-12-24T07:17:07+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:17:07 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18575,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 4499 (ENR) - An Act To make technical amendments to update statutory references to provisions reclassified to title 34, United States Code, and to correct related technical errors.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr4499enr",
-    "native_id": "BILLS-119hr4499enr",
-    "published_at": "2026-12-24T07:17:07+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:17:07 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18574,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 6099 (ENR) - An Act To designate the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the \"Wallie Howard Jr. Post Office Building\".",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr6099enr",
-    "native_id": "BILLS-119hr6099enr",
-    "published_at": "2026-12-24T07:17:07+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:17:07 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18573,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 6006 (ENR) - An Act To designate the facility of the United States Postal Service located at 401 North Elm Street in Tuskegee, Alabama, as the \"Tuskegee Airmen Memorial Post Office\".",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr6006enr",
-    "native_id": "BILLS-119hr6006enr",
-    "published_at": "2026-12-24T07:17:07+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:17:07 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18572,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 4584 (ENR) - An act h.R. 4584 (ENR) - Enrolled Bill",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr4584enr",
-    "native_id": "BILLS-119hr4584enr",
-    "published_at": "2026-12-24T07:17:07+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:17:07 +0000",
-    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18571,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 5645 (ENR) - Pray Safe Act of 2025",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr5645enr",
-    "native_id": "BILLS-119hr5645enr",
-    "published_at": "2026-12-24T07:17:07+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:17:07 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18570,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.J. Res. 224 (ENR) - Providing for the appointment of Rachel Brand as a citizen regent of the Board of Regents of the Smithsonian Institution.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hjres224enr",
-    "native_id": "BILLS-119hjres224enr",
-    "published_at": "2026-12-24T07:17:07+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:17:07 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18569,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 6703 (ENR) - America the Beautiful Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr6703enr",
-    "native_id": "BILLS-119hr6703enr",
-    "published_at": "2026-12-24T07:17:07+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:17:07 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18568,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 8999 (ENR) - An Act To designate the facility of the United States Postal Service located at 324 Washington Avenue, Suite 1 in Grand Haven, Michigan, as the \"Ell Thomas Simantz Post Office Building\".",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr8999enr",
-    "native_id": "BILLS-119hr8999enr",
-    "published_at": "2026-12-24T07:17:07+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:17:07 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18567,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.J. Res. 223 (ENR) - Providing for the appointment of Christine Udvar-Hazy as a citizen regent of the Board of Regents of the Smithsonian Institution.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hjres223enr",
-    "native_id": "BILLS-119hjres223enr",
-    "published_at": "2026-12-24T07:17:07+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:17:07 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18566,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 7273 (ENR) - NASA Authorization Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr7273enr",
-    "native_id": "BILLS-119hr7273enr",
-    "published_at": "2026-12-24T07:17:07+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:17:07 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18565,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 8770 (ENR) - Spending Aviation Fees for Equipment, Guaranteeing Upgraded and Advanced Risk Detection and Safety Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr8770enr",
-    "native_id": "BILLS-119hr8770enr",
-    "published_at": "2026-12-24T07:17:06+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:17:06 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18564,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.J. Res. 225 (ENR) - Providing for the appointment of James Dicke II as a citizen regent of the Board of Regents of the Smithsonian Institution.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hjres225enr",
-    "native_id": "BILLS-119hjres225enr",
-    "published_at": "2026-12-24T07:17:06+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:17:06 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18563,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 9026 (ENR) - An Act To designate the facility of the United States Postal Service located at 80 Atlantic Avenue in Oceanside, New York, as the \"Detective Luis G. Alvarez Post Office\".",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr9026enr",
-    "native_id": "BILLS-119hr9026enr",
-    "published_at": "2026-12-24T07:17:06+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:17:06 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18562,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 8326 (ENR) - An Act To designate the facility of the United States Postal Service located at 16 Rev Dr Martin Luther King Jr Drive in Willingboro, New Jersey, as the \"James A. Cotten Post Office\".",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr8326enr",
-    "native_id": "BILLS-119hr8326enr",
-    "published_at": "2026-12-24T07:17:06+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:17:06 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18561,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "S. 4668 (ENR) - Protect College Sports Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119s4668enr",
-    "native_id": "BILLS-119s4668enr",
-    "published_at": "2026-12-24T07:17:06+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:17:06 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18560,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.J. Res. 227 (ENR) - Providing for the reappointment of Franklin D. Raines as a citizen Regent of the Board of Regents of the Smithsonian Institution.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hjres227enr",
-    "native_id": "BILLS-119hjres227enr",
-    "published_at": "2026-12-24T07:17:06+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:17:06 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18559,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.J. Res. 226 (ENR) - Providing for the appointment of Hope Eccles as a citizen regent of the Board of Regents of the Smithsonian Institution.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hjres226enr",
-    "native_id": "BILLS-119hjres226enr",
-    "published_at": "2026-12-24T07:17:06+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:17:06 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18558,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "S. 3923 (ENR) - Weather Research and Forecasting Innovation Reauthorization Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119s3923enr",
-    "native_id": "BILLS-119s3923enr",
-    "published_at": "2026-12-24T07:17:06+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:17:06 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18557,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 7365 (ENR) - An Act To designate the facility of the United States Postal Service located at 1225 Kempsville Road in Virginia Beach, Virginia, as the \"Colonel Edward Shames Post Office Building\".",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr7365enr",
-    "native_id": "BILLS-119hr7365enr",
-    "published_at": "2026-12-24T07:17:06+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:17:06 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18556,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 8419 (ENR) - An Act To designate the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the \"Nancy Metayer Post Office Building\".",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr8419enr",
-    "native_id": "BILLS-119hr8419enr",
-    "published_at": "2026-12-24T07:15:04+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:15:04 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18555,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.J. Res. 228 (ENR) - Providing for the reappointment of Denise O’Leary as a citizen Regent of the Board of Regents of the Smithsonian Institution.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hjres228enr",
-    "native_id": "BILLS-119hjres228enr",
-    "published_at": "2026-12-24T07:15:04+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:15:04 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18554,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "H.R. 9570 (ENR) - An Act To designate the facility of the United States Postal Service located at 117 West Lovett Street in Charlotte, Michigan, as the \"Francis C. Flaherty Post Office Building\".",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr9570enr",
-    "native_id": "BILLS-119hr9570enr",
-    "published_at": "2026-12-24T07:15:04+00:00",
-    "published_raw": "Thu, 24 Dec 2026 07:15:04 +0000",
-    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "enrolled_bill",
-      "document_stage": "bill_enrolled_not_yet_law",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills (Enrolled)",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills-enr",
-    "n": 18553,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T19:32:33.460409+00:00",
-    "source_ids": [
-      "us-govinfo-bills-enr"
-    ]
-  },
-  {
-    "title": "Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
-    "url": "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
-    "native_id": "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
-    "published_at": "2026-12-24T07:00:00+00:00",
-    "published_raw": "Thu, 24 Dec 2026 16:00:00 +0900",
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Bank of Japan",
-      "jurisdiction": "JP",
-      "family": "monetary_operations"
-    },
-    "primary_source_id": "jp-boj-d488538690",
-    "n": 18621,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-26T18:08:00.417186+00:00",
-    "source_ids": [
-      "jp-boj-d488538690"
-    ]
-  },
-  {
-    "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
-    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
-    "native_id": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
-    "published_at": "2026-12-24T07:00:00+00:00",
-    "published_raw": "Thu, 24 Dec 2026 08:00:00 +0100",
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "European Central Bank",
-      "jurisdiction": "EU",
-      "family": "monetary_operations"
-    },
-    "primary_source_id": "eu-ecb-991c113079",
-    "n": 18618,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-26T18:08:00.417186+00:00",
-    "source_ids": [
-      "eu-ecb-991c113079"
-    ]
-  },
-  {
-    "title": "Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
-    "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
-    "native_id": "http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
-    "published_at": "2026-12-24T03:47:00+00:00",
-    "published_raw": "Thu, 24 Dec 2026 12:47:00 +0900",
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Bank of Japan",
-      "jurisdiction": "JP",
-      "family": "monetary_operations"
-    },
-    "primary_source_id": "jp-boj-d488538690",
-    "n": 18622,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-26T18:08:00.417186+00:00",
-    "source_ids": [
-      "jp-boj-d488538690"
-    ]
-  },
-  {
-    "title": "HKMA launches new Christmas anti-scam campaign to alert public against “socially engineered scams”",
-    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261224-3/",
-    "native_id": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261224-3/",
-    "published_at": "2026-12-24T00:00:00+00:00",
-    "published_raw": "2026-12-24",
-    "issuer": "Hong Kong Monetary Authority",
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Hong Kong Monetary Authority",
-      "jurisdiction": "HK",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "hk-hkma-public-press",
-    "n": 18624,
-    "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T18:08:00.417186+00:00",
-    "source_ids": [
-      "hk-hkma-public-press"
-    ]
-  },
-  {
-    "title": "Services Producer Price Index (Nov.)",
-    "url": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
-    "native_id": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
-    "published_at": "2026-12-23T23:50:00+00:00",
-    "published_raw": "Thu, 24 Dec 2026 08:50:00 +0900",
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Bank of Japan",
-      "jurisdiction": "JP",
-      "family": "monetary_operations"
-    },
-    "primary_source_id": "jp-boj-d488538690",
-    "n": 18623,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-26T18:08:00.417186+00:00",
-    "source_ids": [
-      "jp-boj-d488538690"
-    ]
-  },
-  {
-    "title": "Continuing to Promote Pro-Science, Pro-Farmer Agricultural Practices and Research",
-    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research/",
-    "native_id": "https://www.whitehouse.gov/?p=59323",
-    "published_at": "2026-12-23T23:25:06+00:00",
-    "published_raw": "Wed, 23 Dec 2026 23:25:06 +0000",
-    "summary": "MEMORANDUM FOR THE SECRETARY OF THE INTERIOR THE SECRETARY OF AGRICULTURE THE SECRETARY OF COMMERCE THE SECRETARY OF HEALTH AND HUMAN SERVICES THE ADMINISTRATOR OF THE ENVIRONMENTAL PROTECTION AGENCY THE DIRECTOR OF THE OFFICE OF MANAGEMENT AND BUDGET SUBJECT: Continuing to Promote Pro-Science, Pro-Farmer Agricultural Practices and Research By the authority vested in me as President […] The post Continuing to Promote Pro-Science, Pro-Farmer Agricultural Practices and Research appeared first on The White House .",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "White House presidential actions",
-      "jurisdiction": "US",
-      "family": "executive_instruments"
-    },
-    "primary_source_id": "us-white-house-0691096d16",
-    "n": 18598,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-25T19:20:47.611124+00:00",
-    "source_ids": [
-      "us-white-house-0691096d16"
-    ]
-  },
-  {
-    "title": "PROTECTING THE INTEGRITY OF THE SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
-    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/",
-    "native_id": "https://www.whitehouse.gov/?p=59320",
-    "published_at": "2026-12-23T22:47:08+00:00",
-    "published_raw": "Wed, 23 Dec 2026 22:47:08 +0000",
-    "summary": "By the authority vested in me as President by the Constitution and the laws of the United States of America, it is hereby ordered: Section 1. Purpose and Policy. The more than $100 billion American taxpayers spend annually on the Supplemental Nutrition Assistance Program (SNAP) to feed those in need stands as a powerful demonstration […] The post PROTECTING THE INTEGRITY OF THE SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM appeared first on The White House .",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "White House presidential actions",
-      "jurisdiction": "US",
-      "family": "executive_instruments"
-    },
-    "primary_source_id": "us-white-house-0691096d16",
-    "n": 18599,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-25T19:20:47.611124+00:00",
-    "source_ids": [
-      "us-white-house-0691096d16"
-    ]
-  },
-  {
-    "title": "DCPD-2026DIGEST - Digest of Other White House Announcements",
-    "url": "https://www.govinfo.gov/app/details/DCPD-2026DIGEST",
-    "native_id": "DCPD-2026DIGEST",
-    "published_at": "2026-12-23T21:54:00+00:00",
-    "published_raw": "Wed, 23 Dec 2026 21:54:00 +0000",
-    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "presidential_document",
-      "document_stage": "presidential_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Compilation of Presidential Documents",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-dcpd",
-    "n": 2481,
-    "first_seen": "2026-10-16T05:53:15.995133+00:00",
-    "last_seen": "2026-12-24T07:28:09.270847+00:00",
-    "source_ids": [
-      "us-govinfo-dcpd"
-    ]
-  },
-  {
-    "title": "DCPD-2026CHECKLIST - Checklist of White House Press Releases",
-    "url": "https://www.govinfo.gov/app/details/DCPD-2026CHECKLIST",
-    "native_id": "DCPD-2026CHECKLIST",
-    "published_at": "2026-12-23T21:52:18+00:00",
-    "published_raw": "Wed, 23 Dec 2026 21:52:18 +0000",
-    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "presidential_document",
-      "document_stage": "presidential_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Compilation of Presidential Documents",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-dcpd",
-    "n": 2477,
-    "first_seen": "2026-10-16T05:53:15.995133+00:00",
-    "last_seen": "2026-12-24T07:28:09.270847+00:00",
-    "source_ids": [
-      "us-govinfo-dcpd"
-    ]
-  },
-  {
-    "title": "DCPD-202600756 - Remarks in an Exchange With Reporters Upon Arrival at Joint Base Andrews, Maryland",
-    "url": "https://www.govinfo.gov/app/details/DCPD-202600756",
-    "native_id": "DCPD-202600756",
-    "published_at": "2026-12-23T21:52:17+00:00",
-    "published_raw": "Wed, 23 Dec 2026 21:52:17 +0000",
-    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "presidential_document",
-      "document_stage": "presidential_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Compilation of Presidential Documents",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-dcpd",
-    "n": 18597,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T07:28:09.270847+00:00",
-    "source_ids": [
-      "us-govinfo-dcpd"
-    ]
-  },
-  {
-    "title": "DCPD-202600755 - Remarks at a Campaign Rally for Mississippi Republican Candidates in Corinth, Mississippi",
-    "url": "https://www.govinfo.gov/app/details/DCPD-202600755",
-    "native_id": "DCPD-202600755",
-    "published_at": "2026-12-23T21:52:17+00:00",
-    "published_raw": "Wed, 23 Dec 2026 21:52:17 +0000",
-    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "presidential_document",
-      "document_stage": "presidential_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Compilation of Presidential Documents",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-dcpd",
-    "n": 18596,
-    "first_seen": "2026-12-24T07:28:09.270847+00:00",
-    "last_seen": "2026-12-24T07:28:09.270847+00:00",
-    "source_ids": [
-      "us-govinfo-dcpd"
-    ]
-  },
-  {
-    "title": "DCPD-2026ACTSAPPROVED - Acts Approved by the President",
-    "url": "https://www.govinfo.gov/app/details/DCPD-2026ACTSAPPROVED",
-    "native_id": "DCPD-2026ACTSAPPROVED",
-    "published_at": "2026-12-23T21:52:17+00:00",
-    "published_raw": "Wed, 23 Dec 2026 21:52:17 +0000",
-    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "presidential_document",
-      "document_stage": "presidential_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Compilation of Presidential Documents",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-dcpd",
-    "n": 2475,
-    "first_seen": "2026-10-16T05:53:15.995133+00:00",
-    "last_seen": "2026-12-24T07:28:09.270847+00:00",
-    "source_ids": [
-      "us-govinfo-dcpd"
-    ]
-  },
-  {
-    "title": "DCPD-202600753 - Remarks at a Campaign Rally for Michigan Republican Candidates in Port Huron, Michigan",
-    "url": "https://www.govinfo.gov/app/details/DCPD-202600753",
-    "native_id": "DCPD-202600753",
-    "published_at": "2026-12-23T21:52:16+00:00",
-    "published_raw": "Wed, 23 Dec 2026 21:52:16 +0000",
-    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "presidential_document",
-      "document_stage": "presidential_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Compilation of Presidential Documents",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-dcpd",
-    "n": 18105,
-    "first_seen": "2026-12-22T19:56:11.777442+00:00",
-    "last_seen": "2026-12-24T07:28:09.270847+00:00",
-    "source_ids": [
-      "us-govinfo-dcpd"
-    ]
-  },
-  {
-    "title": "Sector lending summary – Banks & NBLIs Sector lending annual growth rates (Banks & NBLIs) - Reserve Bank of New Zealand",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMUN4VXowZm5XUTVYdjg0UjE4LWtjemJ6WjBCSGJtMnJjTmM4YUprcnA3QkdlSjhjQ2hBZXBVWjVobG8zUjlIZG90X1ZrQ1J5M3M3bFl0WjA5dTNxUmtKeXpYc291VnZxbF9pdVlfZHFvcFBiUGZrZ2kxVjBxVEo5NHZld2dpMzdoRGNlRzQwa1YxTmkwWURDSzJBQW5HV1h3cm5OV3BwYlNjMzkwWU5MN0ttSmppQkRlOXhBQTVZdmFMN0NpYXoxcmpYaDd4cG9ZTE1XVGJHdEFUUQ",
-    "native_id": "CBMi2gFBVV95cUxQMUN4VXowZm5XUTVYdjg0UjE4LWtjemJ6WjBCSGJtMnJjTmM4YUprcnA3QkdlSjhjQ2hBZXBVWjVobG8zUjlIZG90X1ZrQ1J5M3M3bFl0WjA5dTNxUmtKeXpYc291VnZxbF9pdVlfZHFvcFBiUGZrZ2kxVjBxVEo5NHZld2dpMzdoRGNlRzQwa1YxTmkwWURDSzJBQW5HV1h3cm5OV3BwYlNjMzkwWU5MN0ttSmppQkRlOXhBQTVZdmFMN0NpYXoxcmpYaDd4cG9ZTE1XVGJHdEFUUQ",
-    "published_at": "2026-12-23T20:16:08+00:00",
-    "published_raw": "Wed, 23 Dec 2026 20:16:08 GMT",
-    "summary": "Sector lending summary – Banks & NBLIs Sector lending annual growth rates (Banks & NBLIs) Reserve Bank of New Zealand",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of New Zealand (official-site news mirror)",
-      "jurisdiction": "NZ",
-      "family": "monetary_operations"
-    },
-    "primary_source_id": "nz-rbnz-gnews",
-    "n": 18636,
-    "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T18:08:00.417186+00:00",
-    "source_ids": [
-      "nz-rbnz-gnews"
-    ]
-  },
-  {
-    "title": "Sector lending & deposits summary – Banks Sector lending annual growth rates (Banks) - Reserve Bank of New Zealand",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVzMtWGdvNkIwSGZjQVdkdFp6UU9BMUlBNDlFc01NWXY4SlJCV3hQdm9BSXlTdTJsRzFnOEYwdFUzSFJuWEpySkhkZ3BrRzI2RDlaOG5HeUtGMlpzU2cyT1A2TkdPd0hKc28xZDZIb2M2cm9IbXhTc0VGMmFjalhQdDlSWERPVGJzYktpTVdHaTBXcjY4am1XSGNwdVZOUHNTcGhzQVpZdGUzMUtDazdhR3pSU0xhaVZLWjc3YlBGQXJCakFuRnd1MFRrbHc5dnhaWTN1M3ZvMjBTajRCZEFNRkliU3V1QQ",
-    "native_id": "CBMi5gFBVV95cUxPVzMtWGdvNkIwSGZjQVdkdFp6UU9BMUlBNDlFc01NWXY4SlJCV3hQdm9BSXlTdTJsRzFnOEYwdFUzSFJuWEpySkhkZ3BrRzI2RDlaOG5HeUtGMlpzU2cyT1A2TkdPd0hKc28xZDZIb2M2cm9IbXhTc0VGMmFjalhQdDlSWERPVGJzYktpTVdHaTBXcjY4am1XSGNwdVZOUHNTcGhzQVpZdGUzMUtDazdhR3pSU0xhaVZLWjc3YlBGQXJCakFuRnd1MFRrbHc5dnhaWTN1M3ZvMjBTajRCZEFNRkliU3V1QQ",
-    "published_at": "2026-12-23T19:45:48+00:00",
-    "published_raw": "Wed, 23 Dec 2026 19:45:48 GMT",
-    "summary": "Sector lending & deposits summary – Banks Sector lending annual growth rates (Banks) Reserve Bank of New Zealand",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of New Zealand (official-site news mirror)",
-      "jurisdiction": "NZ",
-      "family": "monetary_operations"
-    },
-    "primary_source_id": "nz-rbnz-gnews",
-    "n": 18637,
-    "first_seen": "2026-12-24T19:32:33.460409+00:00",
-    "last_seen": "2026-12-26T18:08:00.417186+00:00",
-    "source_ids": [
-      "nz-rbnz-gnews"
     ]
   }
 ]
