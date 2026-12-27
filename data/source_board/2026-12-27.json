@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generated_at": "2026-12-27T07:19:52.132290+00:00",
+ "generated_at": "2026-12-27T18:29:44.595258+00:00",
  "catalog": {
   "generated_at": "2026-12-27T07:17:59.818740+00:00",
   "channels": 318,
@@ -33,30 +33,22 @@
   }
  },
  "collect": {
-  "generated_at": "2026-12-27T07:19:41.046252+00:00",
+  "generated_at": "2026-12-27T18:29:33.291816+00:00",
   "enabled_sources": 106,
-  "sources_ok": 105,
-  "sources_failed": 1,
+  "sources_ok": 106,
+  "sources_failed": 0,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 1376,
-   "old": 1116,
-   "future": 0,
-   "undated": 236,
+   "observed": 1591,
+   "old": 1111,
+   "future": 11,
+   "undated": 461,
    "new": 0,
-   "duplicates": 260
+   "duplicates": 469
   },
-  "current_dated_documents": 86
+  "current_dated_documents": 43
  },
- "failures": [
-  {
-   "source_id": "jp-meti-index",
-   "status": "blocked",
-   "http_status": 403,
-   "warnings": [],
-   "exception": ""
-  }
- ],
+ "failures": [],
  "channels": [
   {
    "id": "us-federal-register",
@@ -227,22 +219,13 @@
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
     "today": 0,
-    "window": 2,
+    "window": 1,
     "by_class": {},
     "items": [
      {
       "title": "UK statement in support of Finland",
       "url": "https://www.gov.uk/government/news/statement-in-support-of-finland",
       "published_at": "2026-12-25T16:41:00+00:00",
-      "document_type": "government_response",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "Rough Sleeping Programme: Factsheet and Mythbuster",
-      "url": "https://www.gov.uk/government/news/rough-sleeping-programme-factsheet-and-mythbuster",
-      "published_at": "2026-12-24T10:16:49+00:00",
       "document_type": "government_response",
       "stage": "requires_semantic_review",
       "new": false,
@@ -314,19 +297,9 @@
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
     "today": 0,
-    "window": 1,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "Product Safety Report: JAMES In-Home Locators (2612-0229)",
-      "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-james-in-home-locators-2612-0229",
-      "published_at": "2026-12-24T12:03:22+00:00",
-      "document_type": "product_safety_alert_report_recall",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -371,7 +344,7 @@
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
     "today": 0,
-    "window": 50,
+    "window": 33,
     "by_class": {},
     "items": [
      {
@@ -667,109 +640,9 @@
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
     "today": 0,
-    "window": 11,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "H.R. 8945 (ENR) - An Act To designate the facility of the United States Postal Service located at 86–014 Farrington Highway in Wai'anae, Hawai'i, as the \"U.S. Representative Colleen Hanabusa Post Office Building\".",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr8945enr",
-      "published_at": "2026-12-24T14:21:00+00:00",
-      "document_type": "enrolled_bill",
-      "stage": "bill_enrolled_not_yet_law",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "H.R. 11424 (ENR) - Sam Graves Water Resources Development Act of 2026",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11424enr",
-      "published_at": "2026-12-24T07:22:02+00:00",
-      "document_type": "enrolled_bill",
-      "stage": "bill_enrolled_not_yet_law",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "H.R. 1964 (ENR) - Las Cruces Bataan Memorial Clinic Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr1964enr",
-      "published_at": "2026-12-24T07:21:00+00:00",
-      "document_type": "enrolled_bill",
-      "stage": "bill_enrolled_not_yet_law",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "H.R. 2071 (ENR) - Save Our Shrimpers Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr2071enr",
-      "published_at": "2026-12-24T07:21:00+00:00",
-      "document_type": "enrolled_bill",
-      "stage": "bill_enrolled_not_yet_law",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "H.R. 2488 (ENR) - An Act To designate the facility of the United States Postal Service located at 3817 Marysville Boulevard in Sacramento, California, as the \"Grantland Johnson Post Office\".",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr2488enr",
-      "published_at": "2026-12-24T07:20:00+00:00",
-      "document_type": "enrolled_bill",
-      "stage": "bill_enrolled_not_yet_law",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "H.R. 2159 (ENR) - Count the Crimes to Cut Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr2159enr",
-      "published_at": "2026-12-24T07:20:00+00:00",
-      "document_type": "enrolled_bill",
-      "stage": "bill_enrolled_not_yet_law",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "H.R. 1628 (ENR) - 761st Tank Battalion Congressional Gold Medal Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr1628enr",
-      "published_at": "2026-12-24T07:20:00+00:00",
-      "document_type": "enrolled_bill",
-      "stage": "bill_enrolled_not_yet_law",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "H.R. 2317 (ENR) - Northern Nevada Economic Development and Conservation Act of 2026",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr2317enr",
-      "published_at": "2026-12-24T07:20:00+00:00",
-      "document_type": "enrolled_bill",
-      "stage": "bill_enrolled_not_yet_law",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "H.R. 3307 (ENR) - Eastern Mediterranean Gateway Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr3307enr",
-      "published_at": "2026-12-24T07:20:00+00:00",
-      "document_type": "enrolled_bill",
-      "stage": "bill_enrolled_not_yet_law",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "H.R. 2290 (ENR) - World War II Women's Memorial Location Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr2290enr",
-      "published_at": "2026-12-24T07:20:00+00:00",
-      "document_type": "enrolled_bill",
-      "stage": "bill_enrolled_not_yet_law",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "H.R. 255 (ENR) - An Act To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"Lieutenant General Bernie Mittemeyer VA Clinic\".",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr255enr",
-      "published_at": "2026-12-24T07:20:00+00:00",
-      "document_type": "enrolled_bill",
-      "stage": "bill_enrolled_not_yet_law",
-      "new": false,
-      "cls": "routine"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -906,19 +779,9 @@
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
     "today": 0,
-    "window": 1,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs",
-      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
-      "published_at": "2026-12-24T17:30:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -4115,19 +3978,9 @@
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
     "today": 0,
-    "window": 1,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "Statement by the Leaders of the European Council, the European Commission, France, Germany, Italy, Poland and the United Kingdom",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/",
-      "published_at": "2026-12-24T07:55:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -7567,7 +7420,7 @@
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
     "today": 0,
-    "window": 10,
+    "window": 2,
     "by_class": {},
     "items": [
      {
@@ -7583,78 +7436,6 @@
       "title": "Auction of State Government Securities",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255",
       "published_at": "2026-12-24T18:45:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "RBI Bulletin – December 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
-      "published_at": "2026-12-24T18:20:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253",
-      "published_at": "2026-12-24T17:15:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Reserve Money and Money Supply for the fortnight ended on December 15, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64252",
-      "published_at": "2026-12-24T17:05:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Scheme for writing books originally in Hindi on Economics/Banking/Financial subjects - Year 2025-26 - Declaration of Result",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64251",
-      "published_at": "2026-12-24T16:25:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Government Stock - Full Auction Results",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64250",
-      "published_at": "2026-12-24T15:25:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Government Stock - Auction Results: Cut-off",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64249",
-      "published_at": "2026-12-24T14:15:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Result of Underwriting Auction conducted on December 24, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248",
-      "published_at": "2026-12-24T10:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Money Market Operations as on December 23, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247",
-      "published_at": "2026-12-24T09:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -7683,37 +7464,9 @@
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
     "today": 0,
-    "window": 3,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026",
-      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
-      "published_at": "2026-12-24T16:50:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026",
-      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
-      "published_at": "2026-12-24T16:50:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026",
-      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0",
-      "published_at": "2026-12-24T16:50:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -8305,7 +8058,7 @@
      {
       "title": "2026-12-27 - Web-TV - Web TV: SNB events",
       "url": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "published_at": "2026-12-27T07:19:01+00:00",
+      "published_at": "2026-12-27T18:24:59+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -8764,7 +8517,7 @@
    {
     "title": "2026-12-27 - Web-TV - Web TV: SNB events",
     "url": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-    "published_at": "2026-12-27T07:19:01+00:00",
+    "published_at": "2026-12-27T18:24:59+00:00",
     "document_type": "official_announcement",
     "stage": "requires_semantic_review",
     "new": false,

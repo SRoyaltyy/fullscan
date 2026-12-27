@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-27T07:19:52.056464+00:00",
-  "official_unauthenticated_gets": 787,
+  "checked_at": "2026-12-27T18:29:44.509406+00:00",
+  "official_unauthenticated_gets": 128,
   "retained_unique_documents": 18695,
   "sqlite_integrity": "ok",
   "llm_calls": 0,

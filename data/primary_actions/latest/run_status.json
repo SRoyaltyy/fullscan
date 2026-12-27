@@ -1,5 +1,5 @@
 {
-  "catalog_refresh_outcome": "success",
-  "state_restore_run": "51987295259",
+  "catalog_refresh_outcome": "skipped",
+  "state_restore_run": "52074018939",
   "state_artifact": "primary-actions-state"
 }

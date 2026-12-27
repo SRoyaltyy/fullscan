@@ -1,23 +1,9 @@
 # Primary-origin action documents
 
-Updated 2026-12-27T07:19:41.046252+00:00. 86 dated documents in the configured 3-day window; 0 newly retained; 260 repeat observations.
-Source health: 105/106 checked successfully. Collection uses zero LLM calls.
+Updated 2026-12-27T18:29:33.291816+00:00. 43 dated documents in the configured 3-day window; 0 newly retained; 469 repeat observations.
+Source health: 106/106 checked successfully. Collection uses zero LLM calls.
 
 Document stage comes from publisher metadata. Proposed rules, bills and announcements are not automatically labelled enacted policy or concrete public actions.
-
-## bill_enrolled_not_yet_law
-
-- [H.R. 8945 (ENR) - An Act To designate the facility of the United States Postal Service located at 86–014 Farrington Highway in Wai'anae, Hawai'i, as the "U.S. Representative Colleen Hanabusa Post Office Building".](https://www.govinfo.gov/app/details/BILLS-119hr8945enr) — Congressional Bills (Enrolled); 2026-12-24T14:21:00+00:00
-- [H.R. 11424 (ENR) - Sam Graves Water Resources Development Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11424enr) — Congressional Bills (Enrolled); 2026-12-24T07:22:02+00:00
-- [H.R. 1964 (ENR) - Las Cruces Bataan Memorial Clinic Act](https://www.govinfo.gov/app/details/BILLS-119hr1964enr) — Congressional Bills (Enrolled); 2026-12-24T07:21:00+00:00
-- [H.R. 2071 (ENR) - Save Our Shrimpers Act](https://www.govinfo.gov/app/details/BILLS-119hr2071enr) — Congressional Bills (Enrolled); 2026-12-24T07:21:00+00:00
-- [H.R. 2488 (ENR) - An Act To designate the facility of the United States Postal Service located at 3817 Marysville Boulevard in Sacramento, California, as the "Grantland Johnson Post Office".](https://www.govinfo.gov/app/details/BILLS-119hr2488enr) — Congressional Bills (Enrolled); 2026-12-24T07:20:00+00:00
-- [H.R. 2159 (ENR) - Count the Crimes to Cut Act](https://www.govinfo.gov/app/details/BILLS-119hr2159enr) — Congressional Bills (Enrolled); 2026-12-24T07:20:00+00:00
-- [H.R. 1628 (ENR) - 761st Tank Battalion Congressional Gold Medal Act](https://www.govinfo.gov/app/details/BILLS-119hr1628enr) — Congressional Bills (Enrolled); 2026-12-24T07:20:00+00:00
-- [H.R. 2317 (ENR) - Northern Nevada Economic Development and Conservation Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr2317enr) — Congressional Bills (Enrolled); 2026-12-24T07:20:00+00:00
-- [H.R. 3307 (ENR) - Eastern Mediterranean Gateway Act](https://www.govinfo.gov/app/details/BILLS-119hr3307enr) — Congressional Bills (Enrolled); 2026-12-24T07:20:00+00:00
-- [H.R. 2290 (ENR) - World War II Women's Memorial Location Act](https://www.govinfo.gov/app/details/BILLS-119hr2290enr) — Congressional Bills (Enrolled); 2026-12-24T07:20:00+00:00
-- [H.R. 255 (ENR) - An Act To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the "Lieutenant General Bernie Mittemeyer VA Clinic".](https://www.govinfo.gov/app/details/BILLS-119hr255enr) — Congressional Bills (Enrolled); 2026-12-24T07:20:00+00:00
 
 ## consultation_response_published
 
@@ -58,27 +44,10 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [H.R. 11400 (IH) - Five and Dime Wealth Tax Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11400ih) — Congressional Bills; 2026-12-25T02:35:04+00:00
 - [H.R. 11469 (IH) - Improving Social Determinants of Health Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11469ih) — Congressional Bills; 2026-12-25T02:35:04+00:00
 - [H.R. 11486 (IH) - Federal Underwriting and Energy Lending Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11486ih) — Congressional Bills; 2026-12-25T02:35:04+00:00
-- [H.R. 11409 (IH) - China Wrongful Detention Accountability Act](https://www.govinfo.gov/app/details/BILLS-119hr11409ih) — Congressional Bills; 2026-12-24T07:22:02+00:00
-- [H.R. 11401 (IH) - Investing in Land Ports of Entry Act](https://www.govinfo.gov/app/details/BILLS-119hr11401ih) — Congressional Bills; 2026-12-24T07:22:02+00:00
-- [H.R. 11533 (IH) - Putting the CFPB Back to Work Act](https://www.govinfo.gov/app/details/BILLS-119hr11533ih) — Congressional Bills; 2026-12-24T07:22:02+00:00
-- [H.R. 11411 (IH) - Adams Memorial-Great American Heroes Act](https://www.govinfo.gov/app/details/BILLS-119hr11411ih) — Congressional Bills; 2026-12-24T07:21:00+00:00
-- [H.R. 11414 (IH) - Expanding Support for United States Business Act](https://www.govinfo.gov/app/details/BILLS-119hr11414ih) — Congressional Bills; 2026-12-24T07:21:00+00:00
-- [H.R. 11559 (IH) - Transit-Oriented Neighborhood Development Act](https://www.govinfo.gov/app/details/BILLS-119hr11559ih) — Congressional Bills; 2026-12-24T07:21:00+00:00
-- [H.R. 11412 (IH) - Ensuring Patient Access to Critical Breakthrough Products Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11412ih) — Congressional Bills; 2026-12-24T07:21:00+00:00
-- [H.R. 11563 (IH) - Funding for AI Evaluations Act](https://www.govinfo.gov/app/details/BILLS-119hr11563ih) — Congressional Bills; 2026-12-24T07:21:00+00:00
-- [H.R. 11415 (IH) - Carlos Miguel Communication, Safety, and Care Act](https://www.govinfo.gov/app/details/BILLS-119hr11415ih) — Congressional Bills; 2026-12-24T07:21:00+00:00
-- [H.R. 11565 (IH) - Healthy Soils Healthy Climate Act](https://www.govinfo.gov/app/details/BILLS-119hr11565ih) — Congressional Bills; 2026-12-24T07:21:00+00:00
-- [H.R. 11566 (IH) - Fair Access to Legal Counsel Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11566ih) — Congressional Bills; 2026-12-24T07:20:00+00:00
-- [H.R. 11385 (IH) - Access to Continuous Glucose Monitors and Insulin Pumps Act](https://www.govinfo.gov/app/details/BILLS-119hr11385ih) — Congressional Bills; 2026-12-24T07:20:00+00:00
-- [H.R. 11495 (IH) - SESTA/FOSTA Examination of Secondary Effects for Sex Workers Study Act](https://www.govinfo.gov/app/details/BILLS-119hr11495ih) — Congressional Bills; 2026-12-24T07:20:00+00:00
-- [H.R. 11419 (IH) - KEEP Your Health Savings Act](https://www.govinfo.gov/app/details/BILLS-119hr11419ih) — Congressional Bills; 2026-12-24T07:20:00+00:00
-- [H.R. 11575 (IH) - Guaranteeing Universal Access to Cybersecurity Act](https://www.govinfo.gov/app/details/BILLS-119hr11575ih) — Congressional Bills; 2026-12-24T07:20:00+00:00
-- [H.R. 11576 (IH) - Fix Our Forests Act](https://www.govinfo.gov/app/details/BILLS-119hr11576ih) — Congressional Bills; 2026-12-24T07:20:00+00:00
-- [H.R. 11571 (IH) - No Capital Gains Allowance for American Adversaries Act](https://www.govinfo.gov/app/details/BILLS-119hr11571ih) — Congressional Bills; 2026-12-24T07:20:00+00:00
 
 ## requires_semantic_review
 
-- [2026-12-27 - Web-TV - Web TV: SNB events](https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10) — Swiss National Bank; 2026-12-27T07:19:01+00:00
+- [2026-12-27 - Web-TV - Web TV: SNB events](https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10) — Swiss National Bank; 2026-12-27T18:24:59+00:00
 - [Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256) — Reserve Bank of India; 2026-12-25T17:00:00+00:00
 - [UK statement in support of Finland](https://www.gov.uk/government/news/statement-in-support-of-finland) — Foreign, Commonwealth & Development Office; 2026-12-25T16:41:00+00:00
 - [Statement by President von der Leyen on the violation of the Finnish airspace](https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927) — European Commission press and decisions; 2026-12-25T11:29:43+00:00
@@ -87,21 +56,6 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [H. Rept. 119-899](https://www.govinfo.gov/app/details/CRPT-119hrpt899) — Congressional Reports; 2026-12-25T06:13:00+00:00
 - [Ballerina Farm Issues Voluntary Recall on Tomato Relish and Chunky Pear & Apple Sauce Because of Possible Health Risk](http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible) — Food and Drug Administration — Food Safety Recalls; 2026-12-25T00:23:00+00:00
 - [Auction of State Government Securities](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255) — Reserve Bank of India; 2026-12-24T18:45:00+00:00
-- [RBI Bulletin – December 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254) — Reserve Bank of India; 2026-12-24T18:20:00+00:00
-- [Protecting American Workers from the Corporate Offshoring of White-Collar Jobs](https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/) — White House presidential actions; 2026-12-24T17:30:00+00:00
-- [Auction of 91-Day, 182-Day and 364-Day Treasury Bills](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253) — Reserve Bank of India; 2026-12-24T17:15:00+00:00
-- [Reserve Money and Money Supply for the fortnight ended on December 15, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64252) — Reserve Bank of India; 2026-12-24T17:05:00+00:00
-- [Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0) — Reserve Bank of India; 2026-12-24T16:50:00+00:00
-- [Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0) — Reserve Bank of India; 2026-12-24T16:50:00+00:00
-- [Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0) — Reserve Bank of India; 2026-12-24T16:50:00+00:00
-- [Scheme for writing books originally in Hindi on Economics/Banking/Financial subjects - Year 2025-26 - Declaration of Result](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64251) — Reserve Bank of India; 2026-12-24T16:25:00+00:00
-- [Government Stock - Full Auction Results](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64250) — Reserve Bank of India; 2026-12-24T15:25:00+00:00
-- [Government Stock - Auction Results: Cut-off](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64249) — Reserve Bank of India; 2026-12-24T14:15:00+00:00
-- [Product Safety Report: JAMES In-Home Locators (2612-0229)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-james-in-home-locators-2612-0229) — Office for Product Safety and Standards; 2026-12-24T12:03:22+00:00
-- [Rough Sleeping Programme: Factsheet and Mythbuster](https://www.gov.uk/government/news/rough-sleeping-programme-factsheet-and-mythbuster) — Ministry of Housing, Communities and Local Government; 2026-12-24T10:16:49+00:00
-- [Result of Underwriting Auction conducted on December 24, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248) — Reserve Bank of India; 2026-12-24T10:00:00+00:00
-- [Money Market Operations as on December 23, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247) — Reserve Bank of India; 2026-12-24T09:00:00+00:00
-- [Statement by the Leaders of the European Council, the European Commission, France, Germany, Italy, Poland and the United Kingdom](https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/) — Council of the European Union; 2026-12-24T07:55:00+00:00
 
 ## Source failures and coverage warnings
 
@@ -115,7 +69,7 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - us-ftc-62f72b4a5d: ok; stale_feed_outside_requested_window
 - us-ftc-df73e297e1: ok; stale_feed_outside_requested_window
 - us-ftc-69601f2e49: ok; stale_feed_outside_requested_window
-- us-doj-e05071794d: ok; stale_feed_outside_requested_window
+- us-doj-e05071794d: unchanged; stale_feed_outside_requested_window
 - us-ofac-index: unchanged; tier3_reader_zero_matches; tier3_reader_zero_matches; HTML selector matched no publication links; not healthy zero activity
 - us-ustr-index: ok; stale_feed_outside_requested_window
 - us-fed-a12cd46677: ok; stale_feed_outside_requested_window
@@ -142,6 +96,7 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - us-fmc-fe8f0538ae: unchanged; stale_feed_outside_requested_window
 - us-fhfa-index: unchanged; stale_feed_outside_requested_window
 - us-ca-oal-c1209cfd66: unchanged; stale_feed_outside_requested_window
+- eu-council-9d9e9444da: ok; stale_feed_outside_requested_window
 - eu-court-1433471e58: ok; stale_feed_outside_requested_window
 - eu-ecb-991c113079: ok; stale_feed_outside_requested_window
 - eu-ecb-fb5fd59aed: ok; stale_feed_outside_requested_window
@@ -149,17 +104,17 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - uk-boe-4feb372611: ok; stale_feed_outside_requested_window
 - ca-boc-4aa19b2183: ok; stale_feed_outside_requested_window
 - ca-boc-30d6d14378: ok; stale_feed_outside_requested_window
-- ca-boc-4192a605ae: unchanged; stale_feed_outside_requested_window
+- ca-boc-4192a605ae: ok; stale_feed_outside_requested_window
 - ca-boc-5cc0603f1f: ok; stale_feed_outside_requested_window
-- ca-boc-1c9979e6ac: unchanged; stale_feed_outside_requested_window
+- ca-boc-1c9979e6ac: ok; stale_feed_outside_requested_window
 - ca-boc-212b292e7e: ok; stale_feed_outside_requested_window
 - ca-boc-e24c58f2d0: ok; stale_feed_outside_requested_window
-- ca-boc-cffefa81f7: unchanged; stale_feed_outside_requested_window
+- ca-boc-cffefa81f7: ok; stale_feed_outside_requested_window
 - ca-boc-49364b93d8: ok; stale_feed_outside_requested_window
-- ca-boc-a5cb9e38c1: unchanged; stale_feed_outside_requested_window
+- ca-boc-a5cb9e38c1: ok; stale_feed_outside_requested_window
 - au-rba-9e35f5f8d1: unchanged; stale_feed_outside_requested_window
 - nz-rbnz-gnews: ok; stale_feed_outside_requested_window
-- jp-meti-index: blocked; 
+- in-rbi-738b09bded: ok; stale_feed_outside_requested_window
 - jp-jftc-gnews: ok; stale_feed_outside_requested_window
 - ch-snb-4a868c4407: ok; stale_feed_outside_requested_window
 - se-riksbank-8ea6f8481e: ok; stale_feed_outside_requested_window
