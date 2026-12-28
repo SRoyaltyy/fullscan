@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T17:07:18.781540-05:00",
+  "timezone": "America/New_York",
+  "source": "live",
+  "source_url": "https://finviz.com/",
+  "archive_snapshot_ts": null,
+  "archive_snapshot_at": null,
+  "archive_url": null,
+  "clock_legal": true,
+  "clock_same_morning": false,
+  "clock_use": "next_open",
+  "clock_legal_for": "2026-12-29",
+  "capture_slot": "close",
+  "clock_rule": "Live post-close answer-key (~16:05 ET). Always next_open for the NEXT session (2026-12-29) — never same_morning. Writes *_finviz_market_digest_close.* only. Capture only — not tape_anchor / predict / #210.",
+  "kind": "finviz_homepage_market_digest_close",
+  "represents": "Finviz homepage post-close answer-key. clock_use is always next_open; clock_legal_for is the next NYSE session. Lives at *_finviz_market_digest_close.*. Does not replace the same_morning warm-up file. Not quote-page ticker blurbs.",
+  "error": null,
+  "headline": "US stocks closed lower as US strikes in Cuba and pending AI chip export curbs pressured semiconductors and travel shares",
+  "raw_text": "- The S&P 500 ($SPX) fell 0.2% to 7,418.97, the Dow Jones Industrial Average ($DJI) slipped 0.1% to 50,481.92, and the Nasdaq Composite ($COMP) lost 0.4% to 25,090.63 on Monday, December 28.\n- President Trump announced US precision strikes on a Cuban military facility and naval shipyard in Havana, prompting the FAA to ban US aircraft from Cuban airspace.\n- President Trump said he would not sign bipartisan legislation tightening AI chip export controls to China but would allow it to become law, adding to pressure on semiconductor names.\n- Nvidia (NVDA) finished roughly unchanged after Trump said he would not sign the AI chip export bill but would allow it to become law.\n- Super Micro Computer (SMCI) slid about 3% after a plan to increase its share count, Micron Technology (MU) fell about 1.8%, and Qualcomm (QCOM) was little changed as semiconductor and AI-related stocks lagged.\n- Norwegian Cruise Line Holdings (NCLH) dropped about 3%, Royal Caribbean Group (RCL) fell 2.3%, and Carnival (CCL) declined about 1.9% as Cuba-related travel risks hit cruise operators.\n- Coinbase (COIN) retreated about 3.6% after Bloomberg reported that attackers allegedly withdrew $81.4 million in USDC and $5 million worth of Coinbase (COIN)’s cbBTC in a previously disclosed hack.\n- Dollar Tree (DLTR) gained about 4.3%, while rare-earth miners rose on expectations of potential China retaliation on critical minerals, with Critical Metals (CRML) up 19% and USA Rare Earth (USAR) advancing 13%.\n- Energy advanced about 0.4%, consumer staples outperformed, and communication services fell roughly 0.9% alongside broader weakness in technology and growth stocks.\n- After-hours earnings centered on smaller names including Driven Brands (DRVN) and Cel-Sci (CVM), with no notable post-close stock reactions exceeding roughly 2%.",
+  "raw_summary_md": "- The **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) **fell 0.2%** to 7,418.97, the **Dow Jones Industrial Average** ([$DJI](https://finviz.com/index/DJI?p=d)) slipped 0.1% to 50,481.92, and the **Nasdaq Composite** ([$COMP](https://finviz.com/index/COMP?p=d)) lost 0.4% to 25,090.63 on Monday, December 28.\n- President Trump announced US **precision strikes** on a Cuban military facility and naval shipyard in Havana, prompting the FAA to **ban US aircraft** from Cuban airspace.\n- President Trump said he would **not sign** bipartisan legislation tightening **AI chip export controls** to China but would allow it to become law, adding to pressure on semiconductor names.\n- **Nvidia** ([NVDA](https://finviz.com/quote?t=NVDA)) finished **roughly unchanged** after Trump said he would not sign the AI chip export bill but would allow it to become law.\n- **Super Micro Computer** ([SMCI](https://finviz.com/quote?t=SMCI)) slid about 3% after a plan to increase its share count, **Micron Technology** ([MU](https://finviz.com/quote?t=MU)) fell about 1.8%, and **Qualcomm** ([QCOM](https://finviz.com/quote?t=QCOM)) was little changed as semiconductor and **AI-related stocks lagged**.\n- **Norwegian Cruise Line Holdings** ([NCLH](https://finviz.com/quote?t=NCLH)) dropped about 3%, **Royal Caribbean Group** ([RCL](https://finviz.com/quote?t=RCL)) fell 2.3%, and **Carnival** ([CCL](https://finviz.com/quote?t=CCL)) declined about 1.9% as **Cuba-related travel risks** hit cruise operators.\n- **Coinbase** ([COIN](https://finviz.com/quote?t=COIN)) retreated about 3.6% after Bloomberg reported that attackers allegedly withdrew **$81.4 million** in USDC and $5 million worth of **Coinbase** ([COIN](https://finviz.com/quote?t=COIN))’s cbBTC in a **previously disclosed hack**.\n- **Dollar Tree** ([DLTR](https://finviz.com/quote?t=DLTR)) gained about 4.3%, while rare-earth miners rose on expectations of **potential China retaliation** on critical minerals, with **Critical Metals** ([CRML](https://finviz.com/quote?t=CRML)) **up 19%** and **USA Rare Earth** ([USAR](https://finviz.com/quote?t=USAR)) advancing 13%.\n- Energy advanced about 0.4%, **consumer staples outperformed**, and communication services **fell roughly 0.9%** alongside broader weakness in technology and growth stocks.\n- After-hours earnings centered on smaller names including **Driven Brands** ([DRVN](https://finviz.com/quote?t=DRVN)) and **Cel-Sci** ([CVM](https://finviz.com/quote?t=CVM)), with **no notable post-close stock reactions** exceeding roughly 2%.",
+  "index_moves": [
+    {
+      "name": "S&P 500",
+      "code": "SPX",
+      "change_pct": -0.2,
+      "verb": "fell"
+    },
+    {
+      "name": "Dow Jones Industrial Average",
+      "code": "DJI",
+      "change_pct": -0.1,
+      "verb": "slipped"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "code": "COMP",
+      "change_pct": -0.4,
+      "verb": "lost"
+    }
+  ],
+  "oil": null,
+  "cpi": null,
+  "fed_odds": null,
+  "named_tickers": [
+    "NVDA",
+    "SMCI",
+    "MU",
+    "QCOM",
+    "NCLH",
+    "RCL",
+    "CCL",
+    "COIN",
+    "DLTR",
+    "CRML",
+    "USAR",
+    "DRVN",
+    "CVM"
+  ],
+  "named_leaders": [
+    "NVDA",
+    "SMCI",
+    "MU",
+    "QCOM",
+    "NCLH",
+    "RCL",
+    "CCL",
+    "COIN",
+    "DLTR",
+    "CRML",
+    "USAR",
+    "DRVN",
+    "CVM"
+  ],
+  "calendar": [
+    "The S&P 500 ($SPX) fell 0.2% to 7,418.97, the Dow Jones Industrial Average ($DJI) slipped 0.1% to 50,481.92, and the Nasdaq Composite ($COMP) lost 0.4% to 25,090.63 on Monday, December 28."
+  ],
+  "prior_close": {
+    "spx": -0.2,
+    "nasdaq": -0.4,
+    "dow": -0.1
+  },
+  "cpi_fed": {
+    "cpi": null,
+    "fed_odds": null
+  },
+  "next_session_calendar": {
+    "housing": false,
+    "retail": false,
+    "fed": false,
+    "bullets": [
+      "The S&P 500 ($SPX) fell 0.2% to 7,418.97, the Dow Jones Industrial Average ($DJI) slipped 0.1% to 50,481.92, and the Nasdaq Composite ($COMP) lost 0.4% to 25,090.63 on Monday, December 28."
+    ],
+    "text": "The S&P 500 ($SPX) fell 0.2% to 7,418.97, the Dow Jones Industrial Average ($DJI) slipped 0.1% to 50,481.92, and the Nasdaq Composite ($COMP) lost 0.4% to 25,090.63 on Monday, December 28."
+  },
+  "earnings_slate": {
+    "tickers": [],
+    "text": ""
+  },
+  "geo_grain": {
+    "geo": false,
+    "grain": false,
+    "flags": [],
+    "text": ""
+  },
+  "finviz_id": 375992,
+  "finviz_ticker": "$MARKET",
+  "finviz_published_at": "2026-12-28T17:07:15.377",
+  "finviz_source": "market_summary",
+  "finviz_sentiment": "neutral"
+}
