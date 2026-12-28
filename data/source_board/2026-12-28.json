@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated_at": "2026-12-28T08:11:35.044167+00:00",
+ "generated_at": "2026-12-28T23:24:07.054067+00:00",
  "catalog": {
   "generated_at": "2026-12-27T07:17:59.818740+00:00",
   "channels": 318,
@@ -33,22 +33,30 @@
   }
  },
  "collect": {
-  "generated_at": "2026-12-28T08:11:22.581633+00:00",
+  "generated_at": "2026-12-28T23:23:59.667922+00:00",
   "enabled_sources": 106,
-  "sources_ok": 106,
-  "sources_failed": 0,
+  "sources_ok": 105,
+  "sources_failed": 1,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 1619,
-   "old": 1124,
-   "future": 0,
-   "undated": 478,
-   "new": 11,
-   "duplicates": 484
+   "observed": 1768,
+   "old": 1247,
+   "future": 11,
+   "undated": 445,
+   "new": 48,
+   "duplicates": 462
   },
-  "current_dated_documents": 17
+  "current_dated_documents": 68
  },
- "failures": [],
+ "failures": [
+  {
+   "source_id": "us-bis-index",
+   "status": "fetch_failed",
+   "http_status": 502,
+   "warnings": [],
+   "exception": ""
+  }
+ ],
  "channels": [
   {
    "id": "us-federal-register",
@@ -219,19 +227,9 @@
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
     "today": 0,
-    "window": 1,
+    "window": 0,
     "by_class": {},
-    "items": [
-     {
-      "title": "UK statement in support of Finland",
-      "url": "https://www.gov.uk/government/news/statement-in-support-of-finland",
-      "published_at": "2026-12-25T16:41:00+00:00",
-      "document_type": "government_response",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "routine"
-     }
-    ]
+    "items": []
    }
   },
   {
@@ -482,10 +480,22 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 0,
-    "by_class": {},
-    "items": []
+    "today": 1,
+    "window": 1,
+    "by_class": {
+     "routine": 1
+    },
+    "items": [
+     {
+      "title": "H. Rept. 119-896",
+      "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt896",
+      "published_at": "2026-12-28T14:37:00+00:00",
+      "document_type": "committee_report",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "routine"
+     }
+    ]
    }
   },
   {
@@ -920,10 +930,141 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 0,
-    "by_class": {},
-    "items": []
+    "today": 14,
+    "window": 14,
+    "by_class": {
+     "docket": 9,
+     "watch": 1,
+     "high": 4
+    },
+    "items": [
+     {
+      "title": "Company and Individuals to Pay $75,000 to Resolve Civil Fraud Allegations Related to Pandemic Loan",
+      "url": "https://www.justice.gov/usao-vt/pr/company-and-individuals-pay-75000-resolve-civil-fraud-allegations-related-pandemic-loan",
+      "published_at": "2026-12-28T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Federal grand jury charges 21 defendants in sweeping financial fraud and bank corruption prosecutions",
+      "url": "https://www.justice.gov/usao-ndtx/pr/federal-grand-jury-charges-21-defendants-sweeping-financial-fraud-and-bank-corruption",
+      "published_at": "2026-12-28T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush",
+      "url": "https://www.justice.gov/opa/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush",
+      "published_at": "2026-12-28T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Member of Korean American community who held herself out as financial advisor sentenced to prison for fraud",
+      "url": "https://www.justice.gov/usao-wdwa/pr/member-korean-american-community-who-held-herself-out-financial-advisor-sentenced",
+      "published_at": "2026-12-28T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Santee Man Sentenced to 42 Months for Sexually Abusing a Minor and Burglary",
+      "url": "https://www.justice.gov/usao-ne/pr/santee-man-sentenced-42-months-sexually-abusing-minor-and-burglary",
+      "published_at": "2026-12-28T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "Hastings Man Sentenced to Prison for Second Federal Child Pornography Conviction",
+      "url": "https://www.justice.gov/usao-ne/pr/hastings-man-sentenced-prison-second-federal-child-pornography-conviction",
+      "published_at": "2026-12-28T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "docket"
+     },
+     {
+      "title": "Omaha Woman Sentenced to 84 months for Receipt/Distribution and Possession of Child Pornography",
+      "url": "https://www.justice.gov/usao-ne/pr/omaha-woman-sentenced-84-months-receiptdistribution-and-possession-child-pornography",
+      "published_at": "2026-12-28T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "docket"
+     },
+     {
+      "title": "Lincoln Woman Sentenced for Conspiracy to Distribute Fentanyl",
+      "url": "https://www.justice.gov/usao-ne/pr/lincoln-woman-sentenced-conspiracy-distribute-fentanyl",
+      "published_at": "2026-12-28T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "docket"
+     },
+     {
+      "title": "Omaha Man Sentenced to 180 months for Receipt and Distribution of Child Pornography",
+      "url": "https://www.justice.gov/usao-ne/pr/omaha-man-sentenced-180-months-receipt-and-distribution-child-pornography",
+      "published_at": "2026-12-28T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "docket"
+     },
+     {
+      "title": "Wilmington Man Indicted for Illegally Possessing Two Firearms",
+      "url": "https://www.justice.gov/usao-de/pr/wilmington-man-indicted-illegally-possessing-two-firearms",
+      "published_at": "2026-12-28T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "docket"
+     },
+     {
+      "title": "Winnebago Man Sentenced for Assault with a Dangerous Weapon and Intentional Child Abuse",
+      "url": "https://www.justice.gov/usao-ne/pr/winnebago-man-sentenced-assault-dangerous-weapon-and-intentional-child-abuse",
+      "published_at": "2026-12-28T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "docket"
+     },
+     {
+      "title": "Chinese National Pleads Guilty to Eluding Immigration Inspection",
+      "url": "https://www.justice.gov/usao-me/pr/chinese-national-pleads-guilty-eluding-immigration-inspection",
+      "published_at": "2026-12-28T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "docket"
+     },
+     {
+      "title": "Moline Man Sentenced to 8 Years in Prison for Escape and Firearm, Ammunition Charges",
+      "url": "https://www.justice.gov/usao-cdil/pr/moline-man-sentenced-8-years-prison-escape-and-firearm-ammunition-charges",
+      "published_at": "2026-12-28T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "docket"
+     },
+     {
+      "title": "District of Arizona Charged 192 Individuals for Immigration-Related Criminal Conduct Last Week",
+      "url": "https://www.justice.gov/usao-az/pr/district-arizona-charged-192-individuals-immigration-related-criminal-conduct-last-week",
+      "published_at": "2026-12-28T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "docket"
+     }
+    ]
    }
   },
   {
@@ -947,10 +1088,22 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 0,
-    "by_class": {},
-    "items": []
+    "today": 1,
+    "window": 1,
+    "by_class": {
+     "high": 1
+    },
+    "items": [
+     {
+      "title": "Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush",
+      "url": "https://www.justice.gov/opa/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush",
+      "published_at": "2026-12-28T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     }
+    ]
    }
   },
   {
@@ -2304,10 +2457,32 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 0,
-    "by_class": {},
-    "items": []
+    "today": 2,
+    "window": 2,
+    "by_class": {
+     "routine": 1,
+     "high": 1
+    },
+    "items": [
+     {
+      "title": "FDIC Publishes November Enforcement Actions",
+      "url": "https://www.fdic.gov/news/press-releases/2026/fdic-publishes-november-enforcement-actions",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "FDIC Extends Comment Period on Request for Information on Information Technology Exams",
+      "url": "https://www.fdic.gov/news/press-releases/2026/fdic-extends-comment-period-request-information-information-technology",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "routine"
+     }
+    ]
    }
   },
   {
@@ -2803,10 +2978,165 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 3,
-    "by_class": {},
+    "today": 17,
+    "window": 20,
+    "by_class": {
+     "watch": 17
+    },
     "items": [
+     {
+      "title": "Jiangsu Hengrui Pharmaceuticals Co., Ltd. - 679790 - 12/15/2026",
+      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/jiangsu-hengrui-pharmaceuticals-co-ltd-679790-12152026",
+      "published_at": "2026-12-28T20:21:44+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "Jiangsu Hengrui Pharmaceuticals Co., Ltd. - 679790 - 07/11/2024",
+      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/jiangsu-hengrui-pharmaceuticals-co-ltd-679790-07112024",
+      "published_at": "2026-12-28T20:21:25+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "Pain and Arthritis Products Containing Hidden Ingredients",
+      "url": "http://www.fda.gov/drugs/medication-health-fraud-notifications/pain-and-arthritis-products-containing-hidden-ingredients",
+      "published_at": "2026-12-28T20:16:31+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": false,
+      "cls": "watch"
+     },
+     {
+      "title": "Drugs@FDA Data Files",
+      "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
+      "published_at": "2026-12-28T18:06:10+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": false,
+      "cls": "watch"
+     },
+     {
+      "title": "New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+      "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse-event-monitoring",
+      "published_at": "2026-12-28T17:37:48+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "April - June 2023 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+      "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/april-june-2023-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
+      "published_at": "2026-12-28T17:36:37+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "January - March 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+      "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/january-march-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
+      "published_at": "2026-12-28T16:53:33+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "April - June 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+      "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/april-june-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
+      "published_at": "2026-12-28T16:51:44+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "July - September 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+      "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/july-september-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
+      "published_at": "2026-12-28T16:50:44+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "October - December 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+      "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/october-december-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda",
+      "published_at": "2026-12-28T16:47:17+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "April - June 2022 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+      "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/april-june-2022-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
+      "published_at": "2026-12-28T16:46:37+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "July - September 2022 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+      "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/july-september-2022-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
+      "published_at": "2026-12-28T16:45:40+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "October - December 2020 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+      "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/october-december-2020-new-safety-information-or-potential-signals-serious-risks-identified-fda",
+      "published_at": "2026-12-28T16:44:34+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "Generic Drug Facilities, Sites and Organization Lists",
+      "url": "http://www.fda.gov/industry/generic-drug-user-fee-amendments/generic-drug-facilities-sites-and-organization-lists",
+      "published_at": "2026-12-28T16:40:51+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": false,
+      "cls": "watch"
+     },
+     {
+      "title": "Over-The-Counter Monograph Drug User Fee Program (OMUFA)",
+      "url": "http://www.fda.gov/industry/fda-user-fee-programs/over-counter-monograph-drug-user-fee-program-omufa",
+      "published_at": "2026-12-28T14:54:12+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": false,
+      "cls": "watch"
+     },
+     {
+      "title": "FAQs: What happens to EUAs when a public health emergency ends?",
+      "url": "http://www.fda.gov/emergency-preparedness-and-response/mcm-legal-regulatory-and-policy-framework/faqs-what-happens-euas-when-public-health-emergency-ends",
+      "published_at": "2026-12-28T14:47:26+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "Recently Issued Biologics Guidance Documents",
+      "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/recently-issued-biologics-guidance-documents",
+      "published_at": "2026-12-28T13:47:08+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": false,
+      "cls": "watch"
+     },
      {
       "title": "CDER Small Business & Industry Assistance (SBIA)",
       "url": "http://www.fda.gov/drugs/development-approval-process-drugs/cder-small-business-industry-assistance-sbia",
@@ -2858,10 +3188,75 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 1,
-    "by_class": {},
+    "today": 7,
+    "window": 8,
+    "by_class": {
+     "watch": 7
+    },
     "items": [
+     {
+      "title": "What’s New for Biologics",
+      "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
+      "published_at": "2026-12-28T18:42:26+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": false,
+      "cls": "watch"
+     },
+     {
+      "title": "FDA Issues Final Guidance to Strengthen Blood Safety by Reducing Risk of Transfusion-Transmitted Malaria",
+      "url": "http://www.fda.gov/vaccines-blood-biologics/whats-new-biologics/fda-issues-final-guidance-strengthen-blood-safety-reducing-risk-transfusion-transmitted-malaria",
+      "published_at": "2026-12-28T18:42:17+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "Drugs@FDA Data Files",
+      "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
+      "published_at": "2026-12-28T18:06:10+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": false,
+      "cls": "watch"
+     },
+     {
+      "title": "FAQs: What happens to EUAs when a public health emergency ends?",
+      "url": "http://www.fda.gov/emergency-preparedness-and-response/mcm-legal-regulatory-and-policy-framework/faqs-what-happens-euas-when-public-health-emergency-ends",
+      "published_at": "2026-12-28T14:47:26+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "Allergenics Guidances",
+      "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/allergenics-guidances",
+      "published_at": "2026-12-28T13:50:37+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "Chemistry, Manufacturing, and Controls Requirements for Investigational Allergenic Products Used to Diagnose or Treat Food Allergy | Draft Guidance for Industry",
+      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/chemistry-manufacturing-and-controls-requirements-investigational-allergenic-products-used-diagnose",
+      "published_at": "2026-12-28T13:47:09+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "Recently Issued Biologics Guidance Documents",
+      "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/recently-issued-biologics-guidance-documents",
+      "published_at": "2026-12-28T13:47:08+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": false,
+      "cls": "watch"
+     },
      {
       "title": "Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria | Guidance for Industry",
       "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reduce-risk-transfusion-transmitted-malaria-guidance-industry",
@@ -3128,10 +3523,40 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 0,
-    "by_class": {},
-    "items": []
+    "today": 3,
+    "window": 3,
+    "by_class": {
+     "routine": 3
+    },
+    "items": [
+     {
+      "title": "US Department of Labor announces final rule to clarify joint employer status under federal wage, hour laws",
+      "url": "http://www.dol.gov/newsroom/releases/whd/whd20261228",
+      "published_at": "2026-12-28T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "US Department of Labor applauds President Trump’s action to protect American workers from corporate offshoring of white-collar jobs",
+      "url": "http://www.dol.gov/newsroom/releases/osec/osec20261228",
+      "published_at": "2026-12-28T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "US Department of Labor awards $11M to boost competitiveness of American fishers, tackle abusive labor practices on foreign fishing boats",
+      "url": "http://www.dol.gov/newsroom/releases/ilab/ilab20261228",
+      "published_at": "2026-12-28T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "routine"
+     }
+    ]
    }
   },
   {
@@ -3699,17 +4124,28 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 1,
-    "by_class": {},
+    "today": 1,
+    "window": 2,
+    "by_class": {
+     "routine": 1
+    },
     "items": [
      {
-      "title": "Statement by President von der Leyen on the violation of the Finnish airspace",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
-      "published_at": "2026-12-25T11:29:43+00:00",
+      "title": "Statement von der Leyen on Cuba",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928",
+      "published_at": "2026-12-28T15:10:48+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
-      "new": false,
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "Commission disburses more than €33 billion in final payments to Italy, Romania and Slovakia, closing a landmark chapter in Europe's recovery and transformation",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2892",
+      "published_at": "2026-12-27T23:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
       "cls": "routine"
      }
     ]
@@ -7176,12 +7612,103 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 5,
-    "window": 6,
+    "today": 15,
+    "window": 15,
     "by_class": {
-     "watch": 5
+     "watch": 10,
+     "high": 5
     },
     "items": [
+     {
+      "title": "RBI imposes monetary penalty on Vishwakalyan Sahakara Bank Niyamit Co-operative Bank Limited, Hubli, Karnataka",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64265",
+      "published_at": "2026-12-28T17:35:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Reserve Bank of India imposes monetary penalty on UP Money Limited",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64266",
+      "published_at": "2026-12-28T17:35:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Reserve Bank of India imposes monetary penalty on Wardha District Central Co-operative Bank Ltd., Maharashtra",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64267",
+      "published_at": "2026-12-28T17:35:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Reserve Bank of India imposes monetary penalty on Udhamsinghnagar District Cooperative Bank Ltd., Rudrapur, Uttarakhand",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64268",
+      "published_at": "2026-12-28T17:35:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Reserve Bank of India imposes monetary penalty on Allahabad District Co-operative Bank Ltd., Uttar Pradesh",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64269",
+      "published_at": "2026-12-28T17:35:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Auction of Government of India Dated Securities",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64271",
+      "published_at": "2026-12-28T17:50:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "Conversion/Switch of State Government Securities",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64270",
+      "published_at": "2026-12-28T17:40:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "RBI releases ‘Statistical Tables Relating to Banks in India: 2025-26’",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64264",
+      "published_at": "2026-12-28T17:15:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "Report on Trend and Progress of Banking in India 2025-26",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64263",
+      "published_at": "2026-12-28T17:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 - Innovative Co-operative Urban Bank Limited, New Delhi - Extension of Period",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64262",
+      "published_at": "2026-12-28T15:55:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
      {
       "title": "Money Market Operations as on December 27, 2026",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64261",
@@ -7225,15 +7752,6 @@
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": true,
-      "cls": "watch"
-     },
-     {
-      "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
-      "published_at": "2026-12-25T17:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
       "cls": "watch"
      }
     ]
@@ -7835,12 +8353,22 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 1,
-    "window": 2,
+    "today": 2,
+    "window": 3,
     "by_class": {
+     "high": 1,
      "watch": 1
     },
     "items": [
+     {
+      "title": "2026-12-28 - Data portal - Important monetary policy data, 28 December 2026",
+      "url": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261228_gwd",
+      "published_at": "2026-12-28T09:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
      {
       "title": "2026-12-28 - Web-TV - Web TV: SNB events",
       "url": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
@@ -8301,15 +8829,396 @@
   }
  ],
  "parsed_today": {
-  "count": 6,
+  "count": 59,
   "by_source": {
-   "in-rbi-cc71120b98": 5,
-   "ch-snb-b0f42db828": 1
+   "us-fda-5696b24295": 17,
+   "in-rbi-cc71120b98": 15,
+   "us-doj-b3d27e1dc3": 14,
+   "us-fda-03f7703006": 7,
+   "us-dol-99f477805a": 3,
+   "us-fdic-index": 2,
+   "ch-snb-b0f42db828": 2,
+   "us-govinfo-crpt": 1,
+   "us-doj-e05071794d": 1,
+   "eu-commission-07d4f58ccf": 1
   },
   "by_class": {
-   "watch": 6
+   "routine": 6,
+   "high": 12,
+   "watch": 36,
+   "docket": 9
   },
   "items": [
+   {
+    "title": "RBI imposes monetary penalty on Vishwakalyan Sahakara Bank Niyamit Co-operative Bank Limited, Hubli, Karnataka",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64265",
+    "published_at": "2026-12-28T17:35:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "in-rbi-cc71120b98"
+   },
+   {
+    "title": "Reserve Bank of India imposes monetary penalty on UP Money Limited",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64266",
+    "published_at": "2026-12-28T17:35:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "in-rbi-cc71120b98"
+   },
+   {
+    "title": "Reserve Bank of India imposes monetary penalty on Wardha District Central Co-operative Bank Ltd., Maharashtra",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64267",
+    "published_at": "2026-12-28T17:35:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "in-rbi-cc71120b98"
+   },
+   {
+    "title": "Reserve Bank of India imposes monetary penalty on Udhamsinghnagar District Cooperative Bank Ltd., Rudrapur, Uttarakhand",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64268",
+    "published_at": "2026-12-28T17:35:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "in-rbi-cc71120b98"
+   },
+   {
+    "title": "Reserve Bank of India imposes monetary penalty on Allahabad District Co-operative Bank Ltd., Uttar Pradesh",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64269",
+    "published_at": "2026-12-28T17:35:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "in-rbi-cc71120b98"
+   },
+   {
+    "title": "Company and Individuals to Pay $75,000 to Resolve Civil Fraud Allegations Related to Pandemic Loan",
+    "url": "https://www.justice.gov/usao-vt/pr/company-and-individuals-pay-75000-resolve-civil-fraud-allegations-related-pandemic-loan",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Federal grand jury charges 21 defendants in sweeping financial fraud and bank corruption prosecutions",
+    "url": "https://www.justice.gov/usao-ndtx/pr/federal-grand-jury-charges-21-defendants-sweeping-financial-fraud-and-bank-corruption",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush",
+    "url": "https://www.justice.gov/opa/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Member of Korean American community who held herself out as financial advisor sentenced to prison for fraud",
+    "url": "https://www.justice.gov/usao-wdwa/pr/member-korean-american-community-who-held-herself-out-financial-advisor-sentenced",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "2026-12-28 - Data portal - Important monetary policy data, 28 December 2026",
+    "url": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261228_gwd",
+    "published_at": "2026-12-28T09:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "ch-snb-b0f42db828"
+   },
+   {
+    "title": "FDIC Publishes November Enforcement Actions",
+    "url": "https://www.fdic.gov/news/press-releases/2026/fdic-publishes-november-enforcement-actions",
+    "published_at": "2026-12-28T00:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "us-fdic-index"
+   },
+   {
+    "title": "Jiangsu Hengrui Pharmaceuticals Co., Ltd. - 679790 - 12/15/2026",
+    "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/jiangsu-hengrui-pharmaceuticals-co-ltd-679790-12152026",
+    "published_at": "2026-12-28T20:21:44+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "Jiangsu Hengrui Pharmaceuticals Co., Ltd. - 679790 - 07/11/2024",
+    "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/jiangsu-hengrui-pharmaceuticals-co-ltd-679790-07112024",
+    "published_at": "2026-12-28T20:21:25+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "Pain and Arthritis Products Containing Hidden Ingredients",
+    "url": "http://www.fda.gov/drugs/medication-health-fraud-notifications/pain-and-arthritis-products-containing-hidden-ingredients",
+    "published_at": "2026-12-28T20:16:31+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": false,
+    "cls": "watch",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "What’s New for Biologics",
+    "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
+    "published_at": "2026-12-28T18:42:26+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": false,
+    "cls": "watch",
+    "source": "us-fda-03f7703006"
+   },
+   {
+    "title": "FDA Issues Final Guidance to Strengthen Blood Safety by Reducing Risk of Transfusion-Transmitted Malaria",
+    "url": "http://www.fda.gov/vaccines-blood-biologics/whats-new-biologics/fda-issues-final-guidance-strengthen-blood-safety-reducing-risk-transfusion-transmitted-malaria",
+    "published_at": "2026-12-28T18:42:17+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-fda-03f7703006"
+   },
+   {
+    "title": "Drugs@FDA Data Files",
+    "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
+    "published_at": "2026-12-28T18:06:10+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": false,
+    "cls": "watch",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "Auction of Government of India Dated Securities",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64271",
+    "published_at": "2026-12-28T17:50:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "in-rbi-cc71120b98"
+   },
+   {
+    "title": "Conversion/Switch of State Government Securities",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64270",
+    "published_at": "2026-12-28T17:40:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "in-rbi-cc71120b98"
+   },
+   {
+    "title": "New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse-event-monitoring",
+    "published_at": "2026-12-28T17:37:48+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "April - June 2023 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/april-june-2023-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
+    "published_at": "2026-12-28T17:36:37+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "RBI releases ‘Statistical Tables Relating to Banks in India: 2025-26’",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64264",
+    "published_at": "2026-12-28T17:15:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "in-rbi-cc71120b98"
+   },
+   {
+    "title": "Report on Trend and Progress of Banking in India 2025-26",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64263",
+    "published_at": "2026-12-28T17:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "in-rbi-cc71120b98"
+   },
+   {
+    "title": "January - March 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/january-march-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
+    "published_at": "2026-12-28T16:53:33+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "April - June 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/april-june-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
+    "published_at": "2026-12-28T16:51:44+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "July - September 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/july-september-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
+    "published_at": "2026-12-28T16:50:44+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "October - December 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/october-december-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda",
+    "published_at": "2026-12-28T16:47:17+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "April - June 2022 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/april-june-2022-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
+    "published_at": "2026-12-28T16:46:37+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "July - September 2022 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/july-september-2022-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
+    "published_at": "2026-12-28T16:45:40+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "October - December 2020 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/october-december-2020-new-safety-information-or-potential-signals-serious-risks-identified-fda",
+    "published_at": "2026-12-28T16:44:34+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "Generic Drug Facilities, Sites and Organization Lists",
+    "url": "http://www.fda.gov/industry/generic-drug-user-fee-amendments/generic-drug-facilities-sites-and-organization-lists",
+    "published_at": "2026-12-28T16:40:51+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": false,
+    "cls": "watch",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 - Innovative Co-operative Urban Bank Limited, New Delhi - Extension of Period",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64262",
+    "published_at": "2026-12-28T15:55:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "in-rbi-cc71120b98"
+   },
+   {
+    "title": "Over-The-Counter Monograph Drug User Fee Program (OMUFA)",
+    "url": "http://www.fda.gov/industry/fda-user-fee-programs/over-counter-monograph-drug-user-fee-program-omufa",
+    "published_at": "2026-12-28T14:54:12+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": false,
+    "cls": "watch",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "FAQs: What happens to EUAs when a public health emergency ends?",
+    "url": "http://www.fda.gov/emergency-preparedness-and-response/mcm-legal-regulatory-and-policy-framework/faqs-what-happens-euas-when-public-health-emergency-ends",
+    "published_at": "2026-12-28T14:47:26+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "Allergenics Guidances",
+    "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/allergenics-guidances",
+    "published_at": "2026-12-28T13:50:37+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-fda-03f7703006"
+   },
+   {
+    "title": "Chemistry, Manufacturing, and Controls Requirements for Investigational Allergenic Products Used to Diagnose or Treat Food Allergy | Draft Guidance for Industry",
+    "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/chemistry-manufacturing-and-controls-requirements-investigational-allergenic-products-used-diagnose",
+    "published_at": "2026-12-28T13:47:09+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-fda-03f7703006"
+   },
+   {
+    "title": "Recently Issued Biologics Guidance Documents",
+    "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/recently-issued-biologics-guidance-documents",
+    "published_at": "2026-12-28T13:47:08+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": false,
+    "cls": "watch",
+    "source": "us-fda-5696b24295"
+   },
    {
     "title": "Money Market Operations as on December 27, 2026",
     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64261",
@@ -8339,6 +9248,16 @@
     "new": true,
     "cls": "watch",
     "source": "in-rbi-cc71120b98"
+   },
+   {
+    "title": "Santee Man Sentenced to 42 Months for Sexually Abusing a Minor and Burglary",
+    "url": "https://www.justice.gov/usao-ne/pr/santee-man-sentenced-42-months-sexually-abusing-minor-and-burglary",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-doj-b3d27e1dc3"
    },
    {
     "title": "Overseas Direct Investment for October 2026",
@@ -8369,113 +9288,562 @@
     "new": false,
     "cls": "watch",
     "source": "ch-snb-b0f42db828"
+   },
+   {
+    "title": "Statement von der Leyen on Cuba",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928",
+    "published_at": "2026-12-28T15:10:48+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "routine",
+    "source": "eu-commission-07d4f58ccf"
+   },
+   {
+    "title": "H. Rept. 119-896",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt896",
+    "published_at": "2026-12-28T14:37:00+00:00",
+    "document_type": "committee_report",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-crpt"
+   },
+   {
+    "title": "US Department of Labor announces final rule to clarify joint employer status under federal wage, hour laws",
+    "url": "http://www.dol.gov/newsroom/releases/whd/whd20261228",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "routine",
+    "source": "us-dol-99f477805a"
+   },
+   {
+    "title": "US Department of Labor applauds President Trump’s action to protect American workers from corporate offshoring of white-collar jobs",
+    "url": "http://www.dol.gov/newsroom/releases/osec/osec20261228",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "routine",
+    "source": "us-dol-99f477805a"
+   },
+   {
+    "title": "US Department of Labor awards $11M to boost competitiveness of American fishers, tackle abusive labor practices on foreign fishing boats",
+    "url": "http://www.dol.gov/newsroom/releases/ilab/ilab20261228",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "routine",
+    "source": "us-dol-99f477805a"
+   },
+   {
+    "title": "FDIC Extends Comment Period on Request for Information on Information Technology Exams",
+    "url": "https://www.fdic.gov/news/press-releases/2026/fdic-extends-comment-period-request-information-information-technology",
+    "published_at": "2026-12-28T00:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "routine",
+    "source": "us-fdic-index"
+   },
+   {
+    "title": "Hastings Man Sentenced to Prison for Second Federal Child Pornography Conviction",
+    "url": "https://www.justice.gov/usao-ne/pr/hastings-man-sentenced-prison-second-federal-child-pornography-conviction",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "docket",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Omaha Woman Sentenced to 84 months for Receipt/Distribution and Possession of Child Pornography",
+    "url": "https://www.justice.gov/usao-ne/pr/omaha-woman-sentenced-84-months-receiptdistribution-and-possession-child-pornography",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "docket",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Lincoln Woman Sentenced for Conspiracy to Distribute Fentanyl",
+    "url": "https://www.justice.gov/usao-ne/pr/lincoln-woman-sentenced-conspiracy-distribute-fentanyl",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "docket",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Omaha Man Sentenced to 180 months for Receipt and Distribution of Child Pornography",
+    "url": "https://www.justice.gov/usao-ne/pr/omaha-man-sentenced-180-months-receipt-and-distribution-child-pornography",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "docket",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Wilmington Man Indicted for Illegally Possessing Two Firearms",
+    "url": "https://www.justice.gov/usao-de/pr/wilmington-man-indicted-illegally-possessing-two-firearms",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "docket",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Winnebago Man Sentenced for Assault with a Dangerous Weapon and Intentional Child Abuse",
+    "url": "https://www.justice.gov/usao-ne/pr/winnebago-man-sentenced-assault-dangerous-weapon-and-intentional-child-abuse",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "docket",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Chinese National Pleads Guilty to Eluding Immigration Inspection",
+    "url": "https://www.justice.gov/usao-me/pr/chinese-national-pleads-guilty-eluding-immigration-inspection",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "docket",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Moline Man Sentenced to 8 Years in Prison for Escape and Firearm, Ammunition Charges",
+    "url": "https://www.justice.gov/usao-cdil/pr/moline-man-sentenced-8-years-prison-escape-and-firearm-ammunition-charges",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "docket",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "District of Arizona Charged 192 Individuals for Immigration-Related Criminal Conduct Last Week",
+    "url": "https://www.justice.gov/usao-az/pr/district-arizona-charged-192-individuals-immigration-related-criminal-conduct-last-week",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "docket",
+    "source": "us-doj-b3d27e1dc3"
    }
   ]
  },
  "new_today": {
-  "count": 11,
+  "count": 48,
   "by_source": {
-   "in-rbi-cc71120b98": 5,
-   "us-govinfo-bills": 1,
-   "us-fda-5696b24295": 1,
-   "us-fda-03f7703006": 1,
-   "jp-boj-d488538690": 1,
-   "jp-meti-index": 1,
+   "us-doj-b3d27e1dc3": 14,
+   "us-fda-5696b24295": 12,
+   "in-rbi-cc71120b98": 10,
+   "us-fda-03f7703006": 3,
+   "us-dol-99f477805a": 3,
+   "us-fdic-index": 2,
+   "eu-commission-07d4f58ccf": 2,
+   "us-govinfo-crpt": 1,
    "ch-snb-b0f42db828": 1
   },
   "by_class": {
-   "routine": 1,
-   "watch": 9,
-   "high": 1
+   "routine": 7,
+   "high": 11,
+   "docket": 9,
+   "watch": 21
   },
   "headlines": [
    {
-    "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
-    "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
-    "published_at": "2026-12-27T23:50:00+00:00",
-    "source": "jp-boj-d488538690",
-    "issuer": "Bank of Japan",
+    "title": "Reserve Bank of India imposes monetary penalty on Allahabad District Co-operative Bank Ltd., Uttar Pradesh",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64269",
+    "published_at": "2026-12-28T17:35:00+00:00",
+    "source": "in-rbi-cc71120b98",
+    "issuer": "Reserve Bank of India",
     "cls": "high"
    },
    {
-    "title": "Money Market Operations as on December 27, 2026",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64261",
-    "published_at": "2026-12-28T12:15:00+00:00",
+    "title": "Reserve Bank of India imposes monetary penalty on Udhamsinghnagar District Cooperative Bank Ltd., Rudrapur, Uttarakhand",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64268",
+    "published_at": "2026-12-28T17:35:00+00:00",
     "source": "in-rbi-cc71120b98",
     "issuer": "Reserve Bank of India",
-    "cls": "watch"
+    "cls": "high"
    },
    {
-    "title": "Money Market Operations as on December 26, 2026",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64260",
-    "published_at": "2026-12-28T12:10:00+00:00",
+    "title": "Reserve Bank of India imposes monetary penalty on Wardha District Central Co-operative Bank Ltd., Maharashtra",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64267",
+    "published_at": "2026-12-28T17:35:00+00:00",
     "source": "in-rbi-cc71120b98",
     "issuer": "Reserve Bank of India",
-    "cls": "watch"
+    "cls": "high"
    },
    {
-    "title": "Money Market Operations as on December 25, 2026",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64259",
-    "published_at": "2026-12-28T12:05:00+00:00",
+    "title": "Reserve Bank of India imposes monetary penalty on UP Money Limited",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64266",
+    "published_at": "2026-12-28T17:35:00+00:00",
     "source": "in-rbi-cc71120b98",
     "issuer": "Reserve Bank of India",
-    "cls": "watch"
+    "cls": "high"
    },
    {
-    "title": "Overseas Direct Investment for October 2026",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64258",
-    "published_at": "2026-12-28T11:00:00+00:00",
+    "title": "RBI imposes monetary penalty on Vishwakalyan Sahakara Bank Niyamit Co-operative Bank Limited, Hubli, Karnataka",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64265",
+    "published_at": "2026-12-28T17:35:00+00:00",
     "source": "in-rbi-cc71120b98",
     "issuer": "Reserve Bank of India",
-    "cls": "watch"
+    "cls": "high"
    },
    {
-    "title": "Money Market Operations as on December 24, 2026",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64257",
+    "title": "Member of Korean American community who held herself out as financial advisor sentenced to prison for fraud",
+    "url": "https://www.justice.gov/usao-wdwa/pr/member-korean-american-community-who-held-herself-out-financial-advisor-sentenced",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "high"
+   },
+   {
+    "title": "Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush",
+    "url": "https://www.justice.gov/opa/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "high"
+   },
+   {
+    "title": "Federal grand jury charges 21 defendants in sweeping financial fraud and bank corruption prosecutions",
+    "url": "https://www.justice.gov/usao-ndtx/pr/federal-grand-jury-charges-21-defendants-sweeping-financial-fraud-and-bank-corruption",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "high"
+   },
+   {
+    "title": "Company and Individuals to Pay $75,000 to Resolve Civil Fraud Allegations Related to Pandemic Loan",
+    "url": "https://www.justice.gov/usao-vt/pr/company-and-individuals-pay-75000-resolve-civil-fraud-allegations-related-pandemic-loan",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "high"
+   },
+   {
+    "title": "2026-12-28 - Data portal - Important monetary policy data, 28 December 2026",
+    "url": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261228_gwd",
     "published_at": "2026-12-28T09:00:00+00:00",
-    "source": "in-rbi-cc71120b98",
-    "issuer": "Reserve Bank of India",
-    "cls": "watch"
-   },
-   {
-    "title": "2026-12-28 - SNB Working Papers - Beyond post-quantum cryptography: How to issue central bank quantum currency (CBQC)",
-    "url": "https://www.snb.ch/en/publications/research/working-papers/2026/working_paper_2026_15",
-    "published_at": "2026-12-27T23:00:00+00:00",
     "source": "ch-snb-b0f42db828",
     "issuer": "Swiss National Bank",
-    "cls": "watch"
+    "cls": "high"
    },
    {
-    "title": "Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria | Guidance for Industry",
-    "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reduce-risk-transfusion-transmitted-malaria-guidance-industry",
-    "published_at": "2026-12-27T20:25:12+00:00",
-    "source": "us-fda-03f7703006",
-    "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
-    "cls": "watch"
+    "title": "FDIC Publishes November Enforcement Actions",
+    "url": "https://www.fdic.gov/news/press-releases/2026/fdic-publishes-november-enforcement-actions",
+    "published_at": "2026-12-28T00:00:00+00:00",
+    "source": "us-fdic-index",
+    "issuer": "Federal Deposit Insurance Corporation",
+    "cls": "high"
    },
    {
-    "title": "Formal Meetings under PDUFA VII and Best Practices for Communication - 12/03/2026",
-    "url": "http://www.fda.gov/drugs/news-events-human-drugs/formal-meetings-under-pdufa-vii-and-best-practices-communication-12032026",
-    "published_at": "2026-12-27T18:32:24+00:00",
+    "title": "Jiangsu Hengrui Pharmaceuticals Co., Ltd. - 679790 - 12/15/2026",
+    "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/jiangsu-hengrui-pharmaceuticals-co-ltd-679790-12152026",
+    "published_at": "2026-12-28T20:21:44+00:00",
     "source": "us-fda-5696b24295",
     "issuer": "Food and Drug Administration — What's New: Drugs",
     "cls": "watch"
    },
    {
-    "title": "Launch of the New GX Acceleration Declaration Framework",
-    "url": "https://www.meti.go.jp/english/press/2026/12/20261225001.html",
-    "published_at": "",
-    "source": "jp-meti-index",
-    "issuer": "Japan Ministry of Economy Trade and Industry",
+    "title": "Jiangsu Hengrui Pharmaceuticals Co., Ltd. - 679790 - 07/11/2024",
+    "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/jiangsu-hengrui-pharmaceuticals-co-ltd-679790-07112024",
+    "published_at": "2026-12-28T20:21:25+00:00",
+    "source": "us-fda-5696b24295",
+    "issuer": "Food and Drug Administration — What's New: Drugs",
     "cls": "watch"
    },
    {
-    "title": "H.R. 4912 (RH) - Rural Health Care Capital Access Act of 2006",
-    "url": "https://www.govinfo.gov/app/details/BILLS-109hr4912rh",
-    "published_at": "2026-12-27T18:32:00+00:00",
-    "source": "us-govinfo-bills",
-    "issuer": "Congressional Bills",
+    "title": "FDA Issues Final Guidance to Strengthen Blood Safety by Reducing Risk of Transfusion-Transmitted Malaria",
+    "url": "http://www.fda.gov/vaccines-blood-biologics/whats-new-biologics/fda-issues-final-guidance-strengthen-blood-safety-reducing-risk-transfusion-transmitted-malaria",
+    "published_at": "2026-12-28T18:42:17+00:00",
+    "source": "us-fda-03f7703006",
+    "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
+    "cls": "watch"
+   },
+   {
+    "title": "Auction of Government of India Dated Securities",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64271",
+    "published_at": "2026-12-28T17:50:00+00:00",
+    "source": "in-rbi-cc71120b98",
+    "issuer": "Reserve Bank of India",
+    "cls": "watch"
+   },
+   {
+    "title": "Conversion/Switch of State Government Securities",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64270",
+    "published_at": "2026-12-28T17:40:00+00:00",
+    "source": "in-rbi-cc71120b98",
+    "issuer": "Reserve Bank of India",
+    "cls": "watch"
+   },
+   {
+    "title": "New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse-event-monitoring",
+    "published_at": "2026-12-28T17:37:48+00:00",
+    "source": "us-fda-5696b24295",
+    "issuer": "Food and Drug Administration — What's New: Drugs",
+    "cls": "watch"
+   },
+   {
+    "title": "April - June 2023 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/april-june-2023-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
+    "published_at": "2026-12-28T17:36:37+00:00",
+    "source": "us-fda-5696b24295",
+    "issuer": "Food and Drug Administration — What's New: Drugs",
+    "cls": "watch"
+   },
+   {
+    "title": "RBI releases ‘Statistical Tables Relating to Banks in India: 2025-26’",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64264",
+    "published_at": "2026-12-28T17:15:00+00:00",
+    "source": "in-rbi-cc71120b98",
+    "issuer": "Reserve Bank of India",
+    "cls": "watch"
+   },
+   {
+    "title": "Report on Trend and Progress of Banking in India 2025-26",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64263",
+    "published_at": "2026-12-28T17:00:00+00:00",
+    "source": "in-rbi-cc71120b98",
+    "issuer": "Reserve Bank of India",
+    "cls": "watch"
+   },
+   {
+    "title": "January - March 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/january-march-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
+    "published_at": "2026-12-28T16:53:33+00:00",
+    "source": "us-fda-5696b24295",
+    "issuer": "Food and Drug Administration — What's New: Drugs",
+    "cls": "watch"
+   },
+   {
+    "title": "April - June 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/april-june-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
+    "published_at": "2026-12-28T16:51:44+00:00",
+    "source": "us-fda-5696b24295",
+    "issuer": "Food and Drug Administration — What's New: Drugs",
+    "cls": "watch"
+   },
+   {
+    "title": "July - September 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/july-september-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
+    "published_at": "2026-12-28T16:50:44+00:00",
+    "source": "us-fda-5696b24295",
+    "issuer": "Food and Drug Administration — What's New: Drugs",
+    "cls": "watch"
+   },
+   {
+    "title": "October - December 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/october-december-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda",
+    "published_at": "2026-12-28T16:47:17+00:00",
+    "source": "us-fda-5696b24295",
+    "issuer": "Food and Drug Administration — What's New: Drugs",
+    "cls": "watch"
+   },
+   {
+    "title": "April - June 2022 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/april-june-2022-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
+    "published_at": "2026-12-28T16:46:37+00:00",
+    "source": "us-fda-5696b24295",
+    "issuer": "Food and Drug Administration — What's New: Drugs",
+    "cls": "watch"
+   },
+   {
+    "title": "July - September 2022 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/july-september-2022-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
+    "published_at": "2026-12-28T16:45:40+00:00",
+    "source": "us-fda-5696b24295",
+    "issuer": "Food and Drug Administration — What's New: Drugs",
+    "cls": "watch"
+   },
+   {
+    "title": "October - December 2020 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/october-december-2020-new-safety-information-or-potential-signals-serious-risks-identified-fda",
+    "published_at": "2026-12-28T16:44:34+00:00",
+    "source": "us-fda-5696b24295",
+    "issuer": "Food and Drug Administration — What's New: Drugs",
+    "cls": "watch"
+   },
+   {
+    "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 - Innovative Co-operative Urban Bank Limited, New Delhi - Extension of Period",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64262",
+    "published_at": "2026-12-28T15:55:00+00:00",
+    "source": "in-rbi-cc71120b98",
+    "issuer": "Reserve Bank of India",
+    "cls": "watch"
+   },
+   {
+    "title": "FAQs: What happens to EUAs when a public health emergency ends?",
+    "url": "http://www.fda.gov/emergency-preparedness-and-response/mcm-legal-regulatory-and-policy-framework/faqs-what-happens-euas-when-public-health-emergency-ends",
+    "published_at": "2026-12-28T14:47:26+00:00",
+    "source": "us-fda-5696b24295",
+    "issuer": "Food and Drug Administration — What's New: Drugs",
+    "cls": "watch"
+   },
+   {
+    "title": "Allergenics Guidances",
+    "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/allergenics-guidances",
+    "published_at": "2026-12-28T13:50:37+00:00",
+    "source": "us-fda-03f7703006",
+    "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
+    "cls": "watch"
+   },
+   {
+    "title": "Chemistry, Manufacturing, and Controls Requirements for Investigational Allergenic Products Used to Diagnose or Treat Food Allergy | Draft Guidance for Industry",
+    "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/chemistry-manufacturing-and-controls-requirements-investigational-allergenic-products-used-diagnose",
+    "published_at": "2026-12-28T13:47:09+00:00",
+    "source": "us-fda-03f7703006",
+    "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
+    "cls": "watch"
+   },
+   {
+    "title": "Santee Man Sentenced to 42 Months for Sexually Abusing a Minor and Burglary",
+    "url": "https://www.justice.gov/usao-ne/pr/santee-man-sentenced-42-months-sexually-abusing-minor-and-burglary",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "watch"
+   },
+   {
+    "title": "Statement von der Leyen on Cuba",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928",
+    "published_at": "2026-12-28T15:10:48+00:00",
+    "source": "eu-commission-07d4f58ccf",
+    "issuer": "European Commission press and decisions",
     "cls": "routine"
+   },
+   {
+    "title": "H. Rept. 119-896",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt896",
+    "published_at": "2026-12-28T14:37:00+00:00",
+    "source": "us-govinfo-crpt",
+    "issuer": "Congressional Reports",
+    "cls": "routine"
+   },
+   {
+    "title": "US Department of Labor awards $11M to boost competitiveness of American fishers, tackle abusive labor practices on foreign fishing boats",
+    "url": "http://www.dol.gov/newsroom/releases/ilab/ilab20261228",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "source": "us-dol-99f477805a",
+    "issuer": "Department of Labor",
+    "cls": "routine"
+   },
+   {
+    "title": "US Department of Labor applauds President Trump’s action to protect American workers from corporate offshoring of white-collar jobs",
+    "url": "http://www.dol.gov/newsroom/releases/osec/osec20261228",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "source": "us-dol-99f477805a",
+    "issuer": "Department of Labor",
+    "cls": "routine"
+   },
+   {
+    "title": "US Department of Labor announces final rule to clarify joint employer status under federal wage, hour laws",
+    "url": "http://www.dol.gov/newsroom/releases/whd/whd20261228",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "source": "us-dol-99f477805a",
+    "issuer": "Department of Labor",
+    "cls": "routine"
+   },
+   {
+    "title": "FDIC Extends Comment Period on Request for Information on Information Technology Exams",
+    "url": "https://www.fdic.gov/news/press-releases/2026/fdic-extends-comment-period-request-information-information-technology",
+    "published_at": "2026-12-28T00:00:00+00:00",
+    "source": "us-fdic-index",
+    "issuer": "Federal Deposit Insurance Corporation",
+    "cls": "routine"
+   },
+   {
+    "title": "Commission disburses more than €33 billion in final payments to Italy, Romania and Slovakia, closing a landmark chapter in Europe's recovery and transformation",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2892",
+    "published_at": "2026-12-27T23:00:00+00:00",
+    "source": "eu-commission-07d4f58ccf",
+    "issuer": "European Commission press and decisions",
+    "cls": "routine"
+   },
+   {
+    "title": "District of Arizona Charged 192 Individuals for Immigration-Related Criminal Conduct Last Week",
+    "url": "https://www.justice.gov/usao-az/pr/district-arizona-charged-192-individuals-immigration-related-criminal-conduct-last-week",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "docket"
+   },
+   {
+    "title": "Moline Man Sentenced to 8 Years in Prison for Escape and Firearm, Ammunition Charges",
+    "url": "https://www.justice.gov/usao-cdil/pr/moline-man-sentenced-8-years-prison-escape-and-firearm-ammunition-charges",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "docket"
+   },
+   {
+    "title": "Chinese National Pleads Guilty to Eluding Immigration Inspection",
+    "url": "https://www.justice.gov/usao-me/pr/chinese-national-pleads-guilty-eluding-immigration-inspection",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "docket"
+   },
+   {
+    "title": "Winnebago Man Sentenced for Assault with a Dangerous Weapon and Intentional Child Abuse",
+    "url": "https://www.justice.gov/usao-ne/pr/winnebago-man-sentenced-assault-dangerous-weapon-and-intentional-child-abuse",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "docket"
+   },
+   {
+    "title": "Wilmington Man Indicted for Illegally Possessing Two Firearms",
+    "url": "https://www.justice.gov/usao-de/pr/wilmington-man-indicted-illegally-possessing-two-firearms",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "docket"
+   },
+   {
+    "title": "Omaha Man Sentenced to 180 months for Receipt and Distribution of Child Pornography",
+    "url": "https://www.justice.gov/usao-ne/pr/omaha-man-sentenced-180-months-receipt-and-distribution-child-pornography",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "docket"
+   },
+   {
+    "title": "Lincoln Woman Sentenced for Conspiracy to Distribute Fentanyl",
+    "url": "https://www.justice.gov/usao-ne/pr/lincoln-woman-sentenced-conspiracy-distribute-fentanyl",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "docket"
+   },
+   {
+    "title": "Omaha Woman Sentenced to 84 months for Receipt/Distribution and Possession of Child Pornography",
+    "url": "https://www.justice.gov/usao-ne/pr/omaha-woman-sentenced-84-months-receiptdistribution-and-possession-child-pornography",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "docket"
+   },
+   {
+    "title": "Hastings Man Sentenced to Prison for Second Federal Child Pornography Conviction",
+    "url": "https://www.justice.gov/usao-ne/pr/hastings-man-sentenced-prison-second-federal-child-pornography-conviction",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "docket"
    }
   ]
  },
