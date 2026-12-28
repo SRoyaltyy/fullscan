@@ -1,1 +1,122 @@
-[]
+[
+  {
+    "n": 18696,
+    "title": "H.R. 4912 (RH) - Rural Health Care Capital Access Act of 2006",
+    "url": "https://www.govinfo.gov/app/details/BILLS-109hr4912rh",
+    "published_at": "2026-12-27T18:32:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 18697,
+    "title": "Formal Meetings under PDUFA VII and Best Practices for Communication - 12/03/2026",
+    "url": "http://www.fda.gov/drugs/news-events-human-drugs/formal-meetings-under-pdufa-vii-and-best-practices-communication-12032026",
+    "published_at": "2026-12-27T18:32:24+00:00",
+    "official_issuer": "Food and Drug Administration — What's New: Drugs",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-fda-5696b24295"
+    ]
+  },
+  {
+    "n": 18698,
+    "title": "Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria | Guidance for Industry",
+    "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reduce-risk-transfusion-transmitted-malaria-guidance-industry",
+    "published_at": "2026-12-27T20:25:12+00:00",
+    "official_issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-fda-03f7703006"
+    ]
+  },
+  {
+    "n": 18699,
+    "title": "Money Market Operations as on December 27, 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64261",
+    "published_at": "2026-12-28T12:15:00+00:00",
+    "official_issuer": "Reserve Bank of India",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "in-rbi-cc71120b98"
+    ]
+  },
+  {
+    "n": 18700,
+    "title": "Money Market Operations as on December 26, 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64260",
+    "published_at": "2026-12-28T12:10:00+00:00",
+    "official_issuer": "Reserve Bank of India",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "in-rbi-cc71120b98"
+    ]
+  },
+  {
+    "n": 18701,
+    "title": "Money Market Operations as on December 25, 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64259",
+    "published_at": "2026-12-28T12:05:00+00:00",
+    "official_issuer": "Reserve Bank of India",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "in-rbi-cc71120b98"
+    ]
+  },
+  {
+    "n": 18702,
+    "title": "Overseas Direct Investment for October 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64258",
+    "published_at": "2026-12-28T11:00:00+00:00",
+    "official_issuer": "Reserve Bank of India",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "in-rbi-cc71120b98"
+    ]
+  },
+  {
+    "n": 18703,
+    "title": "Money Market Operations as on December 24, 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64257",
+    "published_at": "2026-12-28T09:00:00+00:00",
+    "official_issuer": "Reserve Bank of India",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "in-rbi-cc71120b98"
+    ]
+  },
+  {
+    "n": 18704,
+    "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
+    "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+    "published_at": "2026-12-27T23:50:00+00:00",
+    "official_issuer": "Bank of Japan",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "jp-boj-d488538690"
+    ]
+  },
+  {
+    "n": 18706,
+    "title": "2026-12-28 - SNB Working Papers - Beyond post-quantum cryptography: How to issue central bank quantum currency (CBQC)",
+    "url": "https://www.snb.ch/en/publications/research/working-papers/2026/working_paper_2026_15",
+    "published_at": "2026-12-27T23:00:00+00:00",
+    "official_issuer": "Swiss National Bank",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "ch-snb-b0f42db828"
+    ]
+  }
+]

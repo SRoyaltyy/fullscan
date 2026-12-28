@@ -1,6 +1,6 @@
 # Primary-origin action documents
 
-Updated 2026-12-27T18:29:33.291816+00:00. 43 dated documents in the configured 3-day window; 0 newly retained; 469 repeat observations.
+Updated 2026-12-28T08:11:22.581633+00:00. 17 dated documents in the configured 3-day window; 11 newly retained; 484 repeat observations.
 Source health: 106/106 checked successfully. Collection uses zero LLM calls.
 
 Document stage comes from publisher metadata. Proposed rules, bills and announcements are not automatically labelled enacted policy or concrete public actions.
@@ -11,56 +11,29 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 
 ## legislative_document_published
 
-- [H.R. 3286 (RDS) - Mammoth Cave National Park Boundary Adjustment Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr3286rds) — Congressional Bills; 2026-12-25T02:39:00+00:00
-- [H.R. 11476 (IH) - Technological Innovation and Development for the Environment Act](https://www.govinfo.gov/app/details/BILLS-119hr11476ih) — Congressional Bills; 2026-12-25T02:38:00+00:00
-- [H.R. 11472 (IH) - Rare disease Advancement, surveillance Research, and Education Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11472ih) — Congressional Bills; 2026-12-25T02:38:00+00:00
-- [H.R. 11489 (IH) - Better Utilizing Investments to Leverage Development and Generating Renewable Energy to Electrify the Nation’s Infrastructure and Jobs Act](https://www.govinfo.gov/app/details/BILLS-119hr11489ih) — Congressional Bills; 2026-12-25T02:38:00+00:00
-- [H.R. 11484 (IH) - Developing a Workforce and Capacity Coordination Plan for the Navy and Coast Guard Act](https://www.govinfo.gov/app/details/BILLS-119hr11484ih) — Congressional Bills; 2026-12-25T02:38:00+00:00
-- [H.R. 11420 (IH) - Gold-Spotted Oak Borer Eradication and Control Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11420ih) — Congressional Bills; 2026-12-25T02:38:00+00:00
-- [H.R. 11545 (IH) - Future Framework for Nuclear Risk Reduction and Strategic Stability Act](https://www.govinfo.gov/app/details/BILLS-119hr11545ih) — Congressional Bills; 2026-12-25T02:38:00+00:00
-- [H.R. 11579 (IH) - Epstein Files Victim and Witness Protection Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11579ih) — Congressional Bills; 2026-12-25T02:38:00+00:00
-- [H.R. 11500 (IH) - Ukraine Satellite Communications Accountability Act](https://www.govinfo.gov/app/details/BILLS-119hr11500ih) — Congressional Bills; 2026-12-25T02:38:00+00:00
-- [H.R. 11512 (IH) - EXIM Risk-Sharing Program Act](https://www.govinfo.gov/app/details/BILLS-119hr11512ih) — Congressional Bills; 2026-12-25T02:38:00+00:00
-- [H.R. 11470 (IH) - IMF 16th Quota Increase Authorization Act](https://www.govinfo.gov/app/details/BILLS-119hr11470ih) — Congressional Bills; 2026-12-25T02:38:00+00:00
-- [H.R. 10334 (RH) - EFIN Verification Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr10334rh) — Congressional Bills; 2026-12-25T02:38:00+00:00
-- [H.R. 3307 (RDS) - Eastern Mediterranean Gateway Act](https://www.govinfo.gov/app/details/BILLS-119hr3307rds) — Congressional Bills; 2026-12-25T02:38:00+00:00
-- [H.R. 11480 (IH) - Protecting Married Seniors from Impoverishment Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11480ih) — Congressional Bills; 2026-12-25T02:37:00+00:00
-- [H.R. 11402 (IH) - To amend the Internal Revenue Code of 1986 to establish the gun safe credit, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-119hr11402ih) — Congressional Bills; 2026-12-25T02:37:00+00:00
-- [H.R. 11616 (IH) - Drive Down Your Bill Act](https://www.govinfo.gov/app/details/BILLS-119hr11616ih) — Congressional Bills; 2026-12-25T02:37:00+00:00
-- [H.R. 11399 (IH) - Marijuana Misdemeanor Expungement Act](https://www.govinfo.gov/app/details/BILLS-119hr11399ih) — Congressional Bills; 2026-12-25T02:37:00+00:00
-- [H.R. 11528 (IH) - Global Climate Displaced Persons Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11528ih) — Congressional Bills; 2026-12-25T02:37:00+00:00
-- [H.R. 11617 (IH) - Mandatory Groundstop Transparency Act](https://www.govinfo.gov/app/details/BILLS-119hr11617ih) — Congressional Bills; 2026-12-25T02:37:00+00:00
-- [H.R. 11592 (IH) - Transparency and Quality in Pharmaceuticals Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11592ih) — Congressional Bills; 2026-12-25T02:37:00+00:00
-- [H.R. 11622 (IH) - Identifying Vulnerabilities in Surveillance Technologies Act](https://www.govinfo.gov/app/details/BILLS-119hr11622ih) — Congressional Bills; 2026-12-25T02:37:00+00:00
-- [H.R. 11577 (IH) - AI Wage Insurance and Worker Transition Act](https://www.govinfo.gov/app/details/BILLS-119hr11577ih) — Congressional Bills; 2026-12-25T02:37:00+00:00
-- [H.R. 11473 (IH) - Eid Days Act](https://www.govinfo.gov/app/details/BILLS-119hr11473ih) — Congressional Bills; 2026-12-25T02:37:00+00:00
-- [H.R. 11534 (IH) - Combating Loneliness Act](https://www.govinfo.gov/app/details/BILLS-119hr11534ih) — Congressional Bills; 2026-12-25T02:37:00+00:00
-- [H.R. 11481 (IH) - Money Follows the Person Permanency Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11481ih) — Congressional Bills; 2026-12-25T02:35:04+00:00
-- [H.R. 11618 (IH) - Preventing License Plate And Tracking Exploitation Act](https://www.govinfo.gov/app/details/BILLS-119hr11618ih) — Congressional Bills; 2026-12-25T02:35:04+00:00
-- [H.R. 11488 (IH) - Strengthening Access to Contraceptive Care Act](https://www.govinfo.gov/app/details/BILLS-119hr11488ih) — Congressional Bills; 2026-12-25T02:35:04+00:00
-- [H.R. 11619 (IH) - Paying Accrued Interest of Deposits Act](https://www.govinfo.gov/app/details/BILLS-119hr11619ih) — Congressional Bills; 2026-12-25T02:35:04+00:00
-- [H.R. 11517 (IH) - Linking Investors and Nursing Home Quality Act](https://www.govinfo.gov/app/details/BILLS-119hr11517ih) — Congressional Bills; 2026-12-25T02:35:04+00:00
-- [H.R. 11483 (IH) - Curtis Creek Navigational Certainty Act](https://www.govinfo.gov/app/details/BILLS-119hr11483ih) — Congressional Bills; 2026-12-25T02:35:04+00:00
-- [H.R. 11400 (IH) - Five and Dime Wealth Tax Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11400ih) — Congressional Bills; 2026-12-25T02:35:04+00:00
-- [H.R. 11469 (IH) - Improving Social Determinants of Health Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11469ih) — Congressional Bills; 2026-12-25T02:35:04+00:00
-- [H.R. 11486 (IH) - Federal Underwriting and Energy Lending Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11486ih) — Congressional Bills; 2026-12-25T02:35:04+00:00
+- [H.R. 4912 (RH) - Rural Health Care Capital Access Act of 2006](https://www.govinfo.gov/app/details/BILLS-109hr4912rh) — Congressional Bills; 2026-12-27T18:32:00+00:00
 
 ## requires_semantic_review
 
-- [2026-12-27 - Web-TV - Web TV: SNB events](https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10) — Swiss National Bank; 2026-12-27T18:24:59+00:00
+- [Money Market Operations as on December 27, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64261) — Reserve Bank of India; 2026-12-28T12:15:00+00:00
+- [Money Market Operations as on December 26, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64260) — Reserve Bank of India; 2026-12-28T12:10:00+00:00
+- [Money Market Operations as on December 25, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64259) — Reserve Bank of India; 2026-12-28T12:05:00+00:00
+- [Overseas Direct Investment for October 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64258) — Reserve Bank of India; 2026-12-28T11:00:00+00:00
+- [Money Market Operations as on December 24, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64257) — Reserve Bank of India; 2026-12-28T09:00:00+00:00
+- [2026-12-28 - Web-TV - Web TV: SNB events](https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10) — Swiss National Bank; 2026-12-28T08:09:59+00:00
+- [Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026](http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf) — Bank of Japan; 2026-12-27T23:50:00+00:00
+- [2026-12-28 - SNB Working Papers - Beyond post-quantum cryptography: How to issue central bank quantum currency (CBQC)](https://www.snb.ch/en/publications/research/working-papers/2026/working_paper_2026_15) — Swiss National Bank; 2026-12-27T23:00:00+00:00
+- [Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria | Guidance for Industry](http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reduce-risk-transfusion-transmitted-malaria-guidance-industry) — Food and Drug Administration — What's New: Vaccines, Blood and Biologics; 2026-12-27T20:25:12+00:00
+- [CDER Small Business & Industry Assistance (SBIA)](http://www.fda.gov/drugs/development-approval-process-drugs/cder-small-business-industry-assistance-sbia) — Food and Drug Administration — What's New: Drugs; 2026-12-27T18:34:13+00:00
+- [CDER Small Business and Industry Assistance (SBIA) Learn](http://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/cder-small-business-and-industry-assistance-sbia-learn) — Food and Drug Administration — What's New: Drugs; 2026-12-27T18:32:35+00:00
+- [Formal Meetings under PDUFA VII and Best Practices for Communication - 12/03/2026](http://www.fda.gov/drugs/news-events-human-drugs/formal-meetings-under-pdufa-vii-and-best-practices-communication-12032026) — Food and Drug Administration — What's New: Drugs; 2026-12-27T18:32:24+00:00
 - [Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256) — Reserve Bank of India; 2026-12-25T17:00:00+00:00
 - [UK statement in support of Finland](https://www.gov.uk/government/news/statement-in-support-of-finland) — Foreign, Commonwealth & Development Office; 2026-12-25T16:41:00+00:00
 - [Statement by President von der Leyen on the violation of the Finnish airspace](https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927) — European Commission press and decisions; 2026-12-25T11:29:43+00:00
-- [Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027)](http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf) — Bank of Japan; 2026-12-25T08:00:00+00:00
-- [Liquidity Indicators in the JGB Markets (November)](http://www.boj.or.jp/en/paym/bond/ryudo.pdf) — Bank of Japan; 2026-12-25T07:00:00+00:00
-- [H. Rept. 119-899](https://www.govinfo.gov/app/details/CRPT-119hrpt899) — Congressional Reports; 2026-12-25T06:13:00+00:00
-- [Ballerina Farm Issues Voluntary Recall on Tomato Relish and Chunky Pear & Apple Sauce Because of Possible Health Risk](http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible) — Food and Drug Administration — Food Safety Recalls; 2026-12-25T00:23:00+00:00
-- [Auction of State Government Securities](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255) — Reserve Bank of India; 2026-12-24T18:45:00+00:00
 
 ## Source failures and coverage warnings
 
 - hk-hkma-public-press: ok; stale_feed_outside_requested_window
-- us-govinfo-bills: unchanged; feed_at_capacity_in_requested_window; snapshots may miss overflow
 - us-supreme-court-index: unchanged; stale_feed_outside_requested_window
 - us-sec-8940dd7737: ok; stale_feed_outside_requested_window
 - us-sec-2476f14c28: ok; stale_feed_outside_requested_window
@@ -69,6 +42,7 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - us-ftc-62f72b4a5d: ok; stale_feed_outside_requested_window
 - us-ftc-df73e297e1: ok; stale_feed_outside_requested_window
 - us-ftc-69601f2e49: ok; stale_feed_outside_requested_window
+- us-doj-b3d27e1dc3: ok; stale_feed_outside_requested_window
 - us-doj-e05071794d: unchanged; stale_feed_outside_requested_window
 - us-ofac-index: unchanged; tier3_reader_zero_matches; tier3_reader_zero_matches; HTML selector matched no publication links; not healthy zero activity
 - us-ustr-index: ok; stale_feed_outside_requested_window
@@ -84,12 +58,10 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - us-fdic-index: ok; stale_feed_outside_requested_window
 - us-occ-6f63126133: ok; stale_feed_outside_requested_window
 - us-cftc-fda5c3631d: ok; stale_feed_outside_requested_window
-- us-fda-1a1096082f: ok; stale_feed_outside_requested_window
-- us-fda-2d9c4fc2f9: ok; stale_feed_outside_requested_window
+- us-fda-1a1096082f: unchanged; stale_feed_outside_requested_window
+- us-fda-2d9c4fc2f9: unchanged; stale_feed_outside_requested_window
 - us-fda-3eaddf14de: ok; stale_feed_outside_requested_window
-- us-fda-00e9311ef2: ok; stale_feed_outside_requested_window
-- us-fda-5696b24295: ok; stale_feed_outside_requested_window
-- us-fda-03f7703006: ok; stale_feed_outside_requested_window
+- us-fda-00e9311ef2: unchanged; stale_feed_outside_requested_window
 - us-dol-99f477805a: ok; stale_feed_outside_requested_window
 - us-nlrb-3db5e72bf9: ok; stale_feed_outside_requested_window
 - us-nlrb-7c63020d7d: ok; stale_feed_outside_requested_window

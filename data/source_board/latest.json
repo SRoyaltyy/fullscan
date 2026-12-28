@@ -1,6 +1,6 @@
 {
- "date": "2026-12-27",
- "generated_at": "2026-12-27T18:29:44.595258+00:00",
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T08:11:35.044167+00:00",
  "catalog": {
   "generated_at": "2026-12-27T07:17:59.818740+00:00",
   "channels": 318,
@@ -33,36 +33,48 @@
   }
  },
  "collect": {
-  "generated_at": "2026-12-27T18:29:33.291816+00:00",
+  "generated_at": "2026-12-28T08:11:22.581633+00:00",
   "enabled_sources": 106,
   "sources_ok": 106,
   "sources_failed": 0,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 1591,
-   "old": 1111,
-   "future": 11,
-   "undated": 461,
-   "new": 0,
-   "duplicates": 469
+   "observed": 1619,
+   "old": 1124,
+   "future": 0,
+   "undated": 478,
+   "new": 11,
+   "duplicates": 484
   },
-  "current_dated_documents": 43
+  "current_dated_documents": 17
  },
  "new_today": {
-  "count": 0,
-  "by_source": {},
-  "by_class": {}
+  "count": 11,
+  "by_source": {
+   "in-rbi-cc71120b98": 5,
+   "us-govinfo-bills": 1,
+   "us-fda-5696b24295": 1,
+   "us-fda-03f7703006": 1,
+   "jp-boj-d488538690": 1,
+   "jp-meti-index": 1,
+   "ch-snb-b0f42db828": 1
+  },
+  "by_class": {
+   "routine": 1,
+   "watch": 9,
+   "high": 1
+  }
  },
  "parsed_today": {
-  "count": 1,
+  "count": 6,
   "by_class": {
-   "watch": 1
+   "watch": 6
   }
  },
  "n_failures": 0,
  "dates": [
-  "2026-12-27"
+  "2026-12-28"
  ],
- "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2026-12-27.json",
+ "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2026-12-28.json",
  "pages": "https://sroyaltyy.github.io/fullscan/dashboard/source-board/"
 }

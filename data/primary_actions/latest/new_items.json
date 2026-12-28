@@ -1,1 +1,266 @@
-[]
+[
+  {
+    "title": "H.R. 4912 (RH) - Rural Health Care Capital Access Act of 2006",
+    "url": "https://www.govinfo.gov/app/details/BILLS-109hr4912rh",
+    "native_id": "BILLS-109hr4912rh",
+    "published_at": "2026-12-27T18:32:00+00:00",
+    "published_raw": "Sun, 27 Dec 2026 18:32:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 18696,
+    "first_seen": "2026-12-28T08:11:22.581633+00:00",
+    "last_seen": "2026-12-28T08:11:22.581633+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "Formal Meetings under PDUFA VII and Best Practices for Communication - 12/03/2026",
+    "url": "http://www.fda.gov/drugs/news-events-human-drugs/formal-meetings-under-pdufa-vii-and-best-practices-communication-12032026",
+    "native_id": "http://www.fda.gov/drugs/news-events-human-drugs/formal-meetings-under-pdufa-vii-and-best-practices-communication-12032026",
+    "published_at": "2026-12-27T18:32:24+00:00",
+    "published_raw": "Sun, 27 Dec 2026 13:32:24 EST",
+    "summary": "This training is intended to meet the PDUFA VII commitment that FDA will conduct external training to ensure the best practices outlined in the guidances are communicated to Industry.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Food and Drug Administration — What's New: Drugs",
+      "jurisdiction": "US",
+      "family": "product_permissions_and_safety"
+    },
+    "primary_source_id": "us-fda-5696b24295",
+    "n": 18697,
+    "first_seen": "2026-12-28T08:11:22.581633+00:00",
+    "last_seen": "2026-12-28T08:11:22.581633+00:00",
+    "source_ids": [
+      "us-fda-5696b24295"
+    ]
+  },
+  {
+    "title": "Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria | Guidance for Industry",
+    "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reduce-risk-transfusion-transmitted-malaria-guidance-industry",
+    "native_id": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reduce-risk-transfusion-transmitted-malaria-guidance-industry",
+    "published_at": "2026-12-27T20:25:12+00:00",
+    "published_raw": "Sun, 27 Dec 2026 15:25:12 EST",
+    "summary": "This guidance document provides you, blood establishments that collect blood and blood components, with FDA’s revised recommendations to reduce the risk of transfusion-transmitted malaria (TTM).",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
+      "jurisdiction": "US",
+      "family": "product_permissions_and_safety"
+    },
+    "primary_source_id": "us-fda-03f7703006",
+    "n": 18698,
+    "first_seen": "2026-12-28T08:11:22.581633+00:00",
+    "last_seen": "2026-12-28T08:11:22.581633+00:00",
+    "source_ids": [
+      "us-fda-03f7703006"
+    ]
+  },
+  {
+    "title": "Money Market Operations as on December 27, 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64261",
+    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64261",
+    "published_at": "2026-12-28T12:15:00+00:00",
+    "published_raw": "Mon, 28 Dec 2026 12:15:00",
+    "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 0.00 - - I. Call Money 0.00 - - II. Triparty Repo 0.00 - - III. Market Repo 0.00 - - IV. Repo in Corporate Bond 0.00 - - B. Term Segment I. Notice Money ** 0.00 - - II. Term Money @@ 0.00 - - III. Triparty Repo 0.00 - - IV. Market Repo 0.00 - - V. Repo in Corporate Bond 0.00 - - RBI OPERATIONS @ --> RBI OPERATIONS @ --> RBI Operations @ Auction Date Tenor (Days) Maturity Date Amount Current Rate / Cut off Rate C. Liquidity Adjustment Facility (LAF), Marginal Standing Facility (MSF) & Standing Deposit Facility (SDF) I. Today's Operations 1. Fixed Rate 2. Variable Rate & (a) Repo Operation (b) Reverse Repo Operation 3. MSF # Sun, 27/12/2026 1 Mon, 28/12/2026 374.00 6.25 4. SDF Δ# Sun, 27/12/2026 1 Mon, 28/12/2026 1,42,467.00 5.75 5. Net liquidity injected from today's operations [injection (+)/absorption (-)]* -1,42,093.00 II. Outstanding Operations 1. Fixed Rate 2. Variable Rate & (a) Repo Operation Mon, 14/12/2026 14 Mon, 28/12/2026 47,797.00 6.01 Wed, 16/12/2026 14 Wed, 30/12/2026 1,83,708.00 6.01 Thu, 17/12/2026 14 Thu, 31/12/20",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Reserve Bank of India",
+      "jurisdiction": "IN",
+      "family": "monetary_and_supervisory"
+    },
+    "primary_source_id": "in-rbi-cc71120b98",
+    "n": 18699,
+    "first_seen": "2026-12-28T08:11:22.581633+00:00",
+    "last_seen": "2026-12-28T08:11:22.581633+00:00",
+    "source_ids": [
+      "in-rbi-cc71120b98"
+    ]
+  },
+  {
+    "title": "Money Market Operations as on December 26, 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64260",
+    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64260",
+    "published_at": "2026-12-28T12:10:00+00:00",
+    "published_raw": "Mon, 28 Dec 2026 12:10:00",
+    "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 0.00 - - I. Call Money 0.00 - - II. Triparty Repo 0.00 - - III. Market Repo 0.00 - - IV. Repo in Corporate Bond 0.00 - - B. Term Segment I. Notice Money ** 0.00 - - II. Term Money @@ 0.00 - - III. Triparty Repo 0.00 - - IV. Market Repo 0.00 - - V. Repo in Corporate Bond 0.00 - - RBI OPERATIONS @ --> RBI OPERATIONS @ --> RBI Operations @ Auction Date Tenor (Days) Maturity Date Amount Current Rate / Cut off Rate C. Liquidity Adjustment Facility (LAF), Marginal Standing Facility (MSF) & Standing Deposit Facility (SDF) I. Today's Operations 1. Fixed Rate 2. Variable Rate & (a) Repo Operation (b) Reverse Repo Operation 3. MSF # Sat, 26/12/2026 1 Sun, 27/12/2026 333.00 6.25 Sat, 26/12/2026 2 Mon, 28/12/2026 0.00 6.25 4. SDF Δ# Sat, 26/12/2026 1 Sun, 27/12/2026 1,40,925.00 5.75 Sat, 26/12/2026 2 Mon, 28/12/2026 298.00 5.75 5. Net liquidity injected from today's operations [injection (+)/absorption (-)]* -1,40,890.00 II. Outstanding Operations 1. Fixed Rate 2. Variable Rate & (a) Repo Operation Mon, 14/12/2026 14 Mon, 28/12/2026 47,797.00",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Reserve Bank of India",
+      "jurisdiction": "IN",
+      "family": "monetary_and_supervisory"
+    },
+    "primary_source_id": "in-rbi-cc71120b98",
+    "n": 18700,
+    "first_seen": "2026-12-28T08:11:22.581633+00:00",
+    "last_seen": "2026-12-28T08:11:22.581633+00:00",
+    "source_ids": [
+      "in-rbi-cc71120b98"
+    ]
+  },
+  {
+    "title": "Money Market Operations as on December 25, 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64259",
+    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64259",
+    "published_at": "2026-12-28T12:05:00+00:00",
+    "published_raw": "Mon, 28 Dec 2026 12:05:00",
+    "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 0.00 - - I. Call Money 0.00 - - II. Triparty Repo 0.00 - - III. Market Repo 0.00 - - IV. Repo in Corporate Bond 0.00 - - B. Term Segment I. Notice Money ** 0.00 - - II. Term Money @@ 0.00 - - III. Triparty Repo 0.00 - - IV. Market Repo 0.00 - - V. Repo in Corporate Bond 0.00 - - RBI OPERATIONS @ --> RBI OPERATIONS @ --> RBI Operations @ Auction Date Tenor (Days) Maturity Date Amount Current Rate / Cut off Rate C. Liquidity Adjustment Facility (LAF), Marginal Standing Facility (MSF) & Standing Deposit Facility (SDF) I. Today's Operations 1. Fixed Rate 2. Variable Rate & (a) Repo Operation (b) Reverse Repo Operation 3. MSF # Fri, 25/12/2026 1 Sat, 26/12/2026 405.00 6.25 Fri, 25/12/2026 2 Sun, 27/12/2026 0.00 6.25 Fri, 25/12/2026 3 Mon, 28/12/2026 0.00 6.25 4. SDF Δ# Fri, 25/12/2026 1 Sat, 26/12/2026 1,36,177.00 5.75 Fri, 25/12/2026 2 Sun, 27/12/2026 0.00 5.75 Fri, 25/12/2026 3 Mon, 28/12/2026 9.00 5.75 5. Net liquidity injected from today's operations [injection (+)/absorption (-)]* -1,35,781.00 II. Outstanding Operations 1. Fixed R",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Reserve Bank of India",
+      "jurisdiction": "IN",
+      "family": "monetary_and_supervisory"
+    },
+    "primary_source_id": "in-rbi-cc71120b98",
+    "n": 18701,
+    "first_seen": "2026-12-28T08:11:22.581633+00:00",
+    "last_seen": "2026-12-28T08:11:22.581633+00:00",
+    "source_ids": [
+      "in-rbi-cc71120b98"
+    ]
+  },
+  {
+    "title": "Overseas Direct Investment for October 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64258",
+    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64258",
+    "published_at": "2026-12-28T11:00:00+00:00",
+    "published_raw": "Mon, 28 Dec 2026 11:00:00",
+    "summary": "The Reserve Bank of India has today released the data on Overseas Direct Investment , both under Automatic Route and the Approval Route, for the month of November 2026. Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1780",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Reserve Bank of India",
+      "jurisdiction": "IN",
+      "family": "monetary_and_supervisory"
+    },
+    "primary_source_id": "in-rbi-cc71120b98",
+    "n": 18702,
+    "first_seen": "2026-12-28T08:11:22.581633+00:00",
+    "last_seen": "2026-12-28T08:11:22.581633+00:00",
+    "source_ids": [
+      "in-rbi-cc71120b98"
+    ]
+  },
+  {
+    "title": "Money Market Operations as on December 24, 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64257",
+    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64257",
+    "published_at": "2026-12-28T09:00:00+00:00",
+    "published_raw": "Mon, 28 Dec 2026 09:00:00",
+    "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 6,72,999.71 6.02 4.80-8.40 I. Call Money 12,660.15 6.06 4.80-6.20 II. Triparty Repo 4,69,526.85 6.00 5.50-6.22 III. Market Repo 1,79,812.11 6.01 5.00-6.25 IV. Repo in Corporate Bond 11,000.60 6.93 6.70-8.40 B. Term Segment I. Notice Money ** 146.07 5.91 5.60-6.13 II. Term Money @@ 572.75 - 6.25-9.30 III. Triparty Repo 2,280.00 6.25 6.00-6.30 IV. Market Repo 2,204.14 6.23 6.20-6.30 V. Repo in Corporate Bond 0.00 - - RBI OPERATIONS @ --> RBI OPERATIONS @ --> RBI Operations @ Auction Date Tenor (Days) Maturity Date Amount Current Rate / Cut off Rate C. Liquidity Adjustment Facility (LAF), Marginal Standing Facility (MSF) & Standing Deposit Facility (SDF) I. Today's Operations 1. Fixed Rate 2. Variable Rate & (a) Repo Operation (b) Reverse Repo Operation 3. MSF # Thu, 24/12/2026 1 Fri, 25/12/2026 456.00 6.25 Thu, 24/12/2026 2 Sat, 26/12/2026 0.00 6.25 Thu, 24/12/2026 3 Sun, 27/12/2026 0.00 6.25 Thu, 24/12/2026 4 Mon, 28/12/2026 36.00 6.25 4. SDF Δ# Thu, 24/12/2026 1 Fri, 25/12/2026 1,67,669.00 5.75 Thu, 24/12/2026 2 Sat, 26/12/2026 10",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Reserve Bank of India",
+      "jurisdiction": "IN",
+      "family": "monetary_and_supervisory"
+    },
+    "primary_source_id": "in-rbi-cc71120b98",
+    "n": 18703,
+    "first_seen": "2026-12-28T08:11:22.581633+00:00",
+    "last_seen": "2026-12-28T08:11:22.581633+00:00",
+    "source_ids": [
+      "in-rbi-cc71120b98"
+    ]
+  },
+  {
+    "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
+    "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+    "native_id": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+    "published_at": "2026-12-27T23:50:00+00:00",
+    "published_raw": "Mon, 28 Dec 2026 08:50:00 +0900",
+    "summary": "",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Bank of Japan",
+      "jurisdiction": "JP",
+      "family": "monetary_operations"
+    },
+    "primary_source_id": "jp-boj-d488538690",
+    "n": 18704,
+    "first_seen": "2026-12-28T08:11:22.581633+00:00",
+    "last_seen": "2026-12-28T08:11:22.581633+00:00",
+    "source_ids": [
+      "jp-boj-d488538690"
+    ]
+  },
+  {
+    "title": "Launch of the New GX Acceleration Declaration Framework",
+    "url": "https://www.meti.go.jp/english/press/2026/12/20261225001.html",
+    "native_id": "https://www.meti.go.jp/english/press/2026/12/20261225001.html",
+    "published_at": null,
+    "published_raw": null,
+    "summary": "",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Japan Ministry of Economy Trade and Industry",
+      "jurisdiction": "JP",
+      "family": "trade_and_industry_policy"
+    },
+    "primary_source_id": "jp-meti-index",
+    "n": 18705,
+    "first_seen": "2026-12-28T08:11:22.581633+00:00",
+    "last_seen": "2026-12-28T08:11:22.581633+00:00",
+    "source_ids": [
+      "jp-meti-index"
+    ]
+  },
+  {
+    "title": "2026-12-28 - SNB Working Papers - Beyond post-quantum cryptography: How to issue central bank quantum currency (CBQC)",
+    "url": "https://www.snb.ch/en/publications/research/working-papers/2026/working_paper_2026_15",
+    "native_id": "https://www.snb.ch/en/publications/research/working-papers/2026/working_paper_2026_15",
+    "published_at": "2026-12-27T23:00:00+00:00",
+    "published_raw": "2026-12-27T23:00:00Z",
+    "summary": "",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Swiss National Bank",
+      "jurisdiction": "CH",
+      "family": "monetary_operations"
+    },
+    "primary_source_id": "ch-snb-b0f42db828",
+    "n": 18706,
+    "first_seen": "2026-12-28T08:11:22.581633+00:00",
+    "last_seen": "2026-12-28T08:11:22.581633+00:00",
+    "source_ids": [
+      "ch-snb-b0f42db828"
+    ]
+  }
+]
