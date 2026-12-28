@@ -17115,12 +17115,3 @@
 {"date":"2026-12-24","kind":"day","name":"","record":"strategy_tickets","sha256":"bc9582bc56675aca4b34f9d0528b9d110c9153530dbf7f1110f9f1a5434f64a3"}
 {"date":"2026-12-25","kind":"day","name":"","record":"strategy_tickets","sha256":"ae85af7c59fbe33a0b5f42c0b704f76958f6850c72f795e53fd2972b74d0df1a"}
 {"date":"2026-12-28","kind":"day","name":"","record":"strategy_tickets","sha256":"4419cae6404d13b2e9bd6eafb4e8e441fed8cc2e6974dd8135db87c9dd89c763"}
-{"date":"2026-12-15","kind":"day","name":"","record":"flatten_robust","sealed_at":"2026-12-28T21:26:12Z","sha256":"86fbe7312f28bab5de6d7ee5a1534c62ec70c007c8bb1973cf62e05b12708f7c"}
-{"date":"2026-12-16","kind":"day","name":"","record":"flatten_robust","sealed_at":"2026-12-28T21:26:12Z","sha256":"4c84b2b0036109696d3727bb81e70ba2503bd5a951f351d650389b0fb9292e45"}
-{"date":"2026-12-17","kind":"day","name":"","record":"flatten_robust","sealed_at":"2026-12-28T21:26:12Z","sha256":"1f2dd325b25469b8c501cdd1b3077b6c718a2e98524e302a31796940ffb5eaca"}
-{"date":"2026-12-18","kind":"day","name":"","record":"flatten_robust","sealed_at":"2026-12-28T21:26:12Z","sha256":"469c8b2d64e90d31276e5ac39e2cc163ec50f19918a1ff1cf8d7f67a84d98301"}
-{"date":"2026-12-21","kind":"day","name":"","record":"flatten_robust","sealed_at":"2026-12-28T21:26:12Z","sha256":"19c11643a363d561f3f78db7ddfb8e19497a9ce6dc5358bfa6536ec714a9e8b5"}
-{"date":"2026-12-22","kind":"day","name":"","record":"flatten_robust","sealed_at":"2026-12-28T21:26:12Z","sha256":"667750450fad64c557cba0f2fb0ce54915871643631cd193f950479646b9d4b0"}
-{"date":"2026-12-23","kind":"day","name":"","record":"flatten_robust","sealed_at":"2026-12-28T21:26:12Z","sha256":"fb1339f5619d428001be47c81f80b4933225169cdf9b2c8d17ff60a9a26d5ec5"}
-{"date":"2026-12-24","kind":"day","name":"","record":"flatten_robust","sealed_at":"2026-12-28T21:26:12Z","sha256":"8abd80ab63242c2018acfe8b58d7678610e8b949f09a17738bf50f831445f88b"}
-{"date":"2026-12-25","kind":"day","name":"","record":"flatten_robust","sealed_at":"2026-12-28T21:26:12Z","sha256":"01db2a9527d45d84b40b2b4346b4803038c1c962ecbbd3f6f6ec0711709aff17"}

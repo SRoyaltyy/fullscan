@@ -1,30 +1,30 @@
 {
   "stage": "predict",
-  "fetched_at": "2026-12-28T16:09:00.830072-05:00",
+  "fetched_at": "2026-12-28T16:41:53.564371-05:00",
   "fred": {
     "DGS30": {
       "available": true,
-      "date": "2026-12-22",
-      "current": 5.41,
-      "delta_1d": 0.0,
-      "delta_1w": 0.17,
-      "delta_1m": 0.1
+      "date": "2026-12-24",
+      "current": 5.43,
+      "delta_1d": 0.01,
+      "delta_1w": 0.05,
+      "delta_1m": 0.13
     },
     "DGS10": {
       "available": true,
-      "date": "2026-12-22",
-      "current": 5.02,
-      "delta_1d": 0.0,
-      "delta_1w": 0.18,
-      "delta_1m": 0.1
+      "date": "2026-12-24",
+      "current": 5.04,
+      "delta_1d": 0.01,
+      "delta_1w": 0.05,
+      "delta_1m": 0.13
     },
     "DFII10": {
       "available": true,
-      "date": "2026-12-22",
-      "current": 2.86,
-      "delta_1d": -0.01,
-      "delta_1w": 0.09,
-      "delta_1m": 0.09
+      "date": "2026-12-24",
+      "current": 2.87,
+      "delta_1d": 0.01,
+      "delta_1w": 0.01,
+      "delta_1m": 0.08
     },
     "BAMLH0A0HYM2": {
       "available": true,
@@ -44,7 +44,7 @@
     },
     "IORB": {
       "available": true,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "current": 4.15,
       "delta_1d": 0.0,
       "delta_1w": 0.0,
@@ -70,58 +70,58 @@
   "vix": {
     "vix": {
       "date": "2026-12-28",
-      "current": 15.55,
-      "delta_1d": 0.73,
-      "delta_1w": -1.84
+      "current": 15.43,
+      "delta_1d": 0.61,
+      "delta_1w": -1.96
     },
     "vix3m": {
       "date": "2026-12-28",
-      "current": 18.35,
+      "current": 18.25,
       "source": "^VIX3M"
     },
-    "ratio": 0.847,
+    "ratio": 0.845,
     "ratio_source": "vix/vix3m",
-    "vix_ma20": 20.35,
-    "ratio_ma20": 0.764
+    "vix_ma20": 20.34,
+    "ratio_ma20": 0.758
   },
   "commodities_fx": {
     "CL=F": {
       "available": true,
       "date": "2026-12-28",
-      "last": 80.22,
-      "pct_1d": -0.88
+      "last": 80.17,
+      "pct_1d": -0.94
     },
     "BZ=F": {
       "available": true,
       "date": "2026-12-28",
-      "last": 88.2,
-      "pct_1d": -2.86
+      "last": 88.12,
+      "pct_1d": -2.95
     },
     "GC=F": {
       "available": true,
       "date": "2026-12-28",
-      "last": 3605.8,
-      "pct_1d": -1.12
+      "last": 3606.6,
+      "pct_1d": -1.1
     },
     "DXY": {
       "available": true,
       "date": "2026-12-28",
       "source": "DX-Y.NYB",
-      "pct_1d": 0.37,
-      "pct_1m": 2.68
+      "pct_1d": 0.34,
+      "pct_1m": 2.65
     }
   },
   "futures": {
     "ES=F": {
       "available": true,
       "date": "2026-12-28",
-      "last": 7481.0,
-      "pct_1d": -0.18
+      "last": 7483.75,
+      "pct_1d": -0.14
     },
     "NQ=F": {
       "available": true,
       "date": "2026-12-28",
-      "last": 28199.25,
+      "last": 28200.25,
       "pct_1d": -0.26
     }
   },
