@@ -1,6 +1,6 @@
 {
   "stage": "outcome",
-  "fetched_at": "2026-12-28T22:52:20.186101-05:00",
+  "fetched_at": "2026-12-28T23:14:45.749732-05:00",
   "fred": {
     "DGS30": {
       "available": true,
@@ -88,41 +88,41 @@
     "CL=F": {
       "available": true,
       "date": "2026-12-28",
-      "last": 80.78,
-      "pct_1d": -0.19
+      "last": 80.89,
+      "pct_1d": -0.05
     },
     "BZ=F": {
       "available": true,
       "date": "2026-12-28",
-      "last": 88.92,
-      "pct_1d": -2.07
+      "last": 89.08,
+      "pct_1d": -1.89
     },
     "GC=F": {
       "available": true,
       "date": "2026-12-28",
-      "last": 3620.8,
-      "pct_1d": -0.71
+      "last": 3624.8,
+      "pct_1d": -0.6
     },
     "DXY": {
       "available": true,
       "date": "2026-12-28",
       "source": "DX-Y.NYB",
-      "pct_1d": 0.38,
-      "pct_1m": 2.7
+      "pct_1d": 0.37,
+      "pct_1m": 2.68
     }
   },
   "futures": {
     "ES=F": {
       "available": true,
       "date": "2026-12-28",
-      "last": 7482.75,
-      "pct_1d": -0.15
+      "last": 7480.5,
+      "pct_1d": -0.18
     },
     "NQ=F": {
       "available": true,
       "date": "2026-12-28",
-      "last": 28244.0,
-      "pct_1d": -0.1
+      "last": 28220.25,
+      "pct_1d": -0.18
     }
   },
   "finviz_futures_tape": {
@@ -491,14 +491,14 @@
         "Nikkei": {
           "available": true,
           "date": "2026-12-29",
-          "last": 60531.8,
-          "pct_1d": 0.98
+          "last": 60481.26,
+          "pct_1d": 0.89
         },
         "Hang Seng": {
           "available": true,
           "date": "2026-12-29",
-          "last": 22640.38,
-          "pct_1d": 1.15
+          "last": 22608.03,
+          "pct_1d": 1.0
         },
         "Shanghai": {
           "available": true,
@@ -509,17 +509,17 @@
         "Kospi": {
           "available": true,
           "date": "2026-12-29",
-          "last": 5224.52,
-          "pct_1d": 1.66
+          "last": 5218.92,
+          "pct_1d": 1.55
         },
         "ASX200": {
           "available": true,
           "date": "2026-12-29",
-          "last": 9076.7,
-          "pct_1d": 0.55
+          "last": 9075.6,
+          "pct_1d": 0.54
         }
       },
-      "composite_avg": 0.92
+      "composite_avg": 0.84
     },
     "europe": {
       "per_index": {
