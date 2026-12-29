@@ -1,1156 +1,482 @@
 [
   {
-    "title": "H. Rept. 119-896",
-    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt896",
-    "native_id": "CRPT-119hrpt896",
-    "published_at": "2026-12-28T14:37:00+00:00",
-    "published_raw": "Mon, 28 Dec 2026 14:37:00 +0000",
-    "summary": "Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "title": "H.R. 11487 (IH) - Securing AI for Electric Grid Resilience, Innovation, and Defense Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11487ih",
+    "native_id": "BILLS-119hr11487ih",
+    "published_at": "2026-12-29T02:50:00+00:00",
+    "published_raw": "Tue, 29 Dec 2026 02:50:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
     "source_metadata": {
-      "document_type": "committee_report",
-      "document_stage": "requires_semantic_review",
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Reports",
+      "issuer": "Congressional Bills",
       "jurisdiction": "US",
       "family": "legislative_and_presidential_documents"
     },
-    "primary_source_id": "us-govinfo-crpt",
-    "n": 18707,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
+    "primary_source_id": "us-govinfo-bills",
+    "n": 18755,
+    "first_seen": "2026-12-29T08:22:14.405965+00:00",
+    "last_seen": "2026-12-29T08:22:14.405965+00:00",
     "source_ids": [
-      "us-govinfo-crpt"
+      "us-govinfo-bills"
     ]
   },
   {
-    "title": "Member of Korean American community who held herself out as financial advisor sentenced to prison for fraud",
-    "url": "https://www.justice.gov/usao-wdwa/pr/member-korean-american-community-who-held-herself-out-financial-advisor-sentenced",
-    "native_id": "https://www.justice.gov/usao-wdwa/pr/member-korean-american-community-who-held-herself-out-financial-advisor-sentenced",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "published_raw": "Mon, 28 Dec 2026 12:00:00 +0000",
-    "summary": "Seattle – A 53-year-old Federal Way, Washington, woman was sentenced today in U.S. District Court in Seattle to 63 months in prison for three counts of wire fraud and two counts of bank fraud in connection with her phony financial advisor scheme, announced Acting U.S. Attorney Charles Neil Floyd.",
+    "title": "H.R. 9504 (RH) - Tax Exempt Hospital Transparency Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr9504rh",
+    "native_id": "BILLS-119hr9504rh",
+    "published_at": "2026-12-29T07:46:00+00:00",
+    "published_raw": "Tue, 29 Dec 2026 07:46:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 18756,
+    "first_seen": "2026-12-29T08:22:14.405965+00:00",
+    "last_seen": "2026-12-29T08:22:14.405965+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 7269 (RH) - Helping Our People Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr7269rh",
+    "native_id": "BILLS-119hr7269rh",
+    "published_at": "2026-12-29T07:46:00+00:00",
+    "published_raw": "Tue, 29 Dec 2026 07:46:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 18757,
+    "first_seen": "2026-12-29T08:22:14.405965+00:00",
+    "last_seen": "2026-12-29T08:22:14.405965+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 9621 (RH) - Northwest Endangered Salmon Predation Prevention Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr9621rh",
+    "native_id": "BILLS-119hr9621rh",
+    "published_at": "2026-12-29T07:46:00+00:00",
+    "published_raw": "Tue, 29 Dec 2026 07:46:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 18758,
+    "first_seen": "2026-12-29T08:22:14.405965+00:00",
+    "last_seen": "2026-12-29T08:22:14.405965+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 9590 (RH) - Study and Assessment of Future Ecosystems for Manatees Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr9590rh",
+    "native_id": "BILLS-119hr9590rh",
+    "published_at": "2026-12-29T07:46:00+00:00",
+    "published_raw": "Tue, 29 Dec 2026 07:46:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 18759,
+    "first_seen": "2026-12-29T08:22:14.405965+00:00",
+    "last_seen": "2026-12-29T08:22:14.405965+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 8954 (RH) - Tribal Regulatory Reform Implementation Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr8954rh",
+    "native_id": "BILLS-119hr8954rh",
+    "published_at": "2026-12-29T07:46:00+00:00",
+    "published_raw": "Tue, 29 Dec 2026 07:46:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 18760,
+    "first_seen": "2026-12-29T08:22:14.405965+00:00",
+    "last_seen": "2026-12-29T08:22:14.405965+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 9779 (RH) - Hands Off Our Boca Chica Beach Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr9779rh",
+    "native_id": "BILLS-119hr9779rh",
+    "published_at": "2026-12-29T07:46:00+00:00",
+    "published_raw": "Tue, 29 Dec 2026 07:46:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 18761,
+    "first_seen": "2026-12-29T08:22:14.405965+00:00",
+    "last_seen": "2026-12-29T08:22:14.405965+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 5497 (RH) - Apostle Islands National Park and Preserve Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr5497rh",
+    "native_id": "BILLS-119hr5497rh",
+    "published_at": "2026-12-29T07:47:00+00:00",
+    "published_raw": "Tue, 29 Dec 2026 07:47:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 18762,
+    "first_seen": "2026-12-29T08:22:14.405965+00:00",
+    "last_seen": "2026-12-29T08:22:14.405965+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 9468 (RH) - Saving Today’s Acute-Care Resources Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr9468rh",
+    "native_id": "BILLS-119hr9468rh",
+    "published_at": "2026-12-29T07:47:00+00:00",
+    "published_raw": "Tue, 29 Dec 2026 07:47:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 18763,
+    "first_seen": "2026-12-29T08:22:14.405965+00:00",
+    "last_seen": "2026-12-29T08:22:14.405965+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 4255 (RH) - Enhancing Safety for Animals Act of 2025",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr4255rh",
+    "native_id": "BILLS-119hr4255rh",
+    "published_at": "2026-12-29T07:47:00+00:00",
+    "published_raw": "Tue, 29 Dec 2026 07:47:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 18764,
+    "first_seen": "2026-12-29T08:22:14.405965+00:00",
+    "last_seen": "2026-12-29T08:22:14.405965+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 6251 (RH) - Polar Bear Conservation and Fairness Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr6251rh",
+    "native_id": "BILLS-119hr6251rh",
+    "published_at": "2026-12-29T07:47:00+00:00",
+    "published_raw": "Tue, 29 Dec 2026 07:47:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 18765,
+    "first_seen": "2026-12-29T08:22:14.405965+00:00",
+    "last_seen": "2026-12-29T08:22:14.405965+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 7466 (RH) - Safeguarding America’s Food Economy and Controlling Agricultural Threats to Livestock and Enterprises Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr7466rh",
+    "native_id": "BILLS-119hr7466rh",
+    "published_at": "2026-12-29T07:59:00+00:00",
+    "published_raw": "Tue, 29 Dec 2026 07:59:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 18766,
+    "first_seen": "2026-12-29T08:22:14.405965+00:00",
+    "last_seen": "2026-12-29T08:22:14.405965+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 4671 (RH) - Ensuring Casualty Assistance for our Firefighters Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr4671rh",
+    "native_id": "BILLS-119hr4671rh",
+    "published_at": "2026-12-29T07:59:00+00:00",
+    "published_raw": "Tue, 29 Dec 2026 07:59:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 18767,
+    "first_seen": "2026-12-29T08:22:14.405965+00:00",
+    "last_seen": "2026-12-29T08:22:14.405965+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 1555 (RH) - Bureau of Land Management Mineral Spacing Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr1555rh",
+    "native_id": "BILLS-119hr1555rh",
+    "published_at": "2026-12-29T07:59:00+00:00",
+    "published_raw": "Tue, 29 Dec 2026 07:59:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 18768,
+    "first_seen": "2026-12-29T08:22:14.405965+00:00",
+    "last_seen": "2026-12-29T08:22:14.405965+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 5745 (RH) - Marine Fisheries Habitat Protection Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr5745rh",
+    "native_id": "BILLS-119hr5745rh",
+    "published_at": "2026-12-29T07:59:00+00:00",
+    "published_raw": "Tue, 29 Dec 2026 07:59:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 18769,
+    "first_seen": "2026-12-29T08:22:14.405965+00:00",
+    "last_seen": "2026-12-29T08:22:14.405965+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 181 (RH) - To amend the Endangered Species Act of 1973 to provide that artificially propagated animals shall be treated the same under that Act as naturally propagated animals, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr181rh",
+    "native_id": "BILLS-119hr181rh",
+    "published_at": "2026-12-29T07:59:00+00:00",
+    "published_raw": "Tue, 29 Dec 2026 07:59:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 18770,
+    "first_seen": "2026-12-29T08:22:14.405965+00:00",
+    "last_seen": "2026-12-29T08:22:14.405965+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 231 (RH) - Colorado River Basin System Conservation Extension Act of 2025",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr231rh",
+    "native_id": "BILLS-119hr231rh",
+    "published_at": "2026-12-29T07:59:00+00:00",
+    "published_raw": "Tue, 29 Dec 2026 07:59:00 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 18771,
+    "first_seen": "2026-12-29T08:22:14.405965+00:00",
+    "last_seen": "2026-12-29T08:22:14.405965+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "Money Market Operations as on December 28, 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64272",
+    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64272",
+    "published_at": "2026-12-29T09:00:00+00:00",
+    "published_raw": "Tue, 29 Dec 2026 09:00:00",
+    "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 6,98,925.42 6.01 4.80-8.40 I. Call Money 15,158.56 6.02 4.80-6.15 II. Triparty Repo 4,87,200.25 5.99 5.60-6.09 III. Market Repo 1,86,781.81 6.03 5.25-6.50 IV. Repo in Corporate Bond 9,784.80 6.99 6.80-8.40 B. Term Segment I. Notice Money ** 255.00 5.96 5.70-6.05 II. Term Money @@ 436.50 - 6.30-8.15 III. Triparty Repo 5,344.25 6.37 5.85-6.75 IV. Market Repo 52.44 6.40 6.40-6.40 V. Repo in Corporate Bond 110.00 8.40 8.40-8.40 RBI OPERATIONS @ --> RBI OPERATIONS @ --> RBI Operations @ Auction Date Tenor (Days) Maturity Date Amount Current Rate / Cut off Rate C. Liquidity Adjustment Facility (LAF), Marginal Standing Facility (MSF) & Standing Deposit Facility (SDF) I. Today's Operations 1. Fixed Rate 2. Variable Rate & (a) Repo Operation (b) Reverse Repo Operation 3. MSF # Mon, 28/12/2026 1 Tue, 29/12/2026 4,189.00 6.25 4. SDF Δ# Mon, 28/12/2026 1 Tue, 29/12/2026 1,38,426.00 5.75 5. Net liquidity injected from today's operations [injection (+)/absorption (-)]* -1,34,237.00 II. Outstanding Operations 1. Fixed Rate 2. Variable Rate & (a)",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
+      "issuer": "Reserve Bank of India",
+      "jurisdiction": "IN",
+      "family": "monetary_and_supervisory"
     },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18708,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
+    "primary_source_id": "in-rbi-cc71120b98",
+    "n": 18772,
+    "first_seen": "2026-12-29T08:22:14.405965+00:00",
+    "last_seen": "2026-12-29T08:22:14.405965+00:00",
     "source_ids": [
-      "us-doj-b3d27e1dc3"
+      "in-rbi-cc71120b98"
     ]
   },
   {
-    "title": "Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush",
-    "url": "https://www.justice.gov/opa/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush",
-    "native_id": "https://www.justice.gov/opa/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "published_raw": "Mon, 28 Dec 2026 12:00:00 +0000",
-    "summary": "A Georgian national pleaded guilty today in the Southern District of Florida to charges originating out of the District of New Hampshire arising from a nearly $3 billion health care fraud scheme.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18709,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3",
-      "us-doj-e05071794d"
-    ]
-  },
-  {
-    "title": "District of Arizona Charged 192 Individuals for Immigration-Related Criminal Conduct Last Week",
-    "url": "https://www.justice.gov/usao-az/pr/district-arizona-charged-192-individuals-immigration-related-criminal-conduct-last-week",
-    "native_id": "https://www.justice.gov/usao-az/pr/district-arizona-charged-192-individuals-immigration-related-criminal-conduct-last-week",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "published_raw": "Mon, 28 Dec 2026 12:00:00 +0000",
-    "summary": "PHOENIX, Ariz. – During the week of enforcement operations from Dec. 19 through Dec. 25, 2026, the U.S. Attorney’s Office for the District of Arizona brought immigration-related criminal charges against 192 individuals.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18710,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Federal grand jury charges 21 defendants in sweeping financial fraud and bank corruption prosecutions",
-    "url": "https://www.justice.gov/usao-ndtx/pr/federal-grand-jury-charges-21-defendants-sweeping-financial-fraud-and-bank-corruption",
-    "native_id": "https://www.justice.gov/usao-ndtx/pr/federal-grand-jury-charges-21-defendants-sweeping-financial-fraud-and-bank-corruption",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "published_raw": "Mon, 28 Dec 2026 12:00:00 +0000",
-    "summary": "United States Attorney Ryan Raybould announced at a press conference today two separate indictments charging 21 individuals across 44 federal felony counts alleging identity theft, financial fraud and corrupt payments for lending approvals in connection with major financial crimes targeting the integrity of the banking system.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18711,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Moline Man Sentenced to 8 Years in Prison for Escape and Firearm, Ammunition Charges",
-    "url": "https://www.justice.gov/usao-cdil/pr/moline-man-sentenced-8-years-prison-escape-and-firearm-ammunition-charges",
-    "native_id": "https://www.justice.gov/usao-cdil/pr/moline-man-sentenced-8-years-prison-escape-and-firearm-ammunition-charges",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "published_raw": "Mon, 28 Dec 2026 12:00:00 +0000",
-    "summary": "A Moline, Illinois, man, Zachary Ryan Inman, 33, was sentenced earlier this month to eight years of imprisonment for escape, possessing a firearm as a felon, and possessing ammunition as a felon.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18712,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Chinese National Pleads Guilty to Eluding Immigration Inspection",
-    "url": "https://www.justice.gov/usao-me/pr/chinese-national-pleads-guilty-eluding-immigration-inspection",
-    "native_id": "https://www.justice.gov/usao-me/pr/chinese-national-pleads-guilty-eluding-immigration-inspection",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "published_raw": "Mon, 28 Dec 2026 12:00:00 +0000",
-    "summary": "U.S. Magistrate Judge John C. Nivison sentenced Yahong Ni , 53, to time served (approximately 9 days).",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18713,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Winnebago Man Sentenced for Assault with a Dangerous Weapon and Intentional Child Abuse",
-    "url": "https://www.justice.gov/usao-ne/pr/winnebago-man-sentenced-assault-dangerous-weapon-and-intentional-child-abuse",
-    "native_id": "https://www.justice.gov/usao-ne/pr/winnebago-man-sentenced-assault-dangerous-weapon-and-intentional-child-abuse",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "published_raw": "Mon, 28 Dec 2026 12:00:00 +0000",
-    "summary": "Gregory T. Walker, 40, was sentenced on December 16, 2026, in federal court in Omaha, Nebraska, for assault with a dangerous weapon and intentional child abuse.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18714,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Wilmington Man Indicted for Illegally Possessing Two Firearms",
-    "url": "https://www.justice.gov/usao-de/pr/wilmington-man-indicted-illegally-possessing-two-firearms",
-    "native_id": "https://www.justice.gov/usao-de/pr/wilmington-man-indicted-illegally-possessing-two-firearms",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "published_raw": "Mon, 28 Dec 2026 12:00:00 +0000",
-    "summary": "Wilmington, Del. – A federal grand jury has returned an indictment charging a Wilmington man with possession of firearms and ammunition by a prohibited person.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18715,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Company and Individuals to Pay $75,000 to Resolve Civil Fraud Allegations Related to Pandemic Loan",
-    "url": "https://www.justice.gov/usao-vt/pr/company-and-individuals-pay-75000-resolve-civil-fraud-allegations-related-pandemic-loan",
-    "native_id": "https://www.justice.gov/usao-vt/pr/company-and-individuals-pay-75000-resolve-civil-fraud-allegations-related-pandemic-loan",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "published_raw": "Mon, 28 Dec 2026 12:00:00 +0000",
+    "title": "China calls for innovation of philosophy, social sciences for modernization drive",
+    "url": "https://english.www.gov.cn/policies/latestreleases/202612/29/content_WS6b32fd15c6d00ca5f9a0f212.html",
+    "native_id": "https://english.www.gov.cn/policies/latestreleases/202612/29/content_WS6b32fd15c6d00ca5f9a0f212.html",
+    "published_at": null,
+    "published_raw": null,
     "summary": "",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
+      "issuer": "State Council of China policies",
+      "jurisdiction": "CN",
+      "family": "executive_instruments"
     },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18716,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
+    "primary_source_id": "cn-state-council-index",
+    "n": 18773,
+    "first_seen": "2026-12-29T08:22:14.405965+00:00",
+    "last_seen": "2026-12-29T08:22:14.405965+00:00",
     "source_ids": [
-      "us-doj-b3d27e1dc3"
+      "cn-state-council-index"
     ]
   },
   {
-    "title": "Omaha Man Sentenced to 180 months for Receipt and Distribution of Child Pornography",
-    "url": "https://www.justice.gov/usao-ne/pr/omaha-man-sentenced-180-months-receipt-and-distribution-child-pornography",
-    "native_id": "https://www.justice.gov/usao-ne/pr/omaha-man-sentenced-180-months-receipt-and-distribution-child-pornography",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "published_raw": "Mon, 28 Dec 2026 12:00:00 +0000",
-    "summary": "Andrew L. Foster, 42, of Omaha, Nebraska, was sentenced on December 21, 2026, in federal court in Omaha for receipt and distribution of child pornography.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18717,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Lincoln Woman Sentenced for Conspiracy to Distribute Fentanyl",
-    "url": "https://www.justice.gov/usao-ne/pr/lincoln-woman-sentenced-conspiracy-distribute-fentanyl",
-    "native_id": "https://www.justice.gov/usao-ne/pr/lincoln-woman-sentenced-conspiracy-distribute-fentanyl",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "published_raw": "Mon, 28 Dec 2026 12:00:00 +0000",
-    "summary": "Mallory Chartraw, 41, of Lincoln, Nebraska, was sentenced on December 17, 2026, in federal court in Lincoln for conspiracy to distribute fentanyl.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18718,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Santee Man Sentenced to 42 Months for Sexually Abusing a Minor and Burglary",
-    "url": "https://www.justice.gov/usao-ne/pr/santee-man-sentenced-42-months-sexually-abusing-minor-and-burglary",
-    "native_id": "https://www.justice.gov/usao-ne/pr/santee-man-sentenced-42-months-sexually-abusing-minor-and-burglary",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "published_raw": "Mon, 28 Dec 2026 12:00:00 +0000",
-    "summary": "Roland Jaimes, age 22, of Santee, Nebraska, was sentenced on December 16, 2026, in federal court in Omaha, Nebraska, for two separate cases.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18719,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Omaha Woman Sentenced to 84 months for Receipt/Distribution and Possession of Child Pornography",
-    "url": "https://www.justice.gov/usao-ne/pr/omaha-woman-sentenced-84-months-receiptdistribution-and-possession-child-pornography",
-    "native_id": "https://www.justice.gov/usao-ne/pr/omaha-woman-sentenced-84-months-receiptdistribution-and-possession-child-pornography",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "published_raw": "Mon, 28 Dec 2026 12:00:00 +0000",
-    "summary": "Elizabeth Kenny, 46, of Omaha, Nebraska, was sentenced on December 10, 2026, in federal court in Omaha for receipt and distribution of child pornography and possession of child pornography.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18720,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Hastings Man Sentenced to Prison for Second Federal Child Pornography Conviction",
-    "url": "https://www.justice.gov/usao-ne/pr/hastings-man-sentenced-prison-second-federal-child-pornography-conviction",
-    "native_id": "https://www.justice.gov/usao-ne/pr/hastings-man-sentenced-prison-second-federal-child-pornography-conviction",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "published_raw": "Mon, 28 Dec 2026 12:00:00 +0000",
-    "summary": "Eric Gerlach, 61, of Hastings, Nebraska, was sentenced on December 10, 2026, in federal court in Lincoln, Nebraska, for receipt of child pornography, second offense.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18721,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "FDIC Publishes November Enforcement Actions",
-    "url": "https://www.fdic.gov/news/press-releases/2026/fdic-publishes-november-enforcement-actions",
-    "native_id": "https://www.fdic.gov/news/press-releases/2026/fdic-publishes-november-enforcement-actions",
-    "published_at": "2026-12-28T00:00:00+00:00",
-    "published_raw": "2026-12-28",
+    "title": "Average Contract Interest Rates on Loans and Discounts (Nov.)",
+    "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
+    "native_id": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
+    "published_at": "2026-12-28T23:50:00+00:00",
+    "published_raw": "Tue, 29 Dec 2026 08:50:00 +0900",
     "summary": "",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Deposit Insurance Corporation",
-      "jurisdiction": "US",
-      "family": "financial_enforcement"
-    },
-    "primary_source_id": "us-fdic-index",
-    "n": 18722,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-fdic-index"
-    ]
-  },
-  {
-    "title": "FDIC Extends Comment Period on Request for Information on Information Technology Exams",
-    "url": "https://www.fdic.gov/news/press-releases/2026/fdic-extends-comment-period-request-information-information-technology",
-    "native_id": "https://www.fdic.gov/news/press-releases/2026/fdic-extends-comment-period-request-information-information-technology",
-    "published_at": "2026-12-28T00:00:00+00:00",
-    "published_raw": "2026-12-28",
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Deposit Insurance Corporation",
-      "jurisdiction": "US",
-      "family": "financial_enforcement"
-    },
-    "primary_source_id": "us-fdic-index",
-    "n": 18723,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-fdic-index"
-    ]
-  },
-  {
-    "title": "Jiangsu Hengrui Pharmaceuticals Co., Ltd. - 679790 - 12/15/2026",
-    "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/jiangsu-hengrui-pharmaceuticals-co-ltd-679790-12152026",
-    "native_id": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/jiangsu-hengrui-pharmaceuticals-co-ltd-679790-12152026",
-    "published_at": "2026-12-28T20:21:44+00:00",
-    "published_raw": "Mon, 28 Dec 2026 15:21:44 EST",
-    "summary": "CGMP/Finished Pharmaceuticals/Adulterated",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 18724,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "Jiangsu Hengrui Pharmaceuticals Co., Ltd. - 679790 - 07/11/2024",
-    "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/jiangsu-hengrui-pharmaceuticals-co-ltd-679790-07112024",
-    "native_id": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/jiangsu-hengrui-pharmaceuticals-co-ltd-679790-07112024",
-    "published_at": "2026-12-28T20:21:25+00:00",
-    "published_raw": "Mon, 28 Dec 2026 15:21:25 EST",
-    "summary": "CGMP/Finished Pharmaceuticals/Adulterated",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 18725,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
-    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse-event-monitoring",
-    "native_id": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse-event-monitoring",
-    "published_at": "2026-12-28T17:37:48+00:00",
-    "published_raw": "Mon, 28 Dec 2026 12:37:48 EST",
-    "summary": "Discover potential signals of serious risks and new safety information identified by the FDA's Adverse Event Monitoring System (AEMS). Learn how the FDA monitors and evaluates drugs for safety concerns, providing important updates on adverse events to protect public health.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 18726,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "April - June 2023 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
-    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/april-june-2023-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
-    "native_id": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/april-june-2023-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
-    "published_at": "2026-12-28T17:36:37+00:00",
-    "published_raw": "Mon, 28 Dec 2026 12:36:37 EST",
-    "summary": "April - June 2023 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 18727,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "January - March 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
-    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/january-march-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
-    "native_id": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/january-march-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
-    "published_at": "2026-12-28T16:53:33+00:00",
-    "published_raw": "Mon, 28 Dec 2026 11:53:33 EST",
-    "summary": "January - March 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 18728,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "April - June 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
-    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/april-june-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
-    "native_id": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/april-june-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
-    "published_at": "2026-12-28T16:51:44+00:00",
-    "published_raw": "Mon, 28 Dec 2026 11:51:44 EST",
-    "summary": "April - June 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 18729,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "July - September 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
-    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/july-september-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
-    "native_id": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/july-september-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
-    "published_at": "2026-12-28T16:50:44+00:00",
-    "published_raw": "Mon, 28 Dec 2026 11:50:44 EST",
-    "summary": "July - September 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 18730,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "October - December 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
-    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/october-december-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda",
-    "native_id": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/october-december-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda",
-    "published_at": "2026-12-28T16:47:17+00:00",
-    "published_raw": "Mon, 28 Dec 2026 11:47:17 EST",
-    "summary": "October - December 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 18731,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "April - June 2022 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
-    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/april-june-2022-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
-    "native_id": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/april-june-2022-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
-    "published_at": "2026-12-28T16:46:37+00:00",
-    "published_raw": "Mon, 28 Dec 2026 11:46:37 EST",
-    "summary": "April - June 2022 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 18732,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "July - September 2022 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
-    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/july-september-2022-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
-    "native_id": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/july-september-2022-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
-    "published_at": "2026-12-28T16:45:40+00:00",
-    "published_raw": "Mon, 28 Dec 2026 11:45:40 EST",
-    "summary": "July - September 2022 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 18733,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "October - December 2020 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
-    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/october-december-2020-new-safety-information-or-potential-signals-serious-risks-identified-fda",
-    "native_id": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/october-december-2020-new-safety-information-or-potential-signals-serious-risks-identified-fda",
-    "published_at": "2026-12-28T16:44:34+00:00",
-    "published_raw": "Mon, 28 Dec 2026 11:44:34 EST",
-    "summary": "October - December 2020 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 18734,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "FAQs: What happens to EUAs when a public health emergency ends?",
-    "url": "http://www.fda.gov/emergency-preparedness-and-response/mcm-legal-regulatory-and-policy-framework/faqs-what-happens-euas-when-public-health-emergency-ends",
-    "native_id": "http://www.fda.gov/emergency-preparedness-and-response/mcm-legal-regulatory-and-policy-framework/faqs-what-happens-euas-when-public-health-emergency-ends",
-    "published_at": "2026-12-28T14:47:26+00:00",
-    "published_raw": "Mon, 28 Dec 2026 09:47:26 EST",
-    "summary": "Answers to frequently asked questions about what happens to Emergency Use Authorizations (EUAs), and medical products available under EUA, when a public health emergency ends.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 18735,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-fda-03f7703006",
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "FDA Issues Final Guidance to Strengthen Blood Safety by Reducing Risk of Transfusion-Transmitted Malaria",
-    "url": "http://www.fda.gov/vaccines-blood-biologics/whats-new-biologics/fda-issues-final-guidance-strengthen-blood-safety-reducing-risk-transfusion-transmitted-malaria",
-    "native_id": "http://www.fda.gov/vaccines-blood-biologics/whats-new-biologics/fda-issues-final-guidance-strengthen-blood-safety-reducing-risk-transfusion-transmitted-malaria",
-    "published_at": "2026-12-28T18:42:17+00:00",
-    "published_raw": "Mon, 28 Dec 2026 13:42:17 EST",
-    "summary": "The U.S. Food and Drug Administration has issued a final guidance[KJ1.1] [ML2.1]to protect blood transfusion recipients from transfusion-transmitted malaria (TTM), updating recommendations for blood establishments.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-03f7703006",
-    "n": 18736,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-fda-03f7703006"
-    ]
-  },
-  {
-    "title": "Allergenics Guidances",
-    "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/allergenics-guidances",
-    "native_id": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/allergenics-guidances",
-    "published_at": "2026-12-28T13:50:37+00:00",
-    "published_raw": "Mon, 28 Dec 2026 08:50:37 EST",
-    "summary": "This page contains a listing of Allergenics Guidance documents.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-03f7703006",
-    "n": 18737,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-fda-03f7703006"
-    ]
-  },
-  {
-    "title": "Chemistry, Manufacturing, and Controls Requirements for Investigational Allergenic Products Used to Diagnose or Treat Food Allergy | Draft Guidance for Industry",
-    "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/chemistry-manufacturing-and-controls-requirements-investigational-allergenic-products-used-diagnose",
-    "native_id": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/chemistry-manufacturing-and-controls-requirements-investigational-allergenic-products-used-diagnose",
-    "published_at": "2026-12-28T13:47:09+00:00",
-    "published_raw": "Mon, 28 Dec 2026 08:47:09 EST",
-    "summary": "The purpose of this guidance is to provide recommendations regarding chemistry, manufacturing, and controls (CMC) information that should be included in Investigational New Drug application (IND) submissions.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-03f7703006",
-    "n": 18738,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-fda-03f7703006"
-    ]
-  },
-  {
-    "title": "US Department of Labor awards $11M to boost competitiveness of American fishers, tackle abusive labor practices on foreign fishing boats",
-    "url": "http://www.dol.gov/newsroom/releases/ilab/ilab20261228",
-    "native_id": "http://www.dol.gov/newsroom/releases/ilab/ilab20261228",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "published_raw": "Mon, 28 Dec 26 12:00:00 +0000",
-    "summary": "WASHINGTON – The U.S. Department of Labor today announced the award of $11 million to the University of Rhode Island to combat slave labor and other abusive labor practices in the global seafood supply chain and boost the competitiveness of American fishers.Administered by the department’s Bureau of International Labor Affairs, the project will fund the University of Rhode Island’s Coastal Institute efforts to combat abusive labor practices associated with illegal, unreported, and unregulated fishing in Indonesia and the Philippines, with a focus on commercial distant-water fishing vessels. The project also advances the Trump Administration’s broader efforts to eradicate unfair labor practices from our supply chains and restore American seafood competitiveness.“American workers should never be put at a disadvantage by the use of forced labor abroad,” said U.S. Secretary of Labor Keith Sonderling. “Under President Trump, the Department of Labor is taking action to eliminate labor exploitation in seafood supply chains and level the playing field for American fishers and job creators.”The U.S. seafood sector supports 1.7 million American jobs and generates $253 billion in annual sales",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Labor",
-      "jurisdiction": "US",
-      "family": "labour_enforcement"
-    },
-    "primary_source_id": "us-dol-99f477805a",
-    "n": 18739,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-dol-99f477805a"
-    ]
-  },
-  {
-    "title": "US Department of Labor applauds President Trump’s action to protect American workers from corporate offshoring of white-collar jobs",
-    "url": "http://www.dol.gov/newsroom/releases/osec/osec20261228",
-    "native_id": "http://www.dol.gov/newsroom/releases/osec/osec20261228",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "published_raw": "Mon, 28 Dec 26 12:00:00 +0000",
-    "summary": "WASHINGTON – On Thursday, President Trump signed a Presidential Memorandum directing the administration to identify presidential authorities available to defend American white-collar jobs from offshoring. “For too long, American jobs have been shipped overseas while American workers have paid the price,” said U.S. Secretary of Labor Keith Sonderling. “Under President Trump, we will use every tool at our disposal to end this practice. Alongside our partners at the Department of Commerce and the Council of Economic Advisors, we will examine corporate bad actors and the web of outsourcing firms facilitating the cheap foreign labor pipeline. American workers deserve the first and best opportunities to build careers here at home.”The Presidential Memorandum directs the Council of Economic Advisers, in consultation with the Secretary of Labor and the Assistant to the President for Economic Policy, to assess the extent, causes, and economic consequences of corporate offshoring, including work transferred through third-party contractors, foreign subsidiaries, and overseas operations. The assessment will identify the industries and occupations most affected and, to the extent practicable, e",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Labor",
-      "jurisdiction": "US",
-      "family": "labour_enforcement"
-    },
-    "primary_source_id": "us-dol-99f477805a",
-    "n": 18740,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-dol-99f477805a"
-    ]
-  },
-  {
-    "title": "US Department of Labor announces final rule to clarify joint employer status under federal wage, hour laws",
-    "url": "http://www.dol.gov/newsroom/releases/whd/whd20261228",
-    "native_id": "http://www.dol.gov/newsroom/releases/whd/whd20261228",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "published_raw": "Mon, 28 Dec 26 12:00:00 +0000",
-    "summary": "WASHINGTON – The U.S. Department of Labor’s Wage and Hour Division today announced a final rule to address joint employer status under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act. The final rule ensures employees and employers have a clear, consistent understanding of when multiple employers are jointly responsible for protecting the wages and other rights of an employee. The rule provides a single nationwide joint employer standard that both derives from commonalities in federal court precedent and resolves differences among the circuit courts where they exist. “For too long, uncertainty surrounding joint employment has created unnecessary legal and regulatory burdens for American businesses,” said U.S. Secretary of Labor Keith Sonderling. “This final rule delivers on the work the department started in President Trump’s first term to give small businesses and franchisees the clarity and confidence they need to operate, invest, expand, and hire American workers.”Employers in a joint employment relationship are jointly and severally liable for any wages, damages, and other relief owed to employees, including",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Labor",
-      "jurisdiction": "US",
-      "family": "labour_enforcement"
-    },
-    "primary_source_id": "us-dol-99f477805a",
-    "n": 18741,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "us-dol-99f477805a"
-    ]
-  },
-  {
-    "title": "Statement von der Leyen on Cuba",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928",
-    "native_id": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928",
-    "published_at": "2026-12-28T15:10:48+00:00",
-    "published_raw": "Mon, 28 Dec 2026 15:10:48 GMT",
-    "summary": "European Commission Statement Brussels, 28 Dec 2026 We are actively monitoring the situation in Cuba after the US military strikes. We call for maximum restraint, rapid de-escalation and respect for international...",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "European Commission press and decisions",
-      "jurisdiction": "EU",
-      "family": "executive_and_regulatory"
-    },
-    "primary_source_id": "eu-commission-07d4f58ccf",
-    "n": 18742,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "eu-commission-07d4f58ccf"
-    ]
-  },
-  {
-    "title": "Commission disburses more than €33 billion in final payments to Italy, Romania and Slovakia, closing a landmark chapter in Europe's recovery and transformation",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2892",
-    "native_id": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2892",
-    "published_at": "2026-12-27T23:00:00+00:00",
-    "published_raw": "Sun, 27 Dec 2026 23:00:00 GMT",
-    "summary": "European Commission Press release Brussels, 28 Dec 2026 Today, the European Commission disbursed €33 billion in final payments under the Recovery and Resilience Facility (RRF) to Italy, Romania and Slovakia, bringing this landmark instrument to a close.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "European Commission press and decisions",
-      "jurisdiction": "EU",
-      "family": "executive_and_regulatory"
-    },
-    "primary_source_id": "eu-commission-07d4f58ccf",
-    "n": 18743,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "eu-commission-07d4f58ccf"
-    ]
-  },
-  {
-    "title": "Auction of Government of India Dated Securities",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64271",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64271",
-    "published_at": "2026-12-28T17:50:00+00:00",
-    "published_raw": "Mon, 28 Dec 2026 17:50:00",
-    "summary": "Government of India (GoI) has announced the sale (re-issue) of two dated securities for a notified amount of ₹36,000 crore as per the following details: Sr No Security Date of Repayment Notified Amount (₹ Crore) GoI specific Notification Auction Date Settlement Date 1 7.06% GS 2041 Jul 27, 2041 23,000 F.No.4(1)-B(W&M)/2026 dated December 28, 2026 January 01, 2027 (Friday) January 04, 2027 (Monday) 2 7.43% GS 2076 Jan 19, 2076 13,000 Total 36,000 2. GoI will have the option to retain additional subscription up to ₹2,000 crore against each security mentioned above. 3. The securities will be sold through Reserve Bank of India Mumbai Office, Fort, Mumbai – 400001. The sale will be subject to the terms and conditions spelt out in the ‘Specific Notification’ mentioned above and the General Notification F.No.4(2)–B(W&M)/2018, dated March 26, 2025 . 4. The auction will be conducted using multiple price method. Both competitive and non-competitive bids for the auction should be submitted in electronic format on the Reserve Bank of India Core Banking Solution (e-Kuber system) on January 01, 2027 (Friday). The non-competitive bids should be submitted between 10:30 a.m. and 11:00 a.m. and the ",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 18744,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "Conversion/Switch of State Government Securities",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64270",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64270",
-    "published_at": "2026-12-28T17:40:00+00:00",
-    "published_raw": "Mon, 28 Dec 2026 17:40:00",
-    "summary": "The following State Governments have announced the conversion/switch of their securities through auction for an aggregate amount of ₹14,050 crore (face value). The security-wise details of the conversion/switch are given as under: Date of Auction Source Securities Amount (FV) of Source Securities (in ₹ crore) Destination Securities December 31, 2026 (Thursday) 7.6% Andhra Pradesh SDL 2027 (maturing on Apr 26, 2027) 1,000 7.68% Andhra Pradesh SGS 2051 (maturing on Jul 29, 2051) 7.54% Andhra Pradesh SGS 2029 (maturing on Jan 11, 2029) 1,000 7.51% Andhra Pradesh SGS 2036 (maturing on Jul 15, 2036) 7.61% Assam SDL 2027 (maturing on Oct 25, 2027) 500 8.15% Assam SGS 2035 (maturing on Oct 28, 2035) 7.97% Assam SDL 2028 (maturing on Apr 11, 2028) 500 7.87% Assam SGS 2046 (maturing on Feb 11, 2046) 8.05% Bihar SDL 2028 (maturing on Feb 14, 2028) 1,000 8.1% Bihar SGS 2044 (maturing on Nov 11, 2044) 8.44% Bihar SDL 2029 (maturing on Mar 06, 2029) 1,000 7.69% Bihar SGS 2035 (maturing on Apr 29, 2035) 7.28% Chhattisgarh SDL 2027 (maturing on Sep 25, 2027) 1,000 7.37% Chhattisgarh SGS 2031 (maturing on Apr 15, 2031) 7.79% Chhattisgarh SDL 2028 (maturing on Jan 03, 2028) 1,000 7.99% Chhattisgarh",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 18745,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "Reserve Bank of India imposes monetary penalty on Allahabad District Co-operative Bank Ltd., Uttar Pradesh",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64269",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64269",
-    "published_at": "2026-12-28T17:35:00+00:00",
-    "published_raw": "Mon, 28 Dec 2026 17:35:00",
-    "summary": "The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of ₹5.05 lakh (Rupees Five Lakh Five Thousand only) on Allahabad District Co-operative Bank Ltd., Uttar Pradesh (the bank) for contravention of provisions of Section 26A read with Section 56 of the Banking Regulation Act, 1949 (BR Act) and for non-compliance with certain directions issued by RBI on 'Credit Information Reporting’. This penalty has been imposed in exercise of powers conferred on RBI under the provisions of Section 47A(1)(c) read with Sections 46(4)(i) and 56 of the BR Act and Section 25(1)(iii) read with Section 23(4) of Credit Information Companies (Regulation) Act, 2005. The Statutory Inspection of the bank was conducted by National Bank for Agriculture and Rural Development (NABARD) with reference to its financial position as on March 31, 2026. Based on supervisory findings of contravention of statutory provisions / non-compliance with RBI directions and related correspondence in that regard, a notice was issued to the bank advising it to show cause as to why penalty should not be imposed on it for its failure to comply with the said provisions and directions. Afte",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 18746,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "Reserve Bank of India imposes monetary penalty on Udhamsinghnagar District Cooperative Bank Ltd., Rudrapur, Uttarakhand",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64268",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64268",
-    "published_at": "2026-12-28T17:35:00+00:00",
-    "published_raw": "Mon, 28 Dec 2026 17:35:00",
-    "summary": "The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of ₹15 lakh (Rupees Fifteen Lakh only) on Udhamsinghnagar District Cooperative Bank Ltd., Rudrapur, Uttarakhand (the bank) for non-compliance with certain directions issued by RBI on ‘Know Your Customer (KYC)’. This penalty has been imposed in exercise of powers conferred on RBI under the provisions of Section 47A(1)(c) read with Sections 46(4)(i) and 56 of the Banking Regulation Act, 1949. The Statutory Inspection of the bank was conducted by National Bank for Agriculture and Rural Development (NABARD) with reference to its financial position as on March 31, 2026. Based on supervisory findings of non-compliance with RBI directions and related correspondence in that regard, a notice was issued to the bank advising it to show cause as to why penalty should not be imposed on it for its failure to comply with the said directions. After considering the bank’s reply to the notice and additional submissions made by it, RBI found that the following charge against the bank was sustained, warranting imposition of monetary penalty: The bank had failed to put in place a system of periodic revi",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 18747,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "Reserve Bank of India imposes monetary penalty on Wardha District Central Co-operative Bank Ltd., Maharashtra",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64267",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64267",
-    "published_at": "2026-12-28T17:35:00+00:00",
-    "published_raw": "Mon, 28 Dec 2026 17:35:00",
-    "summary": "The Reserve Bank of India (RBI) has, by an order dated December 28, 2026, imposed a monetary penalty of ₹5.00 lakh (Rupees Five Lakh only) on Wardha District Central Co-operative Bank Ltd., Maharashtra (the bank), for non-compliance with certain directions issued by RBI on ‘Know Your Customer (KYC).’ This penalty has been imposed in exercise of powers conferred on RBI under the provisions of Section 47A(1)(c) read with Sections 46(4)(i) and 56 of the Banking Regulation Act, 1949. The statutory inspection of the bank was conducted by National Bank for Agriculture and Rural Development (NABARD) with reference to its financial position as on March 31, 2026. Based on supervisory findings of non-compliance with RBI directions and related correspondence in that regard, a notice was issued to the bank advising it to show cause as to why penalty should not be imposed on it for its failure to comply with the said directions. After considering the bank’s reply to the notice, additional submissions made by it and oral submissions made during the personal hearing, RBI found that the following charge against the bank was sustained, warranting imposition of monetary penalty: The bank failed to u",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 18748,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "Reserve Bank of India imposes monetary penalty on UP Money Limited",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64266",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64266",
-    "published_at": "2026-12-28T17:35:00+00:00",
-    "published_raw": "Mon, 28 Dec 2026 17:35:00",
-    "summary": "The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of ₹2.05 lakh (Rupees Two Lakh Five Thousand only) on UP Money Limited (the company) for contravention of provisions of Section 45N(2) of the Reserve Bank of India Act, 1934 (RBI Act) and non-compliance with certain directions issued by RBI on ‘Preparation of Balance Sheet’ and ‘Filing of Supervisory Returns’. This penalty has been imposed in exercise of powers conferred on RBI under the provisions of Section 58G(1)(b) read with Section 58B(5)(aa) and Section 58G(1)(a) read with Section 58B(2) of the RBI Act. The Statutory Inspection of the bank was conducted by RBI with reference to its financial position as on March 31, 2026. Based on supervisory findings of contravention of statutory provisions / non-compliance with RBI directions and related correspondence in that regard, a notice was issued to the company advising it to show cause as to why penalty should not be imposed on it for its failure to comply with the said provisions and directions. After considering the company’s submission and the evidence available on record, RBI found that the following charges against the company ",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 18749,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "RBI imposes monetary penalty on Vishwakalyan Sahakara Bank Niyamit Co-operative Bank Limited, Hubli, Karnataka",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64265",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64265",
-    "published_at": "2026-12-28T17:35:00+00:00",
-    "published_raw": "Mon, 28 Dec 2026 17:35:00",
-    "summary": "The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of ₹10 lakh (Rupees Ten lakh only) on Vishwakalyan Sahakara Bank Niyamit Co-operative Bank Limited, Hubli, Karnataka (the bank) for contravention of provisions of Section 31 read with Section 56 of the Banking Regulation Act, 1949 (BR Act). This penalty has been imposed in exercise of powers conferred on RBI under the provisions of Section 47A(1)(c) read with Sections 46(4)(i) and 56 of the BR Act. Based on supervisory findings of contravention of statutory provisions and related correspondence in that regard, a notice was issued to the bank advising it to show cause as to why penalty should not be imposed on it for its failure to comply with the said provisions. After considering the bank’s reply to the notice, additional submissions made by it and oral submissions made during the personal hearing, RBI found that the following charge against the bank was sustained, warranting imposition of monetary penalty: The bank had failed to submit the copies of its accounts and balance-sheet together with the auditor’s report for the Financial Year 2025-26 to RBI within the prescribed timelin",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 18750,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "RBI releases ‘Statistical Tables Relating to Banks in India: 2025-26’",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64264",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64264",
-    "published_at": "2026-12-28T17:15:00+00:00",
-    "published_raw": "Mon, 28 Dec 2026 17:15:00",
-    "summary": "Today, the Reserve Bank of India released its annual web publication entitled ‘ Statistical Tables Relating to Banks in India: 2025-26 ’ covering the activities of the Indian banking sector. 2. The publication presents entity-wise information on major items of liabilities and assets along with their maturity profile; income and expenses; select financial ratios; capital to risk weighted asset ratios (CRARs); number of employees; movement of non-performing assets (NPAs); exposure to sensitive sectors and contingent liabilities of scheduled commercial banks (excluding regional rural banks). In addition, details of priority sector advances, unclaimed deposits of scheduled commercial banks, and state wise distribution of consolidated balance sheet of rural co-operative banks are also presented 1 . 3. The publication can be accessed on the RBI’s Database on Indian Economy (DBIE) ( https://data.rbi.org.in ) portal under the ‘ Publications ’ tab, where updated time series data are available. (Brij Raj) Chief General Manager Press Release: 2026-2027/1786 1 The main points of these data are covered in the ‘ Report on Trend and Progress of Banking in India 2025-26 ’ which is being released s",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 18751,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "Report on Trend and Progress of Banking in India 2025-26",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64263",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64263",
-    "published_at": "2026-12-28T17:00:00+00:00",
-    "published_raw": "Mon, 28 Dec 2026 17:00:00",
-    "summary": "Today, in compliance with Section 36 (2) of the Banking Regulation Act, 1949, the Reserve Bank of India released the Report on Trend and Progress of Banking in India 2025-26 . This Report presents the performance of the banking sector, including commercial banks, co-operative banks and non-banking financial institutions, during 2025-26 and 2026-27 so far. Highlights The commercial banking sector in India remained resilient during 2025-26, supported by double-digit balance sheet growth along with sound asset quality and strong capital buffers. Deposit and credit growth of scheduled commercial banks (SCBs) accelerated during the year. The capital to risk-weighted assets ratio (CRAR) of SCBs was 17.7 per cent as on March 31, 2026 and 17.6 per cent as on September 30, 2026. Asset quality of the SCBs strengthened further, with gross non-performing assets (GNPA) ratio declining to a multi-decadal low of 1.7 per cent at end-March 2026 and 1.5 per cent at end-September 2026. Profitability of the SCBs remained robust with return on assets (RoA) at 1.4 per cent and return on equity (RoE) at 13.2 per cent in 2025-26. During H1: 2026-27, their annualised RoA and RoE stood at 1.4 per cent and 1",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 18752,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 - Innovative Co-operative Urban Bank Limited, New Delhi - Extension of Period",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64262",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64262",
-    "published_at": "2026-12-28T15:55:00+00:00",
-    "published_raw": "Mon, 28 Dec 2026 15:55:00",
-    "summary": "The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to Innovative Co-operative Urban Bank Limited, New Delhi vide Directive No. DEL.DOS.EXG_SSM.No.S143/12-10-005/2025-2026 dated July 03, 2025 for a period of 06 months from close of business on July 04, 2025 up to close of business on January 04, 2026, which was last extended vide Directive No. DOR.MON.D-40/12.28.123/2026-27 dated September 28, 2026. The Reserve Bank of India is satisfied that in the public interest, it is necessary to further extend the period of operation of the Directive beyond close of business on January 04, 2027. 2. Accordingly, the Reserve Bank of India, in the exercise of powers vested in it under sub-section (1) of Section 35A read with Section 56 of the Banking Regulation Act, 1949, hereby extends the Directive for a further period of 03 months from close of business on January 04, 2027, to close of business on April 04, 2027, subject to review. 3. The aforesaid extension by the Reserve Bank of India should not per-se be construed to imply that the Reserve Bank of India is satisfied with the financial position of the bank. 4. Other terms an",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 18753,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "2026-12-28 - Data portal - Important monetary policy data, 28 December 2026",
-    "url": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261228_gwd",
-    "native_id": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261228_gwd",
-    "published_at": "2026-12-28T09:00:00+00:00",
-    "published_raw": "2026-12-28T09:00:00Z",
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Swiss National Bank",
-      "jurisdiction": "CH",
+      "issuer": "Bank of Japan",
+      "jurisdiction": "JP",
       "family": "monetary_operations"
     },
-    "primary_source_id": "ch-snb-b0f42db828",
-    "n": 18754,
-    "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
+    "primary_source_id": "jp-boj-d488538690",
+    "n": 18774,
+    "first_seen": "2026-12-29T08:22:14.405965+00:00",
+    "last_seen": "2026-12-29T08:22:14.405965+00:00",
     "source_ids": [
-      "ch-snb-b0f42db828"
+      "jp-boj-d488538690"
     ]
   }
 ]

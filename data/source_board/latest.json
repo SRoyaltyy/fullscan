@@ -1,6 +1,6 @@
 {
- "date": "2026-12-28",
- "generated_at": "2026-12-28T23:24:07.054067+00:00",
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T08:22:35.528023+00:00",
  "catalog": {
   "generated_at": "2026-12-27T07:17:59.818740+00:00",
   "channels": 318,
@@ -33,54 +33,45 @@
   }
  },
  "collect": {
-  "generated_at": "2026-12-28T23:23:59.667922+00:00",
+  "generated_at": "2026-12-29T08:22:14.405965+00:00",
   "enabled_sources": 106,
   "sources_ok": 105,
   "sources_failed": 1,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 1768,
-   "old": 1247,
-   "future": 11,
-   "undated": 445,
-   "new": 48,
-   "duplicates": 462
+   "observed": 1525,
+   "old": 1098,
+   "future": 0,
+   "undated": 380,
+   "new": 20,
+   "duplicates": 407
   },
-  "current_dated_documents": 68
+  "current_dated_documents": 86
  },
  "new_today": {
-  "count": 48,
+  "count": 20,
   "by_source": {
-   "us-doj-b3d27e1dc3": 14,
-   "us-fda-5696b24295": 12,
-   "in-rbi-cc71120b98": 10,
-   "us-fda-03f7703006": 3,
-   "us-dol-99f477805a": 3,
-   "us-fdic-index": 2,
-   "eu-commission-07d4f58ccf": 2,
-   "us-govinfo-crpt": 1,
-   "ch-snb-b0f42db828": 1
+   "us-govinfo-bills": 17,
+   "in-rbi-cc71120b98": 1,
+   "cn-state-council-index": 1,
+   "jp-boj-d488538690": 1
   },
   "by_class": {
-   "routine": 7,
-   "high": 11,
-   "docket": 9,
-   "watch": 21
+   "routine": 18,
+   "watch": 2
   }
  },
  "parsed_today": {
-  "count": 59,
+  "count": 18,
   "by_class": {
-   "routine": 6,
-   "high": 12,
-   "watch": 36,
-   "docket": 9
+   "routine": 17,
+   "watch": 1
   }
  },
  "n_failures": 1,
  "dates": [
-  "2026-12-28"
+  "2026-12-29"
  ],
- "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2026-12-28.json",
+ "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2026-12-29.json",
  "pages": "https://sroyaltyy.github.io/fullscan/dashboard/source-board/"
 }

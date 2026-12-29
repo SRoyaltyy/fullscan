@@ -1,455 +1,213 @@
 [
   {
-    "n": 18707,
-    "title": "H. Rept. 119-896",
-    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt896",
-    "published_at": "2026-12-28T14:37:00+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
+    "n": 18755,
+    "title": "H.R. 11487 (IH) - Securing AI for Electric Grid Resilience, Innovation, and Defense Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11487ih",
+    "published_at": "2026-12-29T02:50:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
     "source_ids": [
-      "us-govinfo-crpt"
+      "us-govinfo-bills"
     ]
   },
   {
-    "n": 18708,
-    "title": "Member of Korean American community who held herself out as financial advisor sentenced to prison for fraud",
-    "url": "https://www.justice.gov/usao-wdwa/pr/member-korean-american-community-who-held-herself-out-financial-advisor-sentenced",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
+    "n": 18756,
+    "title": "H.R. 9504 (RH) - Tax Exempt Hospital Transparency Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr9504rh",
+    "published_at": "2026-12-29T07:46:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
     "source_ids": [
-      "us-doj-b3d27e1dc3"
+      "us-govinfo-bills"
     ]
   },
   {
-    "n": 18709,
-    "title": "Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush",
-    "url": "https://www.justice.gov/opa/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
+    "n": 18757,
+    "title": "H.R. 7269 (RH) - Helping Our People Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr7269rh",
+    "published_at": "2026-12-29T07:46:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
     "source_ids": [
-      "us-doj-b3d27e1dc3",
-      "us-doj-e05071794d"
+      "us-govinfo-bills"
     ]
   },
   {
-    "n": 18710,
-    "title": "District of Arizona Charged 192 Individuals for Immigration-Related Criminal Conduct Last Week",
-    "url": "https://www.justice.gov/usao-az/pr/district-arizona-charged-192-individuals-immigration-related-criminal-conduct-last-week",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
+    "n": 18758,
+    "title": "H.R. 9621 (RH) - Northwest Endangered Salmon Predation Prevention Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr9621rh",
+    "published_at": "2026-12-29T07:46:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
     "source_ids": [
-      "us-doj-b3d27e1dc3"
+      "us-govinfo-bills"
     ]
   },
   {
-    "n": 18711,
-    "title": "Federal grand jury charges 21 defendants in sweeping financial fraud and bank corruption prosecutions",
-    "url": "https://www.justice.gov/usao-ndtx/pr/federal-grand-jury-charges-21-defendants-sweeping-financial-fraud-and-bank-corruption",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
+    "n": 18759,
+    "title": "H.R. 9590 (RH) - Study and Assessment of Future Ecosystems for Manatees Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr9590rh",
+    "published_at": "2026-12-29T07:46:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
     "source_ids": [
-      "us-doj-b3d27e1dc3"
+      "us-govinfo-bills"
     ]
   },
   {
-    "n": 18712,
-    "title": "Moline Man Sentenced to 8 Years in Prison for Escape and Firearm, Ammunition Charges",
-    "url": "https://www.justice.gov/usao-cdil/pr/moline-man-sentenced-8-years-prison-escape-and-firearm-ammunition-charges",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
+    "n": 18760,
+    "title": "H.R. 8954 (RH) - Tribal Regulatory Reform Implementation Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr8954rh",
+    "published_at": "2026-12-29T07:46:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
     "source_ids": [
-      "us-doj-b3d27e1dc3"
+      "us-govinfo-bills"
     ]
   },
   {
-    "n": 18713,
-    "title": "Chinese National Pleads Guilty to Eluding Immigration Inspection",
-    "url": "https://www.justice.gov/usao-me/pr/chinese-national-pleads-guilty-eluding-immigration-inspection",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
+    "n": 18761,
+    "title": "H.R. 9779 (RH) - Hands Off Our Boca Chica Beach Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr9779rh",
+    "published_at": "2026-12-29T07:46:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
     "source_ids": [
-      "us-doj-b3d27e1dc3"
+      "us-govinfo-bills"
     ]
   },
   {
-    "n": 18714,
-    "title": "Winnebago Man Sentenced for Assault with a Dangerous Weapon and Intentional Child Abuse",
-    "url": "https://www.justice.gov/usao-ne/pr/winnebago-man-sentenced-assault-dangerous-weapon-and-intentional-child-abuse",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
+    "n": 18762,
+    "title": "H.R. 5497 (RH) - Apostle Islands National Park and Preserve Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr5497rh",
+    "published_at": "2026-12-29T07:47:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
     "source_ids": [
-      "us-doj-b3d27e1dc3"
+      "us-govinfo-bills"
     ]
   },
   {
-    "n": 18715,
-    "title": "Wilmington Man Indicted for Illegally Possessing Two Firearms",
-    "url": "https://www.justice.gov/usao-de/pr/wilmington-man-indicted-illegally-possessing-two-firearms",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
+    "n": 18763,
+    "title": "H.R. 9468 (RH) - Saving Today’s Acute-Care Resources Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr9468rh",
+    "published_at": "2026-12-29T07:47:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
     "source_ids": [
-      "us-doj-b3d27e1dc3"
+      "us-govinfo-bills"
     ]
   },
   {
-    "n": 18716,
-    "title": "Company and Individuals to Pay $75,000 to Resolve Civil Fraud Allegations Related to Pandemic Loan",
-    "url": "https://www.justice.gov/usao-vt/pr/company-and-individuals-pay-75000-resolve-civil-fraud-allegations-related-pandemic-loan",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
+    "n": 18764,
+    "title": "H.R. 4255 (RH) - Enhancing Safety for Animals Act of 2025",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr4255rh",
+    "published_at": "2026-12-29T07:47:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
     "source_ids": [
-      "us-doj-b3d27e1dc3"
+      "us-govinfo-bills"
     ]
   },
   {
-    "n": 18717,
-    "title": "Omaha Man Sentenced to 180 months for Receipt and Distribution of Child Pornography",
-    "url": "https://www.justice.gov/usao-ne/pr/omaha-man-sentenced-180-months-receipt-and-distribution-child-pornography",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
+    "n": 18765,
+    "title": "H.R. 6251 (RH) - Polar Bear Conservation and Fairness Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr6251rh",
+    "published_at": "2026-12-29T07:47:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
     "source_ids": [
-      "us-doj-b3d27e1dc3"
+      "us-govinfo-bills"
     ]
   },
   {
-    "n": 18718,
-    "title": "Lincoln Woman Sentenced for Conspiracy to Distribute Fentanyl",
-    "url": "https://www.justice.gov/usao-ne/pr/lincoln-woman-sentenced-conspiracy-distribute-fentanyl",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
+    "n": 18766,
+    "title": "H.R. 7466 (RH) - Safeguarding America’s Food Economy and Controlling Agricultural Threats to Livestock and Enterprises Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr7466rh",
+    "published_at": "2026-12-29T07:59:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
     "source_ids": [
-      "us-doj-b3d27e1dc3"
+      "us-govinfo-bills"
     ]
   },
   {
-    "n": 18719,
-    "title": "Santee Man Sentenced to 42 Months for Sexually Abusing a Minor and Burglary",
-    "url": "https://www.justice.gov/usao-ne/pr/santee-man-sentenced-42-months-sexually-abusing-minor-and-burglary",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
+    "n": 18767,
+    "title": "H.R. 4671 (RH) - Ensuring Casualty Assistance for our Firefighters Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr4671rh",
+    "published_at": "2026-12-29T07:59:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
     "source_ids": [
-      "us-doj-b3d27e1dc3"
+      "us-govinfo-bills"
     ]
   },
   {
-    "n": 18720,
-    "title": "Omaha Woman Sentenced to 84 months for Receipt/Distribution and Possession of Child Pornography",
-    "url": "https://www.justice.gov/usao-ne/pr/omaha-woman-sentenced-84-months-receiptdistribution-and-possession-child-pornography",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
+    "n": 18768,
+    "title": "H.R. 1555 (RH) - Bureau of Land Management Mineral Spacing Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr1555rh",
+    "published_at": "2026-12-29T07:59:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
     "source_ids": [
-      "us-doj-b3d27e1dc3"
+      "us-govinfo-bills"
     ]
   },
   {
-    "n": 18721,
-    "title": "Hastings Man Sentenced to Prison for Second Federal Child Pornography Conviction",
-    "url": "https://www.justice.gov/usao-ne/pr/hastings-man-sentenced-prison-second-federal-child-pornography-conviction",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
+    "n": 18769,
+    "title": "H.R. 5745 (RH) - Marine Fisheries Habitat Protection Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr5745rh",
+    "published_at": "2026-12-29T07:59:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
     "source_ids": [
-      "us-doj-b3d27e1dc3"
+      "us-govinfo-bills"
     ]
   },
   {
-    "n": 18722,
-    "title": "FDIC Publishes November Enforcement Actions",
-    "url": "https://www.fdic.gov/news/press-releases/2026/fdic-publishes-november-enforcement-actions",
-    "published_at": "2026-12-28T00:00:00+00:00",
-    "official_issuer": "Federal Deposit Insurance Corporation",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
+    "n": 18770,
+    "title": "H.R. 181 (RH) - To amend the Endangered Species Act of 1973 to provide that artificially propagated animals shall be treated the same under that Act as naturally propagated animals, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr181rh",
+    "published_at": "2026-12-29T07:59:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
     "source_ids": [
-      "us-fdic-index"
+      "us-govinfo-bills"
     ]
   },
   {
-    "n": 18723,
-    "title": "FDIC Extends Comment Period on Request for Information on Information Technology Exams",
-    "url": "https://www.fdic.gov/news/press-releases/2026/fdic-extends-comment-period-request-information-information-technology",
-    "published_at": "2026-12-28T00:00:00+00:00",
-    "official_issuer": "Federal Deposit Insurance Corporation",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
+    "n": 18771,
+    "title": "H.R. 231 (RH) - Colorado River Basin System Conservation Extension Act of 2025",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr231rh",
+    "published_at": "2026-12-29T07:59:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
     "source_ids": [
-      "us-fdic-index"
+      "us-govinfo-bills"
     ]
   },
   {
-    "n": 18724,
-    "title": "Jiangsu Hengrui Pharmaceuticals Co., Ltd. - 679790 - 12/15/2026",
-    "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/jiangsu-hengrui-pharmaceuticals-co-ltd-679790-12152026",
-    "published_at": "2026-12-28T20:21:44+00:00",
-    "official_issuer": "Food and Drug Administration — What's New: Drugs",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "n": 18725,
-    "title": "Jiangsu Hengrui Pharmaceuticals Co., Ltd. - 679790 - 07/11/2024",
-    "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/jiangsu-hengrui-pharmaceuticals-co-ltd-679790-07112024",
-    "published_at": "2026-12-28T20:21:25+00:00",
-    "official_issuer": "Food and Drug Administration — What's New: Drugs",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "n": 18726,
-    "title": "New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
-    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse-event-monitoring",
-    "published_at": "2026-12-28T17:37:48+00:00",
-    "official_issuer": "Food and Drug Administration — What's New: Drugs",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "n": 18727,
-    "title": "April - June 2023 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
-    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/april-june-2023-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
-    "published_at": "2026-12-28T17:36:37+00:00",
-    "official_issuer": "Food and Drug Administration — What's New: Drugs",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "n": 18728,
-    "title": "January - March 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
-    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/january-march-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
-    "published_at": "2026-12-28T16:53:33+00:00",
-    "official_issuer": "Food and Drug Administration — What's New: Drugs",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "n": 18729,
-    "title": "April - June 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
-    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/april-june-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
-    "published_at": "2026-12-28T16:51:44+00:00",
-    "official_issuer": "Food and Drug Administration — What's New: Drugs",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "n": 18730,
-    "title": "July - September 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
-    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/july-september-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
-    "published_at": "2026-12-28T16:50:44+00:00",
-    "official_issuer": "Food and Drug Administration — What's New: Drugs",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "n": 18731,
-    "title": "October - December 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
-    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/october-december-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda",
-    "published_at": "2026-12-28T16:47:17+00:00",
-    "official_issuer": "Food and Drug Administration — What's New: Drugs",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "n": 18732,
-    "title": "April - June 2022 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
-    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/april-june-2022-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
-    "published_at": "2026-12-28T16:46:37+00:00",
-    "official_issuer": "Food and Drug Administration — What's New: Drugs",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "n": 18733,
-    "title": "July - September 2022 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
-    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/july-september-2022-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
-    "published_at": "2026-12-28T16:45:40+00:00",
-    "official_issuer": "Food and Drug Administration — What's New: Drugs",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "n": 18734,
-    "title": "October - December 2020 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
-    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/october-december-2020-new-safety-information-or-potential-signals-serious-risks-identified-fda",
-    "published_at": "2026-12-28T16:44:34+00:00",
-    "official_issuer": "Food and Drug Administration — What's New: Drugs",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "n": 18735,
-    "title": "FAQs: What happens to EUAs when a public health emergency ends?",
-    "url": "http://www.fda.gov/emergency-preparedness-and-response/mcm-legal-regulatory-and-policy-framework/faqs-what-happens-euas-when-public-health-emergency-ends",
-    "published_at": "2026-12-28T14:47:26+00:00",
-    "official_issuer": "Food and Drug Administration — What's New: Drugs",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-fda-03f7703006",
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "n": 18736,
-    "title": "FDA Issues Final Guidance to Strengthen Blood Safety by Reducing Risk of Transfusion-Transmitted Malaria",
-    "url": "http://www.fda.gov/vaccines-blood-biologics/whats-new-biologics/fda-issues-final-guidance-strengthen-blood-safety-reducing-risk-transfusion-transmitted-malaria",
-    "published_at": "2026-12-28T18:42:17+00:00",
-    "official_issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-fda-03f7703006"
-    ]
-  },
-  {
-    "n": 18737,
-    "title": "Allergenics Guidances",
-    "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/allergenics-guidances",
-    "published_at": "2026-12-28T13:50:37+00:00",
-    "official_issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-fda-03f7703006"
-    ]
-  },
-  {
-    "n": 18738,
-    "title": "Chemistry, Manufacturing, and Controls Requirements for Investigational Allergenic Products Used to Diagnose or Treat Food Allergy | Draft Guidance for Industry",
-    "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/chemistry-manufacturing-and-controls-requirements-investigational-allergenic-products-used-diagnose",
-    "published_at": "2026-12-28T13:47:09+00:00",
-    "official_issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-fda-03f7703006"
-    ]
-  },
-  {
-    "n": 18739,
-    "title": "US Department of Labor awards $11M to boost competitiveness of American fishers, tackle abusive labor practices on foreign fishing boats",
-    "url": "http://www.dol.gov/newsroom/releases/ilab/ilab20261228",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "official_issuer": "Department of Labor",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-dol-99f477805a"
-    ]
-  },
-  {
-    "n": 18740,
-    "title": "US Department of Labor applauds President Trump’s action to protect American workers from corporate offshoring of white-collar jobs",
-    "url": "http://www.dol.gov/newsroom/releases/osec/osec20261228",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "official_issuer": "Department of Labor",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-dol-99f477805a"
-    ]
-  },
-  {
-    "n": 18741,
-    "title": "US Department of Labor announces final rule to clarify joint employer status under federal wage, hour laws",
-    "url": "http://www.dol.gov/newsroom/releases/whd/whd20261228",
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "official_issuer": "Department of Labor",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-dol-99f477805a"
-    ]
-  },
-  {
-    "n": 18742,
-    "title": "Statement von der Leyen on Cuba",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928",
-    "published_at": "2026-12-28T15:10:48+00:00",
-    "official_issuer": "European Commission press and decisions",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "eu-commission-07d4f58ccf"
-    ]
-  },
-  {
-    "n": 18743,
-    "title": "Commission disburses more than €33 billion in final payments to Italy, Romania and Slovakia, closing a landmark chapter in Europe's recovery and transformation",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2892",
-    "published_at": "2026-12-27T23:00:00+00:00",
-    "official_issuer": "European Commission press and decisions",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "eu-commission-07d4f58ccf"
-    ]
-  },
-  {
-    "n": 18744,
-    "title": "Auction of Government of India Dated Securities",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64271",
-    "published_at": "2026-12-28T17:50:00+00:00",
+    "n": 18772,
+    "title": "Money Market Operations as on December 28, 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64272",
+    "published_at": "2026-12-29T09:00:00+00:00",
     "official_issuer": "Reserve Bank of India",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -458,123 +216,15 @@
     ]
   },
   {
-    "n": 18745,
-    "title": "Conversion/Switch of State Government Securities",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64270",
-    "published_at": "2026-12-28T17:40:00+00:00",
-    "official_issuer": "Reserve Bank of India",
+    "n": 18774,
+    "title": "Average Contract Interest Rates on Loans and Discounts (Nov.)",
+    "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
+    "published_at": "2026-12-28T23:50:00+00:00",
+    "official_issuer": "Bank of Japan",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "n": 18746,
-    "title": "Reserve Bank of India imposes monetary penalty on Allahabad District Co-operative Bank Ltd., Uttar Pradesh",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64269",
-    "published_at": "2026-12-28T17:35:00+00:00",
-    "official_issuer": "Reserve Bank of India",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "n": 18747,
-    "title": "Reserve Bank of India imposes monetary penalty on Udhamsinghnagar District Cooperative Bank Ltd., Rudrapur, Uttarakhand",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64268",
-    "published_at": "2026-12-28T17:35:00+00:00",
-    "official_issuer": "Reserve Bank of India",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "n": 18748,
-    "title": "Reserve Bank of India imposes monetary penalty on Wardha District Central Co-operative Bank Ltd., Maharashtra",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64267",
-    "published_at": "2026-12-28T17:35:00+00:00",
-    "official_issuer": "Reserve Bank of India",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "n": 18749,
-    "title": "Reserve Bank of India imposes monetary penalty on UP Money Limited",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64266",
-    "published_at": "2026-12-28T17:35:00+00:00",
-    "official_issuer": "Reserve Bank of India",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "n": 18750,
-    "title": "RBI imposes monetary penalty on Vishwakalyan Sahakara Bank Niyamit Co-operative Bank Limited, Hubli, Karnataka",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64265",
-    "published_at": "2026-12-28T17:35:00+00:00",
-    "official_issuer": "Reserve Bank of India",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "n": 18751,
-    "title": "RBI releases ‘Statistical Tables Relating to Banks in India: 2025-26’",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64264",
-    "published_at": "2026-12-28T17:15:00+00:00",
-    "official_issuer": "Reserve Bank of India",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "n": 18752,
-    "title": "Report on Trend and Progress of Banking in India 2025-26",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64263",
-    "published_at": "2026-12-28T17:00:00+00:00",
-    "official_issuer": "Reserve Bank of India",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "n": 18753,
-    "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 - Innovative Co-operative Urban Bank Limited, New Delhi - Extension of Period",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64262",
-    "published_at": "2026-12-28T15:55:00+00:00",
-    "official_issuer": "Reserve Bank of India",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "n": 18754,
-    "title": "2026-12-28 - Data portal - Important monetary policy data, 28 December 2026",
-    "url": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261228_gwd",
-    "published_at": "2026-12-28T09:00:00+00:00",
-    "official_issuer": "Swiss National Bank",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "ch-snb-b0f42db828"
+      "jp-boj-d488538690"
     ]
   }
 ]

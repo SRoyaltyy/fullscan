@@ -1,20 +1,35 @@
 # Primary-origin action documents
 
-Updated 2026-12-28T23:23:59.667922+00:00. 68 dated documents in the configured 3-day window; 48 newly retained; 462 repeat observations.
+Updated 2026-12-29T08:22:14.405965+00:00. 86 dated documents in the configured 3-day window; 20 newly retained; 407 repeat observations.
 Source health: 105/106 checked successfully. Collection uses zero LLM calls.
 
 Document stage comes from publisher metadata. Proposed rules, bills and announcements are not automatically labelled enacted policy or concrete public actions.
 
-## consultation_response_published
-
-- [Consultation on banning unlicensed gambling sponsorship](https://www.gov.uk/government/consultations/consultation-on-banning-unlicensed-gambling-sponsorship) — Department for Digital, Culture, Media and Sport; Department for Culture, Media and Sport; 2026-12-26T00:01:04+00:00
-
 ## legislative_document_published
 
+- [H.R. 231 (RH) - Colorado River Basin System Conservation Extension Act of 2025](https://www.govinfo.gov/app/details/BILLS-119hr231rh) — Congressional Bills; 2026-12-29T07:59:00+00:00
+- [H.R. 181 (RH) - To amend the Endangered Species Act of 1973 to provide that artificially propagated animals shall be treated the same under that Act as naturally propagated animals, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-119hr181rh) — Congressional Bills; 2026-12-29T07:59:00+00:00
+- [H.R. 5745 (RH) - Marine Fisheries Habitat Protection Act](https://www.govinfo.gov/app/details/BILLS-119hr5745rh) — Congressional Bills; 2026-12-29T07:59:00+00:00
+- [H.R. 1555 (RH) - Bureau of Land Management Mineral Spacing Act](https://www.govinfo.gov/app/details/BILLS-119hr1555rh) — Congressional Bills; 2026-12-29T07:59:00+00:00
+- [H.R. 4671 (RH) - Ensuring Casualty Assistance for our Firefighters Act](https://www.govinfo.gov/app/details/BILLS-119hr4671rh) — Congressional Bills; 2026-12-29T07:59:00+00:00
+- [H.R. 7466 (RH) - Safeguarding America’s Food Economy and Controlling Agricultural Threats to Livestock and Enterprises Act](https://www.govinfo.gov/app/details/BILLS-119hr7466rh) — Congressional Bills; 2026-12-29T07:59:00+00:00
+- [H.R. 6251 (RH) - Polar Bear Conservation and Fairness Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr6251rh) — Congressional Bills; 2026-12-29T07:47:00+00:00
+- [H.R. 4255 (RH) - Enhancing Safety for Animals Act of 2025](https://www.govinfo.gov/app/details/BILLS-119hr4255rh) — Congressional Bills; 2026-12-29T07:47:00+00:00
+- [H.R. 9468 (RH) - Saving Today’s Acute-Care Resources Act](https://www.govinfo.gov/app/details/BILLS-119hr9468rh) — Congressional Bills; 2026-12-29T07:47:00+00:00
+- [H.R. 5497 (RH) - Apostle Islands National Park and Preserve Act](https://www.govinfo.gov/app/details/BILLS-119hr5497rh) — Congressional Bills; 2026-12-29T07:47:00+00:00
+- [H.R. 9779 (RH) - Hands Off Our Boca Chica Beach Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr9779rh) — Congressional Bills; 2026-12-29T07:46:00+00:00
+- [H.R. 8954 (RH) - Tribal Regulatory Reform Implementation Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr8954rh) — Congressional Bills; 2026-12-29T07:46:00+00:00
+- [H.R. 9590 (RH) - Study and Assessment of Future Ecosystems for Manatees Act](https://www.govinfo.gov/app/details/BILLS-119hr9590rh) — Congressional Bills; 2026-12-29T07:46:00+00:00
+- [H.R. 9621 (RH) - Northwest Endangered Salmon Predation Prevention Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr9621rh) — Congressional Bills; 2026-12-29T07:46:00+00:00
+- [H.R. 7269 (RH) - Helping Our People Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr7269rh) — Congressional Bills; 2026-12-29T07:46:00+00:00
+- [H.R. 9504 (RH) - Tax Exempt Hospital Transparency Act](https://www.govinfo.gov/app/details/BILLS-119hr9504rh) — Congressional Bills; 2026-12-29T07:46:00+00:00
+- [H.R. 11487 (IH) - Securing AI for Electric Grid Resilience, Innovation, and Defense Act](https://www.govinfo.gov/app/details/BILLS-119hr11487ih) — Congressional Bills; 2026-12-29T02:50:00+00:00
 - [H.R. 4912 (RH) - Rural Health Care Capital Access Act of 2006](https://www.govinfo.gov/app/details/BILLS-109hr4912rh) — Congressional Bills; 2026-12-27T18:32:00+00:00
 
 ## requires_semantic_review
 
+- [Money Market Operations as on December 28, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64272) — Reserve Bank of India; 2026-12-29T09:00:00+00:00
+- [Average Contract Interest Rates on Loans and Discounts (Nov.)](http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf) — Bank of Japan; 2026-12-28T23:50:00+00:00
 - [Jiangsu Hengrui Pharmaceuticals Co., Ltd. - 679790 - 12/15/2026](http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/jiangsu-hengrui-pharmaceuticals-co-ltd-679790-12152026) — Food and Drug Administration — What's New: Drugs; 2026-12-28T20:21:44+00:00
 - [Jiangsu Hengrui Pharmaceuticals Co., Ltd. - 679790 - 07/11/2024](http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/jiangsu-hengrui-pharmaceuticals-co-ltd-679790-07112024) — Food and Drug Administration — What's New: Drugs; 2026-12-28T20:21:25+00:00
 - [Pain and Arthritis Products Containing Hidden Ingredients](http://www.fda.gov/drugs/medication-health-fraud-notifications/pain-and-arthritis-products-containing-hidden-ingredients) — Food and Drug Administration — What's New: Drugs; 2026-12-28T20:16:31+00:00
@@ -110,14 +125,14 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - us-cftc-fda5c3631d: ok; stale_feed_outside_requested_window
 - us-fda-1a1096082f: ok; stale_feed_outside_requested_window
 - us-fda-2d9c4fc2f9: ok; stale_feed_outside_requested_window
-- us-fda-3eaddf14de: ok; stale_feed_outside_requested_window
-- us-fda-2cdcdcca63: ok; stale_feed_outside_requested_window
-- us-fda-00e9311ef2: ok; stale_feed_outside_requested_window
+- us-fda-3eaddf14de: unchanged; stale_feed_outside_requested_window
+- us-fda-2cdcdcca63: unchanged; stale_feed_outside_requested_window
+- us-fda-00e9311ef2: unchanged; stale_feed_outside_requested_window
 - us-nlrb-3db5e72bf9: ok; stale_feed_outside_requested_window
 - us-nlrb-7c63020d7d: ok; stale_feed_outside_requested_window
-- us-fmc-fe8f0538ae: ok; stale_feed_outside_requested_window
-- us-fhfa-index: ok; stale_feed_outside_requested_window
-- us-ca-oal-c1209cfd66: ok; stale_feed_outside_requested_window
+- us-fmc-fe8f0538ae: unchanged; stale_feed_outside_requested_window
+- us-fhfa-index: unchanged; stale_feed_outside_requested_window
+- us-ca-oal-c1209cfd66: unchanged; stale_feed_outside_requested_window
 - eu-council-9d9e9444da: ok; stale_feed_outside_requested_window
 - eu-court-1433471e58: ok; stale_feed_outside_requested_window
 - eu-ecb-991c113079: ok; stale_feed_outside_requested_window

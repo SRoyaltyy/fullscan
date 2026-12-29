@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "title": "China calls for innovation of philosophy, social sciences for modernization drive",
+    "url": "https://english.www.gov.cn/policies/latestreleases/202612/29/content_WS6b32fd15c6d00ca5f9a0f212.html",
+    "native_id": "https://english.www.gov.cn/policies/latestreleases/202612/29/content_WS6b32fd15c6d00ca5f9a0f212.html",
+    "published_at": null,
+    "published_raw": null,
+    "summary": "",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "State Council of China policies",
+      "jurisdiction": "CN",
+      "family": "executive_instruments"
+    },
+    "primary_source_id": "cn-state-council-index",
+    "n": 18773,
+    "first_seen": "2026-12-29T08:22:14.405965+00:00",
+    "last_seen": "2026-12-29T08:22:14.405965+00:00",
+    "source_ids": [
+      "cn-state-council-index"
+    ]
+  }
+]
