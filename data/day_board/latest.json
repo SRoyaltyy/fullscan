@@ -1,12 +1,12 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T12:57:57.775089-05:00",
-  "overall": "FAIL",
+  "generated_at": "2026-12-29T12:58:14.679888-05:00",
+  "overall": "PARTIAL",
   "ranker_ready": false,
   "counts": {
-    "ok": 0,
+    "ok": 1,
     "partial": 2,
-    "fail": 6,
+    "fail": 5,
     "n": 8
   },
   "dates": [
