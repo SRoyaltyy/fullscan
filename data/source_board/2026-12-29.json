@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-29T08:22:35.528023+00:00",
+ "generated_at": "2026-12-29T20:48:42.084704+00:00",
  "catalog": {
   "generated_at": "2026-12-27T07:17:59.818740+00:00",
   "channels": 318,
@@ -33,26 +33,26 @@
   }
  },
  "collect": {
-  "generated_at": "2026-12-29T08:22:14.405965+00:00",
+  "generated_at": "2026-12-29T20:48:34.012799+00:00",
   "enabled_sources": 106,
   "sources_ok": 105,
   "sources_failed": 1,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 1525,
-   "old": 1098,
-   "future": 0,
-   "undated": 380,
-   "new": 20,
-   "duplicates": 407
+   "observed": 1608,
+   "old": 1109,
+   "future": 11,
+   "undated": 395,
+   "new": 69,
+   "duplicates": 419
   },
-  "current_dated_documents": 86
+  "current_dated_documents": 155
  },
  "failures": [
   {
    "source_id": "us-bis-index",
    "status": "fetch_failed",
-   "http_status": 522,
+   "http_status": 502,
    "warnings": [],
    "exception": ""
   }
@@ -101,10 +101,32 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 0,
-    "by_class": {},
-    "items": []
+    "today": 2,
+    "window": 2,
+    "by_class": {
+     "noise": 1,
+     "watch": 1
+    },
+    "items": [
+     {
+      "title": "Monetary Authority takes disciplinary action against RD Wallet Technologies Limited for contravention of Payment Systems and Stored Value Facilities Ordinance",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261229-4/",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "Exchange Fund Bills Tender Results",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261229-3/",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "noise"
+     }
+    ]
    }
   },
   {
@@ -123,10 +145,40 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 0,
-    "by_class": {},
-    "items": []
+    "today": 3,
+    "window": 3,
+    "by_class": {
+     "routine": 3
+    },
+    "items": [
+     {
+      "title": "David Lammy - former Deputy Prime Minister, Lord Chancellor and Secretary of State for Justice, Ministry of Justice - advice under the Business Appointment Rules",
+      "url": "https://www.gov.uk/government/publications/david-lammy-former-deputy-prime-minister-lord-chancellor-and-secretary-of-state-for-justice-ministry-of-justice-advice-under-the-business-appointment-",
+      "published_at": "2026-12-29T17:18:14+00:00",
+      "document_type": "decision",
+      "stage": "decision_published",
+      "new": false,
+      "cls": "routine"
+     },
+     {
+      "title": "Deep Drilling Screening Directions – 2026",
+      "url": "https://www.gov.uk/government/publications/deep-drilling-screening-directions-2026",
+      "published_at": "2026-12-29T12:32:56+00:00",
+      "document_type": "decision",
+      "stage": "decision_published",
+      "new": false,
+      "cls": "routine"
+     },
+     {
+      "title": "Stoke Hill Infant School: 29 December 2026",
+      "url": "https://www.gov.uk/government/publications/stoke-hill-infant-school-29-december-2026",
+      "published_at": "2026-12-29T11:20:42+00:00",
+      "document_type": "decision",
+      "stage": "decision_published",
+      "new": true,
+      "cls": "routine"
+     }
+    ]
    }
   },
   {
@@ -918,10 +970,22 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 0,
-    "by_class": {},
-    "items": []
+    "today": 1,
+    "window": 1,
+    "by_class": {
+     "watch": 1
+    },
+    "items": [
+     {
+      "title": "20262070: MiMedx Group, Inc.; Sanara MedTech Inc.",
+      "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20262070",
+      "published_at": "2026-12-29T17:37:35+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     }
+    ]
    }
   },
   {
@@ -1073,10 +1137,68 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 14,
-    "by_class": {},
+    "today": 14,
+    "window": 28,
+    "by_class": {
+     "watch": 4,
+     "high": 6,
+     "docket": 4
+    },
     "items": [
+     {
+      "title": "Justice Department Secures Revocation of U.S. Citizenship of Convicted Cuban Spy",
+      "url": "https://www.justice.gov/usao-sdfl/pr/justice-department-secures-revocation-us-citizenship-convicted-cuban-spy",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Justice Department Secures Revocation of U.S. Citizenship of Convicted Cuban Spy",
+      "url": "https://www.justice.gov/opa/pr/justice-department-secures-revocation-us-citizenship-convicted-cuban-spy",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Rapid City Man Convicted in Federal Court Trial of Possession of a Controlled Substance with Intent to Distribute",
+      "url": "https://www.justice.gov/usao-sd/pr/rapid-city-man-convicted-federal-court-trial-possession-controlled-substance-intent",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "U.S. Attorney's Office for the District of New Mexico Announces Intent to Seek Death Penalty Against Sheliky Sanchez",
+      "url": "https://www.justice.gov/usao-nm/pr/us-attorneys-office-district-new-mexico-announces-intent-seek-death-penalty-against-1",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "West Virginia Man Indicted for Transporting of a Minor with Intent to Engage in Criminal Sexual Activity",
+      "url": "https://www.justice.gov/usao-nh/pr/west-virginia-man-indicted-transporting-minor-intent-engage-criminal-sexual-activity",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Appeals rejected for former TV news anchor Stephanie Hockridge and husband Nathan Reis, architects of a $65 million fraud on the Paycheck Protection Program",
+      "url": "https://www.justice.gov/usao-ndtx/pr/appeals-rejected-former-tv-news-anchor-stephanie-hockridge-and-husband-nathan-reis",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
      {
       "title": "Company and Individuals to Pay $75,000 to Resolve Civil Fraud Allegations Related to Pandemic Loan",
       "url": "https://www.justice.gov/usao-vt/pr/company-and-individuals-pay-75000-resolve-civil-fraud-allegations-related-pandemic-loan",
@@ -1114,6 +1236,42 @@
       "cls": "high"
      },
      {
+      "title": "Scott Man Sentenced to 10 Years in Prison and 15 Years of Federal Supervision for Transportation of a Minor Across State Lines for Unlawful Sexual Activity",
+      "url": "https://www.justice.gov/usao-wdla/pr/scott-man-sentenced-10-years-prison-and-15-years-federal-supervision-transportation",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "Venezuelan Businessman with Ties to Maduro Regime Arrested by Homeland Security Task Force on Money Laundering Charges Involving Venezuelan Food Contracts and Oil",
+      "url": "https://www.justice.gov/usao-sdfl/pr/venezuelan-businessman-ties-maduro-regime-arrested-homeland-security-task-force-money",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "Venezuelan Businessman with Ties to Maduro Regime Arrested by Homeland Security Task Force on Money Laundering Charges Involving Venezuelan Food Contracts and Oil",
+      "url": "https://www.justice.gov/opa/pr/venezuelan-businessman-ties-maduro-regime-arrested-homeland-security-task-force-money",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "Homeland Security Task Force Investigation Leads to Federal Prison Sentence for Tallahassee Felon Caught with Firearm",
+      "url": "https://www.justice.gov/usao-ndfl/pr/homeland-security-task-force-investigation-leads-federal-prison-sentence-tallahassee",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
       "title": "Santee Man Sentenced to 42 Months for Sexually Abusing a Minor and Burglary",
       "url": "https://www.justice.gov/usao-ne/pr/santee-man-sentenced-42-months-sexually-abusing-minor-and-burglary",
       "published_at": "2026-12-28T12:00:00+00:00",
@@ -1121,6 +1279,42 @@
       "stage": "requires_semantic_review",
       "new": false,
       "cls": "watch"
+     },
+     {
+      "title": "Rapid City Man Sentenced to 4 Years in Federal Prison for Possession of Child Pornography",
+      "url": "https://www.justice.gov/usao-sd/pr/rapid-city-man-sentenced-4-years-federal-prison-possession-child-pornography",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "docket"
+     },
+     {
+      "title": "Manitowoc Man Sentenced to 23 Years in Federal Prison for Production of Child Pornography",
+      "url": "https://www.justice.gov/usao-edwi/pr/manitowoc-man-sentenced-23-years-federal-prison-production-child-pornography",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "docket"
+     },
+     {
+      "title": "Farmington Man Indicted for Possession of Fentanyl with Intent to Distribute",
+      "url": "https://www.justice.gov/usao-nh/pr/farmington-man-indicted-possession-fentanyl-intent-distribute",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "docket"
+     },
+     {
+      "title": "Panama City Felon Sentenced to 15 Years in Prison for Federal Drug Trafficking Crimes",
+      "url": "https://www.justice.gov/usao-ndfl/pr/panama-city-felon-sentenced-15-years-prison-federal-drug-trafficking-crimes",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "docket"
      },
      {
       "title": "Hastings Man Sentenced to Prison for Second Federal Child Pornography Conviction",
@@ -1227,10 +1421,22 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 1,
-    "by_class": {},
+    "today": 2,
+    "window": 3,
+    "by_class": {
+     "high": 1,
+     "watch": 1
+    },
     "items": [
+     {
+      "title": "Justice Department Secures Revocation of U.S. Citizenship of Convicted Cuban Spy",
+      "url": "https://www.justice.gov/opa/pr/justice-department-secures-revocation-us-citizenship-convicted-cuban-spy",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
      {
       "title": "Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush",
       "url": "https://www.justice.gov/opa/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush",
@@ -1239,6 +1445,15 @@
       "stage": "requires_semantic_review",
       "new": false,
       "cls": "high"
+     },
+     {
+      "title": "Venezuelan Businessman with Ties to Maduro Regime Arrested by Homeland Security Task Force on Money Laundering Charges Involving Venezuelan Food Contracts and Oil",
+      "url": "https://www.justice.gov/opa/pr/venezuelan-businessman-ties-maduro-regime-arrested-homeland-security-task-force-money",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
      }
     ]
    }
@@ -1445,10 +1660,22 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 0,
-    "by_class": {},
-    "items": []
+    "today": 1,
+    "window": 1,
+    "by_class": {
+     "watch": 1
+    },
+    "items": [
+     {
+      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "published_at": "2026-12-29T19:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     }
+    ]
    }
   },
   {
@@ -1472,10 +1699,22 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 0,
-    "by_class": {},
-    "items": []
+    "today": 1,
+    "window": 1,
+    "by_class": {
+     "watch": 1
+    },
+    "items": [
+     {
+      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "published_at": "2026-12-29T19:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     }
+    ]
    }
   },
   {
@@ -2594,9 +2833,11 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 2,
-    "by_class": {},
+    "today": 1,
+    "window": 3,
+    "by_class": {
+     "routine": 1
+    },
     "items": [
      {
       "title": "FDIC Publishes November Enforcement Actions",
@@ -2606,6 +2847,15 @@
       "stage": "requires_semantic_review",
       "new": false,
       "cls": "high"
+     },
+     {
+      "title": "Agencies Release Annual Asset-Size Thresholds Under Community Reinvestment Act Regulations",
+      "url": "https://www.fdic.gov/news/press-releases/2026/agencies-release-annual-asset-size-thresholds-under-community-reinvestment",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "routine"
      },
      {
       "title": "FDIC Extends Comment Period on Request for Information on Information Technology Exams",
@@ -2951,9 +3201,19 @@
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
     "today": 0,
-    "window": 0,
+    "window": 1,
     "by_class": {},
-    "items": []
+    "items": [
+     {
+      "title": "South Asian Food Inc. Issues Alert on Uneviscerated “Dry Silver Pomfret”",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
+      "published_at": "2026-12-28T22:36:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     }
+    ]
    }
   },
   {
@@ -3112,10 +3372,193 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 20,
-    "by_class": {},
+    "today": 20,
+    "window": 39,
+    "by_class": {
+     "high": 17,
+     "watch": 3
+    },
     "items": [
+     {
+      "title": "FDA approves drug to reduce triglycerides in adults with familial chylomicronemia syndrome",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-reduce-triglycerides-adults-familial-chylomicronemia-syndrome",
+      "published_at": "2026-12-29T20:35:54+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "FDA approves add-on therapy to lower cholesterol among certain high-risk adults",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-add-therapy-lower-cholesterol-among-certain-high-risk-adults",
+      "published_at": "2026-12-29T19:05:44+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "FDA approves treatment for anemia in adults with rare inherited disorder",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-treatment-anemia-adults-rare-inherited-disorder",
+      "published_at": "2026-12-29T19:02:19+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "FDA approves drug for adults with rare form of bone marrow disorder",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-adults-rare-form-bone-marrow-disorder",
+      "published_at": "2026-12-29T18:59:14+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "FDA approves drug for treatment of seizures associated with rare disease in patients two years of age and older",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-treatment-seizures-associated-rare-disease-patients-two-years-age-and-older",
+      "published_at": "2026-12-29T18:58:12+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "FDA Approves Oral Form for the treatment of adults with amyotrophic lateral sclerosis (ALS)",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-oral-form-treatment-adults-amyotrophic-lateral-sclerosis-als",
+      "published_at": "2026-12-29T18:56:45+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "FDA approves treatment for weight management in patients with Bardet-Biedl Syndrome aged 6 or older",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-treatment-weight-management-patients-bardet-biedl-syndrome-aged-6-or-older",
+      "published_at": "2026-12-29T18:51:41+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "FDA approves treatment for chronic weight management in pediatric patients aged 12 years and older",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-treatment-chronic-weight-management-pediatric-patients-aged-12-years-and-older",
+      "published_at": "2026-12-29T18:50:27+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "FDA approves weekly therapy for adult growth hormone deficiency",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-weekly-therapy-adult-growth-hormone-deficiency",
+      "published_at": "2026-12-29T18:48:35+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "FDA approves first treatment for prurigo nodularis",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-first-treatment-prurigo-nodularis",
+      "published_at": "2026-12-29T18:47:34+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "FDA’s approval of Veklury (remdesivir) for the treatment of COVID-19—the science of safety and effectiveness",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fdas-approval-veklury-remdesivir-treatment-covid-19-science-safety-and-effectiveness",
+      "published_at": "2026-12-29T18:46:37+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "FDA approves imaging drug to help identify lung lesions during surgery",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-imaging-drug-help-identify-lung-lesions-during-surgery",
+      "published_at": "2026-12-29T18:46:25+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "FDA approves drug combination treatment for adults with asthma",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-combination-treatment-adults-asthma",
+      "published_at": "2026-12-29T18:45:30+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "FDA approves first enzyme replacement therapy for rare alpha-mannosidosis",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-first-enzyme-replacement-therapy-rare-alpha-mannosidosis",
+      "published_at": "2026-12-29T18:44:10+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "FDA approves first treatment for disease that causes recurrent inflammation in sac surrounding heart",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-first-treatment-disease-causes-recurrent-inflammation-sac-surrounding-heart",
+      "published_at": "2026-12-29T18:43:29+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "FDA approves weight management drug for patients aged 12 and older",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-weight-management-drug-patients-aged-12-and-older",
+      "published_at": "2026-12-29T18:43:11+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "FDA approves add-on therapy for patients with genetic form of severely high cholesterol",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-add-therapy-patients-genetic-form-severely-high-cholesterol-0",
+      "published_at": "2026-12-29T18:42:57+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Registered Outsourcing Facilities",
+      "url": "http://www.fda.gov/drugs/human-drug-compounding/registered-outsourcing-facilities",
+      "published_at": "2026-12-29T19:13:47+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": false,
+      "cls": "watch"
+     },
+     {
+      "title": "February 8, 2027| Peripheral and Central Nervous System Drugs Advisory Committee Meeting Announcement - 02/08/2027",
+      "url": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/february-8-2027-peripheral-and-central-nervous-system-drugs-advisory-committee-meeting-announcement",
+      "published_at": "2026-12-29T18:54:05+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": false,
+      "cls": "watch"
+     },
+     {
+      "title": "Drugs@FDA Data Files",
+      "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
+      "published_at": "2026-12-29T18:43:42+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": false,
+      "cls": "watch"
+     },
      {
       "title": "Jiangsu Hengrui Pharmaceuticals Co., Ltd. - 679790 - 12/15/2026",
       "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/jiangsu-hengrui-pharmaceuticals-co-ltd-679790-12152026",
@@ -3138,15 +3581,6 @@
       "title": "Pain and Arthritis Products Containing Hidden Ingredients",
       "url": "http://www.fda.gov/drugs/medication-health-fraud-notifications/pain-and-arthritis-products-containing-hidden-ingredients",
       "published_at": "2026-12-28T20:16:31+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Drugs@FDA Data Files",
-      "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
-      "published_at": "2026-12-28T18:06:10+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -3214,87 +3648,6 @@
       "stage": "requires_semantic_review",
       "new": false,
       "cls": "watch"
-     },
-     {
-      "title": "July - September 2022 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
-      "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/july-september-2022-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
-      "published_at": "2026-12-28T16:45:40+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "October - December 2020 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
-      "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/october-december-2020-new-safety-information-or-potential-signals-serious-risks-identified-fda",
-      "published_at": "2026-12-28T16:44:34+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Generic Drug Facilities, Sites and Organization Lists",
-      "url": "http://www.fda.gov/industry/generic-drug-user-fee-amendments/generic-drug-facilities-sites-and-organization-lists",
-      "published_at": "2026-12-28T16:40:51+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Over-The-Counter Monograph Drug User Fee Program (OMUFA)",
-      "url": "http://www.fda.gov/industry/fda-user-fee-programs/over-counter-monograph-drug-user-fee-program-omufa",
-      "published_at": "2026-12-28T14:54:12+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "FAQs: What happens to EUAs when a public health emergency ends?",
-      "url": "http://www.fda.gov/emergency-preparedness-and-response/mcm-legal-regulatory-and-policy-framework/faqs-what-happens-euas-when-public-health-emergency-ends",
-      "published_at": "2026-12-28T14:47:26+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Recently Issued Biologics Guidance Documents",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/recently-issued-biologics-guidance-documents",
-      "published_at": "2026-12-28T13:47:08+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "CDER Small Business & Industry Assistance (SBIA)",
-      "url": "http://www.fda.gov/drugs/development-approval-process-drugs/cder-small-business-industry-assistance-sbia",
-      "published_at": "2026-12-27T18:34:13+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "CDER Small Business and Industry Assistance (SBIA) Learn",
-      "url": "http://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/cder-small-business-and-industry-assistance-sbia-learn",
-      "published_at": "2026-12-27T18:32:35+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Formal Meetings under PDUFA VII and Best Practices for Communication - 12/03/2026",
-      "url": "http://www.fda.gov/drugs/news-events-human-drugs/formal-meetings-under-pdufa-vii-and-best-practices-communication-12032026",
-      "published_at": "2026-12-27T18:32:24+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
      }
     ]
    }
@@ -3320,32 +3673,70 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 8,
-    "by_class": {},
+    "today": 6,
+    "window": 12,
+    "by_class": {
+     "watch": 6
+    },
     "items": [
      {
-      "title": "What’s New for Biologics",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
-      "published_at": "2026-12-28T18:42:26+00:00",
+      "title": "Contacts in the Center for Biologics Evaluation & Research (CBER)",
+      "url": "http://www.fda.gov/about-fda/center-biologics-evaluation-and-research-cber/contacts-center-biologics-evaluation-research-cber",
+      "published_at": "2026-12-29T20:17:58+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "Drugs@FDA Data Files",
+      "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
+      "published_at": "2026-12-29T18:43:42+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
+      "cls": "watch"
+     },
+     {
+      "title": "What’s New for Biologics",
+      "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
+      "published_at": "2026-12-29T16:43:24+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": false,
+      "cls": "watch"
+     },
+     {
+      "title": "Vivotif",
+      "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/vivotif",
+      "published_at": "2026-12-29T16:35:28+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "Cellebration LLC - 723952 - 12/17/2026",
+      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/cellebration-llc-723952-12172026",
+      "published_at": "2026-12-29T16:28:20+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "Vaccines and Related Biological Products Advisory Committee October 1, 2026 Meeting Announcement - 10/01/2026",
+      "url": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/vaccines-and-related-biological-products-advisory-committee-october-1-2026-meeting-announcement",
+      "published_at": "2026-12-29T13:05:19+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
       "cls": "watch"
      },
      {
       "title": "FDA Issues Final Guidance to Strengthen Blood Safety by Reducing Risk of Transfusion-Transmitted Malaria",
       "url": "http://www.fda.gov/vaccines-blood-biologics/whats-new-biologics/fda-issues-final-guidance-strengthen-blood-safety-reducing-risk-transfusion-transmitted-malaria",
       "published_at": "2026-12-28T18:42:17+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Drugs@FDA Data Files",
-      "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
-      "published_at": "2026-12-28T18:06:10+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -4090,10 +4481,22 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 0,
-    "by_class": {},
-    "items": []
+    "today": 1,
+    "window": 1,
+    "by_class": {
+     "routine": 1
+    },
+    "items": [
+     {
+      "title": "FHFA House Price Index® Down 0.6 Percent in October; Up 1.5 Percent from Last Year",
+      "url": "https://www.fhfa.gov/news/news-release/fhfa-house-price-index-down-0.6-percent-in-october-up-1.5-percent-from-last-year",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "routine"
+     }
+    ]
    }
   },
   {
@@ -4257,7 +4660,7 @@
     "by_class": {},
     "items": [
      {
-      "title": "Statement von der Leyen on Cuba",
+      "title": "Statement by President von der Leyen on Cuba",
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928",
       "published_at": "2026-12-28T15:10:48+00:00",
       "document_type": "official_announcement",
@@ -6153,10 +6556,22 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 0,
-    "by_class": {},
-    "items": []
+    "today": 1,
+    "window": 1,
+    "by_class": {
+     "noise": 1
+    },
+    "items": [
+     {
+      "title": "Minutes of the Standards Advisory Panel - November 2026",
+      "url": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026",
+      "published_at": "2026-12-29T09:52:26+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "noise"
+     }
+    ]
    }
   },
   {
@@ -7738,12 +8153,67 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 1,
-    "window": 16,
+    "today": 11,
+    "window": 26,
     "by_class": {
-     "watch": 1
+     "watch": 5,
+     "high": 6
     },
     "items": [
+     {
+      "title": "RBI imposes monetary penalty on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Gulbarga, Karnataka",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64282",
+      "published_at": "2026-12-29T19:05:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "RBI imposes monetary penalty on Sree Harihareshwara Urban Co-operative Bank Limited, Harihar, Karnataka",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64281",
+      "published_at": "2026-12-29T19:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "RBI imposes monetary penalty on Aroodh Jyoti Pattana Sahakara Bank Niyamitha, Athani, Karnataka",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64280",
+      "published_at": "2026-12-29T18:55:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "RBI imposes monetary penalty on The Belagavi District Central Co-operative Bank Ltd., Karnataka",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64279",
+      "published_at": "2026-12-29T18:50:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278",
+      "published_at": "2026-12-29T17:10:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "RBI issues Amendment Directions for entity-wise Digital Banking Channels Authorisation, Directions, 2025",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64276",
+      "published_at": "2026-12-29T16:25:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
      {
       "title": "RBI imposes monetary penalty on Vishwakalyan Sahakara Bank Niyamit Co-operative Bank Limited, Hubli, Karnataka",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64265",
@@ -7788,6 +8258,42 @@
       "stage": "requires_semantic_review",
       "new": false,
       "cls": "high"
+     },
+     {
+      "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 30, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283",
+      "published_at": "2026-12-29T19:10:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "State Government Securities - Full Auction Result",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64277",
+      "published_at": "2026-12-29T16:50:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "Government Sponsored Schemes – Implementation",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64275",
+      "published_at": "2026-12-29T16:05:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "RBI issues Amendment Directions for Reserve Bank of India (Undertaking of Financial Services) Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64274",
+      "published_at": "2026-12-29T16:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
      },
      {
       "title": "Money Market Operations as on December 28, 2026",
@@ -7910,10 +8416,104 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 0,
-    "by_class": {},
-    "items": []
+    "today": 10,
+    "window": 10,
+    "by_class": {
+     "high": 7,
+     "watch": 3
+    },
+    "items": [
+     {
+      "title": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0",
+      "published_at": "2026-12-29T16:25:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13813&Mode=0",
+      "published_at": "2026-12-29T16:25:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13814&Mode=0",
+      "published_at": "2026-12-29T16:25:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13815&Mode=0",
+      "published_at": "2026-12-29T16:25:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13816&Mode=0",
+      "published_at": "2026-12-29T16:25:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13817&Mode=0",
+      "published_at": "2026-12-29T16:25:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13818&Mode=0",
+      "published_at": "2026-12-29T16:25:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Government Sponsored Schemes - Implementation",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13811&Mode=0",
+      "published_at": "2026-12-29T16:05:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13810&Mode=0",
+      "published_at": "2026-12-29T16:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "Customer Service by Authorised Persons – Cross-border Transactions",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13809&Mode=0",
+      "published_at": "2026-12-29T14:40:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     }
+    ]
    }
   },
   {
@@ -8627,10 +9227,22 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 0,
-    "by_class": {},
-    "items": []
+    "today": 1,
+    "window": 1,
+    "by_class": {
+     "watch": 1
+    },
+    "items": [
+     {
+      "title": "Announcement – Federal Treasury discount paper (Bubills) |",
+      "url": "https://www.bundesbank.de/en/press/press-releases/federal-securities/announcement-federal-treasury-discount-paper-bubills--1020212",
+      "published_at": "2026-12-29T08:30:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     }
+    ]
    }
   },
   {
@@ -8969,16 +9581,603 @@
   }
  ],
  "parsed_today": {
-  "count": 18,
+  "count": 88,
   "by_source": {
+   "us-fda-5696b24295": 20,
    "us-govinfo-bills": 17,
-   "in-rbi-cc71120b98": 1
+   "us-doj-b3d27e1dc3": 14,
+   "in-rbi-cc71120b98": 11,
+   "in-rbi-738b09bded": 10,
+   "us-fda-03f7703006": 6,
+   "uk-govuk-decision": 3,
+   "hk-hkma-public-press": 2,
+   "us-doj-e05071794d": 2,
+   "us-ftc-df73e297e1": 1,
+   "us-fed-a383ca0d09": 1,
+   "us-fed-97656cefc7": 1,
+   "us-fdic-index": 1,
+   "us-fhfa-index": 1,
+   "uk-boe-4feb372611": 1,
+   "de-bundesbank-027ac4024f": 1
   },
   "by_class": {
-   "routine": 17,
-   "watch": 1
+   "watch": 27,
+   "noise": 2,
+   "routine": 22,
+   "high": 37,
+   "docket": 4
   },
   "items": [
+   {
+    "title": "FDA approves drug to reduce triglycerides in adults with familial chylomicronemia syndrome",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-reduce-triglycerides-adults-familial-chylomicronemia-syndrome",
+    "published_at": "2026-12-29T20:35:54+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "FDA approves add-on therapy to lower cholesterol among certain high-risk adults",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-add-therapy-lower-cholesterol-among-certain-high-risk-adults",
+    "published_at": "2026-12-29T19:05:44+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "RBI imposes monetary penalty on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Gulbarga, Karnataka",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64282",
+    "published_at": "2026-12-29T19:05:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "in-rbi-cc71120b98"
+   },
+   {
+    "title": "FDA approves treatment for anemia in adults with rare inherited disorder",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-treatment-anemia-adults-rare-inherited-disorder",
+    "published_at": "2026-12-29T19:02:19+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "RBI imposes monetary penalty on Sree Harihareshwara Urban Co-operative Bank Limited, Harihar, Karnataka",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64281",
+    "published_at": "2026-12-29T19:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "in-rbi-cc71120b98"
+   },
+   {
+    "title": "FDA approves drug for adults with rare form of bone marrow disorder",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-adults-rare-form-bone-marrow-disorder",
+    "published_at": "2026-12-29T18:59:14+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "FDA approves drug for treatment of seizures associated with rare disease in patients two years of age and older",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-treatment-seizures-associated-rare-disease-patients-two-years-age-and-older",
+    "published_at": "2026-12-29T18:58:12+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "FDA Approves Oral Form for the treatment of adults with amyotrophic lateral sclerosis (ALS)",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-oral-form-treatment-adults-amyotrophic-lateral-sclerosis-als",
+    "published_at": "2026-12-29T18:56:45+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "RBI imposes monetary penalty on Aroodh Jyoti Pattana Sahakara Bank Niyamitha, Athani, Karnataka",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64280",
+    "published_at": "2026-12-29T18:55:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "in-rbi-cc71120b98"
+   },
+   {
+    "title": "FDA approves treatment for weight management in patients with Bardet-Biedl Syndrome aged 6 or older",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-treatment-weight-management-patients-bardet-biedl-syndrome-aged-6-or-older",
+    "published_at": "2026-12-29T18:51:41+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "FDA approves treatment for chronic weight management in pediatric patients aged 12 years and older",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-treatment-chronic-weight-management-pediatric-patients-aged-12-years-and-older",
+    "published_at": "2026-12-29T18:50:27+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "RBI imposes monetary penalty on The Belagavi District Central Co-operative Bank Ltd., Karnataka",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64279",
+    "published_at": "2026-12-29T18:50:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "in-rbi-cc71120b98"
+   },
+   {
+    "title": "FDA approves weekly therapy for adult growth hormone deficiency",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-weekly-therapy-adult-growth-hormone-deficiency",
+    "published_at": "2026-12-29T18:48:35+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "FDA approves first treatment for prurigo nodularis",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-first-treatment-prurigo-nodularis",
+    "published_at": "2026-12-29T18:47:34+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "FDA’s approval of Veklury (remdesivir) for the treatment of COVID-19—the science of safety and effectiveness",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fdas-approval-veklury-remdesivir-treatment-covid-19-science-safety-and-effectiveness",
+    "published_at": "2026-12-29T18:46:37+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "FDA approves imaging drug to help identify lung lesions during surgery",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-imaging-drug-help-identify-lung-lesions-during-surgery",
+    "published_at": "2026-12-29T18:46:25+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "FDA approves drug combination treatment for adults with asthma",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-combination-treatment-adults-asthma",
+    "published_at": "2026-12-29T18:45:30+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "FDA approves first enzyme replacement therapy for rare alpha-mannosidosis",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-first-enzyme-replacement-therapy-rare-alpha-mannosidosis",
+    "published_at": "2026-12-29T18:44:10+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "FDA approves first treatment for disease that causes recurrent inflammation in sac surrounding heart",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-first-treatment-disease-causes-recurrent-inflammation-sac-surrounding-heart",
+    "published_at": "2026-12-29T18:43:29+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "FDA approves weight management drug for patients aged 12 and older",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-weight-management-drug-patients-aged-12-and-older",
+    "published_at": "2026-12-29T18:43:11+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "FDA approves add-on therapy for patients with genetic form of severely high cholesterol",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-add-therapy-patients-genetic-form-severely-high-cholesterol-0",
+    "published_at": "2026-12-29T18:42:57+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278",
+    "published_at": "2026-12-29T17:10:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "in-rbi-cc71120b98"
+   },
+   {
+    "title": "RBI issues Amendment Directions for entity-wise Digital Banking Channels Authorisation, Directions, 2025",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64276",
+    "published_at": "2026-12-29T16:25:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "in-rbi-cc71120b98"
+   },
+   {
+    "title": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0",
+    "published_at": "2026-12-29T16:25:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "in-rbi-738b09bded"
+   },
+   {
+    "title": "Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13813&Mode=0",
+    "published_at": "2026-12-29T16:25:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "in-rbi-738b09bded"
+   },
+   {
+    "title": "Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13814&Mode=0",
+    "published_at": "2026-12-29T16:25:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "in-rbi-738b09bded"
+   },
+   {
+    "title": "Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13815&Mode=0",
+    "published_at": "2026-12-29T16:25:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "in-rbi-738b09bded"
+   },
+   {
+    "title": "Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13816&Mode=0",
+    "published_at": "2026-12-29T16:25:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "in-rbi-738b09bded"
+   },
+   {
+    "title": "Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13817&Mode=0",
+    "published_at": "2026-12-29T16:25:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "in-rbi-738b09bded"
+   },
+   {
+    "title": "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13818&Mode=0",
+    "published_at": "2026-12-29T16:25:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "in-rbi-738b09bded"
+   },
+   {
+    "title": "Justice Department Secures Revocation of U.S. Citizenship of Convicted Cuban Spy",
+    "url": "https://www.justice.gov/usao-sdfl/pr/justice-department-secures-revocation-us-citizenship-convicted-cuban-spy",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Justice Department Secures Revocation of U.S. Citizenship of Convicted Cuban Spy",
+    "url": "https://www.justice.gov/opa/pr/justice-department-secures-revocation-us-citizenship-convicted-cuban-spy",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Rapid City Man Convicted in Federal Court Trial of Possession of a Controlled Substance with Intent to Distribute",
+    "url": "https://www.justice.gov/usao-sd/pr/rapid-city-man-convicted-federal-court-trial-possession-controlled-substance-intent",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "U.S. Attorney's Office for the District of New Mexico Announces Intent to Seek Death Penalty Against Sheliky Sanchez",
+    "url": "https://www.justice.gov/usao-nm/pr/us-attorneys-office-district-new-mexico-announces-intent-seek-death-penalty-against-1",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "West Virginia Man Indicted for Transporting of a Minor with Intent to Engage in Criminal Sexual Activity",
+    "url": "https://www.justice.gov/usao-nh/pr/west-virginia-man-indicted-transporting-minor-intent-engage-criminal-sexual-activity",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Appeals rejected for former TV news anchor Stephanie Hockridge and husband Nathan Reis, architects of a $65 million fraud on the Paycheck Protection Program",
+    "url": "https://www.justice.gov/usao-ndtx/pr/appeals-rejected-former-tv-news-anchor-stephanie-hockridge-and-husband-nathan-reis",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Contacts in the Center for Biologics Evaluation & Research (CBER)",
+    "url": "http://www.fda.gov/about-fda/center-biologics-evaluation-and-research-cber/contacts-center-biologics-evaluation-research-cber",
+    "published_at": "2026-12-29T20:17:58+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-fda-03f7703006"
+   },
+   {
+    "title": "Registered Outsourcing Facilities",
+    "url": "http://www.fda.gov/drugs/human-drug-compounding/registered-outsourcing-facilities",
+    "published_at": "2026-12-29T19:13:47+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": false,
+    "cls": "watch",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 30, 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283",
+    "published_at": "2026-12-29T19:10:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "in-rbi-cc71120b98"
+   },
+   {
+    "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+    "published_at": "2026-12-29T19:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-fed-a383ca0d09"
+   },
+   {
+    "title": "February 8, 2027| Peripheral and Central Nervous System Drugs Advisory Committee Meeting Announcement - 02/08/2027",
+    "url": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/february-8-2027-peripheral-and-central-nervous-system-drugs-advisory-committee-meeting-announcement",
+    "published_at": "2026-12-29T18:54:05+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": false,
+    "cls": "watch",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "Drugs@FDA Data Files",
+    "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
+    "published_at": "2026-12-29T18:43:42+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": false,
+    "cls": "watch",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "20262070: MiMedx Group, Inc.; Sanara MedTech Inc.",
+    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20262070",
+    "published_at": "2026-12-29T17:37:35+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-ftc-df73e297e1"
+   },
+   {
+    "title": "State Government Securities - Full Auction Result",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64277",
+    "published_at": "2026-12-29T16:50:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "in-rbi-cc71120b98"
+   },
+   {
+    "title": "What’s New for Biologics",
+    "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
+    "published_at": "2026-12-29T16:43:24+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": false,
+    "cls": "watch",
+    "source": "us-fda-03f7703006"
+   },
+   {
+    "title": "Vivotif",
+    "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/vivotif",
+    "published_at": "2026-12-29T16:35:28+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-fda-03f7703006"
+   },
+   {
+    "title": "Cellebration LLC - 723952 - 12/17/2026",
+    "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/cellebration-llc-723952-12172026",
+    "published_at": "2026-12-29T16:28:20+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-fda-03f7703006"
+   },
+   {
+    "title": "Government Sponsored Schemes – Implementation",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64275",
+    "published_at": "2026-12-29T16:05:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "in-rbi-cc71120b98"
+   },
+   {
+    "title": "Government Sponsored Schemes - Implementation",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13811&Mode=0",
+    "published_at": "2026-12-29T16:05:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "in-rbi-738b09bded"
+   },
+   {
+    "title": "RBI issues Amendment Directions for Reserve Bank of India (Undertaking of Financial Services) Directions, 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64274",
+    "published_at": "2026-12-29T16:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "in-rbi-cc71120b98"
+   },
+   {
+    "title": "Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13810&Mode=0",
+    "published_at": "2026-12-29T16:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "in-rbi-738b09bded"
+   },
+   {
+    "title": "Customer Service by Authorised Persons – Cross-border Transactions",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13809&Mode=0",
+    "published_at": "2026-12-29T14:40:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "in-rbi-738b09bded"
+   },
+   {
+    "title": "Vaccines and Related Biological Products Advisory Committee October 1, 2026 Meeting Announcement - 10/01/2026",
+    "url": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/vaccines-and-related-biological-products-advisory-committee-october-1-2026-meeting-announcement",
+    "published_at": "2026-12-29T13:05:19+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-fda-03f7703006"
+   },
+   {
+    "title": "Scott Man Sentenced to 10 Years in Prison and 15 Years of Federal Supervision for Transportation of a Minor Across State Lines for Unlawful Sexual Activity",
+    "url": "https://www.justice.gov/usao-wdla/pr/scott-man-sentenced-10-years-prison-and-15-years-federal-supervision-transportation",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Venezuelan Businessman with Ties to Maduro Regime Arrested by Homeland Security Task Force on Money Laundering Charges Involving Venezuelan Food Contracts and Oil",
+    "url": "https://www.justice.gov/usao-sdfl/pr/venezuelan-businessman-ties-maduro-regime-arrested-homeland-security-task-force-money",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Venezuelan Businessman with Ties to Maduro Regime Arrested by Homeland Security Task Force on Money Laundering Charges Involving Venezuelan Food Contracts and Oil",
+    "url": "https://www.justice.gov/opa/pr/venezuelan-businessman-ties-maduro-regime-arrested-homeland-security-task-force-money",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Homeland Security Task Force Investigation Leads to Federal Prison Sentence for Tallahassee Felon Caught with Firearm",
+    "url": "https://www.justice.gov/usao-ndfl/pr/homeland-security-task-force-investigation-leads-federal-prison-sentence-tallahassee",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-doj-b3d27e1dc3"
+   },
    {
     "title": "Money Market Operations as on December 28, 2026",
     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64272",
@@ -8990,6 +10189,66 @@
     "source": "in-rbi-cc71120b98"
    },
    {
+    "title": "Announcement – Federal Treasury discount paper (Bubills) |",
+    "url": "https://www.bundesbank.de/en/press/press-releases/federal-securities/announcement-federal-treasury-discount-paper-bubills--1020212",
+    "published_at": "2026-12-29T08:30:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "de-bundesbank-027ac4024f"
+   },
+   {
+    "title": "Monetary Authority takes disciplinary action against RD Wallet Technologies Limited for contravention of Payment Systems and Stored Value Facilities Ordinance",
+    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261229-4/",
+    "published_at": "2026-12-29T00:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "hk-hkma-public-press"
+   },
+   {
+    "title": "David Lammy - former Deputy Prime Minister, Lord Chancellor and Secretary of State for Justice, Ministry of Justice - advice under the Business Appointment Rules",
+    "url": "https://www.gov.uk/government/publications/david-lammy-former-deputy-prime-minister-lord-chancellor-and-secretary-of-state-for-justice-ministry-of-justice-advice-under-the-business-appointment-",
+    "published_at": "2026-12-29T17:18:14+00:00",
+    "document_type": "decision",
+    "stage": "decision_published",
+    "new": false,
+    "cls": "routine",
+    "source": "uk-govuk-decision"
+   },
+   {
+    "title": "Deep Drilling Screening Directions – 2026",
+    "url": "https://www.gov.uk/government/publications/deep-drilling-screening-directions-2026",
+    "published_at": "2026-12-29T12:32:56+00:00",
+    "document_type": "decision",
+    "stage": "decision_published",
+    "new": false,
+    "cls": "routine",
+    "source": "uk-govuk-decision"
+   },
+   {
+    "title": "FHFA House Price Index® Down 0.6 Percent in October; Up 1.5 Percent from Last Year",
+    "url": "https://www.fhfa.gov/news/news-release/fhfa-house-price-index-down-0.6-percent-in-october-up-1.5-percent-from-last-year",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "routine",
+    "source": "us-fhfa-index"
+   },
+   {
+    "title": "Stoke Hill Infant School: 29 December 2026",
+    "url": "https://www.gov.uk/government/publications/stoke-hill-infant-school-29-december-2026",
+    "published_at": "2026-12-29T11:20:42+00:00",
+    "document_type": "decision",
+    "stage": "decision_published",
+    "new": true,
+    "cls": "routine",
+    "source": "uk-govuk-decision"
+   },
+   {
     "title": "H.R. 231 (RH) - Colorado River Basin System Conservation Extension Act of 2025",
     "url": "https://www.govinfo.gov/app/details/BILLS-119hr231rh",
     "published_at": "2026-12-29T07:59:00+00:00",
@@ -9158,181 +10417,659 @@
     "new": true,
     "cls": "routine",
     "source": "us-govinfo-bills"
+   },
+   {
+    "title": "Agencies Release Annual Asset-Size Thresholds Under Community Reinvestment Act Regulations",
+    "url": "https://www.fdic.gov/news/press-releases/2026/agencies-release-annual-asset-size-thresholds-under-community-reinvestment",
+    "published_at": "2026-12-29T00:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "routine",
+    "source": "us-fdic-index"
+   },
+   {
+    "title": "Rapid City Man Sentenced to 4 Years in Federal Prison for Possession of Child Pornography",
+    "url": "https://www.justice.gov/usao-sd/pr/rapid-city-man-sentenced-4-years-federal-prison-possession-child-pornography",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "docket",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Manitowoc Man Sentenced to 23 Years in Federal Prison for Production of Child Pornography",
+    "url": "https://www.justice.gov/usao-edwi/pr/manitowoc-man-sentenced-23-years-federal-prison-production-child-pornography",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "docket",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Farmington Man Indicted for Possession of Fentanyl with Intent to Distribute",
+    "url": "https://www.justice.gov/usao-nh/pr/farmington-man-indicted-possession-fentanyl-intent-distribute",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "docket",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Panama City Felon Sentenced to 15 Years in Prison for Federal Drug Trafficking Crimes",
+    "url": "https://www.justice.gov/usao-ndfl/pr/panama-city-felon-sentenced-15-years-prison-federal-drug-trafficking-crimes",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "docket",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Minutes of the Standards Advisory Panel - November 2026",
+    "url": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026",
+    "published_at": "2026-12-29T09:52:26+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "noise",
+    "source": "uk-boe-4feb372611"
+   },
+   {
+    "title": "Exchange Fund Bills Tender Results",
+    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261229-3/",
+    "published_at": "2026-12-29T00:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "noise",
+    "source": "hk-hkma-public-press"
    }
   ]
  },
  "new_today": {
-  "count": 20,
+  "count": 69,
   "by_source": {
-   "us-govinfo-bills": 17,
-   "in-rbi-cc71120b98": 1,
-   "cn-state-council-index": 1,
-   "jp-boj-d488538690": 1
+   "us-fda-5696b24295": 17,
+   "us-doj-b3d27e1dc3": 14,
+   "in-rbi-cc71120b98": 10,
+   "in-rbi-738b09bded": 10,
+   "us-fda-03f7703006": 4,
+   "hk-hkma-public-press": 2,
+   "us-itc-index": 2,
+   "uk-govuk-decision": 1,
+   "us-ftc-df73e297e1": 1,
+   "us-fed-a383ca0d09": 1,
+   "us-fdic-index": 1,
+   "us-fda-2cdcdcca63": 1,
+   "us-fsis-2f49ece915": 1,
+   "us-fhfa-index": 1,
+   "uk-boe-4feb372611": 1,
+   "uk-fca-7b9977ec8e": 1,
+   "de-bundesbank-027ac4024f": 1
   },
   "by_class": {
-   "routine": 18,
-   "watch": 2
+   "watch": 22,
+   "noise": 2,
+   "routine": 5,
+   "high": 36,
+   "docket": 4
   },
   "headlines": [
    {
-    "title": "Money Market Operations as on December 28, 2026",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64272",
-    "published_at": "2026-12-29T09:00:00+00:00",
+    "title": "FDA approves drug to reduce triglycerides in adults with familial chylomicronemia syndrome",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-reduce-triglycerides-adults-familial-chylomicronemia-syndrome",
+    "published_at": "2026-12-29T20:35:54+00:00",
+    "source": "us-fda-5696b24295",
+    "issuer": "Food and Drug Administration — What's New: Drugs",
+    "cls": "high"
+   },
+   {
+    "title": "FDA approves add-on therapy to lower cholesterol among certain high-risk adults",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-add-therapy-lower-cholesterol-among-certain-high-risk-adults",
+    "published_at": "2026-12-29T19:05:44+00:00",
+    "source": "us-fda-5696b24295",
+    "issuer": "Food and Drug Administration — What's New: Drugs",
+    "cls": "high"
+   },
+   {
+    "title": "RBI imposes monetary penalty on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Gulbarga, Karnataka",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64282",
+    "published_at": "2026-12-29T19:05:00+00:00",
+    "source": "in-rbi-cc71120b98",
+    "issuer": "Reserve Bank of India",
+    "cls": "high"
+   },
+   {
+    "title": "FDA approves treatment for anemia in adults with rare inherited disorder",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-treatment-anemia-adults-rare-inherited-disorder",
+    "published_at": "2026-12-29T19:02:19+00:00",
+    "source": "us-fda-5696b24295",
+    "issuer": "Food and Drug Administration — What's New: Drugs",
+    "cls": "high"
+   },
+   {
+    "title": "RBI imposes monetary penalty on Sree Harihareshwara Urban Co-operative Bank Limited, Harihar, Karnataka",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64281",
+    "published_at": "2026-12-29T19:00:00+00:00",
+    "source": "in-rbi-cc71120b98",
+    "issuer": "Reserve Bank of India",
+    "cls": "high"
+   },
+   {
+    "title": "FDA approves drug for adults with rare form of bone marrow disorder",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-adults-rare-form-bone-marrow-disorder",
+    "published_at": "2026-12-29T18:59:14+00:00",
+    "source": "us-fda-5696b24295",
+    "issuer": "Food and Drug Administration — What's New: Drugs",
+    "cls": "high"
+   },
+   {
+    "title": "FDA approves drug for treatment of seizures associated with rare disease in patients two years of age and older",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-treatment-seizures-associated-rare-disease-patients-two-years-age-and-older",
+    "published_at": "2026-12-29T18:58:12+00:00",
+    "source": "us-fda-5696b24295",
+    "issuer": "Food and Drug Administration — What's New: Drugs",
+    "cls": "high"
+   },
+   {
+    "title": "FDA Approves Oral Form for the treatment of adults with amyotrophic lateral sclerosis (ALS)",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-oral-form-treatment-adults-amyotrophic-lateral-sclerosis-als",
+    "published_at": "2026-12-29T18:56:45+00:00",
+    "source": "us-fda-5696b24295",
+    "issuer": "Food and Drug Administration — What's New: Drugs",
+    "cls": "high"
+   },
+   {
+    "title": "RBI imposes monetary penalty on Aroodh Jyoti Pattana Sahakara Bank Niyamitha, Athani, Karnataka",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64280",
+    "published_at": "2026-12-29T18:55:00+00:00",
+    "source": "in-rbi-cc71120b98",
+    "issuer": "Reserve Bank of India",
+    "cls": "high"
+   },
+   {
+    "title": "FDA approves treatment for weight management in patients with Bardet-Biedl Syndrome aged 6 or older",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-treatment-weight-management-patients-bardet-biedl-syndrome-aged-6-or-older",
+    "published_at": "2026-12-29T18:51:41+00:00",
+    "source": "us-fda-5696b24295",
+    "issuer": "Food and Drug Administration — What's New: Drugs",
+    "cls": "high"
+   },
+   {
+    "title": "FDA approves treatment for chronic weight management in pediatric patients aged 12 years and older",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-treatment-chronic-weight-management-pediatric-patients-aged-12-years-and-older",
+    "published_at": "2026-12-29T18:50:27+00:00",
+    "source": "us-fda-5696b24295",
+    "issuer": "Food and Drug Administration — What's New: Drugs",
+    "cls": "high"
+   },
+   {
+    "title": "RBI imposes monetary penalty on The Belagavi District Central Co-operative Bank Ltd., Karnataka",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64279",
+    "published_at": "2026-12-29T18:50:00+00:00",
+    "source": "in-rbi-cc71120b98",
+    "issuer": "Reserve Bank of India",
+    "cls": "high"
+   },
+   {
+    "title": "FDA approves weekly therapy for adult growth hormone deficiency",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-weekly-therapy-adult-growth-hormone-deficiency",
+    "published_at": "2026-12-29T18:48:35+00:00",
+    "source": "us-fda-5696b24295",
+    "issuer": "Food and Drug Administration — What's New: Drugs",
+    "cls": "high"
+   },
+   {
+    "title": "FDA approves first treatment for prurigo nodularis",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-first-treatment-prurigo-nodularis",
+    "published_at": "2026-12-29T18:47:34+00:00",
+    "source": "us-fda-5696b24295",
+    "issuer": "Food and Drug Administration — What's New: Drugs",
+    "cls": "high"
+   },
+   {
+    "title": "FDA’s approval of Veklury (remdesivir) for the treatment of COVID-19—the science of safety and effectiveness",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fdas-approval-veklury-remdesivir-treatment-covid-19-science-safety-and-effectiveness",
+    "published_at": "2026-12-29T18:46:37+00:00",
+    "source": "us-fda-5696b24295",
+    "issuer": "Food and Drug Administration — What's New: Drugs",
+    "cls": "high"
+   },
+   {
+    "title": "FDA approves imaging drug to help identify lung lesions during surgery",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-imaging-drug-help-identify-lung-lesions-during-surgery",
+    "published_at": "2026-12-29T18:46:25+00:00",
+    "source": "us-fda-5696b24295",
+    "issuer": "Food and Drug Administration — What's New: Drugs",
+    "cls": "high"
+   },
+   {
+    "title": "FDA approves drug combination treatment for adults with asthma",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-combination-treatment-adults-asthma",
+    "published_at": "2026-12-29T18:45:30+00:00",
+    "source": "us-fda-5696b24295",
+    "issuer": "Food and Drug Administration — What's New: Drugs",
+    "cls": "high"
+   },
+   {
+    "title": "FDA approves first enzyme replacement therapy for rare alpha-mannosidosis",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-first-enzyme-replacement-therapy-rare-alpha-mannosidosis",
+    "published_at": "2026-12-29T18:44:10+00:00",
+    "source": "us-fda-5696b24295",
+    "issuer": "Food and Drug Administration — What's New: Drugs",
+    "cls": "high"
+   },
+   {
+    "title": "FDA approves first treatment for disease that causes recurrent inflammation in sac surrounding heart",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-first-treatment-disease-causes-recurrent-inflammation-sac-surrounding-heart",
+    "published_at": "2026-12-29T18:43:29+00:00",
+    "source": "us-fda-5696b24295",
+    "issuer": "Food and Drug Administration — What's New: Drugs",
+    "cls": "high"
+   },
+   {
+    "title": "FDA approves weight management drug for patients aged 12 and older",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-weight-management-drug-patients-aged-12-and-older",
+    "published_at": "2026-12-29T18:43:11+00:00",
+    "source": "us-fda-5696b24295",
+    "issuer": "Food and Drug Administration — What's New: Drugs",
+    "cls": "high"
+   },
+   {
+    "title": "FDA approves add-on therapy for patients with genetic form of severely high cholesterol",
+    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-add-therapy-patients-genetic-form-severely-high-cholesterol-0",
+    "published_at": "2026-12-29T18:42:57+00:00",
+    "source": "us-fda-5696b24295",
+    "issuer": "Food and Drug Administration — What's New: Drugs",
+    "cls": "high"
+   },
+   {
+    "title": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278",
+    "published_at": "2026-12-29T17:10:00+00:00",
+    "source": "in-rbi-cc71120b98",
+    "issuer": "Reserve Bank of India",
+    "cls": "high"
+   },
+   {
+    "title": "RBI issues Amendment Directions for entity-wise Digital Banking Channels Authorisation, Directions, 2025",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64276",
+    "published_at": "2026-12-29T16:25:00+00:00",
+    "source": "in-rbi-cc71120b98",
+    "issuer": "Reserve Bank of India",
+    "cls": "high"
+   },
+   {
+    "title": "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13818&Mode=0",
+    "published_at": "2026-12-29T16:25:00+00:00",
+    "source": "in-rbi-738b09bded",
+    "issuer": "Reserve Bank of India",
+    "cls": "high"
+   },
+   {
+    "title": "Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13817&Mode=0",
+    "published_at": "2026-12-29T16:25:00+00:00",
+    "source": "in-rbi-738b09bded",
+    "issuer": "Reserve Bank of India",
+    "cls": "high"
+   },
+   {
+    "title": "Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13816&Mode=0",
+    "published_at": "2026-12-29T16:25:00+00:00",
+    "source": "in-rbi-738b09bded",
+    "issuer": "Reserve Bank of India",
+    "cls": "high"
+   },
+   {
+    "title": "Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13815&Mode=0",
+    "published_at": "2026-12-29T16:25:00+00:00",
+    "source": "in-rbi-738b09bded",
+    "issuer": "Reserve Bank of India",
+    "cls": "high"
+   },
+   {
+    "title": "Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13814&Mode=0",
+    "published_at": "2026-12-29T16:25:00+00:00",
+    "source": "in-rbi-738b09bded",
+    "issuer": "Reserve Bank of India",
+    "cls": "high"
+   },
+   {
+    "title": "Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13813&Mode=0",
+    "published_at": "2026-12-29T16:25:00+00:00",
+    "source": "in-rbi-738b09bded",
+    "issuer": "Reserve Bank of India",
+    "cls": "high"
+   },
+   {
+    "title": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0",
+    "published_at": "2026-12-29T16:25:00+00:00",
+    "source": "in-rbi-738b09bded",
+    "issuer": "Reserve Bank of India",
+    "cls": "high"
+   },
+   {
+    "title": "Appeals rejected for former TV news anchor Stephanie Hockridge and husband Nathan Reis, architects of a $65 million fraud on the Paycheck Protection Program",
+    "url": "https://www.justice.gov/usao-ndtx/pr/appeals-rejected-former-tv-news-anchor-stephanie-hockridge-and-husband-nathan-reis",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "high"
+   },
+   {
+    "title": "West Virginia Man Indicted for Transporting of a Minor with Intent to Engage in Criminal Sexual Activity",
+    "url": "https://www.justice.gov/usao-nh/pr/west-virginia-man-indicted-transporting-minor-intent-engage-criminal-sexual-activity",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "high"
+   },
+   {
+    "title": "U.S. Attorney's Office for the District of New Mexico Announces Intent to Seek Death Penalty Against Sheliky Sanchez",
+    "url": "https://www.justice.gov/usao-nm/pr/us-attorneys-office-district-new-mexico-announces-intent-seek-death-penalty-against-1",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "high"
+   },
+   {
+    "title": "Rapid City Man Convicted in Federal Court Trial of Possession of a Controlled Substance with Intent to Distribute",
+    "url": "https://www.justice.gov/usao-sd/pr/rapid-city-man-convicted-federal-court-trial-possession-controlled-substance-intent",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "high"
+   },
+   {
+    "title": "Justice Department Secures Revocation of U.S. Citizenship of Convicted Cuban Spy",
+    "url": "https://www.justice.gov/opa/pr/justice-department-secures-revocation-us-citizenship-convicted-cuban-spy",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "high"
+   },
+   {
+    "title": "Justice Department Secures Revocation of U.S. Citizenship of Convicted Cuban Spy",
+    "url": "https://www.justice.gov/usao-sdfl/pr/justice-department-secures-revocation-us-citizenship-convicted-cuban-spy",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "high"
+   },
+   {
+    "title": "Contacts in the Center for Biologics Evaluation & Research (CBER)",
+    "url": "http://www.fda.gov/about-fda/center-biologics-evaluation-and-research-cber/contacts-center-biologics-evaluation-research-cber",
+    "published_at": "2026-12-29T20:17:58+00:00",
+    "source": "us-fda-03f7703006",
+    "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
+    "cls": "watch"
+   },
+   {
+    "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 30, 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283",
+    "published_at": "2026-12-29T19:10:00+00:00",
     "source": "in-rbi-cc71120b98",
     "issuer": "Reserve Bank of India",
     "cls": "watch"
    },
    {
-    "title": "Average Contract Interest Rates on Loans and Discounts (Nov.)",
-    "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
-    "published_at": "2026-12-28T23:50:00+00:00",
-    "source": "jp-boj-d488538690",
-    "issuer": "Bank of Japan",
+    "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+    "published_at": "2026-12-29T19:00:00+00:00",
+    "source": "us-fed-a383ca0d09",
+    "issuer": "Federal Reserve Board",
     "cls": "watch"
    },
    {
-    "title": "H.R. 7466 (RH) - Safeguarding America’s Food Economy and Controlling Agricultural Threats to Livestock and Enterprises Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr7466rh",
-    "published_at": "2026-12-29T07:59:00+00:00",
-    "source": "us-govinfo-bills",
-    "issuer": "Congressional Bills",
-    "cls": "routine"
+    "title": "20262070: MiMedx Group, Inc.; Sanara MedTech Inc.",
+    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20262070",
+    "published_at": "2026-12-29T17:37:35+00:00",
+    "source": "us-ftc-df73e297e1",
+    "issuer": "Federal Trade Commission — HSR Early Termination Notices",
+    "cls": "watch"
    },
    {
-    "title": "H.R. 4671 (RH) - Ensuring Casualty Assistance for our Firefighters Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr4671rh",
-    "published_at": "2026-12-29T07:59:00+00:00",
-    "source": "us-govinfo-bills",
-    "issuer": "Congressional Bills",
-    "cls": "routine"
+    "title": "State Government Securities - Full Auction Result",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64277",
+    "published_at": "2026-12-29T16:50:00+00:00",
+    "source": "in-rbi-cc71120b98",
+    "issuer": "Reserve Bank of India",
+    "cls": "watch"
    },
    {
-    "title": "H.R. 1555 (RH) - Bureau of Land Management Mineral Spacing Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr1555rh",
-    "published_at": "2026-12-29T07:59:00+00:00",
-    "source": "us-govinfo-bills",
-    "issuer": "Congressional Bills",
-    "cls": "routine"
+    "title": "Vivotif",
+    "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/vivotif",
+    "published_at": "2026-12-29T16:35:28+00:00",
+    "source": "us-fda-03f7703006",
+    "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
+    "cls": "watch"
    },
    {
-    "title": "H.R. 5745 (RH) - Marine Fisheries Habitat Protection Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr5745rh",
-    "published_at": "2026-12-29T07:59:00+00:00",
-    "source": "us-govinfo-bills",
-    "issuer": "Congressional Bills",
-    "cls": "routine"
+    "title": "Cellebration LLC - 723952 - 12/17/2026",
+    "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/cellebration-llc-723952-12172026",
+    "published_at": "2026-12-29T16:28:20+00:00",
+    "source": "us-fda-03f7703006",
+    "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
+    "cls": "watch"
    },
    {
-    "title": "H.R. 181 (RH) - To amend the Endangered Species Act of 1973 to provide that artificially propagated animals shall be treated the same under that Act as naturally propagated animals, and for other purposes.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr181rh",
-    "published_at": "2026-12-29T07:59:00+00:00",
-    "source": "us-govinfo-bills",
-    "issuer": "Congressional Bills",
-    "cls": "routine"
+    "title": "Government Sponsored Schemes – Implementation",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64275",
+    "published_at": "2026-12-29T16:05:00+00:00",
+    "source": "in-rbi-cc71120b98",
+    "issuer": "Reserve Bank of India",
+    "cls": "watch"
    },
    {
-    "title": "H.R. 231 (RH) - Colorado River Basin System Conservation Extension Act of 2025",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr231rh",
-    "published_at": "2026-12-29T07:59:00+00:00",
-    "source": "us-govinfo-bills",
-    "issuer": "Congressional Bills",
-    "cls": "routine"
+    "title": "Government Sponsored Schemes - Implementation",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13811&Mode=0",
+    "published_at": "2026-12-29T16:05:00+00:00",
+    "source": "in-rbi-738b09bded",
+    "issuer": "Reserve Bank of India",
+    "cls": "watch"
    },
    {
-    "title": "H.R. 5497 (RH) - Apostle Islands National Park and Preserve Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr5497rh",
-    "published_at": "2026-12-29T07:47:00+00:00",
-    "source": "us-govinfo-bills",
-    "issuer": "Congressional Bills",
-    "cls": "routine"
+    "title": "RBI issues Amendment Directions for Reserve Bank of India (Undertaking of Financial Services) Directions, 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64274",
+    "published_at": "2026-12-29T16:00:00+00:00",
+    "source": "in-rbi-cc71120b98",
+    "issuer": "Reserve Bank of India",
+    "cls": "watch"
    },
    {
-    "title": "H.R. 9468 (RH) - Saving Today’s Acute-Care Resources Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr9468rh",
-    "published_at": "2026-12-29T07:47:00+00:00",
-    "source": "us-govinfo-bills",
-    "issuer": "Congressional Bills",
-    "cls": "routine"
+    "title": "Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13810&Mode=0",
+    "published_at": "2026-12-29T16:00:00+00:00",
+    "source": "in-rbi-738b09bded",
+    "issuer": "Reserve Bank of India",
+    "cls": "watch"
    },
    {
-    "title": "H.R. 4255 (RH) - Enhancing Safety for Animals Act of 2025",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr4255rh",
-    "published_at": "2026-12-29T07:47:00+00:00",
-    "source": "us-govinfo-bills",
-    "issuer": "Congressional Bills",
-    "cls": "routine"
+    "title": "Customer Service by Authorised Persons – Cross-border Transactions",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13809&Mode=0",
+    "published_at": "2026-12-29T14:40:00+00:00",
+    "source": "in-rbi-738b09bded",
+    "issuer": "Reserve Bank of India",
+    "cls": "watch"
    },
    {
-    "title": "H.R. 6251 (RH) - Polar Bear Conservation and Fairness Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr6251rh",
-    "published_at": "2026-12-29T07:47:00+00:00",
-    "source": "us-govinfo-bills",
-    "issuer": "Congressional Bills",
-    "cls": "routine"
+    "title": "Vaccines and Related Biological Products Advisory Committee October 1, 2026 Meeting Announcement - 10/01/2026",
+    "url": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/vaccines-and-related-biological-products-advisory-committee-october-1-2026-meeting-announcement",
+    "published_at": "2026-12-29T13:05:19+00:00",
+    "source": "us-fda-03f7703006",
+    "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
+    "cls": "watch"
    },
    {
-    "title": "H.R. 9504 (RH) - Tax Exempt Hospital Transparency Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr9504rh",
-    "published_at": "2026-12-29T07:46:00+00:00",
-    "source": "us-govinfo-bills",
-    "issuer": "Congressional Bills",
-    "cls": "routine"
+    "title": "Homeland Security Task Force Investigation Leads to Federal Prison Sentence for Tallahassee Felon Caught with Firearm",
+    "url": "https://www.justice.gov/usao-ndfl/pr/homeland-security-task-force-investigation-leads-federal-prison-sentence-tallahassee",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "watch"
    },
    {
-    "title": "H.R. 7269 (RH) - Helping Our People Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr7269rh",
-    "published_at": "2026-12-29T07:46:00+00:00",
-    "source": "us-govinfo-bills",
-    "issuer": "Congressional Bills",
-    "cls": "routine"
+    "title": "Venezuelan Businessman with Ties to Maduro Regime Arrested by Homeland Security Task Force on Money Laundering Charges Involving Venezuelan Food Contracts and Oil",
+    "url": "https://www.justice.gov/opa/pr/venezuelan-businessman-ties-maduro-regime-arrested-homeland-security-task-force-money",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "watch"
    },
    {
-    "title": "H.R. 9621 (RH) - Northwest Endangered Salmon Predation Prevention Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr9621rh",
-    "published_at": "2026-12-29T07:46:00+00:00",
-    "source": "us-govinfo-bills",
-    "issuer": "Congressional Bills",
-    "cls": "routine"
+    "title": "Venezuelan Businessman with Ties to Maduro Regime Arrested by Homeland Security Task Force on Money Laundering Charges Involving Venezuelan Food Contracts and Oil",
+    "url": "https://www.justice.gov/usao-sdfl/pr/venezuelan-businessman-ties-maduro-regime-arrested-homeland-security-task-force-money",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "watch"
    },
    {
-    "title": "H.R. 9590 (RH) - Study and Assessment of Future Ecosystems for Manatees Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr9590rh",
-    "published_at": "2026-12-29T07:46:00+00:00",
-    "source": "us-govinfo-bills",
-    "issuer": "Congressional Bills",
-    "cls": "routine"
+    "title": "Scott Man Sentenced to 10 Years in Prison and 15 Years of Federal Supervision for Transportation of a Minor Across State Lines for Unlawful Sexual Activity",
+    "url": "https://www.justice.gov/usao-wdla/pr/scott-man-sentenced-10-years-prison-and-15-years-federal-supervision-transportation",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "watch"
    },
    {
-    "title": "H.R. 8954 (RH) - Tribal Regulatory Reform Implementation Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr8954rh",
-    "published_at": "2026-12-29T07:46:00+00:00",
-    "source": "us-govinfo-bills",
-    "issuer": "Congressional Bills",
-    "cls": "routine"
+    "title": "Announcement – Federal Treasury discount paper (Bubills) |",
+    "url": "https://www.bundesbank.de/en/press/press-releases/federal-securities/announcement-federal-treasury-discount-paper-bubills--1020212",
+    "published_at": "2026-12-29T08:30:00+00:00",
+    "source": "de-bundesbank-027ac4024f",
+    "issuer": "Deutsche Bundesbank",
+    "cls": "watch"
    },
    {
-    "title": "H.R. 9779 (RH) - Hands Off Our Boca Chica Beach Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr9779rh",
-    "published_at": "2026-12-29T07:46:00+00:00",
-    "source": "us-govinfo-bills",
-    "issuer": "Congressional Bills",
-    "cls": "routine"
+    "title": "Monetary Authority takes disciplinary action against RD Wallet Technologies Limited for contravention of Payment Systems and Stored Value Facilities Ordinance",
+    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261229-4/",
+    "published_at": "2026-12-29T00:00:00+00:00",
+    "source": "hk-hkma-public-press",
+    "issuer": "Hong Kong Monetary Authority",
+    "cls": "watch"
    },
    {
-    "title": "H.R. 11487 (IH) - Securing AI for Electric Grid Resilience, Innovation, and Defense Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11487ih",
-    "published_at": "2026-12-29T02:50:00+00:00",
-    "source": "us-govinfo-bills",
-    "issuer": "Congressional Bills",
-    "cls": "routine"
+    "title": "South Asian Food Inc. Issues Alert on Uneviscerated “Dry Silver Pomfret”",
+    "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
+    "published_at": "2026-12-28T22:36:00+00:00",
+    "source": "us-fda-2cdcdcca63",
+    "issuer": "Food and Drug Administration — Food Safety Recalls",
+    "cls": "watch"
    },
    {
-    "title": "China calls for innovation of philosophy, social sciences for modernization drive",
-    "url": "https://english.www.gov.cn/policies/latestreleases/202612/29/content_WS6b32fd15c6d00ca5f9a0f212.html",
+    "title": "FSIS Updates for Small Plants - December 18, 2026",
+    "url": "http://www.fsis.usda.gov/news-events/news-press-releases/fsis-updates-small-plants-december-18-2026",
     "published_at": "",
-    "source": "cn-state-council-index",
-    "issuer": "State Council of China policies",
+    "source": "us-fsis-2f49ece915",
+    "issuer": "USDA Food Safety and Inspection Service — News & Events",
+    "cls": "watch"
+   },
+   {
+    "title": "FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf",
+    "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+    "published_at": "",
+    "source": "uk-fca-7b9977ec8e",
+    "issuer": "Financial Conduct Authority",
+    "cls": "watch"
+   },
+   {
+    "title": "FHFA House Price Index® Down 0.6 Percent in October; Up 1.5 Percent from Last Year",
+    "url": "https://www.fhfa.gov/news/news-release/fhfa-house-price-index-down-0.6-percent-in-october-up-1.5-percent-from-last-year",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "source": "us-fhfa-index",
+    "issuer": "Federal Housing Finance Agency",
     "cls": "routine"
+   },
+   {
+    "title": "Stoke Hill Infant School: 29 December 2026",
+    "url": "https://www.gov.uk/government/publications/stoke-hill-infant-school-29-december-2026",
+    "published_at": "2026-12-29T11:20:42+00:00",
+    "source": "uk-govuk-decision",
+    "issuer": "Office of the Schools Adjudicator",
+    "cls": "routine"
+   },
+   {
+    "title": "Agencies Release Annual Asset-Size Thresholds Under Community Reinvestment Act Regulations",
+    "url": "https://www.fdic.gov/news/press-releases/2026/agencies-release-annual-asset-size-thresholds-under-community-reinvestment",
+    "published_at": "2026-12-29T00:00:00+00:00",
+    "source": "us-fdic-index",
+    "issuer": "Federal Deposit Insurance Corporation",
+    "cls": "routine"
+   },
+   {
+    "title": "Commission Vote on Plastic Balloons from China",
+    "url": "https://www.usitc.gov/press_room/news_release/2026/er1229_69723.htm",
+    "published_at": "",
+    "source": "us-itc-index",
+    "issuer": "United States International Trade Commission",
+    "cls": "routine"
+   },
+   {
+    "title": "USITC Institutes Section 337 Investigation of Certain Semiconductor Devices, Products Containing Same, and Components Thereof II",
+    "url": "https://www.usitc.gov/press_room/news_release/2026/er1229_69722.htm",
+    "published_at": "",
+    "source": "us-itc-index",
+    "issuer": "United States International Trade Commission",
+    "cls": "routine"
+   },
+   {
+    "title": "Panama City Felon Sentenced to 15 Years in Prison for Federal Drug Trafficking Crimes",
+    "url": "https://www.justice.gov/usao-ndfl/pr/panama-city-felon-sentenced-15-years-prison-federal-drug-trafficking-crimes",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "docket"
+   },
+   {
+    "title": "Farmington Man Indicted for Possession of Fentanyl with Intent to Distribute",
+    "url": "https://www.justice.gov/usao-nh/pr/farmington-man-indicted-possession-fentanyl-intent-distribute",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "docket"
+   },
+   {
+    "title": "Manitowoc Man Sentenced to 23 Years in Federal Prison for Production of Child Pornography",
+    "url": "https://www.justice.gov/usao-edwi/pr/manitowoc-man-sentenced-23-years-federal-prison-production-child-pornography",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "docket"
+   },
+   {
+    "title": "Rapid City Man Sentenced to 4 Years in Federal Prison for Possession of Child Pornography",
+    "url": "https://www.justice.gov/usao-sd/pr/rapid-city-man-sentenced-4-years-federal-prison-possession-child-pornography",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "docket"
+   },
+   {
+    "title": "Minutes of the Standards Advisory Panel - November 2026",
+    "url": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026",
+    "published_at": "2026-12-29T09:52:26+00:00",
+    "source": "uk-boe-4feb372611",
+    "issuer": "Bank of England",
+    "cls": "noise"
+   },
+   {
+    "title": "Exchange Fund Bills Tender Results",
+    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261229-3/",
+    "published_at": "2026-12-29T00:00:00+00:00",
+    "source": "hk-hkma-public-press",
+    "issuer": "Hong Kong Monetary Authority",
+    "cls": "noise"
    }
   ]
  },

@@ -1,8 +1,8 @@
 [
   {
-    "title": "China calls for innovation of philosophy, social sciences for modernization drive",
-    "url": "https://english.www.gov.cn/policies/latestreleases/202612/29/content_WS6b32fd15c6d00ca5f9a0f212.html",
-    "native_id": "https://english.www.gov.cn/policies/latestreleases/202612/29/content_WS6b32fd15c6d00ca5f9a0f212.html",
+    "title": "Commission Vote on Plastic Balloons from China",
+    "url": "https://www.usitc.gov/press_room/news_release/2026/er1229_69723.htm",
+    "native_id": "https://www.usitc.gov/press_room/news_release/2026/er1229_69723.htm",
     "published_at": null,
     "published_raw": null,
     "summary": "",
@@ -11,16 +11,88 @@
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "State Council of China policies",
-      "jurisdiction": "CN",
-      "family": "executive_instruments"
+      "issuer": "United States International Trade Commission",
+      "jurisdiction": "US",
+      "family": "trade_and_judicial"
     },
-    "primary_source_id": "cn-state-council-index",
-    "n": 18773,
-    "first_seen": "2026-12-29T08:22:14.405965+00:00",
-    "last_seen": "2026-12-29T08:22:14.405965+00:00",
+    "primary_source_id": "us-itc-index",
+    "n": 18793,
+    "first_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-29T20:48:34.012799+00:00",
     "source_ids": [
-      "cn-state-council-index"
+      "us-itc-index"
+    ]
+  },
+  {
+    "title": "USITC Institutes Section 337 Investigation of Certain Semiconductor Devices, Products Containing Same, and Components Thereof II",
+    "url": "https://www.usitc.gov/press_room/news_release/2026/er1229_69722.htm",
+    "native_id": "https://www.usitc.gov/press_room/news_release/2026/er1229_69722.htm",
+    "published_at": null,
+    "published_raw": null,
+    "summary": "",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "United States International Trade Commission",
+      "jurisdiction": "US",
+      "family": "trade_and_judicial"
+    },
+    "primary_source_id": "us-itc-index",
+    "n": 18794,
+    "first_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "source_ids": [
+      "us-itc-index"
+    ]
+  },
+  {
+    "title": "FSIS Updates for Small Plants - December 18, 2026",
+    "url": "http://www.fsis.usda.gov/news-events/news-press-releases/fsis-updates-small-plants-december-18-2026",
+    "native_id": "118bbfe9-1662-4124-8898-eb7ef1800456",
+    "published_at": null,
+    "published_raw": "Fri, 12/18/2026 - 12:00",
+    "summary": "FSIS Small Plant Webinar: Preparing for Expanded Listeria Sampling Thursday, January 7, 2027 | 1:00 p.m. ET Do you produce ready-to-eat (RTE) meat or poultry products? Join FSIS to learn",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "USDA Food Safety and Inspection Service — News & Events",
+      "jurisdiction": "US",
+      "family": "product_safety"
+    },
+    "primary_source_id": "us-fsis-2f49ece915",
+    "n": 18819,
+    "first_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "source_ids": [
+      "us-fsis-2f49ece915"
+    ]
+  },
+  {
+    "title": "FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf",
+    "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+    "native_id": "180376",
+    "published_at": null,
+    "published_raw": "Tuesday, December 29, 2026 - 10:00",
+    "summary": "One in 8 UK adults (12%) said they would be comfortable allowing a personal AI agent to invest on their behalf without approving every trade, when asked to imagine they had £100 to invest, according to new research from the FCA. The findings accompany a warning from the FCA that consumers should understand what they're giving AI agents permission to do before letting them act on their behalf, including what financial information or accounts they can access and whether they can take actions without asking again.Unlike AI tools that simply provide information, personal AI agents can also take actions on someone's behalf, such as paying bills or making purchases. Consumers see benefits, but want to retain controlConsumers see benefits from personal AI agents, including saving time on research (34%). Around 1 in 5 would be comfortable allowing an AI agent to recommend and carry out a financial action, such as switching a financial product (19%) or making a purchase (18%), after receiving their approval.However, around half would not be comfortable allowing an AI agent to move money between their accounts (50%) or pay a bill or friend (48%).AI agent use higher among younger consumers Ne",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Financial Conduct Authority",
+      "jurisdiction": "UK",
+      "family": "financial_enforcement"
+    },
+    "primary_source_id": "uk-fca-7b9977ec8e",
+    "n": 18822,
+    "first_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "source_ids": [
+      "uk-fca-7b9977ec8e"
     ]
   }
 ]
