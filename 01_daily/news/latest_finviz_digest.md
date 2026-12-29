@@ -1,12 +1,12 @@
-# Finviz Daily Digest — 2026-12-24
+# Finviz Daily Digest — 2026-12-28
 
-_Generated 2026-12-26T02:21:24.152736-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
+_Generated 2026-12-29T03:19:32.561865-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
 
 ## Major indices (live quote page)
 
-- **S&P 500 (SPY)**: 5 Stocks That Historically Rally After Christmas
-- **Nasdaq-100 (QQQ)**: $10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.
-- **Dow Jones (DIA)**: Big Morning for Economic Data, Pre-Markets Mixed
+- **S&P 500 (SPY)**: Six-Figure Salary, Six-Figure Debt: Advising Gen Z's HENRYs
+- **Nasdaq-100 (QQQ)**: Six-Figure Salary, Six-Figure Debt: Advising Gen Z's HENRYs
+- **Dow Jones (DIA)**: S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage -  BE, NVDA, ASML, AAPL, IONQ In Focus
 - **Russell 2000 (IWM)**: Small-cap ETF comparison: costs, returns, and 2027 outlook
 
 ## High-signal ticker digests (ranked)
