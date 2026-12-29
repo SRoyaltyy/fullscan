@@ -2,7 +2,7 @@
 
 Starts from the **same 1d BUY list** the Top Gainer As-Of walk uses, then overlays the fixed FEATURE_MINE stacks. Equal-weight, close-to-close, clip ±30 on the book line. Per-name 1d/2d/3d/1w are raw.
 
-**2026-12-28 is this morning's live book.** 1d/2d are blank until later tapes. Buys/sells vs yesterday are the eval.
+**2026-12-29 is this morning's live book.** 1d/2d are blank until later tapes. Buys/sells vs yesterday are the eval.
 
 ## How a seat is won
 
@@ -137,6 +137,7 @@ Per-day files: `03_scoreboard/boring_winners/<date>.md` · today also at `01_dai
 | 2026-12-24 | `blue_white` | 5 | 0 | 5 | 0 | — | — | — | — | — | 0 | 0 |
 | 2026-12-25 | `blue_white` | 5 | 0 | 5 | 0 | — | — | — | — | — | 0 | 0 |
 | 2026-12-28 | `blue_white` | 5 | 0 | 5 | 0 | — | — | — | — | — | 0 | 0 |
+| 2026-12-29 | `empty` | 0 | 0 | 0 | 0 | — | — | — | — | — | 0 | 0 |
 
 Overlay 1d: 86 priced days · p(loss day)=32.6% · mean=+0.07 · cum=+5.71.
 Stock-book BUY 1d (same panel): 83 priced days · p(loss day)=34.9% · mean=+0.01 · cum=+0.56.
@@ -248,6 +249,7 @@ Overlay names 2d: n=1044 · p_win=36.0% · p_loss=42.4% · avg_win=+3.73 · avg_
 | 2026-12-24 | 0 | — | — | 0 | 0 |
 | 2026-12-25 | 0 | — | — | 0 | 0 |
 | 2026-12-28 | 5 | — | — | 5 | 0 |
+| 2026-12-29 | 0 | — | — | 0 | 5 |
 
 Short overlay 1d: 44 priced days · p(loss day)=25.0% · mean=+1.25 · cum=+54.89.
 
@@ -4245,6 +4247,28 @@ Sold overnight:
 | — | sell | `HTO` | extra | `blue_white` | 🔵 — ⚪ | ⬜ | blocked | join⬛ sect⬛ gen⬛ news⬛ dig⬛ jdg⬛ AB⬛ peer⬛ heat⬛ vol⬛ cat⬛ buy⬛ yΔ⬛ | mkt🟡 par🟡 chd🟡 co🟡 set🟡 flw🟡 | — | — | — | — |
 | — | sell | `MEOH` | extra | `blue_white` | 🔵 — ⚪ | ⬜ | blocked | join⬛ sect⬛ gen⬛ news⬛ dig⬛ jdg⬛ AB⬛ peer⬛ heat⬛ vol⬛ cat⬛ buy⬛ yΔ⬛ | mkt🟡 par🟡 chd🟡 co🟡 set🟡 flw🟡 | — | — | — | — |
 | — | sell | `SCZM` | extra | `blue_white` | 🔵 — ⚪ | ⬜ | blocked | join⬛ sect⬛ gen⬛ news⬛ dig⬛ jdg⬛ AB⬛ peer⬛ heat⬛ vol⬛ cat⬛ buy⬛ yΔ⬛ | mkt🟡 par🟡 chd🟡 co🟡 set🟡 flw🟡 | — | — | — | — |
+
+1d not settled — names only.
+
+### 2026-12-29 · `empty` · n=0 (keep 0 / add 0 / drop 0)
+
+Market: yellow · tone `neutral`
+
+1d BUY walk × mined stacks: keep / drop fade / swap stack-less / add gated extras → no mined long stack printed
+
+Overlay 1d — · 2d — · 3d — · 1w — · W/L 0/0 · stock-book BUY 1d — · mine-only 1d — · universe med —.
+
+_empty overlay_
+
+Sold overnight:
+
+| # | action | Ticker | src | stack | Marks | Cond | Hall-pass | cameras | coaches | 1d | 2d | 3d | 1w |
+|---:|---|---|---|---|---|---|---|---|---|---:|---:|---:|---:|
+| — | sell | `ABUS` | extra | `blue_white` | 🔵 — ⚪ | 🟡 2/2/0 | blocked | join🟢 sect⬛ gen⬛ news⬛ dig🟡 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟢 co🟡 set🟡 flw🟡 | — | — | — | — |
+| — | sell | `ADMA` | extra | `blue_white` | 🔵 — ⚪ | 🟡 2/2/0 | blocked | join🟢 sect⬛ gen⬛ news⬛ dig🟡 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟢 co🟡 set🟡 flw🟡 | — | — | — | — |
+| — | sell | `CDNA` | extra | `blue_white` | 🔵 — ⚪ | 🟡 2/2/0 | blocked | join🟢 sect⬛ gen⬛ news⬛ dig🟡 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟢 co🟡 set🟡 flw🟡 | — | — | — | — |
+| — | sell | `CELH` | extra | `blue_white` | 🔵 — ⚪ | 🟡 2/2/0 | blocked | join🟢 sect⬛ gen⬛ news⬛ dig🟡 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟡 co🟡 set🟡 flw🟡 | — | — | — | — |
+| — | sell | `PODD` | extra | `blue_white` | 🔵 — ⚪ | 🟡 2/2/0 | blocked | join🟢 sect⬛ gen⬛ news⬛ dig🟡 jdg⬛ AB⬛ peer⬛ heat🟢 vol⬛ cat⬛ buy🟡 yΔ⬛ | mkt🟡 par🟡 chd🟢 co🟡 set🟡 flw🟡 | — | — | — | — |
 
 1d not settled — names only.
 

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T20:05:38.013958-05:00",
+  "generated": "2026-12-29T15:27:40.289788-05:00",
   "capital": 10000.0,
   "dates": [
     "2026-08-13",
@@ -101,7 +101,8 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
   "scenarios": [
     {
@@ -395,6 +396,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "equity": [
@@ -497,6 +499,7 @@
       9238.63,
       9238.63,
       9238.63,
+      9238.63,
       9238.63
     ]
   },
@@ -513,12 +516,12 @@
         "fade_veto": true
       },
       "totals": {
-        "n_days": 100,
+        "n_days": 101,
         "n_win_days": 14,
         "n_loss_days": 57,
-        "p_loss_day": 0.57,
-        "p_win_day": 0.14,
-        "mean_day": -2.792,
+        "p_loss_day": 0.5644,
+        "p_win_day": 0.1386,
+        "mean_day": -2.764,
         "avg_win_day": 0.904,
         "avg_loss_day": -5.12,
         "cum_sum": -279.185
@@ -596,6 +599,7 @@
         263.89,
         263.7,
         256.93,
+        222.66,
         222.66,
         222.66,
         222.66,
@@ -12818,6 +12822,25 @@
           "cash": 222.66,
           "invested": 0.0,
           "fees_cum": 731.42
+        },
+        {
+          "date": "2026-12-29",
+          "day_pnl": 0.0,
+          "equity": 222.66,
+          "n_held": 0,
+          "n_buy": 0,
+          "n_sell": 0,
+          "n_skip": 0,
+          "n_cand": 0,
+          "hard_red": false,
+          "bought": [],
+          "sold": [],
+          "held": [],
+          "buys": [],
+          "sells": [],
+          "cash": 222.66,
+          "invested": 0.0,
+          "fees_cum": 731.42
         }
       ]
     },
@@ -12833,12 +12856,12 @@
         "fade_veto": true
       },
       "totals": {
-        "n_days": 100,
+        "n_days": 101,
         "n_win_days": 10,
         "n_loss_days": 61,
-        "p_loss_day": 0.61,
-        "p_win_day": 0.1,
-        "mean_day": -2.848,
+        "p_loss_day": 0.604,
+        "p_win_day": 0.099,
+        "mean_day": -2.82,
         "avg_win_day": 0.635,
         "avg_loss_day": -4.773,
         "cum_sum": -284.771
@@ -12916,6 +12939,7 @@
         299.96,
         296.92,
         291.73,
+        242.33,
         242.33,
         242.33,
         242.33,
@@ -27273,6 +27297,25 @@
           "cash": 242.33,
           "invested": 0.0,
           "fees_cum": 835.16
+        },
+        {
+          "date": "2026-12-29",
+          "day_pnl": 0.0,
+          "equity": 242.33,
+          "n_held": 0,
+          "n_buy": 0,
+          "n_sell": 0,
+          "n_skip": 0,
+          "n_cand": 0,
+          "hard_red": false,
+          "bought": [],
+          "sold": [],
+          "held": [],
+          "buys": [],
+          "sells": [],
+          "cash": 242.33,
+          "invested": 0.0,
+          "fees_cum": 835.16
         }
       ]
     },
@@ -27288,12 +27331,12 @@
         "fade_veto": true
       },
       "totals": {
-        "n_days": 100,
+        "n_days": 101,
         "n_win_days": 10,
         "n_loss_days": 62,
-        "p_loss_day": 0.62,
-        "p_win_day": 0.1,
-        "mean_day": 2.599,
+        "p_loss_day": 0.6139,
+        "p_win_day": 0.099,
+        "mean_day": 2.573,
         "avg_win_day": 66.755,
         "avg_loss_day": -6.575,
         "cum_sum": 259.878
@@ -27371,6 +27414,7 @@
         461.35,
         456.25,
         450.23,
+        325.1,
         325.1,
         325.1,
         325.1,
@@ -56097,6 +56141,25 @@
           "cash": 325.1,
           "invested": 0.0,
           "fees_cum": 2747.71
+        },
+        {
+          "date": "2026-12-29",
+          "day_pnl": 0.0,
+          "equity": 325.1,
+          "n_held": 0,
+          "n_buy": 0,
+          "n_sell": 0,
+          "n_skip": 0,
+          "n_cand": 0,
+          "hard_red": false,
+          "bought": [],
+          "sold": [],
+          "held": [],
+          "buys": [],
+          "sells": [],
+          "cash": 325.1,
+          "invested": 0.0,
+          "fees_cum": 2747.71
         }
       ]
     },
@@ -56112,12 +56175,12 @@
         "fade_veto": true
       },
       "totals": {
-        "n_days": 100,
+        "n_days": 101,
         "n_win_days": 10,
         "n_loss_days": 61,
-        "p_loss_day": 0.61,
-        "p_win_day": 0.1,
-        "mean_day": -2.957,
+        "p_loss_day": 0.604,
+        "p_win_day": 0.099,
+        "mean_day": -2.928,
         "avg_win_day": 0.639,
         "avg_loss_day": -4.953,
         "cum_sum": -295.741
@@ -56195,6 +56258,7 @@
         220.24,
         218.15,
         214.61,
+        189.91,
         189.91,
         189.91,
         189.91,
@@ -67262,6 +67326,25 @@
           "cash": 189.91,
           "invested": 0.0,
           "fees_cum": 728.39
+        },
+        {
+          "date": "2026-12-29",
+          "day_pnl": 0.0,
+          "equity": 189.91,
+          "n_held": 0,
+          "n_buy": 0,
+          "n_sell": 0,
+          "n_skip": 0,
+          "n_cand": 0,
+          "hard_red": false,
+          "bought": [],
+          "sold": [],
+          "held": [],
+          "buys": [],
+          "sells": [],
+          "cash": 189.91,
+          "invested": 0.0,
+          "fees_cum": 728.39
         }
       ]
     },
@@ -67277,12 +67360,12 @@
         "fade_veto": true
       },
       "totals": {
-        "n_days": 100,
+        "n_days": 101,
         "n_win_days": 10,
         "n_loss_days": 61,
-        "p_loss_day": 0.61,
-        "p_win_day": 0.1,
-        "mean_day": -2.847,
+        "p_loss_day": 0.604,
+        "p_win_day": 0.099,
+        "mean_day": -2.819,
         "avg_win_day": 0.567,
         "avg_loss_day": -4.761,
         "cum_sum": -284.735
@@ -67360,6 +67443,7 @@
         324.04,
         320.07,
         315.72,
+        243.11,
         243.11,
         243.11,
         243.11,
@@ -83125,6 +83209,25 @@
           "cash": 243.11,
           "invested": 0.0,
           "fees_cum": 872.74
+        },
+        {
+          "date": "2026-12-29",
+          "day_pnl": 0.0,
+          "equity": 243.11,
+          "n_held": 0,
+          "n_buy": 0,
+          "n_sell": 0,
+          "n_skip": 0,
+          "n_cand": 0,
+          "hard_red": false,
+          "bought": [],
+          "sold": [],
+          "held": [],
+          "buys": [],
+          "sells": [],
+          "cash": 243.11,
+          "invested": 0.0,
+          "fees_cum": 872.74
         }
       ]
     },
@@ -83140,12 +83243,12 @@
         "fade_veto": true
       },
       "totals": {
-        "n_days": 100,
+        "n_days": 101,
         "n_win_days": 22,
         "n_loss_days": 52,
-        "p_loss_day": 0.52,
-        "p_win_day": 0.22,
-        "mean_day": -3.192,
+        "p_loss_day": 0.5149,
+        "p_win_day": 0.2178,
+        "mean_day": -3.161,
         "avg_win_day": 0.556,
         "avg_loss_day": -6.374,
         "cum_sum": -319.213
@@ -83224,6 +83327,7 @@
         251.01,
         247.23,
         220.41,
+        185.55,
         185.55,
         185.55,
         185.55,
@@ -95096,6 +95200,25 @@
           "cash": 185.55,
           "invested": 0.0,
           "fees_cum": 630.39
+        },
+        {
+          "date": "2026-12-29",
+          "day_pnl": 0.0,
+          "equity": 185.55,
+          "n_held": 0,
+          "n_buy": 0,
+          "n_sell": 0,
+          "n_skip": 0,
+          "n_cand": 0,
+          "hard_red": false,
+          "bought": [],
+          "sold": [],
+          "held": [],
+          "buys": [],
+          "sells": [],
+          "cash": 185.55,
+          "invested": 0.0,
+          "fees_cum": 630.39
         }
       ]
     },
@@ -95111,12 +95234,12 @@
         "fade_veto": true
       },
       "totals": {
-        "n_days": 100,
+        "n_days": 101,
         "n_win_days": 23,
         "n_loss_days": 52,
-        "p_loss_day": 0.52,
-        "p_win_day": 0.23,
-        "mean_day": -2.712,
+        "p_loss_day": 0.5149,
+        "p_win_day": 0.2277,
+        "mean_day": -2.685,
         "avg_win_day": 0.794,
         "avg_loss_day": -5.567,
         "cum_sum": -271.225
@@ -95196,6 +95319,7 @@
         1284.46,
         1009.22,
         804.08,
+        476.71,
         476.71,
         476.71,
         476.71,
@@ -111517,6 +111641,25 @@
           "cash": 476.71,
           "invested": 0.0,
           "fees_cum": 952.99
+        },
+        {
+          "date": "2026-12-29",
+          "day_pnl": 0.0,
+          "equity": 476.71,
+          "n_held": 0,
+          "n_buy": 0,
+          "n_sell": 0,
+          "n_skip": 0,
+          "n_cand": 0,
+          "hard_red": false,
+          "bought": [],
+          "sold": [],
+          "held": [],
+          "buys": [],
+          "sells": [],
+          "cash": 476.71,
+          "invested": 0.0,
+          "fees_cum": 952.99
         }
       ]
     },
@@ -111532,12 +111675,12 @@
         "fade_veto": true
       },
       "totals": {
-        "n_days": 100,
+        "n_days": 101,
         "n_win_days": 24,
         "n_loss_days": 53,
-        "p_loss_day": 0.53,
-        "p_win_day": 0.24,
-        "mean_day": -2.883,
+        "p_loss_day": 0.5248,
+        "p_win_day": 0.2376,
+        "mean_day": -2.854,
         "avg_win_day": 0.873,
         "avg_loss_day": -5.835,
         "cum_sum": -288.281
@@ -111619,6 +111762,7 @@
         766.94,
         671.18,
         525.36,
+        334.8,
         334.8,
         334.8,
         334.8,
@@ -124322,6 +124466,25 @@
           "cash": 334.8,
           "invested": 0.0,
           "fees_cum": 591.49
+        },
+        {
+          "date": "2026-12-29",
+          "day_pnl": 0.0,
+          "equity": 334.8,
+          "n_held": 0,
+          "n_buy": 0,
+          "n_sell": 0,
+          "n_skip": 0,
+          "n_cand": 0,
+          "hard_red": false,
+          "bought": [],
+          "sold": [],
+          "held": [],
+          "buys": [],
+          "sells": [],
+          "cash": 334.8,
+          "invested": 0.0,
+          "fees_cum": 591.49
         }
       ]
     },
@@ -124337,12 +124500,12 @@
         "fade_veto": true
       },
       "totals": {
-        "n_days": 100,
+        "n_days": 101,
         "n_win_days": 31,
         "n_loss_days": 43,
-        "p_loss_day": 0.43,
-        "p_win_day": 0.31,
-        "mean_day": -1.901,
+        "p_loss_day": 0.4257,
+        "p_win_day": 0.3069,
+        "mean_day": -1.882,
         "avg_win_day": 1.877,
         "avg_loss_day": -5.774,
         "cum_sum": -190.098
@@ -124422,6 +124585,7 @@
         3736.02,
         3040.89,
         2098.93,
+        867.59,
         867.59,
         867.59,
         867.59,
@@ -138828,6 +138992,25 @@
           "cash": 867.59,
           "invested": 0.0,
           "fees_cum": 1190.16
+        },
+        {
+          "date": "2026-12-29",
+          "day_pnl": 0.0,
+          "equity": 867.59,
+          "n_held": 0,
+          "n_buy": 0,
+          "n_sell": 0,
+          "n_skip": 0,
+          "n_cand": 0,
+          "hard_red": false,
+          "bought": [],
+          "sold": [],
+          "held": [],
+          "buys": [],
+          "sells": [],
+          "cash": 867.59,
+          "invested": 0.0,
+          "fees_cum": 1190.16
         }
       ]
     },
@@ -138843,12 +139026,12 @@
         "fade_veto": true
       },
       "totals": {
-        "n_days": 100,
+        "n_days": 101,
         "n_win_days": 31,
         "n_loss_days": 43,
-        "p_loss_day": 0.43,
-        "p_win_day": 0.31,
-        "mean_day": -2.795,
+        "p_loss_day": 0.4257,
+        "p_win_day": 0.3069,
+        "mean_day": -2.767,
         "avg_win_day": 0.975,
         "avg_loss_day": -7.202,
         "cum_sum": -279.485
@@ -138928,6 +139111,7 @@
         1288.33,
         911.29,
         565.87,
+        356.12,
         356.12,
         356.12,
         356.12,
@@ -148360,6 +148544,25 @@
           "cash": 356.12,
           "invested": 0.0,
           "fees_cum": 827.92
+        },
+        {
+          "date": "2026-12-29",
+          "day_pnl": 0.0,
+          "equity": 356.12,
+          "n_held": 0,
+          "n_buy": 0,
+          "n_sell": 0,
+          "n_skip": 0,
+          "n_cand": 0,
+          "hard_red": false,
+          "bought": [],
+          "sold": [],
+          "held": [],
+          "buys": [],
+          "sells": [],
+          "cash": 356.12,
+          "invested": 0.0,
+          "fees_cum": 827.92
         }
       ]
     },
@@ -148375,12 +148578,12 @@
         "fade_veto": true
       },
       "totals": {
-        "n_days": 100,
+        "n_days": 101,
         "n_win_days": 11,
         "n_loss_days": 59,
-        "p_loss_day": 0.59,
-        "p_win_day": 0.11,
-        "mean_day": -2.871,
+        "p_loss_day": 0.5842,
+        "p_win_day": 0.1089,
+        "mean_day": -2.843,
         "avg_win_day": 1.032,
         "avg_loss_day": -5.059,
         "cum_sum": -287.137
@@ -148458,6 +148661,7 @@
         230.51,
         227.93,
         224.75,
+        189.89,
         189.89,
         189.89,
         189.89,
@@ -159063,6 +159267,25 @@
           "cash": 189.89,
           "invested": 0.0,
           "fees_cum": 509.99
+        },
+        {
+          "date": "2026-12-29",
+          "day_pnl": 0.0,
+          "equity": 189.89,
+          "n_held": 0,
+          "n_buy": 0,
+          "n_sell": 0,
+          "n_skip": 0,
+          "n_cand": 0,
+          "hard_red": false,
+          "bought": [],
+          "sold": [],
+          "held": [],
+          "buys": [],
+          "sells": [],
+          "cash": 189.89,
+          "invested": 0.0,
+          "fees_cum": 509.99
         }
       ]
     },
@@ -159078,12 +159301,12 @@
         "fade_veto": true
       },
       "totals": {
-        "n_days": 100,
+        "n_days": 101,
         "n_win_days": 13,
         "n_loss_days": 58,
-        "p_loss_day": 0.58,
-        "p_win_day": 0.13,
-        "mean_day": -2.918,
+        "p_loss_day": 0.5743,
+        "p_win_day": 0.1287,
+        "mean_day": -2.889,
         "avg_win_day": 0.628,
         "avg_loss_day": -5.172,
         "cum_sum": -291.796
@@ -159161,6 +159384,7 @@
         234.72,
         231.99,
         228.34,
+        193.48,
         193.48,
         193.48,
         193.48,
@@ -171692,6 +171916,25 @@
           "cash": 193.48,
           "invested": 0.0,
           "fees_cum": 736.38
+        },
+        {
+          "date": "2026-12-29",
+          "day_pnl": 0.0,
+          "equity": 193.48,
+          "n_held": 0,
+          "n_buy": 0,
+          "n_sell": 0,
+          "n_skip": 0,
+          "n_cand": 0,
+          "hard_red": false,
+          "bought": [],
+          "sold": [],
+          "held": [],
+          "buys": [],
+          "sells": [],
+          "cash": 193.48,
+          "invested": 0.0,
+          "fees_cum": 736.38
         }
       ]
     },
@@ -171707,12 +171950,12 @@
         "fade_veto": true
       },
       "totals": {
-        "n_days": 100,
+        "n_days": 101,
         "n_win_days": 10,
         "n_loss_days": 61,
-        "p_loss_day": 0.61,
-        "p_win_day": 0.1,
-        "mean_day": -2.945,
+        "p_loss_day": 0.604,
+        "p_win_day": 0.099,
+        "mean_day": -2.916,
         "avg_win_day": 1.129,
         "avg_loss_day": -5.013,
         "cum_sum": -294.481
@@ -171790,6 +172033,7 @@
         217.58,
         214.86,
         211.86,
+        177.0,
         177.0,
         177.0,
         177.0,
@@ -181616,6 +181860,25 @@
           "cash": 177.0,
           "invested": 0.0,
           "fees_cum": 641.74
+        },
+        {
+          "date": "2026-12-29",
+          "day_pnl": 0.0,
+          "equity": 177.0,
+          "n_held": 0,
+          "n_buy": 0,
+          "n_sell": 0,
+          "n_skip": 0,
+          "n_cand": 0,
+          "hard_red": false,
+          "bought": [],
+          "sold": [],
+          "held": [],
+          "buys": [],
+          "sells": [],
+          "cash": 177.0,
+          "invested": 0.0,
+          "fees_cum": 641.74
         }
       ]
     },
@@ -181631,12 +181894,12 @@
         "fade_veto": true
       },
       "totals": {
-        "n_days": 100,
+        "n_days": 101,
         "n_win_days": 20,
         "n_loss_days": 54,
-        "p_loss_day": 0.54,
-        "p_win_day": 0.2,
-        "mean_day": -2.676,
+        "p_loss_day": 0.5347,
+        "p_win_day": 0.198,
+        "mean_day": -2.649,
         "avg_win_day": 1.095,
         "avg_loss_day": -5.36,
         "cum_sum": -267.554
@@ -181716,6 +181979,7 @@
         1514.48,
         1271.86,
         897.02,
+        484.95,
         484.95,
         484.95,
         484.95,
@@ -195577,6 +195841,25 @@
           "cash": 484.95,
           "invested": 0.0,
           "fees_cum": 739.87
+        },
+        {
+          "date": "2026-12-29",
+          "day_pnl": 0.0,
+          "equity": 484.95,
+          "n_held": 0,
+          "n_buy": 0,
+          "n_sell": 0,
+          "n_skip": 0,
+          "n_cand": 0,
+          "hard_red": false,
+          "bought": [],
+          "sold": [],
+          "held": [],
+          "buys": [],
+          "sells": [],
+          "cash": 484.95,
+          "invested": 0.0,
+          "fees_cum": 739.87
         }
       ]
     },
@@ -195592,12 +195875,12 @@
         "fade_veto": true
       },
       "totals": {
-        "n_days": 100,
+        "n_days": 101,
         "n_win_days": 11,
         "n_loss_days": 51,
-        "p_loss_day": 0.51,
-        "p_win_day": 0.11,
-        "mean_day": -2.808,
+        "p_loss_day": 0.505,
+        "p_win_day": 0.1089,
+        "mean_day": -2.78,
         "avg_win_day": 0.219,
         "avg_loss_day": -5.553,
         "cum_sum": -280.77
@@ -195675,6 +195958,7 @@
         314.87,
         311.69,
         305.85,
+        256.45,
         256.45,
         256.45,
         256.45,
@@ -207372,6 +207656,25 @@
           "cash": 256.45,
           "invested": 0.0,
           "fees_cum": 643.48
+        },
+        {
+          "date": "2026-12-29",
+          "day_pnl": 0.0,
+          "equity": 256.45,
+          "n_held": 0,
+          "n_buy": 0,
+          "n_sell": 0,
+          "n_skip": 0,
+          "n_cand": 0,
+          "hard_red": false,
+          "bought": [],
+          "sold": [],
+          "held": [],
+          "buys": [],
+          "sells": [],
+          "cash": 256.45,
+          "invested": 0.0,
+          "fees_cum": 643.48
         }
       ]
     },
@@ -207387,12 +207690,12 @@
         "fade_veto": true
       },
       "totals": {
-        "n_days": 100,
+        "n_days": 101,
         "n_win_days": 10,
         "n_loss_days": 61,
-        "p_loss_day": 0.61,
-        "p_win_day": 0.1,
-        "mean_day": -2.85,
+        "p_loss_day": 0.604,
+        "p_win_day": 0.099,
+        "mean_day": -2.822,
         "avg_win_day": 0.642,
         "avg_loss_day": -4.778,
         "cum_sum": -285.02
@@ -207470,6 +207773,7 @@
         299.96,
         296.93,
         291.73,
+        242.33,
         242.33,
         242.33,
         242.33,
@@ -221763,6 +222067,25 @@
           "cash": 242.33,
           "invested": 0.0,
           "fees_cum": 830.89
+        },
+        {
+          "date": "2026-12-29",
+          "day_pnl": 0.0,
+          "equity": 242.33,
+          "n_held": 0,
+          "n_buy": 0,
+          "n_sell": 0,
+          "n_skip": 0,
+          "n_cand": 0,
+          "hard_red": false,
+          "bought": [],
+          "sold": [],
+          "held": [],
+          "buys": [],
+          "sells": [],
+          "cash": 242.33,
+          "invested": 0.0,
+          "fees_cum": 830.89
         }
       ]
     },
@@ -221778,12 +222101,12 @@
         "fade_veto": true
       },
       "totals": {
-        "n_days": 100,
+        "n_days": 101,
         "n_win_days": 12,
         "n_loss_days": 54,
-        "p_loss_day": 0.54,
-        "p_win_day": 0.12,
-        "mean_day": -2.847,
+        "p_loss_day": 0.5347,
+        "p_win_day": 0.1188,
+        "mean_day": -2.819,
         "avg_win_day": 0.429,
         "avg_loss_day": -5.367,
         "cum_sum": -284.694
@@ -221861,6 +222184,7 @@
         292.54,
         290.01,
         284.96,
+        250.1,
         250.1,
         250.1,
         250.1,
@@ -233785,6 +234109,25 @@
           "cash": 250.1,
           "invested": 0.0,
           "fees_cum": 672.85
+        },
+        {
+          "date": "2026-12-29",
+          "day_pnl": 0.0,
+          "equity": 250.1,
+          "n_held": 0,
+          "n_buy": 0,
+          "n_sell": 0,
+          "n_skip": 0,
+          "n_cand": 0,
+          "hard_red": false,
+          "bought": [],
+          "sold": [],
+          "held": [],
+          "buys": [],
+          "sells": [],
+          "cash": 250.1,
+          "invested": 0.0,
+          "fees_cum": 672.85
         }
       ]
     },
@@ -233800,12 +234143,12 @@
         "fade_veto": true
       },
       "totals": {
-        "n_days": 100,
+        "n_days": 101,
         "n_win_days": 10,
         "n_loss_days": 61,
-        "p_loss_day": 0.61,
-        "p_win_day": 0.1,
-        "mean_day": -2.9,
+        "p_loss_day": 0.604,
+        "p_win_day": 0.099,
+        "mean_day": -2.871,
         "avg_win_day": 0.607,
         "avg_loss_day": -4.854,
         "cum_sum": -290.015
@@ -233883,6 +234226,7 @@
         307.37,
         303.77,
         299.42,
+        226.81,
         226.81,
         226.81,
         226.81,
@@ -249511,6 +249855,25 @@
           "n_sell": 0,
           "n_skip": 8,
           "n_cand": 8,
+          "hard_red": false,
+          "bought": [],
+          "sold": [],
+          "held": [],
+          "buys": [],
+          "sells": [],
+          "cash": 226.81,
+          "invested": 0.0,
+          "fees_cum": 870.63
+        },
+        {
+          "date": "2026-12-29",
+          "day_pnl": 0.0,
+          "equity": 226.81,
+          "n_held": 0,
+          "n_buy": 0,
+          "n_sell": 0,
+          "n_skip": 0,
+          "n_cand": 0,
           "hard_red": false,
           "bought": [],
           "sold": [],
