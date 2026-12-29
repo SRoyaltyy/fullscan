@@ -1,6 +1,6 @@
 # HIT Board — general + sectors (all dates)
 
-Generated: **2026-12-28T19:49:47.020919-05:00**
+Generated: **2026-12-28T22:51:34.120188-05:00**
 
 Source: `03_scoreboard/scoreboard.json`.
 
