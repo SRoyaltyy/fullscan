@@ -1,12 +1,12 @@
-# Weather report — 2026-12-28
+# Weather report — 2026-12-29
 
 Is today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade.
 
 ## Snapshot
 
 - **Risk state:** UNKNOWN
-- **Yields:** flat (fred_dgs10) | **Dollar:** strong (dxy) | **Oil:** flat | **VIX:** falling (ratio 0.84 via vix/vix3m) spot 15.43
-- **Fear & Greed:** n/a | **Yield/SPX 5d corr:** +0.48
+- **Yields:** flat (fred_dgs10) | **Dollar:** strong (dxy) | **Oil:** flat | **VIX:** falling (ratio 0.85 via vix/vix3m) spot 15.82
+- **Fear & Greed:** n/a | **Yield/SPX 5d corr:** -0.13
 - **High-impact events:** 0 bullish vs 0 bearish
 - ⚠️ **Data gaps:** general predict run, general predict factor scoreboard, event scanner output
 
