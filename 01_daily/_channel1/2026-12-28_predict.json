@@ -1,6 +1,6 @@
 {
   "stage": "predict",
-  "fetched_at": "2026-12-28T16:41:53.564371-05:00",
+  "fetched_at": "2026-12-28T19:01:46.414881-05:00",
   "fred": {
     "DGS30": {
       "available": true,
@@ -88,20 +88,20 @@
     "CL=F": {
       "available": true,
       "date": "2026-12-28",
-      "last": 80.17,
-      "pct_1d": -0.94
+      "last": 80.14,
+      "pct_1d": -0.98
     },
     "BZ=F": {
       "available": true,
       "date": "2026-12-28",
-      "last": 88.12,
-      "pct_1d": -2.95
+      "last": 88.07,
+      "pct_1d": -3.01
     },
     "GC=F": {
       "available": true,
       "date": "2026-12-28",
-      "last": 3606.6,
-      "pct_1d": -1.1
+      "last": 3615.9,
+      "pct_1d": -0.84
     },
     "DXY": {
       "available": true,
@@ -115,14 +115,14 @@
     "ES=F": {
       "available": true,
       "date": "2026-12-28",
-      "last": 7483.75,
-      "pct_1d": -0.14
+      "last": 7479.25,
+      "pct_1d": -0.2
     },
     "NQ=F": {
       "available": true,
       "date": "2026-12-28",
-      "last": 28200.25,
-      "pct_1d": -0.26
+      "last": 28190.0,
+      "pct_1d": -0.29
     }
   },
   "finviz_futures_tape": {
@@ -514,12 +514,12 @@
         },
         "ASX200": {
           "available": true,
-          "date": "2026-12-24",
-          "last": 9026.9,
-          "pct_1d": 0.65
+          "date": "2026-12-29",
+          "last": 9095.4,
+          "pct_1d": 0.76
         }
       },
-      "composite_avg": 0.04
+      "composite_avg": 0.06
     },
     "europe": {
       "per_index": {
@@ -531,15 +531,15 @@
         },
         "DAX": {
           "available": true,
-          "date": "2026-12-28",
-          "last": 26454.58,
-          "pct_1d": 0.57
+          "date": "2026-12-23",
+          "last": 26305.62,
+          "pct_1d": 1.41
         },
         "CAC": {
           "available": true,
-          "date": "2026-12-28",
-          "last": 8401.16,
-          "pct_1d": 0.23
+          "date": "2026-12-24",
+          "last": 8382.2,
+          "pct_1d": 0.32
         },
         "EuroStoxx50": {
           "available": true,
@@ -548,7 +548,7 @@
           "pct_1d": 0.79
         }
       },
-      "composite_avg": 0.47
+      "composite_avg": 0.7
     }
   },
   "etf_premarket": {
