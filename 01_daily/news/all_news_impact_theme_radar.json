@@ -21,88 +21,88 @@
     "reaction_in_title": 1462,
     "impulse_updown_listed": 18254,
     "graded_articles": {
-      "0-1d": 2153,
-      "2d": 2150,
-      "3d": 2150,
-      "4d": 2149,
-      "5d": 2148,
-      "1-4w": 13480
+      "0-1d": 2150,
+      "2d": 2146,
+      "3d": 2146,
+      "4d": 2145,
+      "5d": 2144,
+      "1-4w": 13485
     }
   },
   "hit_rates": {
     "0-1d": {
-      "hits": 1931,
-      "n_calls": 3912,
-      "hit_rate": 0.4936,
-      "graded_articles": 2153
+      "hits": 1929,
+      "n_calls": 3909,
+      "hit_rate": 0.4935,
+      "graded_articles": 2150
     },
     "2d": {
-      "hits": 1881,
-      "n_calls": 3906,
-      "hit_rate": 0.4816,
-      "graded_articles": 2150
+      "hits": 1878,
+      "n_calls": 3902,
+      "hit_rate": 0.4813,
+      "graded_articles": 2146
     },
     "3d": {
-      "hits": 1817,
-      "n_calls": 3906,
-      "hit_rate": 0.4652,
-      "graded_articles": 2150
+      "hits": 1814,
+      "n_calls": 3902,
+      "hit_rate": 0.4649,
+      "graded_articles": 2146
     },
     "4d": {
-      "hits": 1838,
-      "n_calls": 3904,
-      "hit_rate": 0.4708,
-      "graded_articles": 2149
+      "hits": 1835,
+      "n_calls": 3900,
+      "hit_rate": 0.4705,
+      "graded_articles": 2145
     },
     "5d": {
-      "hits": 1864,
-      "n_calls": 3902,
-      "hit_rate": 0.4777,
-      "graded_articles": 2148
+      "hits": 1861,
+      "n_calls": 3898,
+      "hit_rate": 0.4774,
+      "graded_articles": 2144
     },
     "1-4w": {
       "hits": 9191,
-      "n_calls": 19576,
-      "hit_rate": 0.4695,
-      "graded_articles": 13480
+      "n_calls": 19582,
+      "hit_rate": 0.4694,
+      "graded_articles": 13485
     }
   },
   "hit_rates_broad_short": {
     "0-1d": {
-      "hits": 9754,
-      "n_calls": 19921,
-      "hit_rate": 0.4896,
-      "graded_articles": 13725
+      "hits": 9750,
+      "n_calls": 19912,
+      "hit_rate": 0.4897,
+      "graded_articles": 13719
     },
     "2d": {
-      "hits": 9922,
-      "n_calls": 19908,
-      "hit_rate": 0.4984,
-      "graded_articles": 13716
+      "hits": 9919,
+      "n_calls": 19898,
+      "hit_rate": 0.4985,
+      "graded_articles": 13709
     },
     "3d": {
-      "hits": 9877,
-      "n_calls": 19906,
-      "hit_rate": 0.4962,
-      "graded_articles": 13714
+      "hits": 9874,
+      "n_calls": 19896,
+      "hit_rate": 0.4963,
+      "graded_articles": 13707
     },
     "4d": {
-      "hits": 9889,
-      "n_calls": 19901,
-      "hit_rate": 0.4969,
-      "graded_articles": 13710
+      "hits": 9885,
+      "n_calls": 19891,
+      "hit_rate": 0.497,
+      "graded_articles": 13703
     },
     "5d": {
-      "hits": 9832,
-      "n_calls": 19893,
-      "hit_rate": 0.4942,
-      "graded_articles": 13707
+      "hits": 9828,
+      "n_calls": 19883,
+      "hit_rate": 0.4943,
+      "graded_articles": 13700
     }
   },
   "rippers": {
     "0-1d": {
-      "ge_5_n": 1075,
-      "ge_10_n": 586,
+      "ge_5_n": 1074,
+      "ge_10_n": 585,
       "ge_5": [
         {
           "ticker": "ADMA",
@@ -381,15 +381,6 @@
           "entry_date": "2026-07-28",
           "published_at": "2026-07-27 09:30:00",
           "title": "C3is Inc. Announces Pricing of $6.0 Million Underwritten Public Offering",
-          "event_class": "dilution"
-        },
-        {
-          "ticker": "SCNI",
-          "direction": "down",
-          "ret": -9.72,
-          "entry_date": "2026-10-16",
-          "published_at": "2026-10-16 08:00:00",
-          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
           "event_class": "dilution"
         },
         {
@@ -13382,15 +13373,6 @@
           "event_class": "print_vs_priced"
         },
         {
-          "ticker": "SCNI",
-          "direction": "up",
-          "ret": 12.53,
-          "entry_date": "2026-10-14",
-          "published_at": "2026-10-13 09:58:55",
-          "title": "Scinai Expands CDMO Business with $5.1 Million Manufacturing Agreement as Committed Orders Rise 300%",
-          "event_class": "capacity"
-        },
-        {
           "ticker": "KRNT",
           "direction": "up",
           "ret": 12.51,
@@ -15059,7 +15041,7 @@
     },
     "2d": {
       "ge_5_n": 1953,
-      "ge_10_n": 1268,
+      "ge_10_n": 1267,
       "ge_5": [
         {
           "ticker": "BBDC",
@@ -36133,15 +36115,6 @@
           "event_class": "flow_index"
         },
         {
-          "ticker": "SCNI",
-          "direction": "down",
-          "ret": -18.25,
-          "entry_date": "2026-10-16",
-          "published_at": "2026-10-16 08:00:00",
-          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
-          "event_class": "dilution"
-        },
-        {
           "ticker": "SERV",
           "direction": "up",
           "ret": 18.25,
@@ -44056,7 +44029,7 @@
     },
     "3d": {
       "ge_5_n": 2092,
-      "ge_10_n": 1544,
+      "ge_10_n": 1543,
       "ge_5": [
         {
           "ticker": "HOOD",
@@ -64644,15 +64617,6 @@
           "event_class": "guidance"
         },
         {
-          "ticker": "SCNI",
-          "direction": "down",
-          "ret": -26.77,
-          "entry_date": "2026-10-16",
-          "published_at": "2026-10-16 08:00:00",
-          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
-          "event_class": "dilution"
-        },
-        {
           "ticker": "RKDA",
           "direction": "down",
           "ret": -26.7,
@@ -76788,7 +76752,7 @@
     },
     "4d": {
       "ge_5_n": 2220,
-      "ge_10_n": 1802,
+      "ge_10_n": 1800,
       "ge_5": [
         {
           "ticker": "NVDA",
@@ -99104,15 +99068,6 @@
           "event_class": "print_vs_priced"
         },
         {
-          "ticker": "SCNI",
-          "direction": "down",
-          "ret": -26.65,
-          "entry_date": "2026-10-16",
-          "published_at": "2026-10-16 08:00:00",
-          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
-          "event_class": "dilution"
-        },
-        {
           "ticker": "VRXA",
           "direction": "up",
           "ret": 26.62,
@@ -107141,15 +107096,6 @@
           "event_class": "product_harm"
         },
         {
-          "ticker": "SCNI",
-          "direction": "down",
-          "ret": -12.92,
-          "entry_date": "2026-10-14",
-          "published_at": "2026-10-14 08:00:00",
-          "title": "Scinai Immunotherapeutics Announces $4.0 Million Financing Through a Private Placement and Warrant Inducement",
-          "event_class": "dilution"
-        },
-        {
           "ticker": "VNDA",
           "direction": "down",
           "ret": -12.91,
@@ -112994,7 +112940,7 @@
     },
     "5d": {
       "ge_5_n": 2359,
-      "ge_10_n": 1982,
+      "ge_10_n": 1980,
       "ge_5": [
         {
           "ticker": "NE",
@@ -136066,15 +136012,6 @@
           "event_class": "guidance"
         },
         {
-          "ticker": "SCNI",
-          "direction": "down",
-          "ret": -32.17,
-          "entry_date": "2026-10-16",
-          "published_at": "2026-10-16 08:00:00",
-          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
-          "event_class": "dilution"
-        },
-        {
           "ticker": "INOD",
           "direction": "up",
           "ret": 32.14,
@@ -138386,15 +138323,6 @@
           "published_at": "2026-08-06 01:01:32",
           "title": "Biote Corp (BTMD) (Q2 2026) Earnings Call Highlights: Navigating Recall Challenges and ...",
           "event_class": "product_harm"
-        },
-        {
-          "ticker": "SCNI",
-          "direction": "down",
-          "ret": -21.99,
-          "entry_date": "2026-10-14",
-          "published_at": "2026-10-14 08:00:00",
-          "title": "Scinai Immunotherapeutics Announces $4.0 Million Financing Through a Private Placement and Warrant Inducement",
-          "event_class": "dilution"
         },
         {
           "ticker": "ALMR",
@@ -152121,29 +152049,29 @@
     "hit_rates": {
       "singleton": {
         "0-1d": {
-          "hits": 974,
-          "n": 2046,
-          "hit_rate": 0.4761
+          "hits": 972,
+          "n": 2043,
+          "hit_rate": 0.4758
         },
         "2d": {
-          "hits": 1006,
-          "n": 2046,
-          "hit_rate": 0.4917
+          "hits": 1004,
+          "n": 2043,
+          "hit_rate": 0.4914
         },
         "3d": {
-          "hits": 984,
-          "n": 2046,
-          "hit_rate": 0.4809
+          "hits": 982,
+          "n": 2043,
+          "hit_rate": 0.4807
         },
         "4d": {
-          "hits": 990,
-          "n": 2045,
-          "hit_rate": 0.4841
+          "hits": 988,
+          "n": 2042,
+          "hit_rate": 0.4838
         },
         "5d": {
-          "hits": 1009,
-          "n": 2044,
-          "hit_rate": 0.4936
+          "hits": 1007,
+          "n": 2041,
+          "hit_rate": 0.4934
         }
       },
       "converge": {
