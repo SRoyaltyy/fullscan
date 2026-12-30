@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-29T21:04:23-05:00",
+  "updated_at": "2026-12-29T21:04:48-05:00",
   "runs": [
+    {
+      "date": "2026-12-17",
+      "workflow": "preopen",
+      "file": "2026-12-17_preopen.json",
+      "updated_at": "2026-12-17T11:34:25-05:00"
+    },
     {
       "date": "2026-12-17",
       "workflow": "webull_sim",
@@ -212,12 +218,6 @@
       "updated_at": "2026-12-29T06:42:50-05:00"
     },
     {
-      "date": "2026-12-28",
-      "workflow": "postclose",
-      "file": "2026-12-28_postclose.json",
-      "updated_at": "2026-12-29T06:43:27-05:00"
-    },
-    {
       "date": "2026-12-29",
       "workflow": "webull_sim",
       "file": "2026-12-29_webull_sim.json",
@@ -236,10 +236,10 @@
       "updated_at": "2026-12-29T18:30:03-05:00"
     },
     {
-      "date": "2026-12-29",
-      "workflow": "homepage_digest",
-      "file": "2026-12-29_homepage_digest.json",
-      "updated_at": "2026-12-29T21:04:23-05:00"
+      "date": "2026-12-28",
+      "workflow": "postclose",
+      "file": "2026-12-28_postclose.json",
+      "updated_at": "2026-12-29T21:04:48-05:00"
     }
   ]
 }
