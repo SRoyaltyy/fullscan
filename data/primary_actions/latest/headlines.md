@@ -1,7 +1,7 @@
 # Primary-origin action documents
 
-Updated 2026-12-30T07:56:42.562919+00:00. 164 dated documents in the configured 3-day window; 8 newly retained; 499 repeat observations.
-Source health: 106/106 checked successfully. Collection uses zero LLM calls.
+Updated 2026-12-30T20:16:30.081265+00:00. 230 dated documents in the configured 3-day window; 74 newly retained; 372 repeat observations.
+Source health: 97/106 checked successfully. Collection uses zero LLM calls.
 
 Document stage comes from publisher metadata. Proposed rules, bills and announcements are not automatically labelled enacted policy or concrete public actions.
 
@@ -14,6 +14,26 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 
 ## legislative_document_published
 
+- [H.R. 11490 (IH) - Keep Kids in School Act](https://www.govinfo.gov/app/details/BILLS-119hr11490ih) — Congressional Bills; 2026-12-30T15:43:13+00:00
+- [H.R. 11418 (IH) - Alternatives to Guardianship Education Act](https://www.govinfo.gov/app/details/BILLS-119hr11418ih) — Congressional Bills; 2026-12-30T15:34:05+00:00
+- [H.R. 11588 (IH) - Biomass Clean Energy Tax Credit Clarification Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11588ih) — Congressional Bills; 2026-12-30T15:34:04+00:00
+- [H.R. 11611 (IH) - Fast Records for Veterans Act](https://www.govinfo.gov/app/details/BILLS-119hr11611ih) — Congressional Bills; 2026-12-30T15:34:04+00:00
+- [H.R. 11478 (IH) - Strengthening Civics Education Act](https://www.govinfo.gov/app/details/BILLS-119hr11478ih) — Congressional Bills; 2026-12-30T15:34:04+00:00
+- [H.R. 11416 (IH) - Lily’s Act](https://www.govinfo.gov/app/details/BILLS-119hr11416ih) — Congressional Bills; 2026-12-30T15:34:04+00:00
+- [H.R. 11479 (IH) - Better Earning, Eating, Farming Act](https://www.govinfo.gov/app/details/BILLS-119hr11479ih) — Congressional Bills; 2026-12-30T15:34:04+00:00
+- [H.R. 11417 (IH) - Reauthorizing and Equipping States to Provide Outreach and Needed behavioral health services Delivery Act](https://www.govinfo.gov/app/details/BILLS-119hr11417ih) — Congressional Bills; 2026-12-30T15:34:04+00:00
+- [H.R. 11474 (IH) - Real-time Enforcement and Verification for Ethical AI Labeling Act](https://www.govinfo.gov/app/details/BILLS-119hr11474ih) — Congressional Bills; 2026-12-30T15:34:04+00:00
+- [H.R. 11607 (IH) - Transparency in Grant Review Act](https://www.govinfo.gov/app/details/BILLS-119hr11607ih) — Congressional Bills; 2026-12-30T15:34:03+00:00
+- [H.R. 11608 (IH) - Keep Physicians Serving Patients Act](https://www.govinfo.gov/app/details/BILLS-119hr11608ih) — Congressional Bills; 2026-12-30T15:34:03+00:00
+- [H.R. 11494 (IH) - Modern Steel Act](https://www.govinfo.gov/app/details/BILLS-119hr11494ih) — Congressional Bills; 2026-12-30T15:34:03+00:00
+- [H.R. 11597 (IH) - Heat Equipment Awareness and Training Act](https://www.govinfo.gov/app/details/BILLS-119hr11597ih) — Congressional Bills; 2026-12-30T15:34:03+00:00
+- [H.R. 11595 (IH) - Extending Oversight of Critical Minerals Procurement Act](https://www.govinfo.gov/app/details/BILLS-119hr11595ih) — Congressional Bills; 2026-12-30T15:34:02+00:00
+- [H.R. 11475 (IH) - Cady Housh and Gemesha Thomas Student Suicide Prevention Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11475ih) — Congressional Bills; 2026-12-30T15:34:02+00:00
+- [H.R. 11594 (IH) - To direct the Secretary of Defense to publish a Department-wide best practices guide for individuals seeking to establish and operate a Family Child Care home on a military installation, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-119hr11594ih) — Congressional Bills; 2026-12-30T15:34:02+00:00
+- [H.R. 11584 (IH) - Transparent Leadership Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11584ih) — Congressional Bills; 2026-12-30T15:34:02+00:00
+- [H.R. 11573 (IH) - PRC Military and Human Rights Capital Markets Sanctions Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11573ih) — Congressional Bills; 2026-12-30T15:34:02+00:00
+- [H.R. 11582 (IH) - SNAP Staffing Flexibility Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11582ih) — Congressional Bills; 2026-12-30T15:34:02+00:00
+- [H.R. 11606 (IH) - To amend the Internal Revenue Code of 1986 to exclude from gross income any gain from the involuntary conversion of a principal residence.](https://www.govinfo.gov/app/details/BILLS-119hr11606ih) — Congressional Bills; 2026-12-30T15:34:02+00:00
 - [H.R. 231 (RH) - Colorado River Basin System Conservation Extension Act of 2025](https://www.govinfo.gov/app/details/BILLS-119hr231rh) — Congressional Bills; 2026-12-29T07:59:00+00:00
 - [H.R. 181 (RH) - To amend the Endangered Species Act of 1973 to provide that artificially propagated animals shall be treated the same under that Act as naturally propagated animals, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-119hr181rh) — Congressional Bills; 2026-12-29T07:59:00+00:00
 - [H.R. 5745 (RH) - Marine Fisheries Habitat Protection Act](https://www.govinfo.gov/app/details/BILLS-119hr5745rh) — Congressional Bills; 2026-12-29T07:59:00+00:00
@@ -31,13 +51,61 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [H.R. 7269 (RH) - Helping Our People Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr7269rh) — Congressional Bills; 2026-12-29T07:46:00+00:00
 - [H.R. 9504 (RH) - Tax Exempt Hospital Transparency Act](https://www.govinfo.gov/app/details/BILLS-119hr9504rh) — Congressional Bills; 2026-12-29T07:46:00+00:00
 - [H.R. 11487 (IH) - Securing AI for Electric Grid Resilience, Innovation, and Defense Act](https://www.govinfo.gov/app/details/BILLS-119hr11487ih) — Congressional Bills; 2026-12-29T02:50:00+00:00
-- [H.R. 4912 (RH) - Rural Health Care Capital Access Act of 2006](https://www.govinfo.gov/app/details/BILLS-109hr4912rh) — Congressional Bills; 2026-12-27T18:32:00+00:00
 
 ## requires_semantic_review
 
+- [Minutes of the Federal Open Market Committee, December 8-9, 2026](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm) — Federal Reserve Board; 2026-12-30T19:00:00+00:00
+- [Joint Declaration by the Shield of the Americas on Cuba](https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/) — White House presidential actions; 2026-12-30T18:18:17+00:00
+- [OCC Reports Third Quarter 2026 Bank Trading Revenue](https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-120.html) — Office of the Comptroller of the Currency; 2026-12-30T18:00:00+00:00
+- [RBI releases the Financial Stability Report, December 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288) — Reserve Bank of India; 2026-12-30T16:00:00+00:00
+- [S. Rept. 119-183](https://www.govinfo.gov/app/details/CRPT-119srpt183) — Congressional Reports; 2026-12-30T15:34:04+00:00
+- [S. Rept. 119-182](https://www.govinfo.gov/app/details/CRPT-119srpt182) — Congressional Reports; 2026-12-30T15:34:04+00:00
+- [Treasury Bills: Full Auction Result](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64287) — Reserve Bank of India; 2026-12-30T14:45:00+00:00
+- [91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64286) — Reserve Bank of India; 2026-12-30T14:00:00+00:00
+- [Canada Gazette - Part II, December 30, 2026, volume 160, number 26](https://gazette.gc.ca/rp-pr/p2/2026/2026-12-30/html/index-eng.html) — Canada Gazette — Canada Gazette PII RSS Feed; 2026-12-30T14:00:00+00:00
+- [US Department of Labor awards $2M to provide employment, training to individuals displaced by layoffs, plant closures in Massachusetts](http://www.dol.gov/newsroom/releases/eta/eta20261230) — Department of Labor; 2026-12-30T12:00:00+00:00
+- [US Department of Labor, Trade Representative request review of alleged workers’ rights violations at Mexican furniture production facility](http://www.dol.gov/newsroom/releases/ilab/ilab20261230) — Department of Labor; 2026-12-30T12:00:00+00:00
+- [US Department of Labor, Trade Representative request review of alleged worker rights violations at Mexican beverage manufacturing facility](http://www.dol.gov/newsroom/releases/ilab/ilab20261230-0) — Department of Labor; 2026-12-30T12:00:00+00:00
+- [Hundreds of Dogs to be Treated After Court Orders Iowa Dog Breeder to Obtain Attending Veterinarian](https://www.justice.gov/opa/pr/hundreds-dogs-be-treated-after-court-orders-iowa-dog-breeder-obtain-attending-veterinarian) — Department of Justice — RSS Feed; 2026-12-30T12:00:00+00:00
+- [Albany County Man Sentenced to 10 Years in Federal Prison for Possessing Child Pornography](https://www.justice.gov/usao-ndny/pr/albany-county-man-sentenced-10-years-federal-prison-possessing-child-pornography) — Department of Justice; 2026-12-30T12:00:00+00:00
+- [Fort Worth minor sex trafficking indictment expands with addition of twelfth defendant](https://www.justice.gov/usao-ndtx/pr/fort-worth-minor-sex-trafficking-indictment-expands-addition-twelfth-defendant) — Department of Justice; 2026-12-30T12:00:00+00:00
+- [Operation Crossroads Yields Significant Arrests and Seizures of Firearms and Narcotics](https://www.justice.gov/usao-ndny/pr/operation-crossroads-yields-significant-arrests-and-seizures-firearms-and-narcotics) — Department of Justice; 2026-12-30T12:00:00+00:00
+- [Massachusetts Man Admits Traveling to Albany for Illicit Sexual Conduct with a Minor](https://www.justice.gov/usao-ndny/pr/massachusetts-man-admits-traveling-albany-illicit-sexual-conduct-minor) — Department of Justice; 2026-12-30T12:00:00+00:00
+- [Homeland Security Task Force Investigation Leads to 8 Years in Prison For Member of Ulster County Drug Trafficking Organization](https://www.justice.gov/usao-ndny/pr/homeland-security-task-force-investigation-leads-8-years-prison-member-ulster-county) — Department of Justice; 2026-12-30T12:00:00+00:00
+- [Schenectady County Man Sentenced to 120 Months for Possession of Child Pornography](https://www.justice.gov/usao-ndny/pr/schenectady-county-man-sentenced-120-months-possession-child-pornography) — Department of Justice; 2026-12-30T12:00:00+00:00
+- [Florida Man Pleads Guilty to Sexually Exploiting a Child Online While Working in Antarctica](https://www.justice.gov/usao-mdfl/pr/florida-man-pleads-guilty-sexually-exploiting-child-online-while-working-antarctica) — Department of Justice; 2026-12-30T12:00:00+00:00
+- [Florida Man Pleads Guilty to Sexually Exploiting a Child Online While Working in Antarctica](https://www.justice.gov/opa/pr/florida-man-pleads-guilty-sexually-exploiting-child-online-while-working-antarctica) — Department of Justice; 2026-12-30T12:00:00+00:00
+- [Wichita man sentenced for methamphetamine trafficking](https://www.justice.gov/usao-ks/pr/wichita-man-sentenced-methamphetamine-trafficking) — Department of Justice; 2026-12-30T12:00:00+00:00
+- [Brooklyn Man Charged With Federal Crime Following Stabbing Attack on J Train](https://www.justice.gov/usao-edny/pr/brooklyn-man-charged-federal-crime-following-stabbing-attack-j-train) — Department of Justice; 2026-12-30T12:00:00+00:00
+- [Hundreds of Dogs to be Treated After Court Orders Iowa Dog Breeder to Obtain Attending Veterinarian](https://www.justice.gov/usao-sdia/pr/hundreds-dogs-be-treated-after-court-orders-iowa-dog-breeder-obtain-attending) — Department of Justice; 2026-12-30T12:00:00+00:00
+- [Portland Man Sentenced to 16 Years in Federal Prison for Assaulting Court Security Officer at Federal Courthouse](https://www.justice.gov/usao-or/pr/portland-man-sentenced-16-years-federal-prison-assaulting-court-security-officer-federal) — Department of Justice; 2026-12-30T12:00:00+00:00
+- [Justice Department Challenges California Laws Restricting Federal Law Enforcement Operations](https://www.justice.gov/opa/pr/justice-department-challenges-california-laws-restricting-federal-law-enforcement-operations) — Department of Justice; 2026-12-30T12:00:00+00:00
+- [Illegal Alien from Belize Charged With Illegally Possessing Firearm After Shooting a Woman Multiple Times in Southern Nevada](https://www.justice.gov/usao-nv/pr/illegal-alien-belize-charged-illegally-possessing-firearm-after-shooting-woman-multiple) — Department of Justice; 2026-12-30T12:00:00+00:00
+- [Product Recall: Sram Rockshox Zeb Front Suspension Forks (2612-0170)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-sram-rockshox-zeb-front-suspension-forks-2612-0170) — Office for Product Safety and Standards; 2026-12-30T11:53:07+00:00
+- [Product Recall: Next Character Lilo and Stitch Raincoat (2612-0228)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-next-character-lilo-and-stitch-raincoat-2612-0228) — Office for Product Safety and Standards; 2026-12-30T11:51:56+00:00
+- [Product Recall: ChillBeam Glowmad Vision Portable LED Light (2612-0226)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-chillbeam-glowmad-vision-portable-led-light-2612-0226) — Office for Product Safety and Standards; 2026-12-30T11:50:36+00:00
+- [Product Recall: Vevor Retractable Baby Gates (2612-0220)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-vevor-retractable-baby-gates-2612-0220) — Office for Product Safety and Standards; 2026-12-30T11:49:07+00:00
+- [Product Recall: Journey Rapid GO 10,000mAh Wireless Kickstand Power Bank (2612-0219)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-journey-rapid-go-10000mah-wireless-kickstand-power-bank-2612-0219) — Office for Product Safety and Standards; 2026-12-30T11:47:21+00:00
+- [Product Recall: Brightsupply Ltd Small Portable Juicer (2612-0204)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-brightsupply-ltd-small-portable-juicer-2612-0204) — Office for Product Safety and Standards; 2026-12-30T11:43:58+00:00
+- [Product Recall: Beeway Swim Vest sold via Amazon (2612-0113)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-beeway-swim-vest-sold-via-amazon-2612-0113) — Office for Product Safety and Standards; 2026-12-30T11:42:41+00:00
+- [Product Recall: 32 Degrees Heated Socks sold exclusively by Costco (2612-0096)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-32-degrees-heated-socks-sold-exclusively-by-costco-2612-0096) — Office for Product Safety and Standards; 2026-12-30T11:41:04+00:00
+- [Product Recall: Multifunction Piano Fitness Rack Play Mat and Gym (2611-0121)](https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-multifunction-piano-fitness-rack-play-mat-and-gym-2611-0121) — Office for Product Safety and Standards; 2026-12-30T11:35:47+00:00
 - [Result of the 14-day Variable Rate Repo (VRR) auction held on December 30, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64285) — Reserve Bank of India; 2026-12-30T10:20:00+00:00
+- [Announcement of auction – New 10-year Federal bond issue](https://www.bundesbank.de/en/press/press-releases/federal-securities/announcement-of-auction-new-10-year-federal-bond-issue-945144) — Deutsche Bundesbank; 2026-12-30T09:30:00+00:00
+- [Announcement of auction – Reopening of Federal Treasury notes](https://www.bundesbank.de/en/press/press-releases/federal-securities/announcement-of-auction-reopening-of-federal-treasury-notes-945142) — Deutsche Bundesbank; 2026-12-30T09:00:00+00:00
+- [Foreign exchange transactions in January 2027](https://www.norges-bank.no/en/news-events/news/Press-releases/2026/2026-12-30-fx/) — Norges Bank; 2026-12-30T09:00:00+00:00
+- [Monetary developments in the euro area: November 2026](https://www.ecb.europa.eu//press/stats/md/html/ecb.md2611~4939064c48.en.html) — European Central Bank — Statistical press releases; 2026-12-30T09:00:00+00:00
 - [Money Market Operations as on December 29, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64284) — Reserve Bank of India; 2026-12-30T09:00:00+00:00
+- [Invitation to bid – Federal Treasury discount paper (Bubills)](https://www.bundesbank.de/en/press/press-releases/federal-securities/invitation-to-bid-federal-treasury-discount-paper-bubills--945136) — Deutsche Bundesbank; 2026-12-30T08:30:00+00:00
+- [July 23-24, 2026: Meeting of the Pharmacy Compounding Advisory Committee - 07/23/2026](http://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026) — Food and Drug Administration — What's New: Drugs; 2026-12-30T06:11:03+00:00
 - [Payment and Settlement Statistics (Nov.)](http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf) — Bank of Japan; 2026-12-30T02:00:00+00:00
+- [Joint Task Force on A.I.-driven Cyber Risks releases public resources to enhance cyber resilience](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261230-3/) — Hong Kong Monetary Authority; 2026-12-30T00:00:00+00:00
+- [HKMA Bulletin (Issue 03/2026)](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261230-4/) — Hong Kong Monetary Authority; 2026-12-30T00:00:00+00:00
+- [Factsheet on the 20th anniversary of Bulgaria's membership in the European Union](https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2923) — European Commission press and decisions; 2026-12-29T23:00:00+00:00
+- [Video Message by President von der Leyen on the 20th anniversary of Romania's membership in the European Union](https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2907) — European Commission press and decisions; 2026-12-29T23:00:00+00:00
+- [Factsheet on the 20th anniversary of Romania's membership in the European Union](https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2924) — European Commission press and decisions; 2026-12-29T23:00:00+00:00
+- [Commission marks 20 years of EU membership for Bulgaria and Romania](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2913) — European Commission press and decisions; 2026-12-29T23:00:00+00:00
+- [Video Message by President von der Leyen on the 20th anniversary of Bulgaria's membership in the European Union](https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2908) — European Commission press and decisions; 2026-12-29T23:00:00+00:00
 - [UK Government position on US strikes on Cuba: 29 December](https://www.gov.uk/government/news/uk-government-position-on-us-strikes-on-cuba-29-december) — Foreign, Commonwealth & Development Office; 2026-12-29T21:45:00+00:00
 - [OCC Issues Final Rule on the Bank Appeals Process](https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-119.html) — Office of the Comptroller of the Currency; 2026-12-29T21:00:00+00:00
 - [FDA approves drug to reduce triglycerides in adults with familial chylomicronemia syndrome](http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-reduce-triglycerides-adults-familial-chylomicronemia-syndrome) — Food and Drug Administration — What's New: Drugs; 2026-12-29T20:35:54+00:00
@@ -72,6 +140,7 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [State Government Securities - Full Auction Result](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64277) — Reserve Bank of India; 2026-12-29T16:50:00+00:00
 - [What’s New for Biologics](http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics) — Food and Drug Administration — What's New: Vaccines, Blood and Biologics; 2026-12-29T16:43:24+00:00
 - [Vivotif](http://www.fda.gov/vaccines-blood-biologics/vaccines/vivotif) — Food and Drug Administration — What's New: Vaccines, Blood and Biologics; 2026-12-29T16:35:28+00:00
+- [The Original Sandwich King Issues a Voluntary Recall Due to Undeclared Sesame and Egg Allergens](http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/original-sandwich-king-issues-voluntary-recall-due-undeclared-sesame-and-egg-allergens) — Food and Drug Administration — Food Safety Recalls; 2026-12-29T16:35:00+00:00
 - [Cellebration LLC - 723952 - 12/17/2026](http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/cellebration-llc-723952-12172026) — Food and Drug Administration — What's New: Vaccines, Blood and Biologics; 2026-12-29T16:28:20+00:00
 - [Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0) — Reserve Bank of India; 2026-12-29T16:25:00+00:00
 - [Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13813&Mode=0) — Reserve Bank of India; 2026-12-29T16:25:00+00:00
@@ -174,23 +243,20 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [Commission disburses more than €33 billion in final payments to Italy, Romania and Slovakia, closing a landmark chapter in Europe's recovery and transformation](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2892) — European Commission press and decisions; 2026-12-27T23:00:00+00:00
 - [2026-12-28 - SNB Working Papers - Beyond post-quantum cryptography: How to issue central bank quantum currency (CBQC)](https://www.snb.ch/en/publications/research/working-papers/2026/working_paper_2026_15) — Swiss National Bank; 2026-12-27T23:00:00+00:00
 - [Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria | Guidance for Industry](http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reduce-risk-transfusion-transmitted-malaria-guidance-industry) — Food and Drug Administration — What's New: Vaccines, Blood and Biologics; 2026-12-27T20:25:12+00:00
-- [CDER Small Business & Industry Assistance (SBIA)](http://www.fda.gov/drugs/development-approval-process-drugs/cder-small-business-industry-assistance-sbia) — Food and Drug Administration — What's New: Drugs; 2026-12-27T18:34:13+00:00
-- [CDER Small Business and Industry Assistance (SBIA) Learn](http://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/cder-small-business-and-industry-assistance-sbia-learn) — Food and Drug Administration — What's New: Drugs; 2026-12-27T18:32:35+00:00
-- [Formal Meetings under PDUFA VII and Best Practices for Communication - 12/03/2026](http://www.fda.gov/drugs/news-events-human-drugs/formal-meetings-under-pdufa-vii-and-best-practices-communication-12032026) — Food and Drug Administration — What's New: Drugs; 2026-12-27T18:32:24+00:00
 
 ## Source failures and coverage warnings
 
-- us-white-house-0691096d16: ok; stale_feed_outside_requested_window
 - us-supreme-court-index: unchanged; stale_feed_outside_requested_window
 - us-sec-8940dd7737: ok; stale_feed_outside_requested_window
-- us-sec-2476f14c28: ok; stale_feed_outside_requested_window
-- us-ftc-58b0383166: ok; stale_feed_outside_requested_window
-- us-ftc-ebb4359fb7: ok; stale_feed_outside_requested_window
-- us-ftc-62f72b4a5d: ok; stale_feed_outside_requested_window
-- us-ftc-69601f2e49: ok; stale_feed_outside_requested_window
+- us-sec-2476f14c28: blocked; 
+- us-ftc-58b0383166: blocked; 
+- us-ftc-ebb4359fb7: blocked; 
+- us-ftc-62f72b4a5d: blocked; 
+- us-ftc-df73e297e1: blocked; 
+- us-ftc-69601f2e49: blocked; 
+- us-ftc-0bebed9338: blocked; 
 - us-ofac-index: unchanged; tier3_reader_zero_matches; tier3_reader_zero_matches; HTML selector matched no publication links; not healthy zero activity
 - us-ustr-index: ok; stale_feed_outside_requested_window
-- us-fed-a12cd46677: ok; stale_feed_outside_requested_window
 - us-fed-7cfba7c4ca: ok; stale_feed_outside_requested_window
 - us-fed-1401ff4ff2: ok; stale_feed_outside_requested_window
 - us-fed-1555c8e0e5: ok; stale_feed_outside_requested_window
@@ -199,34 +265,34 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - us-fed-8d9ba6faea: ok; stale_feed_outside_requested_window
 - us-cftc-fda5c3631d: ok; stale_feed_outside_requested_window
 - us-fda-1a1096082f: ok; stale_feed_outside_requested_window
-- us-fda-2d9c4fc2f9: unchanged; stale_feed_outside_requested_window
-- us-fda-3eaddf14de: ok; stale_feed_outside_requested_window
-- us-fda-00e9311ef2: unchanged; stale_feed_outside_requested_window
+- us-fda-2d9c4fc2f9: ok; stale_feed_outside_requested_window
+- us-fda-3eaddf14de: unchanged; stale_feed_outside_requested_window
+- us-fda-00e9311ef2: ok; stale_feed_outside_requested_window
+- us-fsis-2f49ece915: blocked; 
 - us-nlrb-3db5e72bf9: ok; stale_feed_outside_requested_window
 - us-nlrb-7c63020d7d: ok; stale_feed_outside_requested_window
 - us-fmc-fe8f0538ae: unchanged; stale_feed_outside_requested_window
-- us-ca-oal-c1209cfd66: unchanged; stale_feed_outside_requested_window
+- us-ca-oal-c1209cfd66: ok; stale_feed_outside_requested_window
 - eu-council-9d9e9444da: ok; stale_feed_outside_requested_window
 - eu-court-1433471e58: ok; stale_feed_outside_requested_window
 - eu-ecb-991c113079: ok; stale_feed_outside_requested_window
-- eu-ecb-fb5fd59aed: ok; stale_feed_outside_requested_window
 - eu-eba-60bdc59843: ok; stale_feed_outside_requested_window
 - ca-boc-4aa19b2183: ok; stale_feed_outside_requested_window
 - ca-boc-30d6d14378: ok; stale_feed_outside_requested_window
 - ca-boc-4192a605ae: ok; stale_feed_outside_requested_window
-- ca-boc-5cc0603f1f: unchanged; stale_feed_outside_requested_window
-- ca-boc-1c9979e6ac: unchanged; stale_feed_outside_requested_window
-- ca-boc-212b292e7e: unchanged; stale_feed_outside_requested_window
+- ca-boc-5cc0603f1f: ok; stale_feed_outside_requested_window
+- ca-boc-1c9979e6ac: ok; stale_feed_outside_requested_window
+- ca-boc-212b292e7e: ok; stale_feed_outside_requested_window
 - ca-boc-e24c58f2d0: ok; stale_feed_outside_requested_window
 - ca-boc-cffefa81f7: ok; stale_feed_outside_requested_window
 - ca-boc-49364b93d8: ok; stale_feed_outside_requested_window
 - ca-boc-a5cb9e38c1: ok; stale_feed_outside_requested_window
 - au-rba-9e35f5f8d1: unchanged; stale_feed_outside_requested_window
 - nz-rbnz-gnews: ok; stale_feed_outside_requested_window
+- jp-meti-index: blocked; 
 - jp-jftc-gnews: ok; stale_feed_outside_requested_window
 - ch-snb-4a868c4407: ok; stale_feed_outside_requested_window
 - se-riksbank-8ea6f8481e: ok; stale_feed_outside_requested_window
-- no-norges-5079edc79e: ok; stale_feed_outside_requested_window
 - de-bundesbank-e5b1c4a067: ok; stale_feed_outside_requested_window
 - de-bundesbank-617511c682: ok; stale_feed_outside_requested_window
 - de-bundesbank-fe89ad3ac9: ok; stale_feed_outside_requested_window

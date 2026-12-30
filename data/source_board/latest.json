@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated_at": "2026-12-30T07:56:51.869660+00:00",
+ "generated_at": "2026-12-30T20:16:42.140704+00:00",
  "catalog": {
   "generated_at": "2026-12-27T07:17:59.818740+00:00",
   "channels": 318,
@@ -33,45 +33,64 @@
   }
  },
  "collect": {
-  "generated_at": "2026-12-30T07:56:42.562919+00:00",
+  "generated_at": "2026-12-30T20:16:30.081265+00:00",
   "enabled_sources": 106,
-  "sources_ok": 106,
-  "sources_failed": 0,
+  "sources_ok": 97,
+  "sources_failed": 9,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 1501,
-   "old": 994,
-   "future": 0,
-   "undated": 422,
-   "new": 8,
-   "duplicates": 499
+   "observed": 1771,
+   "old": 1314,
+   "future": 11,
+   "undated": 276,
+   "new": 74,
+   "duplicates": 372
   },
-  "current_dated_documents": 164
+  "current_dated_documents": 230
  },
  "new_today": {
-  "count": 8,
+  "count": 74,
   "by_source": {
-   "us-doj-b3d27e1dc3": 2,
-   "in-rbi-cc71120b98": 2,
-   "uk-govuk-government_response": 1,
+   "us-govinfo-bills": 20,
+   "us-doj-b3d27e1dc3": 14,
+   "uk-govuk-product_safety_alert_report_recall": 9,
+   "eu-commission-07d4f58ccf": 5,
+   "us-itc-index": 3,
+   "us-dol-99f477805a": 3,
+   "in-rbi-cc71120b98": 3,
+   "de-bundesbank-027ac4024f": 3,
+   "hk-hkma-public-press": 2,
+   "us-govinfo-crpt": 2,
+   "us-white-house-0691096d16": 1,
+   "us-doj-e05071794d": 1,
+   "us-fed-a12cd46677": 1,
    "us-occ-6f63126133": 1,
    "us-fda-2cdcdcca63": 1,
-   "jp-boj-d488538690": 1
+   "us-fda-5696b24295": 1,
+   "eu-ecb-fb5fd59aed": 1,
+   "ca-gazette-2d47daa483": 1,
+   "cn-state-council-index": 1,
+   "no-norges-5079edc79e": 1
   },
   "by_class": {
-   "routine": 2,
-   "high": 3,
-   "watch": 3
+   "watch": 17,
+   "high": 14,
+   "routine": 35,
+   "docket": 7,
+   "noise": 1
   }
  },
  "parsed_today": {
-  "count": 4,
+  "count": 67,
   "by_class": {
-   "high": 2,
-   "watch": 2
+   "watch": 19,
+   "high": 16,
+   "routine": 26,
+   "docket": 7,
+   "noise": 2
   }
  },
- "n_failures": 0,
+ "n_failures": 9,
  "dates": [
   "2026-12-30"
  ],

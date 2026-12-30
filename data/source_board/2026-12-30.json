@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated_at": "2026-12-30T07:56:51.869660+00:00",
+ "generated_at": "2026-12-30T20:16:42.140704+00:00",
  "catalog": {
   "generated_at": "2026-12-27T07:17:59.818740+00:00",
   "channels": 318,
@@ -33,22 +33,86 @@
   }
  },
  "collect": {
-  "generated_at": "2026-12-30T07:56:42.562919+00:00",
+  "generated_at": "2026-12-30T20:16:30.081265+00:00",
   "enabled_sources": 106,
-  "sources_ok": 106,
-  "sources_failed": 0,
+  "sources_ok": 97,
+  "sources_failed": 9,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 1501,
-   "old": 994,
-   "future": 0,
-   "undated": 422,
-   "new": 8,
-   "duplicates": 499
+   "observed": 1771,
+   "old": 1314,
+   "future": 11,
+   "undated": 276,
+   "new": 74,
+   "duplicates": 372
   },
-  "current_dated_documents": 164
+  "current_dated_documents": 230
  },
- "failures": [],
+ "failures": [
+  {
+   "source_id": "us-sec-2476f14c28",
+   "status": "blocked",
+   "http_status": 403,
+   "warnings": [],
+   "exception": ""
+  },
+  {
+   "source_id": "us-ftc-58b0383166",
+   "status": "blocked",
+   "http_status": 403,
+   "warnings": [],
+   "exception": ""
+  },
+  {
+   "source_id": "us-ftc-ebb4359fb7",
+   "status": "blocked",
+   "http_status": 403,
+   "warnings": [],
+   "exception": ""
+  },
+  {
+   "source_id": "us-ftc-62f72b4a5d",
+   "status": "blocked",
+   "http_status": 403,
+   "warnings": [],
+   "exception": ""
+  },
+  {
+   "source_id": "us-ftc-df73e297e1",
+   "status": "blocked",
+   "http_status": 403,
+   "warnings": [],
+   "exception": ""
+  },
+  {
+   "source_id": "us-ftc-69601f2e49",
+   "status": "blocked",
+   "http_status": 403,
+   "warnings": [],
+   "exception": ""
+  },
+  {
+   "source_id": "us-ftc-0bebed9338",
+   "status": "blocked",
+   "http_status": 403,
+   "warnings": [],
+   "exception": ""
+  },
+  {
+   "source_id": "us-fsis-2f49ece915",
+   "status": "blocked",
+   "http_status": 403,
+   "warnings": [],
+   "exception": ""
+  },
+  {
+   "source_id": "jp-meti-index",
+   "status": "blocked",
+   "http_status": 403,
+   "warnings": [],
+   "exception": ""
+  }
+ ],
  "channels": [
   {
    "id": "us-federal-register",
@@ -93,10 +157,30 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 2,
-    "by_class": {},
+    "today": 2,
+    "window": 4,
+    "by_class": {
+     "watch": 2
+    },
     "items": [
+     {
+      "title": "Joint Task Force on A.I.-driven Cyber Risks releases public resources to enhance cyber resilience",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261230-3/",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "HKMA Bulletin (Issue 03/2026)",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261230-4/",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
      {
       "title": "Monetary Authority takes disciplinary action against RD Wallet Technologies Limited for contravention of Payment Systems and Stored Value Facilities Ordinance",
       "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261229-4/",
@@ -344,10 +428,94 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 0,
-    "by_class": {},
-    "items": []
+    "today": 9,
+    "window": 9,
+    "by_class": {
+     "high": 9
+    },
+    "items": [
+     {
+      "title": "Product Recall: Sram Rockshox Zeb Front Suspension Forks (2612-0170)",
+      "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-sram-rockshox-zeb-front-suspension-forks-2612-0170",
+      "published_at": "2026-12-30T11:53:07+00:00",
+      "document_type": "product_safety_alert_report_recall",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Product Recall: Next Character Lilo and Stitch Raincoat (2612-0228)",
+      "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-next-character-lilo-and-stitch-raincoat-2612-0228",
+      "published_at": "2026-12-30T11:51:56+00:00",
+      "document_type": "product_safety_alert_report_recall",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Product Recall: ChillBeam Glowmad Vision Portable LED Light (2612-0226)",
+      "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-chillbeam-glowmad-vision-portable-led-light-2612-0226",
+      "published_at": "2026-12-30T11:50:36+00:00",
+      "document_type": "product_safety_alert_report_recall",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Product Recall: Vevor Retractable Baby Gates (2612-0220)",
+      "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-vevor-retractable-baby-gates-2612-0220",
+      "published_at": "2026-12-30T11:49:07+00:00",
+      "document_type": "product_safety_alert_report_recall",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Product Recall: Journey Rapid GO 10,000mAh Wireless Kickstand Power Bank (2612-0219)",
+      "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-journey-rapid-go-10000mah-wireless-kickstand-power-bank-2612-0219",
+      "published_at": "2026-12-30T11:47:21+00:00",
+      "document_type": "product_safety_alert_report_recall",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Product Recall: Brightsupply Ltd Small Portable Juicer (2612-0204)",
+      "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-brightsupply-ltd-small-portable-juicer-2612-0204",
+      "published_at": "2026-12-30T11:43:58+00:00",
+      "document_type": "product_safety_alert_report_recall",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Product Recall: Beeway Swim Vest sold via Amazon (2612-0113)",
+      "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-beeway-swim-vest-sold-via-amazon-2612-0113",
+      "published_at": "2026-12-30T11:42:41+00:00",
+      "document_type": "product_safety_alert_report_recall",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Product Recall: 32 Degrees Heated Socks sold exclusively by Costco (2612-0096)",
+      "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-32-degrees-heated-socks-sold-exclusively-by-costco-2612-0096",
+      "published_at": "2026-12-30T11:41:04+00:00",
+      "document_type": "product_safety_alert_report_recall",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Product Recall: Multifunction Piano Fitness Rack Play Mat and Gym (2611-0121)",
+      "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-multifunction-piano-fitness-rack-play-mat-and-gym-2611-0121",
+      "published_at": "2026-12-30T11:35:47+00:00",
+      "document_type": "product_safety_alert_report_recall",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     }
+    ]
    }
   },
   {
@@ -391,10 +559,193 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 18,
-    "by_class": {},
+    "today": 20,
+    "window": 37,
+    "by_class": {
+     "routine": 18,
+     "high": 2
+    },
     "items": [
+     {
+      "title": "H.R. 11474 (IH) - Real-time Enforcement and Verification for Ethical AI Labeling Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11474ih",
+      "published_at": "2026-12-30T15:34:04+00:00",
+      "document_type": "bill",
+      "stage": "legislative_document_published",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "H.R. 11573 (IH) - PRC Military and Human Rights Capital Markets Sanctions Act of 2026",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11573ih",
+      "published_at": "2026-12-30T15:34:02+00:00",
+      "document_type": "bill",
+      "stage": "legislative_document_published",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "H.R. 11490 (IH) - Keep Kids in School Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11490ih",
+      "published_at": "2026-12-30T15:43:13+00:00",
+      "document_type": "bill",
+      "stage": "legislative_document_published",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "H.R. 11418 (IH) - Alternatives to Guardianship Education Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11418ih",
+      "published_at": "2026-12-30T15:34:05+00:00",
+      "document_type": "bill",
+      "stage": "legislative_document_published",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "H.R. 11588 (IH) - Biomass Clean Energy Tax Credit Clarification Act of 2026",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11588ih",
+      "published_at": "2026-12-30T15:34:04+00:00",
+      "document_type": "bill",
+      "stage": "legislative_document_published",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "H.R. 11611 (IH) - Fast Records for Veterans Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11611ih",
+      "published_at": "2026-12-30T15:34:04+00:00",
+      "document_type": "bill",
+      "stage": "legislative_document_published",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "H.R. 11478 (IH) - Strengthening Civics Education Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11478ih",
+      "published_at": "2026-12-30T15:34:04+00:00",
+      "document_type": "bill",
+      "stage": "legislative_document_published",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "H.R. 11416 (IH) - Lily’s Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11416ih",
+      "published_at": "2026-12-30T15:34:04+00:00",
+      "document_type": "bill",
+      "stage": "legislative_document_published",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "H.R. 11479 (IH) - Better Earning, Eating, Farming Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11479ih",
+      "published_at": "2026-12-30T15:34:04+00:00",
+      "document_type": "bill",
+      "stage": "legislative_document_published",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "H.R. 11417 (IH) - Reauthorizing and Equipping States to Provide Outreach and Needed behavioral health services Delivery Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11417ih",
+      "published_at": "2026-12-30T15:34:04+00:00",
+      "document_type": "bill",
+      "stage": "legislative_document_published",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "H.R. 11607 (IH) - Transparency in Grant Review Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11607ih",
+      "published_at": "2026-12-30T15:34:03+00:00",
+      "document_type": "bill",
+      "stage": "legislative_document_published",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "H.R. 11608 (IH) - Keep Physicians Serving Patients Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11608ih",
+      "published_at": "2026-12-30T15:34:03+00:00",
+      "document_type": "bill",
+      "stage": "legislative_document_published",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "H.R. 11494 (IH) - Modern Steel Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11494ih",
+      "published_at": "2026-12-30T15:34:03+00:00",
+      "document_type": "bill",
+      "stage": "legislative_document_published",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "H.R. 11597 (IH) - Heat Equipment Awareness and Training Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11597ih",
+      "published_at": "2026-12-30T15:34:03+00:00",
+      "document_type": "bill",
+      "stage": "legislative_document_published",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "H.R. 11595 (IH) - Extending Oversight of Critical Minerals Procurement Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11595ih",
+      "published_at": "2026-12-30T15:34:02+00:00",
+      "document_type": "bill",
+      "stage": "legislative_document_published",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "H.R. 11475 (IH) - Cady Housh and Gemesha Thomas Student Suicide Prevention Act of 2026",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11475ih",
+      "published_at": "2026-12-30T15:34:02+00:00",
+      "document_type": "bill",
+      "stage": "legislative_document_published",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "H.R. 11594 (IH) - To direct the Secretary of Defense to publish a Department-wide best practices guide for individuals seeking to establish and operate a Family Child Care home on a military installation, and for other purposes.",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11594ih",
+      "published_at": "2026-12-30T15:34:02+00:00",
+      "document_type": "bill",
+      "stage": "legislative_document_published",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "H.R. 11584 (IH) - Transparent Leadership Act of 2026",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11584ih",
+      "published_at": "2026-12-30T15:34:02+00:00",
+      "document_type": "bill",
+      "stage": "legislative_document_published",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "H.R. 11582 (IH) - SNAP Staffing Flexibility Act of 2026",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11582ih",
+      "published_at": "2026-12-30T15:34:02+00:00",
+      "document_type": "bill",
+      "stage": "legislative_document_published",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "H.R. 11606 (IH) - To amend the Internal Revenue Code of 1986 to exclude from gross income any gain from the involuntary conversion of a principal residence.",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11606ih",
+      "published_at": "2026-12-30T15:34:02+00:00",
+      "document_type": "bill",
+      "stage": "legislative_document_published",
+      "new": true,
+      "cls": "routine"
+     },
      {
       "title": "H.R. 231 (RH) - Colorado River Basin System Conservation Extension Act of 2025",
       "url": "https://www.govinfo.gov/app/details/BILLS-119hr231rh",
@@ -480,78 +831,6 @@
       "title": "H.R. 5497 (RH) - Apostle Islands National Park and Preserve Act",
       "url": "https://www.govinfo.gov/app/details/BILLS-119hr5497rh",
       "published_at": "2026-12-29T07:47:00+00:00",
-      "document_type": "bill",
-      "stage": "legislative_document_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "H.R. 9779 (RH) - Hands Off Our Boca Chica Beach Act of 2026",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr9779rh",
-      "published_at": "2026-12-29T07:46:00+00:00",
-      "document_type": "bill",
-      "stage": "legislative_document_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "H.R. 8954 (RH) - Tribal Regulatory Reform Implementation Act of 2026",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr8954rh",
-      "published_at": "2026-12-29T07:46:00+00:00",
-      "document_type": "bill",
-      "stage": "legislative_document_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "H.R. 9590 (RH) - Study and Assessment of Future Ecosystems for Manatees Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr9590rh",
-      "published_at": "2026-12-29T07:46:00+00:00",
-      "document_type": "bill",
-      "stage": "legislative_document_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "H.R. 9621 (RH) - Northwest Endangered Salmon Predation Prevention Act of 2026",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr9621rh",
-      "published_at": "2026-12-29T07:46:00+00:00",
-      "document_type": "bill",
-      "stage": "legislative_document_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "H.R. 7269 (RH) - Helping Our People Act of 2026",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr7269rh",
-      "published_at": "2026-12-29T07:46:00+00:00",
-      "document_type": "bill",
-      "stage": "legislative_document_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "H.R. 9504 (RH) - Tax Exempt Hospital Transparency Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr9504rh",
-      "published_at": "2026-12-29T07:46:00+00:00",
-      "document_type": "bill",
-      "stage": "legislative_document_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "H.R. 11487 (IH) - Securing AI for Electric Grid Resilience, Innovation, and Defense Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11487ih",
-      "published_at": "2026-12-29T02:50:00+00:00",
-      "document_type": "bill",
-      "stage": "legislative_document_published",
-      "new": false,
-      "cls": "routine"
-     },
-     {
-      "title": "H.R. 4912 (RH) - Rural Health Care Capital Access Act of 2006",
-      "url": "https://www.govinfo.gov/app/details/BILLS-109hr4912rh",
-      "published_at": "2026-12-27T18:32:00+00:00",
       "document_type": "bill",
       "stage": "legislative_document_published",
       "new": false,
@@ -683,10 +962,30 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 1,
-    "by_class": {},
+    "today": 2,
+    "window": 3,
+    "by_class": {
+     "routine": 2
+    },
     "items": [
+     {
+      "title": "S. Rept. 119-183",
+      "url": "https://www.govinfo.gov/app/details/CRPT-119srpt183",
+      "published_at": "2026-12-30T15:34:04+00:00",
+      "document_type": "committee_report",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "S. Rept. 119-182",
+      "url": "https://www.govinfo.gov/app/details/CRPT-119srpt182",
+      "published_at": "2026-12-30T15:34:04+00:00",
+      "document_type": "committee_report",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "routine"
+     },
      {
       "title": "H. Rept. 119-896",
       "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt896",
@@ -718,10 +1017,22 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 0,
-    "by_class": {},
-    "items": []
+    "today": 1,
+    "window": 1,
+    "by_class": {
+     "routine": 1
+    },
+    "items": [
+     {
+      "title": "Joint Declaration by the Shield of the Americas on Cuba",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/",
+      "published_at": "2026-12-30T18:18:17+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "routine"
+     }
+    ]
    }
   },
   {
@@ -1141,10 +1452,32 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 30,
-    "by_class": {},
+    "today": 14,
+    "window": 44,
+    "by_class": {
+     "docket": 7,
+     "high": 2,
+     "watch": 5
+    },
     "items": [
+     {
+      "title": "Fort Worth minor sex trafficking indictment expands with addition of twelfth defendant",
+      "url": "https://www.justice.gov/usao-ndtx/pr/fort-worth-minor-sex-trafficking-indictment-expands-addition-twelfth-defendant",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
+     {
+      "title": "Justice Department Challenges California Laws Restricting Federal Law Enforcement Operations",
+      "url": "https://www.justice.gov/opa/pr/justice-department-challenges-california-laws-restricting-federal-law-enforcement-operations",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
      {
       "title": "Lexington Trucking Company Owner Pleads to False Statements and $4.75 Million Shipping Invoice Fraud Scheme",
       "url": "https://www.justice.gov/usao-sc/pr/lexington-trucking-company-owner-pleads-false-statements-and-475-million-shipping",
@@ -1254,6 +1587,51 @@
       "cls": "high"
      },
      {
+      "title": "Massachusetts Man Admits Traveling to Albany for Illicit Sexual Conduct with a Minor",
+      "url": "https://www.justice.gov/usao-ndny/pr/massachusetts-man-admits-traveling-albany-illicit-sexual-conduct-minor",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "Homeland Security Task Force Investigation Leads to 8 Years in Prison For Member of Ulster County Drug Trafficking Organization",
+      "url": "https://www.justice.gov/usao-ndny/pr/homeland-security-task-force-investigation-leads-8-years-prison-member-ulster-county",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "Brooklyn Man Charged With Federal Crime Following Stabbing Attack on J Train",
+      "url": "https://www.justice.gov/usao-edny/pr/brooklyn-man-charged-federal-crime-following-stabbing-attack-j-train",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "Hundreds of Dogs to be Treated After Court Orders Iowa Dog Breeder to Obtain Attending Veterinarian",
+      "url": "https://www.justice.gov/usao-sdia/pr/hundreds-dogs-be-treated-after-court-orders-iowa-dog-breeder-obtain-attending",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "Portland Man Sentenced to 16 Years in Federal Prison for Assaulting Court Security Officer at Federal Courthouse",
+      "url": "https://www.justice.gov/usao-or/pr/portland-man-sentenced-16-years-federal-prison-assaulting-court-security-officer-federal",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
       "title": "Scott Man Sentenced to 10 Years in Prison and 15 Years of Federal Supervision for Transportation of a Minor Across State Lines for Unlawful Sexual Activity",
       "url": "https://www.justice.gov/usao-wdla/pr/scott-man-sentenced-10-years-prison-and-15-years-federal-supervision-transportation",
       "published_at": "2026-12-29T12:00:00+00:00",
@@ -1299,120 +1677,57 @@
       "cls": "watch"
      },
      {
-      "title": "Rapid City Man Sentenced to 4 Years in Federal Prison for Possession of Child Pornography",
-      "url": "https://www.justice.gov/usao-sd/pr/rapid-city-man-sentenced-4-years-federal-prison-possession-child-pornography",
-      "published_at": "2026-12-29T12:00:00+00:00",
+      "title": "Albany County Man Sentenced to 10 Years in Federal Prison for Possessing Child Pornography",
+      "url": "https://www.justice.gov/usao-ndny/pr/albany-county-man-sentenced-10-years-federal-prison-possessing-child-pornography",
+      "published_at": "2026-12-30T12:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
-      "new": false,
+      "new": true,
       "cls": "docket"
      },
      {
-      "title": "Manitowoc Man Sentenced to 23 Years in Federal Prison for Production of Child Pornography",
-      "url": "https://www.justice.gov/usao-edwi/pr/manitowoc-man-sentenced-23-years-federal-prison-production-child-pornography",
-      "published_at": "2026-12-29T12:00:00+00:00",
+      "title": "Operation Crossroads Yields Significant Arrests and Seizures of Firearms and Narcotics",
+      "url": "https://www.justice.gov/usao-ndny/pr/operation-crossroads-yields-significant-arrests-and-seizures-firearms-and-narcotics",
+      "published_at": "2026-12-30T12:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
-      "new": false,
+      "new": true,
       "cls": "docket"
      },
      {
-      "title": "Farmington Man Indicted for Possession of Fentanyl with Intent to Distribute",
-      "url": "https://www.justice.gov/usao-nh/pr/farmington-man-indicted-possession-fentanyl-intent-distribute",
-      "published_at": "2026-12-29T12:00:00+00:00",
+      "title": "Schenectady County Man Sentenced to 120 Months for Possession of Child Pornography",
+      "url": "https://www.justice.gov/usao-ndny/pr/schenectady-county-man-sentenced-120-months-possession-child-pornography",
+      "published_at": "2026-12-30T12:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
-      "new": false,
+      "new": true,
       "cls": "docket"
      },
      {
-      "title": "Panama City Felon Sentenced to 15 Years in Prison for Federal Drug Trafficking Crimes",
-      "url": "https://www.justice.gov/usao-ndfl/pr/panama-city-felon-sentenced-15-years-prison-federal-drug-trafficking-crimes",
-      "published_at": "2026-12-29T12:00:00+00:00",
+      "title": "Florida Man Pleads Guilty to Sexually Exploiting a Child Online While Working in Antarctica",
+      "url": "https://www.justice.gov/usao-mdfl/pr/florida-man-pleads-guilty-sexually-exploiting-child-online-while-working-antarctica",
+      "published_at": "2026-12-30T12:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
-      "new": false,
+      "new": true,
       "cls": "docket"
      },
      {
-      "title": "Hastings Man Sentenced to Prison for Second Federal Child Pornography Conviction",
-      "url": "https://www.justice.gov/usao-ne/pr/hastings-man-sentenced-prison-second-federal-child-pornography-conviction",
-      "published_at": "2026-12-28T12:00:00+00:00",
+      "title": "Florida Man Pleads Guilty to Sexually Exploiting a Child Online While Working in Antarctica",
+      "url": "https://www.justice.gov/opa/pr/florida-man-pleads-guilty-sexually-exploiting-child-online-while-working-antarctica",
+      "published_at": "2026-12-30T12:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
-      "new": false,
+      "new": true,
       "cls": "docket"
      },
      {
-      "title": "Omaha Woman Sentenced to 84 months for Receipt/Distribution and Possession of Child Pornography",
-      "url": "https://www.justice.gov/usao-ne/pr/omaha-woman-sentenced-84-months-receiptdistribution-and-possession-child-pornography",
-      "published_at": "2026-12-28T12:00:00+00:00",
+      "title": "Wichita man sentenced for methamphetamine trafficking",
+      "url": "https://www.justice.gov/usao-ks/pr/wichita-man-sentenced-methamphetamine-trafficking",
+      "published_at": "2026-12-30T12:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "docket"
-     },
-     {
-      "title": "Lincoln Woman Sentenced for Conspiracy to Distribute Fentanyl",
-      "url": "https://www.justice.gov/usao-ne/pr/lincoln-woman-sentenced-conspiracy-distribute-fentanyl",
-      "published_at": "2026-12-28T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "docket"
-     },
-     {
-      "title": "Omaha Man Sentenced to 180 months for Receipt and Distribution of Child Pornography",
-      "url": "https://www.justice.gov/usao-ne/pr/omaha-man-sentenced-180-months-receipt-and-distribution-child-pornography",
-      "published_at": "2026-12-28T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "docket"
-     },
-     {
-      "title": "Wilmington Man Indicted for Illegally Possessing Two Firearms",
-      "url": "https://www.justice.gov/usao-de/pr/wilmington-man-indicted-illegally-possessing-two-firearms",
-      "published_at": "2026-12-28T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "docket"
-     },
-     {
-      "title": "Winnebago Man Sentenced for Assault with a Dangerous Weapon and Intentional Child Abuse",
-      "url": "https://www.justice.gov/usao-ne/pr/winnebago-man-sentenced-assault-dangerous-weapon-and-intentional-child-abuse",
-      "published_at": "2026-12-28T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "docket"
-     },
-     {
-      "title": "Chinese National Pleads Guilty to Eluding Immigration Inspection",
-      "url": "https://www.justice.gov/usao-me/pr/chinese-national-pleads-guilty-eluding-immigration-inspection",
-      "published_at": "2026-12-28T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "docket"
-     },
-     {
-      "title": "Moline Man Sentenced to 8 Years in Prison for Escape and Firearm, Ammunition Charges",
-      "url": "https://www.justice.gov/usao-cdil/pr/moline-man-sentenced-8-years-prison-escape-and-firearm-ammunition-charges",
-      "published_at": "2026-12-28T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "docket"
-     },
-     {
-      "title": "District of Arizona Charged 192 Individuals for Immigration-Related Criminal Conduct Last Week",
-      "url": "https://www.justice.gov/usao-az/pr/district-arizona-charged-192-individuals-immigration-related-criminal-conduct-last-week",
-      "published_at": "2026-12-28T12:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
+      "new": true,
       "cls": "docket"
      }
     ]
@@ -1439,10 +1754,23 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 3,
-    "by_class": {},
+    "today": 3,
+    "window": 6,
+    "by_class": {
+     "watch": 1,
+     "docket": 1,
+     "high": 1
+    },
     "items": [
+     {
+      "title": "Justice Department Challenges California Laws Restricting Federal Law Enforcement Operations",
+      "url": "https://www.justice.gov/opa/pr/justice-department-challenges-california-laws-restricting-federal-law-enforcement-operations",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
      {
       "title": "Justice Department Secures Revocation of U.S. Citizenship of Convicted Cuban Spy",
       "url": "https://www.justice.gov/opa/pr/justice-department-secures-revocation-us-citizenship-convicted-cuban-spy",
@@ -1462,6 +1790,15 @@
       "cls": "high"
      },
      {
+      "title": "Hundreds of Dogs to be Treated After Court Orders Iowa Dog Breeder to Obtain Attending Veterinarian",
+      "url": "https://www.justice.gov/opa/pr/hundreds-dogs-be-treated-after-court-orders-iowa-dog-breeder-obtain-attending-veterinarian",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
       "title": "Venezuelan Businessman with Ties to Maduro Regime Arrested by Homeland Security Task Force on Money Laundering Charges Involving Venezuelan Food Contracts and Oil",
       "url": "https://www.justice.gov/opa/pr/venezuelan-businessman-ties-maduro-regime-arrested-homeland-security-task-force-money",
       "published_at": "2026-12-29T12:00:00+00:00",
@@ -1469,6 +1806,15 @@
       "stage": "requires_semantic_review",
       "new": false,
       "cls": "watch"
+     },
+     {
+      "title": "Florida Man Pleads Guilty to Sexually Exploiting a Child Online While Working in Antarctica",
+      "url": "https://www.justice.gov/opa/pr/florida-man-pleads-guilty-sexually-exploiting-child-online-while-working-antarctica",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "docket"
      }
     ]
    }
@@ -1621,10 +1967,22 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 0,
-    "by_class": {},
-    "items": []
+    "today": 1,
+    "window": 1,
+    "by_class": {
+     "noise": 1
+    },
+    "items": [
+     {
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "published_at": "2026-12-30T19:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "noise"
+     }
+    ]
    }
   },
   {
@@ -1712,9 +2070,11 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 1,
-    "by_class": {},
+    "today": 1,
+    "window": 2,
+    "by_class": {
+     "noise": 1
+    },
     "items": [
      {
       "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
@@ -1724,6 +2084,15 @@
       "stage": "requires_semantic_review",
       "new": false,
       "cls": "watch"
+     },
+     {
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "published_at": "2026-12-30T19:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "noise"
      }
     ]
    }
@@ -2899,10 +3268,21 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 1,
-    "by_class": {},
+    "today": 1,
+    "window": 2,
+    "by_class": {
+     "routine": 1
+    },
     "items": [
+     {
+      "title": "OCC Reports Third Quarter 2026 Bank Trading Revenue",
+      "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-120.html",
+      "published_at": "2026-12-30T18:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "routine"
+     },
      {
       "title": "OCC Issues Final Rule on the Bank Appeals Process",
       "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-119.html",
@@ -3220,9 +3600,18 @@
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
     "today": 0,
-    "window": 2,
+    "window": 3,
     "by_class": {},
     "items": [
+     {
+      "title": "The Original Sandwich King Issues a Voluntary Recall Due to Undeclared Sesame and Egg Allergens",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/original-sandwich-king-issues-voluntary-recall-due-undeclared-sesame-and-egg-allergens",
+      "published_at": "2026-12-29T16:35:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "high"
+     },
      {
       "title": "South Asian Food Inc. Issues Alert on Uneviscerated “Dry Silver Pomfret”",
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
@@ -3400,9 +3789,11 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 39,
-    "by_class": {},
+    "today": 1,
+    "window": 37,
+    "by_class": {
+     "watch": 1
+    },
     "items": [
      {
       "title": "FDA approves drug to reduce triglycerides in adults with familial chylomicronemia syndrome",
@@ -3558,6 +3949,15 @@
       "cls": "high"
      },
      {
+      "title": "July 23-24, 2026: Meeting of the Pharmacy Compounding Advisory Committee - 07/23/2026",
+      "url": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026",
+      "published_at": "2026-12-30T06:11:03+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
       "title": "Registered Outsourcing Facilities",
       "url": "http://www.fda.gov/drugs/human-drug-compounding/registered-outsourcing-facilities",
       "published_at": "2026-12-29T19:13:47+00:00",
@@ -3660,15 +4060,6 @@
       "title": "October - December 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
       "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/october-december-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda",
       "published_at": "2026-12-28T16:47:17+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "April - June 2022 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
-      "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/april-june-2022-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
-      "published_at": "2026-12-28T16:46:37+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -4067,10 +4458,39 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 3,
-    "by_class": {},
+    "today": 3,
+    "window": 6,
+    "by_class": {
+     "routine": 3
+    },
     "items": [
+     {
+      "title": "US Department of Labor awards $2M to provide employment, training to individuals displaced by layoffs, plant closures in Massachusetts",
+      "url": "http://www.dol.gov/newsroom/releases/eta/eta20261230",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "US Department of Labor, Trade Representative request review of alleged workers’ rights violations at Mexican furniture production facility",
+      "url": "http://www.dol.gov/newsroom/releases/ilab/ilab20261230",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "US Department of Labor, Trade Representative request review of alleged worker rights violations at Mexican beverage manufacturing facility",
+      "url": "http://www.dol.gov/newsroom/releases/ilab/ilab20261230-0",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "routine"
+     },
      {
       "title": "US Department of Labor announces final rule to clarify joint employer status under federal wage, hour laws",
       "url": "http://www.dol.gov/newsroom/releases/whd/whd20261228",
@@ -4677,9 +5097,54 @@
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
     "today": 0,
-    "window": 2,
+    "window": 7,
     "by_class": {},
     "items": [
+     {
+      "title": "Factsheet on the 20th anniversary of Bulgaria's membership in the European Union",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2923",
+      "published_at": "2026-12-29T23:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "Video Message by President von der Leyen on the 20th anniversary of Romania's membership in the European Union",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2907",
+      "published_at": "2026-12-29T23:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "Factsheet on the 20th anniversary of Romania's membership in the European Union",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2924",
+      "published_at": "2026-12-29T23:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "Commission marks 20 years of EU membership for Bulgaria and Romania",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2913",
+      "published_at": "2026-12-29T23:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "routine"
+     },
+     {
+      "title": "Video Message by President von der Leyen on the 20th anniversary of Bulgaria's membership in the European Union",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2908",
+      "published_at": "2026-12-29T23:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "routine"
+     },
      {
       "title": "Statement by President von der Leyen on Cuba",
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928",
@@ -5383,10 +5848,22 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 0,
-    "by_class": {},
-    "items": []
+    "today": 1,
+    "window": 1,
+    "by_class": {
+     "watch": 1
+    },
+    "items": [
+     {
+      "title": "Monetary developments in the euro area: November 2026",
+      "url": "https://www.ecb.europa.eu//press/stats/md/html/ecb.md2611~4939064c48.en.html",
+      "published_at": "2026-12-30T09:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     }
+    ]
    }
   },
   {
@@ -6711,10 +7188,22 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 0,
-    "by_class": {},
-    "items": []
+    "today": 1,
+    "window": 1,
+    "by_class": {
+     "routine": 1
+    },
+    "items": [
+     {
+      "title": "Canada Gazette - Part II, December 30, 2026, volume 160, number 26",
+      "url": "https://gazette.gc.ca/rp-pr/p2/2026/2026-12-30/html/index-eng.html",
+      "published_at": "2026-12-30T14:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "routine"
+     }
+    ]
    }
   },
   {
@@ -8172,10 +8661,10 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 2,
-    "window": 28,
+    "today": 5,
+    "window": 31,
     "by_class": {
-     "watch": 2
+     "watch": 5
     },
     "items": [
      {
@@ -8276,6 +8765,33 @@
       "stage": "requires_semantic_review",
       "new": false,
       "cls": "high"
+     },
+     {
+      "title": "RBI releases the Financial Stability Report, December 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
+      "published_at": "2026-12-30T16:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "Treasury Bills: Full Auction Result",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64287",
+      "published_at": "2026-12-30T14:45:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64286",
+      "published_at": "2026-12-30T14:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
      },
      {
       "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 30, 2026",
@@ -8416,15 +8932,6 @@
       "title": "Overseas Direct Investment for October 2026",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64258",
       "published_at": "2026-12-28T11:00:00+00:00",
-      "document_type": "official_announcement",
-      "stage": "requires_semantic_review",
-      "new": false,
-      "cls": "watch"
-     },
-     {
-      "title": "Money Market Operations as on December 24, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64257",
-      "published_at": "2026-12-28T09:00:00+00:00",
       "document_type": "official_announcement",
       "stage": "requires_semantic_review",
       "new": false,
@@ -9222,10 +9729,22 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 0,
-    "by_class": {},
-    "items": []
+    "today": 1,
+    "window": 1,
+    "by_class": {
+     "watch": 1
+    },
+    "items": [
+     {
+      "title": "Foreign exchange transactions in January 2027",
+      "url": "https://www.norges-bank.no/en/news-events/news/Press-releases/2026/2026-12-30-fx/",
+      "published_at": "2026-12-30T09:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     }
+    ]
    }
   },
   {
@@ -9271,10 +9790,39 @@
    "exception": "",
    "checked_at": "2026-12-27T07:17:59.818740+00:00",
    "parsed": {
-    "today": 0,
-    "window": 1,
-    "by_class": {},
+    "today": 3,
+    "window": 4,
+    "by_class": {
+     "watch": 3
+    },
     "items": [
+     {
+      "title": "Announcement of auction – New 10-year Federal bond issue",
+      "url": "https://www.bundesbank.de/en/press/press-releases/federal-securities/announcement-of-auction-new-10-year-federal-bond-issue-945144",
+      "published_at": "2026-12-30T09:30:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "Announcement of auction – Reopening of Federal Treasury notes",
+      "url": "https://www.bundesbank.de/en/press/press-releases/federal-securities/announcement-of-auction-reopening-of-federal-treasury-notes-945142",
+      "published_at": "2026-12-30T09:00:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
+     {
+      "title": "Invitation to bid – Federal Treasury discount paper (Bubills)",
+      "url": "https://www.bundesbank.de/en/press/press-releases/federal-securities/invitation-to-bid-federal-treasury-discount-paper-bubills--945136",
+      "published_at": "2026-12-30T08:30:00+00:00",
+      "document_type": "official_announcement",
+      "stage": "requires_semantic_review",
+      "new": true,
+      "cls": "watch"
+     },
      {
       "title": "Announcement – Federal Treasury discount paper (Bubills) |",
       "url": "https://www.bundesbank.de/en/press/press-releases/federal-securities/announcement-federal-treasury-discount-paper-bubills--1020212",
@@ -9623,17 +10171,166 @@
   }
  ],
  "parsed_today": {
-  "count": 4,
+  "count": 67,
   "by_source": {
-   "in-rbi-cc71120b98": 2,
+   "us-govinfo-bills": 20,
+   "us-doj-b3d27e1dc3": 13,
+   "uk-govuk-product_safety_alert_report_recall": 9,
+   "in-rbi-cc71120b98": 5,
+   "us-doj-e05071794d": 3,
+   "us-dol-99f477805a": 3,
+   "de-bundesbank-027ac4024f": 3,
+   "hk-hkma-public-press": 2,
+   "us-govinfo-crpt": 2,
    "uk-govuk-decision": 1,
-   "jp-boj-d488538690": 1
+   "us-white-house-0691096d16": 1,
+   "us-fed-a12cd46677": 1,
+   "us-fed-97656cefc7": 1,
+   "us-occ-6f63126133": 1,
+   "us-fda-5696b24295": 1,
+   "eu-ecb-fb5fd59aed": 1,
+   "ca-gazette-2d47daa483": 1,
+   "jp-boj-d488538690": 1,
+   "no-norges-5079edc79e": 1
   },
   "by_class": {
-   "high": 2,
-   "watch": 2
+   "watch": 19,
+   "high": 16,
+   "routine": 26,
+   "docket": 7,
+   "noise": 2
   },
   "items": [
+   {
+    "title": "H.R. 11474 (IH) - Real-time Enforcement and Verification for Ethical AI Labeling Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11474ih",
+    "published_at": "2026-12-30T15:34:04+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "high",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11573 (IH) - PRC Military and Human Rights Capital Markets Sanctions Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11573ih",
+    "published_at": "2026-12-30T15:34:02+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "high",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "Fort Worth minor sex trafficking indictment expands with addition of twelfth defendant",
+    "url": "https://www.justice.gov/usao-ndtx/pr/fort-worth-minor-sex-trafficking-indictment-expands-addition-twelfth-defendant",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Justice Department Challenges California Laws Restricting Federal Law Enforcement Operations",
+    "url": "https://www.justice.gov/opa/pr/justice-department-challenges-california-laws-restricting-federal-law-enforcement-operations",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Product Recall: Sram Rockshox Zeb Front Suspension Forks (2612-0170)",
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-sram-rockshox-zeb-front-suspension-forks-2612-0170",
+    "published_at": "2026-12-30T11:53:07+00:00",
+    "document_type": "product_safety_alert_report_recall",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "uk-govuk-product_safety_alert_report_recall"
+   },
+   {
+    "title": "Product Recall: Next Character Lilo and Stitch Raincoat (2612-0228)",
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-next-character-lilo-and-stitch-raincoat-2612-0228",
+    "published_at": "2026-12-30T11:51:56+00:00",
+    "document_type": "product_safety_alert_report_recall",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "uk-govuk-product_safety_alert_report_recall"
+   },
+   {
+    "title": "Product Recall: ChillBeam Glowmad Vision Portable LED Light (2612-0226)",
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-chillbeam-glowmad-vision-portable-led-light-2612-0226",
+    "published_at": "2026-12-30T11:50:36+00:00",
+    "document_type": "product_safety_alert_report_recall",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "uk-govuk-product_safety_alert_report_recall"
+   },
+   {
+    "title": "Product Recall: Vevor Retractable Baby Gates (2612-0220)",
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-vevor-retractable-baby-gates-2612-0220",
+    "published_at": "2026-12-30T11:49:07+00:00",
+    "document_type": "product_safety_alert_report_recall",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "uk-govuk-product_safety_alert_report_recall"
+   },
+   {
+    "title": "Product Recall: Journey Rapid GO 10,000mAh Wireless Kickstand Power Bank (2612-0219)",
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-journey-rapid-go-10000mah-wireless-kickstand-power-bank-2612-0219",
+    "published_at": "2026-12-30T11:47:21+00:00",
+    "document_type": "product_safety_alert_report_recall",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "uk-govuk-product_safety_alert_report_recall"
+   },
+   {
+    "title": "Product Recall: Brightsupply Ltd Small Portable Juicer (2612-0204)",
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-brightsupply-ltd-small-portable-juicer-2612-0204",
+    "published_at": "2026-12-30T11:43:58+00:00",
+    "document_type": "product_safety_alert_report_recall",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "uk-govuk-product_safety_alert_report_recall"
+   },
+   {
+    "title": "Product Recall: Beeway Swim Vest sold via Amazon (2612-0113)",
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-beeway-swim-vest-sold-via-amazon-2612-0113",
+    "published_at": "2026-12-30T11:42:41+00:00",
+    "document_type": "product_safety_alert_report_recall",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "uk-govuk-product_safety_alert_report_recall"
+   },
+   {
+    "title": "Product Recall: 32 Degrees Heated Socks sold exclusively by Costco (2612-0096)",
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-32-degrees-heated-socks-sold-exclusively-by-costco-2612-0096",
+    "published_at": "2026-12-30T11:41:04+00:00",
+    "document_type": "product_safety_alert_report_recall",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "uk-govuk-product_safety_alert_report_recall"
+   },
+   {
+    "title": "Product Recall: Multifunction Piano Fitness Rack Play Mat and Gym (2611-0121)",
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-multifunction-piano-fitness-rack-play-mat-and-gym-2611-0121",
+    "published_at": "2026-12-30T11:35:47+00:00",
+    "document_type": "product_safety_alert_report_recall",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "high",
+    "source": "uk-govuk-product_safety_alert_report_recall"
+   },
    {
     "title": "Medical devices given exceptional use authorisations",
     "url": "https://www.gov.uk/government/publications/medical-devices-given-exceptional-use-authorisations",
@@ -9655,6 +10352,96 @@
     "source": "jp-boj-d488538690"
    },
    {
+    "title": "RBI releases the Financial Stability Report, December 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
+    "published_at": "2026-12-30T16:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "in-rbi-cc71120b98"
+   },
+   {
+    "title": "Treasury Bills: Full Auction Result",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64287",
+    "published_at": "2026-12-30T14:45:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "in-rbi-cc71120b98"
+   },
+   {
+    "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64286",
+    "published_at": "2026-12-30T14:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "in-rbi-cc71120b98"
+   },
+   {
+    "title": "Massachusetts Man Admits Traveling to Albany for Illicit Sexual Conduct with a Minor",
+    "url": "https://www.justice.gov/usao-ndny/pr/massachusetts-man-admits-traveling-albany-illicit-sexual-conduct-minor",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Homeland Security Task Force Investigation Leads to 8 Years in Prison For Member of Ulster County Drug Trafficking Organization",
+    "url": "https://www.justice.gov/usao-ndny/pr/homeland-security-task-force-investigation-leads-8-years-prison-member-ulster-county",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Brooklyn Man Charged With Federal Crime Following Stabbing Attack on J Train",
+    "url": "https://www.justice.gov/usao-edny/pr/brooklyn-man-charged-federal-crime-following-stabbing-attack-j-train",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Hundreds of Dogs to be Treated After Court Orders Iowa Dog Breeder to Obtain Attending Veterinarian",
+    "url": "https://www.justice.gov/usao-sdia/pr/hundreds-dogs-be-treated-after-court-orders-iowa-dog-breeder-obtain-attending",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Portland Man Sentenced to 16 Years in Federal Prison for Assaulting Court Security Officer at Federal Courthouse",
+    "url": "https://www.justice.gov/usao-or/pr/portland-man-sentenced-16-years-federal-prison-assaulting-court-security-officer-federal",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Hundreds of Dogs to be Treated After Court Orders Iowa Dog Breeder to Obtain Attending Veterinarian",
+    "url": "https://www.justice.gov/opa/pr/hundreds-dogs-be-treated-after-court-orders-iowa-dog-breeder-obtain-attending-veterinarian",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-doj-e05071794d"
+   },
+   {
     "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 30, 2026",
     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64285",
     "published_at": "2026-12-30T10:20:00+00:00",
@@ -9665,6 +10452,26 @@
     "source": "in-rbi-cc71120b98"
    },
    {
+    "title": "Announcement of auction – New 10-year Federal bond issue",
+    "url": "https://www.bundesbank.de/en/press/press-releases/federal-securities/announcement-of-auction-new-10-year-federal-bond-issue-945144",
+    "published_at": "2026-12-30T09:30:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "de-bundesbank-027ac4024f"
+   },
+   {
+    "title": "Monetary developments in the euro area: November 2026",
+    "url": "https://www.ecb.europa.eu//press/stats/md/html/ecb.md2611~4939064c48.en.html",
+    "published_at": "2026-12-30T09:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "eu-ecb-fb5fd59aed"
+   },
+   {
     "title": "Money Market Operations as on December 29, 2026",
     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64284",
     "published_at": "2026-12-30T09:00:00+00:00",
@@ -9673,88 +10480,1022 @@
     "new": true,
     "cls": "watch",
     "source": "in-rbi-cc71120b98"
+   },
+   {
+    "title": "Foreign exchange transactions in January 2027",
+    "url": "https://www.norges-bank.no/en/news-events/news/Press-releases/2026/2026-12-30-fx/",
+    "published_at": "2026-12-30T09:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "no-norges-5079edc79e"
+   },
+   {
+    "title": "Announcement of auction – Reopening of Federal Treasury notes",
+    "url": "https://www.bundesbank.de/en/press/press-releases/federal-securities/announcement-of-auction-reopening-of-federal-treasury-notes-945142",
+    "published_at": "2026-12-30T09:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "de-bundesbank-027ac4024f"
+   },
+   {
+    "title": "Invitation to bid – Federal Treasury discount paper (Bubills)",
+    "url": "https://www.bundesbank.de/en/press/press-releases/federal-securities/invitation-to-bid-federal-treasury-discount-paper-bubills--945136",
+    "published_at": "2026-12-30T08:30:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "de-bundesbank-027ac4024f"
+   },
+   {
+    "title": "July 23-24, 2026: Meeting of the Pharmacy Compounding Advisory Committee - 07/23/2026",
+    "url": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026",
+    "published_at": "2026-12-30T06:11:03+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "us-fda-5696b24295"
+   },
+   {
+    "title": "Joint Task Force on A.I.-driven Cyber Risks releases public resources to enhance cyber resilience",
+    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261230-3/",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "hk-hkma-public-press"
+   },
+   {
+    "title": "HKMA Bulletin (Issue 03/2026)",
+    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261230-4/",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "watch",
+    "source": "hk-hkma-public-press"
+   },
+   {
+    "title": "Joint Declaration by the Shield of the Americas on Cuba",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/",
+    "published_at": "2026-12-30T18:18:17+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "routine",
+    "source": "us-white-house-0691096d16"
+   },
+   {
+    "title": "OCC Reports Third Quarter 2026 Bank Trading Revenue",
+    "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-120.html",
+    "published_at": "2026-12-30T18:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "routine",
+    "source": "us-occ-6f63126133"
+   },
+   {
+    "title": "H.R. 11490 (IH) - Keep Kids in School Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11490ih",
+    "published_at": "2026-12-30T15:43:13+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11418 (IH) - Alternatives to Guardianship Education Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11418ih",
+    "published_at": "2026-12-30T15:34:05+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11588 (IH) - Biomass Clean Energy Tax Credit Clarification Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11588ih",
+    "published_at": "2026-12-30T15:34:04+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11611 (IH) - Fast Records for Veterans Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11611ih",
+    "published_at": "2026-12-30T15:34:04+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11478 (IH) - Strengthening Civics Education Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11478ih",
+    "published_at": "2026-12-30T15:34:04+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11416 (IH) - Lily’s Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11416ih",
+    "published_at": "2026-12-30T15:34:04+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11479 (IH) - Better Earning, Eating, Farming Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11479ih",
+    "published_at": "2026-12-30T15:34:04+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11417 (IH) - Reauthorizing and Equipping States to Provide Outreach and Needed behavioral health services Delivery Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11417ih",
+    "published_at": "2026-12-30T15:34:04+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "S. Rept. 119-183",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119srpt183",
+    "published_at": "2026-12-30T15:34:04+00:00",
+    "document_type": "committee_report",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-crpt"
+   },
+   {
+    "title": "S. Rept. 119-182",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119srpt182",
+    "published_at": "2026-12-30T15:34:04+00:00",
+    "document_type": "committee_report",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-crpt"
+   },
+   {
+    "title": "H.R. 11607 (IH) - Transparency in Grant Review Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11607ih",
+    "published_at": "2026-12-30T15:34:03+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11608 (IH) - Keep Physicians Serving Patients Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11608ih",
+    "published_at": "2026-12-30T15:34:03+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11494 (IH) - Modern Steel Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11494ih",
+    "published_at": "2026-12-30T15:34:03+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11597 (IH) - Heat Equipment Awareness and Training Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11597ih",
+    "published_at": "2026-12-30T15:34:03+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11595 (IH) - Extending Oversight of Critical Minerals Procurement Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11595ih",
+    "published_at": "2026-12-30T15:34:02+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11475 (IH) - Cady Housh and Gemesha Thomas Student Suicide Prevention Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11475ih",
+    "published_at": "2026-12-30T15:34:02+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11594 (IH) - To direct the Secretary of Defense to publish a Department-wide best practices guide for individuals seeking to establish and operate a Family Child Care home on a military installation, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11594ih",
+    "published_at": "2026-12-30T15:34:02+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11584 (IH) - Transparent Leadership Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11584ih",
+    "published_at": "2026-12-30T15:34:02+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11582 (IH) - SNAP Staffing Flexibility Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11582ih",
+    "published_at": "2026-12-30T15:34:02+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "H.R. 11606 (IH) - To amend the Internal Revenue Code of 1986 to exclude from gross income any gain from the involuntary conversion of a principal residence.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11606ih",
+    "published_at": "2026-12-30T15:34:02+00:00",
+    "document_type": "bill",
+    "stage": "legislative_document_published",
+    "new": true,
+    "cls": "routine",
+    "source": "us-govinfo-bills"
+   },
+   {
+    "title": "Canada Gazette - Part II, December 30, 2026, volume 160, number 26",
+    "url": "https://gazette.gc.ca/rp-pr/p2/2026/2026-12-30/html/index-eng.html",
+    "published_at": "2026-12-30T14:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "routine",
+    "source": "ca-gazette-2d47daa483"
+   },
+   {
+    "title": "US Department of Labor awards $2M to provide employment, training to individuals displaced by layoffs, plant closures in Massachusetts",
+    "url": "http://www.dol.gov/newsroom/releases/eta/eta20261230",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "routine",
+    "source": "us-dol-99f477805a"
+   },
+   {
+    "title": "US Department of Labor, Trade Representative request review of alleged workers’ rights violations at Mexican furniture production facility",
+    "url": "http://www.dol.gov/newsroom/releases/ilab/ilab20261230",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "routine",
+    "source": "us-dol-99f477805a"
+   },
+   {
+    "title": "US Department of Labor, Trade Representative request review of alleged worker rights violations at Mexican beverage manufacturing facility",
+    "url": "http://www.dol.gov/newsroom/releases/ilab/ilab20261230-0",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "routine",
+    "source": "us-dol-99f477805a"
+   },
+   {
+    "title": "Albany County Man Sentenced to 10 Years in Federal Prison for Possessing Child Pornography",
+    "url": "https://www.justice.gov/usao-ndny/pr/albany-county-man-sentenced-10-years-federal-prison-possessing-child-pornography",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "docket",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Operation Crossroads Yields Significant Arrests and Seizures of Firearms and Narcotics",
+    "url": "https://www.justice.gov/usao-ndny/pr/operation-crossroads-yields-significant-arrests-and-seizures-firearms-and-narcotics",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "docket",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Schenectady County Man Sentenced to 120 Months for Possession of Child Pornography",
+    "url": "https://www.justice.gov/usao-ndny/pr/schenectady-county-man-sentenced-120-months-possession-child-pornography",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "docket",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Florida Man Pleads Guilty to Sexually Exploiting a Child Online While Working in Antarctica",
+    "url": "https://www.justice.gov/usao-mdfl/pr/florida-man-pleads-guilty-sexually-exploiting-child-online-while-working-antarctica",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "docket",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Florida Man Pleads Guilty to Sexually Exploiting a Child Online While Working in Antarctica",
+    "url": "https://www.justice.gov/opa/pr/florida-man-pleads-guilty-sexually-exploiting-child-online-while-working-antarctica",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "docket",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Wichita man sentenced for methamphetamine trafficking",
+    "url": "https://www.justice.gov/usao-ks/pr/wichita-man-sentenced-methamphetamine-trafficking",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "docket",
+    "source": "us-doj-b3d27e1dc3"
+   },
+   {
+    "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+    "published_at": "2026-12-30T19:00:00+00:00",
+    "document_type": "official_announcement",
+    "stage": "requires_semantic_review",
+    "new": true,
+    "cls": "noise",
+    "source": "us-fed-a12cd46677"
    }
   ]
  },
  "new_today": {
-  "count": 8,
+  "count": 74,
   "by_source": {
-   "us-doj-b3d27e1dc3": 2,
-   "in-rbi-cc71120b98": 2,
-   "uk-govuk-government_response": 1,
+   "us-govinfo-bills": 20,
+   "us-doj-b3d27e1dc3": 14,
+   "uk-govuk-product_safety_alert_report_recall": 9,
+   "eu-commission-07d4f58ccf": 5,
+   "us-itc-index": 3,
+   "us-dol-99f477805a": 3,
+   "in-rbi-cc71120b98": 3,
+   "de-bundesbank-027ac4024f": 3,
+   "hk-hkma-public-press": 2,
+   "us-govinfo-crpt": 2,
+   "us-white-house-0691096d16": 1,
+   "us-doj-e05071794d": 1,
+   "us-fed-a12cd46677": 1,
    "us-occ-6f63126133": 1,
    "us-fda-2cdcdcca63": 1,
-   "jp-boj-d488538690": 1
+   "us-fda-5696b24295": 1,
+   "eu-ecb-fb5fd59aed": 1,
+   "ca-gazette-2d47daa483": 1,
+   "cn-state-council-index": 1,
+   "no-norges-5079edc79e": 1
   },
   "by_class": {
-   "routine": 2,
-   "high": 3,
-   "watch": 3
+   "watch": 17,
+   "high": 14,
+   "routine": 35,
+   "docket": 7,
+   "noise": 1
   },
   "headlines": [
    {
-    "title": "Payment and Settlement Statistics (Nov.)",
-    "url": "http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf",
-    "published_at": "2026-12-30T02:00:00+00:00",
-    "source": "jp-boj-d488538690",
-    "issuer": "Bank of Japan",
+    "title": "H.R. 11474 (IH) - Real-time Enforcement and Verification for Ethical AI Labeling Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11474ih",
+    "published_at": "2026-12-30T15:34:04+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
     "cls": "high"
    },
    {
-    "title": "Lexington Trucking Company Owner Pleads to False Statements and $4.75 Million Shipping Invoice Fraud Scheme",
-    "url": "https://www.justice.gov/usao-sc/pr/lexington-trucking-company-owner-pleads-false-statements-and-475-million-shipping",
-    "published_at": "2026-12-29T12:00:00+00:00",
+    "title": "H.R. 11573 (IH) - PRC Military and Human Rights Capital Markets Sanctions Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11573ih",
+    "published_at": "2026-12-30T15:34:02+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "high"
+   },
+   {
+    "title": "Justice Department Challenges California Laws Restricting Federal Law Enforcement Operations",
+    "url": "https://www.justice.gov/opa/pr/justice-department-challenges-california-laws-restricting-federal-law-enforcement-operations",
+    "published_at": "2026-12-30T12:00:00+00:00",
     "source": "us-doj-b3d27e1dc3",
     "issuer": "Department of Justice",
     "cls": "high"
    },
    {
-    "title": "Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush",
-    "url": "https://www.justice.gov/usao-nh/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush",
-    "published_at": "2026-12-28T12:00:00+00:00",
+    "title": "Fort Worth minor sex trafficking indictment expands with addition of twelfth defendant",
+    "url": "https://www.justice.gov/usao-ndtx/pr/fort-worth-minor-sex-trafficking-indictment-expands-addition-twelfth-defendant",
+    "published_at": "2026-12-30T12:00:00+00:00",
     "source": "us-doj-b3d27e1dc3",
     "issuer": "Department of Justice",
     "cls": "high"
    },
    {
-    "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 30, 2026",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64285",
-    "published_at": "2026-12-30T10:20:00+00:00",
-    "source": "in-rbi-cc71120b98",
-    "issuer": "Reserve Bank of India",
-    "cls": "watch"
+    "title": "Product Recall: Sram Rockshox Zeb Front Suspension Forks (2612-0170)",
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-sram-rockshox-zeb-front-suspension-forks-2612-0170",
+    "published_at": "2026-12-30T11:53:07+00:00",
+    "source": "uk-govuk-product_safety_alert_report_recall",
+    "issuer": "Office for Product Safety and Standards",
+    "cls": "high"
    },
    {
-    "title": "Money Market Operations as on December 29, 2026",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64284",
-    "published_at": "2026-12-30T09:00:00+00:00",
-    "source": "in-rbi-cc71120b98",
-    "issuer": "Reserve Bank of India",
-    "cls": "watch"
+    "title": "Product Recall: Next Character Lilo and Stitch Raincoat (2612-0228)",
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-next-character-lilo-and-stitch-raincoat-2612-0228",
+    "published_at": "2026-12-30T11:51:56+00:00",
+    "source": "uk-govuk-product_safety_alert_report_recall",
+    "issuer": "Office for Product Safety and Standards",
+    "cls": "high"
    },
    {
-    "title": "Novacab S.A.P.I. de C.V. Expands Recalls of Multiple Cake Products Because of Possible Health Risk",
-    "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-expands-recalls-multiple-cake-products-because-possible-health-risk",
-    "published_at": "2026-12-28T17:47:00+00:00",
+    "title": "Product Recall: ChillBeam Glowmad Vision Portable LED Light (2612-0226)",
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-chillbeam-glowmad-vision-portable-led-light-2612-0226",
+    "published_at": "2026-12-30T11:50:36+00:00",
+    "source": "uk-govuk-product_safety_alert_report_recall",
+    "issuer": "Office for Product Safety and Standards",
+    "cls": "high"
+   },
+   {
+    "title": "Product Recall: Vevor Retractable Baby Gates (2612-0220)",
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-vevor-retractable-baby-gates-2612-0220",
+    "published_at": "2026-12-30T11:49:07+00:00",
+    "source": "uk-govuk-product_safety_alert_report_recall",
+    "issuer": "Office for Product Safety and Standards",
+    "cls": "high"
+   },
+   {
+    "title": "Product Recall: Journey Rapid GO 10,000mAh Wireless Kickstand Power Bank (2612-0219)",
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-journey-rapid-go-10000mah-wireless-kickstand-power-bank-2612-0219",
+    "published_at": "2026-12-30T11:47:21+00:00",
+    "source": "uk-govuk-product_safety_alert_report_recall",
+    "issuer": "Office for Product Safety and Standards",
+    "cls": "high"
+   },
+   {
+    "title": "Product Recall: Brightsupply Ltd Small Portable Juicer (2612-0204)",
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-brightsupply-ltd-small-portable-juicer-2612-0204",
+    "published_at": "2026-12-30T11:43:58+00:00",
+    "source": "uk-govuk-product_safety_alert_report_recall",
+    "issuer": "Office for Product Safety and Standards",
+    "cls": "high"
+   },
+   {
+    "title": "Product Recall: Beeway Swim Vest sold via Amazon (2612-0113)",
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-beeway-swim-vest-sold-via-amazon-2612-0113",
+    "published_at": "2026-12-30T11:42:41+00:00",
+    "source": "uk-govuk-product_safety_alert_report_recall",
+    "issuer": "Office for Product Safety and Standards",
+    "cls": "high"
+   },
+   {
+    "title": "Product Recall: 32 Degrees Heated Socks sold exclusively by Costco (2612-0096)",
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-32-degrees-heated-socks-sold-exclusively-by-costco-2612-0096",
+    "published_at": "2026-12-30T11:41:04+00:00",
+    "source": "uk-govuk-product_safety_alert_report_recall",
+    "issuer": "Office for Product Safety and Standards",
+    "cls": "high"
+   },
+   {
+    "title": "Product Recall: Multifunction Piano Fitness Rack Play Mat and Gym (2611-0121)",
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-multifunction-piano-fitness-rack-play-mat-and-gym-2611-0121",
+    "published_at": "2026-12-30T11:35:47+00:00",
+    "source": "uk-govuk-product_safety_alert_report_recall",
+    "issuer": "Office for Product Safety and Standards",
+    "cls": "high"
+   },
+   {
+    "title": "The Original Sandwich King Issues a Voluntary Recall Due to Undeclared Sesame and Egg Allergens",
+    "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/original-sandwich-king-issues-voluntary-recall-due-undeclared-sesame-and-egg-allergens",
+    "published_at": "2026-12-29T16:35:00+00:00",
     "source": "us-fda-2cdcdcca63",
     "issuer": "Food and Drug Administration — Food Safety Recalls",
+    "cls": "high"
+   },
+   {
+    "title": "RBI releases the Financial Stability Report, December 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
+    "published_at": "2026-12-30T16:00:00+00:00",
+    "source": "in-rbi-cc71120b98",
+    "issuer": "Reserve Bank of India",
     "cls": "watch"
    },
    {
-    "title": "UK Government position on US strikes on Cuba: 29 December",
-    "url": "https://www.gov.uk/government/news/uk-government-position-on-us-strikes-on-cuba-29-december",
-    "published_at": "2026-12-29T21:45:00+00:00",
-    "source": "uk-govuk-government_response",
-    "issuer": "Foreign, Commonwealth & Development Office",
+    "title": "Treasury Bills: Full Auction Result",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64287",
+    "published_at": "2026-12-30T14:45:00+00:00",
+    "source": "in-rbi-cc71120b98",
+    "issuer": "Reserve Bank of India",
+    "cls": "watch"
+   },
+   {
+    "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64286",
+    "published_at": "2026-12-30T14:00:00+00:00",
+    "source": "in-rbi-cc71120b98",
+    "issuer": "Reserve Bank of India",
+    "cls": "watch"
+   },
+   {
+    "title": "Portland Man Sentenced to 16 Years in Federal Prison for Assaulting Court Security Officer at Federal Courthouse",
+    "url": "https://www.justice.gov/usao-or/pr/portland-man-sentenced-16-years-federal-prison-assaulting-court-security-officer-federal",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "watch"
+   },
+   {
+    "title": "Hundreds of Dogs to be Treated After Court Orders Iowa Dog Breeder to Obtain Attending Veterinarian",
+    "url": "https://www.justice.gov/usao-sdia/pr/hundreds-dogs-be-treated-after-court-orders-iowa-dog-breeder-obtain-attending",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "watch"
+   },
+   {
+    "title": "Brooklyn Man Charged With Federal Crime Following Stabbing Attack on J Train",
+    "url": "https://www.justice.gov/usao-edny/pr/brooklyn-man-charged-federal-crime-following-stabbing-attack-j-train",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "watch"
+   },
+   {
+    "title": "Homeland Security Task Force Investigation Leads to 8 Years in Prison For Member of Ulster County Drug Trafficking Organization",
+    "url": "https://www.justice.gov/usao-ndny/pr/homeland-security-task-force-investigation-leads-8-years-prison-member-ulster-county",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "watch"
+   },
+   {
+    "title": "Massachusetts Man Admits Traveling to Albany for Illicit Sexual Conduct with a Minor",
+    "url": "https://www.justice.gov/usao-ndny/pr/massachusetts-man-admits-traveling-albany-illicit-sexual-conduct-minor",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "watch"
+   },
+   {
+    "title": "Hundreds of Dogs to be Treated After Court Orders Iowa Dog Breeder to Obtain Attending Veterinarian",
+    "url": "https://www.justice.gov/opa/pr/hundreds-dogs-be-treated-after-court-orders-iowa-dog-breeder-obtain-attending-veterinarian",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "source": "us-doj-e05071794d",
+    "issuer": "Department of Justice — RSS Feed",
+    "cls": "watch"
+   },
+   {
+    "title": "Announcement of auction – New 10-year Federal bond issue",
+    "url": "https://www.bundesbank.de/en/press/press-releases/federal-securities/announcement-of-auction-new-10-year-federal-bond-issue-945144",
+    "published_at": "2026-12-30T09:30:00+00:00",
+    "source": "de-bundesbank-027ac4024f",
+    "issuer": "Deutsche Bundesbank",
+    "cls": "watch"
+   },
+   {
+    "title": "Monetary developments in the euro area: November 2026",
+    "url": "https://www.ecb.europa.eu//press/stats/md/html/ecb.md2611~4939064c48.en.html",
+    "published_at": "2026-12-30T09:00:00+00:00",
+    "source": "eu-ecb-fb5fd59aed",
+    "issuer": "European Central Bank — Statistical press releases",
+    "cls": "watch"
+   },
+   {
+    "title": "Foreign exchange transactions in January 2027",
+    "url": "https://www.norges-bank.no/en/news-events/news/Press-releases/2026/2026-12-30-fx/",
+    "published_at": "2026-12-30T09:00:00+00:00",
+    "source": "no-norges-5079edc79e",
+    "issuer": "Norges Bank",
+    "cls": "watch"
+   },
+   {
+    "title": "Announcement of auction – Reopening of Federal Treasury notes",
+    "url": "https://www.bundesbank.de/en/press/press-releases/federal-securities/announcement-of-auction-reopening-of-federal-treasury-notes-945142",
+    "published_at": "2026-12-30T09:00:00+00:00",
+    "source": "de-bundesbank-027ac4024f",
+    "issuer": "Deutsche Bundesbank",
+    "cls": "watch"
+   },
+   {
+    "title": "Invitation to bid – Federal Treasury discount paper (Bubills)",
+    "url": "https://www.bundesbank.de/en/press/press-releases/federal-securities/invitation-to-bid-federal-treasury-discount-paper-bubills--945136",
+    "published_at": "2026-12-30T08:30:00+00:00",
+    "source": "de-bundesbank-027ac4024f",
+    "issuer": "Deutsche Bundesbank",
+    "cls": "watch"
+   },
+   {
+    "title": "July 23-24, 2026: Meeting of the Pharmacy Compounding Advisory Committee - 07/23/2026",
+    "url": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026",
+    "published_at": "2026-12-30T06:11:03+00:00",
+    "source": "us-fda-5696b24295",
+    "issuer": "Food and Drug Administration — What's New: Drugs",
+    "cls": "watch"
+   },
+   {
+    "title": "HKMA Bulletin (Issue 03/2026)",
+    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261230-4/",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "source": "hk-hkma-public-press",
+    "issuer": "Hong Kong Monetary Authority",
+    "cls": "watch"
+   },
+   {
+    "title": "Joint Task Force on A.I.-driven Cyber Risks releases public resources to enhance cyber resilience",
+    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261230-3/",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "source": "hk-hkma-public-press",
+    "issuer": "Hong Kong Monetary Authority",
+    "cls": "watch"
+   },
+   {
+    "title": "Joint Declaration by the Shield of the Americas on Cuba",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/",
+    "published_at": "2026-12-30T18:18:17+00:00",
+    "source": "us-white-house-0691096d16",
+    "issuer": "White House presidential actions",
     "cls": "routine"
    },
    {
-    "title": "OCC Issues Final Rule on the Bank Appeals Process",
-    "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-119.html",
-    "published_at": "2026-12-29T21:00:00+00:00",
+    "title": "OCC Reports Third Quarter 2026 Bank Trading Revenue",
+    "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-120.html",
+    "published_at": "2026-12-30T18:00:00+00:00",
     "source": "us-occ-6f63126133",
     "issuer": "Office of the Comptroller of the Currency",
     "cls": "routine"
+   },
+   {
+    "title": "H.R. 11490 (IH) - Keep Kids in School Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11490ih",
+    "published_at": "2026-12-30T15:43:13+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11418 (IH) - Alternatives to Guardianship Education Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11418ih",
+    "published_at": "2026-12-30T15:34:05+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11417 (IH) - Reauthorizing and Equipping States to Provide Outreach and Needed behavioral health services Delivery Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11417ih",
+    "published_at": "2026-12-30T15:34:04+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11479 (IH) - Better Earning, Eating, Farming Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11479ih",
+    "published_at": "2026-12-30T15:34:04+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11416 (IH) - Lily’s Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11416ih",
+    "published_at": "2026-12-30T15:34:04+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11478 (IH) - Strengthening Civics Education Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11478ih",
+    "published_at": "2026-12-30T15:34:04+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11611 (IH) - Fast Records for Veterans Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11611ih",
+    "published_at": "2026-12-30T15:34:04+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11588 (IH) - Biomass Clean Energy Tax Credit Clarification Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11588ih",
+    "published_at": "2026-12-30T15:34:04+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "S. Rept. 119-182",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119srpt182",
+    "published_at": "2026-12-30T15:34:04+00:00",
+    "source": "us-govinfo-crpt",
+    "issuer": "Congressional Reports",
+    "cls": "routine"
+   },
+   {
+    "title": "S. Rept. 119-183",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119srpt183",
+    "published_at": "2026-12-30T15:34:04+00:00",
+    "source": "us-govinfo-crpt",
+    "issuer": "Congressional Reports",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11597 (IH) - Heat Equipment Awareness and Training Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11597ih",
+    "published_at": "2026-12-30T15:34:03+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11494 (IH) - Modern Steel Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11494ih",
+    "published_at": "2026-12-30T15:34:03+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11608 (IH) - Keep Physicians Serving Patients Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11608ih",
+    "published_at": "2026-12-30T15:34:03+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11607 (IH) - Transparency in Grant Review Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11607ih",
+    "published_at": "2026-12-30T15:34:03+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11606 (IH) - To amend the Internal Revenue Code of 1986 to exclude from gross income any gain from the involuntary conversion of a principal residence.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11606ih",
+    "published_at": "2026-12-30T15:34:02+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11582 (IH) - SNAP Staffing Flexibility Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11582ih",
+    "published_at": "2026-12-30T15:34:02+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11584 (IH) - Transparent Leadership Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11584ih",
+    "published_at": "2026-12-30T15:34:02+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11594 (IH) - To direct the Secretary of Defense to publish a Department-wide best practices guide for individuals seeking to establish and operate a Family Child Care home on a military installation, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11594ih",
+    "published_at": "2026-12-30T15:34:02+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11475 (IH) - Cady Housh and Gemesha Thomas Student Suicide Prevention Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11475ih",
+    "published_at": "2026-12-30T15:34:02+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "H.R. 11595 (IH) - Extending Oversight of Critical Minerals Procurement Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11595ih",
+    "published_at": "2026-12-30T15:34:02+00:00",
+    "source": "us-govinfo-bills",
+    "issuer": "Congressional Bills",
+    "cls": "routine"
+   },
+   {
+    "title": "Canada Gazette - Part II, December 30, 2026, volume 160, number 26",
+    "url": "https://gazette.gc.ca/rp-pr/p2/2026/2026-12-30/html/index-eng.html",
+    "published_at": "2026-12-30T14:00:00+00:00",
+    "source": "ca-gazette-2d47daa483",
+    "issuer": "Canada Gazette — Canada Gazette PII RSS Feed",
+    "cls": "routine"
+   },
+   {
+    "title": "US Department of Labor, Trade Representative request review of alleged worker rights violations at Mexican beverage manufacturing facility",
+    "url": "http://www.dol.gov/newsroom/releases/ilab/ilab20261230-0",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "source": "us-dol-99f477805a",
+    "issuer": "Department of Labor",
+    "cls": "routine"
+   },
+   {
+    "title": "US Department of Labor, Trade Representative request review of alleged workers’ rights violations at Mexican furniture production facility",
+    "url": "http://www.dol.gov/newsroom/releases/ilab/ilab20261230",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "source": "us-dol-99f477805a",
+    "issuer": "Department of Labor",
+    "cls": "routine"
+   },
+   {
+    "title": "US Department of Labor awards $2M to provide employment, training to individuals displaced by layoffs, plant closures in Massachusetts",
+    "url": "http://www.dol.gov/newsroom/releases/eta/eta20261230",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "source": "us-dol-99f477805a",
+    "issuer": "Department of Labor",
+    "cls": "routine"
+   },
+   {
+    "title": "Video Message by President von der Leyen on the 20th anniversary of Bulgaria's membership in the European Union",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2908",
+    "published_at": "2026-12-29T23:00:00+00:00",
+    "source": "eu-commission-07d4f58ccf",
+    "issuer": "European Commission press and decisions",
+    "cls": "routine"
+   },
+   {
+    "title": "Commission marks 20 years of EU membership for Bulgaria and Romania",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2913",
+    "published_at": "2026-12-29T23:00:00+00:00",
+    "source": "eu-commission-07d4f58ccf",
+    "issuer": "European Commission press and decisions",
+    "cls": "routine"
+   },
+   {
+    "title": "Factsheet on the 20th anniversary of Romania's membership in the European Union",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2924",
+    "published_at": "2026-12-29T23:00:00+00:00",
+    "source": "eu-commission-07d4f58ccf",
+    "issuer": "European Commission press and decisions",
+    "cls": "routine"
+   },
+   {
+    "title": "Video Message by President von der Leyen on the 20th anniversary of Romania's membership in the European Union",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2907",
+    "published_at": "2026-12-29T23:00:00+00:00",
+    "source": "eu-commission-07d4f58ccf",
+    "issuer": "European Commission press and decisions",
+    "cls": "routine"
+   },
+   {
+    "title": "Factsheet on the 20th anniversary of Bulgaria's membership in the European Union",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2923",
+    "published_at": "2026-12-29T23:00:00+00:00",
+    "source": "eu-commission-07d4f58ccf",
+    "issuer": "European Commission press and decisions",
+    "cls": "routine"
+   },
+   {
+    "title": "USITC Institutes Section 337 Investigation of Certain Secondary Batteries, Products Containing the Same, and Components Thereof",
+    "url": "https://www.usitc.gov/press_room/news_release/2026/er1230_69735.htm",
+    "published_at": "",
+    "source": "us-itc-index",
+    "issuer": "United States International Trade Commission",
+    "cls": "routine"
+   },
+   {
+    "title": "USITC Institutes Section 337 Investigation of Certain Quick Disconnect Devices, Products Containing the Same, and Components Thereof",
+    "url": "https://www.usitc.gov/press_room/news_release/2026/er1230_69733.htm",
+    "published_at": "",
+    "source": "us-itc-index",
+    "issuer": "United States International Trade Commission",
+    "cls": "routine"
+   },
+   {
+    "title": "USITC Votes to Continue Investigations on Shopping Carts and Parts Thereof from China",
+    "url": "https://www.usitc.gov/press_room/news_release/2026/er1230_69725.htm",
+    "published_at": "",
+    "source": "us-itc-index",
+    "issuer": "United States International Trade Commission",
+    "cls": "routine"
+   },
+   {
+    "title": "China issues regulations on implementation of Counter-Espionage Law",
+    "url": "https://english.www.gov.cn/policies/latestreleases/202612/30/content_WS6b351360c6d00ca5f9a0f296.html",
+    "published_at": "",
+    "source": "cn-state-council-index",
+    "issuer": "State Council of China policies",
+    "cls": "routine"
+   },
+   {
+    "title": "Illegal Alien from Belize Charged With Illegally Possessing Firearm After Shooting a Woman Multiple Times in Southern Nevada",
+    "url": "https://www.justice.gov/usao-nv/pr/illegal-alien-belize-charged-illegally-possessing-firearm-after-shooting-woman-multiple",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "docket"
+   },
+   {
+    "title": "Wichita man sentenced for methamphetamine trafficking",
+    "url": "https://www.justice.gov/usao-ks/pr/wichita-man-sentenced-methamphetamine-trafficking",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "docket"
+   },
+   {
+    "title": "Florida Man Pleads Guilty to Sexually Exploiting a Child Online While Working in Antarctica",
+    "url": "https://www.justice.gov/opa/pr/florida-man-pleads-guilty-sexually-exploiting-child-online-while-working-antarctica",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "docket"
+   },
+   {
+    "title": "Florida Man Pleads Guilty to Sexually Exploiting a Child Online While Working in Antarctica",
+    "url": "https://www.justice.gov/usao-mdfl/pr/florida-man-pleads-guilty-sexually-exploiting-child-online-while-working-antarctica",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "docket"
+   },
+   {
+    "title": "Schenectady County Man Sentenced to 120 Months for Possession of Child Pornography",
+    "url": "https://www.justice.gov/usao-ndny/pr/schenectady-county-man-sentenced-120-months-possession-child-pornography",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "docket"
+   },
+   {
+    "title": "Operation Crossroads Yields Significant Arrests and Seizures of Firearms and Narcotics",
+    "url": "https://www.justice.gov/usao-ndny/pr/operation-crossroads-yields-significant-arrests-and-seizures-firearms-and-narcotics",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "docket"
+   },
+   {
+    "title": "Albany County Man Sentenced to 10 Years in Federal Prison for Possessing Child Pornography",
+    "url": "https://www.justice.gov/usao-ndny/pr/albany-county-man-sentenced-10-years-federal-prison-possessing-child-pornography",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "source": "us-doj-b3d27e1dc3",
+    "issuer": "Department of Justice",
+    "cls": "docket"
+   },
+   {
+    "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+    "published_at": "2026-12-30T19:00:00+00:00",
+    "source": "us-fed-a12cd46677",
+    "issuer": "Federal Reserve Board",
+    "cls": "noise"
    }
   ]
  },
