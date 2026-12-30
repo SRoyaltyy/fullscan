@@ -1,12 +1,12 @@
-# Finviz Daily Digest — 2026-12-28
+# Finviz Daily Digest — 2026-12-29
 
-_Generated 2026-12-29T03:19:32.561865-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
+_Generated 2026-12-30T02:59:48.336281-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
 
 ## Major indices (live quote page)
 
-- **S&P 500 (SPY)**: Six-Figure Salary, Six-Figure Debt: Advising Gen Z's HENRYs
-- **Nasdaq-100 (QQQ)**: Six-Figure Salary, Six-Figure Debt: Advising Gen Z's HENRYs
-- **Dow Jones (DIA)**: S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage -  BE, NVDA, ASML, AAPL, IONQ In Focus
+- **S&P 500 (SPY)**: S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google's Gemini -  NVDA, GOOG, SBUX, SPCX, COIN In Focus
+- **Nasdaq-100 (QQQ)**: QQQ Is Ending 2026 Up 10% - Martin Varsavsky Explains How The Fund Delivered 4.6x Returns In 9 Years
+- **Dow Jones (DIA)**: S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google's Gemini -  NVDA, GOOG, SBUX, SPCX, COIN In Focus
 - **Russell 2000 (IWM)**: Small-cap ETF comparison: costs, returns, and 2027 outlook
 
 ## High-signal ticker digests (ranked)
