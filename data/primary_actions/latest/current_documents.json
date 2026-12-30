@@ -1,5 +1,159 @@
 [
   {
+    "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 30, 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64285",
+    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64285",
+    "published_at": "2026-12-30T10:20:00+00:00",
+    "published_raw": "Wed, 30 Dec 2026 10:20:00",
+    "summary": "Tenor 14-day Notified Amount (in ₹ crore) 1,50,000 Total amount of bids received (in ₹ crore) 84,625 Amount allotted (in ₹ crore) 84,625 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.01 Partial Allotment Percentage of bids received at cut off rate (%) NA Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1807",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Reserve Bank of India",
+      "jurisdiction": "IN",
+      "family": "monetary_and_supervisory"
+    },
+    "primary_source_id": "in-rbi-cc71120b98",
+    "n": 18849,
+    "first_seen": "2026-12-30T07:56:42.562919+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
+    "source_ids": [
+      "in-rbi-cc71120b98"
+    ]
+  },
+  {
+    "title": "Money Market Operations as on December 29, 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64284",
+    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64284",
+    "published_at": "2026-12-30T09:00:00+00:00",
+    "published_raw": "Wed, 30 Dec 2026 09:00:00",
+    "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 6,60,377.97 5.94 4.80-8.40 I. Call Money 15,970.49 5.99 4.80-6.10 II. Triparty Repo 4,70,534.05 5.90 5.70-6.03 III. Market Repo 1,64,513.78 6.00 5.25-6.30 IV. Repo in Corporate Bond 9,359.65 7.00 6.55-8.40 B. Term Segment I. Notice Money ** 479.80 5.97 5.70-6.05 II. Term Money @@ 123.00 - 6.20-6.85 III. Triparty Repo 4,015.00 6.24 5.85-6.30 IV. Market Repo 1,674.87 6.32 6.15-6.50 V. Repo in Corporate Bond 0.00 - - RBI OPERATIONS @ --> RBI OPERATIONS @ --> RBI Operations @ Auction Date Tenor (Days) Maturity Date Amount Current Rate / Cut off Rate C. Liquidity Adjustment Facility (LAF), Marginal Standing Facility (MSF) & Standing Deposit Facility (SDF) I. Today's Operations 1. Fixed Rate 2. Variable Rate & (a) Repo Operation (b) Reverse Repo Operation 3. MSF # Tue, 29/12/2026 1 Wed, 30/12/2026 45.00 6.25 4. SDF Δ# Tue, 29/12/2026 1 Wed, 30/12/2026 1,60,134.00 5.75 5. Net liquidity injected from today's operations [injection (+)/absorption (-)]* -1,60,089.00 II. Outstanding Operations 1. Fixed Rate 2. Variable Rate & (a) Repo Operati",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Reserve Bank of India",
+      "jurisdiction": "IN",
+      "family": "monetary_and_supervisory"
+    },
+    "primary_source_id": "in-rbi-cc71120b98",
+    "n": 18850,
+    "first_seen": "2026-12-30T07:56:42.562919+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
+    "source_ids": [
+      "in-rbi-cc71120b98"
+    ]
+  },
+  {
+    "title": "Medical devices given exceptional use authorisations",
+    "url": "https://www.gov.uk/government/publications/medical-devices-given-exceptional-use-authorisations",
+    "native_id": "/government/publications/medical-devices-given-exceptional-use-authorisations",
+    "published_at": "2026-12-30T07:44:44+00:00",
+    "published_raw": "2026-12-30T07:44:44Z",
+    "document_type": "decision",
+    "issuer": "Medicines and Healthcare products Regulatory Agency",
+    "issuer_ids": [
+      "uk-gov:medicines-and-healthcare-products-regulatory-agency"
+    ],
+    "summary": "List of manufacturers and their medical devices granted an exemption by MHRA. The list also includes manufacturers whose exemption expired or was cancelled.",
+    "source_metadata": {
+      "document_type": "decision",
+      "document_stage": "decision_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Medicines and Healthcare products Regulatory Agency",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-decision",
+    "n": 6834,
+    "first_seen": "2026-10-27T18:43:32.673853+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Payment and Settlement Statistics (Nov.)",
+    "url": "http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf",
+    "native_id": "http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf",
+    "published_at": "2026-12-30T02:00:00+00:00",
+    "published_raw": "Wed, 30 Dec 2026 11:00:00 +0900",
+    "summary": "",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Bank of Japan",
+      "jurisdiction": "JP",
+      "family": "monetary_operations"
+    },
+    "primary_source_id": "jp-boj-d488538690",
+    "n": 18851,
+    "first_seen": "2026-12-30T07:56:42.562919+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
+    "source_ids": [
+      "jp-boj-d488538690"
+    ]
+  },
+  {
+    "title": "UK Government position on US strikes on Cuba: 29 December",
+    "url": "https://www.gov.uk/government/news/uk-government-position-on-us-strikes-on-cuba-29-december",
+    "native_id": "/government/news/uk-government-position-on-us-strikes-on-cuba-29-december",
+    "published_at": "2026-12-29T21:45:00+00:00",
+    "published_raw": "2026-12-29T21:45:00Z",
+    "document_type": "government_response",
+    "issuer": "Foreign, Commonwealth & Development Office",
+    "issuer_ids": [
+      "uk-gov:foreign-commonwealth-development-office"
+    ],
+    "summary": "The UK Government has set out its position following US military strikes on Cuba on 28 December.",
+    "source_metadata": {
+      "document_type": "government_response",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Foreign, Commonwealth & Development Office",
+      "jurisdiction": "UK",
+      "family": "typed_government_documents"
+    },
+    "primary_source_id": "uk-govuk-government_response",
+    "n": 18844,
+    "first_seen": "2026-12-30T07:56:42.562919+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
+    "source_ids": [
+      "uk-govuk-government_response"
+    ]
+  },
+  {
+    "title": "OCC Issues Final Rule on the Bank Appeals Process",
+    "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-119.html",
+    "native_id": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-119.html",
+    "published_at": "2026-12-29T21:00:00+00:00",
+    "published_raw": "29 Dec 2026 16:00:00 -0500",
+    "summary": "The Office of the Comptroller of the Currency (OCC) today announced a final rule to revise the procedures and policies for appeals by OCC-supervised entities of material supervisory determinations.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Office of the Comptroller of the Currency",
+      "jurisdiction": "US",
+      "family": "financial_enforcement"
+    },
+    "primary_source_id": "us-occ-6f63126133",
+    "n": 18847,
+    "first_seen": "2026-12-30T07:56:42.562919+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
+    "source_ids": [
+      "us-occ-6f63126133"
+    ]
+  },
+  {
     "title": "FDA approves drug to reduce triglycerides in adults with familial chylomicronemia syndrome",
     "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-reduce-triglycerides-adults-familial-chylomicronemia-syndrome",
     "native_id": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-reduce-triglycerides-adults-familial-chylomicronemia-syndrome",
@@ -42,7 +196,7 @@
     "primary_source_id": "us-fda-03f7703006",
     "n": 18815,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-fda-03f7703006"
     ]
@@ -90,7 +244,7 @@
     "primary_source_id": "in-rbi-cc71120b98",
     "n": 18823,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "in-rbi-cc71120b98"
     ]
@@ -138,7 +292,7 @@
     "primary_source_id": "in-rbi-cc71120b98",
     "n": 18824,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "in-rbi-cc71120b98"
     ]
@@ -186,7 +340,7 @@
     "primary_source_id": "in-rbi-cc71120b98",
     "n": 18825,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "in-rbi-cc71120b98"
     ]
@@ -210,7 +364,7 @@
     "primary_source_id": "us-fed-a383ca0d09",
     "n": 18795,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-fed-97656cefc7",
       "us-fed-a383ca0d09"
@@ -307,7 +461,7 @@
     "primary_source_id": "in-rbi-cc71120b98",
     "n": 18826,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "in-rbi-cc71120b98"
     ]
@@ -403,7 +557,7 @@
     "primary_source_id": "in-rbi-cc71120b98",
     "n": 18827,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "in-rbi-cc71120b98"
     ]
@@ -571,7 +725,7 @@
     "primary_source_id": "us-fda-5696b24295",
     "n": 1398,
     "first_seen": "2026-10-15T10:17:11.133023+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-fda-03f7703006",
       "us-fda-5696b24295"
@@ -668,7 +822,7 @@
     "primary_source_id": "us-ftc-df73e297e1",
     "n": 18778,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-ftc-df73e297e1"
     ]
@@ -697,7 +851,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 8068,
     "first_seen": "2026-11-02T22:20:55.750782+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -721,7 +875,7 @@
     "primary_source_id": "in-rbi-cc71120b98",
     "n": 18828,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "in-rbi-cc71120b98"
     ]
@@ -745,7 +899,7 @@
     "primary_source_id": "in-rbi-cc71120b98",
     "n": 18829,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "in-rbi-cc71120b98"
     ]
@@ -769,7 +923,7 @@
     "primary_source_id": "us-fda-03f7703006",
     "n": 1413,
     "first_seen": "2026-10-15T10:17:11.133023+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-fda-03f7703006"
     ]
@@ -793,7 +947,7 @@
     "primary_source_id": "us-fda-03f7703006",
     "n": 18816,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-fda-03f7703006"
     ]
@@ -817,7 +971,7 @@
     "primary_source_id": "us-fda-03f7703006",
     "n": 18817,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-fda-03f7703006"
     ]
@@ -841,7 +995,7 @@
     "primary_source_id": "in-rbi-738b09bded",
     "n": 18839,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "in-rbi-738b09bded"
     ]
@@ -865,7 +1019,7 @@
     "primary_source_id": "in-rbi-738b09bded",
     "n": 18838,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "in-rbi-738b09bded"
     ]
@@ -889,7 +1043,7 @@
     "primary_source_id": "in-rbi-738b09bded",
     "n": 18837,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "in-rbi-738b09bded"
     ]
@@ -913,7 +1067,7 @@
     "primary_source_id": "in-rbi-738b09bded",
     "n": 18836,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "in-rbi-738b09bded"
     ]
@@ -937,7 +1091,7 @@
     "primary_source_id": "in-rbi-738b09bded",
     "n": 18835,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "in-rbi-738b09bded"
     ]
@@ -961,7 +1115,7 @@
     "primary_source_id": "in-rbi-738b09bded",
     "n": 18834,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "in-rbi-738b09bded"
     ]
@@ -985,7 +1139,7 @@
     "primary_source_id": "in-rbi-738b09bded",
     "n": 18833,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "in-rbi-738b09bded"
     ]
@@ -1009,7 +1163,7 @@
     "primary_source_id": "in-rbi-cc71120b98",
     "n": 18830,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "in-rbi-cc71120b98"
     ]
@@ -1033,7 +1187,7 @@
     "primary_source_id": "in-rbi-738b09bded",
     "n": 18840,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "in-rbi-738b09bded"
     ]
@@ -1081,7 +1235,7 @@
     "primary_source_id": "in-rbi-738b09bded",
     "n": 18841,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "in-rbi-738b09bded"
     ]
@@ -1129,7 +1283,7 @@
     "primary_source_id": "in-rbi-738b09bded",
     "n": 18842,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "in-rbi-738b09bded"
     ]
@@ -1153,7 +1307,7 @@
     "primary_source_id": "us-fda-03f7703006",
     "n": 18818,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-fda-03f7703006"
     ]
@@ -1182,9 +1336,33 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 3303,
     "first_seen": "2026-10-16T10:36:18.842579+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "uk-govuk-decision"
+    ]
+  },
+  {
+    "title": "Lexington Trucking Company Owner Pleads to False Statements and $4.75 Million Shipping Invoice Fraud Scheme",
+    "url": "https://www.justice.gov/usao-sc/pr/lexington-trucking-company-owner-pleads-false-statements-and-475-million-shipping",
+    "native_id": "https://www.justice.gov/usao-sc/pr/lexington-trucking-company-owner-pleads-false-statements-and-475-million-shipping",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "published_raw": "Tue, 29 Dec 2026 12:00:00 +0000",
+    "summary": "",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Department of Justice",
+      "jurisdiction": "US",
+      "family": "judicial_and_enforcement"
+    },
+    "primary_source_id": "us-doj-b3d27e1dc3",
+    "n": 18845,
+    "first_seen": "2026-12-30T07:56:42.562919+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
+    "source_ids": [
+      "us-doj-b3d27e1dc3"
     ]
   },
   {
@@ -1230,7 +1408,7 @@
     "primary_source_id": "us-doj-b3d27e1dc3",
     "n": 18792,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-doj-b3d27e1dc3"
     ]
@@ -1254,7 +1432,7 @@
     "primary_source_id": "us-doj-b3d27e1dc3",
     "n": 18791,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-doj-b3d27e1dc3"
     ]
@@ -1278,7 +1456,7 @@
     "primary_source_id": "us-doj-b3d27e1dc3",
     "n": 18790,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-doj-b3d27e1dc3"
     ]
@@ -1302,7 +1480,7 @@
     "primary_source_id": "us-doj-b3d27e1dc3",
     "n": 18789,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-doj-b3d27e1dc3",
       "us-doj-e05071794d"
@@ -1327,7 +1505,7 @@
     "primary_source_id": "us-doj-b3d27e1dc3",
     "n": 18788,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-doj-b3d27e1dc3",
       "us-doj-e05071794d"
@@ -1352,7 +1530,7 @@
     "primary_source_id": "us-doj-b3d27e1dc3",
     "n": 18787,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-doj-b3d27e1dc3"
     ]
@@ -1376,7 +1554,7 @@
     "primary_source_id": "us-doj-b3d27e1dc3",
     "n": 18786,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-doj-b3d27e1dc3"
     ]
@@ -1400,7 +1578,7 @@
     "primary_source_id": "us-doj-b3d27e1dc3",
     "n": 18785,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-doj-b3d27e1dc3"
     ]
@@ -1424,7 +1602,7 @@
     "primary_source_id": "us-doj-b3d27e1dc3",
     "n": 18784,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-doj-b3d27e1dc3"
     ]
@@ -1448,7 +1626,7 @@
     "primary_source_id": "us-doj-b3d27e1dc3",
     "n": 18783,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-doj-b3d27e1dc3"
     ]
@@ -1472,7 +1650,7 @@
     "primary_source_id": "us-doj-b3d27e1dc3",
     "n": 18782,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-doj-b3d27e1dc3"
     ]
@@ -1496,7 +1674,7 @@
     "primary_source_id": "us-doj-b3d27e1dc3",
     "n": 18781,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-doj-b3d27e1dc3"
     ]
@@ -1520,7 +1698,7 @@
     "primary_source_id": "us-doj-b3d27e1dc3",
     "n": 18780,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-doj-b3d27e1dc3"
     ]
@@ -1544,7 +1722,7 @@
     "primary_source_id": "us-doj-b3d27e1dc3",
     "n": 18779,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-doj-b3d27e1dc3"
     ]
@@ -1573,7 +1751,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 18777,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -1597,7 +1775,7 @@
     "primary_source_id": "uk-boe-4feb372611",
     "n": 18821,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "uk-boe-4feb372611"
     ]
@@ -1645,7 +1823,7 @@
     "primary_source_id": "de-bundesbank-027ac4024f",
     "n": 18843,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "de-bundesbank-027ac4024f"
     ]
@@ -2077,7 +2255,7 @@
     "primary_source_id": "us-fdic-index",
     "n": 18796,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-fdic-index"
     ]
@@ -2102,7 +2280,7 @@
     "primary_source_id": "hk-hkma-public-press",
     "n": 18776,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "hk-hkma-public-press"
     ]
@@ -2127,7 +2305,7 @@
     "primary_source_id": "hk-hkma-public-press",
     "n": 18775,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "hk-hkma-public-press"
     ]
@@ -2151,7 +2329,7 @@
     "primary_source_id": "jp-boj-d488538690",
     "n": 18774,
     "first_seen": "2026-12-29T08:22:14.405965+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "jp-boj-d488538690"
     ]
@@ -2175,7 +2353,7 @@
     "primary_source_id": "us-fda-2cdcdcca63",
     "n": 18797,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-fda-2cdcdcca63"
     ]
@@ -2271,7 +2449,7 @@
     "primary_source_id": "us-fda-03f7703006",
     "n": 18736,
     "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-fda-03f7703006"
     ]
@@ -2298,6 +2476,30 @@
     "last_seen": "2026-12-29T08:22:14.405965+00:00",
     "source_ids": [
       "in-rbi-cc71120b98"
+    ]
+  },
+  {
+    "title": "Novacab S.A.P.I. de C.V. Expands Recalls of Multiple Cake Products Because of Possible Health Risk",
+    "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-expands-recalls-multiple-cake-products-because-possible-health-risk",
+    "native_id": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-expands-recalls-multiple-cake-products-because-possible-health-risk",
+    "published_at": "2026-12-28T17:47:00+00:00",
+    "published_raw": "Mon, 28 Dec 2026 12:47:00 EST",
+    "summary": "Novacab S.A.P.I. de C.V. of Nogales, Sonora, Mexico is expanding its previously announced recall (originally issued on December 3, 2026) of multiple cake products to include two additional lot codes: L12086 and L12096, because the products have the potential to be contaminated with Listeria monocyto",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Food and Drug Administration — Food Safety Recalls",
+      "jurisdiction": "US",
+      "family": "product_permissions_and_safety"
+    },
+    "primary_source_id": "us-fda-2cdcdcca63",
+    "n": 18848,
+    "first_seen": "2026-12-30T07:56:42.562919+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
+    "source_ids": [
+      "us-fda-2cdcdcca63"
     ]
   },
   {
@@ -2775,7 +2977,7 @@
     "primary_source_id": "eu-commission-07d4f58ccf",
     "n": 18742,
     "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "eu-commission-07d4f58ccf"
     ]
@@ -2823,7 +3025,7 @@
     "primary_source_id": "us-fda-5696b24295",
     "n": 18735,
     "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-fda-03f7703006",
       "us-fda-5696b24295"
@@ -2872,7 +3074,7 @@
     "primary_source_id": "us-fda-03f7703006",
     "n": 18737,
     "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-fda-03f7703006"
     ]
@@ -2896,7 +3098,7 @@
     "primary_source_id": "us-fda-03f7703006",
     "n": 18738,
     "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-fda-03f7703006"
     ]
@@ -2920,7 +3122,7 @@
     "primary_source_id": "us-fda-5696b24295",
     "n": 6382,
     "first_seen": "2026-10-23T17:53:51.765604+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-fda-03f7703006",
       "us-fda-5696b24295"
@@ -2999,6 +3201,30 @@
     ]
   },
   {
+    "title": "Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush",
+    "url": "https://www.justice.gov/usao-nh/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush",
+    "native_id": "https://www.justice.gov/usao-nh/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "published_raw": "Mon, 28 Dec 2026 12:00:00 +0000",
+    "summary": "",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Department of Justice",
+      "jurisdiction": "US",
+      "family": "judicial_and_enforcement"
+    },
+    "primary_source_id": "us-doj-b3d27e1dc3",
+    "n": 18846,
+    "first_seen": "2026-12-30T07:56:42.562919+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
+    "source_ids": [
+      "us-doj-b3d27e1dc3"
+    ]
+  },
+  {
     "title": "US Department of Labor announces final rule to clarify joint employer status under federal wage, hour laws",
     "url": "http://www.dol.gov/newsroom/releases/whd/whd20261228",
     "native_id": "http://www.dol.gov/newsroom/releases/whd/whd20261228",
@@ -3017,7 +3243,7 @@
     "primary_source_id": "us-dol-99f477805a",
     "n": 18741,
     "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-dol-99f477805a"
     ]
@@ -3041,7 +3267,7 @@
     "primary_source_id": "us-dol-99f477805a",
     "n": 18740,
     "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-dol-99f477805a"
     ]
@@ -3065,7 +3291,7 @@
     "primary_source_id": "us-dol-99f477805a",
     "n": 18739,
     "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-dol-99f477805a"
     ]
@@ -3209,7 +3435,7 @@
     "primary_source_id": "us-doj-b3d27e1dc3",
     "n": 18716,
     "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-doj-b3d27e1dc3"
     ]
@@ -3233,7 +3459,7 @@
     "primary_source_id": "us-doj-b3d27e1dc3",
     "n": 18715,
     "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-doj-b3d27e1dc3"
     ]
@@ -3257,7 +3483,7 @@
     "primary_source_id": "us-doj-b3d27e1dc3",
     "n": 18714,
     "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-doj-b3d27e1dc3"
     ]
@@ -3281,7 +3507,7 @@
     "primary_source_id": "us-doj-b3d27e1dc3",
     "n": 18713,
     "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-doj-b3d27e1dc3"
     ]
@@ -3305,7 +3531,7 @@
     "primary_source_id": "us-doj-b3d27e1dc3",
     "n": 18712,
     "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-doj-b3d27e1dc3"
     ]
@@ -3329,7 +3555,7 @@
     "primary_source_id": "us-doj-b3d27e1dc3",
     "n": 18711,
     "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-doj-b3d27e1dc3"
     ]
@@ -3353,7 +3579,7 @@
     "primary_source_id": "us-doj-b3d27e1dc3",
     "n": 18710,
     "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-doj-b3d27e1dc3"
     ]
@@ -3377,7 +3603,7 @@
     "primary_source_id": "us-doj-b3d27e1dc3",
     "n": 18709,
     "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-doj-b3d27e1dc3",
       "us-doj-e05071794d"
@@ -3402,7 +3628,7 @@
     "primary_source_id": "us-doj-b3d27e1dc3",
     "n": 18708,
     "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-28T23:23:59.667922+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-doj-b3d27e1dc3"
     ]
@@ -3450,7 +3676,7 @@
     "primary_source_id": "ch-snb-b0f42db828",
     "n": 18754,
     "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "ch-snb-b0f42db828"
     ]
@@ -3522,7 +3748,7 @@
     "primary_source_id": "us-fdic-index",
     "n": 18723,
     "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-fdic-index"
     ]
@@ -3546,7 +3772,7 @@
     "primary_source_id": "us-fdic-index",
     "n": 18722,
     "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-fdic-index"
     ]
@@ -3570,7 +3796,7 @@
     "primary_source_id": "jp-boj-d488538690",
     "n": 18704,
     "first_seen": "2026-12-28T08:11:22.581633+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "jp-boj-d488538690"
     ]
@@ -3594,7 +3820,7 @@
     "primary_source_id": "eu-commission-07d4f58ccf",
     "n": 18743,
     "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "eu-commission-07d4f58ccf"
     ]
@@ -3618,7 +3844,7 @@
     "primary_source_id": "ch-snb-b0f42db828",
     "n": 18706,
     "first_seen": "2026-12-28T08:11:22.581633+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "ch-snb-b0f42db828"
     ]
@@ -3642,7 +3868,7 @@
     "primary_source_id": "us-fda-03f7703006",
     "n": 18698,
     "first_seen": "2026-12-28T08:11:22.581633+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
+    "last_seen": "2026-12-30T07:56:42.562919+00:00",
     "source_ids": [
       "us-fda-03f7703006"
     ]

@@ -1,6 +1,6 @@
 {
- "date": "2026-12-29",
- "generated_at": "2026-12-29T20:48:42.084704+00:00",
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T07:56:51.869660+00:00",
  "catalog": {
   "generated_at": "2026-12-27T07:17:59.818740+00:00",
   "channels": 318,
@@ -33,64 +33,48 @@
   }
  },
  "collect": {
-  "generated_at": "2026-12-29T20:48:34.012799+00:00",
+  "generated_at": "2026-12-30T07:56:42.562919+00:00",
   "enabled_sources": 106,
-  "sources_ok": 105,
-  "sources_failed": 1,
+  "sources_ok": 106,
+  "sources_failed": 0,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 1608,
-   "old": 1109,
-   "future": 11,
-   "undated": 395,
-   "new": 69,
-   "duplicates": 419
+   "observed": 1501,
+   "old": 994,
+   "future": 0,
+   "undated": 422,
+   "new": 8,
+   "duplicates": 499
   },
-  "current_dated_documents": 155
+  "current_dated_documents": 164
  },
  "new_today": {
-  "count": 69,
+  "count": 8,
   "by_source": {
-   "us-fda-5696b24295": 17,
-   "us-doj-b3d27e1dc3": 14,
-   "in-rbi-cc71120b98": 10,
-   "in-rbi-738b09bded": 10,
-   "us-fda-03f7703006": 4,
-   "hk-hkma-public-press": 2,
-   "us-itc-index": 2,
-   "uk-govuk-decision": 1,
-   "us-ftc-df73e297e1": 1,
-   "us-fed-a383ca0d09": 1,
-   "us-fdic-index": 1,
+   "us-doj-b3d27e1dc3": 2,
+   "in-rbi-cc71120b98": 2,
+   "uk-govuk-government_response": 1,
+   "us-occ-6f63126133": 1,
    "us-fda-2cdcdcca63": 1,
-   "us-fsis-2f49ece915": 1,
-   "us-fhfa-index": 1,
-   "uk-boe-4feb372611": 1,
-   "uk-fca-7b9977ec8e": 1,
-   "de-bundesbank-027ac4024f": 1
+   "jp-boj-d488538690": 1
   },
   "by_class": {
-   "watch": 22,
-   "noise": 2,
-   "routine": 5,
-   "high": 36,
-   "docket": 4
+   "routine": 2,
+   "high": 3,
+   "watch": 3
   }
  },
  "parsed_today": {
-  "count": 88,
+  "count": 4,
   "by_class": {
-   "watch": 27,
-   "noise": 2,
-   "routine": 22,
-   "high": 37,
-   "docket": 4
+   "high": 2,
+   "watch": 2
   }
  },
- "n_failures": 1,
+ "n_failures": 0,
  "dates": [
-  "2026-12-29"
+  "2026-12-30"
  ],
- "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2026-12-29.json",
+ "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2026-12-30.json",
  "pages": "https://sroyaltyy.github.io/fullscan/dashboard/source-board/"
 }

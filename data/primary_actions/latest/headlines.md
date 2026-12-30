@@ -1,12 +1,13 @@
 # Primary-origin action documents
 
-Updated 2026-12-29T20:48:34.012799+00:00. 155 dated documents in the configured 3-day window; 69 newly retained; 419 repeat observations.
-Source health: 105/106 checked successfully. Collection uses zero LLM calls.
+Updated 2026-12-30T07:56:42.562919+00:00. 164 dated documents in the configured 3-day window; 8 newly retained; 499 repeat observations.
+Source health: 106/106 checked successfully. Collection uses zero LLM calls.
 
 Document stage comes from publisher metadata. Proposed rules, bills and announcements are not automatically labelled enacted policy or concrete public actions.
 
 ## decision_published
 
+- [Medical devices given exceptional use authorisations](https://www.gov.uk/government/publications/medical-devices-given-exceptional-use-authorisations) — Medicines and Healthcare products Regulatory Agency; 2026-12-30T07:44:44+00:00
 - [David Lammy - former Deputy Prime Minister, Lord Chancellor and Secretary of State for Justice, Ministry of Justice - advice under the Business Appointment Rules](https://www.gov.uk/government/publications/david-lammy-former-deputy-prime-minister-lord-chancellor-and-secretary-of-state-for-justice-ministry-of-justice-advice-under-the-business-appointment-) — Independent Adviser on Ministerial Standards; 2026-12-29T17:18:14+00:00
 - [Deep Drilling Screening Directions – 2026](https://www.gov.uk/government/publications/deep-drilling-screening-directions-2026) — Offshore Petroleum Regulator for Environment and Decommissioning; 2026-12-29T12:32:56+00:00
 - [Stoke Hill Infant School: 29 December 2026](https://www.gov.uk/government/publications/stoke-hill-infant-school-29-december-2026) — Office of the Schools Adjudicator; 2026-12-29T11:20:42+00:00
@@ -34,6 +35,11 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 
 ## requires_semantic_review
 
+- [Result of the 14-day Variable Rate Repo (VRR) auction held on December 30, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64285) — Reserve Bank of India; 2026-12-30T10:20:00+00:00
+- [Money Market Operations as on December 29, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64284) — Reserve Bank of India; 2026-12-30T09:00:00+00:00
+- [Payment and Settlement Statistics (Nov.)](http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf) — Bank of Japan; 2026-12-30T02:00:00+00:00
+- [UK Government position on US strikes on Cuba: 29 December](https://www.gov.uk/government/news/uk-government-position-on-us-strikes-on-cuba-29-december) — Foreign, Commonwealth & Development Office; 2026-12-29T21:45:00+00:00
+- [OCC Issues Final Rule on the Bank Appeals Process](https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-119.html) — Office of the Comptroller of the Currency; 2026-12-29T21:00:00+00:00
 - [FDA approves drug to reduce triglycerides in adults with familial chylomicronemia syndrome](http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-reduce-triglycerides-adults-familial-chylomicronemia-syndrome) — Food and Drug Administration — What's New: Drugs; 2026-12-29T20:35:54+00:00
 - [Contacts in the Center for Biologics Evaluation & Research (CBER)](http://www.fda.gov/about-fda/center-biologics-evaluation-and-research-cber/contacts-center-biologics-evaluation-research-cber) — Food and Drug Administration — What's New: Vaccines, Blood and Biologics; 2026-12-29T20:17:58+00:00
 - [Registered Outsourcing Facilities](http://www.fda.gov/drugs/human-drug-compounding/registered-outsourcing-facilities) — Food and Drug Administration — What's New: Drugs; 2026-12-29T19:13:47+00:00
@@ -81,6 +87,7 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [RBI issues Amendment Directions for Reserve Bank of India (Undertaking of Financial Services) Directions, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64274) — Reserve Bank of India; 2026-12-29T16:00:00+00:00
 - [Customer Service by Authorised Persons – Cross-border Transactions](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13809&Mode=0) — Reserve Bank of India; 2026-12-29T14:40:00+00:00
 - [Vaccines and Related Biological Products Advisory Committee October 1, 2026 Meeting Announcement - 10/01/2026](http://www.fda.gov/advisory-committees/advisory-committee-calendar/vaccines-and-related-biological-products-advisory-committee-october-1-2026-meeting-announcement) — Food and Drug Administration — What's New: Vaccines, Blood and Biologics; 2026-12-29T13:05:19+00:00
+- [Lexington Trucking Company Owner Pleads to False Statements and $4.75 Million Shipping Invoice Fraud Scheme](https://www.justice.gov/usao-sc/pr/lexington-trucking-company-owner-pleads-false-statements-and-475-million-shipping) — Department of Justice; 2026-12-29T12:00:00+00:00
 - [FHFA House Price Index® Down 0.6 Percent in October; Up 1.5 Percent from Last Year](https://www.fhfa.gov/news/news-release/fhfa-house-price-index-down-0.6-percent-in-october-up-1.5-percent-from-last-year) — Federal Housing Finance Agency; 2026-12-29T12:00:00+00:00
 - [Scott Man Sentenced to 10 Years in Prison and 15 Years of Federal Supervision for Transportation of a Minor Across State Lines for Unlawful Sexual Activity](https://www.justice.gov/usao-wdla/pr/scott-man-sentenced-10-years-prison-and-15-years-federal-supervision-transportation) — Department of Justice; 2026-12-29T12:00:00+00:00
 - [Venezuelan Businessman with Ties to Maduro Regime Arrested by Homeland Security Task Force on Money Laundering Charges Involving Venezuelan Food Contracts and Oil](https://www.justice.gov/usao-sdfl/pr/venezuelan-businessman-ties-maduro-regime-arrested-homeland-security-task-force-money) — Department of Justice; 2026-12-29T12:00:00+00:00
@@ -109,6 +116,7 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [Pain and Arthritis Products Containing Hidden Ingredients](http://www.fda.gov/drugs/medication-health-fraud-notifications/pain-and-arthritis-products-containing-hidden-ingredients) — Food and Drug Administration — What's New: Drugs; 2026-12-28T20:16:31+00:00
 - [FDA Issues Final Guidance to Strengthen Blood Safety by Reducing Risk of Transfusion-Transmitted Malaria](http://www.fda.gov/vaccines-blood-biologics/whats-new-biologics/fda-issues-final-guidance-strengthen-blood-safety-reducing-risk-transfusion-transmitted-malaria) — Food and Drug Administration — What's New: Vaccines, Blood and Biologics; 2026-12-28T18:42:17+00:00
 - [Auction of Government of India Dated Securities](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64271) — Reserve Bank of India; 2026-12-28T17:50:00+00:00
+- [Novacab S.A.P.I. de C.V. Expands Recalls of Multiple Cake Products Because of Possible Health Risk](http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-expands-recalls-multiple-cake-products-because-possible-health-risk) — Food and Drug Administration — Food Safety Recalls; 2026-12-28T17:47:00+00:00
 - [Conversion/Switch of State Government Securities](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64270) — Reserve Bank of India; 2026-12-28T17:40:00+00:00
 - [New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)](http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse-event-monitoring) — Food and Drug Administration — What's New: Drugs; 2026-12-28T17:37:48+00:00
 - [April - June 2023 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)](http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/april-june-2023-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse) — Food and Drug Administration — What's New: Drugs; 2026-12-28T17:36:37+00:00
@@ -138,6 +146,7 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [Money Market Operations as on December 27, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64261) — Reserve Bank of India; 2026-12-28T12:15:00+00:00
 - [Money Market Operations as on December 26, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64260) — Reserve Bank of India; 2026-12-28T12:10:00+00:00
 - [Money Market Operations as on December 25, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64259) — Reserve Bank of India; 2026-12-28T12:05:00+00:00
+- [Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush](https://www.justice.gov/usao-nh/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush) — Department of Justice; 2026-12-28T12:00:00+00:00
 - [US Department of Labor announces final rule to clarify joint employer status under federal wage, hour laws](http://www.dol.gov/newsroom/releases/whd/whd20261228) — Department of Labor; 2026-12-28T12:00:00+00:00
 - [US Department of Labor applauds President Trump’s action to protect American workers from corporate offshoring of white-collar jobs](http://www.dol.gov/newsroom/releases/osec/osec20261228) — Department of Labor; 2026-12-28T12:00:00+00:00
 - [US Department of Labor awards $11M to boost competitiveness of American fishers, tackle abusive labor practices on foreign fishing boats](http://www.dol.gov/newsroom/releases/ilab/ilab20261228) — Department of Labor; 2026-12-28T12:00:00+00:00
@@ -180,7 +189,6 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - us-ftc-62f72b4a5d: ok; stale_feed_outside_requested_window
 - us-ftc-69601f2e49: ok; stale_feed_outside_requested_window
 - us-ofac-index: unchanged; tier3_reader_zero_matches; tier3_reader_zero_matches; HTML selector matched no publication links; not healthy zero activity
-- us-bis-index: fetch_failed; 
 - us-ustr-index: ok; stale_feed_outside_requested_window
 - us-fed-a12cd46677: ok; stale_feed_outside_requested_window
 - us-fed-7cfba7c4ca: ok; stale_feed_outside_requested_window
@@ -189,12 +197,11 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - us-fed-ba8ad56252: ok; stale_feed_outside_requested_window
 - us-fed-eea49fa482: ok; stale_feed_outside_requested_window
 - us-fed-8d9ba6faea: ok; stale_feed_outside_requested_window
-- us-occ-6f63126133: ok; stale_feed_outside_requested_window
 - us-cftc-fda5c3631d: ok; stale_feed_outside_requested_window
 - us-fda-1a1096082f: ok; stale_feed_outside_requested_window
-- us-fda-2d9c4fc2f9: ok; stale_feed_outside_requested_window
+- us-fda-2d9c4fc2f9: unchanged; stale_feed_outside_requested_window
 - us-fda-3eaddf14de: ok; stale_feed_outside_requested_window
-- us-fda-00e9311ef2: ok; stale_feed_outside_requested_window
+- us-fda-00e9311ef2: unchanged; stale_feed_outside_requested_window
 - us-nlrb-3db5e72bf9: ok; stale_feed_outside_requested_window
 - us-nlrb-7c63020d7d: ok; stale_feed_outside_requested_window
 - us-fmc-fe8f0538ae: unchanged; stale_feed_outside_requested_window
@@ -207,9 +214,9 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - ca-boc-4aa19b2183: ok; stale_feed_outside_requested_window
 - ca-boc-30d6d14378: ok; stale_feed_outside_requested_window
 - ca-boc-4192a605ae: ok; stale_feed_outside_requested_window
-- ca-boc-5cc0603f1f: ok; stale_feed_outside_requested_window
-- ca-boc-1c9979e6ac: ok; stale_feed_outside_requested_window
-- ca-boc-212b292e7e: ok; stale_feed_outside_requested_window
+- ca-boc-5cc0603f1f: unchanged; stale_feed_outside_requested_window
+- ca-boc-1c9979e6ac: unchanged; stale_feed_outside_requested_window
+- ca-boc-212b292e7e: unchanged; stale_feed_outside_requested_window
 - ca-boc-e24c58f2d0: ok; stale_feed_outside_requested_window
 - ca-boc-cffefa81f7: ok; stale_feed_outside_requested_window
 - ca-boc-49364b93d8: ok; stale_feed_outside_requested_window
