@@ -5,12 +5,12 @@
       "buy": [],
       "sell": [
         {
-          "ticker": "ENPH",
-          "score": -0.1387090168905088
-        },
-        {
           "ticker": "FLUT",
           "score": -0.23470901689050883
+        },
+        {
+          "ticker": "BTDR",
+          "score": -0.1377090168905088
         },
         {
           "ticker": "DKNG",
@@ -21,8 +21,8 @@
           "score": -0.1387090168905088
         },
         {
-          "ticker": "BTDR",
-          "score": -0.1377090168905088
+          "ticker": "ENPH",
+          "score": -0.1387090168905088
         },
         {
           "ticker": "SECZ",
@@ -66,11 +66,11 @@
           "score": -0.5853281386895697
         },
         {
-          "ticker": "CMG",
+          "ticker": "ZS",
           "score": -0.5736800579820766
         },
         {
-          "ticker": "ZS",
+          "ticker": "CMG",
           "score": -0.5736800579820766
         },
         {
@@ -135,11 +135,11 @@
           "score": -0.6989559707270487
         },
         {
-          "ticker": "CMG",
+          "ticker": "ZS",
           "score": -0.6890518185533541
         },
         {
-          "ticker": "ZS",
+          "ticker": "CMG",
           "score": -0.6890518185533541
         },
         {
@@ -281,11 +281,11 @@
           "score": -0.9829062773791393
         },
         {
-          "ticker": "ZS",
+          "ticker": "CMG",
           "score": -0.9773601159641532
         },
         {
-          "ticker": "CMG",
+          "ticker": "ZS",
           "score": -0.9773601159641532
         },
         {
@@ -301,11 +301,11 @@
   },
   "buy_1d": [],
   "sell_1d": [
-    "ENPH",
     "FLUT",
+    "BTDR",
     "DKNG",
     "ARRY",
-    "BTDR",
+    "ENPH",
     "SECZ",
     "ADEA",
     "GTM"
