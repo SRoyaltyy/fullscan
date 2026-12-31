@@ -26,7 +26,7 @@
       "3d": 2146,
       "4d": 2145,
       "5d": 2144,
-      "1-4w": 13485
+      "1-4w": 13484
     }
   },
   "hit_rates": {
@@ -62,46 +62,46 @@
     },
     "1-4w": {
       "hits": 9191,
-      "n_calls": 19582,
+      "n_calls": 19581,
       "hit_rate": 0.4694,
-      "graded_articles": 13485
+      "graded_articles": 13484
     }
   },
   "hit_rates_broad_short": {
     "0-1d": {
-      "hits": 9750,
-      "n_calls": 19912,
+      "hits": 9749,
+      "n_calls": 19910,
       "hit_rate": 0.4897,
-      "graded_articles": 13719
+      "graded_articles": 13717
     },
     "2d": {
-      "hits": 9919,
-      "n_calls": 19898,
-      "hit_rate": 0.4985,
-      "graded_articles": 13709
-    },
-    "3d": {
-      "hits": 9874,
+      "hits": 9918,
       "n_calls": 19896,
-      "hit_rate": 0.4963,
+      "hit_rate": 0.4985,
       "graded_articles": 13707
     },
+    "3d": {
+      "hits": 9873,
+      "n_calls": 19894,
+      "hit_rate": 0.4963,
+      "graded_articles": 13705
+    },
     "4d": {
-      "hits": 9885,
-      "n_calls": 19891,
+      "hits": 9884,
+      "n_calls": 19889,
       "hit_rate": 0.497,
-      "graded_articles": 13703
+      "graded_articles": 13701
     },
     "5d": {
-      "hits": 9828,
-      "n_calls": 19883,
+      "hits": 9827,
+      "n_calls": 19881,
       "hit_rate": 0.4943,
-      "graded_articles": 13700
+      "graded_articles": 13698
     }
   },
   "rippers": {
     "0-1d": {
-      "ge_5_n": 1074,
+      "ge_5_n": 1073,
       "ge_10_n": 585,
       "ge_5": [
         {
@@ -183,15 +183,6 @@
           "entry_date": "2026-08-13",
           "published_at": "2026-08-12 20:01:03",
           "title": "Third Avenue Management's Top Q2 2026 Move: Trimming Rogers Corp at a -1.56% Portfolio Impact",
-          "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "RENX",
-          "direction": "down",
-          "ret": -9.91,
-          "entry_date": "2026-09-30",
-          "published_at": "2026-09-30 07:30:00",
-          "title": "RenX Enterprises Sets Microtec Turbo Mill in Place at Myakka City; Engineered Substrate Commissioning Remains on Track for Fourth Quarter of 2026",
           "event_class": "print_vs_priced"
         },
         {
@@ -15041,7 +15032,7 @@
     },
     "2d": {
       "ge_5_n": 1953,
-      "ge_10_n": 1267,
+      "ge_10_n": 1266,
       "ge_5": [
         {
           "ticker": "BBDC",
@@ -38617,15 +38608,6 @@
           "event_class": "print_vs_priced"
         },
         {
-          "ticker": "RENX",
-          "direction": "down",
-          "ret": -14.01,
-          "entry_date": "2026-09-30",
-          "published_at": "2026-09-30 07:30:00",
-          "title": "RenX Enterprises Sets Microtec Turbo Mill in Place at Myakka City; Engineered Substrate Commissioning Remains on Track for Fourth Quarter of 2026",
-          "event_class": "print_vs_priced"
-        },
-        {
           "ticker": "NAKA",
           "direction": "up",
           "ret": 13.99,
@@ -44029,7 +44011,7 @@
     },
     "3d": {
       "ge_5_n": 2092,
-      "ge_10_n": 1543,
+      "ge_10_n": 1542,
       "ge_5": [
         {
           "ticker": "HOOD",
@@ -67155,15 +67137,6 @@
           "event_class": "dilution"
         },
         {
-          "ticker": "RENX",
-          "direction": "down",
-          "ret": -18.53,
-          "entry_date": "2026-09-30",
-          "published_at": "2026-09-30 07:30:00",
-          "title": "RenX Enterprises Sets Microtec Turbo Mill in Place at Myakka City; Engineered Substrate Commissioning Remains on Track for Fourth Quarter of 2026",
-          "event_class": "print_vs_priced"
-        },
-        {
           "ticker": "AMBR",
           "direction": "down",
           "ret": -18.52,
@@ -76752,7 +76725,7 @@
     },
     "4d": {
       "ge_5_n": 2220,
-      "ge_10_n": 1800,
+      "ge_10_n": 1799,
       "ge_5": [
         {
           "ticker": "NVDA",
@@ -103127,15 +103100,6 @@
           "event_class": "print_vs_priced"
         },
         {
-          "ticker": "RENX",
-          "direction": "down",
-          "ret": -16.38,
-          "entry_date": "2026-09-30",
-          "published_at": "2026-09-30 07:30:00",
-          "title": "RenX Enterprises Sets Microtec Turbo Mill in Place at Myakka City; Engineered Substrate Commissioning Remains on Track for Fourth Quarter of 2026",
-          "event_class": "print_vs_priced"
-        },
-        {
           "ticker": "ALOY",
           "direction": "down",
           "ret": -16.36,
@@ -112940,7 +112904,7 @@
     },
     "5d": {
       "ge_5_n": 2359,
-      "ge_10_n": 1980,
+      "ge_10_n": 1979,
       "ge_5": [
         {
           "ticker": "NE",
@@ -139987,15 +139951,6 @@
           "entry_date": "2026-11-05",
           "published_at": "2026-11-05 08:00:00",
           "title": "Baird Medical and Alpmed Announce FDA 510(k) and EU CE Submissions for Irreversible Electroporation (IRE) System",
-          "event_class": "print_vs_priced"
-        },
-        {
-          "ticker": "RENX",
-          "direction": "down",
-          "ret": -18.97,
-          "entry_date": "2026-09-30",
-          "published_at": "2026-09-30 07:30:00",
-          "title": "RenX Enterprises Sets Microtec Turbo Mill in Place at Myakka City; Engineered Substrate Commissioning Remains on Track for Fourth Quarter of 2026",
           "event_class": "print_vs_priced"
         },
         {
