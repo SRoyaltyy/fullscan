@@ -1,6 +1,6 @@
 {
- "date": "2026-12-30",
- "generated_at": "2026-12-30T15:59:38.555290-05:00",
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T13:19:21.806259-05:00",
  "stance_vocabulary": [
   "favorable",
   "neutral",
@@ -8,29 +8,29 @@
   "unknown"
  ],
  "signals": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "risk": "unknown",
   "yields_score": null,
   "fed_score": null,
   "dollar_oil_score": null,
   "futures_score": null,
-  "yields": "flat",
+  "yields": "rising",
   "yields_source": "fred_dgs10",
-  "dgs10_delta_1d": 0.0,
-  "dgs10_current": 5.04,
+  "dgs10_delta_1d": 0.03,
+  "dgs10_current": 5.07,
   "dollar": "strong",
   "dollar_source": "dxy",
-  "dxy_pct_1d": 0.15,
-  "vix_ratio": 0.883,
-  "vix_spot": 16.91,
-  "vix_delta_1d": 1.36,
+  "dxy_pct_1d": 0.39,
+  "vix_ratio": 0.94,
+  "vix_spot": 19.19,
+  "vix_delta_1d": 2.37,
   "vix_ratio_source": "vix/vix3m",
-  "vix": "falling",
-  "oil_pct_1d": -3.27,
-  "oil": "falling",
+  "vix": "spiking",
+  "oil_pct_1d": 5.5,
+  "oil": "rising",
   "fear_greed": null,
   "fear_greed_label": null,
-  "regime_corr": 0.19,
+  "regime_corr": -0.697,
   "sectors": {
    "Basic Materials": {
     "score": 0.64,
@@ -242,14 +242,14 @@
   },
   "beta": {
    "high": {
-    "stance": "neutral",
-    "confidence": "low",
-    "why": "risk-unknown, VIX falling"
+    "stance": "hostile",
+    "confidence": "high",
+    "why": "VIX spiking — high beta is the exit door [channel1 + general]"
    },
    "low": {
-    "stance": "neutral",
-    "confidence": "low",
-    "why": "risk-unknown, VIX falling"
+    "stance": "favorable",
+    "confidence": "medium",
+    "why": "defensive ballast bid in stress [general + channel1]"
    },
    "mid": {
     "stance": "neutral",
@@ -281,14 +281,14 @@
   },
   "vol": {
    "high": {
-    "stance": "neutral",
-    "confidence": "low",
-    "why": "calm tape — vol regime not decisive [general + channel1]"
+    "stance": "hostile",
+    "confidence": "medium",
+    "why": "stress market — high-vol names de-rate fast [general + channel1]"
    },
    "low": {
-    "stance": "neutral",
+    "stance": "favorable",
     "confidence": "low",
-    "why": "calm tape"
+    "why": "low-vol preferred in stress"
    },
    "mid": {
     "stance": "neutral",
@@ -315,14 +315,14 @@
   },
   "lev": {
    "high": {
-    "stance": "neutral",
-    "confidence": "low",
-    "why": "—"
+    "stance": "hostile",
+    "confidence": "medium",
+    "why": "yields rising — leverage amplifies the downside [factors + general]"
    },
    "low": {
-    "stance": "neutral",
+    "stance": "favorable",
     "confidence": "low",
-    "why": "—"
+    "why": "balance-sheet strength preferred in stress"
    },
    "mid": {
     "stance": "neutral",
@@ -337,14 +337,14 @@
   },
   "style": {
    "growth": {
-    "stance": "neutral",
-    "confidence": "low",
-    "why": "yields flat/unknown"
+    "stance": "hostile",
+    "confidence": "medium",
+    "why": "yields rising — long-duration growth de-rates [factor: Bond yields]"
    },
    "value": {
-    "stance": "neutral",
-    "confidence": "low",
-    "why": "yields flat/unknown"
+    "stance": "favorable",
+    "confidence": "medium",
+    "why": "rising yields/reflation favors value & cyclicals [factor: Bond yields]"
    },
    "blend": {
     "stance": "neutral",
