@@ -1,12 +1,12 @@
-# Finviz Daily Digest — 2026-12-29
+# Finviz Daily Digest — 2026-12-30
 
-_Generated 2026-12-30T02:59:48.336281-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
+_Generated 2026-12-31T03:05:05.888031-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
 
 ## Major indices (live quote page)
 
-- **S&P 500 (SPY)**: S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google's Gemini -  NVDA, GOOG, SBUX, SPCX, COIN In Focus
-- **Nasdaq-100 (QQQ)**: QQQ Is Ending 2026 Up 10% - Martin Varsavsky Explains How The Fund Delivered 4.6x Returns In 9 Years
-- **Dow Jones (DIA)**: S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google's Gemini -  NVDA, GOOG, SBUX, SPCX, COIN In Focus
+- **S&P 500 (SPY)**: S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation -  ANT, UBER, INTC, NVDA, SPCX In Focus
+- **Nasdaq-100 (QQQ)**: S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation -  ANT, UBER, INTC, NVDA, SPCX In Focus
+- **Dow Jones (DIA)**: S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation -  ANT, UBER, INTC, NVDA, SPCX In Focus
 - **Russell 2000 (IWM)**: Small-cap ETF comparison: costs, returns, and 2027 outlook
 
 ## High-signal ticker digests (ranked)
