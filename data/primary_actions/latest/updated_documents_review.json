@@ -1,50 +1,146 @@
 [
   {
-    "title": "Que no lo dejen colgado esta temporada festiva con regalos inseguros: Compre de fuentes confiables",
-    "url": "https://www.cpsc.gov/es/Newsroom/News-Releases/2026/Dont-Be-Left-Out-in-the-Cold-This-Holiday-Season-with-Unsafe-Presents-Buy-from-Trusted-Sources",
-    "native_id": "https://www.cpsc.gov/_6d039050-7fba-4cdf-8361-f7db2f5e3963",
-    "published_at": null,
-    "published_raw": "Tue, 12/09/2025 - 12:00",
-    "summary": "La CPSC les recuerda a los consumidores comprar de manera segura esta temporada festiva",
+    "title": "Public Law 119 - 131 - Enhancing Detection of Human Trafficking Act",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ131",
+    "native_id": "PLAW-119publ131",
+    "published_at": "2026-12-31T04:59:03+00:00",
+    "published_raw": "Thu, 31 Dec 2026 04:59:03 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
     "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
+      "document_type": "public_law",
+      "document_stage": "law_published",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Consumer Product Safety Commission",
+      "issuer": "Public and Private Laws",
       "jurisdiction": "US",
-      "family": "product_safety"
+      "family": "legislative_and_presidential_documents"
     },
-    "primary_source_id": "us-cpsc-08fe06e2e6",
-    "n": 3537,
-    "first_seen": "2026-10-16T10:36:18.842579+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 6846,
+    "first_seen": "2026-10-27T18:43:32.673853+00:00",
+    "last_seen": "2026-12-31T07:58:32.920831+00:00",
     "source_ids": [
-      "us-cpsc-08fe06e2e6"
+      "us-govinfo-plaw"
     ]
   },
   {
-    "title": "Ponga la seguridad en el menú para unas felices fiestas: la Comisión de Seguridad de Productos del Consumidor ofrece consejos para cocinar con seguridad",
-    "url": "https://www.cpsc.gov/es/Newsroom/News-Releases/2026/Put-Safety-on-the-Menu-Consumer-Product-Safety-Commission-Offers-Safe-Cooking-Tips-for-a-Joyful-Holiday-Season",
-    "native_id": "https://www.cpsc.gov/_59de4207-4ace-44ca-ace0-3cde0cfb8ddb",
-    "published_at": null,
-    "published_raw": "Wed, 11/19/2025 - 12:00",
-    "summary": "WASHINGTON, D.C. – A medida que las familias de todo Estados Unidos se preparan para reunirse en Acción de Gracias, la Comisión de Seguridad de Productos del Consumidor de Estados Unidos (CPSC, por sus siglas en inglés) emite un recordatorio urgente: la",
+    "title": "Public Law 119 - 103 - Continuing Appropriations and Extensions Act, 2027",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ103",
+    "native_id": "PLAW-119publ103",
+    "published_at": "2026-12-31T04:59:05+00:00",
+    "published_raw": "Thu, 31 Dec 2026 04:59:05 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 7707,
+    "first_seen": "2026-10-30T18:57:21.617502+00:00",
+    "last_seen": "2026-12-31T07:58:32.920831+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 144 - Claiming Age Clarity Act",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ144",
+    "native_id": "PLAW-119publ144",
+    "published_at": "2026-12-31T04:59:03+00:00",
+    "published_raw": "Thu, 31 Dec 2026 04:59:03 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 13472,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-31T07:58:32.920831+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 151 - Pit River Land Transfer Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ151",
+    "native_id": "PLAW-119publ151",
+    "published_at": "2026-12-31T04:59:03+00:00",
+    "published_raw": "Thu, 31 Dec 2026 04:59:03 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 15020,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-31T07:58:32.920831+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 150 - Shingle Springs Band of Miwok Indians Land Transfer Act of 2025",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ150",
+    "native_id": "PLAW-119publ150",
+    "published_at": "2026-12-31T04:59:03+00:00",
+    "published_raw": "Thu, 31 Dec 2026 04:59:03 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 15021,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-31T07:58:32.920831+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Statement by President von der Leyen on Cuba",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928",
+    "native_id": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928",
+    "published_at": "2026-12-28T15:10:48+00:00",
+    "published_raw": "Mon, 28 Dec 2026 15:10:48 GMT",
+    "summary": "European Commission Statement Brussels, 30 Dec 2026 We are actively monitoring the situation in Cuba after the US military strikes. We call for maximum restraint, rapid de-escalation and respect for international...",
     "source_metadata": {
       "document_type": "official_announcement",
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Consumer Product Safety Commission",
-      "jurisdiction": "US",
-      "family": "product_safety"
+      "issuer": "European Commission press and decisions",
+      "jurisdiction": "EU",
+      "family": "executive_and_regulatory"
     },
-    "primary_source_id": "us-cpsc-08fe06e2e6",
-    "n": 3538,
-    "first_seen": "2026-10-16T10:36:18.842579+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
+    "primary_source_id": "eu-commission-07d4f58ccf",
+    "n": 18742,
+    "first_seen": "2026-12-28T23:23:59.667922+00:00",
+    "last_seen": "2026-12-31T07:58:32.920831+00:00",
     "source_ids": [
-      "us-cpsc-08fe06e2e6"
+      "eu-commission-07d4f58ccf"
     ]
   }
 ]

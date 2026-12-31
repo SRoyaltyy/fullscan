@@ -1,7 +1,7 @@
 # Primary-origin action documents
 
-Updated 2026-12-30T20:16:30.081265+00:00. 230 dated documents in the configured 3-day window; 74 newly retained; 372 repeat observations.
-Source health: 97/106 checked successfully. Collection uses zero LLM calls.
+Updated 2026-12-31T07:58:32.920831+00:00. 295 dated documents in the configured 3-day window; 67 newly retained; 506 repeat observations.
+Source health: 106/106 checked successfully. Collection uses zero LLM calls.
 
 Document stage comes from publisher metadata. Proposed rules, bills and announcements are not automatically labelled enacted policy or concrete public actions.
 
@@ -11,6 +11,23 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [David Lammy - former Deputy Prime Minister, Lord Chancellor and Secretary of State for Justice, Ministry of Justice - advice under the Business Appointment Rules](https://www.gov.uk/government/publications/david-lammy-former-deputy-prime-minister-lord-chancellor-and-secretary-of-state-for-justice-ministry-of-justice-advice-under-the-business-appointment-) — Independent Adviser on Ministerial Standards; 2026-12-29T17:18:14+00:00
 - [Deep Drilling Screening Directions – 2026](https://www.gov.uk/government/publications/deep-drilling-screening-directions-2026) — Offshore Petroleum Regulator for Environment and Decommissioning; 2026-12-29T12:32:56+00:00
 - [Stoke Hill Infant School: 29 December 2026](https://www.gov.uk/government/publications/stoke-hill-infant-school-29-december-2026) — Office of the Schools Adjudicator; 2026-12-29T11:20:42+00:00
+
+## law_published
+
+- [Public Law 119 - 103 - Continuing Appropriations and Extensions Act, 2027](https://www.govinfo.gov/app/details/PLAW-119publ103) — Public and Private Laws; 2026-12-31T04:59:05+00:00
+- [Public Law 119 - 60 - National Defense Authorization Act for Fiscal Year 2026](https://www.govinfo.gov/app/details/PLAW-119publ60) — Public and Private Laws; 2026-12-31T04:59:03+00:00
+- [Public Law 119 - 101 - 21st Century ROAD to Housing Act](https://www.govinfo.gov/app/details/PLAW-119publ101) — Public and Private Laws; 2026-12-31T04:59:03+00:00
+- [Public Law 119 - 150 - Shingle Springs Band of Miwok Indians Land Transfer Act of 2025](https://www.govinfo.gov/app/details/PLAW-119publ150) — Public and Private Laws; 2026-12-31T04:59:03+00:00
+- [Public Law 119 - 151 - Pit River Land Transfer Act of 2026](https://www.govinfo.gov/app/details/PLAW-119publ151) — Public and Private Laws; 2026-12-31T04:59:03+00:00
+- [Public Law 119 - 144 - Claiming Age Clarity Act](https://www.govinfo.gov/app/details/PLAW-119publ144) — Public and Private Laws; 2026-12-31T04:59:03+00:00
+- [Public Law 119 - 131 - Enhancing Detection of Human Trafficking Act](https://www.govinfo.gov/app/details/PLAW-119publ131) — Public and Private Laws; 2026-12-31T04:59:03+00:00
+- [Public Law 119 - 75 - Consolidated Appropriations Act, 2026](https://www.govinfo.gov/app/details/PLAW-119publ75) — Public and Private Laws; 2026-12-31T04:59:02+00:00
+- [Public Law 119 - 37 - Continuing Appropriations, Agriculture, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2026](https://www.govinfo.gov/app/details/PLAW-119publ37) — Public and Private Laws; 2026-12-31T04:59:02+00:00
+- [Public Law 119 - 21 - An act to provide for reconciliation pursuant to title II of H. Con. Res. 14.](https://www.govinfo.gov/app/details/PLAW-119publ21) — Public and Private Laws; 2026-12-31T04:59:02+00:00
+- [Public Law 119 - 74 - Commerce, Justice, Science; Energy and Water Development; and Interior and Environment Appropriations Act, 2026](https://www.govinfo.gov/app/details/PLAW-119publ74) — Public and Private Laws; 2026-12-31T04:59:02+00:00
+- [Public Law 119 - 4 - Full-Year Continuing Appropriations and Extensions Act, 2025](https://www.govinfo.gov/app/details/PLAW-119publ4) — Public and Private Laws; 2026-12-31T04:59:01+00:00
+- [Public Law 119 - 86 - Homeland Security and Further Additional Continuing Appropriations Act, 2026.](https://www.govinfo.gov/app/details/PLAW-119publ86) — Public and Private Laws; 2026-12-31T04:59:01+00:00
+- [Public Law 119 - 26 - Halt All Lethal Trafficking of Fentanyl Act" or the "HALT Fentanyl Act](https://www.govinfo.gov/app/details/PLAW-119publ26) — Public and Private Laws; 2026-12-31T04:59:01+00:00
 
 ## legislative_document_published
 
@@ -54,8 +71,59 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 
 ## requires_semantic_review
 
+- [Cross-border and FX services – Structured Customer Service interface mechanism with the Reserve Bank of India (RBI)](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64294) — Reserve Bank of India; 2026-12-31T13:15:00+00:00
+- [Result of the Overnight Variable Rate Repo (VRR) auction held on December 31, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64293) — Reserve Bank of India; 2026-12-31T11:25:00+00:00
+- [Underwriting Auction for sale of Government Securities for ₹36,000 crore on January 01, 2027](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64292) — Reserve Bank of India; 2026-12-31T11:10:00+00:00
+- [Scheduled Banks’ Statement of Position in India as on December 15, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64291) — Reserve Bank of India; 2026-12-31T10:40:00+00:00
+- [RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 31, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64290) — Reserve Bank of India; 2026-12-31T10:20:00+00:00
+- [Money Market Operations as on December 30, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64289) — Reserve Bank of India; 2026-12-31T09:00:00+00:00
+- [To Take Certain Actions Under the African Growth and Opportunity Act and for Other Purposes](https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/) — White House presidential actions; 2026-12-31T03:16:33+00:00
+- [Further Strengthening Actions Taken to Adjust Imports of Copper into the United States](https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/) — White House presidential actions; 2026-12-31T02:39:01+00:00
+- [Addressing Threats to the United States Posed by the Situation in Somalia](https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/) — White House presidential actions; 2026-12-31T02:36:36+00:00
+- [H. Rept. 118-968](https://www.govinfo.gov/app/details/CRPT-118hrpt968) — Congressional Reports; 2026-12-31T01:32:02+00:00
+- [H. Rept. 118-962](https://www.govinfo.gov/app/details/CRPT-118hrpt962) — Congressional Reports; 2026-12-31T00:18:00+00:00
+- [H. Rept. 118-873](https://www.govinfo.gov/app/details/CRPT-118hrpt873) — Congressional Reports; 2026-12-30T23:52:01+00:00
+- [H. Rept. 118-879](https://www.govinfo.gov/app/details/CRPT-118hrpt879) — Congressional Reports; 2026-12-30T23:52:01+00:00
+- [H. Rept. 118-878](https://www.govinfo.gov/app/details/CRPT-118hrpt878) — Congressional Reports; 2026-12-30T23:52:01+00:00
+- [H. Rept. 118-885](https://www.govinfo.gov/app/details/CRPT-118hrpt885) — Congressional Reports; 2026-12-30T23:52:01+00:00
+- [H. Rept. 118-881](https://www.govinfo.gov/app/details/CRPT-118hrpt881) — Congressional Reports; 2026-12-30T23:52:00+00:00
+- [H. Rept. 118-894](https://www.govinfo.gov/app/details/CRPT-118hrpt894) — Congressional Reports; 2026-12-30T23:52:00+00:00
+- [H. Rept. 118-884](https://www.govinfo.gov/app/details/CRPT-118hrpt884) — Congressional Reports; 2026-12-30T23:52:00+00:00
+- [H. Rept. 118-893](https://www.govinfo.gov/app/details/CRPT-118hrpt893) — Congressional Reports; 2026-12-30T23:52:00+00:00
+- [H. Rept. 118-889](https://www.govinfo.gov/app/details/CRPT-118hrpt889) — Congressional Reports; 2026-12-30T23:52:00+00:00
+- [H. Rept. 118-891](https://www.govinfo.gov/app/details/CRPT-118hrpt891) — Congressional Reports; 2026-12-30T23:52:00+00:00
+- [H. Rept. 118-892](https://www.govinfo.gov/app/details/CRPT-118hrpt892) — Congressional Reports; 2026-12-30T23:52:00+00:00
+- [H. Rept. 118-941](https://www.govinfo.gov/app/details/CRPT-118hrpt941) — Congressional Reports; 2026-12-30T23:51:02+00:00
+- [H. Rept. 118-964](https://www.govinfo.gov/app/details/CRPT-118hrpt964) — Congressional Reports; 2026-12-30T23:51:02+00:00
+- [H. Rept. 118-960](https://www.govinfo.gov/app/details/CRPT-118hrpt960) — Congressional Reports; 2026-12-30T23:51:02+00:00
+- [H. Rept. 118-920](https://www.govinfo.gov/app/details/CRPT-118hrpt920) — Congressional Reports; 2026-12-30T23:51:02+00:00
+- [H. Rept. 118-922](https://www.govinfo.gov/app/details/CRPT-118hrpt922) — Congressional Reports; 2026-12-30T23:51:02+00:00
+- [H. Rept. 118-928](https://www.govinfo.gov/app/details/CRPT-118hrpt928) — Congressional Reports; 2026-12-30T23:51:02+00:00
+- [H. Rept. 118-952](https://www.govinfo.gov/app/details/CRPT-118hrpt952) — Congressional Reports; 2026-12-30T23:51:02+00:00
+- [H. Rept. 118-927](https://www.govinfo.gov/app/details/CRPT-118hrpt927) — Congressional Reports; 2026-12-30T23:51:02+00:00
+- [H. Rept. 118-935](https://www.govinfo.gov/app/details/CRPT-118hrpt935) — Congressional Reports; 2026-12-30T23:51:02+00:00
+- [H. Rept. 118-965](https://www.govinfo.gov/app/details/CRPT-118hrpt965) — Congressional Reports; 2026-12-30T23:51:02+00:00
+- [H. Rept. 118-944](https://www.govinfo.gov/app/details/CRPT-118hrpt944) — Congressional Reports; 2026-12-30T23:51:02+00:00
+- [H. Rept. 118-959](https://www.govinfo.gov/app/details/CRPT-118hrpt959) — Congressional Reports; 2026-12-30T23:51:02+00:00
+- [H. Rept. 118-957](https://www.govinfo.gov/app/details/CRPT-118hrpt957) — Congressional Reports; 2026-12-30T23:51:02+00:00
+- [H. Rept. 118-955](https://www.govinfo.gov/app/details/CRPT-118hrpt955) — Congressional Reports; 2026-12-30T23:51:02+00:00
+- [H. Rept. 118-953](https://www.govinfo.gov/app/details/CRPT-118hrpt953) — Congressional Reports; 2026-12-30T23:51:02+00:00
+- [H. Rept. 118-958](https://www.govinfo.gov/app/details/CRPT-118hrpt958) — Congressional Reports; 2026-12-30T23:51:02+00:00
+- [H. Rept. 118-954](https://www.govinfo.gov/app/details/CRPT-118hrpt954) — Congressional Reports; 2026-12-30T23:51:02+00:00
+- [H. Rept. 118-977](https://www.govinfo.gov/app/details/CRPT-118hrpt977) — Congressional Reports; 2026-12-30T23:51:02+00:00
+- [H. Rept. 118-967](https://www.govinfo.gov/app/details/CRPT-118hrpt967) — Congressional Reports; 2026-12-30T23:51:02+00:00
+- [H. Rept. 118-969](https://www.govinfo.gov/app/details/CRPT-118hrpt969) — Congressional Reports; 2026-12-30T23:51:02+00:00
+- [H. Rept. 118-971](https://www.govinfo.gov/app/details/CRPT-118hrpt971) — Congressional Reports; 2026-12-30T23:51:01+00:00
+- [H. Rept. 118-975](https://www.govinfo.gov/app/details/CRPT-118hrpt975) — Congressional Reports; 2026-12-30T23:51:01+00:00
+- [H. Rept. 118-978](https://www.govinfo.gov/app/details/CRPT-118hrpt978) — Congressional Reports; 2026-12-30T23:51:01+00:00
+- [H. Rept. 118-970](https://www.govinfo.gov/app/details/CRPT-118hrpt970) — Congressional Reports; 2026-12-30T23:51:01+00:00
+- [H. Rept. 118-972](https://www.govinfo.gov/app/details/CRPT-118hrpt972) — Congressional Reports; 2026-12-30T23:51:01+00:00
+- [H. Rept. 118-976](https://www.govinfo.gov/app/details/CRPT-118hrpt976) — Congressional Reports; 2026-12-30T23:51:01+00:00
+- [H. Rept. 118-979](https://www.govinfo.gov/app/details/CRPT-118hrpt979) — Congressional Reports; 2026-12-30T23:51:01+00:00
+- [H. Rept. 118-974](https://www.govinfo.gov/app/details/CRPT-118hrpt974) — Congressional Reports; 2026-12-30T23:47:00+00:00
 - [Minutes of the Federal Open Market Committee, December 8-9, 2026](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm) — Federal Reserve Board; 2026-12-30T19:00:00+00:00
 - [Joint Declaration by the Shield of the Americas on Cuba](https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/) — White House presidential actions; 2026-12-30T18:18:17+00:00
+- [Adeniyi Mayowa Ajoloko](https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26730) — Securities and Exchange Commission; 2026-12-30T18:17:51+00:00
 - [OCC Reports Third Quarter 2026 Bank Trading Revenue](https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-120.html) — Office of the Comptroller of the Currency; 2026-12-30T18:00:00+00:00
 - [RBI releases the Financial Stability Report, December 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288) — Reserve Bank of India; 2026-12-30T16:00:00+00:00
 - [S. Rept. 119-183](https://www.govinfo.gov/app/details/CRPT-119srpt183) — Congressional Reports; 2026-12-30T15:34:04+00:00
@@ -63,6 +131,11 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [Treasury Bills: Full Auction Result](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64287) — Reserve Bank of India; 2026-12-30T14:45:00+00:00
 - [91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64286) — Reserve Bank of India; 2026-12-30T14:00:00+00:00
 - [Canada Gazette - Part II, December 30, 2026, volume 160, number 26](https://gazette.gc.ca/rp-pr/p2/2026/2026-12-30/html/index-eng.html) — Canada Gazette — Canada Gazette PII RSS Feed; 2026-12-30T14:00:00+00:00
+- [Repeat Sex Offender Sentenced to 30 Years in Prison for Child Sexual Exploitation](https://www.justice.gov/usao-edpa/pr/repeat-sex-offender-sentenced-30-years-prison-child-sexual-exploitation) — Department of Justice; 2026-12-30T12:00:00+00:00
+- [Illegal Alien from Belize Charged With Illegally Possessing Firearm After Shooting a Woman Multiple Times in Southern Nevada](https://www.justice.gov/opa/pr/illegal-alien-belize-charged-illegally-possessing-firearm-after-shooting-woman-multiple) — Department of Justice; 2026-12-30T12:00:00+00:00
+- [Department of Justice Secures Denaturalization of Kenya-Born Former Marine Discharged for Possessing Indecent Images of Minors](https://www.justice.gov/opa/pr/department-justice-secures-denaturalization-kenya-born-former-marine-discharged-possessing) — Department of Justice; 2026-12-30T12:00:00+00:00
+- [Portland Man Pleads Guilty to Federal Fentanyl Trafficking and Firearms Charges](https://www.justice.gov/usao-or/pr/portland-man-pleads-guilty-federal-fentanyl-trafficking-and-firearms-charges) — Department of Justice; 2026-12-30T12:00:00+00:00
+- [National Fraud Enforcement Division Delivers Landmark First-Year Results](https://www.justice.gov/opa/pr/national-fraud-enforcement-division-delivers-landmark-first-year-results) — Department of Justice; 2026-12-30T12:00:00+00:00
 - [US Department of Labor awards $2M to provide employment, training to individuals displaced by layoffs, plant closures in Massachusetts](http://www.dol.gov/newsroom/releases/eta/eta20261230) — Department of Labor; 2026-12-30T12:00:00+00:00
 - [US Department of Labor, Trade Representative request review of alleged workers’ rights violations at Mexican furniture production facility](http://www.dol.gov/newsroom/releases/ilab/ilab20261230) — Department of Labor; 2026-12-30T12:00:00+00:00
 - [US Department of Labor, Trade Representative request review of alleged worker rights violations at Mexican beverage manufacturing facility](http://www.dol.gov/newsroom/releases/ilab/ilab20261230-0) — Department of Labor; 2026-12-30T12:00:00+00:00
@@ -99,6 +172,7 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [Invitation to bid – Federal Treasury discount paper (Bubills)](https://www.bundesbank.de/en/press/press-releases/federal-securities/invitation-to-bid-federal-treasury-discount-paper-bubills--945136) — Deutsche Bundesbank; 2026-12-30T08:30:00+00:00
 - [July 23-24, 2026: Meeting of the Pharmacy Compounding Advisory Committee - 07/23/2026](http://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026) — Food and Drug Administration — What's New: Drugs; 2026-12-30T06:11:03+00:00
 - [Payment and Settlement Statistics (Nov.)](http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf) — Bank of Japan; 2026-12-30T02:00:00+00:00
+- [Issuance of Executive Order Addressing Threats to the United States Posed by the Situation in Somalia; Issuance of Somalia General License](https://ofac.treasury.gov/recent-actions/20261230/) — Treasury Office of Foreign Assets Control; 2026-12-30T00:00:00+00:00
 - [Joint Task Force on A.I.-driven Cyber Risks releases public resources to enhance cyber resilience](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261230-3/) — Hong Kong Monetary Authority; 2026-12-30T00:00:00+00:00
 - [HKMA Bulletin (Issue 03/2026)](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261230-4/) — Hong Kong Monetary Authority; 2026-12-30T00:00:00+00:00
 - [Factsheet on the 20th anniversary of Bulgaria's membership in the European Union](https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2923) — European Commission press and decisions; 2026-12-29T23:00:00+00:00
@@ -237,25 +311,16 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [2026-12-28 - Data portal - Important monetary policy data, 28 December 2026](https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261228_gwd) — Swiss National Bank; 2026-12-28T09:00:00+00:00
 - [Money Market Operations as on December 24, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64257) — Reserve Bank of India; 2026-12-28T09:00:00+00:00
 - [2026-12-28 - Web-TV - Web TV: SNB events](https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10) — Swiss National Bank; 2026-12-28T08:09:59+00:00
-- [FDIC Extends Comment Period on Request for Information on Information Technology Exams](https://www.fdic.gov/news/press-releases/2026/fdic-extends-comment-period-request-information-information-technology) — Federal Deposit Insurance Corporation; 2026-12-28T00:00:00+00:00
-- [FDIC Publishes November Enforcement Actions](https://www.fdic.gov/news/press-releases/2026/fdic-publishes-november-enforcement-actions) — Federal Deposit Insurance Corporation; 2026-12-28T00:00:00+00:00
-- [Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026](http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf) — Bank of Japan; 2026-12-27T23:50:00+00:00
-- [Commission disburses more than €33 billion in final payments to Italy, Romania and Slovakia, closing a landmark chapter in Europe's recovery and transformation](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2892) — European Commission press and decisions; 2026-12-27T23:00:00+00:00
-- [2026-12-28 - SNB Working Papers - Beyond post-quantum cryptography: How to issue central bank quantum currency (CBQC)](https://www.snb.ch/en/publications/research/working-papers/2026/working_paper_2026_15) — Swiss National Bank; 2026-12-27T23:00:00+00:00
-- [Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria | Guidance for Industry](http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reduce-risk-transfusion-transmitted-malaria-guidance-industry) — Food and Drug Administration — What's New: Vaccines, Blood and Biologics; 2026-12-27T20:25:12+00:00
 
 ## Source failures and coverage warnings
 
 - us-supreme-court-index: unchanged; stale_feed_outside_requested_window
 - us-sec-8940dd7737: ok; stale_feed_outside_requested_window
-- us-sec-2476f14c28: blocked; 
-- us-ftc-58b0383166: blocked; 
-- us-ftc-ebb4359fb7: blocked; 
-- us-ftc-62f72b4a5d: blocked; 
-- us-ftc-df73e297e1: blocked; 
-- us-ftc-69601f2e49: blocked; 
-- us-ftc-0bebed9338: blocked; 
-- us-ofac-index: unchanged; tier3_reader_zero_matches; tier3_reader_zero_matches; HTML selector matched no publication links; not healthy zero activity
+- us-ftc-58b0383166: ok; stale_feed_outside_requested_window
+- us-ftc-ebb4359fb7: ok; stale_feed_outside_requested_window
+- us-ftc-62f72b4a5d: ok; stale_feed_outside_requested_window
+- us-ftc-69601f2e49: ok; stale_feed_outside_requested_window
+- us-ofac-index: ok; listing_rendered_via_tier3_reader
 - us-ustr-index: ok; stale_feed_outside_requested_window
 - us-fed-7cfba7c4ca: ok; stale_feed_outside_requested_window
 - us-fed-1401ff4ff2: ok; stale_feed_outside_requested_window
@@ -266,9 +331,8 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - us-cftc-fda5c3631d: ok; stale_feed_outside_requested_window
 - us-fda-1a1096082f: ok; stale_feed_outside_requested_window
 - us-fda-2d9c4fc2f9: ok; stale_feed_outside_requested_window
-- us-fda-3eaddf14de: unchanged; stale_feed_outside_requested_window
+- us-fda-3eaddf14de: ok; stale_feed_outside_requested_window
 - us-fda-00e9311ef2: ok; stale_feed_outside_requested_window
-- us-fsis-2f49ece915: blocked; 
 - us-nlrb-3db5e72bf9: ok; stale_feed_outside_requested_window
 - us-nlrb-7c63020d7d: ok; stale_feed_outside_requested_window
 - us-fmc-fe8f0538ae: unchanged; stale_feed_outside_requested_window
@@ -277,19 +341,18 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - eu-court-1433471e58: ok; stale_feed_outside_requested_window
 - eu-ecb-991c113079: ok; stale_feed_outside_requested_window
 - eu-eba-60bdc59843: ok; stale_feed_outside_requested_window
-- ca-boc-4aa19b2183: ok; stale_feed_outside_requested_window
+- ca-boc-4aa19b2183: unchanged; stale_feed_outside_requested_window
 - ca-boc-30d6d14378: ok; stale_feed_outside_requested_window
-- ca-boc-4192a605ae: ok; stale_feed_outside_requested_window
-- ca-boc-5cc0603f1f: ok; stale_feed_outside_requested_window
-- ca-boc-1c9979e6ac: ok; stale_feed_outside_requested_window
-- ca-boc-212b292e7e: ok; stale_feed_outside_requested_window
+- ca-boc-4192a605ae: unchanged; stale_feed_outside_requested_window
+- ca-boc-5cc0603f1f: unchanged; stale_feed_outside_requested_window
+- ca-boc-1c9979e6ac: unchanged; stale_feed_outside_requested_window
+- ca-boc-212b292e7e: unchanged; stale_feed_outside_requested_window
 - ca-boc-e24c58f2d0: ok; stale_feed_outside_requested_window
 - ca-boc-cffefa81f7: ok; stale_feed_outside_requested_window
-- ca-boc-49364b93d8: ok; stale_feed_outside_requested_window
+- ca-boc-49364b93d8: unchanged; stale_feed_outside_requested_window
 - ca-boc-a5cb9e38c1: ok; stale_feed_outside_requested_window
 - au-rba-9e35f5f8d1: unchanged; stale_feed_outside_requested_window
 - nz-rbnz-gnews: ok; stale_feed_outside_requested_window
-- jp-meti-index: blocked; 
 - jp-jftc-gnews: ok; stale_feed_outside_requested_window
 - ch-snb-4a868c4407: ok; stale_feed_outside_requested_window
 - se-riksbank-8ea6f8481e: ok; stale_feed_outside_requested_window

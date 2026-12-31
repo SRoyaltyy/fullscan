@@ -1,5 +1,341 @@
 [
   {
+    "title": "Public Law 119 - 103 - Continuing Appropriations and Extensions Act, 2027",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ103",
+    "native_id": "PLAW-119publ103",
+    "published_at": "2026-12-31T04:59:05+00:00",
+    "published_raw": "Thu, 31 Dec 2026 04:59:05 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 7707,
+    "first_seen": "2026-10-30T18:57:21.617502+00:00",
+    "last_seen": "2026-12-31T07:58:32.920831+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 60 - National Defense Authorization Act for Fiscal Year 2026",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ60",
+    "native_id": "PLAW-119publ60",
+    "published_at": "2026-12-31T04:59:03+00:00",
+    "published_raw": "Thu, 31 Dec 2026 04:59:03 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 18934,
+    "first_seen": "2026-12-31T07:58:32.920831+00:00",
+    "last_seen": "2026-12-31T07:58:32.920831+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 101 - 21st Century ROAD to Housing Act",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ101",
+    "native_id": "PLAW-119publ101",
+    "published_at": "2026-12-31T04:59:03+00:00",
+    "published_raw": "Thu, 31 Dec 2026 04:59:03 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 18933,
+    "first_seen": "2026-12-31T07:58:32.920831+00:00",
+    "last_seen": "2026-12-31T07:58:32.920831+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 150 - Shingle Springs Band of Miwok Indians Land Transfer Act of 2025",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ150",
+    "native_id": "PLAW-119publ150",
+    "published_at": "2026-12-31T04:59:03+00:00",
+    "published_raw": "Thu, 31 Dec 2026 04:59:03 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 15021,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-31T07:58:32.920831+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 151 - Pit River Land Transfer Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ151",
+    "native_id": "PLAW-119publ151",
+    "published_at": "2026-12-31T04:59:03+00:00",
+    "published_raw": "Thu, 31 Dec 2026 04:59:03 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 15020,
+    "first_seen": "2026-12-10T04:11:46.804108+00:00",
+    "last_seen": "2026-12-31T07:58:32.920831+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 144 - Claiming Age Clarity Act",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ144",
+    "native_id": "PLAW-119publ144",
+    "published_at": "2026-12-31T04:59:03+00:00",
+    "published_raw": "Thu, 31 Dec 2026 04:59:03 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 13472,
+    "first_seen": "2026-12-02T11:50:14.146778+00:00",
+    "last_seen": "2026-12-31T07:58:32.920831+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 131 - Enhancing Detection of Human Trafficking Act",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ131",
+    "native_id": "PLAW-119publ131",
+    "published_at": "2026-12-31T04:59:03+00:00",
+    "published_raw": "Thu, 31 Dec 2026 04:59:03 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 6846,
+    "first_seen": "2026-10-27T18:43:32.673853+00:00",
+    "last_seen": "2026-12-31T07:58:32.920831+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 75 - Consolidated Appropriations Act, 2026",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ75",
+    "native_id": "PLAW-119publ75",
+    "published_at": "2026-12-31T04:59:02+00:00",
+    "published_raw": "Thu, 31 Dec 2026 04:59:02 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 18932,
+    "first_seen": "2026-12-31T07:58:32.920831+00:00",
+    "last_seen": "2026-12-31T07:58:32.920831+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 37 - Continuing Appropriations, Agriculture, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2026",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ37",
+    "native_id": "PLAW-119publ37",
+    "published_at": "2026-12-31T04:59:02+00:00",
+    "published_raw": "Thu, 31 Dec 2026 04:59:02 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 18931,
+    "first_seen": "2026-12-31T07:58:32.920831+00:00",
+    "last_seen": "2026-12-31T07:58:32.920831+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 21 - An act to provide for reconciliation pursuant to title II of H. Con. Res. 14.",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ21",
+    "native_id": "PLAW-119publ21",
+    "published_at": "2026-12-31T04:59:02+00:00",
+    "published_raw": "Thu, 31 Dec 2026 04:59:02 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 18930,
+    "first_seen": "2026-12-31T07:58:32.920831+00:00",
+    "last_seen": "2026-12-31T07:58:32.920831+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 74 - Commerce, Justice, Science; Energy and Water Development; and Interior and Environment Appropriations Act, 2026",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ74",
+    "native_id": "PLAW-119publ74",
+    "published_at": "2026-12-31T04:59:02+00:00",
+    "published_raw": "Thu, 31 Dec 2026 04:59:02 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 18929,
+    "first_seen": "2026-12-31T07:58:32.920831+00:00",
+    "last_seen": "2026-12-31T07:58:32.920831+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 4 - Full-Year Continuing Appropriations and Extensions Act, 2025",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ4",
+    "native_id": "PLAW-119publ4",
+    "published_at": "2026-12-31T04:59:01+00:00",
+    "published_raw": "Thu, 31 Dec 2026 04:59:01 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 18928,
+    "first_seen": "2026-12-31T07:58:32.920831+00:00",
+    "last_seen": "2026-12-31T07:58:32.920831+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 86 - Homeland Security and Further Additional Continuing Appropriations Act, 2026.",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ86",
+    "native_id": "PLAW-119publ86",
+    "published_at": "2026-12-31T04:59:01+00:00",
+    "published_raw": "Thu, 31 Dec 2026 04:59:01 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 18927,
+    "first_seen": "2026-12-31T07:58:32.920831+00:00",
+    "last_seen": "2026-12-31T07:58:32.920831+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
+    "title": "Public Law 119 - 26 - Halt All Lethal Trafficking of Fentanyl Act\" or the \"HALT Fentanyl Act",
+    "url": "https://www.govinfo.gov/app/details/PLAW-119publ26",
+    "native_id": "PLAW-119publ26",
+    "published_at": "2026-12-31T04:59:01+00:00",
+    "published_raw": "Thu, 31 Dec 2026 04:59:01 +0000",
+    "summary": "Content Files PDF TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "public_law",
+      "document_stage": "law_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Public and Private Laws",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-plaw",
+    "n": 18926,
+    "first_seen": "2026-12-31T07:58:32.920831+00:00",
+    "last_seen": "2026-12-31T07:58:32.920831+00:00",
+    "source_ids": [
+      "us-govinfo-plaw"
+    ]
+  },
+  {
     "title": "Medical devices given exceptional use authorisations",
     "url": "https://www.gov.uk/government/publications/medical-devices-given-exceptional-use-authorisations",
     "native_id": "/government/publications/medical-devices-given-exceptional-use-authorisations",
@@ -23,7 +359,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 6834,
     "first_seen": "2026-10-27T18:43:32.673853+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
+    "last_seen": "2026-12-31T07:58:32.920831+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -52,7 +388,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 8068,
     "first_seen": "2026-11-02T22:20:55.750782+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
+    "last_seen": "2026-12-31T07:58:32.920831+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -81,7 +417,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 3303,
     "first_seen": "2026-10-16T10:36:18.842579+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
+    "last_seen": "2026-12-31T07:58:32.920831+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -110,7 +446,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 18777,
     "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
+    "last_seen": "2026-12-31T07:58:32.920831+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]

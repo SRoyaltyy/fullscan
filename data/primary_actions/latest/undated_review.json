@@ -1,8 +1,8 @@
 [
   {
-    "title": "USITC Institutes Section 337 Investigation of Certain Secondary Batteries, Products Containing the Same, and Components Thereof",
-    "url": "https://www.usitc.gov/press_room/news_release/2026/er1230_69735.htm",
-    "native_id": "https://www.usitc.gov/press_room/news_release/2026/er1230_69735.htm",
+    "title": "Correction of December 22 Entity List rule",
+    "url": "https://www.bis.gov/press-release/correction-december-22-entity-list-rule",
+    "native_id": "https://www.bis.gov/press-release/correction-december-22-entity-list-rule",
     "published_at": null,
     "published_raw": null,
     "summary": "",
@@ -11,88 +11,16 @@
       "document_stage": "requires_semantic_review",
       "concrete_public_action": null,
       "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "United States International Trade Commission",
+      "issuer": "Bureau of Industry and Security",
       "jurisdiction": "US",
-      "family": "trade_and_judicial"
+      "family": "export_controls"
     },
-    "primary_source_id": "us-itc-index",
-    "n": 18901,
-    "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
+    "primary_source_id": "us-bis-index",
+    "n": 18986,
+    "first_seen": "2026-12-31T07:58:32.920831+00:00",
+    "last_seen": "2026-12-31T07:58:32.920831+00:00",
     "source_ids": [
-      "us-itc-index"
-    ]
-  },
-  {
-    "title": "USITC Institutes Section 337 Investigation of Certain Quick Disconnect Devices, Products Containing the Same, and Components Thereof",
-    "url": "https://www.usitc.gov/press_room/news_release/2026/er1230_69733.htm",
-    "native_id": "https://www.usitc.gov/press_room/news_release/2026/er1230_69733.htm",
-    "published_at": null,
-    "published_raw": null,
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "United States International Trade Commission",
-      "jurisdiction": "US",
-      "family": "trade_and_judicial"
-    },
-    "primary_source_id": "us-itc-index",
-    "n": 18902,
-    "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
-    "source_ids": [
-      "us-itc-index"
-    ]
-  },
-  {
-    "title": "USITC Votes to Continue Investigations on Shopping Carts and Parts Thereof from China",
-    "url": "https://www.usitc.gov/press_room/news_release/2026/er1230_69725.htm",
-    "native_id": "https://www.usitc.gov/press_room/news_release/2026/er1230_69725.htm",
-    "published_at": null,
-    "published_raw": null,
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "United States International Trade Commission",
-      "jurisdiction": "US",
-      "family": "trade_and_judicial"
-    },
-    "primary_source_id": "us-itc-index",
-    "n": 18903,
-    "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
-    "source_ids": [
-      "us-itc-index"
-    ]
-  },
-  {
-    "title": "China issues regulations on implementation of Counter-Espionage Law",
-    "url": "https://english.www.gov.cn/policies/latestreleases/202612/30/content_WS6b351360c6d00ca5f9a0f296.html",
-    "native_id": "https://english.www.gov.cn/policies/latestreleases/202612/30/content_WS6b351360c6d00ca5f9a0f296.html",
-    "published_at": null,
-    "published_raw": null,
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "State Council of China policies",
-      "jurisdiction": "CN",
-      "family": "executive_instruments"
-    },
-    "primary_source_id": "cn-state-council-index",
-    "n": 18921,
-    "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
-    "source_ids": [
-      "cn-state-council-index"
+      "us-bis-index"
     ]
   }
 ]
