@@ -1,6 +1,6 @@
 # Stock book — 2026-12-31
 
-_Generated 2026-12-31T14:02:04.627096-05:00_
+_Generated 2026-12-31T16:08:06.793815-05:00_
 
 This file is the **human read** of one run. CSV/JSON next to it are the machine files.
 
@@ -52,39 +52,39 @@ Decision domains: **MKT · parent · child · company · setup · flow**. Measur
 |---:|--------|---------|------|-----------------|----------|
 | 1 | **AURA** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
 | 2 | **OCUL** | 🟡🟡🟢🟡🔴🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup RED / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=RED; flow=GREEN |
-| 3 | **ZLAB** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 4 | **MRNA** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 5 | **MRVI** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 3 | **NTLA** | 🟡🟡🟢🟡🔴🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup RED / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=RED; flow=GREEN |
+| 4 | **VIR** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 5 | **ZLAB** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
 | 6 | **OPK** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Diagnostics & Research +1.1% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 7 | **VIR** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 8 | **CLYM** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 9 | **PRAX** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 10 | **ZYME** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 7 | **PRAX** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 8 | **ZYME** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 9 | **CLYM** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 10 | **MRNA** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
 | 11 | **MYGN** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Diagnostics & Research +1.1% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 12 | **RZLT** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 13 | **ANVS** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 12 | **MRVI** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 13 | **RZLT** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
 | 14 | **NAUT** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 15 | **SANA** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 15 | **ANVS** | 🟡🟡🟢🟡🟡🟢 | blocked | no direct company event; Biotechnology +0.8% d1 / +1.6% 1w / +3.4% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=GREEN/rel=GREEN; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
 
 ### Bear decisions
 
 | # | Ticker | Domains | Industry | Decision |
 |---:|--------|---------|----------|----------|
 | 1 | **FLUT** | 🟡🔴🔴🟡🔴🟡 | Gambling | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -7.5% |
-| 2 | **BTDR** | 🟡🔴🔴🟡🔴🟢 | Software - Application | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4% |
-| 3 | **DKNG** | 🟡🔴🔴🟡🔴🟡 | Gambling | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -7.5% |
-| 4 | **ARRY** | 🟡🔴🔴🟡🔴🟡 | Solar | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.6% |
-| 5 | **ENPH** | 🟡🔴🔴🟡🔴🟢 | Solar | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.6% |
+| 2 | **DKNG** | 🟡🔴🔴🟡🔴🟡 | Gambling | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -7.5% |
+| 3 | **ARRY** | 🟡🔴🔴🟡🔴🟡 | Solar | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.6% |
+| 4 | **ALKT** | 🟡🔴🔴🟡🔴🟡 | Software - Application | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4% |
+| 5 | **BTDR** | 🟡🔴🔴🟡🔴🟢 | Software - Application | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4% |
 | 6 | **SECZ** | 🟡🔴🔴🟡🔴🟢 | Software - Application | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4% |
-| 7 | **ADEA** | 🟡🔴🔴🟡🔴🟡 | Software - Application | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4% |
+| 7 | **ENPH** | 🟡🔴🔴🟡🔴🟢 | Solar | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.6% |
 | 8 | **GTM** | 🟡🔴🔴🟡🔴🟡 | Software - Application | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4% |
-| 9 | **ALKT** | 🟡🔴🔴🟡🔴🟡 | Software - Application | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4% |
-| 10 | **CSIQ** | 🟡🔴🔴🟡🔴🟢 | Solar | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.6% |
-| 11 | **UBER** | 🟡🔴🔴🟡🔴🟡 | Software - Application | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4% |
-| 12 | **GRAB** | 🟡🔴🔴🟡🔴🟢 | Software - Application | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4% |
-| 13 | **HUCK** | 🟡🔴🔴🟡🔴🟢 | Software - Application | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4% |
-| 14 | **AIOT** | 🟡🔴🔴🟡🔴🟡 | Software - Application | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4% |
-| 15 | **GLOO** | 🟡🔴🔴🟡🔴🟡 | Software - Application | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4% |
+| 9 | **UBER** | 🟡🔴🔴🟡🔴🟡 | Software - Application | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4% |
+| 10 | **GRAB** | 🟡🔴🔴🟡🔴🟢 | Software - Application | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4% |
+| 11 | **ADEA** | 🟡🔴🔴🟡🔴🟡 | Software - Application | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4% |
+| 12 | **BL** | 🟡🔴🔴🟡🔴🟡 | Software - Application | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4% |
+| 13 | **CSIQ** | 🟡🔴🔴🟡🔴🟢 | Solar | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.6% |
+| 14 | **HUCK** | 🟡🔴🔴🟡🔴🟢 | Software - Application | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4% |
+| 15 | **DQ** | 🟡🔴🔴🟡🔴🟡 | Solar | SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.6% |
 
 ## Finviz outperform board (industry + theme)
 
@@ -248,13 +248,13 @@ _no names passed the BUY mask_
 ## 1d AVOID — bottom of the same rank
 
 - **FLUT** (large, Consumer Cyclical, $12.2B) score -0.235. SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -7.5%
-- **BTDR** (small, Technology, $870M) score -0.138. SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4%
 - **DKNG** (large, Consumer Cyclical, $15.7B) score -0.235. SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -7.5%
 - **ARRY** (small, Technology, $660M) score -0.139. SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.6%
-- **ENPH** (mid, Technology, $2.8B) score -0.139. SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.6%
-- **SECZ** (small, Technology, $984M) score -0.136. SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4%
-- **ADEA** (small, Technology, $1.7B) score -0.134. SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4%
-- **GTM** (small, Technology, $938M) score -0.127. SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4%
+- **ALKT** (small, Technology, $1.3B) score -0.138. SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4%
+- **BTDR** (small, Technology, $870M) score -0.138. SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4%
+- **SECZ** (small, Technology, $984M) score -0.138. SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4%
+- **ENPH** (mid, Technology, $2.8B) score -0.135. SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.6%
+- **GTM** (small, Technology, $938M) score -0.129. SELL/AVOID — market=YELLOW; red domains=parent,child,setup; child lags parent -5.4%
 
 ## 3d BUY (compact — same names, different weights)
 
@@ -278,31 +278,31 @@ _no names passed the BUY mask_
 
 ## 1m AVOID — bottom of the same rank
 
-- **NTSK** (large, Technology, $14.4B) score -1.142. join=-0.97; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red; v2 domain region red
-- **NET** (large, Technology, $131.3B) score -1.111. join=-0.94; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red
-- **TSLA** (mega, Consumer Cyclical, $1428.4B) score -1.072. join=-0.97; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red; v2 domain region red
-- **ANT** (mega, Technology, $1558.1B) score -1.062. join=-0.82; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red
-- **DELL** (mega, Technology, $217.3B) score -1.050. join=-0.91; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red
-- **SNOW** (large, Technology, $101.6B) score -1.050. join=-0.98; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red
-- **SWKS** (large, Technology, $18.4B) score -1.033. join=-0.98; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red; v2 domain region red
-- **INTC** (mega, Technology, $303.1B) score -1.015. join=-0.96; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red
-- **ORCL** (mega, Technology, $300.2B) score -1.000. join=-0.94; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red
-- **TSM** (mega, Technology, $1793.0B) score -0.994. join=-0.89; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red
-- **U** (large, Technology, $22.6B) score -0.983. join=-0.80; 🚨; cond=neutral; continuation; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; 🚨 alarm; featured fade; legacy region red
-- **CMG** (large, Consumer Cyclical, $48.6B) score -0.977. join=-0.81; cond=neutral; lane=blocked; blocked=parent sector RED; setup YELLOW; legacy region red
-- **ZS** (large, Technology, $45.0B) score -0.977. join=-0.81; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red
-- **AVGO** (mega, Technology, $1498.9B) score -0.940. join=-0.88; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red
-- **WCC** (large, Industrials, $15.2B) score -0.938. join=-0.97; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red
-- **EBAY** (large, Consumer Cyclical, $48.1B) score -0.937. join=-0.89; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red; v2 domain region red
-- **W** (large, Consumer Cyclical, $13.5B) score -0.933. join=-0.96; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red; v2 domain region red
-- **CRBG** (large, Financial, $14.9B) score -0.932. join=-0.76; cond=neutral; lane=blocked; blocked=setup YELLOW
-- **IBKR** (large, Financial, $34.7B) score -0.931. join=-0.96; cond=neutral; lane=blocked; blocked=child industry/theme RED; setup YELLOW; legacy region red
-- **CAT** (mega, Industrials, $260.8B) score -0.924. join=-0.86; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red
-- **ASX** (large, Technology, $72.5B) score -0.922. join=-0.95; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red
-- **MU** (mega, Technology, $888.3B) score -0.916. join=-0.78; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red
-- **AMD** (mega, Technology, $724.0B) score -0.916. join=-0.78; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red
-- **QCOM** (large, Technology, $169.0B) score -0.910. join=-0.98; mid_opp=+0.07; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red
-- **EMBJ** (large, Industrials, $13.8B) score -0.909. join=-0.74; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red; v2 domain region red
+- **BAH** (large, Industrials, $12.7B) score -1.098. join=-0.93; cond=neutral; lane=blocked; blocked=parent sector RED; setup YELLOW; legacy region red
+- **NTSK** (large, Technology, $14.4B) score -1.089. join=-0.92; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red; v2 domain region red
+- **CMG** (large, Consumer Cyclical, $48.6B) score -1.063. join=-0.89; cond=neutral; lane=blocked; blocked=parent sector RED; setup YELLOW; legacy region red
+- **ANT** (mega, Technology, $1558.1B) score -1.033. join=-0.79; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red
+- **CRBG** (large, Financial, $14.9B) score -1.030. join=-0.86; cond=neutral; lane=blocked; blocked=setup YELLOW
+- **GFL** (large, Industrials, $18.1B) score -1.027. join=-0.98; cond=neutral; lane=blocked; blocked=parent sector RED; setup YELLOW; legacy region red
+- **SNOW** (large, Technology, $101.6B) score -1.020. join=-0.95; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red
+- **TSLA** (mega, Consumer Cyclical, $1428.4B) score -1.019. join=-0.92; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red; v2 domain region red
+- **STRC** (large, Technology, $27.9B) score -1.016. join=-0.95; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red
+- **S** (large, Technology, $11.3B) score -1.013. join=-0.84; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red
+- **SWKS** (large, Technology, $18.4B) score -1.004. join=-0.95; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red; v2 domain region red
+- **EQH** (large, Financial, $14.0B) score -0.987. join=-0.82; cond=neutral; lane=blocked; blocked=setup YELLOW
+- **NET** (large, Technology, $131.3B) score -0.980. join=-0.81; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red
+- **MS** (mega, Financial, $264.2B) score -0.976. join=-0.92; cond=neutral; lane=blocked; blocked=child industry/theme RED; setup YELLOW; legacy region red
+- **ZS** (large, Technology, $45.0B) score -0.941. join=-0.77; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red
+- **IRM** (large, Real Estate, $31.6B) score -0.929. join=-0.96; cond=neutral; lane=blocked; blocked=child industry/theme RED; setup RED; legacy region red
+- **INTC** (mega, Technology, $303.1B) score -0.920. join=-0.86; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red
+- **IBKR** (large, Financial, $34.7B) score -0.916. join=-0.95; cond=neutral; lane=blocked; blocked=child industry/theme RED; setup YELLOW; legacy region red
+- **ARMK** (large, Industrials, $15.9B) score -0.914. join=-0.74; cond=neutral; lane=blocked; blocked=parent sector RED; setup YELLOW
+- **JAN** (large, Real Estate, $11.9B) score -0.914. join=-0.74; cond=neutral; lane=blocked; blocked=setup YELLOW
+- **GPC** (large, Consumer Cyclical, $17.2B) score -0.914. join=-0.94; cond=neutral; lane=blocked; blocked=parent sector RED; setup YELLOW; legacy region red
+- **BABA** (mega, Consumer Cyclical, $217.8B) score -0.909. join=-0.85; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup RED; legacy region red; v2 domain region red
+- **FISV** (large, Technology, $29.1B) score -0.907. join=-0.94; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup YELLOW; legacy region red; v2 domain region red
+- **SW** (large, Consumer Cyclical, $21.6B) score -0.904. join=-0.97; mid_opp=+0.07; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup RED; legacy region red; v2 domain region red
+- **FLUT** (large, Consumer Cyclical, $12.2B) score -0.901. join=-0.99; mid_opp=+0.11; cond=neutral; lane=blocked; blocked=parent sector RED; child industry/theme RED; setup RED; legacy region red; v2 domain region red
 
 ## Files for this run
 
