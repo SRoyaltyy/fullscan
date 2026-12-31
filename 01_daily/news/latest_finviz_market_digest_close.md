@@ -1,46 +1,48 @@
-# Finviz homepage market digest (close) — 2026-12-29
+# Finviz homepage market digest (close) — 2026-12-30
 
-**Generated:** 2026-12-29T21:03:53.179542-05:00 (America/New_York)
+**Generated:** 2026-12-30T20:50:33.847991-05:00 (America/New_York)
 **Source:** `live`
-**Banner:** US stocks closed lower as chip weakness and 10-year yield above 5% drove S&P 500 and Dow death crosses in thin year-end trade
-**Prior close:** SPX -0.34%  Nasdaq -0.61%  Dow -0.05%
-**SPX:** -0.34%  **Nasdaq:** -0.61%  **Dow:** -0.05%
+**Banner:** US stocks extended three-day slide after hawkish Fed minutes signaled more 2027 rate hikes as all 11 sectors declined and cybersecurity shares outperformed on AI security concerns
+**Prior close:** SPX -1.55%  Nasdaq —  Dow —
+**SPX:** -1.55%  **Nasdaq:** —  **Dow:** —
 **Oil:** —
 **CPI/Fed:** —
-**Leaders:** MU, NVDA, AVGO, ARM, SOXX, GOOGL, CSCO, PANW, CRWD, FTNT, XOM, MRNA, IONQ, NCLH, AVXL
+**Leaders:** ABT, NVDA, META, AAPL, SPCX, ANT, GOOGL, CRWD, GEN, PANW, OKTA, NET, RBRK, PBT, SNAP, TAYD
 **Next session:** housing no · retail no · Fed yes
 **Earnings slate:** —
 **Geo/grain:** —
-**Clock legal for:** 2026-12-30
+**Clock legal for:** 2026-12-31
 **Clock use:** `next_open`
 
 ## Clock
 
-Live post-close answer-key (~16:05 ET). **Legal for the NEXT session open only** (`clock_legal_for` = 2026-12-30) — **NOT** the same morning. `clock_use` is always `next_open`. File is `*_finviz_market_digest_close.*`; the same_morning warm-up file is left untouched.
+Live post-close answer-key (~16:05 ET). **Legal for the NEXT session open only** (`clock_legal_for` = 2026-12-31) — **NOT** the same morning. `clock_use` is always `next_open`. File is `*_finviz_market_digest_close.*`; the same_morning warm-up file is left untouched.
 
 Homepage `$MARKET` prose — **not** `YYYY-MM-DD_finviz_digest.md` (quote-page headlines + ticker blurbs). Capture only. Not wired into tape_anchor / predict / #210.
 
 ## Theme Radar
 
-- **Prior close:** SPX -0.34% · Nasdaq -0.61% · Dow -0.05%
+- **Prior close:** SPX -1.55% · Nasdaq — · Dow —
 - **Oil:** —
 - **CPI / Fed-odds:** —
-- **Named leaders:** MU, NVDA, AVGO, ARM, SOXX, GOOGL, CSCO, PANW, CRWD, FTNT, XOM, MRNA, IONQ, NCLH, AVXL
+- **Named leaders:** ABT, NVDA, META, AAPL, SPCX, ANT, GOOGL, CRWD, GEN, PANW, OKTA, NET, RBRK, PBT, SNAP, TAYD
 - **Next-session calendar:** housing no · retail no · Fed yes
+  - Selling accelerated after the 2 p.m. ET release of the Federal Reserve’s December 8–9 meeting minutes, which pushed the S&P 500 ($SPX) to an intraday low near 7,300.64 before a partial recovery into the close.
+  - After-hours earnings were light, with only limited reactions among small caps such as Taylor Devices (TAYD) and no major index-level moves exceeding 2% in extended trading, as investors looked ahead to weekly jobless claims at 8:30 a.m. ET on Thursday, the final trading session of 2026 before markets close Friday for New Year’s Day.
 - **Earnings slate:** —
 - **Geo / grain:** —
 
 ## Narrative
 
-**US stocks closed lower as chip weakness and 10-year yield above 5% drove S&P 500 and Dow death crosses in thin year-end trade**
+**US stocks extended three-day slide after hawkish Fed minutes signaled more 2027 rate hikes as all 11 sectors declined and cybersecurity shares outperformed on AI security concerns**
 
-- The S&P 500 ($SPX) fell 0.34% to 7,393.40, the Nasdaq Composite ($COMP) lost 0.61% to 24,936.33, and the Dow Jones Industrial Average ($DJI) slipped 0.05% to 50,455.94 for a second straight decline
-- Micron Technology (MU) dropped 4.54% as the Export Controls Modernization Act is set to take effect in 10 days after President Trump said he will not sign it, and on renewed Chinese competition after the Pentagon removed ChangXin Memory Technologies from its military-linked list
-- Nvidia (NVDA), Broadcom (AVGO) and Arm Holdings (ARM) declined 1.23%, 1.52% and roughly 4%, respectively, pushing the iShares Semiconductor ETF (SOXX) nearly 2% lower
-- Alphabet (GOOGL) fell about 1.6% after Google disclosed a hacker stole code from two Gemini AI models over Christmas
-- Cybersecurity names advanced as Cisco Systems (CSCO) gained 2.08% to an all-time high, while Palo Alto Networks (PANW) and CrowdStrike (CRWD) each added about 1.5% and Fortinet (FTNT) rose 2.6%
-- Energy led S&P 500 ($SPX) sectors with a 1.3% gain, supported by ExxonMobil (XOM)’s 0.89% rise, while communication services declined 0.84%
-- Moderna (MRNA) climbed 6.89% after a federal appeals court ruling shielded it from up to $1.3 billion in COVID-19 vaccine patent liability on sales to the US government
-- IonQ (IONQ) jumped 8.39% after S&P Dow Jones Indices said it will join the S&P MidCap 400 effective January 4, 2027
-- The 10-year Treasury yield (@10Y) rose to about 5.06–5.07% and the S&P 500 ($SPX) and Dow logged their first death crosses since April 2025 amid tech weakness, higher yields and geopolitical tensions
-- Recent US strikes on Cuba pressured travel names, including a 1.62% decline in Norwegian Cruise Line (NCLH), while Anavex Life Sciences (AVXL) fell about 12% after-hours after reporting a fiscal Q4 net loss of $18.3 million and pausing Rett and Fragile X trial start-up
+- U.S. stocks fell for a third straight session in thin holiday trading, with the S&P 500 ($SPX) down 0.84% to 7,331.44, the Dow Jones Industrial Average ($DJI) off 0.98% to 49,962.51, the Nasdaq Composite ($COMP) lower by 0.83% at 24,729.82, and the Russell 2000 (IWM) sliding 1.53% to 2,645.17.
+- Selling accelerated after the 2 p.m. ET release of the Federal Reserve’s December 8–9 meeting minutes, which pushed the S&P 500 ($SPX) to an intraday low near 7,300.64 before a partial recovery into the close.
+- The Fed minutes showed almost all officials judged further rate hikes appropriate in 2027 as progress toward the 2% inflation target had stalled, with nine projecting two hikes, eight projecting three, and a couple open to 50-basis-point moves.
+- All 11 S&P 500 ($SPX) sectors declined, led by materials (-1.55%), communication services (-1.44%), and utilities (-1.36%), while health care (-0.57%), helped by a roughly 4.17% gain in Abbott Laboratories (ABT), and consumer discretionary (-0.51%) fell the least.
+- The Chicago PMI came in at 53.9 versus expectations for 56.6, adding to the day’s mixed macro signals.
+- NVIDIA (NVDA) fell 2.46%, and along with weakness in Meta Platforms (META), Apple (AAPL), and other semiconductor and AI-related names, weighed on the major indexes amid uncertainty that included a New York Times report that SpaceX (SPCX) engineers had used Anthropic (ANT) models to train Grok before access was cut.
+- Cybersecurity names outperformed after Google (GOOGL) disclosed that a hacker had copied code from two Gemini AI models, with CrowdStrike (CRWD) up 3.41%, Gen Digital (GEN) gaining 4.59%, Palo Alto Networks (PANW) higher by about 3–4.2%, Okta (OKTA) climbing 4.8% to a 52-week high, Cloudflare (NET) adding 4.9%, and Rubrik (RBRK) jumping 10.2%.
+- PBT (PBT) advanced 6.53% after announcing a $250 million share repurchase program.
+- Snap (SNAP) rose after news of its $350–500 million teen-safety settlement that sets a 90-minute daily limit for teens and expands in-app protections.
+- After-hours earnings were light, with only limited reactions among small caps such as Taylor Devices (TAYD) and no major index-level moves exceeding 2% in extended trading, as investors looked ahead to weekly jobless claims at 8:30 a.m. ET on Thursday, the final trading session of 2026 before markets close Friday for New Year’s Day.
