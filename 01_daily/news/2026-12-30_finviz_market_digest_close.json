@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T20:50:33.847991-05:00",
+  "timezone": "America/New_York",
+  "source": "live",
+  "source_url": "https://finviz.com/",
+  "archive_snapshot_ts": null,
+  "archive_snapshot_at": null,
+  "archive_url": null,
+  "clock_legal": true,
+  "clock_same_morning": false,
+  "clock_use": "next_open",
+  "clock_legal_for": "2026-12-31",
+  "capture_slot": "close",
+  "clock_rule": "Live post-close answer-key (~16:05 ET). Always next_open for the NEXT session (2026-12-31) — never same_morning. Writes *_finviz_market_digest_close.* only. Capture only — not tape_anchor / predict / #210.",
+  "kind": "finviz_homepage_market_digest_close",
+  "represents": "Finviz homepage post-close answer-key. clock_use is always next_open; clock_legal_for is the next NYSE session. Lives at *_finviz_market_digest_close.*. Does not replace the same_morning warm-up file. Not quote-page ticker blurbs.",
+  "error": null,
+  "headline": "US stocks extended three-day slide after hawkish Fed minutes signaled more 2027 rate hikes as all 11 sectors declined and cybersecurity shares outperformed on AI security concerns",
+  "raw_text": "- U.S. stocks fell for a third straight session in thin holiday trading, with the S&P 500 ($SPX) down 0.84% to 7,331.44, the Dow Jones Industrial Average ($DJI) off 0.98% to 49,962.51, the Nasdaq Composite ($COMP) lower by 0.83% at 24,729.82, and the Russell 2000 (IWM) sliding 1.53% to 2,645.17.\n- Selling accelerated after the 2 p.m. ET release of the Federal Reserve’s December 8–9 meeting minutes, which pushed the S&P 500 ($SPX) to an intraday low near 7,300.64 before a partial recovery into the close.\n- The Fed minutes showed almost all officials judged further rate hikes appropriate in 2027 as progress toward the 2% inflation target had stalled, with nine projecting two hikes, eight projecting three, and a couple open to 50-basis-point moves.\n- All 11 S&P 500 ($SPX) sectors declined, led by materials (-1.55%), communication services (-1.44%), and utilities (-1.36%), while health care (-0.57%), helped by a roughly 4.17% gain in Abbott Laboratories (ABT), and consumer discretionary (-0.51%) fell the least.\n- The Chicago PMI came in at 53.9 versus expectations for 56.6, adding to the day’s mixed macro signals.\n- NVIDIA (NVDA) fell 2.46%, and along with weakness in Meta Platforms (META), Apple (AAPL), and other semiconductor and AI-related names, weighed on the major indexes amid uncertainty that included a New York Times report that SpaceX (SPCX) engineers had used Anthropic (ANT) models to train Grok before access was cut.\n- Cybersecurity names outperformed after Google (GOOGL) disclosed that a hacker had copied code from two Gemini AI models, with CrowdStrike (CRWD) up 3.41%, Gen Digital (GEN) gaining 4.59%, Palo Alto Networks (PANW) higher by about 3–4.2%, Okta (OKTA) climbing 4.8% to a 52-week high, Cloudflare (NET) adding 4.9%, and Rubrik (RBRK) jumping 10.2%.\n- PBT (PBT) advanced 6.53% after announcing a $250 million share repurchase program.\n- Snap (SNAP) rose after news of its $350–500 million teen-safety settlement that sets a 90-minute daily limit for teens and expands in-app protections.\n- After-hours earnings were light, with only limited reactions among small caps such as Taylor Devices (TAYD) and no major index-level moves exceeding 2% in extended trading, as investors looked ahead to weekly jobless claims at 8:30 a.m. ET on Thursday, the final trading session of 2026 before markets close Friday for New Year’s Day.",
+  "raw_summary_md": "- U.S. stocks fell for a **third straight session** in thin holiday trading, with the **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) down 0.84% to 7,331.44, the **Dow Jones Industrial Average** ([$DJI](https://finviz.com/index/DJI?p=d)) off 0.98% to 49,962.51, the **Nasdaq Composite** ([$COMP](https://finviz.com/index/COMP?p=d)) lower by 0.83% at 24,729.82, and the **Russell 2000** ([IWM](https://finviz.com/quote?t=IWM)) sliding 1.53% to 2,645.17.\n- **Selling accelerated** after the 2 p.m. ET release of the Federal Reserve’s December 8–9 **meeting minutes**, which pushed the **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) to an intraday low near 7,300.64 before a partial recovery into the close.\n- The Fed minutes showed almost all officials judged **further rate hikes appropriate** in 2027 as progress toward the 2% **inflation target had stalled**, with nine projecting two hikes, eight projecting three, and a couple open to 50-basis-point moves.\n- **All 11** **S&P 500** ([$SPX](https://finviz.com/index/SPX?p=d)) sectors declined, led by **materials (-1.55%)**, communication services (-1.44%), and utilities (-1.36%), while health care (-0.57%), helped by a roughly 4.17% gain in **Abbott Laboratories** ([ABT](https://finviz.com/quote?t=ABT)), and consumer discretionary (-0.51%) fell the least.\n- The Chicago PMI came in at **53.9** versus expectations for 56.6, adding to the day’s mixed macro signals.\n- **NVIDIA** ([NVDA](https://finviz.com/quote?t=NVDA)) **fell 2.46%**, and along with weakness in **Meta Platforms** ([META](https://finviz.com/quote?t=META)), **Apple** ([AAPL](https://finviz.com/quote?t=AAPL)), and other semiconductor and AI-related names, weighed on the major indexes amid uncertainty that included a New York Times report that **SpaceX** ([SPCX](https://finviz.com/quote?t=SPCX)) engineers had used **Anthropic** ([ANT](https://finviz.com/quote?t=ANT)) models to train Grok before access was cut.\n- **Cybersecurity names outperformed** after **Google** ([GOOGL](https://finviz.com/quote?t=GOOGL)) disclosed that a hacker had copied code from two Gemini AI models, with **CrowdStrike** ([CRWD](https://finviz.com/quote?t=CRWD)) up 3.41%, **Gen Digital** ([GEN](https://finviz.com/quote?t=GEN)) gaining 4.59%, **Palo Alto Networks** ([PANW](https://finviz.com/quote?t=PANW)) higher by about 3–4.2%, **Okta** ([OKTA](https://finviz.com/quote?t=OKTA)) climbing 4.8% to a 52-week high, **Cloudflare** ([NET](https://finviz.com/quote?t=NET)) adding 4.9%, and **Rubrik** ([RBRK](https://finviz.com/quote?t=RBRK)) jumping **10.2%**.\n- **PBT** ([PBT](https://finviz.com/quote?t=PBT)) **advanced 6.53%** after announcing a $250 million share repurchase program.\n- **Snap** ([SNAP](https://finviz.com/quote?t=SNAP)) rose after news of its **$350–500 million teen-safety settlement** that sets a **90-minute daily limit** for teens and expands in-app protections.\n- **After-hours earnings were light**, with only limited reactions among small caps such as **Taylor Devices** ([TAYD](https://finviz.com/quote?t=TAYD)) and no major index-level moves exceeding 2% in extended trading, as investors looked ahead to **weekly jobless claims** at 8:30 a.m. ET on Thursday, the final trading session of 2026 before markets close Friday for New Year’s Day.",
+  "index_moves": [
+    {
+      "name": "S&P 500",
+      "code": "SPX",
+      "change_pct": -1.55,
+      "verb": "declined"
+    }
+  ],
+  "oil": null,
+  "cpi": null,
+  "fed_odds": null,
+  "named_tickers": [
+    "ABT",
+    "NVDA",
+    "META",
+    "AAPL",
+    "SPCX",
+    "ANT",
+    "GOOGL",
+    "CRWD",
+    "GEN",
+    "PANW",
+    "OKTA",
+    "NET",
+    "RBRK",
+    "PBT",
+    "SNAP",
+    "TAYD"
+  ],
+  "named_leaders": [
+    "ABT",
+    "NVDA",
+    "META",
+    "AAPL",
+    "SPCX",
+    "ANT",
+    "GOOGL",
+    "CRWD",
+    "GEN",
+    "PANW",
+    "OKTA",
+    "NET",
+    "RBRK",
+    "PBT",
+    "SNAP",
+    "TAYD"
+  ],
+  "calendar": [
+    "After-hours earnings were light, with only limited reactions among small caps such as Taylor Devices (TAYD) and no major index-level moves exceeding 2% in extended trading, as investors looked ahead to weekly jobless claims at 8:30 a.m. ET on Thursday, the final trading session of 2026 before markets close Friday for New Year’s Day."
+  ],
+  "prior_close": {
+    "spx": -1.55,
+    "nasdaq": null,
+    "dow": null
+  },
+  "cpi_fed": {
+    "cpi": null,
+    "fed_odds": null
+  },
+  "next_session_calendar": {
+    "housing": false,
+    "retail": false,
+    "fed": true,
+    "bullets": [
+      "Selling accelerated after the 2 p.m. ET release of the Federal Reserve’s December 8–9 meeting minutes, which pushed the S&P 500 ($SPX) to an intraday low near 7,300.64 before a partial recovery into the close.",
+      "After-hours earnings were light, with only limited reactions among small caps such as Taylor Devices (TAYD) and no major index-level moves exceeding 2% in extended trading, as investors looked ahead to weekly jobless claims at 8:30 a.m. ET on Thursday, the final trading session of 2026 before markets close Friday for New Year’s Day."
+    ],
+    "text": "Selling accelerated after the 2 p.m. ET release of the Federal Reserve’s December 8–9 meeting minutes, which pushed the S&P 500 ($SPX) to an intraday low near 7,300.64 before a partial recovery into the close. After-hours earnings were light, with only limited reactions among small caps such as Taylor Devices (TAYD) and no major index-level moves exceeding 2% in extended trading, as investors looked ahead to weekly jobless claims at 8:30 a.m. ET on Thursday, the final trading session of 2026 before markets close Friday for New Year’s Day."
+  },
+  "earnings_slate": {
+    "tickers": [],
+    "text": ""
+  },
+  "geo_grain": {
+    "geo": false,
+    "grain": false,
+    "flags": [],
+    "text": ""
+  },
+  "finviz_id": 377485,
+  "finviz_ticker": "$MARKET",
+  "finviz_published_at": "2026-12-30T20:37:42.73",
+  "finviz_source": "market_summary",
+  "finviz_sentiment": "neutral"
+}
