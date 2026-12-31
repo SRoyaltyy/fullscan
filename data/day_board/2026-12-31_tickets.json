@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T13:24:05.549019-05:00",
+  "overall": "PARTIAL",
+  "ranker_ready": false,
+  "counts": {
+    "ok": 2,
+    "partial": 3,
+    "fail": 3,
+    "n": 8
+  },
+  "buy_1d": [],
+  "sell_1d": [
+    {
+      "ticker": "ENPH",
+      "score": -0.1387090168905088
+    },
+    {
+      "ticker": "FLUT",
+      "score": -0.23470901689050883
+    },
+    {
+      "ticker": "DKNG",
+      "score": -0.23470901689050883
+    },
+    {
+      "ticker": "ARRY",
+      "score": -0.1387090168905088
+    },
+    {
+      "ticker": "BTDR",
+      "score": -0.1377090168905088
+    },
+    {
+      "ticker": "SECZ",
+      "score": -0.13618656886842812
+    },
+    {
+      "ticker": "ADEA",
+      "score": -0.1335503502117243
+    },
+    {
+      "ticker": "GTM",
+      "score": -0.12701526754661097
+    }
+  ],
+  "flatten": {},
+  "general": {},
+  "sectors": {},
+  "lands": [
+    {
+      "key": "universe",
+      "title": "Universe labels",
+      "date": "2026-12-31",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-31T12:55:27.143208-05:00",
+      "files": [
+        {
+          "path": "data/universe/2026-12-31_membership.csv",
+          "ok": true,
+          "reason": "",
+          "size": 1052567,
+          "preview": "5536 rows \u00b7 Ticker,sector,industry,size,index,geo,beta,short,liq,rvol,vol,profit,lev,style,mom,ext,range,earn,earnsurp,analyst,theme \u00b7 A, AA, AAC, AACG, AACI"
+        }
+      ],
+      "preview": "5536 rows \u00b7 Ticker,sector,industry,size,index,geo,beta,short,liq,rvol,vol,profit,lev,style,mom,ext,range,earn,earnsurp,analyst,theme \u00b7 A, AA, AAC, AACG, AACI"
+    },
+    {
+      "key": "weather",
+      "title": "Weather / regime",
+      "date": "2026-12-31",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-31T12:55:41.850103-05:00",
+      "files": [
+        {
+          "path": "01_daily/weather/2026-12-31_weather.json",
+          "ok": true,
+          "reason": "",
+          "size": 9726,
+          "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 0.64, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': -0.2, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -2.455, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.545, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': -0.96, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': -1.82, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': -0.495, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': -1.04, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}"
+        },
+        {
+          "path": "01_daily/weather/2026-12-31_weather.md",
+          "ok": true,
+          "reason": "",
+          "size": 5332,
+          "preview": "# Weather report \u2014 2026-12-31\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
+        }
+      ],
+      "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 0.64, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': -0.2, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -2.455, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.545, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': -0.96, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': -1.82, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': -0.495, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': -1.04, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'} \u00b7 # Weather report \u2014 2026-12-31\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
+    },
+    {
+      "key": "join",
+      "title": "Join / match rank",
+      "date": "2026-12-31",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-31T12:55:51.124975-05:00",
+      "files": [
+        {
+          "path": "data/join/2026-12-31_ranked.csv",
+          "ok": true,
+          "reason": "",
+          "size": 2171500,
+          "preview": "5536 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 REGN, ADMA, FOX, FOXA, EXEL"
+        }
+      ],
+      "preview": "5536 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 REGN, ADMA, FOX, FOXA, EXEL"
+    },
+    {
+      "key": "weather",
+      "title": "Weather / regime",
+      "date": "2026-12-31",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-31T13:19:21.925381-05:00",
+      "files": [
+        {
+          "path": "01_daily/weather/2026-12-31_weather.json",
+          "ok": true,
+          "reason": "",
+          "size": 9728,
+          "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 0.64, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': -0.2, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -2.455, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.545, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': -0.96, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': -1.82, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': -0.495, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': -1.04, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}"
+        },
+        {
+          "path": "01_daily/weather/2026-12-31_weather.md",
+          "ok": true,
+          "reason": "",
+          "size": 5333,
+          "preview": "# Weather report \u2014 2026-12-31\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
+        }
+      ],
+      "preview": "weather sectors 11 \u00b7 Basic Materials={'score': 0.64, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Communication Services={'score': -0.2, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Cyclical={'score': -2.455, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Consumer Defensive={'score': 0.545, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Energy={'score': -0.96, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Financial={'score': -1.82, 'dir': 'down', 'conf': 0.4, 'source': 'finviz_week'}, Healthcare={'score': -0.495, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'}, Industrials={'score': -1.04, 'dir': 'flat', 'conf': 0.4, 'source': 'finviz_week'} \u00b7 # Weather report \u2014 2026-12-31\nIs today good for each *kind* of stock? Labels come from `data/universe/`; this file is the daily regime record the backtest will grade."
+    },
+    {
+      "key": "join",
+      "title": "Join / match rank",
+      "date": "2026-12-31",
+      "ok": true,
+      "pushed": true,
+      "at": "2026-12-31T13:19:30.726727-05:00",
+      "files": [
+        {
+          "path": "data/join/2026-12-31_ranked.csv",
+          "ok": true,
+          "reason": "",
+          "size": 2171500,
+          "preview": "5536 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 ADMA, REGN, FOXA, FOX, EXEL"
+        }
+      ],
+      "preview": "5536 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 ADMA, REGN, FOXA, FOX, EXEL"
+    }
+  ],
+  "source": "publish_live_boards"
+}
