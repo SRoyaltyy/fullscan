@@ -1,15 +1,25 @@
 # Primary-origin action documents
 
-Updated 2026-12-31T07:58:32.920831+00:00. 295 dated documents in the configured 3-day window; 67 newly retained; 506 repeat observations.
+Updated 2026-12-31T20:33:37.796925+00:00. 395 dated documents in the configured 3-day window; 166 newly retained; 528 repeat observations.
 Source health: 106/106 checked successfully. Collection uses zero LLM calls.
 
 Document stage comes from publisher metadata. Proposed rules, bills and announcements are not automatically labelled enacted policy or concrete public actions.
 
+## bill_enrolled_not_yet_law
+
+- [H.R. 1804 (ENR) - An act to improve learning and teaching by providing a national framework for education reform; to promote the research, consensus building, and systemic changes needed to ensure equitable educational opportunities and high levels of educational achievement for all students; to provide a framework for reauthorization of all Federal education programs; to promote the development and adoption of a voluntary national system of skill standards and certifications; and for other purposes.](https://www.govinfo.gov/app/details/BILLS-103hr1804enr) — Congressional Bills (Enrolled); 2026-12-31T20:30:00+00:00
+- [H.R. 1758 (ENR) - An act to revise, codify, and enact without substantive change certain general and permanent laws, related to transportation, as subtitles II, III, and V-X of title 49, United States Code, ``Transportation'', and to make other technical improvements in the Code.](https://www.govinfo.gov/app/details/BILLS-103hr1758enr) — Congressional Bills (Enrolled); 2026-12-31T20:30:00+00:00
+- [H.R. 3059 (ENR) - National Maritime Heritage Act of 1994](https://www.govinfo.gov/app/details/BILLS-103hr3059enr) — Congressional Bills (Enrolled); 2026-12-31T20:29:59+00:00
+- [H.R. 2178 (ENR) - An act to amend the Hazardous Materials Transportation Act to authorize appropriations for fiscal years 1994, 1995, 1996, and 1997, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-103hr2178enr) — Congressional Bills (Enrolled); 2026-12-31T20:29:57+00:00
+- [H.R. 1933 (ENR) - King Holiday and Service Act of 1994](https://www.govinfo.gov/app/details/BILLS-103hr1933enr) — Congressional Bills (Enrolled); 2026-12-31T20:29:57+00:00
+
 ## decision_published
 
+- [Deep Drilling Screening Directions – 2026](https://www.gov.uk/government/publications/deep-drilling-screening-directions-2026) — Offshore Petroleum Regulator for Environment and Decommissioning; 2026-12-31T14:27:10+00:00
+- [CAC Outcome: UNISON & Hoyland Hall Ltd](https://www.gov.uk/government/publications/cac-outcome-unison-hoyland-hall-ltd) — Central Arbitration Committee; 2026-12-31T08:49:47+00:00
+- [CAC Outcome: NEU & Partou UK Limited](https://www.gov.uk/government/publications/cac-outcome-neu-partou-uk-limited) — Central Arbitration Committee; 2026-12-31T08:49:30+00:00
 - [Medical devices given exceptional use authorisations](https://www.gov.uk/government/publications/medical-devices-given-exceptional-use-authorisations) — Medicines and Healthcare products Regulatory Agency; 2026-12-30T07:44:44+00:00
 - [David Lammy - former Deputy Prime Minister, Lord Chancellor and Secretary of State for Justice, Ministry of Justice - advice under the Business Appointment Rules](https://www.gov.uk/government/publications/david-lammy-former-deputy-prime-minister-lord-chancellor-and-secretary-of-state-for-justice-ministry-of-justice-advice-under-the-business-appointment-) — Independent Adviser on Ministerial Standards; 2026-12-29T17:18:14+00:00
-- [Deep Drilling Screening Directions – 2026](https://www.gov.uk/government/publications/deep-drilling-screening-directions-2026) — Offshore Petroleum Regulator for Environment and Decommissioning; 2026-12-29T12:32:56+00:00
 - [Stoke Hill Infant School: 29 December 2026](https://www.gov.uk/government/publications/stoke-hill-infant-school-29-december-2026) — Office of the Schools Adjudicator; 2026-12-29T11:20:42+00:00
 
 ## law_published
@@ -31,6 +41,100 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 
 ## legislative_document_published
 
+- [H.R. 3419 (IH) - Tax Simplification and Technical Corrections Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr3419ih) — Congressional Bills; 2026-12-31T20:30:00+00:00
+- [H.R. 1804 (PP) - Goals 2000: Educate America Act](https://www.govinfo.gov/app/details/BILLS-103hr1804pp) — Congressional Bills; 2026-12-31T20:30:00+00:00
+- [H.R. 1679 (IH) - Asylum Reform Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr1679ih) — Congressional Bills; 2026-12-31T20:30:00+00:00
+- [H.R. 3447 (IH) - Securities Regulatory Equality Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr3447ih) — Congressional Bills; 2026-12-31T20:30:00+00:00
+- [H.R. 3400 (RH) - Government Reform and Savings Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr3400rh) — Congressional Bills; 2026-12-31T20:30:00+00:00
+- [H.R. 3400 (EH) - Government Reform and Savings Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr3400eh) — Congressional Bills; 2026-12-31T20:30:00+00:00
+- [H.R. 3370 (IH) - Milk Supply Management and Nutrition Assistance Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr3370ih) — Congressional Bills; 2026-12-31T20:30:00+00:00
+- [H.R. 3355 (EAH) - Violent Crime Control and Law Enforcement Act of 1994](https://www.govinfo.gov/app/details/BILLS-103hr3355eah) — Congressional Bills; 2026-12-31T20:30:00+00:00
+- [H.R. 1758 (RH) - To revise, codify, and enact without substantive change certain general and permanent laws, related to transportation, as subtitles II, III, and V-X of title 49, United States Code, ``Transportation'', and to make other technical improvements in the Code.](https://www.govinfo.gov/app/details/BILLS-103hr1758rh) — Congressional Bills; 2026-12-31T20:30:00+00:00
+- [H.R. 1719 (IH) - High Risk Drivers Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr1719ih) — Congressional Bills; 2026-12-31T20:30:00+00:00
+- [H.R. 3252 (RH) - An act to provide for the conservation, management, or study of certain rivers, parks, trails, and historic sites, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-103hr3252rh) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 3252 (EH) - An act to provide for the conservation, management, or study of certain rivers, parks, trails, and historic sites, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-103hr3252eh) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 1609 (IH) - Department of Defense Set Aside Enforcement Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr1609ih) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 3235 (IH) - Antimoney Laundering Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr3235ih) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 2901 (IH) - To amend title 18, United States Code, with respect to terms of imprisonment and supervised release following revocation of a term of probation or supervised release.](https://www.govinfo.gov/app/details/BILLS-103hr2901ih) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 322 (RDS) - Mineral Exploration and Development Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr322rds) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 1633 (IH) - District of Columbia Judicial Reorganization Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr1633ih) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 3229 (IH) - To amend the Elementary and Secondary Education Act of 1965.](https://www.govinfo.gov/app/details/BILLS-103hr3229ih) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 1599 (IH) - The Fair Speed Limit Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr1599ih) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 1521 (IH) - Guam Commonwealth Act](https://www.govinfo.gov/app/details/BILLS-103hr1521ih) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 3191 (IH) - National Flood Insurance Reform Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr3191ih) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 3192 (IH) - To deny certain benefits to candidates for election to the House of Representatives who accept contributions in excess of certain limitations, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-103hr3192ih) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 1464 (IH) - Equal Surety Bond Opportunity Act](https://www.govinfo.gov/app/details/BILLS-103hr1464ih) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 3116 (RFS) - An act making appropriations for the Department of Defense for the fiscal year ending September 30, 1994, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-103hr3116rfs) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 1400 (IH) - Campaign Advertising Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr1400ih) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 1360 (IH) - Safe Aboveground Storage Tank Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr1360ih) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 3162 (IH) - Asylum at Ports of Entry System Improvements Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr3162ih) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 1338 (IH) - Enterprise Zone and Model Neighborhood Aid Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr1338ih) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 1257 (RH) - Insurance Consumer Protection Act](https://www.govinfo.gov/app/details/BILLS-103hr1257rh) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 1040 (EH) - Reserve Officer Personnel Management Act](https://www.govinfo.gov/app/details/BILLS-103hr1040eh) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 128 (IH) - To make it an unfair practice for any retailer to increase the price of certain consumer commodities once the retailer marks the price on any such consumer commodity, and to permit the Federal Trade Commission to order any such retailer to refund any amounts of money obtained by so increasing the price of such consumer commodity.](https://www.govinfo.gov/app/details/BILLS-103hr128ih) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 3116 (EH) - An act making appropriations for the Department of Defense for the fiscal year ending September 30, 1994, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-103hr3116eh) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 30 (IH) - Universal Health Benefits Empowerment and Partnership Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr30ih) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 2 (EH) - National Voter Registration Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr2eh) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 2 (RFS) - National Voter Registration Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr2rfs) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 2727 (IH) - Clean Water Enforcement and Compliance Improvement Amendments Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr2727ih) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 1220 (IH) - Federal Death Penalty Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr1220ih) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 1188 (RH) - Anti Redlining in Insurance Disclosure Act](https://www.govinfo.gov/app/details/BILLS-103hr1188rh) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 2985 (IH) - To direct the Administrator of the Federal Aviation Administration to issue regulations relating to recirculation of fresh air in commercial aircraft, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-103hr2985ih) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 1166 (IH) - Middle Class Tax Relief Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr1166ih) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 1137 (EH) - Old Faithful Protection Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr1137eh) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 1085 (IH) - Federal Home Loan Bank Modernization Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr1085ih) — Congressional Bills; 2026-12-31T20:29:59+00:00
+- [H.R. 2872 (IH) - Crime Control Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr2872ih) — Congressional Bills; 2026-12-31T20:29:58+00:00
+- [H.R. 2866 (EH) - Headwaters Forest Act](https://www.govinfo.gov/app/details/BILLS-103hr2866eh) — Congressional Bills; 2026-12-31T20:29:58+00:00
+- [H.R. 1111 (IH) - Federal Employee Fairness Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr1111ih) — Congressional Bills; 2026-12-31T20:29:58+00:00
+- [H.R. 2847 (IH) - Crime Control Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr2847ih) — Congressional Bills; 2026-12-31T20:29:58+00:00
+- [H.R. 2803 (IH) - Rental-Purchase Reform Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr2803ih) — Congressional Bills; 2026-12-31T20:29:58+00:00
+- [H.R. 1040 (RH) - Reserve Officer Personnel Management Act](https://www.govinfo.gov/app/details/BILLS-103hr1040rh) — Congressional Bills; 2026-12-31T20:29:58+00:00
+- [H.R. 2789 (IH) - Medicaid Health Allowance Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr2789ih) — Congressional Bills; 2026-12-31T20:29:58+00:00
+- [H.R. 1015 (RH) - To amend the Fair Credit Reporting Act to assure the completeness and accuracy of consumer information maintained by credit reporting agencies, to better inform consumers of their rights under the Act, and to improve enforcement, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-103hr1015rh) — Congressional Bills; 2026-12-31T20:29:58+00:00
+- [H.R. 2403 (RS) - An act making appropriations for the Treasury Department, the United States Postal Service, the Executive Office of the President, and certain Independent Agencies, for the fiscal year ending September 30, 1994, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-103hr2403rs) — Congressional Bills; 2026-12-31T20:29:58+00:00
+- [H.R. 2745 (IH) - For the relief of Wayne T. Alderson.](https://www.govinfo.gov/app/details/BILLS-103hr2745ih) — Congressional Bills; 2026-12-31T20:29:58+00:00
+- [H.R. 1015 (EH) - An act to amend the Fair Credit Reporting Act to assure the completeness and accuracy of consumer information maintained by credit reporting agencies, to better inform consumers of their rights under the Act, and to improve enforcement, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-103hr1015eh) — Congressional Bills; 2026-12-31T20:29:58+00:00
+- [H.R. 238 (IH) - Community Development Banking Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr238ih) — Congressional Bills; 2026-12-31T20:29:58+00:00
+- [H.R. 2264 (EAS) - Omnibus Budget Reconciliation Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr2264eas) — Congressional Bills; 2026-12-31T20:29:58+00:00
+- [H.R. 2709 (IH) - Expedited Hazardous Site Cleanup Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr2709ih) — Congressional Bills; 2026-12-31T20:29:58+00:00
+- [H.R. 2644 (IH) - Legal Services Reauthorization Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr2644ih) — Congressional Bills; 2026-12-31T20:29:58+00:00
+- [H.R. 2667 (RS) - An act making emergency supplemental appropriations for relief from the major, widespread flooding in the Midwest for the fiscal year ending September 30, 1993, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-103hr2667rs) — Congressional Bills; 2026-12-31T20:29:58+00:00
+- [H.R. 2596 (IH) - Federal Franchise Disclosure and Consumer Protection Act](https://www.govinfo.gov/app/details/BILLS-103hr2596ih) — Congressional Bills; 2026-12-31T20:29:58+00:00
+- [H.R. 2561 (RFS) - An act to authorize the transfer of naval vessels to certain foreign countries.](https://www.govinfo.gov/app/details/BILLS-103hr2561rfs) — Congressional Bills; 2026-12-31T20:29:58+00:00
+- [H.R. 2561 (EH) - An act to authorize the transfer of naval vessels to certain foreign countries.](https://www.govinfo.gov/app/details/BILLS-103hr2561eh) — Congressional Bills; 2026-12-31T20:29:58+00:00
+- [H.R. 2239 (EH) - Securities and Exchange Commission Authorization Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr2239eh) — Congressional Bills; 2026-12-31T20:29:58+00:00
+- [H.R. 2519 (PP) - An act making appropriations for the Departments of Commerce, Justice, and State, the Judiciary, and related agencies for the fiscal year ending September 30, 1994, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-103hr2519pp) — Congressional Bills; 2026-12-31T20:29:58+00:00
+- [H.R. 2492 (PP) - An act making appropriations for the government of the District of Columbia and other activities chargeable in whole or in part against the revenues of said District for the fiscal year ending September 30, 1994, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-103hr2492pp) — Congressional Bills; 2026-12-31T20:29:58+00:00
+- [H.R. 2518 (PP) - An act making appropriations for the Departments of Labor, Health and Human Services, and Education, and related agencies, for the fiscal year ending September 30, 1994, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-103hr2518pp) — Congressional Bills; 2026-12-31T20:29:58+00:00
+- [H.R. 2403 (EAS) - An Act making appropriations for the Treasury Department, the United States Postal Service, the Executive Office of the President, and certain Independent Agencies, for the fiscal year ending September 30, 1994, and for other purposes](https://www.govinfo.gov/app/details/BILLS-103hr2403eas) — Congressional Bills; 2026-12-31T20:29:58+00:00
+- [H.R. 2333 (RFS) - State Department, USIA, and Related Agencies Authorization Act, Fiscal Years 1994 and 1995](https://www.govinfo.gov/app/details/BILLS-103hr2333rfs) — Congressional Bills; 2026-12-31T20:29:57+00:00
+- [H.R. 196 (IH) - Health Equity and Access Improvement Act of 1992](https://www.govinfo.gov/app/details/BILLS-103hr196ih) — Congressional Bills; 2026-12-31T20:29:57+00:00
+- [H.R. 2264 (PCS) - Omnibus Budget Reconciliation Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr2264pcs) — Congressional Bills; 2026-12-31T20:29:57+00:00
+- [H.R. 2345 (IH) - American Jobs Protection Act](https://www.govinfo.gov/app/details/BILLS-103hr2345ih) — Congressional Bills; 2026-12-31T20:29:57+00:00
+- [H.R. 2321 (IH) - Comprehensive Violent Crime Control Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr2321ih) — Congressional Bills; 2026-12-31T20:29:57+00:00
+- [H.R. 1454 (IH) - National School- to-Work Transition and Youth Apprenticeship Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr1454ih) — Congressional Bills; 2026-12-31T20:29:57+00:00
+- [H.R. 2287 (IH) - Gaming Integrity and State Law Enforcement Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr2287ih) — Congressional Bills; 2026-12-31T20:29:57+00:00
+- [H.R. 2224 (IH) - Office of National Environmental Technologies Act](https://www.govinfo.gov/app/details/BILLS-103hr2224ih) — Congressional Bills; 2026-12-31T20:29:57+00:00
+- [H.R. 2208 (IH) - Fair Campaign Finance Reform Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr2208ih) — Congressional Bills; 2026-12-31T20:29:57+00:00
+- [H.R. 2200 (IH) - National Aeronautics and Space Administration Authorization Act, Fiscal Years 1994 and 1995](https://www.govinfo.gov/app/details/BILLS-103hr2200ih) — Congressional Bills; 2026-12-31T20:29:57+00:00
+- [H.R. 2150 (EAS) - Coast Guard Authorization Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr2150eas) — Congressional Bills; 2026-12-31T20:29:57+00:00
+- [H.R. 1804 (PCS) - Goals 2000: Educate America Act](https://www.govinfo.gov/app/details/BILLS-103hr1804pcs) — Congressional Bills; 2026-12-31T20:29:57+00:00
+- [H.R. 2103 (IH) - To amend the Internal Revenue Code of 1986 with respect to the depreciation period for tuxedos held for rental.](https://www.govinfo.gov/app/details/BILLS-103hr2103ih) — Congressional Bills; 2026-12-31T20:29:57+00:00
+- [H.R. 2075 (IH) - Truth in Disclosure Act](https://www.govinfo.gov/app/details/BILLS-103hr2075ih) — Congressional Bills; 2026-12-31T20:29:57+00:00
+- [H.R. 1958 (IH) - To amend the Internal Revenue Code of 1986 to provide tax incentives with respect to enterprise zones and areas affected by military base closings or reductions in military base employment.](https://www.govinfo.gov/app/details/BILLS-103hr1958ih) — Congressional Bills; 2026-12-31T20:29:57+00:00
+- [H.R. 192 (IH) - Farm and Rural Medical Equity Reform Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr192ih) — Congressional Bills; 2026-12-31T20:29:57+00:00
+- [H.R. 1907 (IH) - To amend the Federal Water Pollution Control Act relating to civil penalties.](https://www.govinfo.gov/app/details/BILLS-103hr1907ih) — Congressional Bills; 2026-12-31T20:29:57+00:00
+- [H.R. 1807 (IH) - To amend the Internal Revenue Code of 1986 to provide special rules for certain gratuitous transfers of employer securities for the benefit of employees.](https://www.govinfo.gov/app/details/BILLS-103hr1807ih) — Congressional Bills; 2026-12-31T20:29:57+00:00
+- [H.R. 1331 (IH) - Chemical Control Amendments Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr1331ih) — Congressional Bills; 2026-12-31T20:29:57+00:00
+- [H.R. 1398 (IH) - Flexible Medical Access and Cost Containment Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr1398ih) — Congressional Bills; 2026-12-31T20:29:57+00:00
+- [H.R. 1804 (EH) - Goals 2000: Educate America Act](https://www.govinfo.gov/app/details/BILLS-103hr1804eh) — Congressional Bills; 2026-12-31T20:29:57+00:00
+- [H.R. 1758 (RFS) - An act to revise, codify, and enact without substantive change certain general and permanent laws, related to transportation, as subtitles II, III, and V-X of title 49, United States Code, ``Transportation'', and to make other technical improvements in the Code.](https://www.govinfo.gov/app/details/BILLS-103hr1758rfs) — Congressional Bills; 2026-12-31T20:29:57+00:00
+- [H.R. 1785 (IH) - Deficit Reduction Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr1785ih) — Congressional Bills; 2026-12-31T20:29:57+00:00
+- [H.R. 1758 (EH) - An act to revise, codify, and enact without substantive change certain general and permanent laws, related to transportation, as subtitles II, III, and V-X of title 49, United States Code, ``Transportation'', and to make other technical improvements in the Code.](https://www.govinfo.gov/app/details/BILLS-103hr1758eh) — Congressional Bills; 2026-12-31T20:29:57+00:00
+- [H.R. 1257 (IH) - Federal Insurance Administration Act](https://www.govinfo.gov/app/details/BILLS-103hr1257ih) — Congressional Bills; 2026-12-31T20:29:56+00:00
+- [H.R. 16 (IH) - To provide a program of national health insurance, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-103hr16ih) — Congressional Bills; 2026-12-31T20:29:56+00:00
+- [H.R. 1636 (IH) - To provide for line item veto; capital gains tax reduction; enterprise zones; raising the social security earnings limit workfare.](https://www.govinfo.gov/app/details/BILLS-103hr1636ih) — Congressional Bills; 2026-12-31T20:29:56+00:00
+- [H.R. 1624 (IH) - To amend the Indian Gaming Regulatory Act, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-103hr1624ih) — Congressional Bills; 2026-12-31T20:29:56+00:00
 - [H.R. 11490 (IH) - Keep Kids in School Act](https://www.govinfo.gov/app/details/BILLS-119hr11490ih) — Congressional Bills; 2026-12-30T15:43:13+00:00
 - [H.R. 11418 (IH) - Alternatives to Guardianship Education Act](https://www.govinfo.gov/app/details/BILLS-119hr11418ih) — Congressional Bills; 2026-12-30T15:34:05+00:00
 - [H.R. 11588 (IH) - Biomass Clean Energy Tax Credit Clarification Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11588ih) — Congressional Bills; 2026-12-30T15:34:04+00:00
@@ -71,17 +175,64 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 
 ## requires_semantic_review
 
+- [Centralized Digital Repository of Legacy FC-GPR filings in FIRMS Portal](http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13819&Mode=0) — Reserve Bank of India; 2026-12-31T14:25:00+00:00
+- [What's New Related to Drugs](http://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs) — Food and Drug Administration — What's New: Drugs; 2026-12-31T14:03:03+00:00
+- [New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)](http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse-event-monitoring) — Food and Drug Administration — What's New: Drugs; 2026-12-31T14:01:44+00:00
+- [July - September 2026 | New Safety Information or Potential Signals of Serious Risks Identified by the FDA Adverse Event Monitoring System (AEMS)](http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/july-september-2026-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse) — Food and Drug Administration — What's New: Drugs; 2026-12-31T14:00:44+00:00
+- [H. Rept. 119-913](https://www.govinfo.gov/app/details/CRPT-119hrpt913) — Congressional Reports; 2026-12-31T13:55:00+00:00
+- [H. Rept. 119-910](https://www.govinfo.gov/app/details/CRPT-119hrpt910) — Congressional Reports; 2026-12-31T13:55:00+00:00
+- [H. Rept. 119-911](https://www.govinfo.gov/app/details/CRPT-119hrpt911) — Congressional Reports; 2026-12-31T13:55:00+00:00
+- [H. Rept. 119-905](https://www.govinfo.gov/app/details/CRPT-119hrpt905) — Congressional Reports; 2026-12-31T13:55:00+00:00
 - [Cross-border and FX services – Structured Customer Service interface mechanism with the Reserve Bank of India (RBI)](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64294) — Reserve Bank of India; 2026-12-31T13:15:00+00:00
+- [H. Rept. 119-917](https://www.govinfo.gov/app/details/CRPT-119hrpt917) — Congressional Reports; 2026-12-31T12:51:00+00:00
+- [H. Rept. 119-918](https://www.govinfo.gov/app/details/CRPT-119hrpt918) — Congressional Reports; 2026-12-31T12:51:00+00:00
+- [H. Rept. 119-916](https://www.govinfo.gov/app/details/CRPT-119hrpt916) — Congressional Reports; 2026-12-31T12:29:00+00:00
+- [Unemployment Insurance Weekly Claims Report](http://www.dol.gov/newsroom/releases/eta/eta20261231) — Department of Labor; 2026-12-31T12:00:00+00:00
+- [Three Foreign Nationals Sentenced in December for Illegally Reentering the United States After Deportation](https://www.justice.gov/usao-edpa/pr/three-foreign-nationals-sentenced-december-illegally-reentering-united-states-after) — Department of Justice; 2026-12-31T12:00:00+00:00
+- [Laredo man charged for offenses against children](https://www.justice.gov/usao-sdtx/pr/laredo-man-charged-offenses-against-children) — Department of Justice; 2026-12-31T12:00:00+00:00
+- [Texas Man Sentenced to 10 Years in Federal Prison for Drug Trafficking and Firearm Offenses](https://www.justice.gov/usao-wdla/pr/texas-man-sentenced-10-years-federal-prison-drug-trafficking-and-firearm-offenses) — Department of Justice; 2026-12-31T12:00:00+00:00
+- [Monroe Man Sentenced to 15 Years in Federal Prison for Methamphetamine Trafficking Conspiracy and Firearm Offenses; Co-Conspirator Previously Sentenced](https://www.justice.gov/usao-wdla/pr/monroe-man-sentenced-15-years-federal-prison-methamphetamine-trafficking-conspiracy) — Department of Justice; 2026-12-31T12:00:00+00:00
+- [USAO-KS moves to denaturalize Chinese immigrant over falsified identity](https://www.justice.gov/usao-ks/pr/usao-ks-moves-denaturalize-chinese-immigrant-over-falsified-identity) — Department of Justice; 2026-12-31T12:00:00+00:00
+- [Pensacola Mail Handler Indicted on Postal Crimes](https://www.justice.gov/usao-ndfl/pr/pensacola-mail-handler-indicted-postal-crimes) — Department of Justice; 2026-12-31T12:00:00+00:00
+- [Eagle Pass Alien Smugglers Sentenced to Federal Prison in Del Rio](https://www.justice.gov/usao-wdtx/pr/eagle-pass-alien-smugglers-sentenced-federal-prison-del-rio) — Department of Justice; 2026-12-31T12:00:00+00:00
+- [U.S. Attorney Announces Arrest and Moves to Shut Down Alleged Fraudulent-Petition Mill](https://www.justice.gov/usao-ndia/pr/us-attorney-announces-arrest-and-moves-shut-down-alleged-fraudulent-petition-mill) — Department of Justice; 2026-12-31T12:00:00+00:00
+- [Appellate Court Upholds Federal Management Rule for Mexican Gray Wolves](https://www.justice.gov/opa/pr/appellate-court-upholds-federal-management-rule-mexican-gray-wolves) — Department of Justice; 2026-12-31T12:00:00+00:00
+- [U.S. Attorney’s Office for the Southern District of Florida Announces Landmark Prosecutions and Significant Enforcement Results in 2026](https://www.justice.gov/usao-sdfl/pr/us-attorneys-office-southern-district-florida-announces-landmark-prosecutions-and) — Department of Justice; 2026-12-31T12:00:00+00:00
+- [North Carolina Woman Pleads Guilty to Multiple Fraud Offenses](https://www.justice.gov/usao-me/pr/north-carolina-woman-pleads-guilty-multiple-fraud-offenses) — Department of Justice; 2026-12-31T12:00:00+00:00
+- [U.S. Attorney’s Office personnel recognized for outstanding performance in 2026](https://www.justice.gov/usao-sdoh/pr/us-attorneys-office-personnel-recognized-outstanding-performance-2026) — Department of Justice; 2026-12-31T12:00:00+00:00
+- [U.S. Attorney David I. Courcelle Announces 2026 Enforcement Results Highlighting Criminal and Civil Crackdown on Violent Crime, Drug Trafficking, and Fraud in the Eastern District of Louisiana](https://www.justice.gov/usao-edla/pr/us-attorney-david-i-courcelle-announces-2026-enforcement-results-highlighting-criminal) — Department of Justice; 2026-12-31T12:00:00+00:00
+- [H. Rept. 119-906](https://www.govinfo.gov/app/details/CRPT-119hrpt906) — Congressional Reports; 2026-12-31T11:55:00+00:00
+- [H. Rept. 119-914](https://www.govinfo.gov/app/details/CRPT-119hrpt914) — Congressional Reports; 2026-12-31T11:55:00+00:00
+- [H. Rept. 119-904](https://www.govinfo.gov/app/details/CRPT-119hrpt904) — Congressional Reports; 2026-12-31T11:55:00+00:00
 - [Result of the Overnight Variable Rate Repo (VRR) auction held on December 31, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64293) — Reserve Bank of India; 2026-12-31T11:25:00+00:00
 - [Underwriting Auction for sale of Government Securities for ₹36,000 crore on January 01, 2027](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64292) — Reserve Bank of India; 2026-12-31T11:10:00+00:00
 - [Scheduled Banks’ Statement of Position in India as on December 15, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64291) — Reserve Bank of India; 2026-12-31T10:40:00+00:00
+- [S. Rept. 119-184](https://www.govinfo.gov/app/details/CRPT-119srpt184) — Congressional Reports; 2026-12-31T10:24:00+00:00
 - [RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 31, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64290) — Reserve Bank of India; 2026-12-31T10:20:00+00:00
+- [S. Rept. 119-185](https://www.govinfo.gov/app/details/CRPT-119srpt185) — Congressional Reports; 2026-12-31T10:02:00+00:00
+- [H. Rept. 119-919](https://www.govinfo.gov/app/details/CRPT-119hrpt919) — Congressional Reports; 2026-12-31T10:01:00+00:00
 - [Money Market Operations as on December 30, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64289) — Reserve Bank of India; 2026-12-31T09:00:00+00:00
+- [2026-12-31 - Data portal - IMF SDDS Plus, 31 December 2026](https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261231_sddsplus) — Swiss National Bank; 2026-12-31T08:00:00+00:00
+- [2026-12-31 - Data portal - SNB balance sheet items end of November 2026](https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261231_c) — Swiss National Bank; 2026-12-31T08:00:00+00:00
+- [Brian Johnson Sworn in as CFPB Director](https://www.consumerfinance.gov/about-us/newsroom/brian-johnson-sworn-in-as-cfpb-director/) — Consumer Financial Protection Bureau; 2026-12-31T05:00:00+00:00
 - [To Take Certain Actions Under the African Growth and Opportunity Act and for Other Purposes](https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/) — White House presidential actions; 2026-12-31T03:16:33+00:00
 - [Further Strengthening Actions Taken to Adjust Imports of Copper into the United States](https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/) — White House presidential actions; 2026-12-31T02:39:01+00:00
 - [Addressing Threats to the United States Posed by the Situation in Somalia](https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/) — White House presidential actions; 2026-12-31T02:36:36+00:00
 - [H. Rept. 118-968](https://www.govinfo.gov/app/details/CRPT-118hrpt968) — Congressional Reports; 2026-12-31T01:32:02+00:00
+- [Gascó Industrial Corp. Issues Voluntary Recall of Five Lots of Ethyl Alcohol 70% Products Due to the Possible Presence of Methanol](http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-issues-voluntary-recall-five-lots-ethyl-alcohol-70-products-due-possible) — Food and Drug Administration — What's New: Drugs; 2026-12-31T01:26:22+00:00
+- [Gascó Industrial Corp. Retira Voluntariamente Cinco Lotes de Productos de Alcohol Etílico 70% por la Posible Presencia de Metanol](http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-retira-voluntariamente-cinco-lotes-de-productos-de-alcohol-etilico-70-por-la) — Food and Drug Administration — What's New: Drugs; 2026-12-31T01:26:08+00:00
 - [H. Rept. 118-962](https://www.govinfo.gov/app/details/CRPT-118hrpt962) — Congressional Reports; 2026-12-31T00:18:00+00:00
+- [Robert Giacomini Dairy, Inc. dba Point Reyes Farmstead Cheese Company Voluntarily Recalls Soft-Ripened Cheese Products Because of Listeria Monocytogenes](http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened) — Food and Drug Administration — Food Safety Recalls; 2026-12-31T00:01:00+00:00
+- [Opening remarks - Economics Winter Workshop](https://www.bis.org/speeches/20261231-opening-remarks-economics-winter-workshop) — Bank for International Settlements — View feed; 2026-12-31T00:00:00+00:00
+- [Opening remarks - Policy Roundtable “A discussion with federal and state financial regulators and industry leaders”](https://www.bis.org/speeches/20261231-opening-remarks-policy-roundtable-discussion-federal-and-state-financial-regulators-and-industry-leaders) — Bank for International Settlements — View feed; 2026-12-31T00:00:00+00:00
+- [Cross currents in the US economy and outlook for monetary policy](https://www.bis.org/speeches/20261231-cross-currents-us-economy-and-outlook-monetary-policy) — Bank for International Settlements — View feed; 2026-12-31T00:00:00+00:00
+- [The economist serving the policymaker](https://www.bis.org/speeches/20261231-economist-serving-policymaker) — Bank for International Settlements — View feed; 2026-12-31T00:00:00+00:00
+- [Regulatory perspectives on agentic banking, commerce and the new payments stack](https://www.bis.org/speeches/20261231-regulatory-perspectives-agentic-banking-commerce-and-new-payments-stack) — Bank for International Settlements — View feed; 2026-12-31T00:00:00+00:00
+- [Exchange Fund Abridged Balance Sheet and Currency Board Account](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261231-3/) — Hong Kong Monetary Authority; 2026-12-31T00:00:00+00:00
+- [International Reserves and Foreign Currency Liquidity](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261231-4/) — Hong Kong Monetary Authority; 2026-12-31T00:00:00+00:00
+- [Residential Mortgage Survey Results for November 2026](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261231-5/) — Hong Kong Monetary Authority; 2026-12-31T00:00:00+00:00
+- [Monetary Statistics for November 2026](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261231-6/) — Hong Kong Monetary Authority; 2026-12-31T00:00:00+00:00
+- [Designation of Domestic Systemically Important Authorized Institutions](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261231-7/) — Hong Kong Monetary Authority; 2026-12-31T00:00:00+00:00
 - [H. Rept. 118-873](https://www.govinfo.gov/app/details/CRPT-118hrpt873) — Congressional Reports; 2026-12-30T23:52:01+00:00
 - [H. Rept. 118-879](https://www.govinfo.gov/app/details/CRPT-118hrpt879) — Congressional Reports; 2026-12-30T23:52:01+00:00
 - [H. Rept. 118-878](https://www.govinfo.gov/app/details/CRPT-118hrpt878) — Congressional Reports; 2026-12-30T23:52:01+00:00
@@ -216,6 +367,13 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [Vivotif](http://www.fda.gov/vaccines-blood-biologics/vaccines/vivotif) — Food and Drug Administration — What's New: Vaccines, Blood and Biologics; 2026-12-29T16:35:28+00:00
 - [The Original Sandwich King Issues a Voluntary Recall Due to Undeclared Sesame and Egg Allergens](http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/original-sandwich-king-issues-voluntary-recall-due-undeclared-sesame-and-egg-allergens) — Food and Drug Administration — Food Safety Recalls; 2026-12-29T16:35:00+00:00
 - [Cellebration LLC - 723952 - 12/17/2026](http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/cellebration-llc-723952-12172026) — Food and Drug Administration — What's New: Vaccines, Blood and Biologics; 2026-12-29T16:28:20+00:00
+- [Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026](http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0) — Reserve Bank of India; 2026-12-29T16:25:00+00:00
+- [Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026](http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13813&Mode=0) — Reserve Bank of India; 2026-12-29T16:25:00+00:00
+- [Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026](http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13814&Mode=0) — Reserve Bank of India; 2026-12-29T16:25:00+00:00
+- [Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026](http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13815&Mode=0) — Reserve Bank of India; 2026-12-29T16:25:00+00:00
+- [Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026](http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13816&Mode=0) — Reserve Bank of India; 2026-12-29T16:25:00+00:00
+- [Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026](http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13817&Mode=0) — Reserve Bank of India; 2026-12-29T16:25:00+00:00
+- [Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026](http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13818&Mode=0) — Reserve Bank of India; 2026-12-29T16:25:00+00:00
 - [Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0) — Reserve Bank of India; 2026-12-29T16:25:00+00:00
 - [Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13813&Mode=0) — Reserve Bank of India; 2026-12-29T16:25:00+00:00
 - [Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13814&Mode=0) — Reserve Bank of India; 2026-12-29T16:25:00+00:00
@@ -224,8 +382,10 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13817&Mode=0) — Reserve Bank of India; 2026-12-29T16:25:00+00:00
 - [Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13818&Mode=0) — Reserve Bank of India; 2026-12-29T16:25:00+00:00
 - [RBI issues Amendment Directions for entity-wise Digital Banking Channels Authorisation, Directions, 2025](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64276) — Reserve Bank of India; 2026-12-29T16:25:00+00:00
+- [Government Sponsored Schemes - Implementation](http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13811&Mode=0) — Reserve Bank of India; 2026-12-29T16:05:00+00:00
 - [Government Sponsored Schemes - Implementation](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13811&Mode=0) — Reserve Bank of India; 2026-12-29T16:05:00+00:00
 - [Government Sponsored Schemes – Implementation](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64275) — Reserve Bank of India; 2026-12-29T16:05:00+00:00
+- [Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026](http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13810&Mode=0) — Reserve Bank of India; 2026-12-29T16:00:00+00:00
 - [Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13810&Mode=0) — Reserve Bank of India; 2026-12-29T16:00:00+00:00
 - [RBI issues Amendment Directions for Reserve Bank of India (Undertaking of Financial Services) Directions, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64274) — Reserve Bank of India; 2026-12-29T16:00:00+00:00
 - [Customer Service by Authorised Persons – Cross-border Transactions](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13809&Mode=0) — Reserve Bank of India; 2026-12-29T14:40:00+00:00
@@ -254,66 +414,10 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [Monetary Authority takes disciplinary action against RD Wallet Technologies Limited for contravention of Payment Systems and Stored Value Facilities Ordinance](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261229-4/) — Hong Kong Monetary Authority; 2026-12-29T00:00:00+00:00
 - [Average Contract Interest Rates on Loans and Discounts (Nov.)](http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf) — Bank of Japan; 2026-12-28T23:50:00+00:00
 - [South Asian Food Inc. Issues Alert on Uneviscerated “Dry Silver Pomfret”](http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret) — Food and Drug Administration — Food Safety Recalls; 2026-12-28T22:36:00+00:00
-- [Jiangsu Hengrui Pharmaceuticals Co., Ltd. - 679790 - 12/15/2026](http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/jiangsu-hengrui-pharmaceuticals-co-ltd-679790-12152026) — Food and Drug Administration — What's New: Drugs; 2026-12-28T20:21:44+00:00
-- [Jiangsu Hengrui Pharmaceuticals Co., Ltd. - 679790 - 07/11/2024](http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/jiangsu-hengrui-pharmaceuticals-co-ltd-679790-07112024) — Food and Drug Administration — What's New: Drugs; 2026-12-28T20:21:25+00:00
-- [Pain and Arthritis Products Containing Hidden Ingredients](http://www.fda.gov/drugs/medication-health-fraud-notifications/pain-and-arthritis-products-containing-hidden-ingredients) — Food and Drug Administration — What's New: Drugs; 2026-12-28T20:16:31+00:00
-- [FDA Issues Final Guidance to Strengthen Blood Safety by Reducing Risk of Transfusion-Transmitted Malaria](http://www.fda.gov/vaccines-blood-biologics/whats-new-biologics/fda-issues-final-guidance-strengthen-blood-safety-reducing-risk-transfusion-transmitted-malaria) — Food and Drug Administration — What's New: Vaccines, Blood and Biologics; 2026-12-28T18:42:17+00:00
-- [Auction of Government of India Dated Securities](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64271) — Reserve Bank of India; 2026-12-28T17:50:00+00:00
-- [Novacab S.A.P.I. de C.V. Expands Recalls of Multiple Cake Products Because of Possible Health Risk](http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-expands-recalls-multiple-cake-products-because-possible-health-risk) — Food and Drug Administration — Food Safety Recalls; 2026-12-28T17:47:00+00:00
-- [Conversion/Switch of State Government Securities](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64270) — Reserve Bank of India; 2026-12-28T17:40:00+00:00
-- [New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)](http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse-event-monitoring) — Food and Drug Administration — What's New: Drugs; 2026-12-28T17:37:48+00:00
-- [April - June 2023 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)](http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/april-june-2023-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse) — Food and Drug Administration — What's New: Drugs; 2026-12-28T17:36:37+00:00
-- [RBI imposes monetary penalty on Vishwakalyan Sahakara Bank Niyamit Co-operative Bank Limited, Hubli, Karnataka](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64265) — Reserve Bank of India; 2026-12-28T17:35:00+00:00
-- [Reserve Bank of India imposes monetary penalty on UP Money Limited](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64266) — Reserve Bank of India; 2026-12-28T17:35:00+00:00
-- [Reserve Bank of India imposes monetary penalty on Wardha District Central Co-operative Bank Ltd., Maharashtra](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64267) — Reserve Bank of India; 2026-12-28T17:35:00+00:00
-- [Reserve Bank of India imposes monetary penalty on Udhamsinghnagar District Cooperative Bank Ltd., Rudrapur, Uttarakhand](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64268) — Reserve Bank of India; 2026-12-28T17:35:00+00:00
-- [Reserve Bank of India imposes monetary penalty on Allahabad District Co-operative Bank Ltd., Uttar Pradesh](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64269) — Reserve Bank of India; 2026-12-28T17:35:00+00:00
-- [RBI releases ‘Statistical Tables Relating to Banks in India: 2025-26’](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64264) — Reserve Bank of India; 2026-12-28T17:15:00+00:00
-- [Report on Trend and Progress of Banking in India 2025-26](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64263) — Reserve Bank of India; 2026-12-28T17:00:00+00:00
-- [January - March 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)](http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/january-march-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse) — Food and Drug Administration — What's New: Drugs; 2026-12-28T16:53:33+00:00
-- [April - June 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)](http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/april-june-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse) — Food and Drug Administration — What's New: Drugs; 2026-12-28T16:51:44+00:00
-- [July - September 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)](http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/july-september-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse) — Food and Drug Administration — What's New: Drugs; 2026-12-28T16:50:44+00:00
-- [October - December 2024 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)](http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/october-december-2024-new-safety-information-or-potential-signals-serious-risks-identified-fda) — Food and Drug Administration — What's New: Drugs; 2026-12-28T16:47:17+00:00
-- [April - June 2022 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)](http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/april-june-2022-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse) — Food and Drug Administration — What's New: Drugs; 2026-12-28T16:46:37+00:00
-- [July - September 2022 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)](http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/july-september-2022-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse) — Food and Drug Administration — What's New: Drugs; 2026-12-28T16:45:40+00:00
-- [October - December 2020 | New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)](http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/october-december-2020-new-safety-information-or-potential-signals-serious-risks-identified-fda) — Food and Drug Administration — What's New: Drugs; 2026-12-28T16:44:34+00:00
-- [Generic Drug Facilities, Sites and Organization Lists](http://www.fda.gov/industry/generic-drug-user-fee-amendments/generic-drug-facilities-sites-and-organization-lists) — Food and Drug Administration — What's New: Drugs; 2026-12-28T16:40:51+00:00
-- [Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 - Innovative Co-operative Urban Bank Limited, New Delhi - Extension of Period](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64262) — Reserve Bank of India; 2026-12-28T15:55:00+00:00
-- [Statement by President von der Leyen on Cuba](https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928) — European Commission press and decisions; 2026-12-28T15:10:48+00:00
-- [Over-The-Counter Monograph Drug User Fee Program (OMUFA)](http://www.fda.gov/industry/fda-user-fee-programs/over-counter-monograph-drug-user-fee-program-omufa) — Food and Drug Administration — What's New: Drugs; 2026-12-28T14:54:12+00:00
-- [FAQs: What happens to EUAs when a public health emergency ends?](http://www.fda.gov/emergency-preparedness-and-response/mcm-legal-regulatory-and-policy-framework/faqs-what-happens-euas-when-public-health-emergency-ends) — Food and Drug Administration — What's New: Drugs; 2026-12-28T14:47:26+00:00
-- [H. Rept. 119-896](https://www.govinfo.gov/app/details/CRPT-119hrpt896) — Congressional Reports; 2026-12-28T14:37:00+00:00
-- [Allergenics Guidances](http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/allergenics-guidances) — Food and Drug Administration — What's New: Vaccines, Blood and Biologics; 2026-12-28T13:50:37+00:00
-- [Chemistry, Manufacturing, and Controls Requirements for Investigational Allergenic Products Used to Diagnose or Treat Food Allergy | Draft Guidance for Industry](http://www.fda.gov/regulatory-information/search-fda-guidance-documents/chemistry-manufacturing-and-controls-requirements-investigational-allergenic-products-used-diagnose) — Food and Drug Administration — What's New: Vaccines, Blood and Biologics; 2026-12-28T13:47:09+00:00
-- [Recently Issued Biologics Guidance Documents](http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/recently-issued-biologics-guidance-documents) — Food and Drug Administration — What's New: Drugs; 2026-12-28T13:47:08+00:00
-- [Money Market Operations as on December 27, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64261) — Reserve Bank of India; 2026-12-28T12:15:00+00:00
-- [Money Market Operations as on December 26, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64260) — Reserve Bank of India; 2026-12-28T12:10:00+00:00
-- [Money Market Operations as on December 25, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64259) — Reserve Bank of India; 2026-12-28T12:05:00+00:00
-- [Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush](https://www.justice.gov/usao-nh/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush) — Department of Justice; 2026-12-28T12:00:00+00:00
-- [US Department of Labor announces final rule to clarify joint employer status under federal wage, hour laws](http://www.dol.gov/newsroom/releases/whd/whd20261228) — Department of Labor; 2026-12-28T12:00:00+00:00
-- [US Department of Labor applauds President Trump’s action to protect American workers from corporate offshoring of white-collar jobs](http://www.dol.gov/newsroom/releases/osec/osec20261228) — Department of Labor; 2026-12-28T12:00:00+00:00
-- [US Department of Labor awards $11M to boost competitiveness of American fishers, tackle abusive labor practices on foreign fishing boats](http://www.dol.gov/newsroom/releases/ilab/ilab20261228) — Department of Labor; 2026-12-28T12:00:00+00:00
-- [Hastings Man Sentenced to Prison for Second Federal Child Pornography Conviction](https://www.justice.gov/usao-ne/pr/hastings-man-sentenced-prison-second-federal-child-pornography-conviction) — Department of Justice; 2026-12-28T12:00:00+00:00
-- [Omaha Woman Sentenced to 84 months for Receipt/Distribution and Possession of Child Pornography](https://www.justice.gov/usao-ne/pr/omaha-woman-sentenced-84-months-receiptdistribution-and-possession-child-pornography) — Department of Justice; 2026-12-28T12:00:00+00:00
-- [Santee Man Sentenced to 42 Months for Sexually Abusing a Minor and Burglary](https://www.justice.gov/usao-ne/pr/santee-man-sentenced-42-months-sexually-abusing-minor-and-burglary) — Department of Justice; 2026-12-28T12:00:00+00:00
-- [Lincoln Woman Sentenced for Conspiracy to Distribute Fentanyl](https://www.justice.gov/usao-ne/pr/lincoln-woman-sentenced-conspiracy-distribute-fentanyl) — Department of Justice; 2026-12-28T12:00:00+00:00
-- [Omaha Man Sentenced to 180 months for Receipt and Distribution of Child Pornography](https://www.justice.gov/usao-ne/pr/omaha-man-sentenced-180-months-receipt-and-distribution-child-pornography) — Department of Justice; 2026-12-28T12:00:00+00:00
-- [Company and Individuals to Pay $75,000 to Resolve Civil Fraud Allegations Related to Pandemic Loan](https://www.justice.gov/usao-vt/pr/company-and-individuals-pay-75000-resolve-civil-fraud-allegations-related-pandemic-loan) — Department of Justice; 2026-12-28T12:00:00+00:00
-- [Wilmington Man Indicted for Illegally Possessing Two Firearms](https://www.justice.gov/usao-de/pr/wilmington-man-indicted-illegally-possessing-two-firearms) — Department of Justice; 2026-12-28T12:00:00+00:00
-- [Winnebago Man Sentenced for Assault with a Dangerous Weapon and Intentional Child Abuse](https://www.justice.gov/usao-ne/pr/winnebago-man-sentenced-assault-dangerous-weapon-and-intentional-child-abuse) — Department of Justice; 2026-12-28T12:00:00+00:00
-- [Chinese National Pleads Guilty to Eluding Immigration Inspection](https://www.justice.gov/usao-me/pr/chinese-national-pleads-guilty-eluding-immigration-inspection) — Department of Justice; 2026-12-28T12:00:00+00:00
-- [Moline Man Sentenced to 8 Years in Prison for Escape and Firearm, Ammunition Charges](https://www.justice.gov/usao-cdil/pr/moline-man-sentenced-8-years-prison-escape-and-firearm-ammunition-charges) — Department of Justice; 2026-12-28T12:00:00+00:00
-- [Federal grand jury charges 21 defendants in sweeping financial fraud and bank corruption prosecutions](https://www.justice.gov/usao-ndtx/pr/federal-grand-jury-charges-21-defendants-sweeping-financial-fraud-and-bank-corruption) — Department of Justice; 2026-12-28T12:00:00+00:00
-- [District of Arizona Charged 192 Individuals for Immigration-Related Criminal Conduct Last Week](https://www.justice.gov/usao-az/pr/district-arizona-charged-192-individuals-immigration-related-criminal-conduct-last-week) — Department of Justice; 2026-12-28T12:00:00+00:00
-- [Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush](https://www.justice.gov/opa/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush) — Department of Justice; 2026-12-28T12:00:00+00:00
-- [Member of Korean American community who held herself out as financial advisor sentenced to prison for fraud](https://www.justice.gov/usao-wdwa/pr/member-korean-american-community-who-held-herself-out-financial-advisor-sentenced) — Department of Justice; 2026-12-28T12:00:00+00:00
-- [Overseas Direct Investment for October 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64258) — Reserve Bank of India; 2026-12-28T11:00:00+00:00
-- [2026-12-28 - Data portal - Important monetary policy data, 28 December 2026](https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261228_gwd) — Swiss National Bank; 2026-12-28T09:00:00+00:00
-- [Money Market Operations as on December 24, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64257) — Reserve Bank of India; 2026-12-28T09:00:00+00:00
-- [2026-12-28 - Web-TV - Web TV: SNB events](https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10) — Swiss National Bank; 2026-12-28T08:09:59+00:00
 
 ## Source failures and coverage warnings
 
+- us-govinfo-bills: ok; feed_at_capacity_in_requested_window; snapshots may miss overflow
 - us-supreme-court-index: unchanged; stale_feed_outside_requested_window
 - us-sec-8940dd7737: ok; stale_feed_outside_requested_window
 - us-ftc-58b0383166: ok; stale_feed_outside_requested_window
@@ -341,18 +445,19 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - eu-court-1433471e58: ok; stale_feed_outside_requested_window
 - eu-ecb-991c113079: ok; stale_feed_outside_requested_window
 - eu-eba-60bdc59843: ok; stale_feed_outside_requested_window
-- ca-boc-4aa19b2183: unchanged; stale_feed_outside_requested_window
+- ca-boc-4aa19b2183: ok; stale_feed_outside_requested_window
 - ca-boc-30d6d14378: ok; stale_feed_outside_requested_window
-- ca-boc-4192a605ae: unchanged; stale_feed_outside_requested_window
-- ca-boc-5cc0603f1f: unchanged; stale_feed_outside_requested_window
-- ca-boc-1c9979e6ac: unchanged; stale_feed_outside_requested_window
-- ca-boc-212b292e7e: unchanged; stale_feed_outside_requested_window
+- ca-boc-4192a605ae: ok; stale_feed_outside_requested_window
+- ca-boc-5cc0603f1f: ok; stale_feed_outside_requested_window
+- ca-boc-1c9979e6ac: ok; stale_feed_outside_requested_window
+- ca-boc-212b292e7e: ok; stale_feed_outside_requested_window
 - ca-boc-e24c58f2d0: ok; stale_feed_outside_requested_window
 - ca-boc-cffefa81f7: ok; stale_feed_outside_requested_window
-- ca-boc-49364b93d8: unchanged; stale_feed_outside_requested_window
+- ca-boc-49364b93d8: ok; stale_feed_outside_requested_window
 - ca-boc-a5cb9e38c1: ok; stale_feed_outside_requested_window
 - au-rba-9e35f5f8d1: unchanged; stale_feed_outside_requested_window
 - nz-rbnz-gnews: ok; stale_feed_outside_requested_window
+- in-rbi-cc71120b98: ok; stale_feed_outside_requested_window
 - jp-jftc-gnews: ok; stale_feed_outside_requested_window
 - ch-snb-4a868c4407: ok; stale_feed_outside_requested_window
 - se-riksbank-8ea6f8481e: ok; stale_feed_outside_requested_window
@@ -361,4 +466,3 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - de-bundesbank-fe89ad3ac9: ok; stale_feed_outside_requested_window
 - io-bis-8d1fbea6ca: ok; stale_feed_outside_requested_window
 - io-bis-b3dfd5b7aa: ok; stale_feed_outside_requested_window
-- io-bis-140216a5b6: ok; stale_feed_outside_requested_window

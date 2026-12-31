@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generated_at": "2026-12-31T07:58:40.333820+00:00",
+ "generated_at": "2026-12-31T20:34:00.095585+00:00",
  "catalog": {
   "generated_at": "2026-12-27T07:17:59.818740+00:00",
   "channels": 318,
@@ -33,46 +33,54 @@
   }
  },
  "collect": {
-  "generated_at": "2026-12-31T07:58:32.920831+00:00",
+  "generated_at": "2026-12-31T20:33:37.796925+00:00",
   "enabled_sources": 106,
   "sources_ok": 106,
   "sources_failed": 0,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 1733,
-   "old": 1149,
+   "observed": 1965,
+   "old": 1260,
    "future": 11,
-   "undated": 418,
-   "new": 67,
-   "duplicates": 506
+   "undated": 411,
+   "new": 166,
+   "duplicates": 528
   },
-  "current_dated_documents": 295
+  "current_dated_documents": 395
  },
  "new_today": {
-  "count": 67,
+  "count": 166,
   "by_source": {
-   "us-govinfo-crpt": 41,
-   "us-govinfo-plaw": 9,
-   "in-rbi-cc71120b98": 6,
-   "us-doj-b3d27e1dc3": 5,
-   "us-white-house-0691096d16": 3,
-   "us-sec-2476f14c28": 1,
-   "us-ofac-index": 1,
-   "us-bis-index": 1
+   "us-govinfo-bills": 94,
+   "us-govinfo-crpt": 13,
+   "us-doj-b3d27e1dc3": 13,
+   "in-rbi-738b09bded": 10,
+   "us-cpsc-99343b5112": 8,
+   "hk-hkma-public-press": 5,
+   "us-govinfo-bills-enr": 5,
+   "io-bis-140216a5b6": 5,
+   "us-fda-5696b24295": 3,
+   "cn-state-council-index": 3,
+   "uk-govuk-decision": 2,
+   "ch-snb-b0f42db828": 2,
+   "us-cfpb-8e157aee85": 1,
+   "us-fda-2cdcdcca63": 1,
+   "us-dol-99f477805a": 1
   },
   "by_class": {
-   "routine": 54,
-   "high": 2,
-   "watch": 8,
-   "docket": 3
+   "watch": 17,
+   "routine": 116,
+   "high": 29,
+   "docket": 4
   }
  },
  "parsed_today": {
-  "count": 25,
+  "count": 105,
   "by_class": {
-   "high": 1,
-   "routine": 18,
-   "watch": 6
+   "watch": 24,
+   "routine": 58,
+   "high": 23,
+   "docket": 1
   }
  },
  "n_failures": 0,

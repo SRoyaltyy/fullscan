@@ -1,670 +1,1437 @@
 [
   {
-    "n": 18926,
-    "title": "Public Law 119 - 26 - Halt All Lethal Trafficking of Fentanyl Act\" or the \"HALT Fentanyl Act",
-    "url": "https://www.govinfo.gov/app/details/PLAW-119publ26",
-    "published_at": "2026-12-31T04:59:01+00:00",
-    "official_issuer": "Public and Private Laws",
-    "document_type": "public_law",
-    "document_stage": "law_published",
-    "source_ids": [
-      "us-govinfo-plaw"
-    ]
-  },
-  {
-    "n": 18927,
-    "title": "Public Law 119 - 86 - Homeland Security and Further Additional Continuing Appropriations Act, 2026.",
-    "url": "https://www.govinfo.gov/app/details/PLAW-119publ86",
-    "published_at": "2026-12-31T04:59:01+00:00",
-    "official_issuer": "Public and Private Laws",
-    "document_type": "public_law",
-    "document_stage": "law_published",
-    "source_ids": [
-      "us-govinfo-plaw"
-    ]
-  },
-  {
-    "n": 18928,
-    "title": "Public Law 119 - 4 - Full-Year Continuing Appropriations and Extensions Act, 2025",
-    "url": "https://www.govinfo.gov/app/details/PLAW-119publ4",
-    "published_at": "2026-12-31T04:59:01+00:00",
-    "official_issuer": "Public and Private Laws",
-    "document_type": "public_law",
-    "document_stage": "law_published",
-    "source_ids": [
-      "us-govinfo-plaw"
-    ]
-  },
-  {
-    "n": 18929,
-    "title": "Public Law 119 - 74 - Commerce, Justice, Science; Energy and Water Development; and Interior and Environment Appropriations Act, 2026",
-    "url": "https://www.govinfo.gov/app/details/PLAW-119publ74",
-    "published_at": "2026-12-31T04:59:02+00:00",
-    "official_issuer": "Public and Private Laws",
-    "document_type": "public_law",
-    "document_stage": "law_published",
-    "source_ids": [
-      "us-govinfo-plaw"
-    ]
-  },
-  {
-    "n": 18930,
-    "title": "Public Law 119 - 21 - An act to provide for reconciliation pursuant to title II of H. Con. Res. 14.",
-    "url": "https://www.govinfo.gov/app/details/PLAW-119publ21",
-    "published_at": "2026-12-31T04:59:02+00:00",
-    "official_issuer": "Public and Private Laws",
-    "document_type": "public_law",
-    "document_stage": "law_published",
-    "source_ids": [
-      "us-govinfo-plaw"
-    ]
-  },
-  {
-    "n": 18931,
-    "title": "Public Law 119 - 37 - Continuing Appropriations, Agriculture, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2026",
-    "url": "https://www.govinfo.gov/app/details/PLAW-119publ37",
-    "published_at": "2026-12-31T04:59:02+00:00",
-    "official_issuer": "Public and Private Laws",
-    "document_type": "public_law",
-    "document_stage": "law_published",
-    "source_ids": [
-      "us-govinfo-plaw"
-    ]
-  },
-  {
-    "n": 18932,
-    "title": "Public Law 119 - 75 - Consolidated Appropriations Act, 2026",
-    "url": "https://www.govinfo.gov/app/details/PLAW-119publ75",
-    "published_at": "2026-12-31T04:59:02+00:00",
-    "official_issuer": "Public and Private Laws",
-    "document_type": "public_law",
-    "document_stage": "law_published",
-    "source_ids": [
-      "us-govinfo-plaw"
-    ]
-  },
-  {
-    "n": 18933,
-    "title": "Public Law 119 - 101 - 21st Century ROAD to Housing Act",
-    "url": "https://www.govinfo.gov/app/details/PLAW-119publ101",
-    "published_at": "2026-12-31T04:59:03+00:00",
-    "official_issuer": "Public and Private Laws",
-    "document_type": "public_law",
-    "document_stage": "law_published",
-    "source_ids": [
-      "us-govinfo-plaw"
-    ]
-  },
-  {
-    "n": 18934,
-    "title": "Public Law 119 - 60 - National Defense Authorization Act for Fiscal Year 2026",
-    "url": "https://www.govinfo.gov/app/details/PLAW-119publ60",
-    "published_at": "2026-12-31T04:59:03+00:00",
-    "official_issuer": "Public and Private Laws",
-    "document_type": "public_law",
-    "document_stage": "law_published",
-    "source_ids": [
-      "us-govinfo-plaw"
-    ]
-  },
-  {
-    "n": 18935,
-    "title": "H. Rept. 118-974",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt974",
-    "published_at": "2026-12-30T23:47:00+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18936,
-    "title": "H. Rept. 118-979",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt979",
-    "published_at": "2026-12-30T23:51:01+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18937,
-    "title": "H. Rept. 118-976",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt976",
-    "published_at": "2026-12-30T23:51:01+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18938,
-    "title": "H. Rept. 118-972",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt972",
-    "published_at": "2026-12-30T23:51:01+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18939,
-    "title": "H. Rept. 118-970",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt970",
-    "published_at": "2026-12-30T23:51:01+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18940,
-    "title": "H. Rept. 118-978",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt978",
-    "published_at": "2026-12-30T23:51:01+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18941,
-    "title": "H. Rept. 118-975",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt975",
-    "published_at": "2026-12-30T23:51:01+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18942,
-    "title": "H. Rept. 118-971",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt971",
-    "published_at": "2026-12-30T23:51:01+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18943,
-    "title": "H. Rept. 118-969",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt969",
-    "published_at": "2026-12-30T23:51:02+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18944,
-    "title": "H. Rept. 118-967",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt967",
-    "published_at": "2026-12-30T23:51:02+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18945,
-    "title": "H. Rept. 118-977",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt977",
-    "published_at": "2026-12-30T23:51:02+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18946,
-    "title": "H. Rept. 118-954",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt954",
-    "published_at": "2026-12-30T23:51:02+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18947,
-    "title": "H. Rept. 118-958",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt958",
-    "published_at": "2026-12-30T23:51:02+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18948,
-    "title": "H. Rept. 118-953",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt953",
-    "published_at": "2026-12-30T23:51:02+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18949,
-    "title": "H. Rept. 118-955",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt955",
-    "published_at": "2026-12-30T23:51:02+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18950,
-    "title": "H. Rept. 118-957",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt957",
-    "published_at": "2026-12-30T23:51:02+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18951,
-    "title": "H. Rept. 118-959",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt959",
-    "published_at": "2026-12-30T23:51:02+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18952,
-    "title": "H. Rept. 118-944",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt944",
-    "published_at": "2026-12-30T23:51:02+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18953,
-    "title": "H. Rept. 118-965",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt965",
-    "published_at": "2026-12-30T23:51:02+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18954,
-    "title": "H. Rept. 118-935",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt935",
-    "published_at": "2026-12-30T23:51:02+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18955,
-    "title": "H. Rept. 118-927",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt927",
-    "published_at": "2026-12-30T23:51:02+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18956,
-    "title": "H. Rept. 118-952",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt952",
-    "published_at": "2026-12-30T23:51:02+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18957,
-    "title": "H. Rept. 118-928",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt928",
-    "published_at": "2026-12-30T23:51:02+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18958,
-    "title": "H. Rept. 118-922",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt922",
-    "published_at": "2026-12-30T23:51:02+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18959,
-    "title": "H. Rept. 118-920",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt920",
-    "published_at": "2026-12-30T23:51:02+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18960,
-    "title": "H. Rept. 118-960",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt960",
-    "published_at": "2026-12-30T23:51:02+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18961,
-    "title": "H. Rept. 118-964",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt964",
-    "published_at": "2026-12-30T23:51:02+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18962,
-    "title": "H. Rept. 118-941",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt941",
-    "published_at": "2026-12-30T23:51:02+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18963,
-    "title": "H. Rept. 118-892",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt892",
-    "published_at": "2026-12-30T23:52:00+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18964,
-    "title": "H. Rept. 118-891",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt891",
-    "published_at": "2026-12-30T23:52:00+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18965,
-    "title": "H. Rept. 118-889",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt889",
-    "published_at": "2026-12-30T23:52:00+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18966,
-    "title": "H. Rept. 118-893",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt893",
-    "published_at": "2026-12-30T23:52:00+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18967,
-    "title": "H. Rept. 118-884",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt884",
-    "published_at": "2026-12-30T23:52:00+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18968,
-    "title": "H. Rept. 118-894",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt894",
-    "published_at": "2026-12-30T23:52:00+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18969,
-    "title": "H. Rept. 118-881",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt881",
-    "published_at": "2026-12-30T23:52:00+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18970,
-    "title": "H. Rept. 118-885",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt885",
-    "published_at": "2026-12-30T23:52:01+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18971,
-    "title": "H. Rept. 118-878",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt878",
-    "published_at": "2026-12-30T23:52:01+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18972,
-    "title": "H. Rept. 118-879",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt879",
-    "published_at": "2026-12-30T23:52:01+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18973,
-    "title": "H. Rept. 118-873",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt873",
-    "published_at": "2026-12-30T23:52:01+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18974,
-    "title": "H. Rept. 118-962",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt962",
-    "published_at": "2026-12-31T00:18:00+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18975,
-    "title": "H. Rept. 118-968",
-    "url": "https://www.govinfo.gov/app/details/CRPT-118hrpt968",
-    "published_at": "2026-12-31T01:32:02+00:00",
-    "official_issuer": "Congressional Reports",
-    "document_type": "committee_report",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-govinfo-crpt"
-    ]
-  },
-  {
-    "n": 18976,
-    "title": "To Take Certain Actions Under the African Growth and Opportunity Act and for Other Purposes",
-    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/",
-    "published_at": "2026-12-31T03:16:33+00:00",
-    "official_issuer": "White House presidential actions",
+    "n": 18993,
+    "title": "Designation of Domestic Systemically Important Authorized Institutions",
+    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261231-7/",
+    "published_at": "2026-12-31T00:00:00+00:00",
+    "official_issuer": "Hong Kong Monetary Authority",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-white-house-0691096d16"
+      "hk-hkma-public-press"
     ]
   },
   {
-    "n": 18977,
-    "title": "Further Strengthening Actions Taken to Adjust Imports of Copper into the United States",
-    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
-    "published_at": "2026-12-31T02:39:01+00:00",
-    "official_issuer": "White House presidential actions",
+    "n": 18994,
+    "title": "Monetary Statistics for November 2026",
+    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261231-6/",
+    "published_at": "2026-12-31T00:00:00+00:00",
+    "official_issuer": "Hong Kong Monetary Authority",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-white-house-0691096d16"
+      "hk-hkma-public-press"
     ]
   },
   {
-    "n": 18978,
-    "title": "Addressing Threats to the United States Posed by the Situation in Somalia",
-    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/",
-    "published_at": "2026-12-31T02:36:36+00:00",
-    "official_issuer": "White House presidential actions",
+    "n": 18995,
+    "title": "Residential Mortgage Survey Results for November 2026",
+    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261231-5/",
+    "published_at": "2026-12-31T00:00:00+00:00",
+    "official_issuer": "Hong Kong Monetary Authority",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-white-house-0691096d16"
+      "hk-hkma-public-press"
     ]
   },
   {
-    "n": 18979,
-    "title": "Adeniyi Mayowa Ajoloko",
-    "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26730",
-    "published_at": "2026-12-30T18:17:51+00:00",
-    "official_issuer": "Securities and Exchange Commission",
+    "n": 18996,
+    "title": "International Reserves and Foreign Currency Liquidity",
+    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261231-4/",
+    "published_at": "2026-12-31T00:00:00+00:00",
+    "official_issuer": "Hong Kong Monetary Authority",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-sec-2476f14c28"
+      "hk-hkma-public-press"
     ]
   },
   {
-    "n": 18980,
-    "title": "National Fraud Enforcement Division Delivers Landmark First-Year Results",
-    "url": "https://www.justice.gov/opa/pr/national-fraud-enforcement-division-delivers-landmark-first-year-results",
-    "published_at": "2026-12-30T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
+    "n": 18997,
+    "title": "Exchange Fund Abridged Balance Sheet and Currency Board Account",
+    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261231-3/",
+    "published_at": "2026-12-31T00:00:00+00:00",
+    "official_issuer": "Hong Kong Monetary Authority",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-doj-b3d27e1dc3",
-      "us-doj-e05071794d"
+      "hk-hkma-public-press"
     ]
   },
   {
-    "n": 18981,
-    "title": "Portland Man Pleads Guilty to Federal Fentanyl Trafficking and Firearms Charges",
-    "url": "https://www.justice.gov/usao-or/pr/portland-man-pleads-guilty-federal-fentanyl-trafficking-and-firearms-charges",
-    "published_at": "2026-12-30T12:00:00+00:00",
+    "n": 18998,
+    "title": "CAC Outcome: UNISON & Hoyland Hall Ltd",
+    "url": "https://www.gov.uk/government/publications/cac-outcome-unison-hoyland-hall-ltd",
+    "published_at": "2026-12-31T08:49:47+00:00",
+    "official_issuer": "Central Arbitration Committee",
+    "document_type": "decision",
+    "document_stage": "decision_published",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "n": 18999,
+    "title": "CAC Outcome: NEU & Partou UK Limited",
+    "url": "https://www.gov.uk/government/publications/cac-outcome-neu-partou-uk-limited",
+    "published_at": "2026-12-31T08:49:30+00:00",
+    "official_issuer": "Central Arbitration Committee",
+    "document_type": "decision",
+    "document_stage": "decision_published",
+    "source_ids": [
+      "uk-govuk-decision"
+    ]
+  },
+  {
+    "n": 19000,
+    "title": "H.R. 1624 (IH) - To amend the Indian Gaming Regulatory Act, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1624ih",
+    "published_at": "2026-12-31T20:29:56+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19001,
+    "title": "H.R. 1636 (IH) - To provide for line item veto; capital gains tax reduction; enterprise zones; raising the social security earnings limit workfare.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1636ih",
+    "published_at": "2026-12-31T20:29:56+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19002,
+    "title": "H.R. 16 (IH) - To provide a program of national health insurance, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr16ih",
+    "published_at": "2026-12-31T20:29:56+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19003,
+    "title": "H.R. 1257 (IH) - Federal Insurance Administration Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1257ih",
+    "published_at": "2026-12-31T20:29:56+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19004,
+    "title": "H.R. 1758 (EH) - An act to revise, codify, and enact without substantive change certain general and permanent laws, related to transportation, as subtitles II, III, and V-X of title 49, United States Code, ``Transportation'', and to make other technical improvements in the Code.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1758eh",
+    "published_at": "2026-12-31T20:29:57+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19005,
+    "title": "H.R. 1785 (IH) - Deficit Reduction Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1785ih",
+    "published_at": "2026-12-31T20:29:57+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19006,
+    "title": "H.R. 1758 (RFS) - An act to revise, codify, and enact without substantive change certain general and permanent laws, related to transportation, as subtitles II, III, and V-X of title 49, United States Code, ``Transportation'', and to make other technical improvements in the Code.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1758rfs",
+    "published_at": "2026-12-31T20:29:57+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19007,
+    "title": "H.R. 1804 (EH) - Goals 2000: Educate America Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1804eh",
+    "published_at": "2026-12-31T20:29:57+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19008,
+    "title": "H.R. 1398 (IH) - Flexible Medical Access and Cost Containment Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1398ih",
+    "published_at": "2026-12-31T20:29:57+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19009,
+    "title": "H.R. 1331 (IH) - Chemical Control Amendments Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1331ih",
+    "published_at": "2026-12-31T20:29:57+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19010,
+    "title": "H.R. 1807 (IH) - To amend the Internal Revenue Code of 1986 to provide special rules for certain gratuitous transfers of employer securities for the benefit of employees.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1807ih",
+    "published_at": "2026-12-31T20:29:57+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19011,
+    "title": "H.R. 1907 (IH) - To amend the Federal Water Pollution Control Act relating to civil penalties.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1907ih",
+    "published_at": "2026-12-31T20:29:57+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19012,
+    "title": "H.R. 192 (IH) - Farm and Rural Medical Equity Reform Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr192ih",
+    "published_at": "2026-12-31T20:29:57+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19013,
+    "title": "H.R. 1958 (IH) - To amend the Internal Revenue Code of 1986 to provide tax incentives with respect to enterprise zones and areas affected by military base closings or reductions in military base employment.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1958ih",
+    "published_at": "2026-12-31T20:29:57+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19014,
+    "title": "H.R. 2075 (IH) - Truth in Disclosure Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2075ih",
+    "published_at": "2026-12-31T20:29:57+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19015,
+    "title": "H.R. 2103 (IH) - To amend the Internal Revenue Code of 1986 with respect to the depreciation period for tuxedos held for rental.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2103ih",
+    "published_at": "2026-12-31T20:29:57+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19016,
+    "title": "H.R. 1804 (PCS) - Goals 2000: Educate America Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1804pcs",
+    "published_at": "2026-12-31T20:29:57+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19017,
+    "title": "H.R. 2150 (EAS) - Coast Guard Authorization Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2150eas",
+    "published_at": "2026-12-31T20:29:57+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19018,
+    "title": "H.R. 2200 (IH) - National Aeronautics and Space Administration Authorization Act, Fiscal Years 1994 and 1995",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2200ih",
+    "published_at": "2026-12-31T20:29:57+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19019,
+    "title": "H.R. 2208 (IH) - Fair Campaign Finance Reform Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2208ih",
+    "published_at": "2026-12-31T20:29:57+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19020,
+    "title": "H.R. 2224 (IH) - Office of National Environmental Technologies Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2224ih",
+    "published_at": "2026-12-31T20:29:57+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19021,
+    "title": "H.R. 2287 (IH) - Gaming Integrity and State Law Enforcement Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2287ih",
+    "published_at": "2026-12-31T20:29:57+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19022,
+    "title": "H.R. 1454 (IH) - National School- to-Work Transition and Youth Apprenticeship Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1454ih",
+    "published_at": "2026-12-31T20:29:57+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19023,
+    "title": "H.R. 2321 (IH) - Comprehensive Violent Crime Control Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2321ih",
+    "published_at": "2026-12-31T20:29:57+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19024,
+    "title": "H.R. 2345 (IH) - American Jobs Protection Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2345ih",
+    "published_at": "2026-12-31T20:29:57+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19025,
+    "title": "H.R. 2264 (PCS) - Omnibus Budget Reconciliation Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2264pcs",
+    "published_at": "2026-12-31T20:29:57+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19026,
+    "title": "H.R. 196 (IH) - Health Equity and Access Improvement Act of 1992",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr196ih",
+    "published_at": "2026-12-31T20:29:57+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19027,
+    "title": "H.R. 2333 (RFS) - State Department, USIA, and Related Agencies Authorization Act, Fiscal Years 1994 and 1995",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2333rfs",
+    "published_at": "2026-12-31T20:29:57+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19028,
+    "title": "H.R. 2403 (EAS) - An Act making appropriations for the Treasury Department, the United States Postal Service, the Executive Office of the President, and certain Independent Agencies, for the fiscal year ending September 30, 1994, and for other purposes",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2403eas",
+    "published_at": "2026-12-31T20:29:58+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19029,
+    "title": "H.R. 2518 (PP) - An act making appropriations for the Departments of Labor, Health and Human Services, and Education, and related agencies, for the fiscal year ending September 30, 1994, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2518pp",
+    "published_at": "2026-12-31T20:29:58+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19030,
+    "title": "H.R. 2492 (PP) - An act making appropriations for the government of the District of Columbia and other activities chargeable in whole or in part against the revenues of said District for the fiscal year ending September 30, 1994, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2492pp",
+    "published_at": "2026-12-31T20:29:58+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19031,
+    "title": "H.R. 2519 (PP) - An act making appropriations for the Departments of Commerce, Justice, and State, the Judiciary, and related agencies for the fiscal year ending September 30, 1994, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2519pp",
+    "published_at": "2026-12-31T20:29:58+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19032,
+    "title": "H.R. 2239 (EH) - Securities and Exchange Commission Authorization Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2239eh",
+    "published_at": "2026-12-31T20:29:58+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19033,
+    "title": "H.R. 2561 (EH) - An act to authorize the transfer of naval vessels to certain foreign countries.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2561eh",
+    "published_at": "2026-12-31T20:29:58+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19034,
+    "title": "H.R. 2561 (RFS) - An act to authorize the transfer of naval vessels to certain foreign countries.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2561rfs",
+    "published_at": "2026-12-31T20:29:58+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19035,
+    "title": "H.R. 2596 (IH) - Federal Franchise Disclosure and Consumer Protection Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2596ih",
+    "published_at": "2026-12-31T20:29:58+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19036,
+    "title": "H.R. 2667 (RS) - An act making emergency supplemental appropriations for relief from the major, widespread flooding in the Midwest for the fiscal year ending September 30, 1993, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2667rs",
+    "published_at": "2026-12-31T20:29:58+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19037,
+    "title": "H.R. 2644 (IH) - Legal Services Reauthorization Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2644ih",
+    "published_at": "2026-12-31T20:29:58+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19038,
+    "title": "H.R. 2709 (IH) - Expedited Hazardous Site Cleanup Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2709ih",
+    "published_at": "2026-12-31T20:29:58+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19039,
+    "title": "H.R. 2264 (EAS) - Omnibus Budget Reconciliation Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2264eas",
+    "published_at": "2026-12-31T20:29:58+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19040,
+    "title": "H.R. 238 (IH) - Community Development Banking Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr238ih",
+    "published_at": "2026-12-31T20:29:58+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19041,
+    "title": "H.R. 1015 (EH) - An act to amend the Fair Credit Reporting Act to assure the completeness and accuracy of consumer information maintained by credit reporting agencies, to better inform consumers of their rights under the Act, and to improve enforcement, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1015eh",
+    "published_at": "2026-12-31T20:29:58+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19042,
+    "title": "H.R. 2745 (IH) - For the relief of Wayne T. Alderson.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2745ih",
+    "published_at": "2026-12-31T20:29:58+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19043,
+    "title": "H.R. 2403 (RS) - An act making appropriations for the Treasury Department, the United States Postal Service, the Executive Office of the President, and certain Independent Agencies, for the fiscal year ending September 30, 1994, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2403rs",
+    "published_at": "2026-12-31T20:29:58+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19044,
+    "title": "H.R. 1015 (RH) - To amend the Fair Credit Reporting Act to assure the completeness and accuracy of consumer information maintained by credit reporting agencies, to better inform consumers of their rights under the Act, and to improve enforcement, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1015rh",
+    "published_at": "2026-12-31T20:29:58+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19045,
+    "title": "H.R. 2789 (IH) - Medicaid Health Allowance Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2789ih",
+    "published_at": "2026-12-31T20:29:58+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19046,
+    "title": "H.R. 1040 (RH) - Reserve Officer Personnel Management Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1040rh",
+    "published_at": "2026-12-31T20:29:58+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19047,
+    "title": "H.R. 2803 (IH) - Rental-Purchase Reform Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2803ih",
+    "published_at": "2026-12-31T20:29:58+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19048,
+    "title": "H.R. 2847 (IH) - Crime Control Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2847ih",
+    "published_at": "2026-12-31T20:29:58+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19049,
+    "title": "H.R. 1111 (IH) - Federal Employee Fairness Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1111ih",
+    "published_at": "2026-12-31T20:29:58+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19050,
+    "title": "H.R. 2866 (EH) - Headwaters Forest Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2866eh",
+    "published_at": "2026-12-31T20:29:58+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19051,
+    "title": "H.R. 2872 (IH) - Crime Control Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2872ih",
+    "published_at": "2026-12-31T20:29:58+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19052,
+    "title": "H.R. 1085 (IH) - Federal Home Loan Bank Modernization Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1085ih",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19053,
+    "title": "H.R. 1137 (EH) - Old Faithful Protection Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1137eh",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19054,
+    "title": "H.R. 1166 (IH) - Middle Class Tax Relief Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1166ih",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19055,
+    "title": "H.R. 2985 (IH) - To direct the Administrator of the Federal Aviation Administration to issue regulations relating to recirculation of fresh air in commercial aircraft, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2985ih",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19056,
+    "title": "H.R. 1188 (RH) - Anti Redlining in Insurance Disclosure Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1188rh",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19057,
+    "title": "H.R. 1220 (IH) - Federal Death Penalty Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1220ih",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19058,
+    "title": "H.R. 2727 (IH) - Clean Water Enforcement and Compliance Improvement Amendments Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2727ih",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19059,
+    "title": "H.R. 2 (RFS) - National Voter Registration Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2rfs",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19060,
+    "title": "H.R. 2 (EH) - National Voter Registration Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2eh",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19061,
+    "title": "H.R. 30 (IH) - Universal Health Benefits Empowerment and Partnership Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr30ih",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19062,
+    "title": "H.R. 3116 (EH) - An act making appropriations for the Department of Defense for the fiscal year ending September 30, 1994, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr3116eh",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19063,
+    "title": "H.R. 128 (IH) - To make it an unfair practice for any retailer to increase the price of certain consumer commodities once the retailer marks the price on any such consumer commodity, and to permit the Federal Trade Commission to order any such retailer to refund any amounts of money obtained by so increasing the price of such consumer commodity.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr128ih",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19064,
+    "title": "H.R. 1040 (EH) - Reserve Officer Personnel Management Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1040eh",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19065,
+    "title": "H.R. 1257 (RH) - Insurance Consumer Protection Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1257rh",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19066,
+    "title": "H.R. 1338 (IH) - Enterprise Zone and Model Neighborhood Aid Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1338ih",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19067,
+    "title": "H.R. 3162 (IH) - Asylum at Ports of Entry System Improvements Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr3162ih",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19068,
+    "title": "H.R. 1360 (IH) - Safe Aboveground Storage Tank Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1360ih",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19069,
+    "title": "H.R. 1400 (IH) - Campaign Advertising Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1400ih",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19070,
+    "title": "H.R. 3116 (RFS) - An act making appropriations for the Department of Defense for the fiscal year ending September 30, 1994, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr3116rfs",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19071,
+    "title": "H.R. 1464 (IH) - Equal Surety Bond Opportunity Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1464ih",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19072,
+    "title": "H.R. 3192 (IH) - To deny certain benefits to candidates for election to the House of Representatives who accept contributions in excess of certain limitations, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr3192ih",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19073,
+    "title": "H.R. 3191 (IH) - National Flood Insurance Reform Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr3191ih",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19074,
+    "title": "H.R. 1521 (IH) - Guam Commonwealth Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1521ih",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19075,
+    "title": "H.R. 1599 (IH) - The Fair Speed Limit Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1599ih",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19076,
+    "title": "H.R. 3229 (IH) - To amend the Elementary and Secondary Education Act of 1965.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr3229ih",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19077,
+    "title": "H.R. 1633 (IH) - District of Columbia Judicial Reorganization Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1633ih",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19078,
+    "title": "H.R. 322 (RDS) - Mineral Exploration and Development Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr322rds",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19079,
+    "title": "H.R. 2901 (IH) - To amend title 18, United States Code, with respect to terms of imprisonment and supervised release following revocation of a term of probation or supervised release.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2901ih",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19080,
+    "title": "H.R. 3235 (IH) - Antimoney Laundering Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr3235ih",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19081,
+    "title": "H.R. 1609 (IH) - Department of Defense Set Aside Enforcement Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1609ih",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19082,
+    "title": "H.R. 3252 (EH) - An act to provide for the conservation, management, or study of certain rivers, parks, trails, and historic sites, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr3252eh",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19083,
+    "title": "H.R. 3252 (RH) - An act to provide for the conservation, management, or study of certain rivers, parks, trails, and historic sites, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr3252rh",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19084,
+    "title": "H.R. 1719 (IH) - High Risk Drivers Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1719ih",
+    "published_at": "2026-12-31T20:30:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19085,
+    "title": "H.R. 1758 (RH) - To revise, codify, and enact without substantive change certain general and permanent laws, related to transportation, as subtitles II, III, and V-X of title 49, United States Code, ``Transportation'', and to make other technical improvements in the Code.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1758rh",
+    "published_at": "2026-12-31T20:30:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19086,
+    "title": "H.R. 3355 (EAH) - Violent Crime Control and Law Enforcement Act of 1994",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr3355eah",
+    "published_at": "2026-12-31T20:30:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19087,
+    "title": "H.R. 3370 (IH) - Milk Supply Management and Nutrition Assistance Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr3370ih",
+    "published_at": "2026-12-31T20:30:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19088,
+    "title": "H.R. 3400 (EH) - Government Reform and Savings Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr3400eh",
+    "published_at": "2026-12-31T20:30:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19089,
+    "title": "H.R. 3400 (RH) - Government Reform and Savings Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr3400rh",
+    "published_at": "2026-12-31T20:30:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19090,
+    "title": "H.R. 3447 (IH) - Securities Regulatory Equality Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr3447ih",
+    "published_at": "2026-12-31T20:30:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19091,
+    "title": "H.R. 1679 (IH) - Asylum Reform Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1679ih",
+    "published_at": "2026-12-31T20:30:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19092,
+    "title": "H.R. 1804 (PP) - Goals 2000: Educate America Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1804pp",
+    "published_at": "2026-12-31T20:30:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19093,
+    "title": "H.R. 3419 (IH) - Tax Simplification and Technical Corrections Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr3419ih",
+    "published_at": "2026-12-31T20:30:00+00:00",
+    "official_issuer": "Congressional Bills",
+    "document_type": "bill",
+    "document_stage": "legislative_document_published",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "n": 19094,
+    "title": "H.R. 1933 (ENR) - King Holiday and Service Act of 1994",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1933enr",
+    "published_at": "2026-12-31T20:29:57+00:00",
+    "official_issuer": "Congressional Bills (Enrolled)",
+    "document_type": "enrolled_bill",
+    "document_stage": "bill_enrolled_not_yet_law",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "n": 19095,
+    "title": "H.R. 2178 (ENR) - An act to amend the Hazardous Materials Transportation Act to authorize appropriations for fiscal years 1994, 1995, 1996, and 1997, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2178enr",
+    "published_at": "2026-12-31T20:29:57+00:00",
+    "official_issuer": "Congressional Bills (Enrolled)",
+    "document_type": "enrolled_bill",
+    "document_stage": "bill_enrolled_not_yet_law",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "n": 19096,
+    "title": "H.R. 3059 (ENR) - National Maritime Heritage Act of 1994",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr3059enr",
+    "published_at": "2026-12-31T20:29:59+00:00",
+    "official_issuer": "Congressional Bills (Enrolled)",
+    "document_type": "enrolled_bill",
+    "document_stage": "bill_enrolled_not_yet_law",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "n": 19097,
+    "title": "H.R. 1758 (ENR) - An act to revise, codify, and enact without substantive change certain general and permanent laws, related to transportation, as subtitles II, III, and V-X of title 49, United States Code, ``Transportation'', and to make other technical improvements in the Code.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1758enr",
+    "published_at": "2026-12-31T20:30:00+00:00",
+    "official_issuer": "Congressional Bills (Enrolled)",
+    "document_type": "enrolled_bill",
+    "document_stage": "bill_enrolled_not_yet_law",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "n": 19098,
+    "title": "H.R. 1804 (ENR) - An act to improve learning and teaching by providing a national framework for education reform; to promote the research, consensus building, and systemic changes needed to ensure equitable educational opportunities and high levels of educational achievement for all students; to provide a framework for reauthorization of all Federal education programs; to promote the development and adoption of a voluntary national system of skill standards and certifications; and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1804enr",
+    "published_at": "2026-12-31T20:30:00+00:00",
+    "official_issuer": "Congressional Bills (Enrolled)",
+    "document_type": "enrolled_bill",
+    "document_stage": "bill_enrolled_not_yet_law",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "n": 19099,
+    "title": "H. Rept. 119-919",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt919",
+    "published_at": "2026-12-31T10:01:00+00:00",
+    "official_issuer": "Congressional Reports",
+    "document_type": "committee_report",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "n": 19100,
+    "title": "S. Rept. 119-185",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119srpt185",
+    "published_at": "2026-12-31T10:02:00+00:00",
+    "official_issuer": "Congressional Reports",
+    "document_type": "committee_report",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "n": 19101,
+    "title": "S. Rept. 119-184",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119srpt184",
+    "published_at": "2026-12-31T10:24:00+00:00",
+    "official_issuer": "Congressional Reports",
+    "document_type": "committee_report",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "n": 19102,
+    "title": "H. Rept. 119-904",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt904",
+    "published_at": "2026-12-31T11:55:00+00:00",
+    "official_issuer": "Congressional Reports",
+    "document_type": "committee_report",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "n": 19103,
+    "title": "H. Rept. 119-914",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt914",
+    "published_at": "2026-12-31T11:55:00+00:00",
+    "official_issuer": "Congressional Reports",
+    "document_type": "committee_report",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "n": 19104,
+    "title": "H. Rept. 119-906",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt906",
+    "published_at": "2026-12-31T11:55:00+00:00",
+    "official_issuer": "Congressional Reports",
+    "document_type": "committee_report",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "n": 19105,
+    "title": "H. Rept. 119-916",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt916",
+    "published_at": "2026-12-31T12:29:00+00:00",
+    "official_issuer": "Congressional Reports",
+    "document_type": "committee_report",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "n": 19106,
+    "title": "H. Rept. 119-918",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt918",
+    "published_at": "2026-12-31T12:51:00+00:00",
+    "official_issuer": "Congressional Reports",
+    "document_type": "committee_report",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "n": 19107,
+    "title": "H. Rept. 119-917",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt917",
+    "published_at": "2026-12-31T12:51:00+00:00",
+    "official_issuer": "Congressional Reports",
+    "document_type": "committee_report",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "n": 19108,
+    "title": "H. Rept. 119-905",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt905",
+    "published_at": "2026-12-31T13:55:00+00:00",
+    "official_issuer": "Congressional Reports",
+    "document_type": "committee_report",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "n": 19109,
+    "title": "H. Rept. 119-911",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt911",
+    "published_at": "2026-12-31T13:55:00+00:00",
+    "official_issuer": "Congressional Reports",
+    "document_type": "committee_report",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "n": 19110,
+    "title": "H. Rept. 119-910",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt910",
+    "published_at": "2026-12-31T13:55:00+00:00",
+    "official_issuer": "Congressional Reports",
+    "document_type": "committee_report",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "n": 19111,
+    "title": "H. Rept. 119-913",
+    "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt913",
+    "published_at": "2026-12-31T13:55:00+00:00",
+    "official_issuer": "Congressional Reports",
+    "document_type": "committee_report",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-govinfo-crpt"
+    ]
+  },
+  {
+    "n": 19112,
+    "title": "U.S. Attorney David I. Courcelle Announces 2026 Enforcement Results Highlighting Criminal and Civil Crackdown on Violent Crime, Drug Trafficking, and Fraud in the Eastern District of Louisiana",
+    "url": "https://www.justice.gov/usao-edla/pr/us-attorney-david-i-courcelle-announces-2026-enforcement-results-highlighting-criminal",
+    "published_at": "2026-12-31T12:00:00+00:00",
     "official_issuer": "Department of Justice",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -673,36 +1440,10 @@
     ]
   },
   {
-    "n": 18982,
-    "title": "Department of Justice Secures Denaturalization of Kenya-Born Former Marine Discharged for Possessing Indecent Images of Minors",
-    "url": "https://www.justice.gov/opa/pr/department-justice-secures-denaturalization-kenya-born-former-marine-discharged-possessing",
-    "published_at": "2026-12-30T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3",
-      "us-doj-e05071794d"
-    ]
-  },
-  {
-    "n": 18983,
-    "title": "Illegal Alien from Belize Charged With Illegally Possessing Firearm After Shooting a Woman Multiple Times in Southern Nevada",
-    "url": "https://www.justice.gov/opa/pr/illegal-alien-belize-charged-illegally-possessing-firearm-after-shooting-woman-multiple",
-    "published_at": "2026-12-30T12:00:00+00:00",
-    "official_issuer": "Department of Justice",
-    "document_type": "official_announcement",
-    "document_stage": "requires_semantic_review",
-    "source_ids": [
-      "us-doj-b3d27e1dc3",
-      "us-doj-e05071794d"
-    ]
-  },
-  {
-    "n": 18984,
-    "title": "Repeat Sex Offender Sentenced to 30 Years in Prison for Child Sexual Exploitation",
-    "url": "https://www.justice.gov/usao-edpa/pr/repeat-sex-offender-sentenced-30-years-prison-child-sexual-exploitation",
-    "published_at": "2026-12-30T12:00:00+00:00",
+    "n": 19113,
+    "title": "U.S. Attorney’s Office personnel recognized for outstanding performance in 2026",
+    "url": "https://www.justice.gov/usao-sdoh/pr/us-attorneys-office-personnel-recognized-outstanding-performance-2026",
+    "published_at": "2026-12-31T12:00:00+00:00",
     "official_issuer": "Department of Justice",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
@@ -711,87 +1452,412 @@
     ]
   },
   {
-    "n": 18985,
-    "title": "Issuance of Executive Order Addressing Threats to the United States Posed by the Situation in Somalia; Issuance of Somalia General License",
-    "url": "https://ofac.treasury.gov/recent-actions/20261230/",
-    "published_at": "2026-12-30T00:00:00+00:00",
-    "official_issuer": "Treasury Office of Foreign Assets Control",
+    "n": 19114,
+    "title": "North Carolina Woman Pleads Guilty to Multiple Fraud Offenses",
+    "url": "https://www.justice.gov/usao-me/pr/north-carolina-woman-pleads-guilty-multiple-fraud-offenses",
+    "published_at": "2026-12-31T12:00:00+00:00",
+    "official_issuer": "Department of Justice",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "us-ofac-index"
+      "us-doj-b3d27e1dc3"
     ]
   },
   {
-    "n": 18987,
-    "title": "Cross-border and FX services – Structured Customer Service interface mechanism with the Reserve Bank of India (RBI)",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64294",
-    "published_at": "2026-12-31T13:15:00+00:00",
+    "n": 19115,
+    "title": "U.S. Attorney’s Office for the Southern District of Florida Announces Landmark Prosecutions and Significant Enforcement Results in 2026",
+    "url": "https://www.justice.gov/usao-sdfl/pr/us-attorneys-office-southern-district-florida-announces-landmark-prosecutions-and",
+    "published_at": "2026-12-31T12:00:00+00:00",
+    "official_issuer": "Department of Justice",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-doj-b3d27e1dc3"
+    ]
+  },
+  {
+    "n": 19116,
+    "title": "Appellate Court Upholds Federal Management Rule for Mexican Gray Wolves",
+    "url": "https://www.justice.gov/opa/pr/appellate-court-upholds-federal-management-rule-mexican-gray-wolves",
+    "published_at": "2026-12-31T12:00:00+00:00",
+    "official_issuer": "Department of Justice",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-doj-b3d27e1dc3",
+      "us-doj-e05071794d"
+    ]
+  },
+  {
+    "n": 19117,
+    "title": "U.S. Attorney Announces Arrest and Moves to Shut Down Alleged Fraudulent-Petition Mill",
+    "url": "https://www.justice.gov/usao-ndia/pr/us-attorney-announces-arrest-and-moves-shut-down-alleged-fraudulent-petition-mill",
+    "published_at": "2026-12-31T12:00:00+00:00",
+    "official_issuer": "Department of Justice",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-doj-b3d27e1dc3"
+    ]
+  },
+  {
+    "n": 19118,
+    "title": "Eagle Pass Alien Smugglers Sentenced to Federal Prison in Del Rio",
+    "url": "https://www.justice.gov/usao-wdtx/pr/eagle-pass-alien-smugglers-sentenced-federal-prison-del-rio",
+    "published_at": "2026-12-31T12:00:00+00:00",
+    "official_issuer": "Department of Justice",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-doj-b3d27e1dc3"
+    ]
+  },
+  {
+    "n": 19119,
+    "title": "Pensacola Mail Handler Indicted on Postal Crimes",
+    "url": "https://www.justice.gov/usao-ndfl/pr/pensacola-mail-handler-indicted-postal-crimes",
+    "published_at": "2026-12-31T12:00:00+00:00",
+    "official_issuer": "Department of Justice",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-doj-b3d27e1dc3"
+    ]
+  },
+  {
+    "n": 19120,
+    "title": "USAO-KS moves to denaturalize Chinese immigrant over falsified identity",
+    "url": "https://www.justice.gov/usao-ks/pr/usao-ks-moves-denaturalize-chinese-immigrant-over-falsified-identity",
+    "published_at": "2026-12-31T12:00:00+00:00",
+    "official_issuer": "Department of Justice",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-doj-b3d27e1dc3"
+    ]
+  },
+  {
+    "n": 19121,
+    "title": "Monroe Man Sentenced to 15 Years in Federal Prison for Methamphetamine Trafficking Conspiracy and Firearm Offenses; Co-Conspirator Previously Sentenced",
+    "url": "https://www.justice.gov/usao-wdla/pr/monroe-man-sentenced-15-years-federal-prison-methamphetamine-trafficking-conspiracy",
+    "published_at": "2026-12-31T12:00:00+00:00",
+    "official_issuer": "Department of Justice",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-doj-b3d27e1dc3"
+    ]
+  },
+  {
+    "n": 19122,
+    "title": "Texas Man Sentenced to 10 Years in Federal Prison for Drug Trafficking and Firearm Offenses",
+    "url": "https://www.justice.gov/usao-wdla/pr/texas-man-sentenced-10-years-federal-prison-drug-trafficking-and-firearm-offenses",
+    "published_at": "2026-12-31T12:00:00+00:00",
+    "official_issuer": "Department of Justice",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-doj-b3d27e1dc3"
+    ]
+  },
+  {
+    "n": 19123,
+    "title": "Laredo man charged for offenses against children",
+    "url": "https://www.justice.gov/usao-sdtx/pr/laredo-man-charged-offenses-against-children",
+    "published_at": "2026-12-31T12:00:00+00:00",
+    "official_issuer": "Department of Justice",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-doj-b3d27e1dc3"
+    ]
+  },
+  {
+    "n": 19124,
+    "title": "Three Foreign Nationals Sentenced in December for Illegally Reentering the United States After Deportation",
+    "url": "https://www.justice.gov/usao-edpa/pr/three-foreign-nationals-sentenced-december-illegally-reentering-united-states-after",
+    "published_at": "2026-12-31T12:00:00+00:00",
+    "official_issuer": "Department of Justice",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-doj-b3d27e1dc3"
+    ]
+  },
+  {
+    "n": 19125,
+    "title": "Brian Johnson Sworn in as CFPB Director",
+    "url": "https://www.consumerfinance.gov/about-us/newsroom/brian-johnson-sworn-in-as-cfpb-director/",
+    "published_at": "2026-12-31T05:00:00+00:00",
+    "official_issuer": "Consumer Financial Protection Bureau",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-cfpb-8e157aee85"
+    ]
+  },
+  {
+    "n": 19126,
+    "title": "Robert Giacomini Dairy, Inc. dba Point Reyes Farmstead Cheese Company Voluntarily Recalls Soft-Ripened Cheese Products Because of Listeria Monocytogenes",
+    "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened",
+    "published_at": "2026-12-31T00:01:00+00:00",
+    "official_issuer": "Food and Drug Administration — Food Safety Recalls",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-fda-2cdcdcca63"
+    ]
+  },
+  {
+    "n": 19127,
+    "title": "July - September 2026 | New Safety Information or Potential Signals of Serious Risks Identified by the FDA Adverse Event Monitoring System (AEMS)",
+    "url": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/july-september-2026-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
+    "published_at": "2026-12-31T14:00:44+00:00",
+    "official_issuer": "Food and Drug Administration — What's New: Drugs",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-fda-5696b24295"
+    ]
+  },
+  {
+    "n": 19128,
+    "title": "Gascó Industrial Corp. Issues Voluntary Recall of Five Lots of Ethyl Alcohol 70% Products Due to the Possible Presence of Methanol",
+    "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-issues-voluntary-recall-five-lots-ethyl-alcohol-70-products-due-possible",
+    "published_at": "2026-12-31T01:26:22+00:00",
+    "official_issuer": "Food and Drug Administration — What's New: Drugs",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-fda-5696b24295"
+    ]
+  },
+  {
+    "n": 19129,
+    "title": "Gascó Industrial Corp. Retira Voluntariamente Cinco Lotes de Productos de Alcohol Etílico 70% por la Posible Presencia de Metanol",
+    "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-retira-voluntariamente-cinco-lotes-de-productos-de-alcohol-etilico-70-por-la",
+    "published_at": "2026-12-31T01:26:08+00:00",
+    "official_issuer": "Food and Drug Administration — What's New: Drugs",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-fda-5696b24295"
+    ]
+  },
+  {
+    "n": 19138,
+    "title": "Unemployment Insurance Weekly Claims Report",
+    "url": "http://www.dol.gov/newsroom/releases/eta/eta20261231",
+    "published_at": "2026-12-31T12:00:00+00:00",
+    "official_issuer": "Department of Labor",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "us-dol-99f477805a"
+    ]
+  },
+  {
+    "n": 19139,
+    "title": "Centralized Digital Repository of Legacy FC-GPR filings in FIRMS Portal",
+    "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13819&Mode=0",
+    "published_at": "2026-12-31T14:25:00+00:00",
     "official_issuer": "Reserve Bank of India",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "in-rbi-cc71120b98"
+      "in-rbi-738b09bded"
     ]
   },
   {
-    "n": 18988,
-    "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 31, 2026",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64293",
-    "published_at": "2026-12-31T11:25:00+00:00",
+    "n": 19140,
+    "title": "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+    "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13818&Mode=0",
+    "published_at": "2026-12-29T16:25:00+00:00",
     "official_issuer": "Reserve Bank of India",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "in-rbi-cc71120b98"
+      "in-rbi-738b09bded"
     ]
   },
   {
-    "n": 18989,
-    "title": "Underwriting Auction for sale of Government Securities for ₹36,000 crore on January 01, 2027",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64292",
-    "published_at": "2026-12-31T11:10:00+00:00",
+    "n": 19141,
+    "title": "Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+    "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13817&Mode=0",
+    "published_at": "2026-12-29T16:25:00+00:00",
     "official_issuer": "Reserve Bank of India",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "in-rbi-cc71120b98"
+      "in-rbi-738b09bded"
     ]
   },
   {
-    "n": 18990,
-    "title": "Scheduled Banks’ Statement of Position in India as on December 15, 2026",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64291",
-    "published_at": "2026-12-31T10:40:00+00:00",
+    "n": 19142,
+    "title": "Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+    "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13816&Mode=0",
+    "published_at": "2026-12-29T16:25:00+00:00",
     "official_issuer": "Reserve Bank of India",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "in-rbi-cc71120b98"
+      "in-rbi-738b09bded"
     ]
   },
   {
-    "n": 18991,
-    "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 31, 2026",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64290",
-    "published_at": "2026-12-31T10:20:00+00:00",
+    "n": 19143,
+    "title": "Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+    "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13815&Mode=0",
+    "published_at": "2026-12-29T16:25:00+00:00",
     "official_issuer": "Reserve Bank of India",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "in-rbi-cc71120b98"
+      "in-rbi-738b09bded"
     ]
   },
   {
-    "n": 18992,
-    "title": "Money Market Operations as on December 30, 2026",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64289",
-    "published_at": "2026-12-31T09:00:00+00:00",
+    "n": 19144,
+    "title": "Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+    "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13814&Mode=0",
+    "published_at": "2026-12-29T16:25:00+00:00",
     "official_issuer": "Reserve Bank of India",
     "document_type": "official_announcement",
     "document_stage": "requires_semantic_review",
     "source_ids": [
-      "in-rbi-cc71120b98"
+      "in-rbi-738b09bded"
+    ]
+  },
+  {
+    "n": 19145,
+    "title": "Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+    "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13813&Mode=0",
+    "published_at": "2026-12-29T16:25:00+00:00",
+    "official_issuer": "Reserve Bank of India",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "in-rbi-738b09bded"
+    ]
+  },
+  {
+    "n": 19146,
+    "title": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+    "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0",
+    "published_at": "2026-12-29T16:25:00+00:00",
+    "official_issuer": "Reserve Bank of India",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "in-rbi-738b09bded"
+    ]
+  },
+  {
+    "n": 19147,
+    "title": "Government Sponsored Schemes - Implementation",
+    "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13811&Mode=0",
+    "published_at": "2026-12-29T16:05:00+00:00",
+    "official_issuer": "Reserve Bank of India",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "in-rbi-738b09bded"
+    ]
+  },
+  {
+    "n": 19148,
+    "title": "Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026",
+    "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13810&Mode=0",
+    "published_at": "2026-12-29T16:00:00+00:00",
+    "official_issuer": "Reserve Bank of India",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "in-rbi-738b09bded"
+    ]
+  },
+  {
+    "n": 19152,
+    "title": "2026-12-31 - Data portal - SNB balance sheet items end of November 2026",
+    "url": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261231_c",
+    "published_at": "2026-12-31T08:00:00+00:00",
+    "official_issuer": "Swiss National Bank",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "ch-snb-b0f42db828"
+    ]
+  },
+  {
+    "n": 19153,
+    "title": "2026-12-31 - Data portal - IMF SDDS Plus, 31 December 2026",
+    "url": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261231_sddsplus",
+    "published_at": "2026-12-31T08:00:00+00:00",
+    "official_issuer": "Swiss National Bank",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "ch-snb-b0f42db828"
+    ]
+  },
+  {
+    "n": 19154,
+    "title": "Regulatory perspectives on agentic banking, commerce and the new payments stack",
+    "url": "https://www.bis.org/speeches/20261231-regulatory-perspectives-agentic-banking-commerce-and-new-payments-stack",
+    "published_at": "2026-12-31T00:00:00+00:00",
+    "official_issuer": "Bank for International Settlements — View feed",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "io-bis-140216a5b6"
+    ]
+  },
+  {
+    "n": 19155,
+    "title": "The economist serving the policymaker",
+    "url": "https://www.bis.org/speeches/20261231-economist-serving-policymaker",
+    "published_at": "2026-12-31T00:00:00+00:00",
+    "official_issuer": "Bank for International Settlements — View feed",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "io-bis-140216a5b6"
+    ]
+  },
+  {
+    "n": 19156,
+    "title": "Cross currents in the US economy and outlook for monetary policy",
+    "url": "https://www.bis.org/speeches/20261231-cross-currents-us-economy-and-outlook-monetary-policy",
+    "published_at": "2026-12-31T00:00:00+00:00",
+    "official_issuer": "Bank for International Settlements — View feed",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "io-bis-140216a5b6"
+    ]
+  },
+  {
+    "n": 19157,
+    "title": "Opening remarks - Policy Roundtable “A discussion with federal and state financial regulators and industry leaders”",
+    "url": "https://www.bis.org/speeches/20261231-opening-remarks-policy-roundtable-discussion-federal-and-state-financial-regulators-and-industry-leaders",
+    "published_at": "2026-12-31T00:00:00+00:00",
+    "official_issuer": "Bank for International Settlements — View feed",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "io-bis-140216a5b6"
+    ]
+  },
+  {
+    "n": 19158,
+    "title": "Opening remarks - Economics Winter Workshop",
+    "url": "https://www.bis.org/speeches/20261231-opening-remarks-economics-winter-workshop",
+    "published_at": "2026-12-31T00:00:00+00:00",
+    "official_issuer": "Bank for International Settlements — View feed",
+    "document_type": "official_announcement",
+    "document_stage": "requires_semantic_review",
+    "source_ids": [
+      "io-bis-140216a5b6"
     ]
   }
 ]
