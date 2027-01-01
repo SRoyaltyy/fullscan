@@ -21,88 +21,88 @@
     "reaction_in_title": 1462,
     "impulse_updown_listed": 18254,
     "graded_articles": {
-      "0-1d": 2150,
-      "2d": 2146,
-      "3d": 2146,
-      "4d": 2145,
-      "5d": 2144,
-      "1-4w": 13484
+      "0-1d": 2152,
+      "2d": 2149,
+      "3d": 2149,
+      "4d": 2148,
+      "5d": 2147,
+      "1-4w": 13542
     }
   },
   "hit_rates": {
     "0-1d": {
-      "hits": 1929,
-      "n_calls": 3909,
+      "hits": 1930,
+      "n_calls": 3911,
       "hit_rate": 0.4935,
-      "graded_articles": 2150
+      "graded_articles": 2152
     },
     "2d": {
-      "hits": 1878,
-      "n_calls": 3902,
-      "hit_rate": 0.4813,
-      "graded_articles": 2146
+      "hits": 1880,
+      "n_calls": 3905,
+      "hit_rate": 0.4814,
+      "graded_articles": 2149
     },
     "3d": {
-      "hits": 1814,
-      "n_calls": 3902,
-      "hit_rate": 0.4649,
-      "graded_articles": 2146
+      "hits": 1816,
+      "n_calls": 3905,
+      "hit_rate": 0.465,
+      "graded_articles": 2149
     },
     "4d": {
-      "hits": 1835,
-      "n_calls": 3900,
-      "hit_rate": 0.4705,
-      "graded_articles": 2145
+      "hits": 1837,
+      "n_calls": 3903,
+      "hit_rate": 0.4707,
+      "graded_articles": 2148
     },
     "5d": {
-      "hits": 1861,
-      "n_calls": 3898,
-      "hit_rate": 0.4774,
-      "graded_articles": 2144
+      "hits": 1863,
+      "n_calls": 3901,
+      "hit_rate": 0.4776,
+      "graded_articles": 2147
     },
     "1-4w": {
-      "hits": 9191,
-      "n_calls": 19581,
-      "hit_rate": 0.4694,
-      "graded_articles": 13484
+      "hits": 9229,
+      "n_calls": 19643,
+      "hit_rate": 0.4698,
+      "graded_articles": 13542
     }
   },
   "hit_rates_broad_short": {
     "0-1d": {
-      "hits": 9749,
-      "n_calls": 19910,
+      "hits": 9752,
+      "n_calls": 19915,
       "hit_rate": 0.4897,
-      "graded_articles": 13717
+      "graded_articles": 13722
     },
     "2d": {
-      "hits": 9918,
-      "n_calls": 19896,
+      "hits": 9921,
+      "n_calls": 19902,
       "hit_rate": 0.4985,
-      "graded_articles": 13707
+      "graded_articles": 13713
     },
     "3d": {
-      "hits": 9873,
-      "n_calls": 19894,
+      "hits": 9876,
+      "n_calls": 19900,
       "hit_rate": 0.4963,
-      "graded_articles": 13705
+      "graded_articles": 13711
     },
     "4d": {
-      "hits": 9884,
-      "n_calls": 19889,
+      "hits": 9887,
+      "n_calls": 19895,
       "hit_rate": 0.497,
-      "graded_articles": 13701
+      "graded_articles": 13707
     },
     "5d": {
-      "hits": 9827,
-      "n_calls": 19881,
+      "hits": 9830,
+      "n_calls": 19887,
       "hit_rate": 0.4943,
-      "graded_articles": 13698
+      "graded_articles": 13704
     }
   },
   "rippers": {
     "0-1d": {
-      "ge_5_n": 1073,
-      "ge_10_n": 585,
+      "ge_5_n": 1075,
+      "ge_10_n": 586,
       "ge_5": [
         {
           "ticker": "ADMA",
@@ -183,6 +183,15 @@
           "entry_date": "2026-08-13",
           "published_at": "2026-08-12 20:01:03",
           "title": "Third Avenue Management's Top Q2 2026 Move: Trimming Rogers Corp at a -1.56% Portfolio Impact",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "RENX",
+          "direction": "down",
+          "ret": -9.91,
+          "entry_date": "2026-09-30",
+          "published_at": "2026-09-30 07:30:00",
+          "title": "RenX Enterprises Sets Microtec Turbo Mill in Place at Myakka City; Engineered Substrate Commissioning Remains on Track for Fourth Quarter of 2026",
           "event_class": "print_vs_priced"
         },
         {
@@ -372,6 +381,15 @@
           "entry_date": "2026-07-28",
           "published_at": "2026-07-27 09:30:00",
           "title": "C3is Inc. Announces Pricing of $6.0 Million Underwritten Public Offering",
+          "event_class": "dilution"
+        },
+        {
+          "ticker": "SCNI",
+          "direction": "down",
+          "ret": -9.72,
+          "entry_date": "2026-10-16",
+          "published_at": "2026-10-16 08:00:00",
+          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
           "event_class": "dilution"
         },
         {
@@ -13364,6 +13382,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "SCNI",
+          "direction": "up",
+          "ret": 12.53,
+          "entry_date": "2026-10-14",
+          "published_at": "2026-10-13 09:58:55",
+          "title": "Scinai Expands CDMO Business with $5.1 Million Manufacturing Agreement as Committed Orders Rise 300%",
+          "event_class": "capacity"
+        },
+        {
           "ticker": "KRNT",
           "direction": "up",
           "ret": 12.51,
@@ -15032,7 +15059,7 @@
     },
     "2d": {
       "ge_5_n": 1953,
-      "ge_10_n": 1266,
+      "ge_10_n": 1268,
       "ge_5": [
         {
           "ticker": "BBDC",
@@ -36106,6 +36133,15 @@
           "event_class": "flow_index"
         },
         {
+          "ticker": "SCNI",
+          "direction": "down",
+          "ret": -18.25,
+          "entry_date": "2026-10-16",
+          "published_at": "2026-10-16 08:00:00",
+          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
+          "event_class": "dilution"
+        },
+        {
           "ticker": "SERV",
           "direction": "up",
           "ret": 18.25,
@@ -38605,6 +38641,15 @@
           "entry_date": "2026-08-17",
           "published_at": "2026-08-17 08:00:00",
           "title": "AMASS Brands Inc. Reports Second Quarter 2026 Results",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "RENX",
+          "direction": "down",
+          "ret": -14.01,
+          "entry_date": "2026-09-30",
+          "published_at": "2026-09-30 07:30:00",
+          "title": "RenX Enterprises Sets Microtec Turbo Mill in Place at Myakka City; Engineered Substrate Commissioning Remains on Track for Fourth Quarter of 2026",
           "event_class": "print_vs_priced"
         },
         {
@@ -44011,7 +44056,7 @@
     },
     "3d": {
       "ge_5_n": 2092,
-      "ge_10_n": 1542,
+      "ge_10_n": 1544,
       "ge_5": [
         {
           "ticker": "HOOD",
@@ -64599,6 +64644,15 @@
           "event_class": "guidance"
         },
         {
+          "ticker": "SCNI",
+          "direction": "down",
+          "ret": -26.77,
+          "entry_date": "2026-10-16",
+          "published_at": "2026-10-16 08:00:00",
+          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
+          "event_class": "dilution"
+        },
+        {
           "ticker": "RKDA",
           "direction": "down",
           "ret": -26.7,
@@ -67135,6 +67189,15 @@
           "published_at": "2026-08-28 07:30:00",
           "title": "Kazia Therapeutics Limited Announces Pricing of Up to $120 Million Public Offering",
           "event_class": "dilution"
+        },
+        {
+          "ticker": "RENX",
+          "direction": "down",
+          "ret": -18.53,
+          "entry_date": "2026-09-30",
+          "published_at": "2026-09-30 07:30:00",
+          "title": "RenX Enterprises Sets Microtec Turbo Mill in Place at Myakka City; Engineered Substrate Commissioning Remains on Track for Fourth Quarter of 2026",
+          "event_class": "print_vs_priced"
         },
         {
           "ticker": "AMBR",
@@ -76725,7 +76788,7 @@
     },
     "4d": {
       "ge_5_n": 2220,
-      "ge_10_n": 1799,
+      "ge_10_n": 1802,
       "ge_5": [
         {
           "ticker": "NVDA",
@@ -99041,6 +99104,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "SCNI",
+          "direction": "down",
+          "ret": -26.65,
+          "entry_date": "2026-10-16",
+          "published_at": "2026-10-16 08:00:00",
+          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
+          "event_class": "dilution"
+        },
+        {
           "ticker": "VRXA",
           "direction": "up",
           "ret": 26.62,
@@ -103100,6 +103172,15 @@
           "event_class": "print_vs_priced"
         },
         {
+          "ticker": "RENX",
+          "direction": "down",
+          "ret": -16.38,
+          "entry_date": "2026-09-30",
+          "published_at": "2026-09-30 07:30:00",
+          "title": "RenX Enterprises Sets Microtec Turbo Mill in Place at Myakka City; Engineered Substrate Commissioning Remains on Track for Fourth Quarter of 2026",
+          "event_class": "print_vs_priced"
+        },
+        {
           "ticker": "ALOY",
           "direction": "down",
           "ret": -16.36,
@@ -107058,6 +107139,15 @@
           "published_at": "2026-09-02 16:30:00",
           "title": "Range Rover reveals its first-ever electric SUV",
           "event_class": "product_harm"
+        },
+        {
+          "ticker": "SCNI",
+          "direction": "down",
+          "ret": -12.92,
+          "entry_date": "2026-10-14",
+          "published_at": "2026-10-14 08:00:00",
+          "title": "Scinai Immunotherapeutics Announces $4.0 Million Financing Through a Private Placement and Warrant Inducement",
+          "event_class": "dilution"
         },
         {
           "ticker": "VNDA",
@@ -112904,7 +112994,7 @@
     },
     "5d": {
       "ge_5_n": 2359,
-      "ge_10_n": 1979,
+      "ge_10_n": 1982,
       "ge_5": [
         {
           "ticker": "NE",
@@ -135976,6 +136066,15 @@
           "event_class": "guidance"
         },
         {
+          "ticker": "SCNI",
+          "direction": "down",
+          "ret": -32.17,
+          "entry_date": "2026-10-16",
+          "published_at": "2026-10-16 08:00:00",
+          "title": "Scinai Immunotherapeutics Announces Closing of $4.0 Million Financing Through a Private Placement and Warrant Inducement",
+          "event_class": "dilution"
+        },
+        {
           "ticker": "INOD",
           "direction": "up",
           "ret": 32.14,
@@ -138289,6 +138388,15 @@
           "event_class": "product_harm"
         },
         {
+          "ticker": "SCNI",
+          "direction": "down",
+          "ret": -21.99,
+          "entry_date": "2026-10-14",
+          "published_at": "2026-10-14 08:00:00",
+          "title": "Scinai Immunotherapeutics Announces $4.0 Million Financing Through a Private Placement and Warrant Inducement",
+          "event_class": "dilution"
+        },
+        {
           "ticker": "ALMR",
           "direction": "up",
           "ret": 21.97,
@@ -139951,6 +140059,15 @@
           "entry_date": "2026-11-05",
           "published_at": "2026-11-05 08:00:00",
           "title": "Baird Medical and Alpmed Announce FDA 510(k) and EU CE Submissions for Irreversible Electroporation (IRE) System",
+          "event_class": "print_vs_priced"
+        },
+        {
+          "ticker": "RENX",
+          "direction": "down",
+          "ret": -18.97,
+          "entry_date": "2026-09-30",
+          "published_at": "2026-09-30 07:30:00",
+          "title": "RenX Enterprises Sets Microtec Turbo Mill in Place at Myakka City; Engineered Substrate Commissioning Remains on Track for Fourth Quarter of 2026",
           "event_class": "print_vs_priced"
         },
         {
@@ -152004,28 +152121,28 @@
     "hit_rates": {
       "singleton": {
         "0-1d": {
-          "hits": 972,
-          "n": 2043,
+          "hits": 973,
+          "n": 2045,
           "hit_rate": 0.4758
         },
         "2d": {
-          "hits": 1004,
-          "n": 2043,
+          "hits": 1005,
+          "n": 2045,
           "hit_rate": 0.4914
         },
         "3d": {
-          "hits": 982,
-          "n": 2043,
+          "hits": 983,
+          "n": 2045,
           "hit_rate": 0.4807
         },
         "4d": {
-          "hits": 988,
-          "n": 2042,
-          "hit_rate": 0.4838
+          "hits": 989,
+          "n": 2044,
+          "hit_rate": 0.4839
         },
         "5d": {
-          "hits": 1007,
-          "n": 2041,
+          "hits": 1008,
+          "n": 2043,
           "hit_rate": 0.4934
         }
       },
