@@ -1,0 +1,9 @@
+{
+  "asof_commit": "f69a31af3313f3b9567e7049112e29f60d84329e",
+  "asof_committed_at": "2027-01-01T06:56:44-05:00",
+  "cutoff_et": "2027-01-01T09:30:00-05:00",
+  "date": "2027-01-01",
+  "n": 0,
+  "read_from": "worktree",
+  "rows": []
+}
