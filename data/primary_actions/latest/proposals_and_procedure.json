@@ -1,5 +1,3749 @@
 [
   {
+    "title": "H.R. 11613 (IH) - Assault Weapons Excise Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11613ih",
+    "native_id": "BILLS-119hr11613ih",
+    "published_at": "2027-01-01T01:47:24+00:00",
+    "published_raw": "Fri, 01 Jan 2027 01:47:24 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19214,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 11605 (IH) - Immigration Medical Integrity Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11605ih",
+    "native_id": "BILLS-119hr11605ih",
+    "published_at": "2027-01-01T01:47:24+00:00",
+    "published_raw": "Fri, 01 Jan 2027 01:47:24 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19213,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 11615 (IH) - Mental Health Matters Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11615ih",
+    "native_id": "BILLS-119hr11615ih",
+    "published_at": "2027-01-01T01:47:24+00:00",
+    "published_raw": "Fri, 01 Jan 2027 01:47:24 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19212,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 11614 (IH) - National Public Health Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11614ih",
+    "native_id": "BILLS-119hr11614ih",
+    "published_at": "2027-01-01T01:47:23+00:00",
+    "published_raw": "Fri, 01 Jan 2027 01:47:23 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19211,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 11612 (IH) - Testosterone Research, Understanding, and Standards of Treatment for Women Veterans Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11612ih",
+    "native_id": "BILLS-119hr11612ih",
+    "published_at": "2027-01-01T01:47:23+00:00",
+    "published_raw": "Fri, 01 Jan 2027 01:47:23 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19210,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 11623 (IH) - Keep Veterans Powered Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11623ih",
+    "native_id": "BILLS-119hr11623ih",
+    "published_at": "2027-01-01T01:47:23+00:00",
+    "published_raw": "Fri, 01 Jan 2027 01:47:23 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19209,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 11624 (IH) - DCA Air Safety Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11624ih",
+    "native_id": "BILLS-119hr11624ih",
+    "published_at": "2027-01-01T01:47:22+00:00",
+    "published_raw": "Fri, 01 Jan 2027 01:47:22 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19208,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 11620 (IH) - Flood Loss Offset and Affordability Tax Credit Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11620ih",
+    "native_id": "BILLS-119hr11620ih",
+    "published_at": "2027-01-01T01:47:22+00:00",
+    "published_raw": "Fri, 01 Jan 2027 01:47:22 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19207,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 11621 (IH) - No Shortcuts for ICE Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11621ih",
+    "native_id": "BILLS-119hr11621ih",
+    "published_at": "2027-01-01T01:47:22+00:00",
+    "published_raw": "Fri, 01 Jan 2027 01:47:22 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19206,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 11604 (IH) - Federal Undertaking to Track, Upskill, and Retrain for Employment of Workers Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11604ih",
+    "native_id": "BILLS-119hr11604ih",
+    "published_at": "2027-01-01T01:47:22+00:00",
+    "published_raw": "Fri, 01 Jan 2027 01:47:22 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19205,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 1892 (EAS) - Bipartisan Budget Act of 2018",
+    "url": "https://www.govinfo.gov/app/details/BILLS-115hr1892eas2",
+    "native_id": "BILLS-115hr1892eas2",
+    "published_at": "2026-12-31T23:26:14+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:14 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19204,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 2534 (IH) - Rebuilding American Manufacturing Act of 2017",
+    "url": "https://www.govinfo.gov/app/details/BILLS-115hr2534ih",
+    "native_id": "BILLS-115hr2534ih",
+    "published_at": "2026-12-31T23:26:14+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:14 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19203,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 4660 (PCS) - An Act Making appropriations for the Departments of Commerce and Justice, Science, and Related Agencies for the fiscal year ending September 30, 2015, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-113hr4660pcs",
+    "native_id": "BILLS-113hr4660pcs",
+    "published_at": "2026-12-31T23:26:14+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:14 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19202,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 113 (IH) - Federal Reserve Accountability and Transparency Act of 2015",
+    "url": "https://www.govinfo.gov/app/details/BILLS-114hr113ih",
+    "native_id": "BILLS-114hr113ih",
+    "published_at": "2026-12-31T23:26:14+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:14 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19201,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 4629 (IH) - Manufacturing Jobs for Veterans Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-113hr4629ih",
+    "native_id": "BILLS-113hr4629ih",
+    "published_at": "2026-12-31T23:26:14+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:14 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19200,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "S. 3001 (ENR) - Duncan Hunter National Defense Authorization Act for Fiscal Year 2009",
+    "url": "https://www.govinfo.gov/app/details/BILLS-110s3001enr",
+    "native_id": "BILLS-110s3001enr",
+    "published_at": "2026-12-31T23:26:13+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:13 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19284,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S.J. Res. 8 (ENR) - Providing for the reappointment of Patricia Q. Stonesifer as a citizen regent of the Board of Regents of the Smithsonian Institution.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-110sjres8enr",
+    "native_id": "BILLS-110sjres8enr",
+    "published_at": "2026-12-31T23:26:13+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:13 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19283,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 4412 (IH) - National Aeronautics and Space Administration Authorization Act of 2014",
+    "url": "https://www.govinfo.gov/app/details/BILLS-113hr4412ih",
+    "native_id": "BILLS-113hr4412ih",
+    "published_at": "2026-12-31T23:26:13+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:13 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19199,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 6645 (IH) - Save and Strengthen Medicare Act of 2012",
+    "url": "https://www.govinfo.gov/app/details/BILLS-112hr6645ih",
+    "native_id": "BILLS-112hr6645ih",
+    "published_at": "2026-12-31T23:26:13+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:13 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19198,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 940 (RH) - United States Covered Bond Act of 2011",
+    "url": "https://www.govinfo.gov/app/details/BILLS-112hr940rh",
+    "native_id": "BILLS-112hr940rh",
+    "published_at": "2026-12-31T23:26:13+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:13 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19197,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 5869 (IH) - Studying Towards Adjusted Residency Status Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-112hr5869ih",
+    "native_id": "BILLS-112hr5869ih",
+    "published_at": "2026-12-31T23:26:13+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:13 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19196,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 4837 (IH) - School Accountability Improvement Act of 2010",
+    "url": "https://www.govinfo.gov/app/details/BILLS-111hr4837ih",
+    "native_id": "BILLS-111hr4837ih",
+    "published_at": "2026-12-31T23:26:13+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:13 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19195,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 555 (IH) - Universal Prekindergarten Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-111hr555ih",
+    "native_id": "BILLS-111hr555ih",
+    "published_at": "2026-12-31T23:26:13+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:13 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19194,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 6292 (IH) - Securing Health for Ocean Resources and Environment Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-111hr6292ih",
+    "native_id": "BILLS-111hr6292ih",
+    "published_at": "2026-12-31T23:26:13+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:13 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19193,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 4783 (EAS) - Claims Resolution Act of 2010",
+    "url": "https://www.govinfo.gov/app/details/BILLS-111hr4783eas",
+    "native_id": "BILLS-111hr4783eas",
+    "published_at": "2026-12-31T23:26:13+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:13 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19192,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 5955 (IH) - Making Health Care More Affordable Act of 2008",
+    "url": "https://www.govinfo.gov/app/details/BILLS-110hr5955ih",
+    "native_id": "BILLS-110hr5955ih",
+    "published_at": "2026-12-31T23:26:13+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:13 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19191,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 241 (IH) - Small Business Health Fairness Act of 2007",
+    "url": "https://www.govinfo.gov/app/details/BILLS-110hr241ih",
+    "native_id": "BILLS-110hr241ih",
+    "published_at": "2026-12-31T23:26:13+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:13 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19190,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 1869 (IH) - Community Banks Serving Their Communities First Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-110hr1869ih",
+    "native_id": "BILLS-110hr1869ih",
+    "published_at": "2026-12-31T23:26:13+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:13 +0000",
+    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19189,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 4472 (EH) - Children's Safety and Violent Crime Reduction Act of 2006",
+    "url": "https://www.govinfo.gov/app/details/BILLS-109hr4472eh",
+    "native_id": "BILLS-109hr4472eh",
+    "published_at": "2026-12-31T23:26:13+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:13 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19188,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "S. 1881 (ENR) - Medical Devices Technical Corrections Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-108s1881enr",
+    "native_id": "BILLS-108s1881enr",
+    "published_at": "2026-12-31T23:26:12+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:12 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19282,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 775 (ENR) - Y2K Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-106hr775enr",
+    "native_id": "BILLS-106hr775enr",
+    "published_at": "2026-12-31T23:26:12+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:12 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19281,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 4954 (IH) - To amend title XVIII of the Social Security Act to provide for a voluntary program for prescription drug coverage under the Medicare Program, to modernize and reform payments and the regulatory structure of the Medicare Program, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-107hr4954ih",
+    "native_id": "BILLS-107hr4954ih",
+    "published_at": "2026-12-31T23:26:12+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:12 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19187,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 833 (EAS) - Bankruptcy Reform Act of 2000",
+    "url": "https://www.govinfo.gov/app/details/BILLS-106hr833eas",
+    "native_id": "BILLS-106hr833eas",
+    "published_at": "2026-12-31T23:26:12+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:12 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19186,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 5346 (IH) - Student Bill of Rights",
+    "url": "https://www.govinfo.gov/app/details/BILLS-107hr5346ih",
+    "native_id": "BILLS-107hr5346ih",
+    "published_at": "2026-12-31T23:26:12+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:12 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19185,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 4682 (IH) - Title XI Mortgage Access and National Shipbuilding Initiative Extension Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-106hr4682ih",
+    "native_id": "BILLS-106hr4682ih",
+    "published_at": "2026-12-31T23:26:12+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:12 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19184,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 2402 (IH) - Small Business Franchise Tax Relief Act of 1999",
+    "url": "https://www.govinfo.gov/app/details/BILLS-106hr2402ih",
+    "native_id": "BILLS-106hr2402ih",
+    "published_at": "2026-12-31T23:26:12+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:12 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19183,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 2204 (EAH) - Coast Guard Authorization Act of 1998",
+    "url": "https://www.govinfo.gov/app/details/BILLS-105hr2204eah",
+    "native_id": "BILLS-105hr2204eah",
+    "published_at": "2026-12-31T23:26:12+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:12 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19182,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 2169 (PCS) - An act making appropriations for the Department of Transportation and related agencies for the fiscal year ending September 30, 1998, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-105hr2169pcs",
+    "native_id": "BILLS-105hr2169pcs",
+    "published_at": "2026-12-31T23:26:12+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:12 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19181,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 4092 (IH) - Freedom of the Highways Act of 1996",
+    "url": "https://www.govinfo.gov/app/details/BILLS-104hr4092ih",
+    "native_id": "BILLS-104hr4092ih",
+    "published_at": "2026-12-31T23:26:12+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:12 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19180,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 2400 (IH) - Family Health Care Fairness Act of 1995",
+    "url": "https://www.govinfo.gov/app/details/BILLS-104hr2400ih",
+    "native_id": "BILLS-104hr2400ih",
+    "published_at": "2026-12-31T23:26:12+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:12 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19179,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 4 (RFS) - Personal Responsibility Act of 1995",
+    "url": "https://www.govinfo.gov/app/details/BILLS-104hr4rfs",
+    "native_id": "BILLS-104hr4rfs",
+    "published_at": "2026-12-31T23:26:12+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:12 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19178,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 956 (PP) - Product Liability Fairness Act of 1995",
+    "url": "https://www.govinfo.gov/app/details/BILLS-104hr956pp",
+    "native_id": "BILLS-104hr956pp",
+    "published_at": "2026-12-31T23:26:12+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:12 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19177,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 436 (RDS) - Edible Oil Regulatory Reform Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-104hr436rds",
+    "native_id": "BILLS-104hr436rds",
+    "published_at": "2026-12-31T23:26:12+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:12 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19176,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 3448 (ENR) - Small Business Job Protection Act of 1996",
+    "url": "https://www.govinfo.gov/app/details/BILLS-104hr3448enr",
+    "native_id": "BILLS-104hr3448enr",
+    "published_at": "2026-12-31T23:26:11+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:11 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19280,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S.J. Res. 144 (ENR) - Providing for the appointment of Manuel Luis Ibanez as a citizen regent of the",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103sjres144enr",
+    "native_id": "BILLS-103sjres144enr",
+    "published_at": "2026-12-31T23:26:11+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:11 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19279,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 2 (ENR) - National Voter Registration Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2enr",
+    "native_id": "BILLS-103hr2enr",
+    "published_at": "2026-12-31T23:26:11+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:11 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19278,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 1915 (IH) - To amend the Immigration and Nationality Act to improve deterrence of illegal immigration to the United States by increasing border patrol and investigative personnel, by increasing penalties for alien smuggling and for document fraud, by reforming exclusion and deportation law and procedures, by improving the verification system for eligibility for employment, and through other measures, to reform the legal immigration system and facilitate legal entries into the United States, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-104hr1915ih",
+    "native_id": "BILLS-104hr1915ih",
+    "published_at": "2026-12-31T23:26:11+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:11 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19175,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 1062 (RH) - Financial Services Competitiveness Act of 1995",
+    "url": "https://www.govinfo.gov/app/details/BILLS-104hr1062rh",
+    "native_id": "BILLS-104hr1062rh",
+    "published_at": "2026-12-31T23:26:11+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:11 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19174,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 3005 (EAS) - Securities Investment Promotion Act of 1996",
+    "url": "https://www.govinfo.gov/app/details/BILLS-104hr3005eas",
+    "native_id": "BILLS-104hr3005eas",
+    "published_at": "2026-12-31T23:26:11+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:11 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19173,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 2972 (RH) - Securities and Exchange Commission Authorization Act of 1996",
+    "url": "https://www.govinfo.gov/app/details/BILLS-104hr2972rh",
+    "native_id": "BILLS-104hr2972rh",
+    "published_at": "2026-12-31T23:26:11+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:11 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19172,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 2546 (EAS) - An Act making appropriations for the government of the District of Columbia and other activities chargeable in whole or in part against the revenues of said District for the fiscal year ending September 30, 1996, and for other purposes",
+    "url": "https://www.govinfo.gov/app/details/BILLS-104hr2546eas",
+    "native_id": "BILLS-104hr2546eas",
+    "published_at": "2026-12-31T23:26:11+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:11 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19171,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 1976 (PP) - An act making appropriations for Agriculture, Rural Development, Food and Drug Administration, and Related Agencies programs for the fiscal year ending September 30, 1996, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-104hr1976pp",
+    "native_id": "BILLS-104hr1976pp",
+    "published_at": "2026-12-31T23:26:11+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:11 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19170,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 1795 (IH) - Federal Acquisition Improvement Reform Act of 1995",
+    "url": "https://www.govinfo.gov/app/details/BILLS-104hr1795ih",
+    "native_id": "BILLS-104hr1795ih",
+    "published_at": "2026-12-31T23:26:11+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:11 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19169,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 4550 (IH) - Consumer Choice Health Security Act of 1994",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr4550ih",
+    "native_id": "BILLS-103hr4550ih",
+    "published_at": "2026-12-31T23:26:11+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:11 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19168,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 4922 (EH) - An act to amend title 18, United States Code, to make clear a telecommunications carrier's duty to cooperate in the interception of communications for law enforcement purposes, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr4922eh",
+    "native_id": "BILLS-103hr4922eh",
+    "published_at": "2026-12-31T23:26:11+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:11 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19167,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 3546 (IH) - Propane Education and Research Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr3546ih",
+    "native_id": "BILLS-103hr3546ih",
+    "published_at": "2026-12-31T23:26:11+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:11 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19166,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 4850 (IH) - Equity for Congress Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr4850ih",
+    "native_id": "BILLS-103hr4850ih",
+    "published_at": "2026-12-31T23:26:11+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:11 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19165,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 2217 (IH) - Violent Crimes Control Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2217ih",
+    "native_id": "BILLS-103hr2217ih",
+    "published_at": "2026-12-31T23:26:11+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:11 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19164,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 2024 (IH) - To clarify the tax treatment of intermodal containers.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2024ih",
+    "native_id": "BILLS-103hr2024ih",
+    "published_at": "2026-12-31T23:26:11+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:11 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19163,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 2333 (EH) - State Department, USIA, and Related Agencies Authorization Act, Fiscal Years 1994 and 1995",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2333eh",
+    "native_id": "BILLS-103hr2333eh",
+    "published_at": "2026-12-31T23:26:11+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:11 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19162,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 1116 (IH) - Clean Water Act Research Amendments of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr1116ih",
+    "native_id": "BILLS-103hr1116ih",
+    "published_at": "2026-12-31T23:26:11+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:11 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19161,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 2667 (PP) - An act making emergency supplemental appropriations for relief from the major, widespread flooding in the Midwest for the fiscal year ending September 30, 1993, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2667pp",
+    "native_id": "BILLS-103hr2667pp",
+    "published_at": "2026-12-31T23:26:11+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:11 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19160,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 2479 (IH) - Lead-Based Paint Hazard Abatement Trust Fund Act of 1993",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2479ih",
+    "native_id": "BILLS-103hr2479ih",
+    "published_at": "2026-12-31T23:26:11+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:11 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "bill",
+      "document_stage": "legislative_document_published",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills",
+    "n": 19159,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills"
+    ]
+  },
+  {
+    "title": "H.R. 2243 (ENR) - Federal Trade Commission Act Amendments of 1994",
+    "url": "https://www.govinfo.gov/app/details/BILLS-103hr2243enr",
+    "native_id": "BILLS-103hr2243enr",
+    "published_at": "2026-12-31T23:26:10+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:26:10 +0000",
+    "summary": "Content Files PDF TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19277,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 2682 (ENR) - Captain Paul W. 'Bud' Bucha VA Medical Center Act of 2025",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s2682enr",
+    "native_id": "BILLS-119s2682enr",
+    "published_at": "2026-12-31T23:25:17+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:25:17 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 15345,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 9237 (ENR) - Major Richard Star Take Care of America’s Veterans Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr9237enr",
+    "native_id": "BILLS-119hr9237enr",
+    "published_at": "2026-12-31T23:25:12+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:25:12 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 17909,
+    "first_seen": "2026-12-22T07:35:29.662917+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 8730 (ENR) - Connected Vehicle Security Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr8730enr",
+    "native_id": "BILLS-119hr8730enr",
+    "published_at": "2026-12-31T23:25:10+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:25:10 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 17901,
+    "first_seen": "2026-12-22T07:35:29.662917+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 4668 (ENR) - Protect College Sports Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s4668enr",
+    "native_id": "BILLS-119s4668enr",
+    "published_at": "2026-12-31T23:25:09+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:25:09 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 18560,
+    "first_seen": "2026-12-24T07:28:09.270847+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 7613 (ENR) - Rotorcraft Operations Transparency and Oversight Reform Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr7613enr",
+    "native_id": "BILLS-119hr7613enr",
+    "published_at": "2026-12-31T23:25:07+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:25:07 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 17906,
+    "first_seen": "2026-12-22T07:35:29.662917+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 7273 (ENR) - NASA Authorization Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr7273enr",
+    "native_id": "BILLS-119hr7273enr",
+    "published_at": "2026-12-31T23:25:06+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:25:06 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 18565,
+    "first_seen": "2026-12-24T07:28:09.270847+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 5985 (ENR) - An Act To extend the authority of the Export-Import Bank of the United States, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s5985enr",
+    "native_id": "BILLS-119s5985enr",
+    "published_at": "2026-12-31T23:25:06+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:25:06 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 17449,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 331 (ENR) - Halt All Lethal Trafficking of Fentanyl Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s331enr",
+    "native_id": "BILLS-119s331enr",
+    "published_at": "2026-12-31T23:25:04+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:25:04 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19276,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 3219 (ENR) - Albuquerque Indian School Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s3219enr",
+    "native_id": "BILLS-119s3219enr",
+    "published_at": "2026-12-31T23:25:04+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:25:04 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 17453,
+    "first_seen": "2026-12-19T17:39:28.104210+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 6500 (ENR) - Continuing Appropriations and Extensions Act, 2027",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr6500enr",
+    "native_id": "BILLS-119hr6500enr",
+    "published_at": "2026-12-31T23:25:02+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:25:02 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19275,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 5682 (ENR) - An Act To take certain land in the State of California into trust for the benefit of the Pechanga Band of Indians, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr5682enr",
+    "native_id": "BILLS-119hr5682enr",
+    "published_at": "2026-12-31T23:25:00+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:25:00 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 16646,
+    "first_seen": "2026-12-16T21:46:31.955574+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 3923 (ENR) - Weather Research and Forecasting Innovation Reauthorization Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s3923enr",
+    "native_id": "BILLS-119s3923enr",
+    "published_at": "2026-12-31T23:24:59+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:59 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 18557,
+    "first_seen": "2026-12-24T07:28:09.270847+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 1071 (ENR) - National Defense Authorization Act for Fiscal Year 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s1071enr",
+    "native_id": "BILLS-119s1071enr",
+    "published_at": "2026-12-31T23:24:58+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:58 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19274,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 2400 (ENR) - Pit River Land Transfer Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr2400enr",
+    "native_id": "BILLS-119hr2400enr",
+    "published_at": "2026-12-31T23:24:50+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:50 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 11236,
+    "first_seen": "2026-11-19T08:50:38.135120+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 1681 (ENR) - Expediting Federal Broadband Deployment Reviews Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr1681enr",
+    "native_id": "BILLS-119hr1681enr",
+    "published_at": "2026-12-31T23:24:47+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:47 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 16647,
+    "first_seen": "2026-12-16T21:46:31.955574+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 9416 (ENR) - Ocmulgee Mounds National Park Redesignation Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr9416enr",
+    "native_id": "BILLS-119hr9416enr",
+    "published_at": "2026-12-31T23:24:45+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:45 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 16195,
+    "first_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 7148 (ENR) - Consolidated Appropriations Act, 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr7148enr",
+    "native_id": "BILLS-119hr7148enr",
+    "published_at": "2026-12-31T23:24:44+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:44 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19273,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 6808 (ENR) - An Act To designate the facility of the United States Postal Service located at 417 West 7th Street in Columbia, Tennessee, as the \"Pharmacist’s Mate First Class John Harlan Willis Post Office Building\".",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr6808enr",
+    "native_id": "BILLS-119hr6808enr",
+    "published_at": "2026-12-31T23:24:42+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:42 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 15360,
+    "first_seen": "2026-12-11T06:37:48.445702+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.J. Res. 225 (ENR) - Providing for the appointment of James Dicke II as a citizen regent of the Board of Regents of the Smithsonian Institution.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hjres225enr",
+    "native_id": "BILLS-119hjres225enr",
+    "published_at": "2026-12-31T23:24:40+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:40 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 18563,
+    "first_seen": "2026-12-24T07:28:09.270847+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.J. Res. 228 (ENR) - Providing for the reappointment of Denise O’Leary as a citizen Regent of the Board of Regents of the Smithsonian Institution.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hjres228enr",
+    "native_id": "BILLS-119hjres228enr",
+    "published_at": "2026-12-31T23:24:40+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:40 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 18554,
+    "first_seen": "2026-12-24T07:28:09.270847+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 7147 (ENR) - Homeland Security and Further Additional Continuing Appropriations Act, 2026.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr7147enr",
+    "native_id": "BILLS-119hr7147enr",
+    "published_at": "2026-12-31T23:24:36+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:36 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19272,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 59 (ENR) - Chance to Compete Act of 2024",
+    "url": "https://www.govinfo.gov/app/details/BILLS-118s59enr",
+    "native_id": "BILLS-118s59enr",
+    "published_at": "2026-12-31T23:24:36+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:36 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19271,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 6938 (ENR) - Commerce, Justice, Science; Energy and Water Development; and Interior and Environment Appropriations Act, 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr6938enr",
+    "native_id": "BILLS-119hr6938enr",
+    "published_at": "2026-12-31T23:24:36+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:36 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19270,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 6644 (ENR) - 21st Century ROAD to Housing Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr6644enr",
+    "native_id": "BILLS-119hr6644enr",
+    "published_at": "2026-12-31T23:24:34+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:34 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19269,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 5371 (ENR) - Continuing Appropriations, Agriculture, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr5371enr",
+    "native_id": "BILLS-119hr5371enr",
+    "published_at": "2026-12-31T23:24:30+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:30 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19268,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 3938 (ENR) - An Act To designate the community-based outpatient clinic of the Department of Veterans Affairs in Lynchburg, Virginia, as the Private First Class Desmond T. Doss VA Clinic.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-118s3938enr",
+    "native_id": "BILLS-118s3938enr",
+    "published_at": "2026-12-31T23:24:29+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:29 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19267,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 382 (ENR) - Puyallup Tribe of Indians Land Into Trust Confirmation Act of 2023",
+    "url": "https://www.govinfo.gov/app/details/BILLS-118s382enr",
+    "native_id": "BILLS-118s382enr",
+    "published_at": "2026-12-31T23:24:29+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:29 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19266,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 5174 (ENR) - An Act To make revisions in title 51, United States Code, as necessary to keep the title current, and to make technical amendments to improve the United States Code.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr5174enr",
+    "native_id": "BILLS-119hr5174enr",
+    "published_at": "2026-12-31T23:24:29+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:29 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 18575,
+    "first_seen": "2026-12-24T07:28:09.270847+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 2347 (ENR) - Bipartisan American Affordability and Jobs Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr2347enr",
+    "native_id": "BILLS-119hr2347enr",
+    "published_at": "2026-12-31T23:24:29+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:29 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 13747,
+    "first_seen": "2026-12-03T15:53:56.599015+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 2317 (ENR) - Northern Nevada Economic Development and Conservation Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr2317enr",
+    "native_id": "BILLS-119hr2317enr",
+    "published_at": "2026-12-31T23:24:28+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:28 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 18589,
+    "first_seen": "2026-12-24T07:28:09.270847+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 2290 (ENR) - World War II Women's Memorial Location Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr2290enr",
+    "native_id": "BILLS-119hr2290enr",
+    "published_at": "2026-12-31T23:24:28+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:28 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 18587,
+    "first_seen": "2026-12-24T07:28:09.270847+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 4307 (ENR) - Enhancing Detection of Human Trafficking Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr4307enr",
+    "native_id": "BILLS-119hr4307enr",
+    "published_at": "2026-12-31T23:24:26+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:26 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19265,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 11424 (ENR) - Sam Graves Water Resources Development Act of 2026",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11424enr",
+    "native_id": "BILLS-119hr11424enr",
+    "published_at": "2026-12-31T23:24:23+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:23 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 18595,
+    "first_seen": "2026-12-24T07:28:09.270847+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 2302 (ENR) - Shingle Springs Band of Miwok Indians Land Transfer Act of 2025",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr2302enr",
+    "native_id": "BILLS-119hr2302enr",
+    "published_at": "2026-12-31T23:24:20+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:20 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 11237,
+    "first_seen": "2026-11-19T08:50:38.135120+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 1 (ENR) - An Act To provide for reconciliation pursuant to title II of H. Con. Res. 14.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr1enr",
+    "native_id": "BILLS-119hr1enr",
+    "published_at": "2026-12-31T23:24:19+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:19 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19264,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 1968 (ENR) - Full-Year Continuing Appropriations and Extensions Act, 2025",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr1968enr",
+    "native_id": "BILLS-119hr1968enr",
+    "published_at": "2026-12-31T23:24:19+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:19 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19263,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.J. Res. 227 (ENR) - Providing for the reappointment of Franklin D. Raines as a citizen Regent of the Board of Regents of the Smithsonian Institution.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hjres227enr",
+    "native_id": "BILLS-119hjres227enr",
+    "published_at": "2026-12-31T23:24:19+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:19 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 18559,
+    "first_seen": "2026-12-24T07:28:09.270847+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 226 (ENR) - Eastern Band of Cherokee Historic Lands Reacquisition Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr226enr",
+    "native_id": "BILLS-119hr226enr",
+    "published_at": "2026-12-31T23:24:19+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:19 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 16201,
+    "first_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.J. Res. 224 (ENR) - Providing for the appointment of Rachel Brand as a citizen regent of the Board of Regents of the Smithsonian Institution.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hjres224enr",
+    "native_id": "BILLS-119hjres224enr",
+    "published_at": "2026-12-31T23:24:18+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:18 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 18569,
+    "first_seen": "2026-12-24T07:28:09.270847+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 1520 (ENR) - Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr1520enr",
+    "native_id": "BILLS-119hr1520enr",
+    "published_at": "2026-12-31T23:24:17+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:17 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 16194,
+    "first_seen": "2026-12-15T10:50:38.172011+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 11373 (ENR) - An Act To amend the Internal Revenue Code of 1986 to make corrections and clarifications relating to the SECURE 2.0 Act of 2022.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11373enr",
+    "native_id": "BILLS-119hr11373enr",
+    "published_at": "2026-12-31T23:24:15+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:15 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 17930,
+    "first_seen": "2026-12-22T07:35:29.662917+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 815 (ENR) - An Act Making emergency supplemental appropriations for the fiscal year ending September 30, 2024, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-118hr815enr",
+    "native_id": "BILLS-118hr815enr",
+    "published_at": "2026-12-31T23:24:12+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:12 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19262,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 7888 (ENR) - Reforming Intelligence and Securing America Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-118hr7888enr",
+    "native_id": "BILLS-118hr7888enr",
+    "published_at": "2026-12-31T23:24:11+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:11 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19261,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.J. Res. 223 (ENR) - Providing for the appointment of Christine Udvar-Hazy as a citizen regent of the Board of Regents of the Smithsonian Institution.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hjres223enr",
+    "native_id": "BILLS-119hjres223enr",
+    "published_at": "2026-12-31T23:24:11+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:11 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 18566,
+    "first_seen": "2026-12-24T07:28:09.270847+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.J. Res. 226 (ENR) - Providing for the appointment of Hope Eccles as a citizen regent of the Board of Regents of the Smithsonian Institution.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hjres226enr",
+    "native_id": "BILLS-119hjres226enr",
+    "published_at": "2026-12-31T23:24:11+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:11 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 18558,
+    "first_seen": "2026-12-24T07:28:09.270847+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 3857 (ENR) - Jamul Indian Village Land Transfer Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-118s3857enr",
+    "native_id": "BILLS-118s3857enr",
+    "published_at": "2026-12-31T23:24:09+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:09 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19260,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 6363 (ENR) - Further Continuing Appropriations and Other Extensions Act, 2024",
+    "url": "https://www.govinfo.gov/app/details/BILLS-118hr6363enr",
+    "native_id": "BILLS-118hr6363enr",
+    "published_at": "2026-12-31T23:24:08+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:08 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19259,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 5860 (ENR) - Continuing Appropriations Act, 2024 and Other Extensions Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-118hr5860enr",
+    "native_id": "BILLS-118hr5860enr",
+    "published_at": "2026-12-31T23:24:06+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:06 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19258,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 4366 (ENR) - Consolidated Appropriations Act, 2024",
+    "url": "https://www.govinfo.gov/app/details/BILLS-118hr4366enr",
+    "native_id": "BILLS-118hr4366enr",
+    "published_at": "2026-12-31T23:24:01+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:01 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19257,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 3935 (ENR) - FAA Reauthorization Act of 2024",
+    "url": "https://www.govinfo.gov/app/details/BILLS-118hr3935enr",
+    "native_id": "BILLS-118hr3935enr",
+    "published_at": "2026-12-31T23:24:00+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:24:00 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19256,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 1722 (ENR) - Grand Ronde Reservation Act Amendment of 2023",
+    "url": "https://www.govinfo.gov/app/details/BILLS-118hr1722enr",
+    "native_id": "BILLS-118hr1722enr",
+    "published_at": "2026-12-31T23:23:52+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:23:52 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19255,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 1240 (ENR) - Winnebago Land Transfer Act of 2023",
+    "url": "https://www.govinfo.gov/app/details/BILLS-118hr1240enr",
+    "native_id": "BILLS-118hr1240enr",
+    "published_at": "2026-12-31T23:23:51+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:23:51 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19254,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 10545 (ENR) - American Relief Act, 2025",
+    "url": "https://www.govinfo.gov/app/details/BILLS-118hr10545enr",
+    "native_id": "BILLS-118hr10545enr",
+    "published_at": "2026-12-31T23:23:50+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:23:50 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19253,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.J. Res. 62 (ENR) - Providing for the reappointment of Michael Govan as a citizen regent of the Board of Regents of the Smithsonian Institution.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-118hjres62enr",
+    "native_id": "BILLS-118hjres62enr",
+    "published_at": "2026-12-31T23:23:48+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:23:48 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19252,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 4955 (ENR) - An Act To name the community-based outpatient clinic of the Department of Veterans Affairs in Monroeville, Pennsylvania, as the Henry Parham VA Clinic.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-118hr4955enr",
+    "native_id": "BILLS-118hr4955enr",
+    "published_at": "2026-12-31T23:23:44+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:23:44 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19251,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 5016 (ENR) - Colonel Mary Louise Rasmuson Campus of the Alaska VA Healthcare System Act of 2022",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117s5016enr",
+    "native_id": "BILLS-117s5016enr",
+    "published_at": "2026-12-31T23:23:41+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:23:41 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19250,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 4439 (ENR) - Katimiîn and Ameekyáaraam Sacred Lands Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117s4439enr",
+    "native_id": "BILLS-117s4439enr",
+    "published_at": "2026-12-31T23:23:39+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:23:39 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19249,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 5009 (ENR) - Servicemember Quality of Life Improvement and National Defense Authorization Act for Fiscal Year 2025",
+    "url": "https://www.govinfo.gov/app/details/BILLS-118hr5009enr",
+    "native_id": "BILLS-118hr5009enr",
+    "published_at": "2026-12-31T23:23:37+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:23:37 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19248,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.J. Res. 64 (ENR) - Providing for the reappointment of Roger W. Ferguson as a citizen regent of the Board of Regents of the Smithsonian Institution.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-118hjres64enr",
+    "native_id": "BILLS-118hjres64enr",
+    "published_at": "2026-12-31T23:23:27+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:23:27 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19247,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 2882 (ENR) - Further Consolidated Appropriations Act, 2024",
+    "url": "https://www.govinfo.gov/app/details/BILLS-118hr2882enr",
+    "native_id": "BILLS-118hr2882enr",
+    "published_at": "2026-12-31T23:23:26+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:23:26 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19246,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 2670 (ENR) - National Defense Authorization Act for Fiscal Year 2024",
+    "url": "https://www.govinfo.gov/app/details/BILLS-118hr2670enr",
+    "native_id": "BILLS-118hr2670enr",
+    "published_at": "2026-12-31T23:23:24+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:23:24 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19245,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. Con. Res. 14 (ENR) - Setting forth the congressional budget for the United States Government for fiscal year 2022 and setting forth the appropriate budgetary levels for fiscal years 2023 through 2031.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117sconres14enr",
+    "native_id": "BILLS-117sconres14enr",
+    "published_at": "2026-12-31T23:23:22+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:23:22 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19244,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.J. Res. 63 (ENR) - Providing for the appointment of Antoinette Bush as a citizen regent of the Board of Regents of the Smithsonian Institution.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-118hjres63enr",
+    "native_id": "BILLS-118hjres63enr",
+    "published_at": "2026-12-31T23:23:16+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:23:16 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19243,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 7698 (ENR) - An Act To designate the outpatient clinic of the Department of Veterans Affairs in Ventura, California, as the Captain Rosemary Bryant Mariner Outpatient Clinic.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117hr7698enr",
+    "native_id": "BILLS-117hr7698enr",
+    "published_at": "2026-12-31T23:23:13+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:23:13 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19242,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 5168 (ENR) - Energy Security and Lightering Independence Act of 2022",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117s5168enr",
+    "native_id": "BILLS-117s5168enr",
+    "published_at": "2026-12-31T23:23:09+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:23:09 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19241,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 6833 (ENR) - Continuing Appropriations and Ukraine Supplemental Appropriations Act, 2023",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117hr6833enr",
+    "native_id": "BILLS-117hr6833enr",
+    "published_at": "2026-12-31T23:23:09+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:23:09 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19240,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 272 (ENR) - Congressional Budget Justification Transparency Act of 2021",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117s272enr",
+    "native_id": "BILLS-117s272enr",
+    "published_at": "2026-12-31T23:23:08+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:23:08 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19239,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 3373 (ENR) - Sergeant First Class Heath Robinson Honoring our Promise to Address Comprehensive Toxics Act of 2022",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117s3373enr",
+    "native_id": "BILLS-117s3373enr",
+    "published_at": "2026-12-31T23:23:01+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:23:01 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19238,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 3405 (ENR) - Low Power Protection Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117s3405enr",
+    "native_id": "BILLS-117s3405enr",
+    "published_at": "2026-12-31T23:23:00+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:23:00 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19237,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 3294 (ENR) - An Act To obtain and direct the placement in the Capitol or on the Capitol Grounds of a statue to honor Associate Justice of the Supreme Court of the United States Sandra Day O'Connor and a statue to honor Associate Justice of the Supreme Court of the United States Ruth Bader Ginsburg.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117s3294enr",
+    "native_id": "BILLS-117s3294enr",
+    "published_at": "2026-12-31T23:23:00+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:23:00 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19236,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 4168 (ENR) - An Act To designate the facility of the United States Postal Service located at 6223 Maple Street, in Omaha, Nebraska, as the Petty Officer 1st Class Charles Jackson French Post Office.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117hr4168enr",
+    "native_id": "BILLS-117hr4168enr",
+    "published_at": "2026-12-31T23:22:58+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:22:58 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19235,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 233 (ENR) - Donna M. Doss Memorial Act of 2021",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117s233enr",
+    "native_id": "BILLS-117s233enr",
+    "published_at": "2026-12-31T23:22:57+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:22:57 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 14498,
+    "first_seen": "2026-12-08T02:59:53.668577+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 3684 (ENR) - Infrastructure Investment and Jobs Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117hr3684enr",
+    "native_id": "BILLS-117hr3684enr",
+    "published_at": "2026-12-31T23:22:56+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:22:56 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19234,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 1605 (ENR) - National Defense Authorization Act for Fiscal Year 2022",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117s1605enr",
+    "native_id": "BILLS-117s1605enr",
+    "published_at": "2026-12-31T23:22:53+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:22:53 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19233,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 2617 (ENR) - Consolidated Appropriations Act, 2023",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117hr2617enr",
+    "native_id": "BILLS-117hr2617enr",
+    "published_at": "2026-12-31T23:22:51+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:22:51 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19232,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 263 (ENR) - Big Cat Public Safety Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117hr263enr",
+    "native_id": "BILLS-117hr263enr",
+    "published_at": "2026-12-31T23:22:50+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:22:50 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19231,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 2471 (ENR) - Consolidated Appropriations Act, 2022",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117hr2471enr",
+    "native_id": "BILLS-117hr2471enr",
+    "published_at": "2026-12-31T23:22:50+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:22:50 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19230,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 7776 (ENR) - James M. Inhofe National Defense Authorization Act for Fiscal Year 2023",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117hr7776enr",
+    "native_id": "BILLS-117hr7776enr",
+    "published_at": "2026-12-31T23:22:49+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:22:49 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19229,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 91 (ENR) - An Act To designate the facility of the United States Postal Service located at 810 South Pendleton Street in Easley, South Carolina, as the Private First Class Barrett Lyle Austin Post Office Building.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117hr91enr",
+    "native_id": "BILLS-117hr91enr",
+    "published_at": "2026-12-31T23:22:44+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:22:44 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19228,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 6617 (ENR) - Further Additional Extending Government Funding Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117hr6617enr",
+    "native_id": "BILLS-117hr6617enr",
+    "published_at": "2026-12-31T23:22:44+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:22:44 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19227,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 7903 (ENR) - An Act To designate the Department of Veterans Affairs community-based outpatient clinic located in Canton, Michigan, as the Major General Oliver W. Dillard VA Clinic.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117hr7903enr",
+    "native_id": "BILLS-117hr7903enr",
+    "published_at": "2026-12-31T23:22:41+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:22:41 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19226,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 5305 (ENR) - Extending Government Funding and Delivering Emergency Assistance Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117hr5305enr",
+    "native_id": "BILLS-117hr5305enr",
+    "published_at": "2026-12-31T23:22:39+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:22:39 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19225,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S.J. Res. 66 (ENR) - Providing for the appointment of Denise O’Leary as a citizen regent of the Board of Regents of the Smithsonian Institution.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-116sjres66enr",
+    "native_id": "BILLS-116sjres66enr",
+    "published_at": "2026-12-31T23:22:38+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:22:38 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19224,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 478 (ENR) - Blackwater Trading Post Land Transfer Act",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117hr478enr",
+    "native_id": "BILLS-117hr478enr",
+    "published_at": "2026-12-31T23:22:37+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:22:37 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19223,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 4346 (ENR) - An Act Making appropriations for Legislative Branch for the fiscal year ending September 30, 2022, and for other purposes.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117hr4346enr",
+    "native_id": "BILLS-117hr4346enr",
+    "published_at": "2026-12-31T23:22:35+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:22:35 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19222,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 483 (ENR) - Pesticide Registration Improvement Extension Act of 2018",
+    "url": "https://www.govinfo.gov/app/details/BILLS-116s483enr",
+    "native_id": "BILLS-116s483enr",
+    "published_at": "2026-12-31T23:22:35+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:22:35 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19221,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 5961 (ENR) - An Act To make revisions in title 5, United States Code, as necessary to keep the title current, and to make technical amendments to improve the United States Code.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117hr5961enr",
+    "native_id": "BILLS-117hr5961enr",
+    "published_at": "2026-12-31T23:22:32+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:22:32 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19220,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "S. 375 (ENR) - Payment Integrity Information Act of 2019",
+    "url": "https://www.govinfo.gov/app/details/BILLS-116s375enr",
+    "native_id": "BILLS-116s375enr",
+    "published_at": "2026-12-31T23:22:30+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:22:30 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19219,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 5376 (ENR) - An Act To provide for reconciliation pursuant to title II of S. Con. Res. 14.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117hr5376enr",
+    "native_id": "BILLS-117hr5376enr",
+    "published_at": "2026-12-31T23:22:30+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:22:30 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19218,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 3076 (ENR) - Postal Service Reform Act of 2022",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117hr3076enr",
+    "native_id": "BILLS-117hr3076enr",
+    "published_at": "2026-12-31T23:22:29+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:22:29 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19217,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 4445 (ENR) - Ending Forced Arbitration of Sexual Assault and Sexual Harassment Act of 2021",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117hr4445enr",
+    "native_id": "BILLS-117hr4445enr",
+    "published_at": "2026-12-31T23:22:26+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:22:26 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19216,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
+    "title": "H.R. 310 (ENR) - An Act To posthumously award the Congressional Gold Medal, collectively, to Glen Doherty, Tyrone Woods, J. Christopher Stevens, and Sean Smith, in recognition of their contributions to the Nation.",
+    "url": "https://www.govinfo.gov/app/details/BILLS-117hr310enr",
+    "native_id": "BILLS-117hr310enr",
+    "published_at": "2026-12-31T23:22:21+00:00",
+    "published_raw": "Thu, 31 Dec 2026 23:22:21 +0000",
+    "summary": "Content Files PDF XML TEXT USLM Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
+    "source_metadata": {
+      "document_type": "enrolled_bill",
+      "document_stage": "bill_enrolled_not_yet_law",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Congressional Bills (Enrolled)",
+      "jurisdiction": "US",
+      "family": "legislative_and_presidential_documents"
+    },
+    "primary_source_id": "us-govinfo-bills-enr",
+    "n": 19215,
+    "first_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "source_ids": [
+      "us-govinfo-bills-enr"
+    ]
+  },
+  {
     "title": "H.R. 1804 (ENR) - An act to improve learning and teaching by providing a national framework for education reform; to promote the research, consensus building, and systemic changes needed to ensure equitable educational opportunities and high levels of educational achievement for all students; to provide a framework for reauthorization of all Federal education programs; to promote the development and adoption of a voluntary national system of skill standards and certifications; and for other purposes.",
     "url": "https://www.govinfo.gov/app/details/BILLS-103hr1804enr",
     "native_id": "BILLS-103hr1804enr",
@@ -2850,414 +6594,6 @@
     "primary_source_id": "us-govinfo-bills",
     "n": 18863,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 231 (RH) - Colorado River Basin System Conservation Extension Act of 2025",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr231rh",
-    "native_id": "BILLS-119hr231rh",
-    "published_at": "2026-12-29T07:59:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 07:59:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18771,
-    "first_seen": "2026-12-29T08:22:14.405965+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 181 (RH) - To amend the Endangered Species Act of 1973 to provide that artificially propagated animals shall be treated the same under that Act as naturally propagated animals, and for other purposes.",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr181rh",
-    "native_id": "BILLS-119hr181rh",
-    "published_at": "2026-12-29T07:59:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 07:59:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18770,
-    "first_seen": "2026-12-29T08:22:14.405965+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 5745 (RH) - Marine Fisheries Habitat Protection Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr5745rh",
-    "native_id": "BILLS-119hr5745rh",
-    "published_at": "2026-12-29T07:59:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 07:59:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18769,
-    "first_seen": "2026-12-29T08:22:14.405965+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 1555 (RH) - Bureau of Land Management Mineral Spacing Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr1555rh",
-    "native_id": "BILLS-119hr1555rh",
-    "published_at": "2026-12-29T07:59:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 07:59:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18768,
-    "first_seen": "2026-12-29T08:22:14.405965+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 4671 (RH) - Ensuring Casualty Assistance for our Firefighters Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr4671rh",
-    "native_id": "BILLS-119hr4671rh",
-    "published_at": "2026-12-29T07:59:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 07:59:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18767,
-    "first_seen": "2026-12-29T08:22:14.405965+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 7466 (RH) - Safeguarding America’s Food Economy and Controlling Agricultural Threats to Livestock and Enterprises Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr7466rh",
-    "native_id": "BILLS-119hr7466rh",
-    "published_at": "2026-12-29T07:59:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 07:59:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18766,
-    "first_seen": "2026-12-29T08:22:14.405965+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 6251 (RH) - Polar Bear Conservation and Fairness Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr6251rh",
-    "native_id": "BILLS-119hr6251rh",
-    "published_at": "2026-12-29T07:47:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 07:47:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18765,
-    "first_seen": "2026-12-29T08:22:14.405965+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 4255 (RH) - Enhancing Safety for Animals Act of 2025",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr4255rh",
-    "native_id": "BILLS-119hr4255rh",
-    "published_at": "2026-12-29T07:47:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 07:47:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18764,
-    "first_seen": "2026-12-29T08:22:14.405965+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 9468 (RH) - Saving Today’s Acute-Care Resources Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr9468rh",
-    "native_id": "BILLS-119hr9468rh",
-    "published_at": "2026-12-29T07:47:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 07:47:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18763,
-    "first_seen": "2026-12-29T08:22:14.405965+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 5497 (RH) - Apostle Islands National Park and Preserve Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr5497rh",
-    "native_id": "BILLS-119hr5497rh",
-    "published_at": "2026-12-29T07:47:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 07:47:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18762,
-    "first_seen": "2026-12-29T08:22:14.405965+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 9779 (RH) - Hands Off Our Boca Chica Beach Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr9779rh",
-    "native_id": "BILLS-119hr9779rh",
-    "published_at": "2026-12-29T07:46:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 07:46:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18761,
-    "first_seen": "2026-12-29T08:22:14.405965+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 8954 (RH) - Tribal Regulatory Reform Implementation Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr8954rh",
-    "native_id": "BILLS-119hr8954rh",
-    "published_at": "2026-12-29T07:46:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 07:46:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18760,
-    "first_seen": "2026-12-29T08:22:14.405965+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 9590 (RH) - Study and Assessment of Future Ecosystems for Manatees Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr9590rh",
-    "native_id": "BILLS-119hr9590rh",
-    "published_at": "2026-12-29T07:46:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 07:46:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18759,
-    "first_seen": "2026-12-29T08:22:14.405965+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 9621 (RH) - Northwest Endangered Salmon Predation Prevention Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr9621rh",
-    "native_id": "BILLS-119hr9621rh",
-    "published_at": "2026-12-29T07:46:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 07:46:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18758,
-    "first_seen": "2026-12-29T08:22:14.405965+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 7269 (RH) - Helping Our People Act of 2026",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr7269rh",
-    "native_id": "BILLS-119hr7269rh",
-    "published_at": "2026-12-29T07:46:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 07:46:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18757,
-    "first_seen": "2026-12-29T08:22:14.405965+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 9504 (RH) - Tax Exempt Hospital Transparency Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr9504rh",
-    "native_id": "BILLS-119hr9504rh",
-    "published_at": "2026-12-29T07:46:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 07:46:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18756,
-    "first_seen": "2026-12-29T08:22:14.405965+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
-    "source_ids": [
-      "us-govinfo-bills"
-    ]
-  },
-  {
-    "title": "H.R. 11487 (IH) - Securing AI for Electric Grid Resilience, Innovation, and Defense Act",
-    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11487ih",
-    "native_id": "BILLS-119hr11487ih",
-    "published_at": "2026-12-29T02:50:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 02:50:00 +0000",
-    "summary": "Content Files PDF XML TEXT Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
-    "source_metadata": {
-      "document_type": "bill",
-      "document_stage": "legislative_document_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Congressional Bills",
-      "jurisdiction": "US",
-      "family": "legislative_and_presidential_documents"
-    },
-    "primary_source_id": "us-govinfo-bills",
-    "n": 18755,
-    "first_seen": "2026-12-29T08:22:14.405965+00:00",
     "last_seen": "2026-12-30T20:16:30.081265+00:00",
     "source_ids": [
       "us-govinfo-bills"

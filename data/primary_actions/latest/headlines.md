@@ -1,12 +1,112 @@
 # Primary-origin action documents
 
-Updated 2026-12-31T20:33:37.796925+00:00. 395 dated documents in the configured 3-day window; 166 newly retained; 528 repeat observations.
-Source health: 106/106 checked successfully. Collection uses zero LLM calls.
+Updated 2027-01-01T08:25:14.392251+00:00. 734 dated documents in the configured 3-day window; 318 newly retained; 571 repeat observations.
+Source health: 103/106 checked successfully. Collection uses zero LLM calls.
 
 Document stage comes from publisher metadata. Proposed rules, bills and announcements are not automatically labelled enacted policy or concrete public actions.
 
 ## bill_enrolled_not_yet_law
 
+- [S. 3001 (ENR) - Duncan Hunter National Defense Authorization Act for Fiscal Year 2009](https://www.govinfo.gov/app/details/BILLS-110s3001enr) — Congressional Bills (Enrolled); 2026-12-31T23:26:13+00:00
+- [S.J. Res. 8 (ENR) - Providing for the reappointment of Patricia Q. Stonesifer as a citizen regent of the Board of Regents of the Smithsonian Institution.](https://www.govinfo.gov/app/details/BILLS-110sjres8enr) — Congressional Bills (Enrolled); 2026-12-31T23:26:13+00:00
+- [S. 1881 (ENR) - Medical Devices Technical Corrections Act](https://www.govinfo.gov/app/details/BILLS-108s1881enr) — Congressional Bills (Enrolled); 2026-12-31T23:26:12+00:00
+- [H.R. 775 (ENR) - Y2K Act](https://www.govinfo.gov/app/details/BILLS-106hr775enr) — Congressional Bills (Enrolled); 2026-12-31T23:26:12+00:00
+- [H.R. 3448 (ENR) - Small Business Job Protection Act of 1996](https://www.govinfo.gov/app/details/BILLS-104hr3448enr) — Congressional Bills (Enrolled); 2026-12-31T23:26:11+00:00
+- [S.J. Res. 144 (ENR) - Providing for the appointment of Manuel Luis Ibanez as a citizen regent of the](https://www.govinfo.gov/app/details/BILLS-103sjres144enr) — Congressional Bills (Enrolled); 2026-12-31T23:26:11+00:00
+- [H.R. 2 (ENR) - National Voter Registration Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr2enr) — Congressional Bills (Enrolled); 2026-12-31T23:26:11+00:00
+- [H.R. 2243 (ENR) - Federal Trade Commission Act Amendments of 1994](https://www.govinfo.gov/app/details/BILLS-103hr2243enr) — Congressional Bills (Enrolled); 2026-12-31T23:26:10+00:00
+- [S. 2682 (ENR) - Captain Paul W. 'Bud' Bucha VA Medical Center Act of 2025](https://www.govinfo.gov/app/details/BILLS-119s2682enr) — Congressional Bills (Enrolled); 2026-12-31T23:25:17+00:00
+- [H.R. 9237 (ENR) - Major Richard Star Take Care of America’s Veterans Act](https://www.govinfo.gov/app/details/BILLS-119hr9237enr) — Congressional Bills (Enrolled); 2026-12-31T23:25:12+00:00
+- [H.R. 8730 (ENR) - Connected Vehicle Security Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr8730enr) — Congressional Bills (Enrolled); 2026-12-31T23:25:10+00:00
+- [S. 4668 (ENR) - Protect College Sports Act of 2026](https://www.govinfo.gov/app/details/BILLS-119s4668enr) — Congressional Bills (Enrolled); 2026-12-31T23:25:09+00:00
+- [H.R. 7613 (ENR) - Rotorcraft Operations Transparency and Oversight Reform Act](https://www.govinfo.gov/app/details/BILLS-119hr7613enr) — Congressional Bills (Enrolled); 2026-12-31T23:25:07+00:00
+- [H.R. 7273 (ENR) - NASA Authorization Act](https://www.govinfo.gov/app/details/BILLS-119hr7273enr) — Congressional Bills (Enrolled); 2026-12-31T23:25:06+00:00
+- [S. 5985 (ENR) - An Act To extend the authority of the Export-Import Bank of the United States, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-119s5985enr) — Congressional Bills (Enrolled); 2026-12-31T23:25:06+00:00
+- [S. 331 (ENR) - Halt All Lethal Trafficking of Fentanyl Act](https://www.govinfo.gov/app/details/BILLS-119s331enr) — Congressional Bills (Enrolled); 2026-12-31T23:25:04+00:00
+- [S. 3219 (ENR) - Albuquerque Indian School Act of 2026](https://www.govinfo.gov/app/details/BILLS-119s3219enr) — Congressional Bills (Enrolled); 2026-12-31T23:25:04+00:00
+- [H.R. 6500 (ENR) - Continuing Appropriations and Extensions Act, 2027](https://www.govinfo.gov/app/details/BILLS-119hr6500enr) — Congressional Bills (Enrolled); 2026-12-31T23:25:02+00:00
+- [H.R. 5682 (ENR) - An Act To take certain land in the State of California into trust for the benefit of the Pechanga Band of Indians, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-119hr5682enr) — Congressional Bills (Enrolled); 2026-12-31T23:25:00+00:00
+- [S. 3923 (ENR) - Weather Research and Forecasting Innovation Reauthorization Act of 2026](https://www.govinfo.gov/app/details/BILLS-119s3923enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:59+00:00
+- [S. 1071 (ENR) - National Defense Authorization Act for Fiscal Year 2026](https://www.govinfo.gov/app/details/BILLS-119s1071enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:58+00:00
+- [H.R. 2400 (ENR) - Pit River Land Transfer Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr2400enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:50+00:00
+- [H.R. 1681 (ENR) - Expediting Federal Broadband Deployment Reviews Act](https://www.govinfo.gov/app/details/BILLS-119hr1681enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:47+00:00
+- [H.R. 9416 (ENR) - Ocmulgee Mounds National Park Redesignation Act](https://www.govinfo.gov/app/details/BILLS-119hr9416enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:45+00:00
+- [H.R. 7148 (ENR) - Consolidated Appropriations Act, 2026](https://www.govinfo.gov/app/details/BILLS-119hr7148enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:44+00:00
+- [H.R. 6808 (ENR) - An Act To designate the facility of the United States Postal Service located at 417 West 7th Street in Columbia, Tennessee, as the "Pharmacist’s Mate First Class John Harlan Willis Post Office Building".](https://www.govinfo.gov/app/details/BILLS-119hr6808enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:42+00:00
+- [H.J. Res. 225 (ENR) - Providing for the appointment of James Dicke II as a citizen regent of the Board of Regents of the Smithsonian Institution.](https://www.govinfo.gov/app/details/BILLS-119hjres225enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:40+00:00
+- [H.J. Res. 228 (ENR) - Providing for the reappointment of Denise O’Leary as a citizen Regent of the Board of Regents of the Smithsonian Institution.](https://www.govinfo.gov/app/details/BILLS-119hjres228enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:40+00:00
+- [H.R. 7147 (ENR) - Homeland Security and Further Additional Continuing Appropriations Act, 2026.](https://www.govinfo.gov/app/details/BILLS-119hr7147enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:36+00:00
+- [S. 59 (ENR) - Chance to Compete Act of 2024](https://www.govinfo.gov/app/details/BILLS-118s59enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:36+00:00
+- [H.R. 6938 (ENR) - Commerce, Justice, Science; Energy and Water Development; and Interior and Environment Appropriations Act, 2026](https://www.govinfo.gov/app/details/BILLS-119hr6938enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:36+00:00
+- [H.R. 6644 (ENR) - 21st Century ROAD to Housing Act](https://www.govinfo.gov/app/details/BILLS-119hr6644enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:34+00:00
+- [H.R. 5371 (ENR) - Continuing Appropriations, Agriculture, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2026](https://www.govinfo.gov/app/details/BILLS-119hr5371enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:30+00:00
+- [S. 3938 (ENR) - An Act To designate the community-based outpatient clinic of the Department of Veterans Affairs in Lynchburg, Virginia, as the Private First Class Desmond T. Doss VA Clinic.](https://www.govinfo.gov/app/details/BILLS-118s3938enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:29+00:00
+- [S. 382 (ENR) - Puyallup Tribe of Indians Land Into Trust Confirmation Act of 2023](https://www.govinfo.gov/app/details/BILLS-118s382enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:29+00:00
+- [H.R. 5174 (ENR) - An Act To make revisions in title 51, United States Code, as necessary to keep the title current, and to make technical amendments to improve the United States Code.](https://www.govinfo.gov/app/details/BILLS-119hr5174enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:29+00:00
+- [H.R. 2347 (ENR) - Bipartisan American Affordability and Jobs Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr2347enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:29+00:00
+- [H.R. 2317 (ENR) - Northern Nevada Economic Development and Conservation Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr2317enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:28+00:00
+- [H.R. 2290 (ENR) - World War II Women's Memorial Location Act](https://www.govinfo.gov/app/details/BILLS-119hr2290enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:28+00:00
+- [H.R. 4307 (ENR) - Enhancing Detection of Human Trafficking Act](https://www.govinfo.gov/app/details/BILLS-119hr4307enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:26+00:00
+- [H.R. 11424 (ENR) - Sam Graves Water Resources Development Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11424enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:23+00:00
+- [H.R. 2302 (ENR) - Shingle Springs Band of Miwok Indians Land Transfer Act of 2025](https://www.govinfo.gov/app/details/BILLS-119hr2302enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:20+00:00
+- [H.R. 1 (ENR) - An Act To provide for reconciliation pursuant to title II of H. Con. Res. 14.](https://www.govinfo.gov/app/details/BILLS-119hr1enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:19+00:00
+- [H.R. 1968 (ENR) - Full-Year Continuing Appropriations and Extensions Act, 2025](https://www.govinfo.gov/app/details/BILLS-119hr1968enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:19+00:00
+- [H.J. Res. 227 (ENR) - Providing for the reappointment of Franklin D. Raines as a citizen Regent of the Board of Regents of the Smithsonian Institution.](https://www.govinfo.gov/app/details/BILLS-119hjres227enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:19+00:00
+- [H.R. 226 (ENR) - Eastern Band of Cherokee Historic Lands Reacquisition Act](https://www.govinfo.gov/app/details/BILLS-119hr226enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:19+00:00
+- [H.J. Res. 224 (ENR) - Providing for the appointment of Rachel Brand as a citizen regent of the Board of Regents of the Smithsonian Institution.](https://www.govinfo.gov/app/details/BILLS-119hjres224enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:18+00:00
+- [H.R. 1520 (ENR) - Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027](https://www.govinfo.gov/app/details/BILLS-119hr1520enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:17+00:00
+- [H.R. 11373 (ENR) - An Act To amend the Internal Revenue Code of 1986 to make corrections and clarifications relating to the SECURE 2.0 Act of 2022.](https://www.govinfo.gov/app/details/BILLS-119hr11373enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:15+00:00
+- [H.R. 815 (ENR) - An Act Making emergency supplemental appropriations for the fiscal year ending September 30, 2024, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-118hr815enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:12+00:00
+- [H.R. 7888 (ENR) - Reforming Intelligence and Securing America Act](https://www.govinfo.gov/app/details/BILLS-118hr7888enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:11+00:00
+- [H.J. Res. 223 (ENR) - Providing for the appointment of Christine Udvar-Hazy as a citizen regent of the Board of Regents of the Smithsonian Institution.](https://www.govinfo.gov/app/details/BILLS-119hjres223enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:11+00:00
+- [H.J. Res. 226 (ENR) - Providing for the appointment of Hope Eccles as a citizen regent of the Board of Regents of the Smithsonian Institution.](https://www.govinfo.gov/app/details/BILLS-119hjres226enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:11+00:00
+- [S. 3857 (ENR) - Jamul Indian Village Land Transfer Act](https://www.govinfo.gov/app/details/BILLS-118s3857enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:09+00:00
+- [H.R. 6363 (ENR) - Further Continuing Appropriations and Other Extensions Act, 2024](https://www.govinfo.gov/app/details/BILLS-118hr6363enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:08+00:00
+- [H.R. 5860 (ENR) - Continuing Appropriations Act, 2024 and Other Extensions Act](https://www.govinfo.gov/app/details/BILLS-118hr5860enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:06+00:00
+- [H.R. 4366 (ENR) - Consolidated Appropriations Act, 2024](https://www.govinfo.gov/app/details/BILLS-118hr4366enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:01+00:00
+- [H.R. 3935 (ENR) - FAA Reauthorization Act of 2024](https://www.govinfo.gov/app/details/BILLS-118hr3935enr) — Congressional Bills (Enrolled); 2026-12-31T23:24:00+00:00
+- [H.R. 1722 (ENR) - Grand Ronde Reservation Act Amendment of 2023](https://www.govinfo.gov/app/details/BILLS-118hr1722enr) — Congressional Bills (Enrolled); 2026-12-31T23:23:52+00:00
+- [H.R. 1240 (ENR) - Winnebago Land Transfer Act of 2023](https://www.govinfo.gov/app/details/BILLS-118hr1240enr) — Congressional Bills (Enrolled); 2026-12-31T23:23:51+00:00
+- [H.R. 10545 (ENR) - American Relief Act, 2025](https://www.govinfo.gov/app/details/BILLS-118hr10545enr) — Congressional Bills (Enrolled); 2026-12-31T23:23:50+00:00
+- [H.J. Res. 62 (ENR) - Providing for the reappointment of Michael Govan as a citizen regent of the Board of Regents of the Smithsonian Institution.](https://www.govinfo.gov/app/details/BILLS-118hjres62enr) — Congressional Bills (Enrolled); 2026-12-31T23:23:48+00:00
+- [H.R. 4955 (ENR) - An Act To name the community-based outpatient clinic of the Department of Veterans Affairs in Monroeville, Pennsylvania, as the Henry Parham VA Clinic.](https://www.govinfo.gov/app/details/BILLS-118hr4955enr) — Congressional Bills (Enrolled); 2026-12-31T23:23:44+00:00
+- [S. 5016 (ENR) - Colonel Mary Louise Rasmuson Campus of the Alaska VA Healthcare System Act of 2022](https://www.govinfo.gov/app/details/BILLS-117s5016enr) — Congressional Bills (Enrolled); 2026-12-31T23:23:41+00:00
+- [S. 4439 (ENR) - Katimiîn and Ameekyáaraam Sacred Lands Act](https://www.govinfo.gov/app/details/BILLS-117s4439enr) — Congressional Bills (Enrolled); 2026-12-31T23:23:39+00:00
+- [H.R. 5009 (ENR) - Servicemember Quality of Life Improvement and National Defense Authorization Act for Fiscal Year 2025](https://www.govinfo.gov/app/details/BILLS-118hr5009enr) — Congressional Bills (Enrolled); 2026-12-31T23:23:37+00:00
+- [H.J. Res. 64 (ENR) - Providing for the reappointment of Roger W. Ferguson as a citizen regent of the Board of Regents of the Smithsonian Institution.](https://www.govinfo.gov/app/details/BILLS-118hjres64enr) — Congressional Bills (Enrolled); 2026-12-31T23:23:27+00:00
+- [H.R. 2882 (ENR) - Further Consolidated Appropriations Act, 2024](https://www.govinfo.gov/app/details/BILLS-118hr2882enr) — Congressional Bills (Enrolled); 2026-12-31T23:23:26+00:00
+- [H.R. 2670 (ENR) - National Defense Authorization Act for Fiscal Year 2024](https://www.govinfo.gov/app/details/BILLS-118hr2670enr) — Congressional Bills (Enrolled); 2026-12-31T23:23:24+00:00
+- [S. Con. Res. 14 (ENR) - Setting forth the congressional budget for the United States Government for fiscal year 2022 and setting forth the appropriate budgetary levels for fiscal years 2023 through 2031.](https://www.govinfo.gov/app/details/BILLS-117sconres14enr) — Congressional Bills (Enrolled); 2026-12-31T23:23:22+00:00
+- [H.J. Res. 63 (ENR) - Providing for the appointment of Antoinette Bush as a citizen regent of the Board of Regents of the Smithsonian Institution.](https://www.govinfo.gov/app/details/BILLS-118hjres63enr) — Congressional Bills (Enrolled); 2026-12-31T23:23:16+00:00
+- [H.R. 7698 (ENR) - An Act To designate the outpatient clinic of the Department of Veterans Affairs in Ventura, California, as the Captain Rosemary Bryant Mariner Outpatient Clinic.](https://www.govinfo.gov/app/details/BILLS-117hr7698enr) — Congressional Bills (Enrolled); 2026-12-31T23:23:13+00:00
+- [S. 5168 (ENR) - Energy Security and Lightering Independence Act of 2022](https://www.govinfo.gov/app/details/BILLS-117s5168enr) — Congressional Bills (Enrolled); 2026-12-31T23:23:09+00:00
+- [H.R. 6833 (ENR) - Continuing Appropriations and Ukraine Supplemental Appropriations Act, 2023](https://www.govinfo.gov/app/details/BILLS-117hr6833enr) — Congressional Bills (Enrolled); 2026-12-31T23:23:09+00:00
+- [S. 272 (ENR) - Congressional Budget Justification Transparency Act of 2021](https://www.govinfo.gov/app/details/BILLS-117s272enr) — Congressional Bills (Enrolled); 2026-12-31T23:23:08+00:00
+- [S. 3373 (ENR) - Sergeant First Class Heath Robinson Honoring our Promise to Address Comprehensive Toxics Act of 2022](https://www.govinfo.gov/app/details/BILLS-117s3373enr) — Congressional Bills (Enrolled); 2026-12-31T23:23:01+00:00
+- [S. 3405 (ENR) - Low Power Protection Act](https://www.govinfo.gov/app/details/BILLS-117s3405enr) — Congressional Bills (Enrolled); 2026-12-31T23:23:00+00:00
+- [S. 3294 (ENR) - An Act To obtain and direct the placement in the Capitol or on the Capitol Grounds of a statue to honor Associate Justice of the Supreme Court of the United States Sandra Day O'Connor and a statue to honor Associate Justice of the Supreme Court of the United States Ruth Bader Ginsburg.](https://www.govinfo.gov/app/details/BILLS-117s3294enr) — Congressional Bills (Enrolled); 2026-12-31T23:23:00+00:00
+- [H.R. 4168 (ENR) - An Act To designate the facility of the United States Postal Service located at 6223 Maple Street, in Omaha, Nebraska, as the Petty Officer 1st Class Charles Jackson French Post Office.](https://www.govinfo.gov/app/details/BILLS-117hr4168enr) — Congressional Bills (Enrolled); 2026-12-31T23:22:58+00:00
+- [S. 233 (ENR) - Donna M. Doss Memorial Act of 2021](https://www.govinfo.gov/app/details/BILLS-117s233enr) — Congressional Bills (Enrolled); 2026-12-31T23:22:57+00:00
+- [H.R. 3684 (ENR) - Infrastructure Investment and Jobs Act](https://www.govinfo.gov/app/details/BILLS-117hr3684enr) — Congressional Bills (Enrolled); 2026-12-31T23:22:56+00:00
+- [S. 1605 (ENR) - National Defense Authorization Act for Fiscal Year 2022](https://www.govinfo.gov/app/details/BILLS-117s1605enr) — Congressional Bills (Enrolled); 2026-12-31T23:22:53+00:00
+- [H.R. 2617 (ENR) - Consolidated Appropriations Act, 2023](https://www.govinfo.gov/app/details/BILLS-117hr2617enr) — Congressional Bills (Enrolled); 2026-12-31T23:22:51+00:00
+- [H.R. 263 (ENR) - Big Cat Public Safety Act](https://www.govinfo.gov/app/details/BILLS-117hr263enr) — Congressional Bills (Enrolled); 2026-12-31T23:22:50+00:00
+- [H.R. 2471 (ENR) - Consolidated Appropriations Act, 2022](https://www.govinfo.gov/app/details/BILLS-117hr2471enr) — Congressional Bills (Enrolled); 2026-12-31T23:22:50+00:00
+- [H.R. 7776 (ENR) - James M. Inhofe National Defense Authorization Act for Fiscal Year 2023](https://www.govinfo.gov/app/details/BILLS-117hr7776enr) — Congressional Bills (Enrolled); 2026-12-31T23:22:49+00:00
+- [H.R. 91 (ENR) - An Act To designate the facility of the United States Postal Service located at 810 South Pendleton Street in Easley, South Carolina, as the Private First Class Barrett Lyle Austin Post Office Building.](https://www.govinfo.gov/app/details/BILLS-117hr91enr) — Congressional Bills (Enrolled); 2026-12-31T23:22:44+00:00
+- [H.R. 6617 (ENR) - Further Additional Extending Government Funding Act](https://www.govinfo.gov/app/details/BILLS-117hr6617enr) — Congressional Bills (Enrolled); 2026-12-31T23:22:44+00:00
+- [H.R. 7903 (ENR) - An Act To designate the Department of Veterans Affairs community-based outpatient clinic located in Canton, Michigan, as the Major General Oliver W. Dillard VA Clinic.](https://www.govinfo.gov/app/details/BILLS-117hr7903enr) — Congressional Bills (Enrolled); 2026-12-31T23:22:41+00:00
+- [H.R. 5305 (ENR) - Extending Government Funding and Delivering Emergency Assistance Act](https://www.govinfo.gov/app/details/BILLS-117hr5305enr) — Congressional Bills (Enrolled); 2026-12-31T23:22:39+00:00
+- [S.J. Res. 66 (ENR) - Providing for the appointment of Denise O’Leary as a citizen regent of the Board of Regents of the Smithsonian Institution.](https://www.govinfo.gov/app/details/BILLS-116sjres66enr) — Congressional Bills (Enrolled); 2026-12-31T23:22:38+00:00
+- [H.R. 478 (ENR) - Blackwater Trading Post Land Transfer Act](https://www.govinfo.gov/app/details/BILLS-117hr478enr) — Congressional Bills (Enrolled); 2026-12-31T23:22:37+00:00
+- [H.R. 4346 (ENR) - An Act Making appropriations for Legislative Branch for the fiscal year ending September 30, 2022, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-117hr4346enr) — Congressional Bills (Enrolled); 2026-12-31T23:22:35+00:00
+- [S. 483 (ENR) - Pesticide Registration Improvement Extension Act of 2018](https://www.govinfo.gov/app/details/BILLS-116s483enr) — Congressional Bills (Enrolled); 2026-12-31T23:22:35+00:00
+- [H.R. 5961 (ENR) - An Act To make revisions in title 5, United States Code, as necessary to keep the title current, and to make technical amendments to improve the United States Code.](https://www.govinfo.gov/app/details/BILLS-117hr5961enr) — Congressional Bills (Enrolled); 2026-12-31T23:22:32+00:00
+- [S. 375 (ENR) - Payment Integrity Information Act of 2019](https://www.govinfo.gov/app/details/BILLS-116s375enr) — Congressional Bills (Enrolled); 2026-12-31T23:22:30+00:00
+- [H.R. 5376 (ENR) - An Act To provide for reconciliation pursuant to title II of S. Con. Res. 14.](https://www.govinfo.gov/app/details/BILLS-117hr5376enr) — Congressional Bills (Enrolled); 2026-12-31T23:22:30+00:00
+- [H.R. 3076 (ENR) - Postal Service Reform Act of 2022](https://www.govinfo.gov/app/details/BILLS-117hr3076enr) — Congressional Bills (Enrolled); 2026-12-31T23:22:29+00:00
+- [H.R. 4445 (ENR) - Ending Forced Arbitration of Sexual Assault and Sexual Harassment Act of 2021](https://www.govinfo.gov/app/details/BILLS-117hr4445enr) — Congressional Bills (Enrolled); 2026-12-31T23:22:26+00:00
+- [H.R. 310 (ENR) - An Act To posthumously award the Congressional Gold Medal, collectively, to Glen Doherty, Tyrone Woods, J. Christopher Stevens, and Sean Smith, in recognition of their contributions to the Nation.](https://www.govinfo.gov/app/details/BILLS-117hr310enr) — Congressional Bills (Enrolled); 2026-12-31T23:22:21+00:00
 - [H.R. 1804 (ENR) - An act to improve learning and teaching by providing a national framework for education reform; to promote the research, consensus building, and systemic changes needed to ensure equitable educational opportunities and high levels of educational achievement for all students; to provide a framework for reauthorization of all Federal education programs; to promote the development and adoption of a voluntary national system of skill standards and certifications; and for other purposes.](https://www.govinfo.gov/app/details/BILLS-103hr1804enr) — Congressional Bills (Enrolled); 2026-12-31T20:30:00+00:00
 - [H.R. 1758 (ENR) - An act to revise, codify, and enact without substantive change certain general and permanent laws, related to transportation, as subtitles II, III, and V-X of title 49, United States Code, ``Transportation'', and to make other technical improvements in the Code.](https://www.govinfo.gov/app/details/BILLS-103hr1758enr) — Congressional Bills (Enrolled); 2026-12-31T20:30:00+00:00
 - [H.R. 3059 (ENR) - National Maritime Heritage Act of 1994](https://www.govinfo.gov/app/details/BILLS-103hr3059enr) — Congressional Bills (Enrolled); 2026-12-31T20:29:59+00:00
@@ -24,6 +124,106 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 
 ## law_published
 
+- [Public Law 118 - 31 - National Defense Authorization Act for Fiscal Year 2024](https://www.govinfo.gov/app/details/PLAW-118publ31) — Public and Private Laws; 2026-12-31T23:29:09+00:00
+- [Public Law 118 - 159 - Servicemember Quality of Life Improvement and National Defense Authorization Act for Fiscal Year 2025](https://www.govinfo.gov/app/details/PLAW-118publ159) — Public and Private Laws; 2026-12-31T23:29:08+00:00
+- [Public Law 118 - 47 - Further Consolidated Appropriations Act, 2024](https://www.govinfo.gov/app/details/PLAW-118publ47) — Public and Private Laws; 2026-12-31T23:29:08+00:00
+- [Public Law 118 - 50 - An act making emergency supplemental appropriations for the fiscal year ending September 30, 2024, and for other purposes.](https://www.govinfo.gov/app/details/PLAW-118publ50) — Public and Private Laws; 2026-12-31T23:29:08+00:00
+- [Public Law 118 - 28 - Joint resolution providing for the reappointment of Michael Govan as a citizen regent of the Board of Regents of the Smithsonian Institution.](https://www.govinfo.gov/app/details/PLAW-118publ28) — Public and Private Laws; 2026-12-31T23:29:08+00:00
+- [Public Law 118 - 200 - An act to designate the community-based outpatient clinic of the Department of Veterans Affairs in Lynchburg, Virginia, as the "Private First Class Desmond T. Doss VA Clinic".](https://www.govinfo.gov/app/details/PLAW-118publ200) — Public and Private Laws; 2026-12-31T23:29:08+00:00
+- [Public Law 117 - 90 - Ending Forced Arbitration of Sexual Assault and Sexual Harassment Act of 2021](https://www.govinfo.gov/app/details/PLAW-117publ90) — Public and Private Laws; 2026-12-31T23:29:08+00:00
+- [Public Law 117 - 58 - Infrastructure Investment and Jobs Act](https://www.govinfo.gov/app/details/PLAW-117publ58) — Public and Private Laws; 2026-12-31T23:29:06+00:00
+- [Public Law 117 - 344 - Low Power Protection Act](https://www.govinfo.gov/app/details/PLAW-117publ344) — Public and Private Laws; 2026-12-31T23:29:06+00:00
+- [Public Law 117 - 360 - Energy Security and Lightering Independence Act of 2022](https://www.govinfo.gov/app/details/PLAW-117publ360) — Public and Private Laws; 2026-12-31T23:29:06+00:00
+- [Public Law 117 - 243 - Big Cat Public Safety Act](https://www.govinfo.gov/app/details/PLAW-117publ243) — Public and Private Laws; 2026-12-31T23:29:06+00:00
+- [Public Law 117 - 267 - Blackwater Trading Post Land Transfer Act](https://www.govinfo.gov/app/details/PLAW-117publ267) — Public and Private Laws; 2026-12-31T23:29:06+00:00
+- [Public Law 117 - 193 - An act to designate the facility of the United States Postal Service located at 810 South Pendleton Street in Easley, South Carolina, as the "Private First Class Barrett Lyle Austin Post Office Building".](https://www.govinfo.gov/app/details/PLAW-117publ193) — Public and Private Laws; 2026-12-31T23:29:06+00:00
+- [Public Law 117 - 169 - An act to provide for reconciliation pursuant to title II of S. Con. Res. 14.](https://www.govinfo.gov/app/details/PLAW-117publ169) — Public and Private Laws; 2026-12-31T23:29:06+00:00
+- [Public Law 117 - 108 - Postal Service Reform Act of 2022](https://www.govinfo.gov/app/details/PLAW-117publ108) — Public and Private Laws; 2026-12-31T23:29:06+00:00
+- [Public Law 117 - 142 - An act to designate the facility of the United States Postal Service located at 6223 Maple Street, in Omaha, Nebraska, as the "Petty Officer 1st Class Charles Jackson French Post Office".](https://www.govinfo.gov/app/details/PLAW-117publ142) — Public and Private Laws; 2026-12-31T23:29:06+00:00
+- [Public Law 116 - 8 - Pesticide Registration Improvement Extension Act of 2018](https://www.govinfo.gov/app/details/PLAW-116publ8) — Public and Private Laws; 2026-12-31T23:29:06+00:00
+- [Public Law 116 - 315 - Johnny Isakson and David P. Roe, M.D. Veterans Health Care and Benefits Improvement Act of 2020](https://www.govinfo.gov/app/details/PLAW-116publ315) — Public and Private Laws; 2026-12-31T23:29:06+00:00
+- [Public Law 116 - 93 - Consolidated Appropriations Act, 2020](https://www.govinfo.gov/app/details/PLAW-116publ93) — Public and Private Laws; 2026-12-31T23:29:06+00:00
+- [Public Law 116 - 209 - Negro Leagues Baseball Centennial Commemorative Coin Act](https://www.govinfo.gov/app/details/PLAW-116publ209) — Public and Private Laws; 2026-12-31T23:29:06+00:00
+- [Public Law 116 - 25 - Taxpayer First Act](https://www.govinfo.gov/app/details/PLAW-116publ25) — Public and Private Laws; 2026-12-31T23:29:06+00:00
+- [Public Law 116 - 162 - Joint resolution providing for the reappointment of Michael M. Lynton as a citizen regent of the Board of Regents of the Smithsonian Institution.](https://www.govinfo.gov/app/details/PLAW-116publ162) — Public and Private Laws; 2026-12-31T23:29:05+00:00
+- [Public Law 116 - 136 - Coronavirus Aid, Relief, and Economic Security Act" or the "CARES Act](https://www.govinfo.gov/app/details/PLAW-116publ136) — Public and Private Laws; 2026-12-31T23:29:05+00:00
+- [Public Law 116 - 117 - Payment Integrity Information Act of 2019](https://www.govinfo.gov/app/details/PLAW-116publ117) — Public and Private Laws; 2026-12-31T23:29:05+00:00
+- [Public Law 116 - 105 - Pallone-Thune Telephone Robocall Abuse Criminal Enforcement and Deterrence Act" or the "Pallone-Thune TRACED Act](https://www.govinfo.gov/app/details/PLAW-116publ105) — Public and Private Laws; 2026-12-31T23:29:05+00:00
+- [Public Law 115 - 70 - Elder Abuse Prevention and Prosecution Act](https://www.govinfo.gov/app/details/PLAW-115publ70) — Public and Private Laws; 2026-12-31T23:29:05+00:00
+- [Public Law 115 - 440 - Tropical Forest Conservation Reauthorization Act of 2018](https://www.govinfo.gov/app/details/PLAW-115publ440) — Public and Private Laws; 2026-12-31T23:29:05+00:00
+- [Public Law 115 - 393 - Trafficking Victims Protection Act of 2017](https://www.govinfo.gov/app/details/PLAW-115publ393) — Public and Private Laws; 2026-12-31T23:29:05+00:00
+- [Public Law 115 - 334 - Agriculture Improvement Act of 2018](https://www.govinfo.gov/app/details/PLAW-115publ334) — Public and Private Laws; 2026-12-31T23:29:04+00:00
+- [Public Law 115 - 350 - Gila River Indian Community Federal Rights-of-Way, Easements and Boundary Clarification Act](https://www.govinfo.gov/app/details/PLAW-115publ350) — Public and Private Laws; 2026-12-31T23:29:04+00:00
+- [Public Law 115 - 282 - Frank LoBiondo Coast Guard Authorization Act of 2018](https://www.govinfo.gov/app/details/PLAW-115publ282) — Public and Private Laws; 2026-12-31T23:29:04+00:00
+- [Public Law 115 - 270 - America's Water Infrastructure Act of 2018](https://www.govinfo.gov/app/details/PLAW-115publ270) — Public and Private Laws; 2026-12-31T23:29:04+00:00
+- [Public Law 115 - 254 - FAA Reauthorization Act of 2018](https://www.govinfo.gov/app/details/PLAW-115publ254) — Public and Private Laws; 2026-12-31T23:29:04+00:00
+- [Public Law 115 - 232 - John S. McCain National Defense Authorization Act for Fiscal Year 2019](https://www.govinfo.gov/app/details/PLAW-115publ232) — Public and Private Laws; 2026-12-31T23:29:03+00:00
+- [Public Law 115 - 141 - Consolidated Appropriations Act, 2018](https://www.govinfo.gov/app/details/PLAW-115publ141) — Public and Private Laws; 2026-12-31T23:29:02+00:00
+- [Public Law 115 - 245 - Department of Defense and Labor, Health and Human Services, and Education Appropriations Act, 2019 and Continuing Appropriations Act, 2019](https://www.govinfo.gov/app/details/PLAW-115publ245) — Public and Private Laws; 2026-12-31T23:29:02+00:00
+- [Public Law 115 - 182 - John S. McCain III, Daniel K. Akaka, and Samuel R. Johnson VA Maintaining Internal Systems and Strengthening Integrated Outside Networks Act of 2018" or the "VA MISSION Act of 2018](https://www.govinfo.gov/app/details/PLAW-115publ182) — Public and Private Laws; 2026-12-31T23:29:02+00:00
+- [Public Law 115 - 123 - Bipartisan Budget Act of 2018](https://www.govinfo.gov/app/details/PLAW-115publ123) — Public and Private Laws; 2026-12-31T23:29:01+00:00
+- [Public Law 114 - 94 - Fixing America's Surface Transportation Act" or the "FAST Act](https://www.govinfo.gov/app/details/PLAW-114publ94) — Public and Private Laws; 2026-12-31T23:29:01+00:00
+- [Public Law 114 - 73 - Surface Transportation Extension Act of 2015](https://www.govinfo.gov/app/details/PLAW-114publ73) — Public and Private Laws; 2026-12-31T23:29:01+00:00
+- [Public Law 114 - 4 - Department of Homeland Security Appropriations Act, 2015](https://www.govinfo.gov/app/details/PLAW-114publ4) — Public and Private Laws; 2026-12-31T23:29:01+00:00
+- [Public Law 114 - 280 - An act designate the Department of Veterans Affairs community-based outpatient clinic in Newark, Ohio, as the Daniel L. Kinnard VA Clinic.](https://www.govinfo.gov/app/details/PLAW-114publ280) — Public and Private Laws; 2026-12-31T23:29:01+00:00
+- [Public Law 114 - 323 - Department of State Authorities Act, Fiscal Year 2017](https://www.govinfo.gov/app/details/PLAW-114publ323) — Public and Private Laws; 2026-12-31T23:29:01+00:00
+- [Public Law 114 - 245 - National Forest System Trails Stewardship Act](https://www.govinfo.gov/app/details/PLAW-114publ245) — Public and Private Laws; 2026-12-31T23:29:01+00:00
+- [Public Law 114 - 22 - Justice for Victims of Trafficking Act of 2015](https://www.govinfo.gov/app/details/PLAW-114publ22) — Public and Private Laws; 2026-12-31T23:29:01+00:00
+- [Public Law 114 - 203 - An act to designate the facility of the United States Postal Service located at 4122 Madison Street, Elfers, Florida, as the "Private First Class Felton Roger Fussell Memorial Post Office".](https://www.govinfo.gov/app/details/PLAW-114publ203) — Public and Private Laws; 2026-12-31T23:29:01+00:00
+- [Public Law 114 - 187 - Puerto Rico Oversight, Management, and Economic Stability Act" or "PROMESA](https://www.govinfo.gov/app/details/PLAW-114publ187) — Public and Private Laws; 2026-12-31T23:29:00+00:00
+- [Public Law 114 - 181 - An act to take certain Federal lands located in Lassen County, California, into trust for the benefit of the Susanville Indian Rancheria, and for other purposes.](https://www.govinfo.gov/app/details/PLAW-114publ181) — Public and Private Laws; 2026-12-31T23:29:00+00:00
+- [Public Law 113 - 79 - Agricultural Act of 2014](https://www.govinfo.gov/app/details/PLAW-113publ79) — Public and Private Laws; 2026-12-31T23:29:00+00:00
+- [Public Law 114 - 120 - Coast Guard Authorization Act of 2015](https://www.govinfo.gov/app/details/PLAW-114publ120) — Public and Private Laws; 2026-12-31T23:29:00+00:00
+- [Public Law 113 - 91 - Joint resolution providing for the reappointment of John W. McCarter as a citizen regent of the Board of Regents of the Smithsonian Institution.](https://www.govinfo.gov/app/details/PLAW-113publ91) — Public and Private Laws; 2026-12-31T23:29:00+00:00
+- [Public Law 113 - 6 - Consolidated and Further Continuing Appropriations Act, 2013](https://www.govinfo.gov/app/details/PLAW-113publ6) — Public and Private Laws; 2026-12-31T23:29:00+00:00
+- [Public Law 113 - 235 - Consolidated and Further Continuing Appropriations Act, 2015](https://www.govinfo.gov/app/details/PLAW-113publ235) — Public and Private Laws; 2026-12-31T23:28:59+00:00
+- [Public Law 113 - 281 - Howard Coble Coast Guard and Maritime Transportation Act of 2014](https://www.govinfo.gov/app/details/PLAW-113publ281) — Public and Private Laws; 2026-12-31T23:28:59+00:00
+- [Public Law 113 - 128 - Workforce Innovation and Opportunity Act](https://www.govinfo.gov/app/details/PLAW-113publ128) — Public and Private Laws; 2026-12-31T23:28:59+00:00
+- [Public Law 113 - 101 - Digital Accountability and Transparency Act of 2014" or the "DATA Act](https://www.govinfo.gov/app/details/PLAW-113publ101) — Public and Private Laws; 2026-12-31T23:28:59+00:00
+- [Public Law 112 - 95 - FAA Modernization and Reform Act of 2012](https://www.govinfo.gov/app/details/PLAW-112publ95) — Public and Private Laws; 2026-12-31T23:28:59+00:00
+- [Public Law 112 - 74 - Consolidated Appropriations Act, 2012](https://www.govinfo.gov/app/details/PLAW-112publ74) — Public and Private Laws; 2026-12-31T23:28:58+00:00
+- [Public Law 112 - 42 - United States- Colombia Trade Promotion Agreement Implementation Act](https://www.govinfo.gov/app/details/PLAW-112publ42) — Public and Private Laws; 2026-12-31T23:28:58+00:00
+- [Public Law 112 - 262 - Joint resolution providing for the appointment of Barbara Barrett as a citizen regent of the Board of Regents of the Smithsonian Institution.](https://www.govinfo.gov/app/details/PLAW-112publ262) — Public and Private Laws; 2026-12-31T23:28:58+00:00
+- [Public Law 112 - 229 - D.C. Courts and Public Defender Service Act of 2011](https://www.govinfo.gov/app/details/PLAW-112publ229) — Public and Private Laws; 2026-12-31T23:28:58+00:00
+- [Public Law 112 - 141 - Moving Ahead for Progress in the 21st Century Act" or the "MAP-21](https://www.govinfo.gov/app/details/PLAW-112publ141) — Public and Private Laws; 2026-12-31T23:28:58+00:00
+- [Public Law 112 - 177 - Pesticide Registration Improvement Extension Act of 2012](https://www.govinfo.gov/app/details/PLAW-112publ177) — Public and Private Laws; 2026-12-31T23:28:58+00:00
+- [Public Law 112 - 210 - American Energy Manufacturing Technical Corrections Act](https://www.govinfo.gov/app/details/PLAW-112publ210) — Public and Private Laws; 2026-12-31T23:28:58+00:00
+- [Public Law 112 - 106 - Jumpstart Our Business Startups Act](https://www.govinfo.gov/app/details/PLAW-112publ106) — Public and Private Laws; 2026-12-31T23:28:57+00:00
+- [Public Law 111 - 84 - National Defense Authorization Act for Fiscal Year 2010](https://www.govinfo.gov/app/details/PLAW-111publ84) — Public and Private Laws; 2026-12-31T23:28:57+00:00
+- [Public Law 111 - 8 - Omnibus Appropriations Act, 2009](https://www.govinfo.gov/app/details/PLAW-111publ8) — Public and Private Laws; 2026-12-31T23:28:56+00:00
+- [Public Law 111 - 314 - An act to enact certain laws relating to national and commercial space programs as title 51, United States Code, "National and Commercial Space Programs".](https://www.govinfo.gov/app/details/PLAW-111publ314) — Public and Private Laws; 2026-12-31T23:28:56+00:00
+- [Public Law 111 - 360 - An act to exclude an external power supply for certain security or life safety alarms and surveillance system components from the application of certain energy efficiency standards under the Energy Policy and Conservation Act.](https://www.govinfo.gov/app/details/PLAW-111publ360) — Public and Private Laws; 2026-12-31T23:28:56+00:00
+- [Public Law 111 - 40 - An act to award a Congressional Gold Medal to the Women Airforce Service Pilots ("WASP").](https://www.govinfo.gov/app/details/PLAW-111publ40) — Public and Private Laws; 2026-12-31T23:28:56+00:00
+- [Public Law 111 - 347 - James Zadroga 9/11 Health and Compensation Act of 2010](https://www.govinfo.gov/app/details/PLAW-111publ347) — Public and Private Laws; 2026-12-31T23:28:56+00:00
+- [Public Law 111 - 291 - The Claims Resettlement Act of 2010.](https://www.govinfo.gov/app/details/PLAW-111publ291) — Public and Private Laws; 2026-12-31T23:28:56+00:00
+- [Public Law 111 - 267 - National Aeronautics and Space Administration Authorization Act of 2010](https://www.govinfo.gov/app/details/PLAW-111publ267) — Public and Private Laws; 2026-12-31T23:28:56+00:00
+- [Public Law 111 - 260 - Twenty-First Century Communications and Video Accessibility Act of 2010](https://www.govinfo.gov/app/details/PLAW-111publ260) — Public and Private Laws; 2026-12-31T23:28:56+00:00
+- [Public Law 111 - 203 - Dodd-Frank Wall Street Reform and Consumer Protection Act](https://www.govinfo.gov/app/details/PLAW-111publ203) — Public and Private Laws; 2026-12-31T23:28:55+00:00
+- [Public Law 111 - 147 - Hiring Incentives to Restore Employment Act](https://www.govinfo.gov/app/details/PLAW-111publ147) — Public and Private Laws; 2026-12-31T23:28:55+00:00
+- [Public Law 111 - 17 - Joint resolution providing for the appointment of David M. Rubenstein as a citizen regent of the Board of Regents of the Smithsonian Institution.](https://www.govinfo.gov/app/details/PLAW-111publ17) — Public and Private Laws; 2026-12-31T23:28:55+00:00
+- [Public Law 111 - 118 - Department of Defense Appropriations Act, 2010](https://www.govinfo.gov/app/details/PLAW-111publ118) — Public and Private Laws; 2026-12-31T23:28:55+00:00
+- [Public Law 110 - 85 - Food and Drug Administration Amendments Act of 2007](https://www.govinfo.gov/app/details/PLAW-110publ85) — Public and Private Laws; 2026-12-31T23:28:55+00:00
+- [Public Law 110 - 69 - America COMPETES Act" or the "America Creating Opportunities to Meaningfully Promote Excellence in Technology, Education, and Science Act](https://www.govinfo.gov/app/details/PLAW-110publ69) — Public and Private Laws; 2026-12-31T23:28:54+00:00
+- [Public Law 110 - 329 - Consolidated Security, Disaster Assistance, and Continuing Appropriations Act, 2009](https://www.govinfo.gov/app/details/PLAW-110publ329) — Public and Private Laws; 2026-12-31T23:28:54+00:00
+- [Public Law 110 - 422 - National Aeronautics and Space Administration Authorization Act of 2008](https://www.govinfo.gov/app/details/PLAW-110publ422) — Public and Private Laws; 2026-12-31T23:28:54+00:00
+- [Public Law 110 - 289 - Housing and Economic Recovery Act of 2008](https://www.govinfo.gov/app/details/PLAW-110publ289) — Public and Private Laws; 2026-12-31T23:28:54+00:00
+- [Public Law 110 - 314 - Consumer Product Safety Improvement Act of 2008](https://www.govinfo.gov/app/details/PLAW-110publ314) — Public and Private Laws; 2026-12-31T23:28:54+00:00
+- [Public Law 110 - 28 - U.S. Troop Readiness, Veterans' Care, Katrina Recovery, and Iraq Accountability Appropriations Act, 2007](https://www.govinfo.gov/app/details/PLAW-110publ28) — Public and Private Laws; 2026-12-31T23:28:54+00:00
+- [Public Law 110 - 241 - Credit and Debit Card Receipt Clarification Act of 2007](https://www.govinfo.gov/app/details/PLAW-110publ241) — Public and Private Laws; 2026-12-31T23:28:54+00:00
+- [Public Law 110 - 197 - Joint resolution providing for the appointment of John W. McCarter as a citizen regent of the Board of Regents of the Smithsonian Institution.](https://www.govinfo.gov/app/details/PLAW-110publ197) — Public and Private Laws; 2026-12-31T23:28:54+00:00
+- [Public Law 110 - 135 - Fair Treatment for Experienced Pilots Act](https://www.govinfo.gov/app/details/PLAW-110publ135) — Public and Private Laws; 2026-12-31T23:28:54+00:00
+- [Public Law 110 - 155 - Joint resolution providing for the reappointment of Patricia Q. Stonesifer as a citizen regent of the Board of Regents of the Smithsonian Institution.](https://www.govinfo.gov/app/details/PLAW-110publ155) — Public and Private Laws; 2026-12-31T23:28:54+00:00
+- [Public Law 110 - 114 - Water Resources Development Act of 2007](https://www.govinfo.gov/app/details/PLAW-110publ114) — Public and Private Laws; 2026-12-31T23:28:54+00:00
+- [Public Law 109 - 58 - Energy Policy Act of 2005](https://www.govinfo.gov/app/details/PLAW-109publ58) — Public and Private Laws; 2026-12-31T23:28:53+00:00
+- [Public Law 109 - 9 - Family Entertainment and Copyright Act of 2005](https://www.govinfo.gov/app/details/PLAW-109publ9) — Public and Private Laws; 2026-12-31T23:28:53+00:00
+- [Public Law 109 - 435 - Postal Accountability and Enhancement Act](https://www.govinfo.gov/app/details/PLAW-109publ435) — Public and Private Laws; 2026-12-31T23:28:53+00:00
+- [Public Law 109 - 413 - An act to designate the facility of the United States Postal Service located at 103 East Thompson Street in Thomaston, Georgia, as the "Sergeant First Class Robert Lee `Bobby' Hollar, Jr. Post Office Building".](https://www.govinfo.gov/app/details/PLAW-109publ413) — Public and Private Laws; 2026-12-31T23:28:53+00:00
+- [Public Law 109 - 351 - Financial Services Regulatory Relief Act of 2006](https://www.govinfo.gov/app/details/PLAW-109publ351) — Public and Private Laws; 2026-12-31T23:28:53+00:00
+- [Public Law 109 - 304 - An act to complete the codification of title 46, United States Code, "Shipping", as positive law.](https://www.govinfo.gov/app/details/PLAW-109publ304) — Public and Private Laws; 2026-12-31T23:28:53+00:00
+- [Public Law 109 - 248 - Adam Walsh Child Protection and Safety Act of 2006](https://www.govinfo.gov/app/details/PLAW-109publ248) — Public and Private Laws; 2026-12-31T23:28:53+00:00
+- [Public Law 109 - 289 - Department of Defense Appropriations Act, 2007](https://www.govinfo.gov/app/details/PLAW-109publ289) — Public and Private Laws; 2026-12-31T23:28:53+00:00
+- [Public Law 109 - 222 - Tax Increase Prevention and Reconciliation Act of 2005](https://www.govinfo.gov/app/details/PLAW-109publ222) — Public and Private Laws; 2026-12-31T23:28:53+00:00
+- [Public Law 109 - 163 - National Defense Authorization Act for Fiscal Year 2006](https://www.govinfo.gov/app/details/PLAW-109publ163) — Public and Private Laws; 2026-12-31T23:28:52+00:00
 - [Public Law 119 - 103 - Continuing Appropriations and Extensions Act, 2027](https://www.govinfo.gov/app/details/PLAW-119publ103) — Public and Private Laws; 2026-12-31T04:59:05+00:00
 - [Public Law 119 - 60 - National Defense Authorization Act for Fiscal Year 2026](https://www.govinfo.gov/app/details/PLAW-119publ60) — Public and Private Laws; 2026-12-31T04:59:03+00:00
 - [Public Law 119 - 101 - 21st Century ROAD to Housing Act](https://www.govinfo.gov/app/details/PLAW-119publ101) — Public and Private Laws; 2026-12-31T04:59:03+00:00
@@ -41,6 +241,62 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 
 ## legislative_document_published
 
+- [H.R. 11613 (IH) - Assault Weapons Excise Act](https://www.govinfo.gov/app/details/BILLS-119hr11613ih) — Congressional Bills; 2027-01-01T01:47:24+00:00
+- [H.R. 11605 (IH) - Immigration Medical Integrity Act](https://www.govinfo.gov/app/details/BILLS-119hr11605ih) — Congressional Bills; 2027-01-01T01:47:24+00:00
+- [H.R. 11615 (IH) - Mental Health Matters Act](https://www.govinfo.gov/app/details/BILLS-119hr11615ih) — Congressional Bills; 2027-01-01T01:47:24+00:00
+- [H.R. 11614 (IH) - National Public Health Act](https://www.govinfo.gov/app/details/BILLS-119hr11614ih) — Congressional Bills; 2027-01-01T01:47:23+00:00
+- [H.R. 11612 (IH) - Testosterone Research, Understanding, and Standards of Treatment for Women Veterans Act](https://www.govinfo.gov/app/details/BILLS-119hr11612ih) — Congressional Bills; 2027-01-01T01:47:23+00:00
+- [H.R. 11623 (IH) - Keep Veterans Powered Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11623ih) — Congressional Bills; 2027-01-01T01:47:23+00:00
+- [H.R. 11624 (IH) - DCA Air Safety Act](https://www.govinfo.gov/app/details/BILLS-119hr11624ih) — Congressional Bills; 2027-01-01T01:47:22+00:00
+- [H.R. 11620 (IH) - Flood Loss Offset and Affordability Tax Credit Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11620ih) — Congressional Bills; 2027-01-01T01:47:22+00:00
+- [H.R. 11621 (IH) - No Shortcuts for ICE Act](https://www.govinfo.gov/app/details/BILLS-119hr11621ih) — Congressional Bills; 2027-01-01T01:47:22+00:00
+- [H.R. 11604 (IH) - Federal Undertaking to Track, Upskill, and Retrain for Employment of Workers Act](https://www.govinfo.gov/app/details/BILLS-119hr11604ih) — Congressional Bills; 2027-01-01T01:47:22+00:00
+- [H.R. 1892 (EAS) - Bipartisan Budget Act of 2018](https://www.govinfo.gov/app/details/BILLS-115hr1892eas2) — Congressional Bills; 2026-12-31T23:26:14+00:00
+- [H.R. 2534 (IH) - Rebuilding American Manufacturing Act of 2017](https://www.govinfo.gov/app/details/BILLS-115hr2534ih) — Congressional Bills; 2026-12-31T23:26:14+00:00
+- [H.R. 4660 (PCS) - An Act Making appropriations for the Departments of Commerce and Justice, Science, and Related Agencies for the fiscal year ending September 30, 2015, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-113hr4660pcs) — Congressional Bills; 2026-12-31T23:26:14+00:00
+- [H.R. 113 (IH) - Federal Reserve Accountability and Transparency Act of 2015](https://www.govinfo.gov/app/details/BILLS-114hr113ih) — Congressional Bills; 2026-12-31T23:26:14+00:00
+- [H.R. 4629 (IH) - Manufacturing Jobs for Veterans Act](https://www.govinfo.gov/app/details/BILLS-113hr4629ih) — Congressional Bills; 2026-12-31T23:26:14+00:00
+- [H.R. 4412 (IH) - National Aeronautics and Space Administration Authorization Act of 2014](https://www.govinfo.gov/app/details/BILLS-113hr4412ih) — Congressional Bills; 2026-12-31T23:26:13+00:00
+- [H.R. 6645 (IH) - Save and Strengthen Medicare Act of 2012](https://www.govinfo.gov/app/details/BILLS-112hr6645ih) — Congressional Bills; 2026-12-31T23:26:13+00:00
+- [H.R. 940 (RH) - United States Covered Bond Act of 2011](https://www.govinfo.gov/app/details/BILLS-112hr940rh) — Congressional Bills; 2026-12-31T23:26:13+00:00
+- [H.R. 5869 (IH) - Studying Towards Adjusted Residency Status Act](https://www.govinfo.gov/app/details/BILLS-112hr5869ih) — Congressional Bills; 2026-12-31T23:26:13+00:00
+- [H.R. 4837 (IH) - School Accountability Improvement Act of 2010](https://www.govinfo.gov/app/details/BILLS-111hr4837ih) — Congressional Bills; 2026-12-31T23:26:13+00:00
+- [H.R. 555 (IH) - Universal Prekindergarten Act](https://www.govinfo.gov/app/details/BILLS-111hr555ih) — Congressional Bills; 2026-12-31T23:26:13+00:00
+- [H.R. 6292 (IH) - Securing Health for Ocean Resources and Environment Act](https://www.govinfo.gov/app/details/BILLS-111hr6292ih) — Congressional Bills; 2026-12-31T23:26:13+00:00
+- [H.R. 4783 (EAS) - Claims Resolution Act of 2010](https://www.govinfo.gov/app/details/BILLS-111hr4783eas) — Congressional Bills; 2026-12-31T23:26:13+00:00
+- [H.R. 5955 (IH) - Making Health Care More Affordable Act of 2008](https://www.govinfo.gov/app/details/BILLS-110hr5955ih) — Congressional Bills; 2026-12-31T23:26:13+00:00
+- [H.R. 241 (IH) - Small Business Health Fairness Act of 2007](https://www.govinfo.gov/app/details/BILLS-110hr241ih) — Congressional Bills; 2026-12-31T23:26:13+00:00
+- [H.R. 1869 (IH) - Community Banks Serving Their Communities First Act](https://www.govinfo.gov/app/details/BILLS-110hr1869ih) — Congressional Bills; 2026-12-31T23:26:13+00:00
+- [H.R. 4472 (EH) - Children's Safety and Violent Crime Reduction Act of 2006](https://www.govinfo.gov/app/details/BILLS-109hr4472eh) — Congressional Bills; 2026-12-31T23:26:13+00:00
+- [H.R. 4954 (IH) - To amend title XVIII of the Social Security Act to provide for a voluntary program for prescription drug coverage under the Medicare Program, to modernize and reform payments and the regulatory structure of the Medicare Program, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-107hr4954ih) — Congressional Bills; 2026-12-31T23:26:12+00:00
+- [H.R. 833 (EAS) - Bankruptcy Reform Act of 2000](https://www.govinfo.gov/app/details/BILLS-106hr833eas) — Congressional Bills; 2026-12-31T23:26:12+00:00
+- [H.R. 5346 (IH) - Student Bill of Rights](https://www.govinfo.gov/app/details/BILLS-107hr5346ih) — Congressional Bills; 2026-12-31T23:26:12+00:00
+- [H.R. 4682 (IH) - Title XI Mortgage Access and National Shipbuilding Initiative Extension Act](https://www.govinfo.gov/app/details/BILLS-106hr4682ih) — Congressional Bills; 2026-12-31T23:26:12+00:00
+- [H.R. 2402 (IH) - Small Business Franchise Tax Relief Act of 1999](https://www.govinfo.gov/app/details/BILLS-106hr2402ih) — Congressional Bills; 2026-12-31T23:26:12+00:00
+- [H.R. 2204 (EAH) - Coast Guard Authorization Act of 1998](https://www.govinfo.gov/app/details/BILLS-105hr2204eah) — Congressional Bills; 2026-12-31T23:26:12+00:00
+- [H.R. 2169 (PCS) - An act making appropriations for the Department of Transportation and related agencies for the fiscal year ending September 30, 1998, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-105hr2169pcs) — Congressional Bills; 2026-12-31T23:26:12+00:00
+- [H.R. 4092 (IH) - Freedom of the Highways Act of 1996](https://www.govinfo.gov/app/details/BILLS-104hr4092ih) — Congressional Bills; 2026-12-31T23:26:12+00:00
+- [H.R. 2400 (IH) - Family Health Care Fairness Act of 1995](https://www.govinfo.gov/app/details/BILLS-104hr2400ih) — Congressional Bills; 2026-12-31T23:26:12+00:00
+- [H.R. 4 (RFS) - Personal Responsibility Act of 1995](https://www.govinfo.gov/app/details/BILLS-104hr4rfs) — Congressional Bills; 2026-12-31T23:26:12+00:00
+- [H.R. 956 (PP) - Product Liability Fairness Act of 1995](https://www.govinfo.gov/app/details/BILLS-104hr956pp) — Congressional Bills; 2026-12-31T23:26:12+00:00
+- [H.R. 436 (RDS) - Edible Oil Regulatory Reform Act](https://www.govinfo.gov/app/details/BILLS-104hr436rds) — Congressional Bills; 2026-12-31T23:26:12+00:00
+- [H.R. 1915 (IH) - To amend the Immigration and Nationality Act to improve deterrence of illegal immigration to the United States by increasing border patrol and investigative personnel, by increasing penalties for alien smuggling and for document fraud, by reforming exclusion and deportation law and procedures, by improving the verification system for eligibility for employment, and through other measures, to reform the legal immigration system and facilitate legal entries into the United States, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-104hr1915ih) — Congressional Bills; 2026-12-31T23:26:11+00:00
+- [H.R. 1062 (RH) - Financial Services Competitiveness Act of 1995](https://www.govinfo.gov/app/details/BILLS-104hr1062rh) — Congressional Bills; 2026-12-31T23:26:11+00:00
+- [H.R. 3005 (EAS) - Securities Investment Promotion Act of 1996](https://www.govinfo.gov/app/details/BILLS-104hr3005eas) — Congressional Bills; 2026-12-31T23:26:11+00:00
+- [H.R. 2972 (RH) - Securities and Exchange Commission Authorization Act of 1996](https://www.govinfo.gov/app/details/BILLS-104hr2972rh) — Congressional Bills; 2026-12-31T23:26:11+00:00
+- [H.R. 2546 (EAS) - An Act making appropriations for the government of the District of Columbia and other activities chargeable in whole or in part against the revenues of said District for the fiscal year ending September 30, 1996, and for other purposes](https://www.govinfo.gov/app/details/BILLS-104hr2546eas) — Congressional Bills; 2026-12-31T23:26:11+00:00
+- [H.R. 1976 (PP) - An act making appropriations for Agriculture, Rural Development, Food and Drug Administration, and Related Agencies programs for the fiscal year ending September 30, 1996, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-104hr1976pp) — Congressional Bills; 2026-12-31T23:26:11+00:00
+- [H.R. 1795 (IH) - Federal Acquisition Improvement Reform Act of 1995](https://www.govinfo.gov/app/details/BILLS-104hr1795ih) — Congressional Bills; 2026-12-31T23:26:11+00:00
+- [H.R. 4550 (IH) - Consumer Choice Health Security Act of 1994](https://www.govinfo.gov/app/details/BILLS-103hr4550ih) — Congressional Bills; 2026-12-31T23:26:11+00:00
+- [H.R. 4922 (EH) - An act to amend title 18, United States Code, to make clear a telecommunications carrier's duty to cooperate in the interception of communications for law enforcement purposes, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-103hr4922eh) — Congressional Bills; 2026-12-31T23:26:11+00:00
+- [H.R. 3546 (IH) - Propane Education and Research Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr3546ih) — Congressional Bills; 2026-12-31T23:26:11+00:00
+- [H.R. 4850 (IH) - Equity for Congress Act](https://www.govinfo.gov/app/details/BILLS-103hr4850ih) — Congressional Bills; 2026-12-31T23:26:11+00:00
+- [H.R. 2217 (IH) - Violent Crimes Control Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr2217ih) — Congressional Bills; 2026-12-31T23:26:11+00:00
+- [H.R. 2024 (IH) - To clarify the tax treatment of intermodal containers.](https://www.govinfo.gov/app/details/BILLS-103hr2024ih) — Congressional Bills; 2026-12-31T23:26:11+00:00
+- [H.R. 2333 (EH) - State Department, USIA, and Related Agencies Authorization Act, Fiscal Years 1994 and 1995](https://www.govinfo.gov/app/details/BILLS-103hr2333eh) — Congressional Bills; 2026-12-31T23:26:11+00:00
+- [H.R. 1116 (IH) - Clean Water Act Research Amendments of 1993](https://www.govinfo.gov/app/details/BILLS-103hr1116ih) — Congressional Bills; 2026-12-31T23:26:11+00:00
+- [H.R. 2667 (PP) - An act making emergency supplemental appropriations for relief from the major, widespread flooding in the Midwest for the fiscal year ending September 30, 1993, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-103hr2667pp) — Congressional Bills; 2026-12-31T23:26:11+00:00
+- [H.R. 2479 (IH) - Lead-Based Paint Hazard Abatement Trust Fund Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr2479ih) — Congressional Bills; 2026-12-31T23:26:11+00:00
 - [H.R. 3419 (IH) - Tax Simplification and Technical Corrections Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr3419ih) — Congressional Bills; 2026-12-31T20:30:00+00:00
 - [H.R. 1804 (PP) - Goals 2000: Educate America Act](https://www.govinfo.gov/app/details/BILLS-103hr1804pp) — Congressional Bills; 2026-12-31T20:30:00+00:00
 - [H.R. 1679 (IH) - Asylum Reform Act of 1993](https://www.govinfo.gov/app/details/BILLS-103hr1679ih) — Congressional Bills; 2026-12-31T20:30:00+00:00
@@ -155,26 +411,113 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [H.R. 11573 (IH) - PRC Military and Human Rights Capital Markets Sanctions Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11573ih) — Congressional Bills; 2026-12-30T15:34:02+00:00
 - [H.R. 11582 (IH) - SNAP Staffing Flexibility Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr11582ih) — Congressional Bills; 2026-12-30T15:34:02+00:00
 - [H.R. 11606 (IH) - To amend the Internal Revenue Code of 1986 to exclude from gross income any gain from the involuntary conversion of a principal residence.](https://www.govinfo.gov/app/details/BILLS-119hr11606ih) — Congressional Bills; 2026-12-30T15:34:02+00:00
-- [H.R. 231 (RH) - Colorado River Basin System Conservation Extension Act of 2025](https://www.govinfo.gov/app/details/BILLS-119hr231rh) — Congressional Bills; 2026-12-29T07:59:00+00:00
-- [H.R. 181 (RH) - To amend the Endangered Species Act of 1973 to provide that artificially propagated animals shall be treated the same under that Act as naturally propagated animals, and for other purposes.](https://www.govinfo.gov/app/details/BILLS-119hr181rh) — Congressional Bills; 2026-12-29T07:59:00+00:00
-- [H.R. 5745 (RH) - Marine Fisheries Habitat Protection Act](https://www.govinfo.gov/app/details/BILLS-119hr5745rh) — Congressional Bills; 2026-12-29T07:59:00+00:00
-- [H.R. 1555 (RH) - Bureau of Land Management Mineral Spacing Act](https://www.govinfo.gov/app/details/BILLS-119hr1555rh) — Congressional Bills; 2026-12-29T07:59:00+00:00
-- [H.R. 4671 (RH) - Ensuring Casualty Assistance for our Firefighters Act](https://www.govinfo.gov/app/details/BILLS-119hr4671rh) — Congressional Bills; 2026-12-29T07:59:00+00:00
-- [H.R. 7466 (RH) - Safeguarding America’s Food Economy and Controlling Agricultural Threats to Livestock and Enterprises Act](https://www.govinfo.gov/app/details/BILLS-119hr7466rh) — Congressional Bills; 2026-12-29T07:59:00+00:00
-- [H.R. 6251 (RH) - Polar Bear Conservation and Fairness Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr6251rh) — Congressional Bills; 2026-12-29T07:47:00+00:00
-- [H.R. 4255 (RH) - Enhancing Safety for Animals Act of 2025](https://www.govinfo.gov/app/details/BILLS-119hr4255rh) — Congressional Bills; 2026-12-29T07:47:00+00:00
-- [H.R. 9468 (RH) - Saving Today’s Acute-Care Resources Act](https://www.govinfo.gov/app/details/BILLS-119hr9468rh) — Congressional Bills; 2026-12-29T07:47:00+00:00
-- [H.R. 5497 (RH) - Apostle Islands National Park and Preserve Act](https://www.govinfo.gov/app/details/BILLS-119hr5497rh) — Congressional Bills; 2026-12-29T07:47:00+00:00
-- [H.R. 9779 (RH) - Hands Off Our Boca Chica Beach Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr9779rh) — Congressional Bills; 2026-12-29T07:46:00+00:00
-- [H.R. 8954 (RH) - Tribal Regulatory Reform Implementation Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr8954rh) — Congressional Bills; 2026-12-29T07:46:00+00:00
-- [H.R. 9590 (RH) - Study and Assessment of Future Ecosystems for Manatees Act](https://www.govinfo.gov/app/details/BILLS-119hr9590rh) — Congressional Bills; 2026-12-29T07:46:00+00:00
-- [H.R. 9621 (RH) - Northwest Endangered Salmon Predation Prevention Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr9621rh) — Congressional Bills; 2026-12-29T07:46:00+00:00
-- [H.R. 7269 (RH) - Helping Our People Act of 2026](https://www.govinfo.gov/app/details/BILLS-119hr7269rh) — Congressional Bills; 2026-12-29T07:46:00+00:00
-- [H.R. 9504 (RH) - Tax Exempt Hospital Transparency Act](https://www.govinfo.gov/app/details/BILLS-119hr9504rh) — Congressional Bills; 2026-12-29T07:46:00+00:00
-- [H.R. 11487 (IH) - Securing AI for Electric Grid Resilience, Innovation, and Defense Act](https://www.govinfo.gov/app/details/BILLS-119hr11487ih) — Congressional Bills; 2026-12-29T02:50:00+00:00
 
 ## requires_semantic_review
 
+- [H. Rept. 119-912](https://www.govinfo.gov/app/details/CRPT-119hrpt912) — Congressional Reports; 2027-01-01T06:26:02+00:00
+- [S. Rept. 119-44](https://www.govinfo.gov/app/details/CRPT-119srpt44) — Congressional Reports; 2027-01-01T05:45:21+00:00
+- [S. Rept. 119-64](https://www.govinfo.gov/app/details/CRPT-119srpt64) — Congressional Reports; 2027-01-01T05:45:21+00:00
+- [S. Rept. 119-29](https://www.govinfo.gov/app/details/CRPT-119srpt29) — Congressional Reports; 2027-01-01T05:45:21+00:00
+- [S. Rept. 119-123](https://www.govinfo.gov/app/details/CRPT-119srpt123) — Congressional Reports; 2027-01-01T05:45:21+00:00
+- [H. Rept. 119-718](https://www.govinfo.gov/app/details/CRPT-119hrpt718) — Congressional Reports; 2027-01-01T05:45:21+00:00
+- [H. Rept. 119-695](https://www.govinfo.gov/app/details/CRPT-119hrpt695) — Congressional Reports; 2027-01-01T05:45:21+00:00
+- [H. Rept. 119-614](https://www.govinfo.gov/app/details/CRPT-119hrpt614) — Congressional Reports; 2027-01-01T05:45:21+00:00
+- [H. Rept. 119-702](https://www.govinfo.gov/app/details/CRPT-119hrpt702) — Congressional Reports; 2027-01-01T05:45:21+00:00
+- [H. Rept. 119-652](https://www.govinfo.gov/app/details/CRPT-119hrpt652) — Congressional Reports; 2027-01-01T05:45:21+00:00
+- [H. Rept. 119-683](https://www.govinfo.gov/app/details/CRPT-119hrpt683) — Congressional Reports; 2027-01-01T05:45:21+00:00
+- [H. Rept. 119-625](https://www.govinfo.gov/app/details/CRPT-119hrpt625) — Congressional Reports; 2027-01-01T05:45:21+00:00
+- [H. Rept. 119-59](https://www.govinfo.gov/app/details/CRPT-119hrpt59) — Congressional Reports; 2027-01-01T05:45:21+00:00
+- [H. Rept. 119-568](https://www.govinfo.gov/app/details/CRPT-119hrpt568) — Congressional Reports; 2027-01-01T05:45:21+00:00
+- [H. Rept. 119-504](https://www.govinfo.gov/app/details/CRPT-119hrpt504) — Congressional Reports; 2027-01-01T05:45:21+00:00
+- [H. Rept. 119-461](https://www.govinfo.gov/app/details/CRPT-119hrpt461) — Congressional Reports; 2027-01-01T05:45:21+00:00
+- [H. Rept. 119-474](https://www.govinfo.gov/app/details/CRPT-119hrpt474) — Congressional Reports; 2027-01-01T05:45:21+00:00
+- [H. Rept. 119-525](https://www.govinfo.gov/app/details/CRPT-119hrpt525) — Congressional Reports; 2027-01-01T05:45:21+00:00
+- [H. Rept. 119-551](https://www.govinfo.gov/app/details/CRPT-119hrpt551) — Congressional Reports; 2027-01-01T05:45:21+00:00
+- [H. Rept. 119-444](https://www.govinfo.gov/app/details/CRPT-119hrpt444) — Congressional Reports; 2027-01-01T05:45:21+00:00
+- [H. Rept. 119-271](https://www.govinfo.gov/app/details/CRPT-119hrpt271) — Congressional Reports; 2027-01-01T05:45:21+00:00
+- [H. Rept. 119-215](https://www.govinfo.gov/app/details/CRPT-119hrpt215) — Congressional Reports; 2027-01-01T05:45:21+00:00
+- [H. Rept. 119-389](https://www.govinfo.gov/app/details/CRPT-119hrpt389) — Congressional Reports; 2027-01-01T05:45:21+00:00
+- [H. Rept. 119-890](https://www.govinfo.gov/app/details/CRPT-119hrpt890) — Congressional Reports; 2027-01-01T05:45:21+00:00
+- [S. Rept. 119-172](https://www.govinfo.gov/app/details/CRPT-119srpt172) — Congressional Reports; 2027-01-01T05:45:21+00:00
+- [S. Rept. 119-149](https://www.govinfo.gov/app/details/CRPT-119srpt149) — Congressional Reports; 2027-01-01T05:45:21+00:00
+- [H. Rept. 119-823](https://www.govinfo.gov/app/details/CRPT-119hrpt823) — Congressional Reports; 2027-01-01T05:45:21+00:00
+- [H. Rept. 119-768](https://www.govinfo.gov/app/details/CRPT-119hrpt768) — Congressional Reports; 2027-01-01T05:45:21+00:00
+- [H. Rept. 119-792](https://www.govinfo.gov/app/details/CRPT-119hrpt792) — Congressional Reports; 2027-01-01T05:45:21+00:00
+- [H. Rept. 119-849](https://www.govinfo.gov/app/details/CRPT-119hrpt849) — Congressional Reports; 2027-01-01T05:45:21+00:00
+- [H. Rept. 119-236](https://www.govinfo.gov/app/details/CRPT-119hrpt236) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [H. Rept. 119-326](https://www.govinfo.gov/app/details/CRPT-119hrpt326) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [H. Rept. 119-301](https://www.govinfo.gov/app/details/CRPT-119hrpt301) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [H. Rept. 119-408](https://www.govinfo.gov/app/details/CRPT-119hrpt408) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [H. Rept. 119-362](https://www.govinfo.gov/app/details/CRPT-119hrpt362) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [S. Rept. 118-86](https://www.govinfo.gov/app/details/CRPT-118srpt86) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [H. Rept. 119-16](https://www.govinfo.gov/app/details/CRPT-119hrpt16) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [H. Rept. 119-120](https://www.govinfo.gov/app/details/CRPT-119hrpt120) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [H. Rept. 119-203](https://www.govinfo.gov/app/details/CRPT-119hrpt203) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [H. Rept. 119-170](https://www.govinfo.gov/app/details/CRPT-119hrpt170) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [S. Rept. 118-71](https://www.govinfo.gov/app/details/CRPT-118srpt71) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [S. Rept. 118-206](https://www.govinfo.gov/app/details/CRPT-118srpt206) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [S. Rept. 118-198](https://www.govinfo.gov/app/details/CRPT-118srpt198) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [S. Rept. 118-247](https://www.govinfo.gov/app/details/CRPT-118srpt247) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [S. Rept. 118-1](https://www.govinfo.gov/app/details/CRPT-118srpt1) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [S. Rept. 118-49](https://www.govinfo.gov/app/details/CRPT-118srpt49) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [S. Rept. 118-184](https://www.govinfo.gov/app/details/CRPT-118srpt184) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [H. Rept. 118-858](https://www.govinfo.gov/app/details/CRPT-118hrpt858) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [S. Rept. 118-138](https://www.govinfo.gov/app/details/CRPT-118srpt138) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [H. Rept. 118-763](https://www.govinfo.gov/app/details/CRPT-118hrpt763) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [H. Rept. 118-629](https://www.govinfo.gov/app/details/CRPT-118hrpt629) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [H. Rept. 118-79](https://www.govinfo.gov/app/details/CRPT-118hrpt79) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [H. Rept. 118-673](https://www.govinfo.gov/app/details/CRPT-118hrpt673) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [H. Rept. 118-583](https://www.govinfo.gov/app/details/CRPT-118hrpt583) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [H. Rept. 118-713](https://www.govinfo.gov/app/details/CRPT-118hrpt713) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [H. Rept. 118-553](https://www.govinfo.gov/app/details/CRPT-118hrpt553) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [H. Rept. 118-610](https://www.govinfo.gov/app/details/CRPT-118hrpt610) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [H. Rept. 118-54](https://www.govinfo.gov/app/details/CRPT-118hrpt54) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [H. Rept. 118-441](https://www.govinfo.gov/app/details/CRPT-118hrpt441) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [H. Rept. 118-559](https://www.govinfo.gov/app/details/CRPT-118hrpt559) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [H. Rept. 118-487](https://www.govinfo.gov/app/details/CRPT-118hrpt487) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [H. Rept. 118-573](https://www.govinfo.gov/app/details/CRPT-118hrpt573) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [H. Rept. 118-345](https://www.govinfo.gov/app/details/CRPT-118hrpt345) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [H. Rept. 118-406](https://www.govinfo.gov/app/details/CRPT-118hrpt406) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [H. Rept. 118-454](https://www.govinfo.gov/app/details/CRPT-118hrpt454) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [H. Rept. 118-297](https://www.govinfo.gov/app/details/CRPT-118hrpt297) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [H. Rept. 118-357](https://www.govinfo.gov/app/details/CRPT-118hrpt357) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [H. Rept. 118-375](https://www.govinfo.gov/app/details/CRPT-118hrpt375) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [H. Rept. 118-309](https://www.govinfo.gov/app/details/CRPT-118hrpt309) — Congressional Reports; 2027-01-01T05:45:20+00:00
+- [H. Rept. 118-326](https://www.govinfo.gov/app/details/CRPT-118hrpt326) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [H. Rept. 118-240](https://www.govinfo.gov/app/details/CRPT-118hrpt240) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [H. Rept. 118-260](https://www.govinfo.gov/app/details/CRPT-118hrpt260) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [S. Rept. 119-39](https://www.govinfo.gov/app/details/CRPT-119srpt39) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [S. Rept. 119-2](https://www.govinfo.gov/app/details/CRPT-119srpt2) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [S. Rept. 119-54](https://www.govinfo.gov/app/details/CRPT-119srpt54) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [H. Rept. 118-190](https://www.govinfo.gov/app/details/CRPT-118hrpt190) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [H. Rept. 118-161](https://www.govinfo.gov/app/details/CRPT-118hrpt161) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [H. Rept. 118-145](https://www.govinfo.gov/app/details/CRPT-118hrpt145) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [H. Rept. 118-122](https://www.govinfo.gov/app/details/CRPT-118hrpt122) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [H. Rept. 118-128](https://www.govinfo.gov/app/details/CRPT-118hrpt128) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [Ex. Rept. 118-1](https://www.govinfo.gov/app/details/CRPT-118erpt1) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [S. Rept. 119-102](https://www.govinfo.gov/app/details/CRPT-119srpt102) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [H. Rept. 118-114](https://www.govinfo.gov/app/details/CRPT-118hrpt114) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [S. Rept. 117-39](https://www.govinfo.gov/app/details/CRPT-117srpt39) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [S. Rept. 117-241](https://www.govinfo.gov/app/details/CRPT-117srpt241) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [H. Rept. 117-73](https://www.govinfo.gov/app/details/CRPT-117hrpt73) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [H. Rept. 119-755](https://www.govinfo.gov/app/details/CRPT-119hrpt755) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [H. Rept. 117-88](https://www.govinfo.gov/app/details/CRPT-117hrpt88) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [S. Rept. 117-18](https://www.govinfo.gov/app/details/CRPT-117srpt18) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [H. Rept. 117-99](https://www.govinfo.gov/app/details/CRPT-117hrpt99) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [H. Rept. 119-714](https://www.govinfo.gov/app/details/CRPT-119hrpt714) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [H. Rept. 119-7](https://www.govinfo.gov/app/details/CRPT-119hrpt7) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [H. Rept. 119-688](https://www.govinfo.gov/app/details/CRPT-119hrpt688) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [H. Rept. 119-669](https://www.govinfo.gov/app/details/CRPT-119hrpt669) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [S. Rept. 119-158](https://www.govinfo.gov/app/details/CRPT-119srpt158) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [H. Rept. 119-876](https://www.govinfo.gov/app/details/CRPT-119hrpt876) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [S. Rept. 119-146](https://www.govinfo.gov/app/details/CRPT-119srpt146) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [H. Rept. 119-811](https://www.govinfo.gov/app/details/CRPT-119hrpt811) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [H. Rept. 119-783](https://www.govinfo.gov/app/details/CRPT-119hrpt783) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [H. Rept. 119-834](https://www.govinfo.gov/app/details/CRPT-119hrpt834) — Congressional Reports; 2027-01-01T05:45:19+00:00
+- [EU-Indonesia trade and investment agreements start applying](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2912) — European Commission press and decisions; 2026-12-31T23:00:00+00:00
+- [Investigation and Enforcement of the Communist Control Act Against Persons and Organizations Involved with the Communist Cuban Regime](https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime/) — White House presidential actions; 2026-12-31T22:00:24+00:00
+- [Strengthening Actions Taken to Adjust Imports of Automobiles and Their Parts into the United States](https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/) — White House presidential actions; 2026-12-31T21:30:00+00:00
+- [Further Strengthening American Automotive Manufacturing and Adjusting Imports of Automobiles and Automobile Parts into the United States](https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/) — White House presidential actions; 2026-12-31T21:22:31+00:00
 - [Centralized Digital Repository of Legacy FC-GPR filings in FIRMS Portal](http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13819&Mode=0) — Reserve Bank of India; 2026-12-31T14:25:00+00:00
 - [What's New Related to Drugs](http://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs) — Food and Drug Administration — What's New: Drugs; 2026-12-31T14:03:03+00:00
 - [New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)](http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse-event-monitoring) — Food and Drug Administration — What's New: Drugs; 2026-12-31T14:01:44+00:00
@@ -223,6 +566,7 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [Gascó Industrial Corp. Retira Voluntariamente Cinco Lotes de Productos de Alcohol Etílico 70% por la Posible Presencia de Metanol](http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-retira-voluntariamente-cinco-lotes-de-productos-de-alcohol-etilico-70-por-la) — Food and Drug Administration — What's New: Drugs; 2026-12-31T01:26:08+00:00
 - [H. Rept. 118-962](https://www.govinfo.gov/app/details/CRPT-118hrpt962) — Congressional Reports; 2026-12-31T00:18:00+00:00
 - [Robert Giacomini Dairy, Inc. dba Point Reyes Farmstead Cheese Company Voluntarily Recalls Soft-Ripened Cheese Products Because of Listeria Monocytogenes](http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened) — Food and Drug Administration — Food Safety Recalls; 2026-12-31T00:01:00+00:00
+- [Year Two of Trade Wins: President Trump Delivers Historic Trade Deals and Results for American Farmers, Workers, and Manufacturers in 2026](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/year-two-trade-wins-president-trump-delivers-historic-trade-deals-and-results-american-farmers) — United States Trade Representative; 2026-12-31T00:00:00+00:00
 - [Opening remarks - Economics Winter Workshop](https://www.bis.org/speeches/20261231-opening-remarks-economics-winter-workshop) — Bank for International Settlements — View feed; 2026-12-31T00:00:00+00:00
 - [Opening remarks - Policy Roundtable “A discussion with federal and state financial regulators and industry leaders”](https://www.bis.org/speeches/20261231-opening-remarks-policy-roundtable-discussion-federal-and-state-financial-regulators-and-industry-leaders) — Bank for International Settlements — View feed; 2026-12-31T00:00:00+00:00
 - [Cross currents in the US economy and outlook for monetary policy](https://www.bis.org/speeches/20261231-cross-currents-us-economy-and-outlook-monetary-policy) — Bank for International Settlements — View feed; 2026-12-31T00:00:00+00:00
@@ -409,32 +753,30 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [Minutes of the Standards Advisory Panel - November 2026](https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026) — Bank of England; 2026-12-29T09:52:26+00:00
 - [Money Market Operations as on December 28, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64272) — Reserve Bank of India; 2026-12-29T09:00:00+00:00
 - [Announcement – Federal Treasury discount paper (Bubills) |](https://www.bundesbank.de/en/press/press-releases/federal-securities/announcement-federal-treasury-discount-paper-bubills--1020212) — Deutsche Bundesbank; 2026-12-29T08:30:00+00:00
-- [Agencies Release Annual Asset-Size Thresholds Under Community Reinvestment Act Regulations](https://www.fdic.gov/news/press-releases/2026/agencies-release-annual-asset-size-thresholds-under-community-reinvestment) — Federal Deposit Insurance Corporation; 2026-12-29T00:00:00+00:00
-- [Exchange Fund Bills Tender Results](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261229-3/) — Hong Kong Monetary Authority; 2026-12-29T00:00:00+00:00
-- [Monetary Authority takes disciplinary action against RD Wallet Technologies Limited for contravention of Payment Systems and Stored Value Facilities Ordinance](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261229-4/) — Hong Kong Monetary Authority; 2026-12-29T00:00:00+00:00
-- [Average Contract Interest Rates on Loans and Discounts (Nov.)](http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf) — Bank of Japan; 2026-12-28T23:50:00+00:00
-- [South Asian Food Inc. Issues Alert on Uneviscerated “Dry Silver Pomfret”](http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret) — Food and Drug Administration — Food Safety Recalls; 2026-12-28T22:36:00+00:00
 
 ## Source failures and coverage warnings
 
 - us-govinfo-bills: ok; feed_at_capacity_in_requested_window; snapshots may miss overflow
+- us-govinfo-bills-enr: ok; feed_at_capacity_in_requested_window; snapshots may miss overflow
+- us-govinfo-plaw: ok; feed_at_capacity_in_requested_window; snapshots may miss overflow
+- us-govinfo-crpt: ok; feed_at_capacity_in_requested_window; snapshots may miss overflow
 - us-supreme-court-index: unchanged; stale_feed_outside_requested_window
 - us-sec-8940dd7737: ok; stale_feed_outside_requested_window
 - us-ftc-58b0383166: ok; stale_feed_outside_requested_window
 - us-ftc-ebb4359fb7: ok; stale_feed_outside_requested_window
 - us-ftc-62f72b4a5d: ok; stale_feed_outside_requested_window
 - us-ftc-69601f2e49: ok; stale_feed_outside_requested_window
-- us-ofac-index: ok; listing_rendered_via_tier3_reader
-- us-ustr-index: ok; stale_feed_outside_requested_window
+- us-ofac-index: selector_empty; tier3_reader_zero_matches; tier3_reader_zero_matches; HTML selector matched no publication links; not healthy zero activity
 - us-fed-7cfba7c4ca: ok; stale_feed_outside_requested_window
 - us-fed-1401ff4ff2: ok; stale_feed_outside_requested_window
 - us-fed-1555c8e0e5: ok; stale_feed_outside_requested_window
 - us-fed-ba8ad56252: ok; stale_feed_outside_requested_window
 - us-fed-eea49fa482: ok; stale_feed_outside_requested_window
 - us-fed-8d9ba6faea: ok; stale_feed_outside_requested_window
+- us-fdic-index: ok; stale_feed_outside_requested_window
 - us-cftc-fda5c3631d: ok; stale_feed_outside_requested_window
-- us-fda-1a1096082f: ok; stale_feed_outside_requested_window
-- us-fda-2d9c4fc2f9: ok; stale_feed_outside_requested_window
+- us-fda-1a1096082f: unchanged; stale_feed_outside_requested_window
+- us-fda-2d9c4fc2f9: unchanged; stale_feed_outside_requested_window
 - us-fda-3eaddf14de: ok; stale_feed_outside_requested_window
 - us-fda-00e9311ef2: ok; stale_feed_outside_requested_window
 - us-nlrb-3db5e72bf9: ok; stale_feed_outside_requested_window
@@ -457,7 +799,8 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - ca-boc-a5cb9e38c1: ok; stale_feed_outside_requested_window
 - au-rba-9e35f5f8d1: unchanged; stale_feed_outside_requested_window
 - nz-rbnz-gnews: ok; stale_feed_outside_requested_window
-- in-rbi-cc71120b98: ok; stale_feed_outside_requested_window
+- in-rbi-cc71120b98: fetch_failed; 
+- in-rbi-738b09bded: fetch_failed; 
 - jp-jftc-gnews: ok; stale_feed_outside_requested_window
 - ch-snb-4a868c4407: ok; stale_feed_outside_requested_window
 - se-riksbank-8ea6f8481e: ok; stale_feed_outside_requested_window

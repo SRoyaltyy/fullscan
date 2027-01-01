@@ -1,6 +1,6 @@
 {
- "date": "2026-12-31",
- "generated_at": "2026-12-31T20:34:00.095585+00:00",
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T08:25:37.430595+00:00",
  "catalog": {
   "generated_at": "2026-12-27T07:17:59.818740+00:00",
   "channels": 318,
@@ -33,60 +33,47 @@
   }
  },
  "collect": {
-  "generated_at": "2026-12-31T20:33:37.796925+00:00",
+  "generated_at": "2027-01-01T08:25:14.392251+00:00",
   "enabled_sources": 106,
-  "sources_ok": 106,
-  "sources_failed": 0,
+  "sources_ok": 103,
+  "sources_failed": 3,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 1965,
-   "old": 1260,
-   "future": 11,
-   "undated": 411,
-   "new": 166,
-   "duplicates": 528
+   "observed": 1875,
+   "old": 986,
+   "future": 0,
+   "undated": 461,
+   "new": 318,
+   "duplicates": 571
   },
-  "current_dated_documents": 395
+  "current_dated_documents": 734
  },
  "new_today": {
-  "count": 166,
+  "count": 318,
   "by_source": {
-   "us-govinfo-bills": 94,
-   "us-govinfo-crpt": 13,
-   "us-doj-b3d27e1dc3": 13,
-   "in-rbi-738b09bded": 10,
-   "us-cpsc-99343b5112": 8,
-   "hk-hkma-public-press": 5,
-   "us-govinfo-bills-enr": 5,
-   "io-bis-140216a5b6": 5,
-   "us-fda-5696b24295": 3,
-   "cn-state-council-index": 3,
-   "uk-govuk-decision": 2,
-   "ch-snb-b0f42db828": 2,
-   "us-cfpb-8e157aee85": 1,
-   "us-fda-2cdcdcca63": 1,
-   "us-dol-99f477805a": 1
+   "us-govinfo-plaw": 100,
+   "us-govinfo-crpt": 87,
+   "us-govinfo-bills-enr": 70,
+   "us-govinfo-bills": 56,
+   "us-white-house-0691096d16": 3,
+   "us-ustr-index": 1,
+   "eu-commission-07d4f58ccf": 1
   },
   "by_class": {
-   "watch": 17,
-   "routine": 116,
-   "high": 29,
-   "docket": 4
+   "routine": 288,
+   "high": 30
   }
  },
  "parsed_today": {
-  "count": 105,
+  "count": 36,
   "by_class": {
-   "watch": 24,
-   "routine": 58,
-   "high": 23,
-   "docket": 1
+   "routine": 36
   }
  },
- "n_failures": 0,
+ "n_failures": 3,
  "dates": [
-  "2026-12-31"
+  "2027-01-01"
  ],
- "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2026-12-31.json",
+ "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2027-01-01.json",
  "pages": "https://sroyaltyy.github.io/fullscan/dashboard/source-board/"
 }
