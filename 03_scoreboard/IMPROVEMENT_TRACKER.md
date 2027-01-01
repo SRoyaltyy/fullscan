@@ -1,4 +1,4 @@
-# Improvement tracker — 2026-12-31T17:04:26-05:00
+# Improvement tracker — 2026-12-31T21:04:37-05:00
 
 Rolling direction/magnitude hit of the *shipped* prediction vs three naive baselines computed on the same graded runs (always up, always down, same direction as the previous graded session of that topic). `edge` = engine direction hit minus the best baseline over the same window. Sessions are dated by the predicted session; sectors are pooled (11 per day).
 

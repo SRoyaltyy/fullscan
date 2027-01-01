@@ -1,6 +1,6 @@
 # Learnings report — 2026-12-30
 
-Generated: **2026-12-30T21:22:42.023760-05:00** by `src/learn_cycle.py`.
+Generated: **2026-12-31T21:04:33.783011-05:00** by `src/learn_cycle.py`.
 
 This is the human-readable digest of what the bot **actually learned** this cycle: graded evidence, hypotheses (wins and losses), promoted standing rules, and **how that changes every daily workflow**.
 
@@ -18,7 +18,7 @@ Machine policy file (injected into predicts): `00_grounding/mutable_policy.md`.
 | Lessons promoted to active | 0 |
 | Lessons retired (efficacy-gated) | 10 |
 | Active lesson files now | 214 |
-| Engine policy version | 326 |
+| Engine policy version | 328 |
 
 ## 2. Accuracy by topic (evidence this cycle learned from)
 
