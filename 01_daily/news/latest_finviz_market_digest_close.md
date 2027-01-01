@@ -1,48 +1,47 @@
-# Finviz homepage market digest (close) — 2026-12-30
+# Finviz homepage market digest (close) — 2026-12-31
 
-**Generated:** 2026-12-30T20:50:33.847991-05:00 (America/New_York)
+**Generated:** 2026-12-31T21:03:15.924149-05:00 (America/New_York)
 **Source:** `live`
-**Banner:** US stocks extended three-day slide after hawkish Fed minutes signaled more 2027 rate hikes as all 11 sectors declined and cybersecurity shares outperformed on AI security concerns
-**Prior close:** SPX -1.55%  Nasdaq —  Dow —
-**SPX:** -1.55%  **Nasdaq:** —  **Dow:** —
+**Banner:** US stocks closed lower on final 2026 session as oil and Treasury yields jumped on Iran tensions and new Trump tariffs
+**Prior close:** SPX -0.90%  Nasdaq -0.96%  Dow -0.88%
+**SPX:** -0.90%  **Nasdaq:** -0.96%  **Dow:** -0.88%
 **Oil:** —
 **CPI/Fed:** —
-**Leaders:** ABT, NVDA, META, AAPL, SPCX, ANT, GOOGL, CRWD, GEN, PANW, OKTA, NET, RBRK, PBT, SNAP, TAYD
+**Leaders:** FCX, SCCO, COP, EOG, JBLU, ULCC, UAL, NVDA, MU, AAPL, MSFT, AVGO, AXON
 **Next session:** housing no · retail no · Fed yes
 **Earnings slate:** —
-**Geo/grain:** —
-**Clock legal for:** 2026-12-31
+**Geo/grain:** geo
+**Clock legal for:** 2027-01-04
 **Clock use:** `next_open`
 
 ## Clock
 
-Live post-close answer-key (~16:05 ET). **Legal for the NEXT session open only** (`clock_legal_for` = 2026-12-31) — **NOT** the same morning. `clock_use` is always `next_open`. File is `*_finviz_market_digest_close.*`; the same_morning warm-up file is left untouched.
+Live post-close answer-key (~16:05 ET). **Legal for the NEXT session open only** (`clock_legal_for` = 2027-01-04) — **NOT** the same morning. `clock_use` is always `next_open`. File is `*_finviz_market_digest_close.*`; the same_morning warm-up file is left untouched.
 
 Homepage `$MARKET` prose — **not** `YYYY-MM-DD_finviz_digest.md` (quote-page headlines + ticker blurbs). Capture only. Not wired into tape_anchor / predict / #210.
 
 ## Theme Radar
 
-- **Prior close:** SPX -1.55% · Nasdaq — · Dow —
+- **Prior close:** SPX -0.90% · Nasdaq -0.96% · Dow -0.88%
 - **Oil:** —
 - **CPI / Fed-odds:** —
-- **Named leaders:** ABT, NVDA, META, AAPL, SPCX, ANT, GOOGL, CRWD, GEN, PANW, OKTA, NET, RBRK, PBT, SNAP, TAYD
+- **Named leaders:** FCX, SCCO, COP, EOG, JBLU, ULCC, UAL, NVDA, MU, AAPL, MSFT, AVGO, AXON
 - **Next-session calendar:** housing no · retail no · Fed yes
-  - Selling accelerated after the 2 p.m. ET release of the Federal Reserve’s December 8–9 meeting minutes, which pushed the S&P 500 ($SPX) to an intraday low near 7,300.64 before a partial recovery into the close.
-  - After-hours earnings were light, with only limited reactions among small caps such as Taylor Devices (TAYD) and no major index-level moves exceeding 2% in extended trading, as investors looked ahead to weekly jobless claims at 8:30 a.m. ET on Thursday, the final trading session of 2026 before markets close Friday for New Year’s Day.
+  - The 10-year Treasury yield (@10Y) climbed to 5.18% on a mix of Iran-related risk, inflation concerns, and Federal Reserve signals of gradual rate hikes in 2027.
 - **Earnings slate:** —
-- **Geo / grain:** —
+- **Geo / grain:** geo
 
 ## Narrative
 
-**US stocks extended three-day slide after hawkish Fed minutes signaled more 2027 rate hikes as all 11 sectors declined and cybersecurity shares outperformed on AI security concerns**
+**US stocks closed lower on final 2026 session as oil and Treasury yields jumped on Iran tensions and new Trump tariffs**
 
-- U.S. stocks fell for a third straight session in thin holiday trading, with the S&P 500 ($SPX) down 0.84% to 7,331.44, the Dow Jones Industrial Average ($DJI) off 0.98% to 49,962.51, the Nasdaq Composite ($COMP) lower by 0.83% at 24,729.82, and the Russell 2000 (IWM) sliding 1.53% to 2,645.17.
-- Selling accelerated after the 2 p.m. ET release of the Federal Reserve’s December 8–9 meeting minutes, which pushed the S&P 500 ($SPX) to an intraday low near 7,300.64 before a partial recovery into the close.
-- The Fed minutes showed almost all officials judged further rate hikes appropriate in 2027 as progress toward the 2% inflation target had stalled, with nine projecting two hikes, eight projecting three, and a couple open to 50-basis-point moves.
-- All 11 S&P 500 ($SPX) sectors declined, led by materials (-1.55%), communication services (-1.44%), and utilities (-1.36%), while health care (-0.57%), helped by a roughly 4.17% gain in Abbott Laboratories (ABT), and consumer discretionary (-0.51%) fell the least.
-- The Chicago PMI came in at 53.9 versus expectations for 56.6, adding to the day’s mixed macro signals.
-- NVIDIA (NVDA) fell 2.46%, and along with weakness in Meta Platforms (META), Apple (AAPL), and other semiconductor and AI-related names, weighed on the major indexes amid uncertainty that included a New York Times report that SpaceX (SPCX) engineers had used Anthropic (ANT) models to train Grok before access was cut.
-- Cybersecurity names outperformed after Google (GOOGL) disclosed that a hacker had copied code from two Gemini AI models, with CrowdStrike (CRWD) up 3.41%, Gen Digital (GEN) gaining 4.59%, Palo Alto Networks (PANW) higher by about 3–4.2%, Okta (OKTA) climbing 4.8% to a 52-week high, Cloudflare (NET) adding 4.9%, and Rubrik (RBRK) jumping 10.2%.
-- PBT (PBT) advanced 6.53% after announcing a $250 million share repurchase program.
-- Snap (SNAP) rose after news of its $350–500 million teen-safety settlement that sets a 90-minute daily limit for teens and expands in-app protections.
-- After-hours earnings were light, with only limited reactions among small caps such as Taylor Devices (TAYD) and no major index-level moves exceeding 2% in extended trading, as investors looked ahead to weekly jobless claims at 8:30 a.m. ET on Thursday, the final trading session of 2026 before markets close Friday for New Year’s Day.
+- The S&P 500 (@ES) fell 0.90% to 7,265.61, the Dow Jones ($DJI) declined 0.88% to 49,520.78, and the Nasdaq Composite ($COMP) dropped 0.96% to 24,493.17, marking a fourth straight daily loss and the S&P 500 (@ES)’s worst final trading day since 2015.
+- Despite December marking a fourth consecutive monthly decline—the S&P 500 (@ES)’s longest such streak since 2011—the index still ended 2026 up 6.14%.
+- Brent crude oil (@QA) rose about 7% after the New York Times reported President Donald Trump was weighing fresh US strikes on Iran.
+- The 10-year Treasury yield (@10Y) climbed to 5.18% on a mix of Iran-related risk, inflation concerns, and Federal Reserve signals of gradual rate hikes in 2027.
+- President Trump announced a 15% tariff on refined copper (@HG) imports effective January 1, 2027, and raised tariffs on Canadian cars and auto parts to 35%, lifting Freeport-McMoRan (FCX) by 12.5% and Southern Copper (SCCO) by 4.5%.
+- ConocoPhillips (COP) edged higher while EOG Resources (EOG) was roughly flat as energy names reacted to the sharp move higher in oil prices.
+- Airline stocks fell on higher oil and geopolitical tensions, with JetBlue Airways (JBLU) down 13.1%, Frontier Group Holdings (ULCC) off 10.3%, and United Airlines (UAL) declining about 4%.
+- Information technology underperformed by about 1.2% as large-cap names weakened, including Nvidia (NVDA) down 1.3%, Micron Technology (MU) 2.6% after TrendForce warned that soaring memory costs are weakening gadget demand, Apple (AAPL) 0.8%, Microsoft (MSFT) 1.1%, and Broadcom (AVGO) 1.7%.
+- After the close, S&P 500 (@ES) futures fell more than 1% and Axon (AXON) declined about 2.3%.
+- US equity markets are closed Friday for the New Year’s Day holiday.
