@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T12:56:06.936314-05:00",
+  "generated_at": "2027-01-01T03:12:58.901525-05:00",
   "items": [
     {
       "ok": false,
@@ -58,14 +58,14 @@
       "missing_markers": []
     },
     {
-      "ok": false,
+      "ok": true,
       "kind": "finviz_digest",
-      "path": "01_daily/news/2026-12-31_finviz_digest.md",
-      "reason": "missing",
-      "size": 0,
+      "path": "01_daily/news/2026-12-31_finviz_digest.json",
+      "reason": "",
+      "size": 85726,
       "carried": false,
       "timeout": false,
-      "empty": true,
+      "empty": false,
       "missing_markers": []
     },
     {
@@ -80,14 +80,14 @@
       "missing_markers": []
     },
     {
-      "ok": false,
+      "ok": true,
       "kind": "finviz_market_digest",
       "path": "01_daily/news/2026-12-31_finviz_market_digest_close.json",
-      "reason": "missing",
-      "size": 0,
+      "reason": "",
+      "size": 7665,
       "carried": false,
       "timeout": false,
-      "empty": true,
+      "empty": false,
       "missing_markers": []
     },
     {
