@@ -1,6 +1,6 @@
 {
- "date": "2026-12-31",
- "generated_at": "2026-12-31T16:05:26.571227-05:00",
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T13:19:33.722432-05:00",
  "stance_vocabulary": [
   "favorable",
   "neutral",
@@ -8,25 +8,25 @@
   "unknown"
  ],
  "signals": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "risk": "unknown",
   "yields_score": null,
   "fed_score": null,
   "dollar_oil_score": null,
   "futures_score": null,
-  "yields": "rising",
+  "yields": "flat",
   "yields_source": "fred_dgs10",
-  "dgs10_delta_1d": 0.03,
-  "dgs10_current": 5.07,
+  "dgs10_delta_1d": -0.01,
+  "dgs10_current": 5.06,
   "dollar": "strong",
   "dollar_source": "dxy",
-  "dxy_pct_1d": 0.43,
-  "vix_ratio": 0.903,
-  "vix_spot": 18.06,
-  "vix_delta_1d": 1.24,
+  "dxy_pct_1d": 0.41,
+  "vix_ratio": 0.893,
+  "vix_spot": 17.69,
+  "vix_delta_1d": 0.87,
   "vix_ratio_source": "vix/vix3m",
-  "vix": "calm",
-  "oil_pct_1d": 5.68,
+  "vix": "falling",
+  "oil_pct_1d": 5.91,
   "oil": "rising",
   "fear_greed": null,
   "fear_greed_label": null,
@@ -244,12 +244,12 @@
    "high": {
     "stance": "neutral",
     "confidence": "low",
-    "why": "risk-unknown, VIX calm"
+    "why": "risk-unknown, VIX falling"
    },
    "low": {
     "stance": "neutral",
     "confidence": "low",
-    "why": "risk-unknown, VIX calm"
+    "why": "risk-unknown, VIX falling"
    },
    "mid": {
     "stance": "neutral",
@@ -315,14 +315,14 @@
   },
   "lev": {
    "high": {
-    "stance": "hostile",
-    "confidence": "medium",
-    "why": "yields rising — leverage amplifies the downside [factors + general]"
+    "stance": "neutral",
+    "confidence": "low",
+    "why": "—"
    },
    "low": {
-    "stance": "favorable",
+    "stance": "neutral",
     "confidence": "low",
-    "why": "balance-sheet strength preferred in stress"
+    "why": "—"
    },
    "mid": {
     "stance": "neutral",
@@ -337,14 +337,14 @@
   },
   "style": {
    "growth": {
-    "stance": "hostile",
-    "confidence": "medium",
-    "why": "yields rising — long-duration growth de-rates [factor: Bond yields]"
+    "stance": "neutral",
+    "confidence": "low",
+    "why": "yields flat/unknown"
    },
    "value": {
-    "stance": "favorable",
-    "confidence": "medium",
-    "why": "rising yields/reflation favors value & cyclicals [factor: Bond yields]"
+    "stance": "neutral",
+    "confidence": "low",
+    "why": "yields flat/unknown"
    },
    "blend": {
     "stance": "neutral",
