@@ -1,12 +1,6 @@
 {
-  "updated_at": "2027-01-01T06:56:40-05:00",
+  "updated_at": "2027-01-01T13:13:18-05:00",
   "runs": [
-    {
-      "date": "2026-12-17",
-      "workflow": "postclose",
-      "file": "2026-12-17_postclose.json",
-      "updated_at": "2026-12-19T04:45:31-05:00"
-    },
     {
       "date": "2026-12-19",
       "workflow": "factor_mine",
@@ -240,6 +234,12 @@
       "workflow": "postclose",
       "file": "2026-12-31_postclose.json",
       "updated_at": "2027-01-01T06:56:40-05:00"
+    },
+    {
+      "date": "2027-01-01",
+      "workflow": "preopen",
+      "file": "2027-01-01_preopen.json",
+      "updated_at": "2027-01-01T13:13:18-05:00"
     }
   ]
 }
