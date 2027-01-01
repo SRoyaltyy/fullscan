@@ -1,12 +1,12 @@
-# Finviz Daily Digest — 2026-12-30
+# Finviz Daily Digest — 2026-12-31
 
-_Generated 2026-12-31T03:05:05.888031-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
+_Generated 2027-01-01T03:12:58.854217-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
 
 ## Major indices (live quote page)
 
-- **S&P 500 (SPY)**: S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation -  ANT, UBER, INTC, NVDA, SPCX In Focus
-- **Nasdaq-100 (QQQ)**: S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation -  ANT, UBER, INTC, NVDA, SPCX In Focus
-- **Dow Jones (DIA)**: S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation -  ANT, UBER, INTC, NVDA, SPCX In Focus
+- **S&P 500 (SPY)**: How the Mag 7 became the Lag 7 in 2026
+- **Nasdaq-100 (QQQ)**: Geopolitical Strains Lower Pre-Markets on New Year's Eve
+- **Dow Jones (DIA)**: Geopolitical Strains Lower Pre-Markets on New Year's Eve
 - **Russell 2000 (IWM)**: Small-cap ETF comparison: costs, returns, and 2027 outlook
 
 ## High-signal ticker digests (ranked)
