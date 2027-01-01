@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T14:01:58.002488-05:00",
+  "generated_at": "2027-01-01T14:07:13.531320-05:00",
   "overall": "PARTIAL",
   "ranker_ready": false,
   "blockers": [
@@ -710,8 +710,8 @@
           "role": "required",
           "status": "OK",
           "reason": "horizons=5 names=108",
-          "size": 797105,
-          "said": "1d BUY \u2014 \u00b7 SELL LEN, LINE, WHR, OPEN, WOLF, SECZ",
+          "size": 797355,
+          "said": "1d BUY \u2014 \u00b7 SELL LEN, LINE, WHR, OPEN, HTZ, SECZ",
           "bullets": []
         },
         {
@@ -721,10 +721,10 @@
           "role": "required",
           "status": "OK",
           "reason": "",
-          "size": 17310,
+          "size": 17314,
           "said": "Stock book \u2014 2027-01-01",
           "bullets": [
-            "_Generated 2027-01-01T13:42:40.910564-05:00_",
+            "_Generated 2027-01-01T14:06:23.488367-05:00_",
             "This file is the **human read** of one run. CSV/JSON next to it are the machine files."
           ]
         },
@@ -760,7 +760,7 @@
           "role": "optional",
           "status": "OK",
           "reason": "live-book poller + today.json (2027-01-01)",
-          "size": 18679893,
+          "size": 18679909,
           "said": "live-book poller + today.json (2027-01-01)",
           "bullets": []
         }
@@ -788,8 +788,8 @@
           "role": "input",
           "status": "OK",
           "reason": "horizons=5 names=108",
-          "size": 797105,
-          "said": "1d BUY \u2014 \u00b7 SELL LEN, LINE, WHR, OPEN, WOLF, SECZ",
+          "size": 797355,
+          "said": "1d BUY \u2014 \u00b7 SELL LEN, LINE, WHR, OPEN, HTZ, SECZ",
           "bullets": []
         },
         {
@@ -799,7 +799,7 @@
           "role": "required",
           "status": "OK",
           "reason": "live-book poller + today.json (2027-01-01)",
-          "size": 18679893,
+          "size": 18679909,
           "said": "live-book poller + today.json (2027-01-01)",
           "bullets": []
         },
@@ -855,7 +855,7 @@
         "score": -0.11995901689050881
       },
       {
-        "ticker": "WOLF",
+        "ticker": "HTZ",
         "score": -0.11995901689050881
       },
       {
@@ -863,7 +863,7 @@
         "score": -0.11995901689050881
       },
       {
-        "ticker": "HTZ",
+        "ticker": "WOLF",
         "score": -0.11995901689050881
       },
       {
@@ -2016,6 +2016,59 @@
         }
       ],
       "preview": "5536 rows \u00b7 Ticker,sector,industry,size,vol,beta,total_score,families_known,score_norm,bulls,bears,flags,veto,detail,mom,ext,range,p \u00b7 LLY, CDNA, TMDX, SUPN, REGN"
+    },
+    {
+      "key": "stock_book",
+      "title": "Stock book + green",
+      "date": "2027-01-01",
+      "ok": true,
+      "pushed": true,
+      "at": "2027-01-01T14:07:13.038262-05:00",
+      "files": [
+        {
+          "path": "data/stock_book/2027-01-01_stock_book.json",
+          "ok": true,
+          "reason": "",
+          "size": 797355,
+          "preview": "1d BUY \u2014 \u00b7 SELL LEN, LINE, WHR, OPEN, HTZ, SECZ, WOLF, BBAI"
+        },
+        {
+          "path": "data/stock_book/2027-01-01_green.json",
+          "ok": true,
+          "reason": "",
+          "size": 633,
+          "preview": "green 0 \u00b7 "
+        },
+        {
+          "path": "data/stock_book/2027-01-01_input_health.json",
+          "ok": true,
+          "reason": "",
+          "size": 2691,
+          "preview": "keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst"
+        },
+        {
+          "path": "data/stock_book/2027-01-01_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 6421,
+          "preview": "2027-01-01 BUY \u2014 \u00b7 SELL LEN, LINE, WHR, OPEN, HTZ, SECZ, WOLF, BBAI"
+        },
+        {
+          "path": "data/stock_book/latest_suggestions.json",
+          "ok": true,
+          "reason": "",
+          "size": 6421,
+          "preview": "2027-01-01 BUY \u2014 \u00b7 SELL LEN, LINE, WHR, OPEN, HTZ, SECZ, WOLF, BBAI"
+        },
+        {
+          "path": "01_daily/2027-01-01_stock_book.md",
+          "ok": true,
+          "reason": "",
+          "size": 18049,
+          "preview": "# Stock book \u2014 2027-01-01\n_Generated 2027-01-01T14:06:23.488367-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
+        }
+      ],
+      "preview": "1d BUY \u2014 \u00b7 SELL LEN, LINE, WHR, OPEN, HTZ, SECZ, WOLF, BBAI \u00b7 green 0 \u00b7  \u00b7 keys: date, generated_at, inputs, family_status, families_present, learn_grade, worst \u00b7 2027-01-01 BUY \u2014 \u00b7 SELL LEN, LINE, WHR, OPEN, HTZ, SECZ, WOLF, BBAI \u00b7 2027-01-01 BUY \u2014 \u00b7 SELL LEN, LINE, WHR, OPEN, HTZ, SECZ, WOLF, BBAI \u00b7 # Stock book \u2014 2027-01-01\n_Generated 2027-01-01T14:06:23.488367-05:00_\nThis file is the **human read** of one run. CSV/JSON next to it are the machine files."
     }
   ],
   "href": {

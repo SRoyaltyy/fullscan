@@ -21,7 +21,7 @@
           "score": -0.11995901689050881
         },
         {
-          "ticker": "WOLF",
+          "ticker": "HTZ",
           "score": -0.11995901689050881
         },
         {
@@ -29,7 +29,7 @@
           "score": -0.11995901689050881
         },
         {
-          "ticker": "HTZ",
+          "ticker": "WOLF",
           "score": -0.11995901689050881
         },
         {
@@ -305,9 +305,9 @@
     "LINE",
     "WHR",
     "OPEN",
-    "WOLF",
-    "SECZ",
     "HTZ",
+    "SECZ",
+    "WOLF",
     "BBAI"
   ]
 }
