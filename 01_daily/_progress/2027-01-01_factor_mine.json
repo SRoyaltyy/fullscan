@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "workflow": "factor_mine",
+  "date": "2027-01-01",
+  "run_id": "53180852866",
+  "model": "",
+  "started_at": "2027-01-01T13:57:47-05:00",
+  "updated_at": "2027-01-01T14:24:47-05:00",
+  "heartbeat_at": "2027-01-01T14:24:47-05:00",
+  "stages": [
+    {
+      "name": "land_closed",
+      "state": "running",
+      "started_at": "2027-01-01T13:57:47-05:00",
+      "ended_at": "",
+      "heartbeat_at": "2027-01-01T14:24:47-05:00",
+      "done": 0,
+      "total": 1,
+      "model": "",
+      "error": ""
+    }
+  ]
+}
