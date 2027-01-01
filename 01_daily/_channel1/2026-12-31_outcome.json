@@ -1,6 +1,6 @@
 {
   "stage": "outcome",
-  "fetched_at": "2026-12-31T17:02:07.270573-05:00",
+  "fetched_at": "2026-12-31T21:04:57.787492-05:00",
   "fred": {
     "DGS30": {
       "available": true,
@@ -88,41 +88,41 @@
     "CL=F": {
       "available": true,
       "date": "2026-12-31",
-      "last": 80.63,
-      "pct_1d": 5.59
+      "last": 80.64,
+      "pct_1d": 5.61
     },
     "BZ=F": {
       "available": true,
       "date": "2026-12-31",
-      "last": 90.16,
-      "pct_1d": 3.6
+      "last": 90.26,
+      "pct_1d": 3.71
     },
     "GC=F": {
       "available": true,
       "date": "2026-12-31",
-      "last": 3584.8,
-      "pct_1d": 1.45
+      "last": 3588.9,
+      "pct_1d": 1.56
     },
     "DXY": {
       "available": true,
       "date": "2026-12-31",
       "source": "DX-Y.NYB",
-      "pct_1d": 0.44,
-      "pct_1m": 2.63
+      "pct_1d": 0.42,
+      "pct_1m": 2.6
     }
   },
   "futures": {
     "ES=F": {
       "available": true,
       "date": "2026-12-31",
-      "last": 7313.75,
-      "pct_1d": -1.05
+      "last": 7306.0,
+      "pct_1d": -1.16
     },
     "NQ=F": {
       "available": true,
       "date": "2026-12-31",
-      "last": 27500.75,
-      "pct_1d": -1.14
+      "last": 27471.0,
+      "pct_1d": -1.25
     }
   },
   "finviz_futures_tape": {
@@ -525,9 +525,9 @@
       "per_index": {
         "FTSE": {
           "available": true,
-          "date": "2026-12-31",
-          "last": 10960.29,
-          "pct_1d": 0.11
+          "date": "2026-12-30",
+          "last": 10948.6,
+          "pct_1d": 0.03
         },
         "DAX": {
           "available": true,
@@ -537,9 +537,9 @@
         },
         "CAC": {
           "available": true,
-          "date": "2026-12-31",
-          "last": 8377.92,
-          "pct_1d": -0.32
+          "date": "2026-12-30",
+          "last": 8405.01,
+          "pct_1d": 0.11
         },
         "EuroStoxx50": {
           "available": true,
@@ -548,7 +548,7 @@
           "pct_1d": -0.17
         }
       },
-      "composite_avg": -0.01
+      "composite_avg": 0.08
     }
   },
   "etf_premarket": {},
