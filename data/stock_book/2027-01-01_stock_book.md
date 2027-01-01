@@ -1,6 +1,6 @@
 # Stock book — 2027-01-01
 
-_Generated 2027-01-01T13:42:40.910564-05:00_
+_Generated 2027-01-01T14:06:23.488367-05:00_
 
 This file is the **human read** of one run. CSV/JSON next to it are the machine files.
 
@@ -51,20 +51,20 @@ Decision domains: **MKT · parent · child · company · setup · flow**. Measur
 | # | Ticker | Domains | Lane | Company / group | Decision |
 |---:|--------|---------|------|-----------------|----------|
 | 1 | **IAG** | 🟡🟡🟡🟡🟡🟢 | blocked | no direct company event; Gold +0.0% d1 / +0.0% 1w / +0.0% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=YELLOW/rel=YELLOW; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 2 | **ZIP** | 🟡🟡🟡🟡🟡🟢 | blocked | no direct company event; Internet Content & Information +0.0% d1 / +0.0% 1w / +0.0% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=YELLOW/rel=YELLOW; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 3 | **FRSH** | 🟡🟡🟡🟡🟡🟢 | blocked | no direct company event; Software - Application +0.0% d1 / +0.0% 1w / +0.0% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=YELLOW/rel=YELLOW; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 2 | **FRSH** | 🟡🟡🟡🟡🟡🟢 | blocked | no direct company event; Software - Application +0.0% d1 / +0.0% 1w / +0.0% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=YELLOW/rel=YELLOW; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 3 | **ECHO** | 🟡🟡🟡🟡🟡🟢 | blocked | no direct company event; Telecom Services +0.0% d1 / +0.0% 1w / +0.0% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=YELLOW/rel=YELLOW; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
 | 4 | **GEVO** | 🟡🟡🟡🟡🟡🟢 | blocked | no direct company event; Specialty Chemicals +0.0% d1 / +0.0% 1w / +0.0% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=YELLOW/rel=YELLOW; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 5 | **ECHO** | 🟡🟡🟡🟡🟡🟢 | blocked | no direct company event; Telecom Services +0.0% d1 / +0.0% 1w / +0.0% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=YELLOW/rel=YELLOW; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 5 | **ZIP** | 🟡🟡🟡🟡🟡🟢 | blocked | no direct company event; Internet Content & Information +0.0% d1 / +0.0% 1w / +0.0% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=YELLOW/rel=YELLOW; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
 | 6 | **POWW** | 🟡🟡🟡🟡🟡🟢 | blocked | no direct company event; Aerospace & Defense +0.0% d1 / +0.0% 1w / +0.0% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=YELLOW/rel=YELLOW; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 7 | **BUR** | 🟡🟡🟡🟡🟡🟢 | blocked | no direct company event; Asset Management +0.0% d1 / +0.0% 1w / +0.0% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=YELLOW/rel=YELLOW; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 7 | **CVLT** | 🟡🟡🟡🟡🟡🟢 | blocked | no direct company event; Software - Application +0.0% d1 / +0.0% 1w / +0.0% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=YELLOW/rel=YELLOW; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
 | 8 | **CRCL** | 🟡🟡🟡🟡🟡🟢 | blocked | no direct company event; Capital Markets +0.0% d1 / +0.0% 1w / +0.0% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=YELLOW/rel=YELLOW; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 9 | **CVLT** | 🟡🟡🟡🟡🟡🟢 | blocked | no direct company event; Software - Application +0.0% d1 / +0.0% 1w / +0.0% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=YELLOW/rel=YELLOW; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 10 | **TTI** | 🟡🟡🟡🟡🟡🟢 | blocked | no direct company event; Oil & Gas Equipment & Services +0.0% d1 / +0.0% 1w / +0.0% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=YELLOW/rel=YELLOW; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 9 | **BUR** | 🟡🟡🟡🟡🟡🟢 | blocked | no direct company event; Asset Management +0.0% d1 / +0.0% 1w / +0.0% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=YELLOW/rel=YELLOW; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 10 | **NVDA** | 🟡🟡🟡🟡🟡🟢 | blocked | no direct company event; Semiconductors +0.0% d1 / +0.0% 1w / +0.0% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=YELLOW/rel=YELLOW; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
 | 11 | **FTAI** | 🟡🟡🟡🟡🟡🟢 | blocked | no direct company event; Aerospace & Defense +0.0% d1 / +0.0% 1w / +0.0% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=YELLOW/rel=YELLOW; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 12 | **NXT** | 🟡🟡🟡🟡🟡🟢 | blocked | no direct company event; Solar +0.0% d1 / +0.0% 1w / +0.0% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=YELLOW/rel=YELLOW; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 12 | **ABX** | 🟡🟡🟡🟡🟡🟢 | blocked | no direct company event; Insurance - Life +0.0% d1 / +0.0% 1w / +0.0% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=YELLOW/rel=YELLOW; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
 | 13 | **AMBP** | 🟡🟡🟡🟡🟡🟢 | blocked | no direct company event; Packaging & Containers +0.0% d1 / +0.0% 1w / +0.0% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=YELLOW/rel=YELLOW; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 14 | **ABX** | 🟡🟡🟡🟡🟡🟢 | blocked | no direct company event; Insurance - Life +0.0% d1 / +0.0% 1w / +0.0% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=YELLOW/rel=YELLOW; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
-| 15 | **TDAY** | 🟡🟡🟡🟡🟡🟢 | blocked | no direct company event; Publishing +0.0% d1 / +0.0% 1w / +0.0% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=YELLOW/rel=YELLOW; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 14 | **NXT** | 🟡🟡🟡🟡🟡🟢 | blocked | no direct company event; Solar +0.0% d1 / +0.0% 1w / +0.0% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=YELLOW/rel=YELLOW; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
+| 15 | **TTI** | 🟡🟡🟡🟡🟡🟢 | blocked | no direct company event; Oil & Gas Equipment & Services +0.0% d1 / +0.0% 1w / +0.0% vs parent | BLOCK BUY — setup YELLOW / market=YELLOW; parent=YELLOW; child=YELLOW/rel=YELLOW; company=YELLOW(0.00); setup=YELLOW; flow=GREEN |
 
 ### Bear decisions
 
@@ -74,13 +74,13 @@ Decision domains: **MKT · parent · child · company · setup · flow**. Measur
 | 2 | **LINE** | 🟡🟡🟡🟡🔴🔴 | REIT - Industrial | SELL/AVOID — market=YELLOW; red domains=setup,flow |
 | 3 | **WHR** | 🟡🟡🟡🟡🔴🔴 | Furnishings, Fixtures & Appliances | SELL/AVOID — market=YELLOW; red domains=setup,flow |
 | 4 | **OPEN** | 🟡🟡🟡🟡🔴🔴 | Real Estate Services | SELL/AVOID — market=YELLOW; red domains=setup,flow |
-| 5 | **WOLF** | 🟡🟡🟡🟡🔴🔴 | Semiconductors | SELL/AVOID — market=YELLOW; red domains=setup,flow |
+| 5 | **HTZ** | 🟡🟡🟡🟡🔴🔴 | Rental & Leasing Services | SELL/AVOID — market=YELLOW; red domains=setup,flow |
 | 6 | **SECZ** | 🟡🟡🟡🟡🔴🔴 | Software - Application | SELL/AVOID — market=YELLOW; red domains=setup,flow |
-| 7 | **HTZ** | 🟡🟡🟡🟡🔴🔴 | Rental & Leasing Services | SELL/AVOID — market=YELLOW; red domains=setup,flow |
+| 7 | **WOLF** | 🟡🟡🟡🟡🔴🔴 | Semiconductors | SELL/AVOID — market=YELLOW; red domains=setup,flow |
 | 8 | **BBAI** | 🟡🟡🟡🟡🔴🔴 | Information Technology Services | SELL/AVOID — market=YELLOW; red domains=setup,flow |
 | 9 | **RZLV** | 🟡🟡🟡🟡🔴🔴 | Software - Infrastructure | SELL/AVOID — market=YELLOW; red domains=setup,flow |
-| 10 | **FLNC** | 🟡🟡🟡🟡🔴🔴 | Electrical Equipment & Parts | SELL/AVOID — market=YELLOW; red domains=setup,flow |
-| 11 | **PLAY** | 🟡🟡🟡🟡🔴🔴 | Leisure | SELL/AVOID — market=YELLOW; red domains=setup,flow |
+| 10 | **PLAY** | 🟡🟡🟡🟡🔴🔴 | Leisure | SELL/AVOID — market=YELLOW; red domains=setup,flow |
+| 11 | **FLNC** | 🟡🟡🟡🟡🔴🔴 | Electrical Equipment & Parts | SELL/AVOID — market=YELLOW; red domains=setup,flow |
 | 12 | **INDI** | 🟡🟡🟡🟡🔴🔴 | Semiconductors | SELL/AVOID — market=YELLOW; red domains=setup,flow |
 | 13 | **FCEL** | 🟡🟡🟡🟡🔴🔴 | Electrical Equipment & Parts | SELL/AVOID — market=YELLOW; red domains=setup,flow |
 | 14 | **ENPH** | 🟡🟡🟡🟡🔴🔴 | Solar | SELL/AVOID — market=YELLOW; red domains=setup,flow |
@@ -166,9 +166,9 @@ _no names passed the BUY mask_
 - **LINE** (mid, Real Estate, $7.2B) score -0.120. SELL/AVOID — market=YELLOW; red domains=setup,flow
 - **WHR** (small, Consumer Cyclical, $1.5B) score -0.120. SELL/AVOID — market=YELLOW; red domains=setup,flow
 - **OPEN** (small, Real Estate, $1.0B) score -0.120. SELL/AVOID — market=YELLOW; red domains=setup,flow
-- **WOLF** (small, Technology, $1.0B) score -0.120. SELL/AVOID — market=YELLOW; red domains=setup,flow
-- **SECZ** (small, Technology, $984M) score -0.120. SELL/AVOID — market=YELLOW; red domains=setup,flow
 - **HTZ** (small, Industrials, $339M) score -0.120. SELL/AVOID — market=YELLOW; red domains=setup,flow
+- **SECZ** (small, Technology, $984M) score -0.120. SELL/AVOID — market=YELLOW; red domains=setup,flow
+- **WOLF** (small, Technology, $1.0B) score -0.120. SELL/AVOID — market=YELLOW; red domains=setup,flow
 - **BBAI** (small, Technology, $867M) score -0.120. SELL/AVOID — market=YELLOW; red domains=setup,flow
 
 ## 3d BUY (compact — same names, different weights)
@@ -209,8 +209,8 @@ _no names passed the BUY mask_
 - **LEN** (large, Consumer Cyclical, $18.5B) score -0.877. join=-0.99; mid_opp=+0.11; cond=neutral; lane=blocked; blocked=setup RED; flow RED; legacy region red; v2 domain region red
 - **FISV** (large, Technology, $29.1B) score -0.874. join=-0.95; 🔵; cond=neutral; lane=blocked; blocked=setup YELLOW
 - **ANT** (mega, Technology, $1558.1B) score -0.869. join=-0.65; cond=neutral; lane=blocked; blocked=setup YELLOW; flow RED; legacy region red
-- **BSBR** (large, Financial, $18.0B) score -0.867. join=-0.98; mid_opp=+0.11; cond=neutral; lane=blocked; blocked=setup RED
 - **ASTS** (large, Technology, $10.7B) score -0.867. join=-0.98; mid_opp=+0.11; cond=neutral; lane=blocked; blocked=setup RED; flow RED; legacy region red; v2 domain region red
+- **BSBR** (large, Financial, $18.0B) score -0.867. join=-0.98; mid_opp=+0.11; cond=neutral; lane=blocked; blocked=setup RED
 - **NTSK** (large, Technology, $14.4B) score -0.867. join=-0.70; cond=neutral; lane=blocked; blocked=setup YELLOW; flow RED; legacy region red
 - **SNOW** (large, Technology, $101.6B) score -0.866. join=-0.82; cond=neutral; lane=blocked; blocked=setup YELLOW; flow RED; legacy region red
 - **APO** (large, Financial, $69.6B) score -0.865. join=-0.93; mid_opp=+0.07; cond=neutral; lane=blocked; blocked=setup YELLOW
