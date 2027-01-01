@@ -1,50 +1,50 @@
 {
   "stage": "outcome",
-  "fetched_at": "2026-12-30T21:20:22.922673-05:00",
+  "fetched_at": "2026-12-31T21:02:45.137577-05:00",
   "fred": {
     "DGS30": {
       "available": true,
-      "date": "2026-12-29",
-      "current": 5.46,
-      "delta_1d": 0.02,
-      "delta_1w": 0.05,
-      "delta_1m": 0.13
+      "date": "2026-12-30",
+      "current": 5.47,
+      "delta_1d": 0.01,
+      "delta_1w": 0.06,
+      "delta_1m": 0.16
     },
     "DGS10": {
       "available": true,
-      "date": "2026-12-29",
-      "current": 5.07,
-      "delta_1d": 0.03,
-      "delta_1w": 0.05,
+      "date": "2026-12-30",
+      "current": 5.06,
+      "delta_1d": -0.01,
+      "delta_1w": 0.04,
       "delta_1m": 0.13
     },
     "DFII10": {
       "available": true,
-      "date": "2026-12-29",
-      "current": 2.89,
-      "delta_1d": 0.02,
-      "delta_1w": 0.02,
-      "delta_1m": 0.1
+      "date": "2026-12-30",
+      "current": 2.9,
+      "delta_1d": 0.01,
+      "delta_1w": 0.04,
+      "delta_1m": 0.12
     },
     "BAMLH0A0HYM2": {
       "available": true,
-      "date": "2026-12-29",
-      "current": 3.51,
-      "delta_1d": -0.01,
-      "delta_1w": -0.06,
-      "delta_1m": -0.17
+      "date": "2026-12-30",
+      "current": 3.56,
+      "delta_1d": 0.05,
+      "delta_1w": -0.02,
+      "delta_1m": -0.04
     },
     "SOFR": {
       "available": true,
-      "date": "2026-12-29",
-      "current": 4.21,
+      "date": "2026-12-30",
+      "current": 4.2,
       "delta_1d": -0.01,
-      "delta_1w": 0.04,
-      "delta_1m": 0.23
+      "delta_1w": 0.03,
+      "delta_1m": 0.17
     },
     "IORB": {
       "available": true,
-      "date": "2026-12-31",
+      "date": "2027-01-04",
       "current": 4.15,
       "delta_1d": 0.0,
       "delta_1w": 0.0,
@@ -52,77 +52,77 @@
     },
     "RRPONTSYD": {
       "available": true,
-      "date": "2026-12-30",
-      "current": 0.6,
-      "delta_1d": -0.125,
-      "delta_1w": 0.338,
-      "delta_1m": 0.358
+      "date": "2026-12-31",
+      "current": 22.276,
+      "delta_1d": 21.676,
+      "delta_1w": 20.861,
+      "delta_1m": 21.706
     },
     "USEPUINDXD": {
       "available": true,
-      "date": "2026-12-29",
-      "current": 978.91,
-      "delta_1d": 352.75,
-      "delta_1w": 635.3,
-      "delta_1m": 687.47
+      "date": "2026-12-30",
+      "current": 851.82,
+      "delta_1d": 44.01,
+      "delta_1w": 411.42,
+      "delta_1m": 485.48
     }
   },
   "vix": {
     "vix": {
-      "date": "2026-12-30",
-      "current": 16.82,
-      "delta_1d": 1.27,
-      "delta_1w": -0.53
+      "date": "2026-12-31",
+      "current": 17.69,
+      "delta_1d": 0.87,
+      "delta_1w": 2.01
     },
     "vix3m": {
-      "date": "2026-12-30",
-      "current": 19.12,
+      "date": "2026-12-31",
+      "current": 19.8,
       "source": "^VIX3M"
     },
-    "ratio": 0.88,
+    "ratio": 0.893,
     "ratio_source": "vix/vix3m",
-    "vix_ma20": 19.9,
-    "ratio_ma20": 0.845
+    "vix_ma20": 19.87,
+    "ratio_ma20": 0.89
   },
   "commodities_fx": {
     "CL=F": {
       "available": true,
-      "date": "2026-12-30",
-      "last": 78.49,
-      "pct_1d": -0.56
+      "date": "2026-12-31",
+      "last": 80.64,
+      "pct_1d": 5.61
     },
     "BZ=F": {
       "available": true,
-      "date": "2026-12-30",
-      "last": 86.5,
-      "pct_1d": -3.21
+      "date": "2026-12-31",
+      "last": 90.26,
+      "pct_1d": 3.71
     },
     "GC=F": {
       "available": true,
-      "date": "2026-12-30",
-      "last": 3541.7,
-      "pct_1d": -0.63
+      "date": "2026-12-31",
+      "last": 3588.9,
+      "pct_1d": 1.56
     },
     "DXY": {
       "available": true,
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "source": "DX-Y.NYB",
-      "pct_1d": 0.22,
-      "pct_1m": 2.54
+      "pct_1d": 0.42,
+      "pct_1m": 2.6
     }
   },
   "futures": {
     "ES=F": {
       "available": true,
-      "date": "2026-12-30",
-      "last": 7381.25,
-      "pct_1d": -0.99
+      "date": "2026-12-31",
+      "last": 7306.0,
+      "pct_1d": -1.16
     },
     "NQ=F": {
       "available": true,
-      "date": "2026-12-30",
-      "last": 27790.25,
-      "pct_1d": -0.82
+      "date": "2026-12-31",
+      "last": 27471.0,
+      "pct_1d": -1.25
     }
   },
   "finviz_futures_tape": {
@@ -490,72 +490,72 @@
       "per_index": {
         "Nikkei": {
           "available": true,
-          "date": "2026-12-29",
-          "last": 60755.81,
-          "pct_1d": 1.35
+          "date": "2026-12-30",
+          "last": 61060.46,
+          "pct_1d": 0.5
         },
         "Hang Seng": {
           "available": true,
-          "date": "2026-12-31",
-          "last": 22601.19,
-          "pct_1d": 0.47
+          "date": "2026-12-30",
+          "last": 22723.81,
+          "pct_1d": 1.01
         },
         "Shanghai": {
           "available": true,
-          "date": "2026-12-31",
-          "last": 3578.82,
-          "pct_1d": 0.46
+          "date": "2026-12-30",
+          "last": 3583.57,
+          "pct_1d": 0.59
         },
         "Kospi": {
           "available": true,
-          "date": "2026-12-29",
-          "last": 5238.44,
-          "pct_1d": 1.93
+          "date": "2026-12-30",
+          "last": 5177.8,
+          "pct_1d": -1.16
         },
         "ASX200": {
           "available": true,
           "date": "2026-12-31",
-          "last": 8982.1,
-          "pct_1d": -1.06
+          "last": 8994.5,
+          "pct_1d": -0.9
         }
       },
-      "composite_avg": 0.63
+      "composite_avg": 0.01
     },
     "europe": {
       "per_index": {
         "FTSE": {
           "available": true,
-          "date": "2026-12-29",
-          "last": 10945.5,
-          "pct_1d": 0.07
+          "date": "2026-12-30",
+          "last": 10948.6,
+          "pct_1d": 0.03
         },
         "DAX": {
           "available": true,
-          "date": "2026-12-29",
-          "last": 26493.64,
-          "pct_1d": 0.15
+          "date": "2026-12-30",
+          "last": 26585.06,
+          "pct_1d": 0.35
         },
         "CAC": {
           "available": true,
-          "date": "2026-12-29",
-          "last": 8396.09,
-          "pct_1d": -0.06
+          "date": "2026-12-30",
+          "last": 8405.01,
+          "pct_1d": 0.11
         },
         "EuroStoxx50": {
           "available": true,
-          "date": "2026-12-29",
-          "last": 6296.88,
-          "pct_1d": 0.1
+          "date": "2026-12-31",
+          "last": 6300.81,
+          "pct_1d": -0.17
         }
       },
-      "composite_avg": 0.07
+      "composite_avg": 0.08
     }
   },
   "etf_premarket": {},
   "yield_spx_corr": {
     "available": true,
-    "corr_5d": 0.201,
-    "window": "2026-12-22..2026-12-30"
+    "corr_5d": -0.496,
+    "window": "2026-12-23..2026-12-31"
   },
   "fear_greed": {
     "available": false,
