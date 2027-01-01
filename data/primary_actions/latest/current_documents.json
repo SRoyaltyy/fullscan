@@ -1,5 +1,29 @@
 [
   {
+    "title": "Weekly schedule of President António Costa",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2027/01/01/weekly-schedule-of-president-antonio-costa/",
+    "native_id": "153906",
+    "published_at": "2027-01-01T15:00:00+00:00",
+    "published_raw": "2027-01-01T16:00:00+01:00",
+    "summary": "Weekly schedule of President António Costa, 4-10 January 2027.",
+    "source_metadata": {
+      "document_type": "official_announcement",
+      "document_stage": "requires_semantic_review",
+      "concrete_public_action": null,
+      "classification_status": "source_metadata_only; semantic action verdict not inferred",
+      "issuer": "Council of the European Union",
+      "jurisdiction": "EU",
+      "family": "sanctions_and_legislation"
+    },
+    "primary_source_id": "eu-council-9d9e9444da",
+    "n": 19477,
+    "first_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "source_ids": [
+      "eu-council-9d9e9444da"
+    ]
+  },
+  {
     "title": "H. Rept. 119-912",
     "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt912",
     "native_id": "CRPT-119hrpt912",
@@ -8562,7 +8586,7 @@
     "primary_source_id": "eu-commission-07d4f58ccf",
     "n": 19476,
     "first_seen": "2027-01-01T08:25:14.392251+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "eu-commission-07d4f58ccf"
     ]
@@ -8586,7 +8610,7 @@
     "primary_source_id": "us-white-house-0691096d16",
     "n": 19472,
     "first_seen": "2027-01-01T08:25:14.392251+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "us-white-house-0691096d16"
     ]
@@ -8610,7 +8634,7 @@
     "primary_source_id": "us-white-house-0691096d16",
     "n": 19473,
     "first_seen": "2027-01-01T08:25:14.392251+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "us-white-house-0691096d16"
     ]
@@ -8634,7 +8658,7 @@
     "primary_source_id": "us-white-house-0691096d16",
     "n": 19474,
     "first_seen": "2027-01-01T08:25:14.392251+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "us-white-house-0691096d16"
     ]
@@ -11039,7 +11063,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 3303,
     "first_seen": "2026-10-16T10:36:18.842579+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -11087,7 +11111,7 @@
     "primary_source_id": "us-fda-5696b24295",
     "n": 1394,
     "first_seen": "2026-10-15T10:17:11.133023+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "us-fda-5696b24295"
     ]
@@ -11111,7 +11135,7 @@
     "primary_source_id": "us-fda-5696b24295",
     "n": 18726,
     "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "us-fda-5696b24295"
     ]
@@ -11135,7 +11159,7 @@
     "primary_source_id": "us-fda-5696b24295",
     "n": 19127,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "us-fda-5696b24295"
     ]
@@ -11351,7 +11375,7 @@
     "primary_source_id": "us-dol-99f477805a",
     "n": 19138,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "us-dol-99f477805a"
     ]
@@ -11957,7 +11981,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 18998,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -11986,7 +12010,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 18999,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -12010,7 +12034,7 @@
     "primary_source_id": "ch-snb-b0f42db828",
     "n": 19153,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "ch-snb-b0f42db828"
     ]
@@ -12034,7 +12058,7 @@
     "primary_source_id": "ch-snb-b0f42db828",
     "n": 19152,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "ch-snb-b0f42db828"
     ]
@@ -12418,7 +12442,7 @@
     "primary_source_id": "us-white-house-0691096d16",
     "n": 18976,
     "first_seen": "2026-12-31T07:58:32.920831+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "us-white-house-0691096d16"
     ]
@@ -12442,7 +12466,7 @@
     "primary_source_id": "us-white-house-0691096d16",
     "n": 18977,
     "first_seen": "2026-12-31T07:58:32.920831+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "us-white-house-0691096d16"
     ]
@@ -12466,7 +12490,7 @@
     "primary_source_id": "us-white-house-0691096d16",
     "n": 18978,
     "first_seen": "2026-12-31T07:58:32.920831+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "us-white-house-0691096d16"
     ]
@@ -12514,7 +12538,7 @@
     "primary_source_id": "us-fda-5696b24295",
     "n": 19128,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "us-fda-5696b24295"
     ]
@@ -12538,7 +12562,7 @@
     "primary_source_id": "us-fda-5696b24295",
     "n": 19129,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "us-fda-5696b24295"
     ]
@@ -12586,7 +12610,7 @@
     "primary_source_id": "us-fda-2cdcdcca63",
     "n": 19126,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "us-fda-2cdcdcca63"
     ]
@@ -12610,7 +12634,7 @@
     "primary_source_id": "us-ustr-index",
     "n": 19475,
     "first_seen": "2027-01-01T08:25:14.392251+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "us-ustr-index"
     ]
@@ -12634,7 +12658,7 @@
     "primary_source_id": "io-bis-140216a5b6",
     "n": 19158,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "io-bis-140216a5b6"
     ]
@@ -12658,7 +12682,7 @@
     "primary_source_id": "io-bis-140216a5b6",
     "n": 19157,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "io-bis-140216a5b6"
     ]
@@ -12682,7 +12706,7 @@
     "primary_source_id": "io-bis-140216a5b6",
     "n": 19156,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "io-bis-140216a5b6"
     ]
@@ -12706,7 +12730,7 @@
     "primary_source_id": "io-bis-140216a5b6",
     "n": 19155,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "io-bis-140216a5b6"
     ]
@@ -12730,7 +12754,7 @@
     "primary_source_id": "io-bis-140216a5b6",
     "n": 19154,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "io-bis-140216a5b6"
     ]
@@ -12755,7 +12779,7 @@
     "primary_source_id": "hk-hkma-public-press",
     "n": 18997,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "hk-hkma-public-press"
     ]
@@ -12780,7 +12804,7 @@
     "primary_source_id": "hk-hkma-public-press",
     "n": 18996,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "hk-hkma-public-press"
     ]
@@ -12805,7 +12829,7 @@
     "primary_source_id": "hk-hkma-public-press",
     "n": 18995,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "hk-hkma-public-press"
     ]
@@ -12830,7 +12854,7 @@
     "primary_source_id": "hk-hkma-public-press",
     "n": 18994,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "hk-hkma-public-press"
     ]
@@ -12855,7 +12879,7 @@
     "primary_source_id": "hk-hkma-public-press",
     "n": 18993,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "hk-hkma-public-press"
     ]
@@ -13815,7 +13839,7 @@
     "primary_source_id": "us-fed-a12cd46677",
     "n": 18904,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "us-fed-97656cefc7",
       "us-fed-a12cd46677"
@@ -13840,7 +13864,7 @@
     "primary_source_id": "us-white-house-0691096d16",
     "n": 18885,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "us-white-house-0691096d16"
     ]
@@ -13864,7 +13888,7 @@
     "primary_source_id": "us-sec-2476f14c28",
     "n": 18979,
     "first_seen": "2026-12-31T07:58:32.920831+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "us-sec-2476f14c28"
     ]
@@ -13888,7 +13912,7 @@
     "primary_source_id": "us-occ-6f63126133",
     "n": 18905,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "us-occ-6f63126133"
     ]
@@ -14659,7 +14683,7 @@
     "primary_source_id": "us-dol-99f477805a",
     "n": 18910,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "us-dol-99f477805a"
     ]
@@ -14683,7 +14707,7 @@
     "primary_source_id": "us-dol-99f477805a",
     "n": 18909,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "us-dol-99f477805a"
     ]
@@ -14707,7 +14731,7 @@
     "primary_source_id": "us-dol-99f477805a",
     "n": 18908,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "us-dol-99f477805a"
     ]
@@ -15098,7 +15122,7 @@
     "primary_source_id": "uk-govuk-product_safety_alert_report_recall",
     "n": 18854,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "uk-govuk-product_safety_alert_report_recall"
     ]
@@ -15127,7 +15151,7 @@
     "primary_source_id": "uk-govuk-product_safety_alert_report_recall",
     "n": 18855,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "uk-govuk-product_safety_alert_report_recall"
     ]
@@ -15156,7 +15180,7 @@
     "primary_source_id": "uk-govuk-product_safety_alert_report_recall",
     "n": 18856,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "uk-govuk-product_safety_alert_report_recall"
     ]
@@ -15185,7 +15209,7 @@
     "primary_source_id": "uk-govuk-product_safety_alert_report_recall",
     "n": 18857,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "uk-govuk-product_safety_alert_report_recall"
     ]
@@ -15214,7 +15238,7 @@
     "primary_source_id": "uk-govuk-product_safety_alert_report_recall",
     "n": 18858,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "uk-govuk-product_safety_alert_report_recall"
     ]
@@ -15243,7 +15267,7 @@
     "primary_source_id": "uk-govuk-product_safety_alert_report_recall",
     "n": 18859,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "uk-govuk-product_safety_alert_report_recall"
     ]
@@ -15272,7 +15296,7 @@
     "primary_source_id": "uk-govuk-product_safety_alert_report_recall",
     "n": 18860,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "uk-govuk-product_safety_alert_report_recall"
     ]
@@ -15301,7 +15325,7 @@
     "primary_source_id": "uk-govuk-product_safety_alert_report_recall",
     "n": 18861,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "uk-govuk-product_safety_alert_report_recall"
     ]
@@ -15330,7 +15354,7 @@
     "primary_source_id": "uk-govuk-product_safety_alert_report_recall",
     "n": 18862,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "uk-govuk-product_safety_alert_report_recall"
     ]
@@ -15378,7 +15402,7 @@
     "primary_source_id": "de-bundesbank-027ac4024f",
     "n": 18923,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "de-bundesbank-027ac4024f"
     ]
@@ -15402,7 +15426,7 @@
     "primary_source_id": "de-bundesbank-027ac4024f",
     "n": 18924,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "de-bundesbank-027ac4024f"
     ]
@@ -15426,7 +15450,7 @@
     "primary_source_id": "no-norges-5079edc79e",
     "n": 18922,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "no-norges-5079edc79e"
     ]
@@ -15450,7 +15474,7 @@
     "primary_source_id": "eu-ecb-fb5fd59aed",
     "n": 18916,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "eu-ecb-fb5fd59aed"
     ]
@@ -15498,7 +15522,7 @@
     "primary_source_id": "de-bundesbank-027ac4024f",
     "n": 18925,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "de-bundesbank-027ac4024f"
     ]
@@ -15527,7 +15551,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 6834,
     "first_seen": "2026-10-27T18:43:32.673853+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -15551,7 +15575,7 @@
     "primary_source_id": "us-fda-5696b24295",
     "n": 18907,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "us-fda-5696b24295"
     ]
@@ -15575,7 +15599,7 @@
     "primary_source_id": "jp-boj-d488538690",
     "n": 18851,
     "first_seen": "2026-12-30T07:56:42.562919+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "jp-boj-d488538690"
     ]
@@ -15624,7 +15648,7 @@
     "primary_source_id": "hk-hkma-public-press",
     "n": 18853,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "hk-hkma-public-press"
     ]
@@ -15649,7 +15673,7 @@
     "primary_source_id": "hk-hkma-public-press",
     "n": 18852,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "hk-hkma-public-press"
     ]
@@ -15673,7 +15697,7 @@
     "primary_source_id": "eu-commission-07d4f58ccf",
     "n": 18915,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "eu-commission-07d4f58ccf"
     ]
@@ -15697,7 +15721,7 @@
     "primary_source_id": "eu-commission-07d4f58ccf",
     "n": 18914,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "eu-commission-07d4f58ccf"
     ]
@@ -15721,7 +15745,7 @@
     "primary_source_id": "eu-commission-07d4f58ccf",
     "n": 18913,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "eu-commission-07d4f58ccf"
     ]
@@ -15745,7 +15769,7 @@
     "primary_source_id": "eu-commission-07d4f58ccf",
     "n": 18912,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "eu-commission-07d4f58ccf"
     ]
@@ -15769,7 +15793,7 @@
     "primary_source_id": "eu-commission-07d4f58ccf",
     "n": 18911,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "eu-commission-07d4f58ccf"
     ]
@@ -15798,7 +15822,7 @@
     "primary_source_id": "uk-govuk-government_response",
     "n": 18844,
     "first_seen": "2026-12-30T07:56:42.562919+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "uk-govuk-government_response"
     ]
@@ -15822,1895 +15846,9 @@
     "primary_source_id": "us-occ-6f63126133",
     "n": 18847,
     "first_seen": "2026-12-30T07:56:42.562919+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "us-occ-6f63126133"
-    ]
-  },
-  {
-    "title": "FDA approves drug to reduce triglycerides in adults with familial chylomicronemia syndrome",
-    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-reduce-triglycerides-adults-familial-chylomicronemia-syndrome",
-    "native_id": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-reduce-triglycerides-adults-familial-chylomicronemia-syndrome",
-    "published_at": "2026-12-29T20:35:54+00:00",
-    "published_raw": "Tue, 29 Dec 2026 15:35:54 EST",
-    "summary": "FDA approves drug to reduce triglycerides in adults with familial chylomicronemia syndrome",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 18798,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "Contacts in the Center for Biologics Evaluation & Research (CBER)",
-    "url": "http://www.fda.gov/about-fda/center-biologics-evaluation-and-research-cber/contacts-center-biologics-evaluation-research-cber",
-    "native_id": "http://www.fda.gov/about-fda/center-biologics-evaluation-and-research-cber/contacts-center-biologics-evaluation-research-cber",
-    "published_at": "2026-12-29T20:17:58+00:00",
-    "published_raw": "Tue, 29 Dec 2026 15:17:58 EST",
-    "summary": "List of contact information in the Center for Biologics Evaluation & Research (CBER)",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-03f7703006",
-    "n": 18815,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
-    "source_ids": [
-      "us-fda-03f7703006"
-    ]
-  },
-  {
-    "title": "Registered Outsourcing Facilities",
-    "url": "http://www.fda.gov/drugs/human-drug-compounding/registered-outsourcing-facilities",
-    "native_id": "http://www.fda.gov/drugs/human-drug-compounding/registered-outsourcing-facilities",
-    "published_at": "2026-12-29T19:13:47+00:00",
-    "published_raw": "Tue, 29 Dec 2026 14:13:47 EST",
-    "summary": "Discover FDA's comprehensive list of registered outsourcing facilities engaged in human drug compounding. Get the latest updates, compliance guidelines, and resources to ensure safe, high-quality compounded medications. Explore regulations and stay informed with verified facility details.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 1404,
-    "first_seen": "2026-10-15T10:17:11.133023+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 30, 2026",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283",
-    "published_at": "2026-12-29T19:10:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 19:10:00",
-    "summary": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Wednesday, December 30, 2026, as under: Sl. No. Notified Amount (₹ crore) Tenor (day) Window Timing Date of Reversal 1 1,50,000 14 09:30 AM to 10:00 AM January 13, 2027 (Wednesday) 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 . Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1805",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 18823,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "FDA approves add-on therapy to lower cholesterol among certain high-risk adults",
-    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-add-therapy-lower-cholesterol-among-certain-high-risk-adults",
-    "native_id": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-add-therapy-lower-cholesterol-among-certain-high-risk-adults",
-    "published_at": "2026-12-29T19:05:44+00:00",
-    "published_raw": "Tue, 29 Dec 2026 14:05:44 EST",
-    "summary": "FDA has approved Leqvio (inclisiran) injection as a treatment to be used along with diet and maximally tolerated statin therapy for adults with heterozygous familial hypercholesterolemia (HeFH) or clinical atherosclerotic cardiovascular disease (ASCVD)",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 18799,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "RBI imposes monetary penalty on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Gulbarga, Karnataka",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64282",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64282",
-    "published_at": "2026-12-29T19:05:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 19:05:00",
-    "summary": "The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of ₹15 lakh (Rupees Fifteen lakh only) on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Gulbarga, Karnataka (the bank) for contravention of provisions of Section 31 read with Section 56 of the Banking Regulation Act, 1949 (BR Act). This penalty has been imposed in exercise of powers conferred on RBI under the provisions of Section 47A(1)(c) read with Sections 46(4)(i) and 56 of the BR Act. Based on supervisory findings of contravention of statutory provisions and related correspondence in that regard, a notice was issued to the bank advising it to show cause as to why penalty should not be imposed on it for its failure to comply with the said provisions. After considering the bank’s reply to the notice, additional submissions made by it and oral submissions made during the personal hearing, RBI found that the following charge against the bank was sustained, warranting imposition of monetary penalty: The bank had failed to submit the copies of its accounts and balance-sheet together with the auditor’s report for the Financial Year 2025-26 to RBI within the prescribed timeli",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 18824,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "FDA approves treatment for anemia in adults with rare inherited disorder",
-    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-treatment-anemia-adults-rare-inherited-disorder",
-    "native_id": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-treatment-anemia-adults-rare-inherited-disorder",
-    "published_at": "2026-12-29T19:02:19+00:00",
-    "published_raw": "Tue, 29 Dec 2026 14:02:19 EST",
-    "summary": "notable drug approvals",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 18800,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "RBI imposes monetary penalty on Sree Harihareshwara Urban Co-operative Bank Limited, Harihar, Karnataka",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64281",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64281",
-    "published_at": "2026-12-29T19:00:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 19:00:00",
-    "summary": "The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of ₹10 lakh (Rupees Ten lakh only) on Sree Harihareshwara Urban Co-operative Bank Limited, Harihar, Karnataka (the bank) for contravention of provisions of Section 31 read with Section 56 of the Banking Regulation Act, 1949 (BR Act). This penalty has been imposed in exercise of powers conferred on RBI under the provisions of Section 47A(1)(c) read with Sections 46(4)(i) and 56 of the BR Act. Based on supervisory findings of contravention of statutory provisions and related correspondence in that regard, a notice was issued to the bank advising it to show cause as to why penalty should not be imposed on it for its failure to comply with the said provisions. After considering the bank’s reply to the notice, additional submissions made by it and oral submissions made during the personal hearing, RBI found that the following charge against the bank was sustained, warranting imposition of monetary penalty: The bank had failed to submit the copies of its accounts and balance-sheet together with the auditor’s report for the Financial Year 2025-26 to RBI within the prescribed timeline. The ",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 18825,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
-    "native_id": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
-    "published_at": "2026-12-29T19:00:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 19:00:00 GMT",
-    "summary": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Reserve Board",
-      "jurisdiction": "US",
-      "family": "monetary_operations"
-    },
-    "primary_source_id": "us-fed-a383ca0d09",
-    "n": 18795,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
-    "source_ids": [
-      "us-fed-97656cefc7",
-      "us-fed-a383ca0d09"
-    ]
-  },
-  {
-    "title": "FDA approves drug for adults with rare form of bone marrow disorder",
-    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-adults-rare-form-bone-marrow-disorder",
-    "native_id": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-adults-rare-form-bone-marrow-disorder",
-    "published_at": "2026-12-29T18:59:14+00:00",
-    "published_raw": "Tue, 29 Dec 2026 13:59:14 EST",
-    "summary": "FDA has granted accelerated approval for Vonjo (pacritinib) capsules to treat adults who have a rare form of a bone marrow disorder known as intermediate or high-risk primary or secondary myelofibrosis and who have platelet (blood clotting cells) levels below 50,000/µL.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 18801,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "FDA approves drug for treatment of seizures associated with rare disease in patients two years of age and older",
-    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-treatment-seizures-associated-rare-disease-patients-two-years-age-and-older",
-    "native_id": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-treatment-seizures-associated-rare-disease-patients-two-years-age-and-older",
-    "published_at": "2026-12-29T18:58:12+00:00",
-    "published_raw": "Tue, 29 Dec 2026 13:58:12 EST",
-    "summary": "FDA has granted approval to Ztalmy (ganaxolone) for the treatment of seizures associated with cyclin-dependent kinase-like 5 (CDKL5) deficiency disorder (CDD) in patients 2 years of age and older. This is the first treatment for seizures associated with CDD and the first treatment specifically for C",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 18802,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "FDA Approves Oral Form for the treatment of adults with amyotrophic lateral sclerosis (ALS)",
-    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-oral-form-treatment-adults-amyotrophic-lateral-sclerosis-als",
-    "native_id": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-oral-form-treatment-adults-amyotrophic-lateral-sclerosis-als",
-    "published_at": "2026-12-29T18:56:45+00:00",
-    "published_raw": "Tue, 29 Dec 2026 13:56:45 EST",
-    "summary": "FDA has approved Radicava ORS (edaravone) oral suspension for the treatment of adults with amyotrophic lateral sclerosis (ALS). Radicava ORS is an orally administered version of Radicava, which was originally approved in 2017 as an intravenous (IV) infusion to treat ALS, commonly referred to as Lou",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 18803,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "RBI imposes monetary penalty on Aroodh Jyoti Pattana Sahakara Bank Niyamitha, Athani, Karnataka",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64280",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64280",
-    "published_at": "2026-12-29T18:55:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 18:55:00",
-    "summary": "The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of ₹5 lakh (Rupees Five lakh only) on Aroodh Jyoti Pattana Sahakara Bank Niyamitha, Athani, Karnataka (the bank) for contravention of provisions of Section 31 read with Section 56 of the Banking Regulation Act, 1949 (BR Act). This penalty has been imposed in exercise of powers conferred on RBI under the provisions of Section 47A(1)(c) read with Sections 46(4)(i) and 56 of the BR Act. Based on supervisory findings of contravention of statutory provisions and related correspondence in that regard, a notice was issued to the bank advising it to show cause as to why penalty should not be imposed on it for its failure to comply with the said provisions. After considering the bank’s reply to the notice, additional submissions made by it and oral submissions made during the personal hearing, RBI found that the following charge against the bank was sustained, warranting imposition of monetary penalty: The bank had failed to submit the copies of its accounts and balance-sheet together with the auditor’s report for the Financial Year 2025-26 to RBI within the prescribed timeline. The action i",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 18826,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "February 8, 2027| Peripheral and Central Nervous System Drugs Advisory Committee Meeting Announcement - 02/08/2027",
-    "url": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/february-8-2027-peripheral-and-central-nervous-system-drugs-advisory-committee-meeting-announcement",
-    "native_id": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/february-8-2027-peripheral-and-central-nervous-system-drugs-advisory-committee-meeting-announcement",
-    "published_at": "2026-12-29T18:54:05+00:00",
-    "published_raw": "Tue, 29 Dec 2026 13:54:05 EST",
-    "summary": "This is the February 8, 2027| Peripheral and Central Nervous System Drugs Advisory Committee Meeting Announcement and meeting materials main page.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 16683,
-    "first_seen": "2026-12-16T21:46:31.955574+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "FDA approves treatment for weight management in patients with Bardet-Biedl Syndrome aged 6 or older",
-    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-treatment-weight-management-patients-bardet-biedl-syndrome-aged-6-or-older",
-    "native_id": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-treatment-weight-management-patients-bardet-biedl-syndrome-aged-6-or-older",
-    "published_at": "2026-12-29T18:51:41+00:00",
-    "published_raw": "Tue, 29 Dec 2026 13:51:41 EST",
-    "summary": "The U.S. Food and Drug Administration has approved a supplemental indication for Imcivree (setmelanotide) injection for chronic weight management in adult and pediatric patients 6 years of age and older with obesity due to Bardet-Biedl Syndrome (BBS). Imcivree is the first drug approved specifically",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 18804,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "FDA approves treatment for chronic weight management in pediatric patients aged 12 years and older",
-    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-treatment-chronic-weight-management-pediatric-patients-aged-12-years-and-older",
-    "native_id": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-treatment-chronic-weight-management-pediatric-patients-aged-12-years-and-older",
-    "published_at": "2026-12-29T18:50:27+00:00",
-    "published_raw": "Tue, 29 Dec 2026 13:50:27 EST",
-    "summary": "The U.S. Food and Drug Administration has approved a supplemental indication for Qsymia (phentermine and topiramate extended-release capsules) for chronic weight management in pediatric patients aged 12 years and older who are obese, defined as a body mass index (BMI) of 95th percentile or greater w",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 18805,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "RBI imposes monetary penalty on The Belagavi District Central Co-operative Bank Ltd., Karnataka",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64279",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64279",
-    "published_at": "2026-12-29T18:50:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 18:50:00",
-    "summary": "The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of ₹35 lakh (Rupees Thirty five lakh only) on The Belagavi District Central Co-operative Bank Ltd., Karnataka (the bank) for contravention of provisions of Section 20 read with Section 56 of the Banking Regulation Act, 1949 (BR Act) and non-compliance with certain directions issued by RBI on ‘Exposure to Commercial Real Estate’. This penalty has been imposed in exercise of powers conferred on RBI under the provisions of Section 47A(1)(c) read with Sections 46(4)(i) and 56 of the BR Act. The statutory inspection of the bank was conducted by National Bank for Agriculture and Rural Development (NABARD) with reference to its financial position as on March 31, 2026. Based on supervisory findings of contravention of statutory provisions / non-compliance with RBI directions and related correspondence in that regard, a notice was issued to the bank advising it to show cause as to why penalty should not be imposed on it for its failure to comply with the said provisions / directions. After considering the bank’s reply to the notice and oral submissions made during the personal hearing, RBI f",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 18827,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "FDA approves weekly therapy for adult growth hormone deficiency",
-    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-weekly-therapy-adult-growth-hormone-deficiency",
-    "native_id": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-weekly-therapy-adult-growth-hormone-deficiency",
-    "published_at": "2026-12-29T18:48:35+00:00",
-    "published_raw": "Tue, 29 Dec 2026 13:48:35 EST",
-    "summary": "FDA approved Sogroya (somapacitan) on August 28 for adults with growth hormone deficiency. Sogroya is the first human growth hormone (hGH) therapy that adult patients only take once a week; other FDA-approved hGH formulations for adults with growth hormone deficiency must be administered daily.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 18806,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "FDA approves first treatment for prurigo nodularis",
-    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-first-treatment-prurigo-nodularis",
-    "native_id": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-first-treatment-prurigo-nodularis",
-    "published_at": "2026-12-29T18:47:34+00:00",
-    "published_raw": "Tue, 29 Dec 2026 13:47:34 EST",
-    "summary": "FDA has approved Dupixent (dupilumab) injection for the treatment of adults with prurigo nodularis (PN). This is the first FDA-approved treatment for PN.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 18807,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "FDA’s approval of Veklury (remdesivir) for the treatment of COVID-19—the science of safety and effectiveness",
-    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fdas-approval-veklury-remdesivir-treatment-covid-19-science-safety-and-effectiveness",
-    "native_id": "http://www.fda.gov/drugs/notable-approvals-drugs/fdas-approval-veklury-remdesivir-treatment-covid-19-science-safety-and-effectiveness",
-    "published_at": "2026-12-29T18:46:37+00:00",
-    "published_raw": "Tue, 29 Dec 2026 13:46:37 EST",
-    "summary": "FDA recognizes that patients affected by coronavirus 2019 (COVID-19) are in great need of medicines to treat this disease. To help meet this need, the agency is helping to speed the development of promising therapies through its Coronavirus Treatment Acceleration Program (CTAP).",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 18808,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "FDA approves imaging drug to help identify lung lesions during surgery",
-    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-imaging-drug-help-identify-lung-lesions-during-surgery",
-    "native_id": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-imaging-drug-help-identify-lung-lesions-during-surgery",
-    "published_at": "2026-12-29T18:46:25+00:00",
-    "published_raw": "Tue, 29 Dec 2026 13:46:25 EST",
-    "summary": "FDA approves imaging drug to help identify lung lesions during surgery",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 18809,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "FDA approves drug combination treatment for adults with asthma",
-    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-combination-treatment-adults-asthma",
-    "native_id": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-combination-treatment-adults-asthma",
-    "published_at": "2026-12-29T18:45:30+00:00",
-    "published_raw": "Tue, 29 Dec 2026 13:45:30 EST",
-    "summary": "FDA approves drug combination treatment for adults with asthma",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 18810,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "FDA approves first enzyme replacement therapy for rare alpha-mannosidosis",
-    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-first-enzyme-replacement-therapy-rare-alpha-mannosidosis",
-    "native_id": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-first-enzyme-replacement-therapy-rare-alpha-mannosidosis",
-    "published_at": "2026-12-29T18:44:10+00:00",
-    "published_raw": "Tue, 29 Dec 2026 13:44:10 EST",
-    "summary": "FDA has approved Airsupra (albuterol and budesonide) inhalation aerosol for the as-needed treatment or prevention of bronchoconstriction and to reduce the risk of asthma attacks in patients with asthma 18 years of age and older.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 18811,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "Drugs@FDA Data Files",
-    "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
-    "native_id": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
-    "published_at": "2026-12-29T18:43:42+00:00",
-    "published_raw": "Tue, 29 Dec 2026 13:43:42 EST",
-    "summary": "Drugs@FDA Downloadable Data File in ZIP format, Data Definitions, and Entity Relationship Diagram (ERD)",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 1398,
-    "first_seen": "2026-10-15T10:17:11.133023+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
-    "source_ids": [
-      "us-fda-03f7703006",
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "FDA approves first treatment for disease that causes recurrent inflammation in sac surrounding heart",
-    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-first-treatment-disease-causes-recurrent-inflammation-sac-surrounding-heart",
-    "native_id": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-first-treatment-disease-causes-recurrent-inflammation-sac-surrounding-heart",
-    "published_at": "2026-12-29T18:43:29+00:00",
-    "published_raw": "Tue, 29 Dec 2026 13:43:29 EST",
-    "summary": "Alert",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 18812,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "FDA approves weight management drug for patients aged 12 and older",
-    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-weight-management-drug-patients-aged-12-and-older",
-    "native_id": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-weight-management-drug-patients-aged-12-and-older",
-    "published_at": "2026-12-29T18:43:11+00:00",
-    "published_raw": "Tue, 29 Dec 2026 13:43:11 EST",
-    "summary": "The U.S. Food and Drug Administration has approved Saxenda (liraglutide) for chronic weight management among patients aged 12 and older who are obese.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 18813,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-30T20:16:30.081265+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "FDA approves add-on therapy for patients with genetic form of severely high cholesterol",
-    "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-add-therapy-patients-genetic-form-severely-high-cholesterol-0",
-    "native_id": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-add-therapy-patients-genetic-form-severely-high-cholesterol-0",
-    "published_at": "2026-12-29T18:42:57+00:00",
-    "published_raw": "Tue, 29 Dec 2026 13:42:57 EST",
-    "summary": "FDA has approved Praluent (alirocumab) injection for adult patients with homozygous familial hypercholesterolemia (HoFH), a genetic condition that causes severely high cholesterol",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 18814,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "20262070: MiMedx Group, Inc.; Sanara MedTech Inc.",
-    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20262070",
-    "native_id": "340674 at https://www.ftc.gov",
-    "published_at": "2026-12-29T17:37:35+00:00",
-    "published_raw": "Tue, 29 Dec 2026 17:37:35 +0000",
-    "summary": "20262070: MiMedx Group, Inc.; Sanara MedTech Inc. Date December 22, 2026 hbarber December 29, 2026 | 12:37PM Transaction Number 20262070 Acquiring Party MiMedx Group, Inc. Acquired Party Sanara MedTech Inc. Granting Status Granted Acquired Entities Sanara MedTech Inc.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Trade Commission — HSR Early Termination Notices",
-      "jurisdiction": "US",
-      "family": "competition_and_enforcement"
-    },
-    "primary_source_id": "us-ftc-df73e297e1",
-    "n": 18778,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
-    "source_ids": [
-      "us-ftc-df73e297e1"
-    ]
-  },
-  {
-    "title": "David Lammy - former Deputy Prime Minister, Lord Chancellor and Secretary of State for Justice, Ministry of Justice - advice under the Business Appointment Rules",
-    "url": "https://www.gov.uk/government/publications/david-lammy-former-deputy-prime-minister-lord-chancellor-and-secretary-of-state-for-justice-ministry-of-justice-advice-under-the-business-appointment-",
-    "native_id": "/government/publications/david-lammy-former-deputy-prime-minister-lord-chancellor-and-secretary-of-state-for-justice-ministry-of-justice-advice-under-the-business-appointment-",
-    "published_at": "2026-12-29T17:18:14+00:00",
-    "published_raw": "2026-12-29T17:18:14Z",
-    "document_type": "decision",
-    "issuer": "Independent Adviser on Ministerial Standards",
-    "issuer_ids": [
-      "uk-gov:independent-adviser-on-ministers-interests"
-    ],
-    "summary": "Advice provided to The Rt Hon David Lammy MP, former Deputy Prime Minister, Lord Chancellor and Secretary of State for Justice at the Ministry of Justice, on appointments and employment taken up within two years of leaving office",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Independent Adviser on Ministerial Standards",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 8068,
-    "first_seen": "2026-11-02T22:20:55.750782+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278",
-    "published_at": "2026-12-29T17:10:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 17:10:00",
-    "summary": "The Reserve Bank had issued the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Directions, 2025 (hereafter referred as the ‘Master Directions’), on November 28, 2025 (updated as on April 15, 2026), which inter alia prescribes regulations on opening and closure of branches of Non-Banking Financial Companies (NBFCs). The Reserve Bank has today published the draft Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions, 2026 to amend the regulations pertaining to closure of branches by NBFCs so as to provide operational flexibility and ease of doing business. Consequently, references contained in relevant paragraphs of the Reserve Bank of India (Non-Banking Financial Companies - Acceptance of Public Deposits) Directions, 2025 and the Reserve Bank of India (Housing Finance Companies) Directions, 2025 , shall be updated suitably. The comments on the draft Amendment Directions are invited from the Regulated Entities, and other interested parties till January 19, 2027 . The comments / feedback may be submitted through the link under the ‘Connect 2 Regulate’ Section available on the Reserve Bank’s website or",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 18828,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-30T07:56:42.562919+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "State Government Securities - Full Auction Result",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64277",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64277",
-    "published_at": "2026-12-29T16:50:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 16:50:00",
-    "summary": "The result of the auction of State Government Securities held on December 29, 2026 is as under: (Amount in ₹ Crore) DELHI SGS 2035 DELHI SGS 2041 GOA SGS 2036* KARNATAKA SGS 2040 Notified Amount 500 1000 100 2000 Tenor Re-issue of 7.95% DELHI SGS 2035 issued on 02-DEC-2026 Re-issue of 8.12% DELHI SGS 2041 issued on 04-NOV-2026 Re-issue of 7.63% GOA SGS 2036 issued on 09-SEP-2026 14 -Years Competitive Bids Received (i) No. 28 59 9 97 (ii) Amount 1568.4 4070 210 6890 Cut-off Yield (%) 7.9801 8.0794 8.06 Cut off Price (₹) 99.80 100.33 100 Competitive Bids Accepted (i) No. 8 9 27 (ii) Amount 477.304 961.948 1834.669 Partial Allotment Percentage of Competitive Bids (i) Percentage 89.4324 79.9919 69.5241 (ii) No. 2 4 8 Non - Competitive Bids Received (i) No. 4 6 2 10 (ii) Amount 22.696 38.052 0.089 165.331 Non-Competitive Price (₹) 99.9 100.37 100.09 Non-Competitive Bids Accepted (i) No. 4 6 10 (ii) Amount 22.696 38.052 165.331 Partial Allotment Percentage of Non-Competitive Bids Percentage Weighted Average Yield (%) 7.9643 8.0748 8.0489 Total Allotment Amount 500 1000 0 2000 MADHYA PRADESH SGS 2036 MADHYA PRADESH SGS 2045 # MADHYA PRADESH SGS 2056 MAHARASHTRA SGS 2031 Notified Amount 10",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 18829,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-30T07:56:42.562919+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "What’s New for Biologics",
-    "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
-    "native_id": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
-    "published_at": "2026-12-29T16:43:24+00:00",
-    "published_raw": "Tue, 29 Dec 2026 11:43:24 EST",
-    "summary": "Latest news from the Center for Biologics Evaluation and Research",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-03f7703006",
-    "n": 1413,
-    "first_seen": "2026-10-15T10:17:11.133023+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
-    "source_ids": [
-      "us-fda-03f7703006"
-    ]
-  },
-  {
-    "title": "Vivotif",
-    "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/vivotif",
-    "native_id": "http://www.fda.gov/vaccines-blood-biologics/vaccines/vivotif",
-    "published_at": "2026-12-29T16:35:28+00:00",
-    "published_raw": "Tue, 29 Dec 2026 11:35:28 EST",
-    "summary": "For immunization of adults and children greater than 6 years of age against disease caused by Salmonella typhi.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-03f7703006",
-    "n": 18816,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
-    "source_ids": [
-      "us-fda-03f7703006"
-    ]
-  },
-  {
-    "title": "The Original Sandwich King Issues a Voluntary Recall Due to Undeclared Sesame and Egg Allergens",
-    "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/original-sandwich-king-issues-voluntary-recall-due-undeclared-sesame-and-egg-allergens",
-    "native_id": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/original-sandwich-king-issues-voluntary-recall-due-undeclared-sesame-and-egg-allergens",
-    "published_at": "2026-12-29T16:35:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 11:35:00 EST",
-    "summary": "Chagrin Falls, Ohio (December 28, 2026) – The Original Sandwich King is voluntarily recalling its wholesale subs and sandwiches, sold individually, due to undeclared sesame and egg allergens. This recall has been initiated because the ingredient labels did not state the sesame in the sub rolls or th",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — Food Safety Recalls",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-2cdcdcca63",
-    "n": 18906,
-    "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
-    "source_ids": [
-      "us-fda-2cdcdcca63"
-    ]
-  },
-  {
-    "title": "Cellebration LLC - 723952 - 12/17/2026",
-    "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/cellebration-llc-723952-12172026",
-    "native_id": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/cellebration-llc-723952-12172026",
-    "published_at": "2026-12-29T16:28:20+00:00",
-    "published_raw": "Tue, 29 Dec 2026 11:28:20 EST",
-    "summary": "Deviations/CFR/Regulations for Human Cells, Tissues & Cellular Products (HCT/Ps)",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-03f7703006",
-    "n": 18817,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
-    "source_ids": [
-      "us-fda-03f7703006"
-    ]
-  },
-  {
-    "title": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-    "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0",
-    "native_id": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0",
-    "published_at": "2026-12-29T16:25:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 16:25:00",
-    "summary": "RBI/DOR/2026-27/353 DOR.RAUG.AUT.REC.No.296/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Directions, 2025 ( “Master Direction” ) by consolidating and updating the existing instructions on use of digital channels for providing banking services. In view of the consolidated technological guidelines issued by Department of Supervision, instant instructions are being updated. 2. Accordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified. 3. Short Title and Commencement (1)These Directions shall be called the Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026. (2)These Directions shall be effective immediately . 4. The Amendment Directions shall modify the Master Direction as under: (i) Paragraph 8 of the Master Directio",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-738b09bded",
-    "n": 19146,
-    "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
-    "source_ids": [
-      "in-rbi-738b09bded"
-    ]
-  },
-  {
-    "title": "Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-    "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13813&Mode=0",
-    "native_id": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13813&Mode=0",
-    "published_at": "2026-12-29T16:25:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 16:25:00",
-    "summary": "RBI/DOR/2026-27/354 DOR.RAUG.AUT.REC.No.297/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Directions, 2025 ( “Master Direction” ) by consolidating and updating the existing instructions on use of digital channels for providing banking services. In view of the consolidated technological guidelines issued by Department of Supervision, instant instructions are being updated. 2. Accordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified. 3. Short Title and Commencement (1)These Directions shall be called the Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026. (2)These Directions shall be effective immediately . 4. The Amendment Directions shall modify the Master Direction as under: (i) Paragraph 8 of the Master",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-738b09bded",
-    "n": 19145,
-    "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
-    "source_ids": [
-      "in-rbi-738b09bded"
-    ]
-  },
-  {
-    "title": "Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-    "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13814&Mode=0",
-    "native_id": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13814&Mode=0",
-    "published_at": "2026-12-29T16:25:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 16:25:00",
-    "summary": "RBI/DOR/2026-27/355 DOR.RAUG.AUT.REC.No.298/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Directions, 2025 ( “Master Direction” ) by consolidating and updating the existing instructions on use of digital channels for providing banking services. In view of the consolidated technological guidelines issued by Department of Supervision, instant instructions are being updated. 2. Accordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified. 3. Short Title and Commencement (1)These Directions shall be called the Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026. (2)These Directions shall be effective immediately . 4. The Amendment Directions shall modify the Master Direction as under: (i) Paragraph 8 of the Master Direction shal",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-738b09bded",
-    "n": 19144,
-    "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
-    "source_ids": [
-      "in-rbi-738b09bded"
-    ]
-  },
-  {
-    "title": "Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-    "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13815&Mode=0",
-    "native_id": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13815&Mode=0",
-    "published_at": "2026-12-29T16:25:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 16:25:00",
-    "summary": "RBI/DOR/2026-27/356 DOR.RAUG.AUT.REC.No.299/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Directions, 2025 ( “Master Direction” ) by consolidating and updating the existing instructions on use of digital channels for providing banking services. In view of the consolidated technological guidelines issued by Department of Supervision, instant instructions are being updated. 2. Accordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified. 3. Short Title and Commencement (1)These Directions shall be called the Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026. (2)These Directions shall be effective immediately . 4. The Amendment Directions shall modify the Master Direction as under: (i) Paragraph 8 of the Master Directio",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-738b09bded",
-    "n": 19143,
-    "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
-    "source_ids": [
-      "in-rbi-738b09bded"
-    ]
-  },
-  {
-    "title": "Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-    "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13816&Mode=0",
-    "native_id": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13816&Mode=0",
-    "published_at": "2026-12-29T16:25:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 16:25:00",
-    "summary": "RBI/DOR/2026-27/357 DOR.RAUG.AUT.REC.No.300/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Directions, 2025 (“Master Direction”) by consolidating and updating the existing instructions on use of digital channels for providing banking services. In view of the consolidated technological guidelines issued by Department of Supervision, instant instructions are being updated. 2. Accordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified. 3. Short Title and Commencement (1) These Directions shall be called the Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026. (2) These Directions shall be effective immediately. 4. The Amendment Directions shall modify the Master Direction as under: (i) Paragraph 8 of the Mast",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-738b09bded",
-    "n": 19142,
-    "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
-    "source_ids": [
-      "in-rbi-738b09bded"
-    ]
-  },
-  {
-    "title": "Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-    "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13817&Mode=0",
-    "native_id": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13817&Mode=0",
-    "published_at": "2026-12-29T16:25:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 16:25:00",
-    "summary": "RBI/DOR/2026-27/358 DOR.RAUG.AUT.REC.No.301/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Directions, 2025 ( “Master Direction” ) by consolidating and updating the existing instructions on use of digital channels for providing banking services. In view of the consolidated technological guidelines issued by Department of Supervision, instant instructions are being updated. 2. Accordingly, in exercise of the powers conferred by Section 35A read with Section 56 of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified. 3. Short Title and Commencement (1)These Directions shall be called the Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026. (2)These Directions shall be effective immediately . 4. The Amendment Directions shall modify the Master Direction as ",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-738b09bded",
-    "n": 19141,
-    "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
-    "source_ids": [
-      "in-rbi-738b09bded"
-    ]
-  },
-  {
-    "title": "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-    "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13818&Mode=0",
-    "native_id": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13818&Mode=0",
-    "published_at": "2026-12-29T16:25:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 16:25:00",
-    "summary": "RBI/DOR/2026-27/359 DOR.RAUG.AUT.REC.No.302/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Directions, 2025 (“Master Direction”) by consolidating and updating the existing instructions on use of digital channels for providing banking services. In view of the consolidated technological guidelines issued by Department of Supervision, instant instructions are being updated. 2. Accordingly, in exercise of the powers conferred by Section 35A read with Section 56 of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified. 3. Short Title and Commencement (1) These Directions shall be called the Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026. (2) These Directions shall be effective immediately. 4. The Amendment Directions shall modify the Master Direction as u",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-738b09bded",
-    "n": 19140,
-    "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
-    "source_ids": [
-      "in-rbi-738b09bded"
-    ]
-  },
-  {
-    "title": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0",
-    "native_id": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0",
-    "published_at": "2026-12-29T16:25:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 16:25:00",
-    "summary": "RBI/DOR/2026-27/353 DOR.RAUG.AUT.REC.No.296/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Directions, 2025 ( “Master Direction” ) by consolidating and updating the existing instructions on use of digital channels for providing banking services. In view of the consolidated technological guidelines issued by Department of Supervision, instant instructions are being updated. 2. Accordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified. 3. Short Title and Commencement (1)These Directions shall be called the Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026. (2)These Directions shall be effective immediately . 4. The Amendment Directions shall modify the Master Direction as under: (i) Paragraph 8 of the Master Directio",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-738b09bded",
-    "n": 18839,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-31T07:58:32.920831+00:00",
-    "source_ids": [
-      "in-rbi-738b09bded"
-    ]
-  },
-  {
-    "title": "Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13813&Mode=0",
-    "native_id": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13813&Mode=0",
-    "published_at": "2026-12-29T16:25:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 16:25:00",
-    "summary": "RBI/DOR/2026-27/354 DOR.RAUG.AUT.REC.No.297/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Directions, 2025 ( “Master Direction” ) by consolidating and updating the existing instructions on use of digital channels for providing banking services. In view of the consolidated technological guidelines issued by Department of Supervision, instant instructions are being updated. 2. Accordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified. 3. Short Title and Commencement (1)These Directions shall be called the Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026. (2)These Directions shall be effective immediately . 4. The Amendment Directions shall modify the Master Direction as under: (i) Paragraph 8 of the Master",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-738b09bded",
-    "n": 18838,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-31T07:58:32.920831+00:00",
-    "source_ids": [
-      "in-rbi-738b09bded"
-    ]
-  },
-  {
-    "title": "Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13814&Mode=0",
-    "native_id": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13814&Mode=0",
-    "published_at": "2026-12-29T16:25:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 16:25:00",
-    "summary": "RBI/DOR/2026-27/355 DOR.RAUG.AUT.REC.No.298/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Directions, 2025 ( “Master Direction” ) by consolidating and updating the existing instructions on use of digital channels for providing banking services. In view of the consolidated technological guidelines issued by Department of Supervision, instant instructions are being updated. 2. Accordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified. 3. Short Title and Commencement (1)These Directions shall be called the Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026. (2)These Directions shall be effective immediately . 4. The Amendment Directions shall modify the Master Direction as under: (i) Paragraph 8 of the Master Direction shal",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-738b09bded",
-    "n": 18837,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-31T07:58:32.920831+00:00",
-    "source_ids": [
-      "in-rbi-738b09bded"
-    ]
-  },
-  {
-    "title": "Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13815&Mode=0",
-    "native_id": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13815&Mode=0",
-    "published_at": "2026-12-29T16:25:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 16:25:00",
-    "summary": "RBI/DOR/2026-27/356 DOR.RAUG.AUT.REC.No.299/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Directions, 2025 ( “Master Direction” ) by consolidating and updating the existing instructions on use of digital channels for providing banking services. In view of the consolidated technological guidelines issued by Department of Supervision, instant instructions are being updated. 2. Accordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified. 3. Short Title and Commencement (1)These Directions shall be called the Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026. (2)These Directions shall be effective immediately . 4. The Amendment Directions shall modify the Master Direction as under: (i) Paragraph 8 of the Master Directio",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-738b09bded",
-    "n": 18836,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-31T07:58:32.920831+00:00",
-    "source_ids": [
-      "in-rbi-738b09bded"
-    ]
-  },
-  {
-    "title": "Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13816&Mode=0",
-    "native_id": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13816&Mode=0",
-    "published_at": "2026-12-29T16:25:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 16:25:00",
-    "summary": "RBI/DOR/2026-27/357 DOR.RAUG.AUT.REC.No.300/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Directions, 2025 (“Master Direction”) by consolidating and updating the existing instructions on use of digital channels for providing banking services. In view of the consolidated technological guidelines issued by Department of Supervision, instant instructions are being updated. 2. Accordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified. 3. Short Title and Commencement (1) These Directions shall be called the Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026. (2) These Directions shall be effective immediately. 4. The Amendment Directions shall modify the Master Direction as under: (i) Paragraph 8 of the Mast",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-738b09bded",
-    "n": 18835,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-31T07:58:32.920831+00:00",
-    "source_ids": [
-      "in-rbi-738b09bded"
-    ]
-  },
-  {
-    "title": "Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13817&Mode=0",
-    "native_id": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13817&Mode=0",
-    "published_at": "2026-12-29T16:25:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 16:25:00",
-    "summary": "RBI/DOR/2026-27/358 DOR.RAUG.AUT.REC.No.301/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Directions, 2025 ( “Master Direction” ) by consolidating and updating the existing instructions on use of digital channels for providing banking services. In view of the consolidated technological guidelines issued by Department of Supervision, instant instructions are being updated. 2. Accordingly, in exercise of the powers conferred by Section 35A read with Section 56 of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified. 3. Short Title and Commencement (1)These Directions shall be called the Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026. (2)These Directions shall be effective immediately . 4. The Amendment Directions shall modify the Master Direction as ",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-738b09bded",
-    "n": 18834,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-31T07:58:32.920831+00:00",
-    "source_ids": [
-      "in-rbi-738b09bded"
-    ]
-  },
-  {
-    "title": "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13818&Mode=0",
-    "native_id": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13818&Mode=0",
-    "published_at": "2026-12-29T16:25:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 16:25:00",
-    "summary": "RBI/DOR/2026-27/359 DOR.RAUG.AUT.REC.No.302/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Directions, 2025 (“Master Direction”) by consolidating and updating the existing instructions on use of digital channels for providing banking services. In view of the consolidated technological guidelines issued by Department of Supervision, instant instructions are being updated. 2. Accordingly, in exercise of the powers conferred by Section 35A read with Section 56 of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified. 3. Short Title and Commencement (1) These Directions shall be called the Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026. (2) These Directions shall be effective immediately. 4. The Amendment Directions shall modify the Master Direction as u",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-738b09bded",
-    "n": 18833,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-31T07:58:32.920831+00:00",
-    "source_ids": [
-      "in-rbi-738b09bded"
-    ]
-  },
-  {
-    "title": "RBI issues Amendment Directions for entity-wise Digital Banking Channels Authorisation, Directions, 2025",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64276",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64276",
-    "published_at": "2026-12-29T16:25:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 16:25:00",
-    "summary": "The Reserve Bank has issued the entity-wise Digital Banking Channels Authorisation, Directions, 2025 by consolidating and updating the existing instructions on use of digital channels for providing banking services. 2. In view of the consolidated technological guidelines issued by Department of Supervision, the Chapter III, Para 8, of the instant instructions are being updated. 3. Accordingly, the Reserve Bank has today issued the following Amendment Directions: Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 Reserve Bank of India (Rural Co-operative Banks – Digital Banking ",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 18830,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-30T07:56:42.562919+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "Government Sponsored Schemes - Implementation",
-    "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13811&Mode=0",
-    "native_id": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13811&Mode=0",
-    "published_at": "2026-12-29T16:05:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 16:05:00",
-    "summary": "RBI/2026-27/352 FIDD.CO.GSSD.BC.No.14/09.09.01/2026-27 December 29, 2026 The Chairman / Managing Director / Chief Executive Officer Commercial Banks (including Small Finance Banks), Regional Rural Banks, Urban Co-operative Banks and Rural Co-operative Banks (State Co-operative Banks and District Central Co-operative Banks), Non-Banking Financial Companies (excluding Housing Finance Companies) Madam/ Dear Sir, Government Sponsored Schemes - Implementation With a view to facilitating the flow of institutional credit to targeted sections of society, the Government of India has been implementing various credit-linked schemes and the Reserve Bank has been issuing instructions to banks on the same. 2. In order to provide Regulated Entities with a single reference point, the guidelines governing the implementation of select Government sponsored schemes are being issued in the form of a consolidated circular. Banks are accordingly advised to ensure effective implementation of the following schemes, as applicable to them, in accordance with the respective guidelines; but subject to provisions of law, rules, regulations and directions issued by the Government or the RBI: i. Deendayal Antyoda",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-738b09bded",
-    "n": 19147,
-    "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
-    "source_ids": [
-      "in-rbi-738b09bded"
-    ]
-  },
-  {
-    "title": "Government Sponsored Schemes - Implementation",
-    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13811&Mode=0",
-    "native_id": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13811&Mode=0",
-    "published_at": "2026-12-29T16:05:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 16:05:00",
-    "summary": "RBI/2026-27/352 FIDD.CO.GSSD.BC.No.14/09.09.01/2026-27 December 29, 2026 The Chairman / Managing Director / Chief Executive Officer Commercial Banks (including Small Finance Banks), Regional Rural Banks, Urban Co-operative Banks and Rural Co-operative Banks (State Co-operative Banks and District Central Co-operative Banks), Non-Banking Financial Companies (excluding Housing Finance Companies) Madam/ Dear Sir, Government Sponsored Schemes - Implementation With a view to facilitating the flow of institutional credit to targeted sections of society, the Government of India has been implementing various credit-linked schemes and the Reserve Bank has been issuing instructions to banks on the same. 2. In order to provide Regulated Entities with a single reference point, the guidelines governing the implementation of select Government sponsored schemes are being issued in the form of a consolidated circular. Banks are accordingly advised to ensure effective implementation of the following schemes, as applicable to them, in accordance with the respective guidelines; but subject to provisions of law, rules, regulations and directions issued by the Government or the RBI: i. Deendayal Antyoda",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-738b09bded",
-    "n": 18840,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-31T07:58:32.920831+00:00",
-    "source_ids": [
-      "in-rbi-738b09bded"
-    ]
-  },
-  {
-    "title": "Government Sponsored Schemes – Implementation",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64275",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64275",
-    "published_at": "2026-12-29T16:05:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 16:05:00",
-    "summary": "The Reserve Bank of India has, from time to time, issued guidelines/instructions to banks on the implementation of various Government Sponsored Schemes. These instructions are contained in multiple circulars/master circulars issued at different points in time. With a view to improving ease of reference, it has been decided to consolidate these instructions into a single circular, incorporating the latest operational guidelines issued by the Government of India, wherever applicable. 2. Accordingly, the Reserve Bank of India has issued a circular titled ‘ Government Sponsored Schemes – Implementation ’, comprising the following four Schemes: Deendayal Antyodaya Yojana – National Rural Livelihoods Mission (DAY-NRLM) – FY 2026-27 Modified Interest Subvention Scheme (MISS) for short-term loans for agriculture and allied activities through Kisan Credit Card (KCC) – FY 2026-27 Differential Rate of Interest (DRI) Scheme PM Vishwakarma Scheme 3. The circular incorporates the revised guidelines for FY 2026-27 in respect of DAY-NRLM and MISS, based on the guidelines received from the respective Ministries. The applicability of the instructions to different categories of regulated entities is ",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 18831,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026",
-    "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13810&Mode=0",
-    "native_id": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13810&Mode=0",
-    "published_at": "2026-12-29T16:00:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 16:00:00",
-    "summary": "RBI/DOR/2026-27/351 DOR.RAUG.AUT.REC.No.294/24.01.041/2026-27 December 29, 2026 Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026 Reserve Bank has issued Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Directions, 2025 (hereinafter referred to as the ‘Directions’ which allows banks to operate as Special Category Clients (SCC) at the India International Bullion Exchange (IIBX). Pursuant to circular IFSCA-PMTS/10/2023-Precious Metals/2026/7 dated October 27, 2026, issued by International Financial Services Centres Authority (IFSCA) reviewing the SCC framework for trading on IIBX, the extant Directions have been reviewed. 2. Accordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby, issues the Amendment Directions hereinafter specified. 3. These revised instructions shall be called the Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026. 4. The amended provisions shall come into force with ",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-738b09bded",
-    "n": 19148,
-    "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
-    "source_ids": [
-      "in-rbi-738b09bded"
-    ]
-  },
-  {
-    "title": "Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026",
-    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13810&Mode=0",
-    "native_id": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13810&Mode=0",
-    "published_at": "2026-12-29T16:00:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 16:00:00",
-    "summary": "RBI/DOR/2026-27/351 DOR.RAUG.AUT.REC.No.294/24.01.041/2026-27 December 29, 2026 Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026 Reserve Bank has issued Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Directions, 2025 (hereinafter referred to as the ‘Directions’ which allows banks to operate as Special Category Clients (SCC) at the India International Bullion Exchange (IIBX). Pursuant to circular IFSCA-PMTS/10/2023-Precious Metals/2026/7 dated October 27, 2026, issued by International Financial Services Centres Authority (IFSCA) reviewing the SCC framework for trading on IIBX, the extant Directions have been reviewed. 2. Accordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby, issues the Amendment Directions hereinafter specified. 3. These revised instructions shall be called the Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026. 4. The amended provisions shall come into force with ",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-738b09bded",
-    "n": 18841,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-31T07:58:32.920831+00:00",
-    "source_ids": [
-      "in-rbi-738b09bded"
-    ]
-  },
-  {
-    "title": "RBI issues Amendment Directions for Reserve Bank of India (Undertaking of Financial Services) Directions, 2026",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64274",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64274",
-    "published_at": "2026-12-29T16:00:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 16:00:00",
-    "summary": "Under Section O.3, Chapter IV of the Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Directions, 2025 , Nominated banks are authorized to function as Special Category Clients (SCC) at the India International Bullion Exchange (IIBX). 2. In light of the International Financial Services Centre Authority’s (IFSCA) recent directive dated October 26, 2026, reviewing the SCC framework, the Reserve Bank has issued the following Amendment. Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026 . (Brij Raj) Chief General Manager Press Release: 2026-2027/1796",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 18832,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-29T20:48:34.012799+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "Customer Service by Authorised Persons – Cross-border Transactions",
-    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13809&Mode=0",
-    "native_id": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13809&Mode=0",
-    "published_at": "2026-12-29T14:40:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 14:40:00",
-    "summary": "RBI/2026-27/350 A.P. (DIR Series) Circular No. 32 December 29, 2026 To All Authorised Persons Madam / Sir, Customer Service by Authorised Persons – Cross-border Transactions Attention of Authorised Persons (APs) is invited to Regulation 19 of Foreign Exchange Management (Export and Import of Goods and Services) Regulations, 2026 read with Reserve Bank of India (Commercial Banks - Responsible Business Conduct) Directions, 2025 . 2. In order to promote transparency in Cross-border transactions, the Reserve Bank had issued a Press Release dated December 3, 2026 , stating that it had advised all Authorised Dealer (AD) Category I banks to display on their websites information on charges, documentation requirements, the timelines for processing remittances and an escalation matrix for grievances. This information is also displayed in a consolidated manner on the Foreign Exchange Dealers Association of India website ( www.fedai.org.in ) under the link \"FX Policies & Charges of Banks\". 3. On the same lines as above, it has now been decided that all APs shall ensure similar disclosures on their websites by January 15, 2027. It may also be ensured that this information is kept updated and aw",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-738b09bded",
-    "n": 18842,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-31T07:58:32.920831+00:00",
-    "source_ids": [
-      "in-rbi-738b09bded"
-    ]
-  },
-  {
-    "title": "Vaccines and Related Biological Products Advisory Committee October 1, 2026 Meeting Announcement - 10/01/2026",
-    "url": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/vaccines-and-related-biological-products-advisory-committee-october-1-2026-meeting-announcement",
-    "native_id": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/vaccines-and-related-biological-products-advisory-committee-october-1-2026-meeting-announcement",
-    "published_at": "2026-12-29T13:05:19+00:00",
-    "published_raw": "Tue, 29 Dec 2026 08:05:19 EST",
-    "summary": "On October 1, 2026, the Committee will convene in open session to discuss strain selection for influenza virus vaccines for the 2027 Southern Hemisphere influenza season and provide recommendations.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Vaccines, Blood and Biologics",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-03f7703006",
-    "n": 18818,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
-    "source_ids": [
-      "us-fda-03f7703006"
-    ]
-  },
-  {
-    "title": "Lexington Trucking Company Owner Pleads to False Statements and $4.75 Million Shipping Invoice Fraud Scheme",
-    "url": "https://www.justice.gov/usao-sc/pr/lexington-trucking-company-owner-pleads-false-statements-and-475-million-shipping",
-    "native_id": "https://www.justice.gov/usao-sc/pr/lexington-trucking-company-owner-pleads-false-statements-and-475-million-shipping",
-    "published_at": "2026-12-29T12:00:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 12:00:00 +0000",
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18845,
-    "first_seen": "2026-12-30T07:56:42.562919+00:00",
-    "last_seen": "2026-12-30T07:56:42.562919+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "FHFA House Price Index® Down 0.6 Percent in October; Up 1.5 Percent from Last Year",
-    "url": "https://www.fhfa.gov/news/news-release/fhfa-house-price-index-down-0.6-percent-in-october-up-1.5-percent-from-last-year",
-    "native_id": "https://www.fhfa.gov/news/news-release/fhfa-house-price-index-down-0.6-percent-in-october-up-1.5-percent-from-last-year",
-    "published_at": "2026-12-29T12:00:00+00:00",
-    "published_raw": "2026-12-29T12:00:00Z",
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Federal Housing Finance Agency",
-      "jurisdiction": "US",
-      "family": "financial_enforcement"
-    },
-    "primary_source_id": "us-fhfa-index",
-    "n": 18820,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
-    "source_ids": [
-      "us-fhfa-index"
-    ]
-  },
-  {
-    "title": "Scott Man Sentenced to 10 Years in Prison and 15 Years of Federal Supervision for Transportation of a Minor Across State Lines for Unlawful Sexual Activity",
-    "url": "https://www.justice.gov/usao-wdla/pr/scott-man-sentenced-10-years-prison-and-15-years-federal-supervision-transportation",
-    "native_id": "https://www.justice.gov/usao-wdla/pr/scott-man-sentenced-10-years-prison-and-15-years-federal-supervision-transportation",
-    "published_at": "2026-12-29T12:00:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 12:00:00 +0000",
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18792,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-30T07:56:42.562919+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Venezuelan Businessman with Ties to Maduro Regime Arrested by Homeland Security Task Force on Money Laundering Charges Involving Venezuelan Food Contracts and Oil",
-    "url": "https://www.justice.gov/usao-sdfl/pr/venezuelan-businessman-ties-maduro-regime-arrested-homeland-security-task-force-money",
-    "native_id": "https://www.justice.gov/usao-sdfl/pr/venezuelan-businessman-ties-maduro-regime-arrested-homeland-security-task-force-money",
-    "published_at": "2026-12-29T12:00:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 12:00:00 +0000",
-    "summary": "A Venezuelan businessman with ties to ousted dictator Nicolás Maduro’s regime made his initial appearance in federal court in Miami to face charges stemming from his alleged role in a sprawling international money laundering conspiracy. The newly unsealed indictment alleges that he participated in a scheme to corruptly exploit a Venezuelan public welfare program intended to provide food to vulnerable populations.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18791,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-30T07:56:42.562919+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Justice Department Secures Revocation of U.S. Citizenship of Convicted Cuban Spy",
-    "url": "https://www.justice.gov/usao-sdfl/pr/justice-department-secures-revocation-us-citizenship-convicted-cuban-spy",
-    "native_id": "https://www.justice.gov/usao-sdfl/pr/justice-department-secures-revocation-us-citizenship-convicted-cuban-spy",
-    "published_at": "2026-12-29T12:00:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 12:00:00 +0000",
-    "summary": "The U.S. Department of Justice has secured the revocation of the U.S. citizenship of Victor Manuel Rocha, a former U.S. ambassador and senior government official who secretly served as a Cuban spy for decades.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18790,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-30T07:56:42.562919+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Justice Department Secures Revocation of U.S. Citizenship of Convicted Cuban Spy",
-    "url": "https://www.justice.gov/opa/pr/justice-department-secures-revocation-us-citizenship-convicted-cuban-spy",
-    "native_id": "https://www.justice.gov/opa/pr/justice-department-secures-revocation-us-citizenship-convicted-cuban-spy",
-    "published_at": "2026-12-29T12:00:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 12:00:00 +0000",
-    "summary": "The U.S. Department of Justice has secured the revocation of the U.S. citizenship of Victor Manuel Rocha, a former U.S. ambassador and senior government official who secretly served as a Cuban spy for decades.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18789,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3",
-      "us-doj-e05071794d"
-    ]
-  },
-  {
-    "title": "Venezuelan Businessman with Ties to Maduro Regime Arrested by Homeland Security Task Force on Money Laundering Charges Involving Venezuelan Food Contracts and Oil",
-    "url": "https://www.justice.gov/opa/pr/venezuelan-businessman-ties-maduro-regime-arrested-homeland-security-task-force-money",
-    "native_id": "https://www.justice.gov/opa/pr/venezuelan-businessman-ties-maduro-regime-arrested-homeland-security-task-force-money",
-    "published_at": "2026-12-29T12:00:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 12:00:00 +0000",
-    "summary": "Walid Badih El Hage, 38, a Venezuelan businessman with ties to ousted dictator Nicolás Maduro’s regime, made his initial appearance in federal court in Miami to face charges stemming from his alleged role in a sprawling international money laundering conspiracy.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18788,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3",
-      "us-doj-e05071794d"
-    ]
-  },
-  {
-    "title": "Rapid City Man Sentenced to 4 Years in Federal Prison for Possession of Child Pornography",
-    "url": "https://www.justice.gov/usao-sd/pr/rapid-city-man-sentenced-4-years-federal-prison-possession-child-pornography",
-    "native_id": "https://www.justice.gov/usao-sd/pr/rapid-city-man-sentenced-4-years-federal-prison-possession-child-pornography",
-    "published_at": "2026-12-29T12:00:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 12:00:00 +0000",
-    "summary": "United States Attorney Ron Parsons announced today that U.S. District Judge Camela C. Theeler has sentenced a Rapid City, South Dakota, man convicted of Possession of Child Pornography. The sentencing took place on November 3, 2026.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18787,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-30T07:56:42.562919+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Rapid City Man Convicted in Federal Court Trial of Possession of a Controlled Substance with Intent to Distribute",
-    "url": "https://www.justice.gov/usao-sd/pr/rapid-city-man-convicted-federal-court-trial-possession-controlled-substance-intent",
-    "native_id": "https://www.justice.gov/usao-sd/pr/rapid-city-man-convicted-federal-court-trial-possession-controlled-substance-intent",
-    "published_at": "2026-12-29T12:00:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 12:00:00 +0000",
-    "summary": "United States Attorney Ron Parsons announced that a jury has convicted Anthony Story, age 48, of Rapid City, South Dakota, of Possession of a Controlled Substance with Intent to Distribute following a three-day jury trial in federal district court in Rapid City. The verdict was returned on December 17, 2026.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18786,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-30T07:56:42.562919+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Manitowoc Man Sentenced to 23 Years in Federal Prison for Production of Child Pornography",
-    "url": "https://www.justice.gov/usao-edwi/pr/manitowoc-man-sentenced-23-years-federal-prison-production-child-pornography",
-    "native_id": "https://www.justice.gov/usao-edwi/pr/manitowoc-man-sentenced-23-years-federal-prison-production-child-pornography",
-    "published_at": "2026-12-29T12:00:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 12:00:00 +0000",
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18785,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-30T07:56:42.562919+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "U.S. Attorney's Office for the District of New Mexico Announces Intent to Seek Death Penalty Against Sheliky Sanchez",
-    "url": "https://www.justice.gov/usao-nm/pr/us-attorneys-office-district-new-mexico-announces-intent-seek-death-penalty-against-1",
-    "native_id": "https://www.justice.gov/usao-nm/pr/us-attorneys-office-district-new-mexico-announces-intent-seek-death-penalty-against-1",
-    "published_at": "2026-12-29T12:00:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 12:00:00 +0000",
-    "summary": "On December 29, 2026, the United States Attorney’s Office for the District of New Mexico filed a Notice of Intent to seek the death penalty against Sheliky Sanchez.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18784,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-30T07:56:42.562919+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "West Virginia Man Indicted for Transporting of a Minor with Intent to Engage in Criminal Sexual Activity",
-    "url": "https://www.justice.gov/usao-nh/pr/west-virginia-man-indicted-transporting-minor-intent-engage-criminal-sexual-activity",
-    "native_id": "https://www.justice.gov/usao-nh/pr/west-virginia-man-indicted-transporting-minor-intent-engage-criminal-sexual-activity",
-    "published_at": "2026-12-29T12:00:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 12:00:00 +0000",
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18783,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-30T07:56:42.562919+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Farmington Man Indicted for Possession of Fentanyl with Intent to Distribute",
-    "url": "https://www.justice.gov/usao-nh/pr/farmington-man-indicted-possession-fentanyl-intent-distribute",
-    "native_id": "https://www.justice.gov/usao-nh/pr/farmington-man-indicted-possession-fentanyl-intent-distribute",
-    "published_at": "2026-12-29T12:00:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 12:00:00 +0000",
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18782,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-30T07:56:42.562919+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Homeland Security Task Force Investigation Leads to Federal Prison Sentence for Tallahassee Felon Caught with Firearm",
-    "url": "https://www.justice.gov/usao-ndfl/pr/homeland-security-task-force-investigation-leads-federal-prison-sentence-tallahassee",
-    "native_id": "https://www.justice.gov/usao-ndfl/pr/homeland-security-task-force-investigation-leads-federal-prison-sentence-tallahassee",
-    "published_at": "2026-12-29T12:00:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 12:00:00 +0000",
-    "summary": "Tallahassee, Florida – Malcolm Akeem Holloway, 23, of Tallahassee, Florida, was sentenced to two years in federal prison for possession of a firearm by a convicted felon. The sentence was announced by John P. Heekin, United States Attorney for the Northern District of Florida.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18781,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-30T07:56:42.562919+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Panama City Felon Sentenced to 15 Years in Prison for Federal Drug Trafficking Crimes",
-    "url": "https://www.justice.gov/usao-ndfl/pr/panama-city-felon-sentenced-15-years-prison-federal-drug-trafficking-crimes",
-    "native_id": "https://www.justice.gov/usao-ndfl/pr/panama-city-felon-sentenced-15-years-prison-federal-drug-trafficking-crimes",
-    "published_at": "2026-12-29T12:00:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 12:00:00 +0000",
-    "summary": "Tallahassee, Florida – Calvin Leon Jackson, 40, of Panama City, Florida, was sentenced to 15 years in federal prison after previously being convicted by a federal jury of conspiracy to distribute and possess with intent to distribute methamphetamine and possession with intent to distribute methamphetamine. The offense was committed while the defendant was on federal supervised release for a 2021 conviction for unlawful possession of a firearm and possession of a firearm with an obliterated serial number. The defendant was sentenced to an additional one year and one day for violating his supervised release. The sentences were announced by John P. Heekin, United States Attorney for the Northern District of Florida.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18780,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-30T07:56:42.562919+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Appeals rejected for former TV news anchor Stephanie Hockridge and husband Nathan Reis, architects of a $65 million fraud on the Paycheck Protection Program",
-    "url": "https://www.justice.gov/usao-ndtx/pr/appeals-rejected-former-tv-news-anchor-stephanie-hockridge-and-husband-nathan-reis",
-    "native_id": "https://www.justice.gov/usao-ndtx/pr/appeals-rejected-former-tv-news-anchor-stephanie-hockridge-and-husband-nathan-reis",
-    "published_at": "2026-12-29T12:00:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 12:00:00 +0000",
-    "summary": "Federal courts have repeatedly rejected challenges brought by Stephanie Hockridge and Nathan Reis, upholding their convictions, prison sentences, restitution obligations, and post-conviction asset recovery efforts arising from a massive scheme to defraud the federal Paycheck Protection Program. Most recently, on Dec. 24, the United States Court of Appeals for the Fifth Circuit unanimously affirmed Hockridge’s conviction, sentence, and restitution order, rejecting more than a dozen appellate challenges and concluding that there was “no reversible error.”",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Department of Justice",
-      "jurisdiction": "US",
-      "family": "judicial_and_enforcement"
-    },
-    "primary_source_id": "us-doj-b3d27e1dc3",
-    "n": 18779,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2026-12-30T07:56:42.562919+00:00",
-    "source_ids": [
-      "us-doj-b3d27e1dc3"
-    ]
-  },
-  {
-    "title": "Stoke Hill Infant School: 29 December 2026",
-    "url": "https://www.gov.uk/government/publications/stoke-hill-infant-school-29-december-2026",
-    "native_id": "/government/publications/stoke-hill-infant-school-29-december-2026",
-    "published_at": "2026-12-29T11:20:42+00:00",
-    "published_raw": "2026-12-29T11:20:42Z",
-    "document_type": "decision",
-    "issuer": "Office of the Schools Adjudicator",
-    "issuer_ids": [
-      "uk-gov:office-of-the-schools-adjudicator"
-    ],
-    "summary": "The schools adjudicator’s variation decision about Stoke Hill Infant School.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Office of the Schools Adjudicator",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 18777,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Minutes of the Standards Advisory Panel - November 2026",
-    "url": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026",
-    "native_id": "{211E3A8B-D2F2-438A-A1CB-C52CA585CBDD}",
-    "published_at": "2026-12-29T09:52:26+00:00",
-    "published_raw": "Tue, 29 Dec 2026 09:52:26 Z",
-    "summary": "The latest meeting of the Standards Advisory Panel (SAP)",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Bank of England",
-      "jurisdiction": "UK",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "uk-boe-4feb372611",
-    "n": 18821,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
-    "source_ids": [
-      "uk-boe-4feb372611"
-    ]
-  },
-  {
-    "title": "Money Market Operations as on December 28, 2026",
-    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64272",
-    "native_id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64272",
-    "published_at": "2026-12-29T09:00:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 09:00:00",
-    "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 6,98,925.42 6.01 4.80-8.40 I. Call Money 15,158.56 6.02 4.80-6.15 II. Triparty Repo 4,87,200.25 5.99 5.60-6.09 III. Market Repo 1,86,781.81 6.03 5.25-6.50 IV. Repo in Corporate Bond 9,784.80 6.99 6.80-8.40 B. Term Segment I. Notice Money ** 255.00 5.96 5.70-6.05 II. Term Money @@ 436.50 - 6.30-8.15 III. Triparty Repo 5,344.25 6.37 5.85-6.75 IV. Market Repo 52.44 6.40 6.40-6.40 V. Repo in Corporate Bond 110.00 8.40 8.40-8.40 RBI OPERATIONS @ --> RBI OPERATIONS @ --> RBI Operations @ Auction Date Tenor (Days) Maturity Date Amount Current Rate / Cut off Rate C. Liquidity Adjustment Facility (LAF), Marginal Standing Facility (MSF) & Standing Deposit Facility (SDF) I. Today's Operations 1. Fixed Rate 2. Variable Rate & (a) Repo Operation (b) Reverse Repo Operation 3. MSF # Mon, 28/12/2026 1 Tue, 29/12/2026 4,189.00 6.25 4. SDF Δ# Mon, 28/12/2026 1 Tue, 29/12/2026 1,38,426.00 5.75 5. Net liquidity injected from today's operations [injection (+)/absorption (-)]* -1,34,237.00 II. Outstanding Operations 1. Fixed Rate 2. Variable Rate & (a)",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Reserve Bank of India",
-      "jurisdiction": "IN",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "in-rbi-cc71120b98",
-    "n": 18772,
-    "first_seen": "2026-12-29T08:22:14.405965+00:00",
-    "last_seen": "2026-12-29T08:22:14.405965+00:00",
-    "source_ids": [
-      "in-rbi-cc71120b98"
-    ]
-  },
-  {
-    "title": "Announcement – Federal Treasury discount paper (Bubills) |",
-    "url": "https://www.bundesbank.de/en/press/press-releases/federal-securities/announcement-federal-treasury-discount-paper-bubills--1020212",
-    "native_id": "https://www.bundesbank.de/en/press/press-releases/federal-securities/announcement-federal-treasury-discount-paper-bubills--1020212",
-    "published_at": "2026-12-29T08:30:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 08:30:00 GMT",
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Deutsche Bundesbank",
-      "jurisdiction": "DE",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "de-bundesbank-027ac4024f",
-    "n": 18843,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
-    "source_ids": [
-      "de-bundesbank-027ac4024f"
     ]
   }
 ]

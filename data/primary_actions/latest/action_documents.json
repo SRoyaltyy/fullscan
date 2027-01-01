@@ -2423,7 +2423,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 3303,
     "first_seen": "2026-10-16T10:36:18.842579+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2452,7 +2452,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 18998,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2481,7 +2481,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 18999,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2846,65 +2846,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 6834,
     "first_seen": "2026-10-27T18:43:32.673853+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "David Lammy - former Deputy Prime Minister, Lord Chancellor and Secretary of State for Justice, Ministry of Justice - advice under the Business Appointment Rules",
-    "url": "https://www.gov.uk/government/publications/david-lammy-former-deputy-prime-minister-lord-chancellor-and-secretary-of-state-for-justice-ministry-of-justice-advice-under-the-business-appointment-",
-    "native_id": "/government/publications/david-lammy-former-deputy-prime-minister-lord-chancellor-and-secretary-of-state-for-justice-ministry-of-justice-advice-under-the-business-appointment-",
-    "published_at": "2026-12-29T17:18:14+00:00",
-    "published_raw": "2026-12-29T17:18:14Z",
-    "document_type": "decision",
-    "issuer": "Independent Adviser on Ministerial Standards",
-    "issuer_ids": [
-      "uk-gov:independent-adviser-on-ministers-interests"
-    ],
-    "summary": "Advice provided to The Rt Hon David Lammy MP, former Deputy Prime Minister, Lord Chancellor and Secretary of State for Justice at the Ministry of Justice, on appointments and employment taken up within two years of leaving office",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Independent Adviser on Ministerial Standards",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 8068,
-    "first_seen": "2026-11-02T22:20:55.750782+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "Stoke Hill Infant School: 29 December 2026",
-    "url": "https://www.gov.uk/government/publications/stoke-hill-infant-school-29-december-2026",
-    "native_id": "/government/publications/stoke-hill-infant-school-29-december-2026",
-    "published_at": "2026-12-29T11:20:42+00:00",
-    "published_raw": "2026-12-29T11:20:42Z",
-    "document_type": "decision",
-    "issuer": "Office of the Schools Adjudicator",
-    "issuer_ids": [
-      "uk-gov:office-of-the-schools-adjudicator"
-    ],
-    "summary": "The schools adjudicator’s variation decision about Stoke Hill Infant School.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Office of the Schools Adjudicator",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 18777,
-    "first_seen": "2026-12-29T20:48:34.012799+00:00",
-    "last_seen": "2027-01-01T08:25:14.392251+00:00",
+    "last_seen": "2027-01-01T20:53:03.920113+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]

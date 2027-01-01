@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T08:25:37.430595+00:00",
+ "generated_at": "2027-01-01T20:53:28.714219+00:00",
  "catalog": {
   "generated_at": "2026-12-27T07:17:59.818740+00:00",
   "channels": 318,
@@ -33,44 +33,38 @@
   }
  },
  "collect": {
-  "generated_at": "2027-01-01T08:25:14.392251+00:00",
+  "generated_at": "2027-01-01T20:53:03.920113+00:00",
   "enabled_sources": 106,
-  "sources_ok": 103,
-  "sources_failed": 3,
+  "sources_ok": 104,
+  "sources_failed": 2,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 1875,
-   "old": 986,
+   "observed": 1505,
+   "old": 1039,
    "future": 0,
-   "undated": 461,
-   "new": 318,
-   "duplicates": 571
+   "undated": 401,
+   "new": 1,
+   "duplicates": 465
   },
-  "current_dated_documents": 734
+  "current_dated_documents": 657
  },
  "new_today": {
-  "count": 318,
+  "count": 1,
   "by_source": {
-   "us-govinfo-plaw": 100,
-   "us-govinfo-crpt": 87,
-   "us-govinfo-bills-enr": 70,
-   "us-govinfo-bills": 56,
-   "us-white-house-0691096d16": 3,
-   "us-ustr-index": 1,
-   "eu-commission-07d4f58ccf": 1
+   "eu-council-9d9e9444da": 1
   },
   "by_class": {
-   "routine": 288,
-   "high": 30
+   "noise": 1
   }
  },
  "parsed_today": {
-  "count": 36,
+  "count": 37,
   "by_class": {
-   "routine": 36
+   "routine": 36,
+   "noise": 1
   }
  },
- "n_failures": 3,
+ "n_failures": 2,
  "dates": [
   "2027-01-01"
  ],
