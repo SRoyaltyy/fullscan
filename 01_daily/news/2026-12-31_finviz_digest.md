@@ -1,6 +1,6 @@
 # Finviz Daily Digest — 2026-12-31
 
-_Generated 2027-01-01T03:12:58.854217-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
+_Generated 2027-01-02T02:50:44.888436-05:00 · export=data/exports/finviz_2026-12-08.csv · ticker digests=534 · high-signal=112_
 
 ## Major indices (live quote page)
 
