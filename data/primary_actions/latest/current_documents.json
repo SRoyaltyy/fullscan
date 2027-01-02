@@ -18,7 +18,7 @@
     "primary_source_id": "eu-council-9d9e9444da",
     "n": 19477,
     "first_seen": "2027-01-01T20:53:03.920113+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "eu-council-9d9e9444da"
     ]
@@ -8586,7 +8586,7 @@
     "primary_source_id": "eu-commission-07d4f58ccf",
     "n": 19476,
     "first_seen": "2027-01-01T08:25:14.392251+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "eu-commission-07d4f58ccf"
     ]
@@ -8610,7 +8610,7 @@
     "primary_source_id": "us-white-house-0691096d16",
     "n": 19472,
     "first_seen": "2027-01-01T08:25:14.392251+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "us-white-house-0691096d16"
     ]
@@ -8634,7 +8634,7 @@
     "primary_source_id": "us-white-house-0691096d16",
     "n": 19473,
     "first_seen": "2027-01-01T08:25:14.392251+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "us-white-house-0691096d16"
     ]
@@ -8658,7 +8658,7 @@
     "primary_source_id": "us-white-house-0691096d16",
     "n": 19474,
     "first_seen": "2027-01-01T08:25:14.392251+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "us-white-house-0691096d16"
     ]
@@ -11063,7 +11063,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 3303,
     "first_seen": "2026-10-16T10:36:18.842579+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -11111,7 +11111,7 @@
     "primary_source_id": "us-fda-5696b24295",
     "n": 1394,
     "first_seen": "2026-10-15T10:17:11.133023+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "us-fda-5696b24295"
     ]
@@ -11135,7 +11135,7 @@
     "primary_source_id": "us-fda-5696b24295",
     "n": 18726,
     "first_seen": "2026-12-28T23:23:59.667922+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "us-fda-5696b24295"
     ]
@@ -11159,7 +11159,7 @@
     "primary_source_id": "us-fda-5696b24295",
     "n": 19127,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "us-fda-5696b24295"
     ]
@@ -11375,7 +11375,7 @@
     "primary_source_id": "us-dol-99f477805a",
     "n": 19138,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "us-dol-99f477805a"
     ]
@@ -11981,7 +11981,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 18998,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -12010,7 +12010,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 18999,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -12034,7 +12034,7 @@
     "primary_source_id": "ch-snb-b0f42db828",
     "n": 19153,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "ch-snb-b0f42db828"
     ]
@@ -12058,7 +12058,7 @@
     "primary_source_id": "ch-snb-b0f42db828",
     "n": 19152,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "ch-snb-b0f42db828"
     ]
@@ -12442,7 +12442,7 @@
     "primary_source_id": "us-white-house-0691096d16",
     "n": 18976,
     "first_seen": "2026-12-31T07:58:32.920831+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "us-white-house-0691096d16"
     ]
@@ -12466,7 +12466,7 @@
     "primary_source_id": "us-white-house-0691096d16",
     "n": 18977,
     "first_seen": "2026-12-31T07:58:32.920831+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "us-white-house-0691096d16"
     ]
@@ -12490,7 +12490,7 @@
     "primary_source_id": "us-white-house-0691096d16",
     "n": 18978,
     "first_seen": "2026-12-31T07:58:32.920831+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "us-white-house-0691096d16"
     ]
@@ -12538,7 +12538,7 @@
     "primary_source_id": "us-fda-5696b24295",
     "n": 19128,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "us-fda-5696b24295"
     ]
@@ -12562,7 +12562,7 @@
     "primary_source_id": "us-fda-5696b24295",
     "n": 19129,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "us-fda-5696b24295"
     ]
@@ -12634,7 +12634,7 @@
     "primary_source_id": "us-ustr-index",
     "n": 19475,
     "first_seen": "2027-01-01T08:25:14.392251+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "us-ustr-index"
     ]
@@ -12658,7 +12658,7 @@
     "primary_source_id": "io-bis-140216a5b6",
     "n": 19158,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "io-bis-140216a5b6"
     ]
@@ -12682,7 +12682,7 @@
     "primary_source_id": "io-bis-140216a5b6",
     "n": 19157,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "io-bis-140216a5b6"
     ]
@@ -12706,7 +12706,7 @@
     "primary_source_id": "io-bis-140216a5b6",
     "n": 19156,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "io-bis-140216a5b6"
     ]
@@ -12730,7 +12730,7 @@
     "primary_source_id": "io-bis-140216a5b6",
     "n": 19155,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "io-bis-140216a5b6"
     ]
@@ -12754,7 +12754,7 @@
     "primary_source_id": "io-bis-140216a5b6",
     "n": 19154,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "io-bis-140216a5b6"
     ]
@@ -12779,7 +12779,7 @@
     "primary_source_id": "hk-hkma-public-press",
     "n": 18997,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "hk-hkma-public-press"
     ]
@@ -12804,7 +12804,7 @@
     "primary_source_id": "hk-hkma-public-press",
     "n": 18996,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "hk-hkma-public-press"
     ]
@@ -12829,7 +12829,7 @@
     "primary_source_id": "hk-hkma-public-press",
     "n": 18995,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "hk-hkma-public-press"
     ]
@@ -12854,7 +12854,7 @@
     "primary_source_id": "hk-hkma-public-press",
     "n": 18994,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "hk-hkma-public-press"
     ]
@@ -12879,7 +12879,7 @@
     "primary_source_id": "hk-hkma-public-press",
     "n": 18993,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "hk-hkma-public-press"
     ]
@@ -13839,7 +13839,7 @@
     "primary_source_id": "us-fed-a12cd46677",
     "n": 18904,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "us-fed-97656cefc7",
       "us-fed-a12cd46677"
@@ -13864,7 +13864,7 @@
     "primary_source_id": "us-white-house-0691096d16",
     "n": 18885,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "us-white-house-0691096d16"
     ]
@@ -13888,7 +13888,7 @@
     "primary_source_id": "us-sec-2476f14c28",
     "n": 18979,
     "first_seen": "2026-12-31T07:58:32.920831+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "us-sec-2476f14c28"
     ]
@@ -13912,7 +13912,7 @@
     "primary_source_id": "us-occ-6f63126133",
     "n": 18905,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "us-occ-6f63126133"
     ]
@@ -14683,7 +14683,7 @@
     "primary_source_id": "us-dol-99f477805a",
     "n": 18910,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "us-dol-99f477805a"
     ]
@@ -14707,7 +14707,7 @@
     "primary_source_id": "us-dol-99f477805a",
     "n": 18909,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "us-dol-99f477805a"
     ]
@@ -14731,7 +14731,7 @@
     "primary_source_id": "us-dol-99f477805a",
     "n": 18908,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "us-dol-99f477805a"
     ]
@@ -15122,7 +15122,7 @@
     "primary_source_id": "uk-govuk-product_safety_alert_report_recall",
     "n": 18854,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "uk-govuk-product_safety_alert_report_recall"
     ]
@@ -15151,7 +15151,7 @@
     "primary_source_id": "uk-govuk-product_safety_alert_report_recall",
     "n": 18855,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "uk-govuk-product_safety_alert_report_recall"
     ]
@@ -15180,7 +15180,7 @@
     "primary_source_id": "uk-govuk-product_safety_alert_report_recall",
     "n": 18856,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "uk-govuk-product_safety_alert_report_recall"
     ]
@@ -15209,7 +15209,7 @@
     "primary_source_id": "uk-govuk-product_safety_alert_report_recall",
     "n": 18857,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "uk-govuk-product_safety_alert_report_recall"
     ]
@@ -15238,7 +15238,7 @@
     "primary_source_id": "uk-govuk-product_safety_alert_report_recall",
     "n": 18858,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "uk-govuk-product_safety_alert_report_recall"
     ]
@@ -15267,7 +15267,7 @@
     "primary_source_id": "uk-govuk-product_safety_alert_report_recall",
     "n": 18859,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "uk-govuk-product_safety_alert_report_recall"
     ]
@@ -15296,7 +15296,7 @@
     "primary_source_id": "uk-govuk-product_safety_alert_report_recall",
     "n": 18860,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "uk-govuk-product_safety_alert_report_recall"
     ]
@@ -15325,7 +15325,7 @@
     "primary_source_id": "uk-govuk-product_safety_alert_report_recall",
     "n": 18861,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "uk-govuk-product_safety_alert_report_recall"
     ]
@@ -15354,7 +15354,7 @@
     "primary_source_id": "uk-govuk-product_safety_alert_report_recall",
     "n": 18862,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "uk-govuk-product_safety_alert_report_recall"
     ]
@@ -15402,7 +15402,7 @@
     "primary_source_id": "de-bundesbank-027ac4024f",
     "n": 18923,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "de-bundesbank-027ac4024f"
     ]
@@ -15426,7 +15426,7 @@
     "primary_source_id": "de-bundesbank-027ac4024f",
     "n": 18924,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "de-bundesbank-027ac4024f"
     ]
@@ -15450,7 +15450,7 @@
     "primary_source_id": "no-norges-5079edc79e",
     "n": 18922,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "no-norges-5079edc79e"
     ]
@@ -15474,7 +15474,7 @@
     "primary_source_id": "eu-ecb-fb5fd59aed",
     "n": 18916,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "eu-ecb-fb5fd59aed"
     ]
@@ -15522,333 +15522,9 @@
     "primary_source_id": "de-bundesbank-027ac4024f",
     "n": 18925,
     "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "de-bundesbank-027ac4024f"
-    ]
-  },
-  {
-    "title": "Medical devices given exceptional use authorisations",
-    "url": "https://www.gov.uk/government/publications/medical-devices-given-exceptional-use-authorisations",
-    "native_id": "/government/publications/medical-devices-given-exceptional-use-authorisations",
-    "published_at": "2026-12-30T07:44:44+00:00",
-    "published_raw": "2026-12-30T07:44:44Z",
-    "document_type": "decision",
-    "issuer": "Medicines and Healthcare products Regulatory Agency",
-    "issuer_ids": [
-      "uk-gov:medicines-and-healthcare-products-regulatory-agency"
-    ],
-    "summary": "List of manufacturers and their medical devices granted an exemption by MHRA. The list also includes manufacturers whose exemption expired or was cancelled.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Medicines and Healthcare products Regulatory Agency",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 6834,
-    "first_seen": "2026-10-27T18:43:32.673853+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
-    ]
-  },
-  {
-    "title": "July 23-24, 2026: Meeting of the Pharmacy Compounding Advisory Committee - 07/23/2026",
-    "url": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026",
-    "native_id": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026",
-    "published_at": "2026-12-30T06:11:03+00:00",
-    "published_raw": "Wed, 30 Dec 2026 01:11:03 EST",
-    "summary": "On July 23-24, 2026, the Committee will discuss bulk drug substances being considered for inclusion on the 503A Bulks List.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Food and Drug Administration — What's New: Drugs",
-      "jurisdiction": "US",
-      "family": "product_permissions_and_safety"
-    },
-    "primary_source_id": "us-fda-5696b24295",
-    "n": 18907,
-    "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
-    "source_ids": [
-      "us-fda-5696b24295"
-    ]
-  },
-  {
-    "title": "Payment and Settlement Statistics (Nov.)",
-    "url": "http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf",
-    "native_id": "http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf",
-    "published_at": "2026-12-30T02:00:00+00:00",
-    "published_raw": "Wed, 30 Dec 2026 11:00:00 +0900",
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Bank of Japan",
-      "jurisdiction": "JP",
-      "family": "monetary_operations"
-    },
-    "primary_source_id": "jp-boj-d488538690",
-    "n": 18851,
-    "first_seen": "2026-12-30T07:56:42.562919+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
-    "source_ids": [
-      "jp-boj-d488538690"
-    ]
-  },
-  {
-    "title": "Issuance of Executive Order Addressing Threats to the United States Posed by the Situation in Somalia; Issuance of Somalia General License",
-    "url": "https://ofac.treasury.gov/recent-actions/20261230/",
-    "native_id": "https://ofac.treasury.gov/recent-actions/20261230/",
-    "published_at": "2026-12-30T00:00:00+00:00",
-    "published_raw": "date in publication URL",
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Treasury Office of Foreign Assets Control",
-      "jurisdiction": "US",
-      "family": "sanctions_and_access"
-    },
-    "primary_source_id": "us-ofac-index",
-    "n": 18985,
-    "first_seen": "2026-12-31T07:58:32.920831+00:00",
-    "last_seen": "2026-12-31T20:33:37.796925+00:00",
-    "source_ids": [
-      "us-ofac-index"
-    ]
-  },
-  {
-    "title": "Joint Task Force on A.I.-driven Cyber Risks releases public resources to enhance cyber resilience",
-    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261230-3/",
-    "native_id": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261230-3/",
-    "published_at": "2026-12-30T00:00:00+00:00",
-    "published_raw": "2026-12-30",
-    "issuer": "Hong Kong Monetary Authority",
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Hong Kong Monetary Authority",
-      "jurisdiction": "HK",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "hk-hkma-public-press",
-    "n": 18853,
-    "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
-    "source_ids": [
-      "hk-hkma-public-press"
-    ]
-  },
-  {
-    "title": "HKMA Bulletin (Issue 03/2026)",
-    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261230-4/",
-    "native_id": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261230-4/",
-    "published_at": "2026-12-30T00:00:00+00:00",
-    "published_raw": "2026-12-30",
-    "issuer": "Hong Kong Monetary Authority",
-    "summary": "",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Hong Kong Monetary Authority",
-      "jurisdiction": "HK",
-      "family": "monetary_and_supervisory"
-    },
-    "primary_source_id": "hk-hkma-public-press",
-    "n": 18852,
-    "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
-    "source_ids": [
-      "hk-hkma-public-press"
-    ]
-  },
-  {
-    "title": "Factsheet on the 20th anniversary of Bulgaria's membership in the European Union",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2923",
-    "native_id": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2923",
-    "published_at": "2026-12-29T23:00:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 23:00:00 GMT",
-    "summary": "European Commission Factsheet Brussels, 30 Dec 2026 Factsheet on the 20th anniversary of Bulgaria's membership in the European Union Factsheet on the 20th anniversary of Bulgaria's membership in the EU",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "European Commission press and decisions",
-      "jurisdiction": "EU",
-      "family": "executive_and_regulatory"
-    },
-    "primary_source_id": "eu-commission-07d4f58ccf",
-    "n": 18915,
-    "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
-    "source_ids": [
-      "eu-commission-07d4f58ccf"
-    ]
-  },
-  {
-    "title": "Video Message by President von der Leyen on the 20th anniversary of Romania's membership in the European Union",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2907",
-    "native_id": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2907",
-    "published_at": "2026-12-29T23:00:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 23:00:00 GMT",
-    "summary": "European Commission Speech Brussels, 30 Dec 2026 “Check against delivery” Dear Romanians, Twenty years ago, Romania took its place in our European family. On that day in 2007, you returned to the heart of Eu...",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "European Commission press and decisions",
-      "jurisdiction": "EU",
-      "family": "executive_and_regulatory"
-    },
-    "primary_source_id": "eu-commission-07d4f58ccf",
-    "n": 18914,
-    "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
-    "source_ids": [
-      "eu-commission-07d4f58ccf"
-    ]
-  },
-  {
-    "title": "Factsheet on the 20th anniversary of Romania's membership in the European Union",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2924",
-    "native_id": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2924",
-    "published_at": "2026-12-29T23:00:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 23:00:00 GMT",
-    "summary": "European Commission Factsheet Brussels, 30 Dec 2026 Factsheet on the 20th anniversary of Romania's membership in the European Union Factsheet on the 20th anniversary of Romania's membership in the EU",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "European Commission press and decisions",
-      "jurisdiction": "EU",
-      "family": "executive_and_regulatory"
-    },
-    "primary_source_id": "eu-commission-07d4f58ccf",
-    "n": 18913,
-    "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
-    "source_ids": [
-      "eu-commission-07d4f58ccf"
-    ]
-  },
-  {
-    "title": "Commission marks 20 years of EU membership for Bulgaria and Romania",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2913",
-    "native_id": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2913",
-    "published_at": "2026-12-29T23:00:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 23:00:00 GMT",
-    "summary": "European Commission Press release Brussels, 30 Dec 2026 On 1 January 2027 the European Union will celebrate the 20th anniversary of Bulgaria's and Romania's EU membership.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "European Commission press and decisions",
-      "jurisdiction": "EU",
-      "family": "executive_and_regulatory"
-    },
-    "primary_source_id": "eu-commission-07d4f58ccf",
-    "n": 18912,
-    "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
-    "source_ids": [
-      "eu-commission-07d4f58ccf"
-    ]
-  },
-  {
-    "title": "Video Message by President von der Leyen on the 20th anniversary of Bulgaria's membership in the European Union",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2908",
-    "native_id": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2908",
-    "published_at": "2026-12-29T23:00:00+00:00",
-    "published_raw": "Tue, 29 Dec 2026 23:00:00 GMT",
-    "summary": "European Commission Speech Brussels, 30 Dec 2026 “Check against delivery” Dear Bulgarians, Twenty years ago, we welcomed Bulgaria back into the European family. On that day in 2007 Bulgaria joined our common...",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "European Commission press and decisions",
-      "jurisdiction": "EU",
-      "family": "executive_and_regulatory"
-    },
-    "primary_source_id": "eu-commission-07d4f58ccf",
-    "n": 18911,
-    "first_seen": "2026-12-30T20:16:30.081265+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
-    "source_ids": [
-      "eu-commission-07d4f58ccf"
-    ]
-  },
-  {
-    "title": "UK Government position on US strikes on Cuba: 29 December",
-    "url": "https://www.gov.uk/government/news/uk-government-position-on-us-strikes-on-cuba-29-december",
-    "native_id": "/government/news/uk-government-position-on-us-strikes-on-cuba-29-december",
-    "published_at": "2026-12-29T21:45:00+00:00",
-    "published_raw": "2026-12-29T21:45:00Z",
-    "document_type": "government_response",
-    "issuer": "Foreign, Commonwealth & Development Office",
-    "issuer_ids": [
-      "uk-gov:foreign-commonwealth-development-office"
-    ],
-    "summary": "The UK Government has set out its position following US military strikes on Cuba on 28 December.",
-    "source_metadata": {
-      "document_type": "government_response",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Foreign, Commonwealth & Development Office",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-government_response",
-    "n": 18844,
-    "first_seen": "2026-12-30T07:56:42.562919+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
-    "source_ids": [
-      "uk-govuk-government_response"
-    ]
-  },
-  {
-    "title": "OCC Issues Final Rule on the Bank Appeals Process",
-    "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-119.html",
-    "native_id": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-119.html",
-    "published_at": "2026-12-29T21:00:00+00:00",
-    "published_raw": "29 Dec 2026 16:00:00 -0500",
-    "summary": "The Office of the Comptroller of the Currency (OCC) today announced a final rule to revise the procedures and policies for appeals by OCC-supervised entities of material supervisory determinations.",
-    "source_metadata": {
-      "document_type": "official_announcement",
-      "document_stage": "requires_semantic_review",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Office of the Comptroller of the Currency",
-      "jurisdiction": "US",
-      "family": "financial_enforcement"
-    },
-    "primary_source_id": "us-occ-6f63126133",
-    "n": 18847,
-    "first_seen": "2026-12-30T07:56:42.562919+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
-    "source_ids": [
-      "us-occ-6f63126133"
     ]
   }
 ]

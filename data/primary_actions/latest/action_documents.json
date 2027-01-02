@@ -2423,7 +2423,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 3303,
     "first_seen": "2026-10-16T10:36:18.842579+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2452,7 +2452,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 18998,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2481,7 +2481,7 @@
     "primary_source_id": "uk-govuk-decision",
     "n": 18999,
     "first_seen": "2026-12-31T20:33:37.796925+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
+    "last_seen": "2027-01-02T07:46:21.279115+00:00",
     "source_ids": [
       "uk-govuk-decision"
     ]
@@ -2820,35 +2820,6 @@
     "last_seen": "2026-12-31T07:58:32.920831+00:00",
     "source_ids": [
       "us-govinfo-plaw"
-    ]
-  },
-  {
-    "title": "Medical devices given exceptional use authorisations",
-    "url": "https://www.gov.uk/government/publications/medical-devices-given-exceptional-use-authorisations",
-    "native_id": "/government/publications/medical-devices-given-exceptional-use-authorisations",
-    "published_at": "2026-12-30T07:44:44+00:00",
-    "published_raw": "2026-12-30T07:44:44Z",
-    "document_type": "decision",
-    "issuer": "Medicines and Healthcare products Regulatory Agency",
-    "issuer_ids": [
-      "uk-gov:medicines-and-healthcare-products-regulatory-agency"
-    ],
-    "summary": "List of manufacturers and their medical devices granted an exemption by MHRA. The list also includes manufacturers whose exemption expired or was cancelled.",
-    "source_metadata": {
-      "document_type": "decision",
-      "document_stage": "decision_published",
-      "concrete_public_action": null,
-      "classification_status": "source_metadata_only; semantic action verdict not inferred",
-      "issuer": "Medicines and Healthcare products Regulatory Agency",
-      "jurisdiction": "UK",
-      "family": "typed_government_documents"
-    },
-    "primary_source_id": "uk-govuk-decision",
-    "n": 6834,
-    "first_seen": "2026-10-27T18:43:32.673853+00:00",
-    "last_seen": "2027-01-01T20:53:03.920113+00:00",
-    "source_ids": [
-      "uk-govuk-decision"
     ]
   }
 ]

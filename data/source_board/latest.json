@@ -1,6 +1,6 @@
 {
- "date": "2027-01-01",
- "generated_at": "2027-01-01T20:53:28.714219+00:00",
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T07:46:31.167627+00:00",
  "catalog": {
   "generated_at": "2026-12-27T07:17:59.818740+00:00",
   "channels": 318,
@@ -33,41 +33,34 @@
   }
  },
  "collect": {
-  "generated_at": "2027-01-01T20:53:03.920113+00:00",
+  "generated_at": "2027-01-02T07:46:21.279115+00:00",
   "enabled_sources": 106,
   "sources_ok": 104,
   "sources_failed": 2,
   "coverage_status": "degraded",
   "counts": {
-   "observed": 1505,
-   "old": 1039,
+   "observed": 1438,
+   "old": 965,
    "future": 0,
-   "undated": 401,
-   "new": 1,
-   "duplicates": 465
+   "undated": 421,
+   "new": 0,
+   "duplicates": 473
   },
-  "current_dated_documents": 657
+  "current_dated_documents": 644
  },
  "new_today": {
-  "count": 1,
-  "by_source": {
-   "eu-council-9d9e9444da": 1
-  },
-  "by_class": {
-   "noise": 1
-  }
+  "count": 0,
+  "by_source": {},
+  "by_class": {}
  },
  "parsed_today": {
-  "count": 37,
-  "by_class": {
-   "routine": 36,
-   "noise": 1
-  }
+  "count": 0,
+  "by_class": {}
  },
  "n_failures": 2,
  "dates": [
-  "2027-01-01"
+  "2027-01-02"
  ],
- "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2027-01-01.json",
+ "href": "https://raw.githubusercontent.com/SRoyaltyy/fullscan/main/data/source_board/2027-01-02.json",
  "pages": "https://sroyaltyy.github.io/fullscan/dashboard/source-board/"
 }

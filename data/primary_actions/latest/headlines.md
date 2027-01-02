@@ -1,6 +1,6 @@
 # Primary-origin action documents
 
-Updated 2027-01-01T20:53:03.920113+00:00. 657 dated documents in the configured 3-day window; 1 newly retained; 465 repeat observations.
+Updated 2027-01-02T07:46:21.279115+00:00. 644 dated documents in the configured 3-day window; 0 newly retained; 473 repeat observations.
 Source health: 104/106 checked successfully. Collection uses zero LLM calls.
 
 Document stage comes from publisher metadata. Proposed rules, bills and announcements are not automatically labelled enacted policy or concrete public actions.
@@ -118,7 +118,6 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [Deep Drilling Screening Directions – 2026](https://www.gov.uk/government/publications/deep-drilling-screening-directions-2026) — Offshore Petroleum Regulator for Environment and Decommissioning; 2026-12-31T14:27:10+00:00
 - [CAC Outcome: UNISON & Hoyland Hall Ltd](https://www.gov.uk/government/publications/cac-outcome-unison-hoyland-hall-ltd) — Central Arbitration Committee; 2026-12-31T08:49:47+00:00
 - [CAC Outcome: NEU & Partou UK Limited](https://www.gov.uk/government/publications/cac-outcome-neu-partou-uk-limited) — Central Arbitration Committee; 2026-12-31T08:49:30+00:00
-- [Medical devices given exceptional use authorisations](https://www.gov.uk/government/publications/medical-devices-given-exceptional-use-authorisations) — Medicines and Healthcare products Regulatory Agency; 2026-12-30T07:44:44+00:00
 
 ## law_published
 
@@ -664,18 +663,6 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - [Monetary developments in the euro area: November 2026](https://www.ecb.europa.eu//press/stats/md/html/ecb.md2611~4939064c48.en.html) — European Central Bank — Statistical press releases; 2026-12-30T09:00:00+00:00
 - [Money Market Operations as on December 29, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64284) — Reserve Bank of India; 2026-12-30T09:00:00+00:00
 - [Invitation to bid – Federal Treasury discount paper (Bubills)](https://www.bundesbank.de/en/press/press-releases/federal-securities/invitation-to-bid-federal-treasury-discount-paper-bubills--945136) — Deutsche Bundesbank; 2026-12-30T08:30:00+00:00
-- [July 23-24, 2026: Meeting of the Pharmacy Compounding Advisory Committee - 07/23/2026](http://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026) — Food and Drug Administration — What's New: Drugs; 2026-12-30T06:11:03+00:00
-- [Payment and Settlement Statistics (Nov.)](http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf) — Bank of Japan; 2026-12-30T02:00:00+00:00
-- [Issuance of Executive Order Addressing Threats to the United States Posed by the Situation in Somalia; Issuance of Somalia General License](https://ofac.treasury.gov/recent-actions/20261230/) — Treasury Office of Foreign Assets Control; 2026-12-30T00:00:00+00:00
-- [Joint Task Force on A.I.-driven Cyber Risks releases public resources to enhance cyber resilience](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261230-3/) — Hong Kong Monetary Authority; 2026-12-30T00:00:00+00:00
-- [HKMA Bulletin (Issue 03/2026)](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261230-4/) — Hong Kong Monetary Authority; 2026-12-30T00:00:00+00:00
-- [Factsheet on the 20th anniversary of Bulgaria's membership in the European Union](https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2923) — European Commission press and decisions; 2026-12-29T23:00:00+00:00
-- [Video Message by President von der Leyen on the 20th anniversary of Romania's membership in the European Union](https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2907) — European Commission press and decisions; 2026-12-29T23:00:00+00:00
-- [Factsheet on the 20th anniversary of Romania's membership in the European Union](https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2924) — European Commission press and decisions; 2026-12-29T23:00:00+00:00
-- [Commission marks 20 years of EU membership for Bulgaria and Romania](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2913) — European Commission press and decisions; 2026-12-29T23:00:00+00:00
-- [Video Message by President von der Leyen on the 20th anniversary of Bulgaria's membership in the European Union](https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2908) — European Commission press and decisions; 2026-12-29T23:00:00+00:00
-- [UK Government position on US strikes on Cuba: 29 December](https://www.gov.uk/government/news/uk-government-position-on-us-strikes-on-cuba-29-december) — Foreign, Commonwealth & Development Office; 2026-12-29T21:45:00+00:00
-- [OCC Issues Final Rule on the Bank Appeals Process](https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-119.html) — Office of the Comptroller of the Currency; 2026-12-29T21:00:00+00:00
 
 ## Source failures and coverage warnings
 
@@ -703,7 +690,7 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - us-fda-1a1096082f: ok; stale_feed_outside_requested_window
 - us-fda-2d9c4fc2f9: ok; stale_feed_outside_requested_window
 - us-fda-3eaddf14de: ok; stale_feed_outside_requested_window
-- us-fda-00e9311ef2: unchanged; stale_feed_outside_requested_window
+- us-fda-00e9311ef2: ok; stale_feed_outside_requested_window
 - us-fda-03f7703006: ok; stale_feed_outside_requested_window
 - us-nlrb-3db5e72bf9: ok; stale_feed_outside_requested_window
 - us-nlrb-7c63020d7d: ok; stale_feed_outside_requested_window
@@ -713,20 +700,21 @@ Document stage comes from publisher metadata. Proposed rules, bills and announce
 - eu-ecb-991c113079: ok; stale_feed_outside_requested_window
 - eu-eba-60bdc59843: ok; stale_feed_outside_requested_window
 - uk-boe-4feb372611: ok; stale_feed_outside_requested_window
-- ca-boc-4aa19b2183: ok; stale_feed_outside_requested_window
-- ca-boc-30d6d14378: ok; stale_feed_outside_requested_window
-- ca-boc-4192a605ae: ok; stale_feed_outside_requested_window
-- ca-boc-5cc0603f1f: ok; stale_feed_outside_requested_window
+- ca-boc-4aa19b2183: unchanged; stale_feed_outside_requested_window
+- ca-boc-30d6d14378: unchanged; stale_feed_outside_requested_window
+- ca-boc-4192a605ae: unchanged; stale_feed_outside_requested_window
+- ca-boc-5cc0603f1f: unchanged; stale_feed_outside_requested_window
 - ca-boc-1c9979e6ac: ok; stale_feed_outside_requested_window
-- ca-boc-212b292e7e: ok; stale_feed_outside_requested_window
-- ca-boc-e24c58f2d0: ok; stale_feed_outside_requested_window
-- ca-boc-cffefa81f7: ok; stale_feed_outside_requested_window
-- ca-boc-49364b93d8: ok; stale_feed_outside_requested_window
-- ca-boc-a5cb9e38c1: ok; stale_feed_outside_requested_window
+- ca-boc-212b292e7e: unchanged; stale_feed_outside_requested_window
+- ca-boc-e24c58f2d0: unchanged; stale_feed_outside_requested_window
+- ca-boc-cffefa81f7: unchanged; stale_feed_outside_requested_window
+- ca-boc-49364b93d8: unchanged; stale_feed_outside_requested_window
+- ca-boc-a5cb9e38c1: unchanged; stale_feed_outside_requested_window
 - au-rba-9e35f5f8d1: unchanged; stale_feed_outside_requested_window
 - nz-rbnz-gnews: ok; stale_feed_outside_requested_window
 - in-rbi-cc71120b98: parse_or_network_error; 
 - in-rbi-738b09bded: parse_or_network_error; 
+- jp-boj-d488538690: ok; stale_feed_outside_requested_window
 - jp-jftc-gnews: ok; stale_feed_outside_requested_window
 - ch-snb-4a868c4407: ok; stale_feed_outside_requested_window
 - se-riksbank-8ea6f8481e: ok; stale_feed_outside_requested_window
